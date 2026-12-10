@@ -5,6 +5,8 @@ export const DENEYLER = {
   springPendulum: () => import("./deneyler/springPendulum.js"),
   freeFall: () => import("./deneyler/freeFall.js"),
   ohmsLaw: () => import("./deneyler/ohmsLaw.js"),
+  newtonsSecondLaw: () => import("./deneyler/newtonsSecondLaw.js"),
+  constantVelocityMotion: () => import("./deneyler/constantVelocityMotion.js"),
 };
 
 export const deneyVarMi = (kimlik) => Object.hasOwn(DENEYLER, kimlik);
