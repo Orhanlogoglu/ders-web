@@ -1,51 +1,139 @@
-import { kac, satirIci, paragraflar } from "../richtext.js";
+import { kac, satirIci } from "../richtext.js";
 import { gorsel } from "../content.js";
 import { grafikHtml } from "../graph.js";
+import { animasyonHtml, animasyonBaglan } from "../anim/oynatici.js";
+import { simulasyonHtml, simulasyonBaglan } from "../anim/simulasyon.js";
+import { simge, ok } from "../simgeler/simgeler.js";
 
-const rozet = (s) => [
-  s.enrichment ? '<span class="rozet zenginlestirme">Zenginleştirme</span>' : "",
-  s.beyondProgram ? '<span class="rozet program-disi">Program dışı</span>' : "",
-].join("");
-const baslik = (s, ek = "") => `<header class="slayt-baslik"><h2>${satirIci(s.title ?? "")}</h2>${rozet(s)}${ek}</header>`;
-const resim = (ad, alt = "") => ad ? `<img class="gorsel" src="${gorsel(ad)}" alt="${kac(alt)}" loading="lazy">` : "";
+// Görünüş iPad uygulamasındaki Slides.swift / PresentationFrame.swift ile aynı kurallara uyar (ölçüler app.css'te, 1180×820 pt'ye göre).
+// Alan simgesi `[data-alan-simgesi]` yer tutucusudur; konu sayfası (main.js) ünitenin simgesiyle doldurur.
+const alanSimgesi = (sinif = "") => `<span class="alan-simgesi ${sinif}" data-alan-simgesi aria-hidden="true"></span>`;
+const baslik = (s, ek = "") => (s.title ? `<header class="slayt-baslik"><h2 class="slayt-baslik-metin">${satirIci(s.title)}</h2>${ek}</header>` : "");
+/** Görsel ve altında lisansın gereği kaynak satırı (kaynak metni main.js doldurur). `doldur`: fotoğraf çerçeveyi doldurur. */
+const resim = (ad, alt = "", doldur = false) => ad
+  ? `<figure class="gorsel-kap ${doldur ? "doldur" : ""}"><img class="gorsel" src="${gorsel(ad)}" alt="${kac(alt)}" loading="lazy"><figcaption class="kaynak" data-kaynak="${kac(ad)}"></figcaption></figure>` : "";
 
-const ZORLUK = { easy: "Kolay", standard: "Standart", medium: "Orta", hard: "Zor" };
+const ZORLUK = { easy: ["Kolay", "std"], standard: ["Standart", "std"], medium: ["Orta", "orta"], hard: ["Zor", "zor"] };
+const ipucu = (etiket, islem) => `<button class="dugme ipucu" data-islem="${islem}">${etiket}${ok("sag", 3)}</button>`;
 
-// Her çizici { html, baglan?(kok) } döndürür; baglan etkileşimleri bağlar.
+// ── İçerik metnini kartlara ayırma (FizikKit/Format/SlideParts.swift) ──
+const duz = (m) => m.replaceAll("*", "").trim();
+function sondakiParantez(metin) {
+  if (!metin.endsWith(")")) return [metin, null];
+  const a = metin.lastIndexOf(" (");
+  if (a < 0) return [metin, null];
+  const ic = metin.slice(a + 2, -1);
+  if (!ic || ic.includes("(") || ic.includes(")")) return [metin, null];
+  const ad = metin.slice(0, a).trim();
+  return ad ? [ad, ic] : [metin, null];
+}
+function formulNotu(not) {
+  const m = not.trim(), k = m.indexOf(": ");
+  if (k >= 0) {
+    const sembol = m.slice(0, k), geri = m.slice(k + 2).trim();
+    if (duz(sembol) && duz(sembol).length <= 6 && geri) {
+      const [ad, ayrinti] = sondakiParantez(geri);
+      return { tur: "degisken", sembol, ad, ayrinti };
+    }
+    return { tur: "not", metin: m };
+  }
+  if (m.includes(" = ") && !m.endsWith(".") && duz(m).length <= 48) return { tur: "esitlik", metin: m };
+  return { tur: "not", metin: m };
+}
+function terim(madde) {
+  const s = madde.trim();
+  if (!s.startsWith("**")) return null;
+  const kapan = s.indexOf("**", 2);
+  if (kapan < 0) return null;
+  let etiket = s.slice(2, kapan).trim(), geri = s.slice(kapan + 2).trim(), ayrinti = null;
+  if (etiket.endsWith(":")) etiket = etiket.slice(0, -1);
+  else if (geri.startsWith(":")) geri = geri.slice(1);
+  else if (geri.startsWith("(") && geri.includes("):")) { const e = geri.indexOf("):"); ayrinti = geri.slice(1, e); geri = geri.slice(e + 2); } else return null;
+  etiket = etiket.trim(); geri = geri.trim();
+  return etiket && geri ? { etiket, ayrinti, metin: geri } : null;
+}
+const terimler = (maddeler) => {
+  if (maddeler.length < 2) return null;
+  const sonuc = maddeler.map(terim);
+  return sonuc.every(Boolean) ? sonuc : null;
+};
+const SORU_TURLERI = {
+  question: ["Soru", "questionmark.circle.fill"], prompt: ["Düşünelim", "bubble.left.and.text.bubble.right.fill"],
+  activity: ["Etkinlik", "hand.raised.fill"], data: ["Veri", "tablecells.fill"], note: [null, null],
+};
+const paragrafKartlari = (metin) => String(metin).split(/\n{2,}/).map((p) => p.trim()).filter(Boolean);
+/** Uzun metinde iPad'deki gibi yazı küçülür (28 → 24 → 21 pt): karakter sayısına göre sınıf. */
+const boy = (n, a, b) => (n > b ? "k21" : n > a ? "k24" : "");
+const rakam = (n, sinif = "") => `<span class="rakam-rozeti ${sinif}">${n}</span>`;
+
+// Her çizici { html, baglan? } döndürür; baglan etkileşimleri bağlar.
 const cizicilar = {
-  title: (s) => ({ html: `<section class="kapak">${resim(s.image)}<h1>${satirIci(s.title)}</h1>${s.subtitle ? `<p class="alt">${satirIci(s.subtitle)}</p>` : ""}</section>` }),
+  title: (s) => ({ html: `<section class="kapak"><div class="kapak-metin">${alanSimgesi("kapak-simge")}<h1>${satirIci(s.title)}</h1><i class="alt-cizgi uzun"></i>${s.subtitle ? `<p class="kapak-alt">${satirIci(s.subtitle)}</p>` : ""}</div>${resim(s.image, s.title, true)}</section>` }),
 
-  imageText: (s) => ({ html: `${baslik(s)}<div class="gorsel-metin ${s.style === "spotlight" ? "spot" : ""}">${resim(s.image, s.title)}<div class="metin">${paragraflar(s.body)}</div></div>` }),
+  imageText: (s) => {
+    const paragraf = paragrafKartlari(s.body ?? "");
+    if (!s.image) {
+      const [ilk, ...geri] = paragraf;
+      return { html: `${baslik(s)}<div class="ifade">${ilk ? `<div class="sk ton ifade-ana">${alanSimgesi()}<p>${satirIci(ilk)}</p></div>` : ""}${geri.length ? `<div class="ifade-diger">${geri.map((p) => `<div class="sk"><p>${satirIci(p).replace(/\n/g, "<br>")}</p></div>`).join("")}</div>` : ""}</div>` };
+    }
+    const spot = s.style === "spotlight" && paragraf.length;
+    const kart = !paragraf.length ? "" : spot
+      ? `<div class="sk ton spot-kart ${boy(paragraf.join("").length, 200, 330)}">${alanSimgesi()}<p class="spot-ilk">${satirIci(paragraf[0])}</p>${paragraf.slice(1).map((p) => `<p class="spot-diger">${satirIci(p)}</p>`).join("")}</div>`
+      : `<div class="sk metin-kart ${boy(paragraf.join("").length, 330, 480)}">${paragraf.map((p) => `<p>${satirIci(p).replace(/\n/g, "<br>")}</p>`).join("")}</div>`;
+    return { html: `${baslik(s)}<div class="gorsel-metin ${spot ? "spot" : ""}">${resim(s.image, s.title, spot)}${kart}</div>` };
+  },
 
-  summary: (s) => ({ html: `${baslik(s)}<ul class="ozet">${s.bullets.map((b) => `<li>${satirIci(b)}</li>`).join("")}</ul>` }),
+  summary: (s) => ({ html: `${baslik({ title: s.title ?? "Özet" })}<ul class="ozet ${s.bullets.length >= 4 ? "iki" : ""} ${boy(s.bullets.join("").length, s.bullets.length >= 4 ? 330 : 500, 600)}">${s.bullets.map((b) => `<li class="sk">${ok("sag", 3.5)}<span>${satirIci(b)}</span></li>`).join("")}</ul>` }),
 
-  formula: (s) => ({ html: `${baslik(s)}<div class="formul">${satirIci(s.formula)}</div><ul class="notlar">${(s.notes ?? []).map((n) => `<li>${satirIci(n)}</li>`).join("")}</ul>` }),
+  formula: (s) => {
+    const notlar = (s.notes ?? []).map(formulNotu);
+    const degiskenler = notlar.filter((n) => n.tur === "degisken"), esitlikler = notlar.filter((n) => n.tur === "esitlik"), sozler = notlar.filter((n) => n.tur === "not");
+    return { html: `${baslik(s)}<div class="formul-duzeni"><div class="formul">${satirIci(s.formula)}</div>
+      ${degiskenler.length ? `<div class="degiskenler" style="--n:${degiskenler.length}">${degiskenler.map((d) => `<div class="sk degisken"><span class="sembol">${satirIci(d.sembol)}</span><span class="ad">${satirIci(d.ad)}</span>${d.ayrinti ? `<span class="ayrinti">${satirIci(d.ayrinti)}</span>` : ""}</div>`).join("")}</div>` : ""}
+      ${esitlikler.length ? `<div class="esitlikler">${esitlikler.map((e) => `<span class="esitlik">${satirIci(e.metin)}</span>`).join("")}</div>` : ""}
+      ${sozler.map((e) => `<div class="sk ton soz">${simge("lightbulb.fill")}<span>${satirIci(e.metin)}</span></div>`).join("")}</div>` };
+  },
 
-  graph: (s) => ({ html: `${baslik(s)}${grafikHtml(s.graph)}` }),
+  graph: (s) => ({ html: `${baslik(s)}<div class="sk grafik-kart">${grafikHtml(s.graph)}</div>` }),
 
-  comparison: (s) => ({ html: `${baslik(s)}${s.subtitle ? `<p class="alt">${satirIci(s.subtitle)}</p>` : ""}
+  comparison: (s) => ({ html: `${baslik(s)}${s.subtitle ? `<p class="alt-satir">${satirIci(s.subtitle)}</p>` : ""}
     <div class="tablo-kap"><table><thead><tr>${s.columns.map((c) => `<th>${satirIci(c)}</th>`).join("")}</tr></thead>
     <tbody>${s.rows.map((r) => `<tr>${r.map((h) => `<td>${satirIci(h)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>
-    ${s.note ? `<p class="not">${satirIci(s.note)}</p>` : ""}` }),
+    ${s.note ? `<div class="sk ton soz">${simge("lightbulb.fill")}<span>${satirIci(s.note)}</span></div>` : ""}` }),
 
-  steps: (s) => ({
-    html: `${baslik(s)}${s.lead ? `<p class="lead ${s.leadKind ?? ""}">${satirIci(s.lead)}</p>` : ""}
-      <ol class="adimlar">${s.steps.map((a, i) => `<li class="adim ${i ? "gizli" : ""}" data-i="${i}">${satirIci(a)}</li>`).join("")}</ol>
-      <div class="adim-denetim"><button class="dugme" data-islem="sonraki-adim" ${s.steps.length < 2 ? "hidden" : ""}>Sonraki adım</button></div>`,
-    baglan(kok) {
-      const dugme = kok.querySelector('[data-islem="sonraki-adim"]');
-      dugme?.addEventListener("click", () => {
-        const g = kok.querySelector(".adim.gizli");
-        g?.classList.remove("gizli");
-        if (!kok.querySelector(".adim.gizli")) dugme.hidden = true;
-      });
-    },
-  }),
+  steps: (s) => {
+    const tur = s.leadKind ?? (s.lead?.includes("?") ? "question" : "note");
+    const [etiket, simgeAdi] = SORU_TURLERI[tur] ?? SORU_TURLERI.note;
+    const kartlar = terimler(s.steps);
+    const sutun = !s.lead && !kartlar && s.steps.length > 4 ? "iki" : "";
+    const liste = s.steps.map((a, i) => {
+      const gizli = `adim ${i ? "gizli" : ""}`;
+      if (kartlar) {
+        const t = kartlar[i];
+        return `<li class="${gizli} sk terim" data-i="${i}" data-no="${i + 1}"><div class="terim-ust">${rakam(i + 1)}<b>${satirIci(t.etiket)}</b></div>${t.ayrinti ? `<span class="terim-ayrinti">${satirIci(t.ayrinti)}</span>` : ""}<p>${satirIci(t.metin)}</p></li>`;
+      }
+      return `<li class="${gizli} sk" data-i="${i}" data-no="${i + 1}">${rakam(i + 1)}<span class="adim-metin">${satirIci(a)}</span></li>`;
+    }).join("");
+    const hatirla = s.recallFrom?.length ? `<p class="hatirla" data-hatirla="${kac(s.recallFrom.join(","))}">${simge("arrow.uturn.backward")}<span>Hatırlayalım</span></p>` : "";
+    const soru = s.lead ? `<div class="sk ton lead-kart ${tur}">${etiket ? `<div class="lead-etiket">${simge(simgeAdi)}<span>${etiket}</span></div>` : ""}<p>${satirIci(s.lead)}</p></div>` : "";
+    return {
+      html: `${baslik(s)}${hatirla}<div class="adimlar-duzeni ${s.lead ? "yan" : ""} ${boy(s.steps.join("").length + (s.lead?.length ?? 0), s.lead ? 170 : 330, s.lead ? 330 : 600)}">${soru}<ol class="adimlar ${kartlar ? "terimler" : ""} ${sutun}">${liste}</ol></div>
+        <div class="adim-denetim" ${s.steps.length < 2 ? "hidden" : ""}>${ipucu("Sonraki adım", "sonraki-adim")}</div>`,
+      baglan(kok) {
+        const dugme = kok.querySelector('[data-islem="sonraki-adim"]');
+        dugme?.addEventListener("click", () => {
+          const g = kok.querySelector(".adim.gizli");
+          g?.classList.remove("gizli");
+          if (!kok.querySelector(".adim.gizli")) dugme.closest(".adim-denetim").hidden = true;
+        });
+      },
+    };
+  },
 
   quickCheck: (s) => ({
-    html: `${baslik(s)}<p class="soru">${satirIci(s.question)}</p>
-      <div class="secenekler">${s.options.map((o, i) => `<button class="secenek" data-i="${i}"><b>${"ABCDE"[i]}</b><span>${satirIci(o)}</span></button>`).join("")}</div>
-      <div class="geri-bildirim" hidden></div>`,
+    html: `${baslik({ title: s.title ?? "Hızlı yoklama" })}<div class="sk ton soru-kart">${simge("questionmark.circle.fill", "soru-simge")}<p class="soru">${satirIci(s.question)}</p></div>
+      <div class="secenekler">${s.options.map((o, i) => `<button class="secenek sk" data-i="${i}"><b>${"ABCDE"[i]}</b><span>${satirIci(o)}</span>${simge("checkmark.circle.fill", "tik")}${simge("xmark.circle.fill", "capraz")}</button>`).join("")}</div>
+      <div class="geri-bildirim sk ton" hidden></div>`,
     baglan(kok) {
       kok.querySelectorAll(".secenek").forEach((b) => b.addEventListener("click", () => {
         const i = +b.dataset.i, dogru = i === s.answerIndex;
@@ -54,14 +142,14 @@ const cizicilar = {
         kok.querySelector(`.secenek[data-i="${s.answerIndex}"]`).classList.add("dogru");
         const gb = kok.querySelector(".geri-bildirim");
         gb.hidden = false;
-        gb.innerHTML = `<strong>${dogru ? "Doğru." : "Yanlış."}</strong> ${satirIci(s.explanation ?? "")}`;
+        gb.innerHTML = `${simge("checkmark.seal.fill")}<span><strong>${dogru ? "Doğru." : "Yanlış."}</strong> ${satirIci(s.explanation ?? "")}</span>`;
       }));
     },
   }),
 
   claimCheck: (s) => ({
-    html: `${baslik(s)}${s.prompt ? `<p class="lead">${satirIci(s.prompt)}</p>` : ""}
-      <div class="onermeler">${s.items.map((it, i) => `<div class="onerme" data-i="${i}"><p>${satirIci(it.statement)}</p>
+    html: `${baslik(s)}${s.prompt ? `<p class="alt-satir">${satirIci(s.prompt)}</p>` : ""}
+      <div class="onermeler">${s.items.map((it, i) => `<div class="onerme sk" data-i="${i}"><p>${satirIci(it.statement)}</p>
         <div class="ikili"><button class="dugme" data-karar="true">Doğru</button><button class="dugme" data-karar="false">Yanlış</button></div>
         <div class="geri-bildirim" hidden></div></div>`).join("")}</div>`,
     baglan(kok) {
@@ -71,6 +159,7 @@ const cizicilar = {
           const dogru = (b.dataset.karar === "true") === (it.verdict === "true");
           k.querySelectorAll("[data-karar]").forEach((x) => { x.disabled = true; });
           b.classList.add(dogru ? "dogru" : "yanlis");
+          k.classList.add(dogru ? "sonuc-dogru" : "sonuc-yanlis");
           const gb = k.querySelector(".geri-bildirim");
           gb.hidden = false;
           gb.innerHTML = `<strong>${dogru ? "Doğru cevap." : "Yanlış cevap."}</strong> Önerme ${it.verdict === "true" ? "doğru" : "yanlış"}. ${satirIci(it.explanation ?? "")}`;
@@ -80,10 +169,10 @@ const cizicilar = {
   }),
 
   writtenQuestion: (s) => ({
-    html: `${baslik(s, ZORLUK[s.difficulty] ? `<span class="rozet zorluk">${ZORLUK[s.difficulty]}</span>` : "")}
-      <div class="yazili"><div class="soru-kart"><p class="soru">${satirIci(s.question)}</p>${resim(s.image, "Soru görseli")}</div>
-      <div class="cozum-kap">${s.graph ? grafikHtml(s.graph) : ""}<ol class="cozum">${s.solution.map((a, i) => `<li class="adim gizli" data-i="${i}">${satirIci(a)}</li>`).join("")}</ol>
-      <p class="yanit gizli"><strong>Cevap:</strong> ${satirIci(s.answer ?? "")}</p>
+    html: `${baslik(s, ZORLUK[s.difficulty] ? `<span class="zorluk-rozeti ${ZORLUK[s.difficulty][1]}">${ZORLUK[s.difficulty][0]}</span>` : "")}
+      <div class="yazili"><div class="sk soru-kart"><p class="soru">${satirIci(s.question)}</p>${resim(s.image, "Soru görseli")}</div>
+      <div class="cozum-kap">${s.graph ? `<div class="sk grafik-kart">${grafikHtml(s.graph)}</div>` : ""}<ol class="cozum">${s.solution.map((a, i) => `<li class="adim sk gizli" data-i="${i}" data-no="${i + 1}">${rakam(i + 1)}<span class="adim-metin">${satirIci(a)}</span></li>`).join("")}</ol>
+      <p class="yanit sk ton gizli">${simge("checkmark.seal.fill")}<span><strong>Cevap:</strong> ${satirIci(s.answer ?? "")}</span></p>
       <button class="dugme" data-islem="cozum">Çözümü göster</button></div></div>`,
     baglan(kok) {
       const dugme = kok.querySelector('[data-islem="cozum"]');
@@ -96,18 +185,10 @@ const cizicilar = {
     },
   }),
 
-  // Henüz web'e taşınmadı: sahne adı ve (varsa) anlatım cümleleri gösterilir.
-  animation: (s) => ({ html: `${baslik(s)}${sahneYerTutucu(s, s.scene, (s.beats ?? []).map((b) => b.caption))}` }),
-  simulation: (s) => ({ html: `${baslik(s)}${sahneYerTutucu(s, s.simulation, [])}` }),
+  animation: (s, bilgi) => ({ html: `${baslik(s)}${animasyonHtml(s)}`, baglan: (kok) => animasyonBaglan(kok, s, bilgi) }),
+  simulation: (s) => ({ html: `${baslik(s)}${simulasyonHtml(s)}`, baglan: (kok) => simulasyonBaglan(kok, s) }),
 };
 
-function sahneYerTutucu(s, ad, aciklamalar) {
-  const tur = s.type === "simulation" ? "simülasyon" : "animasyon";
-  return `<div class="yer-tutucu" data-sahne="${kac(ad)}"><div class="yer-tutucu-kutu"><strong>Bu ${tur} henüz web sürümünde yok</strong>
-    <span>iPad uygulamasında görülebilir (sahne: ${kac(ad)}).</span></div>
-    ${aciklamalar.length ? `<ol class="anlatim">${aciklamalar.map((a) => `<li>${satirIci(a)}</li>`).join("")}</ol>` : ""}</div>`;
-}
-
-export function slaytCiz(s) {
-  return (cizicilar[s.type] ?? ((x) => ({ html: `${baslik(x)}<p class="not">Bu slayt türü (${kac(x.type)}) web sürümünde desteklenmiyor.</p>` })))(s);
+export function slaytCiz(s, bilgi = {}) {
+  return (cizicilar[s.type] ?? ((x) => ({ html: `${baslik(x)}<div class="sk"><p class="not">${simge("exclamationmark.triangle")} Bu slayt türü (${kac(x.type)}) web sürümünde desteklenmiyor.</p></div>` })))(s, bilgi);
 }

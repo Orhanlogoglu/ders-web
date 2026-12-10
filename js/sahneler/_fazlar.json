@@ -1,0 +1,2311 @@
+{
+  "abRoundTrip" : {
+    "phases" : [
+      {
+        "duration" : 1.2,
+        "name" : "setup"
+      },
+      {
+        "duration" : 2.6,
+        "name" : "goToB"
+      },
+      {
+        "duration" : 2.8,
+        "name" : "returnToA"
+      },
+      {
+        "duration" : 2.4,
+        "name" : "compare"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "accelGraphs" : {
+    "phases" : [
+      {
+        "duration" : 1.2,
+        "name" : "setup"
+      },
+      {
+        "duration" : 3.5,
+        "name" : "drive"
+      },
+      {
+        "duration" : 2.4,
+        "name" : "slope"
+      },
+      {
+        "duration" : 3.2,
+        "name" : "trapezoid"
+      },
+      {
+        "duration" : 2.8,
+        "name" : "allGraphs"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "airColumn" : {
+    "phases" : [
+      {
+        "duration" : 3.5,
+        "name" : "particles"
+      },
+      {
+        "duration" : 3.5,
+        "name" : "sea"
+      },
+      {
+        "duration" : 4.5,
+        "name" : "peak"
+      },
+      {
+        "duration" : 4.5,
+        "name" : "layers"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "airfoilLift" : {
+    "phases" : [
+      {
+        "duration" : 3.5,
+        "name" : "approach"
+      },
+      {
+        "duration" : 3.5,
+        "name" : "speeds"
+      },
+      {
+        "duration" : 4,
+        "name" : "pressures"
+      },
+      {
+        "duration" : 4.5,
+        "name" : "lift"
+      },
+      {
+        "duration" : 4,
+        "name" : "deflection"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "airPressureColumns" : {
+    "phases" : [
+      {
+        "duration" : 5,
+        "name" : "mercury"
+      },
+      {
+        "duration" : 5,
+        "name" : "water"
+      },
+      {
+        "duration" : 5,
+        "name" : "graph"
+      },
+      {
+        "duration" : 4,
+        "name" : "units"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "airPressureDaily" : {
+    "phases" : [
+      {
+        "duration" : 5,
+        "name" : "straw"
+      },
+      {
+        "duration" : 4.5,
+        "name" : "suction"
+      },
+      {
+        "duration" : 5,
+        "name" : "syringe"
+      },
+      {
+        "duration" : 5,
+        "name" : "bottle"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "batteryLifeCompare" : {
+    "phases" : [
+      {
+        "duration" : 1,
+        "name" : "setup"
+      },
+      {
+        "duration" : 2,
+        "name" : "toTwo"
+      },
+      {
+        "duration" : 2,
+        "name" : "toFour"
+      },
+      {
+        "duration" : 2.4,
+        "name" : "toEight"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "bernoulliDaily" : {
+    "phases" : [
+      {
+        "duration" : 5,
+        "name" : "spray"
+      },
+      {
+        "duration" : 5,
+        "name" : "truck"
+      },
+      {
+        "duration" : 5,
+        "name" : "sail"
+      },
+      {
+        "duration" : 5,
+        "name" : "racecar"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "bernoulliIndustry" : {
+    "phases" : [
+      {
+        "duration" : 5,
+        "name" : "waterjet"
+      },
+      {
+        "duration" : 5,
+        "name" : "spraygun"
+      },
+      {
+        "duration" : 5,
+        "name" : "rotor"
+      },
+      {
+        "duration" : 6,
+        "name" : "flap"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "blackBoxes" : {
+    "phases" : [
+      {
+        "duration" : 2.5,
+        "name" : "setup"
+      },
+      {
+        "duration" : 4,
+        "name" : "sun"
+      },
+      {
+        "duration" : 5,
+        "name" : "heat"
+      },
+      {
+        "duration" : 3,
+        "name" : "result"
+      },
+      {
+        "duration" : 3,
+        "name" : "why"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "boilingConditions" : {
+    "phases" : [
+      {
+        "duration" : 5,
+        "name" : "altitude"
+      },
+      {
+        "duration" : 5,
+        "name" : "pressure"
+      },
+      {
+        "duration" : 5,
+        "name" : "salt"
+      },
+      {
+        "duration" : 5,
+        "name" : "purity"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "bulbEnergyCompare" : {
+    "phases" : [
+      {
+        "duration" : 1.2,
+        "name" : "setup"
+      },
+      {
+        "duration" : 3.4,
+        "name" : "run"
+      },
+      {
+        "duration" : 2.2,
+        "name" : "compare"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "bulbVsResistorVI" : {
+    "phases" : [
+      {
+        "duration" : 1,
+        "name" : "setup"
+      },
+      {
+        "duration" : 3,
+        "name" : "rampVoltage"
+      },
+      {
+        "duration" : 2,
+        "name" : "compare"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "buoyancyExperiment" : {
+    "phases" : [
+      {
+        "duration" : 2.5,
+        "name" : "air"
+      },
+      {
+        "duration" : 4,
+        "name" : "water"
+      },
+      {
+        "duration" : 3.5,
+        "name" : "material"
+      },
+      {
+        "duration" : 7,
+        "name" : "volume"
+      },
+      {
+        "duration" : 3.5,
+        "name" : "oil"
+      },
+      {
+        "duration" : 4.5,
+        "name" : "depth"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "buoyancyOrigin" : {
+    "phases" : [
+      {
+        "duration" : 4,
+        "name" : "pressure"
+      },
+      {
+        "duration" : 3,
+        "name" : "top"
+      },
+      {
+        "duration" : 3.5,
+        "name" : "bottom"
+      },
+      {
+        "duration" : 4,
+        "name" : "sides"
+      },
+      {
+        "duration" : 5.5,
+        "name" : "difference"
+      },
+      {
+        "duration" : 3,
+        "name" : "agree"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "buoyancyScale" : {
+    "phases" : [
+      {
+        "duration" : 2.5,
+        "name" : "hangObject"
+      },
+      {
+        "duration" : 4.5,
+        "name" : "lower"
+      },
+      {
+        "duration" : 7,
+        "name" : "overflow"
+      },
+      {
+        "duration" : 6,
+        "name" : "float"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "buoyancyVolume" : {
+    "phases" : [
+      {
+        "duration" : 6,
+        "name" : "water"
+      },
+      {
+        "duration" : 6.9,
+        "name" : "oil"
+      },
+      {
+        "duration" : 4.9,
+        "name" : "partial"
+      },
+      {
+        "duration" : 3.5,
+        "name" : "origin"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "catchAndMeet" : {
+    "phases" : [
+      {
+        "duration" : 1.2,
+        "name" : "sameSetup"
+      },
+      {
+        "duration" : 3.6,
+        "name" : "catchUp"
+      },
+      {
+        "duration" : 1.2,
+        "name" : "oppositeSetup"
+      },
+      {
+        "duration" : 3.6,
+        "name" : "meet"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "chargeCurrentGraphs" : {
+    "phases" : [
+      {
+        "duration" : 1,
+        "name" : "setup"
+      },
+      {
+        "duration" : 2.6,
+        "name" : "qtFlow"
+      },
+      {
+        "duration" : 1.6,
+        "name" : "qtSlope"
+      },
+      {
+        "duration" : 2.4,
+        "name" : "itArea"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "circularPuck" : {
+    "phases" : [
+      {
+        "duration" : 3,
+        "name" : "setup"
+      },
+      {
+        "duration" : 4.188790204786391,
+        "name" : "orbit"
+      },
+      {
+        "duration" : 5,
+        "name" : "deltaV"
+      },
+      {
+        "duration" : 3.5,
+        "name" : "centripetal"
+      },
+      {
+        "duration" : 4.688790204786391,
+        "name" : "release"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "coinCard" : {
+    "phases" : [
+      {
+        "duration" : 2.5,
+        "name" : "setup"
+      },
+      {
+        "duration" : 1.7896689244236597,
+        "name" : "pull"
+      },
+      {
+        "duration" : 3.1676363393971707,
+        "name" : "drop"
+      },
+      {
+        "duration" : 4.562277660168379,
+        "name" : "slow"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "conductionRods" : {
+    "phases" : [
+      {
+        "duration" : 2.5,
+        "name" : "setup"
+      },
+      {
+        "duration" : 2,
+        "name" : "heat"
+      },
+      {
+        "duration" : 5,
+        "name" : "drop"
+      },
+      {
+        "duration" : 5,
+        "name" : "iron"
+      },
+      {
+        "duration" : 3,
+        "name" : "result"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "constantVelocityGraphs" : {
+    "phases" : [
+      {
+        "duration" : 1.2,
+        "name" : "setup"
+      },
+      {
+        "duration" : 4,
+        "name" : "drive"
+      },
+      {
+        "duration" : 2.6,
+        "name" : "slope"
+      },
+      {
+        "duration" : 3.2,
+        "name" : "area"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "coolingRoom" : {
+    "phases" : [
+      {
+        "duration" : 2.5,
+        "name" : "setup"
+      },
+      {
+        "duration" : 3,
+        "name" : "heat"
+      },
+      {
+        "duration" : 5,
+        "name" : "flow"
+      },
+      {
+        "duration" : 5,
+        "name" : "settle"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "cranePowerRace" : {
+    "phases" : [
+      {
+        "duration" : 1.2,
+        "name" : "setup"
+      },
+      {
+        "duration" : 2.6,
+        "name" : "firstHalf"
+      },
+      {
+        "duration" : 2.4,
+        "name" : "secondHalf"
+      },
+      {
+        "duration" : 2,
+        "name" : "compare"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "crateOnTruck" : {
+    "phases" : [
+      {
+        "duration" : 2,
+        "name" : "rest"
+      },
+      {
+        "duration" : 2.5,
+        "name" : "tendency"
+      },
+      {
+        "duration" : 4.8,
+        "name" : "accelerate"
+      },
+      {
+        "duration" : 3.5,
+        "name" : "cruise"
+      },
+      {
+        "duration" : 2.5,
+        "name" : "brake"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "derivativeTangent" : {
+    "phases" : [
+      {
+        "duration" : 1.8,
+        "name" : "setup"
+      },
+      {
+        "duration" : 3.6,
+        "name" : "approach"
+      },
+      {
+        "duration" : 2,
+        "name" : "tangent"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "earthMoonFall" : {
+    "phases" : [
+      {
+        "duration" : 1.5,
+        "name" : "setup"
+      },
+      {
+        "duration" : 5,
+        "name" : "drop"
+      },
+      {
+        "duration" : 3.5,
+        "name" : "slope"
+      },
+      {
+        "duration" : 5,
+        "name" : "area"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "electronDriftCircuit" : {
+    "phases" : [
+      {
+        "duration" : 1,
+        "name" : "setup"
+      },
+      {
+        "duration" : 1.6,
+        "name" : "closeSwitch"
+      },
+      {
+        "duration" : 3,
+        "name" : "drift"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "expLogSymmetry" : {
+    "phases" : [
+      {
+        "duration" : 2.4,
+        "name" : "drawExp"
+      },
+      {
+        "duration" : 1.8,
+        "name" : "mirrorLine"
+      },
+      {
+        "duration" : 3,
+        "name" : "reflectLog"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "fallGraphs" : {
+    "phases" : [
+      {
+        "duration" : 1.5,
+        "name" : "setup"
+      },
+      {
+        "duration" : 3,
+        "name" : "drop"
+      },
+      {
+        "duration" : 3,
+        "name" : "slope"
+      },
+      {
+        "duration" : 4,
+        "name" : "area"
+      },
+      {
+        "duration" : 5,
+        "name" : "position"
+      },
+      {
+        "duration" : 4,
+        "name" : "acceleration"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "floatSinkHover" : {
+    "phases" : [
+      {
+        "duration" : 3,
+        "name" : "release"
+      },
+      {
+        "duration" : 5,
+        "name" : "float"
+      },
+      {
+        "duration" : 4,
+        "name" : "hover"
+      },
+      {
+        "duration" : 4,
+        "name" : "sink"
+      },
+      {
+        "duration" : 7,
+        "name" : "ships"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "freeFallStrobe" : {
+    "phases" : [
+      {
+        "duration" : 1.5,
+        "name" : "setup"
+      },
+      {
+        "duration" : 4,
+        "name" : "drop"
+      },
+      {
+        "duration" : 3,
+        "name" : "velocity"
+      },
+      {
+        "duration" : 3,
+        "name" : "slope"
+      },
+      {
+        "duration" : 3,
+        "name" : "distances"
+      },
+      {
+        "duration" : 2,
+        "name" : "ratio"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "frictionPull" : {
+    "phases" : [
+      {
+        "duration" : 1.5,
+        "name" : "setup"
+      },
+      {
+        "duration" : 4,
+        "name" : "pull"
+      },
+      {
+        "duration" : 2,
+        "name" : "limit"
+      },
+      {
+        "duration" : 1.5,
+        "name" : "slip"
+      },
+      {
+        "duration" : 3,
+        "name" : "slide"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "gasBrakeMotion" : {
+    "phases" : [
+      {
+        "duration" : 1.2,
+        "name" : "setup"
+      },
+      {
+        "duration" : 2.8,
+        "name" : "accelerate"
+      },
+      {
+        "duration" : 3.2,
+        "name" : "brake"
+      },
+      {
+        "duration" : 2.2,
+        "name" : "compare"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "greenhouse" : {
+    "phases" : [
+      {
+        "duration" : 2.5,
+        "name" : "setup"
+      },
+      {
+        "duration" : 4,
+        "name" : "incoming"
+      },
+      {
+        "duration" : 3.5,
+        "name" : "surface"
+      },
+      {
+        "duration" : 3.5,
+        "name" : "warm"
+      },
+      {
+        "duration" : 4.5,
+        "name" : "trap"
+      },
+      {
+        "duration" : 4,
+        "name" : "more"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "groundingCurrentSplit" : {
+    "phases" : [
+      {
+        "duration" : 1,
+        "name" : "setup"
+      },
+      {
+        "duration" : 1.8,
+        "name" : "goodGround"
+      },
+      {
+        "duration" : 2.8,
+        "name" : "poorGround"
+      },
+      {
+        "duration" : 2,
+        "name" : "noGround"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "heatingCompare" : {
+    "phases" : [
+      {
+        "duration" : 2.5,
+        "name" : "setup"
+      },
+      {
+        "duration" : 5,
+        "name" : "heat"
+      },
+      {
+        "duration" : 3,
+        "name" : "answer"
+      },
+      {
+        "duration" : 2,
+        "name" : "oil"
+      },
+      {
+        "duration" : 5,
+        "name" : "oilHeat"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "horizontalThrow" : {
+    "phases" : [
+      {
+        "duration" : 2,
+        "name" : "setup"
+      },
+      {
+        "duration" : 2.4000000000000004,
+        "name" : "fall"
+      },
+      {
+        "duration" : 3,
+        "name" : "horizontal"
+      },
+      {
+        "duration" : 3.5,
+        "name" : "vertical"
+      },
+      {
+        "duration" : 3,
+        "name" : "land"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "hoveringBall" : {
+    "phases" : [
+      {
+        "duration" : 4.5,
+        "name" : "setup"
+      },
+      {
+        "duration" : 3.5,
+        "name" : "speed"
+      },
+      {
+        "duration" : 4,
+        "name" : "tilt"
+      },
+      {
+        "duration" : 5,
+        "name" : "restore"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "hydraulicSystem" : {
+    "phases" : [
+      {
+        "duration" : 3,
+        "name" : "jack"
+      },
+      {
+        "duration" : 4,
+        "name" : "force"
+      },
+      {
+        "duration" : 5,
+        "name" : "distance"
+      },
+      {
+        "duration" : 6,
+        "name" : "brake"
+      },
+      {
+        "duration" : 3,
+        "name" : "note"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "iceWater" : {
+    "phases" : [
+      {
+        "duration" : 2.5,
+        "name" : "setup"
+      },
+      {
+        "duration" : 2.5,
+        "name" : "drop"
+      },
+      {
+        "duration" : 5,
+        "name" : "cool"
+      },
+      {
+        "duration" : 2,
+        "name" : "equal"
+      },
+      {
+        "duration" : 3.5,
+        "name" : "fewIce"
+      },
+      {
+        "duration" : 5,
+        "name" : "fewIceGraph"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "inertia" : {
+    "phases" : [
+      {
+        "duration" : 2,
+        "name" : "setup"
+      },
+      {
+        "duration" : 3.3,
+        "name" : "glide"
+      },
+      {
+        "duration" : 3.3,
+        "name" : "rough"
+      },
+      {
+        "duration" : 3.3,
+        "name" : "mass"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "intervalOperations" : {
+    "phases" : [
+      {
+        "duration" : 2,
+        "name" : "setup"
+      },
+      {
+        "duration" : 2,
+        "name" : "showB"
+      },
+      {
+        "duration" : 2.4,
+        "name" : "intersect"
+      },
+      {
+        "duration" : 2.4,
+        "name" : "unite"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "linearSlopeIntercept" : {
+    "phases" : [
+      {
+        "duration" : 1.8,
+        "name" : "setup"
+      },
+      {
+        "duration" : 2.6,
+        "name" : "shiftIntercept"
+      },
+      {
+        "duration" : 3.4,
+        "name" : "sweepSlope"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "liquidDepthGraph" : {
+    "phases" : [
+      {
+        "duration" : 5,
+        "name" : "water"
+      },
+      {
+        "duration" : 5,
+        "name" : "oil"
+      },
+      {
+        "duration" : 4,
+        "name" : "double"
+      },
+      {
+        "duration" : 3.5,
+        "name" : "origin"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "liquidPressureExperiment" : {
+    "phases" : [
+      {
+        "duration" : 3,
+        "name" : "setup"
+      },
+      {
+        "duration" : 7,
+        "name" : "depth"
+      },
+      {
+        "duration" : 7,
+        "name" : "direction"
+      },
+      {
+        "duration" : 5,
+        "name" : "salt"
+      },
+      {
+        "duration" : 3,
+        "name" : "result"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "netForceCart" : {
+    "phases" : [
+      {
+        "duration" : 1.5,
+        "name" : "setup"
+      },
+      {
+        "duration" : 2,
+        "name" : "coast"
+      },
+      {
+        "duration" : 2.5,
+        "name" : "force"
+      },
+      {
+        "duration" : 4.5,
+        "name" : "doubleForce"
+      },
+      {
+        "duration" : 4.5,
+        "name" : "doubleMass"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "obliqueThrow" : {
+    "phases" : [
+      {
+        "duration" : 3.5,
+        "name" : "setup"
+      },
+      {
+        "duration" : 2.4,
+        "name" : "rise"
+      },
+      {
+        "duration" : 3.5,
+        "name" : "components"
+      },
+      {
+        "duration" : 2.5,
+        "name" : "top"
+      },
+      {
+        "duration" : 3.2,
+        "name" : "fall"
+      },
+      {
+        "duration" : 3.5,
+        "name" : "symmetry"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "ohmLawSlope" : {
+    "phases" : [
+      {
+        "duration" : 1,
+        "name" : "setup"
+      },
+      {
+        "duration" : 2.8,
+        "name" : "sweep4"
+      },
+      {
+        "duration" : 2.6,
+        "name" : "compareTwo"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "ovalTrackDisplacement" : {
+    "phases" : [
+      {
+        "duration" : 1.2,
+        "name" : "setup"
+      },
+      {
+        "duration" : 2,
+        "name" : "straight"
+      },
+      {
+        "duration" : 2.4,
+        "name" : "halfLap"
+      },
+      {
+        "duration" : 3.4,
+        "name" : "fullLap"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "parachuteFall" : {
+    "phases" : [
+      {
+        "duration" : 2.5,
+        "name" : "jump"
+      },
+      {
+        "duration" : 4,
+        "name" : "speedUp"
+      },
+      {
+        "duration" : 2.6666666666666665,
+        "name" : "terminal"
+      },
+      {
+        "duration" : 4,
+        "name" : "open"
+      },
+      {
+        "duration" : 2.6666666666666665,
+        "name" : "newTerminal"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "particleModel" : {
+    "phases" : [
+      {
+        "duration" : 2.5,
+        "name" : "setup"
+      },
+      {
+        "duration" : 4,
+        "name" : "speed"
+      },
+      {
+        "duration" : 4,
+        "name" : "count"
+      },
+      {
+        "duration" : 5,
+        "name" : "half"
+      },
+      {
+        "duration" : 5,
+        "name" : "cool"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "pendulumPeriodDemo" : {
+    "phases" : [
+      {
+        "duration" : 1,
+        "name" : "setup"
+      },
+      {
+        "duration" : 2.6,
+        "name" : "onePeriod"
+      },
+      {
+        "duration" : 3,
+        "name" : "compareLength"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "phaseCurve" : {
+    "phases" : [
+      {
+        "duration" : 2,
+        "name" : "setup"
+      },
+      {
+        "duration" : 2,
+        "name" : "ice"
+      },
+      {
+        "duration" : 3,
+        "name" : "melt"
+      },
+      {
+        "duration" : 4,
+        "name" : "water"
+      },
+      {
+        "duration" : 5,
+        "name" : "boil"
+      },
+      {
+        "duration" : 2,
+        "name" : "steam"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "pressureAltitudeWind" : {
+    "phases" : [
+      {
+        "duration" : 5,
+        "name" : "climb"
+      },
+      {
+        "duration" : 5,
+        "name" : "curve"
+      },
+      {
+        "duration" : 4,
+        "name" : "fronts"
+      },
+      {
+        "duration" : 4,
+        "name" : "wind"
+      },
+      {
+        "duration" : 5,
+        "name" : "heat"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "pressureExperiment" : {
+    "phases" : [
+      {
+        "duration" : 3,
+        "name" : "setup"
+      },
+      {
+        "duration" : 5,
+        "name" : "force"
+      },
+      {
+        "duration" : 5,
+        "name" : "area"
+      },
+      {
+        "duration" : 5,
+        "name" : "graph"
+      },
+      {
+        "duration" : 4,
+        "name" : "model"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "pressureForceArea" : {
+    "phases" : [
+      {
+        "duration" : 5,
+        "name" : "forceRise"
+      },
+      {
+        "duration" : 5,
+        "name" : "smallerArea"
+      },
+      {
+        "duration" : 5,
+        "name" : "areaCurve"
+      },
+      {
+        "duration" : 5,
+        "name" : "half"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "pressureTransmission" : {
+    "phases" : [
+      {
+        "duration" : 3,
+        "name" : "closed"
+      },
+      {
+        "duration" : 4,
+        "name" : "push"
+      },
+      {
+        "duration" : 6,
+        "name" : "jets"
+      },
+      {
+        "duration" : 6,
+        "name" : "twoPistons"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "probabilityLawOfLarge" : {
+    "phases" : [
+      {
+        "duration" : 1.6,
+        "name" : "setup"
+      },
+      {
+        "duration" : 2.8,
+        "name" : "fewTrials"
+      },
+      {
+        "duration" : 3.4,
+        "name" : "manyTrials"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "quadraticVertex" : {
+    "phases" : [
+      {
+        "duration" : 1.6,
+        "name" : "setup"
+      },
+      {
+        "duration" : 2.8,
+        "name" : "shiftVertex"
+      },
+      {
+        "duration" : 2.8,
+        "name" : "flipA"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "riemannIntegral" : {
+    "phases" : [
+      {
+        "duration" : 1.6,
+        "name" : "setup"
+      },
+      {
+        "duration" : 2.4,
+        "name" : "coarse"
+      },
+      {
+        "duration" : 3.2,
+        "name" : "refine"
+      },
+      {
+        "duration" : 2.2,
+        "name" : "exact"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "ropeWaveAnatomy" : {
+    "phases" : [
+      {
+        "duration" : 1,
+        "name" : "setup"
+      },
+      {
+        "duration" : 2.2,
+        "name" : "measure"
+      },
+      {
+        "duration" : 2.6,
+        "name" : "advanceOnePeriod"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "sameVTDifferentStart" : {
+    "phases" : [
+      {
+        "duration" : 1.2,
+        "name" : "setup"
+      },
+      {
+        "duration" : 3.2,
+        "name" : "move"
+      },
+      {
+        "duration" : 2.4,
+        "name" : "compare"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "shipUnload" : {
+    "phases" : [
+      {
+        "duration" : 2.5,
+        "name" : "loaded"
+      },
+      {
+        "duration" : 5,
+        "name" : "unloadTop"
+      },
+      {
+        "duration" : 5,
+        "name" : "unloadBottom"
+      },
+      {
+        "duration" : 2.5,
+        "name" : "empty"
+      },
+      {
+        "duration" : 6,
+        "name" : "salt"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "skaterRampEnergy" : {
+    "phases" : [
+      {
+        "duration" : 1.4,
+        "name" : "setup"
+      },
+      {
+        "duration" : 2.8,
+        "name" : "descend"
+      },
+      {
+        "duration" : 1.8,
+        "name" : "bottom"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "skatersPush" : {
+    "phases" : [
+      {
+        "duration" : 1.5,
+        "name" : "setup"
+      },
+      {
+        "duration" : 2.5,
+        "name" : "forces"
+      },
+      {
+        "duration" : 4,
+        "name" : "balance"
+      },
+      {
+        "duration" : 2,
+        "name" : "push"
+      },
+      {
+        "duration" : 4,
+        "name" : "glide"
+      },
+      {
+        "duration" : 3,
+        "name" : "ratio"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "sledEnergyBars" : {
+    "phases" : [
+      {
+        "duration" : 1.2,
+        "name" : "setup"
+      },
+      {
+        "duration" : 1.8,
+        "name" : "toEight"
+      },
+      {
+        "duration" : 2.2,
+        "name" : "toBottom"
+      },
+      {
+        "duration" : 2.2,
+        "name" : "climbUp"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "slowStopReverse" : {
+    "phases" : [
+      {
+        "duration" : 1.2,
+        "name" : "setup"
+      },
+      {
+        "duration" : 2.6,
+        "name" : "slowDown"
+      },
+      {
+        "duration" : 2,
+        "name" : "turnPoint"
+      },
+      {
+        "duration" : 2.6,
+        "name" : "reverse"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "solarDayCycle" : {
+    "phases" : [
+      {
+        "duration" : 1,
+        "name" : "setup"
+      },
+      {
+        "duration" : 2.6,
+        "name" : "morning"
+      },
+      {
+        "duration" : 2.6,
+        "name" : "afternoon"
+      },
+      {
+        "duration" : 1.6,
+        "name" : "night"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "solarWaterHeater" : {
+    "phases" : [
+      {
+        "duration" : 2.5,
+        "name" : "setup"
+      },
+      {
+        "duration" : 4,
+        "name" : "radiation"
+      },
+      {
+        "duration" : 4,
+        "name" : "conduction"
+      },
+      {
+        "duration" : 5.5,
+        "name" : "convection"
+      },
+      {
+        "duration" : 4.5,
+        "name" : "vacuum"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "solidLiquidPressure" : {
+    "phases" : [
+      {
+        "duration" : 3.5,
+        "name" : "prism"
+      },
+      {
+        "duration" : 4.5,
+        "name" : "prismDouble"
+      },
+      {
+        "duration" : 4,
+        "name" : "irregular"
+      },
+      {
+        "duration" : 4.5,
+        "name" : "liquid"
+      },
+      {
+        "duration" : 3.5,
+        "name" : "liquidForce"
+      },
+      {
+        "duration" : 4,
+        "name" : "compare"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "swimBladder" : {
+    "phases" : [
+      {
+        "duration" : 3,
+        "name" : "hover"
+      },
+      {
+        "duration" : 4.5,
+        "name" : "inflate"
+      },
+      {
+        "duration" : 5,
+        "name" : "deflate"
+      },
+      {
+        "duration" : 3.5,
+        "name" : "settle"
+      },
+      {
+        "duration" : 5,
+        "name" : "shark"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "swingResonance" : {
+    "phases" : [
+      {
+        "duration" : 1,
+        "name" : "setup"
+      },
+      {
+        "duration" : 2.8,
+        "name" : "mismatch"
+      },
+      {
+        "duration" : 3.2,
+        "name" : "resonance"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "thermalBeforeAfter" : {
+    "phases" : [
+      {
+        "duration" : 3,
+        "name" : "setup"
+      },
+      {
+        "duration" : 5.5,
+        "name" : "contact"
+      },
+      {
+        "duration" : 2.5,
+        "name" : "equal"
+      },
+      {
+        "duration" : 4,
+        "name" : "compare"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "thermometerScales" : {
+    "phases" : [
+      {
+        "duration" : 2.5,
+        "name" : "setup"
+      },
+      {
+        "duration" : 3.5,
+        "name" : "warm"
+      },
+      {
+        "duration" : 4,
+        "name" : "heat"
+      },
+      {
+        "duration" : 4,
+        "name" : "boil"
+      },
+      {
+        "duration" : 3.5,
+        "name" : "points"
+      },
+      {
+        "duration" : 3.5,
+        "name" : "divisions"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "thermostat" : {
+    "phases" : [
+      {
+        "duration" : 2.5,
+        "name" : "setup"
+      },
+      {
+        "duration" : 3.25,
+        "name" : "warm"
+      },
+      {
+        "duration" : 1.75,
+        "name" : "cool"
+      },
+      {
+        "duration" : 5,
+        "name" : "cycle1"
+      },
+      {
+        "duration" : 5,
+        "name" : "cycle2"
+      },
+      {
+        "duration" : 2.5,
+        "name" : "result"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "threeFalls" : {
+    "phases" : [
+      {
+        "duration" : 2,
+        "name" : "setup"
+      },
+      {
+        "duration" : 4,
+        "name" : "fall"
+      },
+      {
+        "duration" : 3.5,
+        "name" : "slope"
+      },
+      {
+        "duration" : 3,
+        "name" : "peak"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "threeRunnersRace" : {
+    "phases" : [
+      {
+        "duration" : 1.2,
+        "name" : "setup"
+      },
+      {
+        "duration" : 2.6,
+        "name" : "toMLMeet"
+      },
+      {
+        "duration" : 1.8,
+        "name" : "toKCatchL"
+      },
+      {
+        "duration" : 1.6,
+        "name" : "finish"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "threeWays" : {
+    "phases" : [
+      {
+        "duration" : 2.5,
+        "name" : "setup"
+      },
+      {
+        "duration" : 4,
+        "name" : "conduction"
+      },
+      {
+        "duration" : 4.5,
+        "name" : "convection"
+      },
+      {
+        "duration" : 4,
+        "name" : "radiation"
+      },
+      {
+        "duration" : 3,
+        "name" : "together"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "torricelliExperiment" : {
+    "phases" : [
+      {
+        "duration" : 3,
+        "name" : "fill"
+      },
+      {
+        "duration" : 5,
+        "name" : "invert"
+      },
+      {
+        "duration" : 5,
+        "name" : "balance"
+      },
+      {
+        "duration" : 5,
+        "name" : "tilt"
+      },
+      {
+        "duration" : 4.5,
+        "name" : "mountain"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "trainPassing" : {
+    "phases" : [
+      {
+        "duration" : 1.2,
+        "name" : "tunnelSetup"
+      },
+      {
+        "duration" : 3.4,
+        "name" : "tunnelPass"
+      },
+      {
+        "duration" : 3.2,
+        "name" : "oppositePass"
+      },
+      {
+        "duration" : 3.8,
+        "name" : "samePass"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "transverseVsLongitudinal" : {
+    "phases" : [
+      {
+        "duration" : 1,
+        "name" : "setup"
+      },
+      {
+        "duration" : 2.4,
+        "name" : "transverse"
+      },
+      {
+        "duration" : 2.4,
+        "name" : "longitudinal"
+      },
+      {
+        "duration" : 2.2,
+        "name" : "compare"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "triangleInequality" : {
+    "phases" : [
+      {
+        "duration" : 2.8,
+        "name" : "collapse"
+      },
+      {
+        "duration" : 3,
+        "name" : "formValid"
+      },
+      {
+        "duration" : 2.4,
+        "name" : "bounds"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "tsunamiDepthSpeed" : {
+    "phases" : [
+      {
+        "duration" : 1,
+        "name" : "setup"
+      },
+      {
+        "duration" : 2.2,
+        "name" : "deepOcean"
+      },
+      {
+        "duration" : 2.6,
+        "name" : "shoaling"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "turnaroundMotion" : {
+    "phases" : [
+      {
+        "duration" : 1.2,
+        "name" : "setup"
+      },
+      {
+        "duration" : 3.75,
+        "name" : "east"
+      },
+      {
+        "duration" : 1.25,
+        "name" : "west"
+      },
+      {
+        "duration" : 2.8,
+        "name" : "compare"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "unitCircleTrig" : {
+    "phases" : [
+      {
+        "duration" : 1.5,
+        "name" : "setup"
+      },
+      {
+        "duration" : 2.8,
+        "name" : "firstQuadrant"
+      },
+      {
+        "duration" : 3.6,
+        "name" : "fullCircle"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "upwardThrow" : {
+    "phases" : [
+      {
+        "duration" : 2,
+        "name" : "setup"
+      },
+      {
+        "duration" : 4,
+        "name" : "rise"
+      },
+      {
+        "duration" : 2.5,
+        "name" : "top"
+      },
+      {
+        "duration" : 4,
+        "name" : "fall"
+      },
+      {
+        "duration" : 3.5,
+        "name" : "symmetry"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "varyingCurrentCharge" : {
+    "phases" : [
+      {
+        "duration" : 1,
+        "name" : "setup"
+      },
+      {
+        "duration" : 2.2,
+        "name" : "rampUp"
+      },
+      {
+        "duration" : 2.2,
+        "name" : "steady"
+      },
+      {
+        "duration" : 1.8,
+        "name" : "total"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "venturiPipe" : {
+    "phases" : [
+      {
+        "duration" : 2.5,
+        "name" : "rest"
+      },
+      {
+        "duration" : 4,
+        "name" : "flow"
+      },
+      {
+        "duration" : 4.5,
+        "name" : "narrow"
+      },
+      {
+        "duration" : 4,
+        "name" : "recover"
+      },
+      {
+        "duration" : 5,
+        "name" : "faster"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "waveRefractionBoundary" : {
+    "phases" : [
+      {
+        "duration" : 1,
+        "name" : "setup"
+      },
+      {
+        "duration" : 2,
+        "name" : "deepTravel"
+      },
+      {
+        "duration" : 2.8,
+        "name" : "refract"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "wetDrySkinSafety" : {
+    "phases" : [
+      {
+        "duration" : 1,
+        "name" : "setup"
+      },
+      {
+        "duration" : 2.2,
+        "name" : "toTrip"
+      },
+      {
+        "duration" : 2.6,
+        "name" : "toMains"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "wheelFriction" : {
+    "phases" : [
+      {
+        "duration" : 2,
+        "name" : "setup"
+      },
+      {
+        "duration" : 5,
+        "name" : "drive"
+      },
+      {
+        "duration" : 4.4,
+        "name" : "ice"
+      },
+      {
+        "duration" : 2.9,
+        "name" : "brake"
+      },
+      {
+        "duration" : 4.733333333333333,
+        "name" : "skid"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "windUpCarEnergy" : {
+    "phases" : [
+      {
+        "duration" : 1,
+        "name" : "setup"
+      },
+      {
+        "duration" : 2.2,
+        "name" : "wind"
+      },
+      {
+        "duration" : 2.2,
+        "name" : "launch"
+      },
+      {
+        "duration" : 2.2,
+        "name" : "stop"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "workAreaMotion" : {
+    "phases" : [
+      {
+        "duration" : 1.2,
+        "name" : "setup"
+      },
+      {
+        "duration" : 2.2,
+        "name" : "constantPush"
+      },
+      {
+        "duration" : 1.8,
+        "name" : "fadePush"
+      },
+      {
+        "duration" : 1.6,
+        "name" : "brakePull"
+      },
+      {
+        "duration" : 2,
+        "name" : "total"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  }
+}

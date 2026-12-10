@@ -1,5 +1,7 @@
 // İçerik yükleme: iPad uygulamasıyla aynı JSON dosyaları (FizikDers/Content) okunur.
 // İçerik klasörü sayfadaki <meta name="icerik"> ile verilir (geliştirmede depodaki Content, yayında icerik/).
+import { DERS_RENKLERI } from "./giris/tema.js";
+
 const meta = document.querySelector('meta[name="icerik"]')?.content ?? "../FizikDers/Content/";
 export const ICERIK = new URL(meta, document.baseURI);
 
@@ -17,11 +19,12 @@ async function getir(yol) {
   return onbellek.get(yol);
 }
 
+// Dersler ekranındaki sıra: Matematik, Fizik, Kimya, Biyoloji (SubjectStyle.homeOrder); renkler iPad'deki ders renkleri.
 export const DERSLER = [
-  { id: "matematik", ad: "Matematik", onek: "m", renk: "#3b4fa8" },
-  { id: "fizik", ad: "Fizik", onek: "g", renk: "#1f7fb0" },
-  { id: "kimya", ad: "Kimya", onek: "k", renk: "#d9822b" },
-  { id: "biyoloji", ad: "Biyoloji", onek: "b", renk: "#3f9a5b" },
+  { id: "matematik", ad: "Matematik", onek: "m", renk: DERS_RENKLERI.matematik },
+  { id: "fizik", ad: "Fizik", onek: "g", renk: DERS_RENKLERI.fizik },
+  { id: "kimya", ad: "Kimya", onek: "k", renk: DERS_RENKLERI.kimya },
+  { id: "biyoloji", ad: "Biyoloji", onek: "b", renk: DERS_RENKLERI.biyoloji },
 ];
 
 export const ders = (id) => DERSLER.find((d) => d.id === id);
@@ -35,5 +38,43 @@ export const gorsel = (ad) => new URL(`assets/${ad}`, ICERIK).href;
 export async function siniflar(dersId) {
   const m = await mufredat();
   const d = ders(dersId);
-  return m.grades.filter((g) => g.id[0] === d.onek);
+  // Okul türü varsayılanı Anadolu lisesi (iPad: SchoolType.default): fen lisesi sınıfı (g12-fen) listelenmez.
+  return m.grades.filter((g) => g.id[0] === d.onek && (!g.schoolType || g.schoolType === "anadolu-lisesi"));
+}
+
+/** Konunun sınıfı, ünitesi ve müfredattaki kaydı (alan rengi ve simgesi ünitedendir). */
+export async function konuKonumu(konuId) {
+  const m = await mufredat();
+  for (const sinif of m.grades) for (const unite of sinif.units) {
+    const giris = (unite.topics ?? []).find((t) => t.id === konuId);
+    if (giris) return { sinif, unite, giris };
+  }
+  return null;
+}
+
+// Görsel kaynak satırı (Credits.swift attributionLine): "Yazar · Lisans · Site · değiştirildi"; kendi çizimimizde yok.
+const LISANS = {
+  "public-domain": "Kamu malı", "CC0-1.0": "CC0", unsplash: "Unsplash Lisansı", pexels: "Pexels Lisansı", pixabay: "Pixabay Lisansı",
+};
+const SITELER = [["commons.wikimedia.org", "Wikimedia Commons"], ["wikipedia.org", "Wikipedia"], ["nasa.gov", "NASA"], ["esa.int", "ESA"],
+  ["noaa.gov", "NOAA"], ["usgs.gov", "USGS"], ["cern.ch", "CERN"], ["unsplash.com", "Unsplash"], ["pexels.com", "Pexels"],
+  ["pixabay.com", "Pixabay"], ["flickr.com", "Flickr"]];
+const lisansAdi = (l) => LISANS[l] ?? l.replace(/^CC-BY-SA-/, "CC BY-SA ").replace(/^CC-BY-/, "CC BY ").replace("-DE", " DE").replace("-IGO", " IGO");
+function siteAdi(adres) {
+  try {
+    const h = new URL(adres).hostname.toLowerCase().replace(/^www\./, "");
+    return SITELER.find(([k]) => h === k || h.endsWith("." + k))?.[1] ?? h;
+  } catch { return null; }
+}
+let _kaynaklar;
+export async function kaynakSatiri(ad) {
+  _kaynaklar ??= getir("credits.json").then((d) => new Map(d.images.map((i) => [i.file, i]))).catch(() => new Map());
+  const k = (await _kaynaklar).get(ad);
+  if (!k || k.license === "own") return null;
+  const parcalar = [];
+  if (k.author) parcalar.push(k.author);
+  parcalar.push(lisansAdi(k.license));
+  if (!["unsplash", "pexels", "pixabay"].includes(k.license) && k.source && siteAdi(k.source)) parcalar.push(siteAdi(k.source));
+  if (k.changes) parcalar.push("değiştirildi");
+  return parcalar.join(" · ");
 }

@@ -1,8 +1,10 @@
 import { kac, satirIci } from "./richtext.js";
+import { simge } from "./simgeler/simgeler.js";
 
 // Çizgi grafiği (SVG). Eksen sayıları üst üste binmesin diye aralık, sığan en çok ~7 değere göre seçilir.
-const G = { w: 640, h: 360, sol: 64, sag: 24, ust: 20, alt: 56 };
-const RENKLER = ["#1f7fb0", "#d9822b", "#3f9a5b", "#8a4fb0", "#c0392b"];
+// Ölçüler GraphView.swift'e göre: viewBox ≈ 980 birim (iPad'de kart ≈ 980 pt); yazı 28, eğri 5, eksen 2,5, kılavuz 1 (kesik 6-6).
+// Dar ekranda viewBox küçülür ve yazılar oranla (en çok %62'ye kadar) küçülür.
+const RENKLER = ["#0066E6", "#A65A00", "#1B7A3A", "#CC1F3A", "#3A2BB0"]; // vurgu, uyarı, doğru, kuvvet, hareket-kuvvet
 
 function guzelAdim(aralik, hedef) {
   const ham = aralik / hedef;
@@ -23,42 +25,50 @@ function eksenDegerleri(en, buyuk, adim, hedef) {
 const sayi = (v) => String(+v.toFixed(4)).replace(".", ",");
 
 export function grafikHtml(g) {
+  const W = Math.max(300, Math.min(980, (window.innerWidth || 980) - 80));
+  const o = Math.max(0.62, W / 980);
+  const G = { w: W, h: Math.round(W >= 700 ? W * 0.42 : W * 0.78), sol: 62 * o, sag: 30 * o, ust: 62 * o, alt: 98 * o };
+  const yazi = 28 * o;
   const noktalar = g.series.flatMap((s) => s.points);
   const xs = noktalar.map((p) => p[0]), ys = noktalar.map((p) => p[1]);
   let x0 = Math.min(0, ...xs), x1 = Math.max(...xs);
   let y0 = Math.min(0, ...ys), y1 = Math.max(...ys);
   if (x1 === x0) x1 = x0 + 1;
   if (y1 === y0) y1 = y0 + 1;
-  const xd = eksenDegerleri(x0, x1, g.xStep, 8), yd = eksenDegerleri(y0, y1, g.yStep, 7);
+  const xd = eksenDegerleri(x0, x1, g.xStep, W >= 700 ? 10 : 6), yd = eksenDegerleri(y0, y1, g.yStep, W >= 700 ? 7 : 6);
   x1 = Math.max(x1, xd.at(-1)); y1 = Math.max(y1, yd.at(-1));
   const gx = (v) => G.sol + ((v - x0) / (x1 - x0)) * (G.w - G.sol - G.sag);
   const gy = (v) => G.h - G.alt - ((v - y0) / (y1 - y0)) * (G.h - G.alt - G.ust);
+  const f = (v) => +v.toFixed(2);
 
-  const izgara = yd.map((v) => `<line class="izgara" x1="${G.sol}" x2="${G.w - G.sag}" y1="${gy(v)}" y2="${gy(v)}"/>`).join("");
-  const xEt = xd.map((v) => `<text class="et" x="${gx(v)}" y="${G.h - G.alt + 20}" text-anchor="middle">${sayi(v)}</text>`).join("");
-  const yEt = yd.map((v) => `<text class="et" x="${G.sol - 8}" y="${gy(v) + 4}" text-anchor="end">${sayi(v)}</text>`).join("");
+  const dikey = xd.map((v) => `<line class="izgara" x1="${f(gx(v))}" x2="${f(gx(v))}" y1="${f(G.ust)}" y2="${f(G.h - G.alt)}"/>`).join("");
+  const yatay = yd.map((v) => `<line class="izgara" x1="${f(G.sol)}" x2="${f(G.w - G.sag)}" y1="${f(gy(v))}" y2="${f(gy(v))}"/>`).join("");
+  const xEt = xd.map((v) => `<text class="et" x="${f(gx(v))}" y="${f(G.h - G.alt + yazi * 1.25)}" text-anchor="middle">${sayi(v)}</text>`).join("");
+  const yEt = yd.map((v) => `<text class="et" x="${f(G.sol - 8 * o)}" y="${f(gy(v) + yazi * 0.35)}" text-anchor="end">${sayi(v)}</text>`).join("");
 
   const seriler = g.series.map((s, i) => {
     const renk = RENKLER[i % RENKLER.length];
-    const yol = s.points.map((p, j) => `${j ? "L" : "M"}${gx(p[0])},${gy(p[1])}`).join(" ");
+    const yol = s.points.map((p, j) => `${j ? "L" : "M"}${f(gx(p[0]))},${f(gy(p[1]))}`).join(" ");
     const alan = g.shadeArea
-      ? `<path d="${yol} L${gx(s.points.at(-1)[0])},${gy(0)} L${gx(s.points[0][0])},${gy(0)} Z" fill="${renk}" opacity=".15"/>` : "";
-    const nok = s.points.map((p) => `<circle cx="${gx(p[0])}" cy="${gy(p[1])}" r="4.5" fill="${renk}"/>`).join("");
-    return `${alan}<path d="${yol}" fill="none" stroke="${renk}" stroke-width="3" stroke-linejoin="round"/>${nok}`;
+      ? `<path d="${yol} L${f(gx(s.points.at(-1)[0]))},${f(gy(0))} L${f(gx(s.points[0][0]))},${f(gy(0))} Z" fill="${renk}" opacity=".2"/>` : "";
+    return `${alan}<path d="${yol}" fill="none" stroke="${renk}" stroke-width="${f(5 * o)}" stroke-linejoin="round" stroke-linecap="round"/>`;
   }).join("");
+
+  // Eksenler: gövde + dolu üçgen uç (ArrowGeometry: uç uzunluğu 4,5, yarı genişliği 2,6 × kalınlık).
+  const kal = 2.5 * o, uzun = 4.5 * kal, yarim = 2.6 * kal;
+  const xEksen = G.h - G.alt, yEksen = G.sol, xSon = G.w - 2, ySon = G.ust - 6 * o;
+  const eksenler = `<g class="eksen" stroke-width="${f(kal)}"><line x1="${f(yEksen)}" y1="${f(xEksen + kal / 2)}" x2="${f(yEksen)}" y2="${f(ySon + uzun)}"/><line x1="${f(yEksen - kal / 2)}" y1="${f(xEksen)}" x2="${f(xSon - uzun)}" y2="${f(xEksen)}"/></g>
+    <path class="uc" d="M${f(yEksen)},${f(ySon)} L${f(yEksen - yarim)},${f(ySon + uzun)} L${f(yEksen + yarim)},${f(ySon + uzun)}z M${f(xSon)},${f(xEksen)} L${f(xSon - uzun)},${f(xEksen - yarim)} L${f(xSon - uzun)},${f(xEksen + yarim)}z"/>`;
 
   const lejant = g.series.length > 1
     ? `<div class="lejant">${g.series.map((s, i) => `<span><i style="background:${RENKLER[i % RENKLER.length]}"></i>${satirIci(s.name)}</span>`).join("")}</div>` : "";
 
   return `<figure class="grafik">
-    <svg viewBox="0 0 ${G.w} ${G.h}" role="img" aria-label="${kac(g.yLabel)} – ${kac(g.xLabel)} grafiği">
-      ${izgara}
-      <line class="eksen" x1="${G.sol}" x2="${G.sol}" y1="${G.ust}" y2="${G.h - G.alt}"/>
-      <line class="eksen" x1="${G.sol}" x2="${G.w - G.sag}" y1="${G.h - G.alt}" y2="${G.h - G.alt}"/>
-      ${xEt}${yEt}${seriler}
-      <text class="baslik" x="${(G.sol + G.w - G.sag) / 2}" y="${G.h - 10}" text-anchor="middle">${kac(g.xLabel)}</text>
-      <text class="baslik" transform="translate(16 ${(G.ust + G.h - G.alt) / 2}) rotate(-90)" text-anchor="middle">${kac(g.yLabel)}</text>
+    <svg viewBox="0 0 ${G.w} ${G.h}" style="font-size:${f(yazi)}px" role="img" aria-label="${kac(g.yLabel)} – ${kac(g.xLabel)} grafiği">
+      ${dikey}${yatay}${eksenler}${xEt}${yEt}${seriler}
+      <text class="baslik" x="${f(G.sol - 46 * o)}" y="${f(yazi * 1.05)}" text-anchor="start">${kac(g.yLabel)}</text>
+      <text class="baslik" x="${f(G.w - G.sag)}" y="${f(G.h - 8 * o)}" text-anchor="end">${kac(g.xLabel)}</text>
     </svg>${lejant}
-    ${g.note ? `<figcaption>${satirIci(g.note)}</figcaption>` : ""}
+    ${g.note ? `<figcaption>${simge("info.circle")}<span>${satirIci(g.note)}</span></figcaption>` : ""}
   </figure>`;
 }

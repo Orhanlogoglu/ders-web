@@ -1,0 +1,2321 @@
+{
+  "images": [
+    {
+      "file": "biyoloji-genel-dna-ve-protein.png",
+      "title": "Santral dogma: DNA, mRNA ve protein sentezi",
+      "license": "own"
+    },
+    {
+      "file": "biyoloji-genel-ekosistem-piramidi.png",
+      "title": "Ekosistem enerji piramidi ve yüzde 10 yasası",
+      "license": "own"
+    },
+    {
+      "file": "biyoloji-genel-hucre-ve-organeller.png",
+      "title": "Ökaryot hücre yapısı ve temel organeller",
+      "license": "own"
+    },
+    {
+      "file": "g10-dalgalar-bes-dalga.jpg",
+      "title": "Beş dalga türü: su, ses, yay, deprem, elektromanyetik (kolaj)",
+      "author": "Amos777eligius, K.Venkataramana, Roger McLassus, Ilyacadiz, Steve Jurvetson",
+      "source": "https://commons.wikimedia.org/wiki/File:Rain_water_ripples.jpg",
+      "license": "CC-BY-SA-4.0",
+      "changes": "beş Commons fotoğrafından kırpılarak kolaj yapıldı, Türkçe etiketler eklendi. Kaynaklar: Amos777eligius (CC-BY-4.0, https://commons.wikimedia.org/wiki/File:Rain_water_ripples.jpg); K.Venkataramana (CC0-1.0, https://commons.wikimedia.org/wiki/File:Tuning_forks_-_Various_frequencies.jpg); Roger McLassus (CC-BY-SA-3.0, https://commons.wikimedia.org/wiki/File:2006-02-04_Metal_spiral.jpg); Ilyacadiz (CC-BY-SA-4.0, https://commons.wikimedia.org/wiki/File:Historischer_Seismograph.jpg); Steve Jurvetson (CC-BY-2.0, https://commons.wikimedia.org/wiki/File:Radio_telescope_The_Dish.jpg)"
+    },
+    {
+      "file": "g10-dalgalar-dalga-kavramlari.png",
+      "title": "Tepe, çukur, dalga boyu ve genlik",
+      "license": "own"
+    },
+    {
+      "file": "g10-dalgalar-damla.jpg",
+      "title": "Su yüzeyine düşen damla",
+      "author": "Brocken Inaglory",
+      "source": "https://commons.wikimedia.org/wiki/File:Drop_Impact.jpg",
+      "license": "CC-BY-SA-3.0",
+      "changes": "değiştirilmedi"
+    },
+    {
+      "file": "g10-dalgalar-deniz-dalgalari.jpg",
+      "title": "Kıyıya art arda gelen deniz dalgaları (üstten)",
+      "author": "Caleb Jones gcalebjones",
+      "source": "https://commons.wikimedia.org/wiki/File:Drone_view_of_ocean_waves_(Unsplash).jpg",
+      "license": "CC0-1.0",
+      "changes": "kırpıldı ve küçültüldü"
+    },
+    {
+      "file": "g10-dalgalar-deprem-kavramlari.png",
+      "title": "Odak noktası ve merkez üssü",
+      "license": "own"
+    },
+    {
+      "file": "g10-dalgalar-diyapozonlar.jpg",
+      "title": "Farklı frekanslarda diyapozonlar",
+      "author": "K.Venkataramana",
+      "source": "https://commons.wikimedia.org/wiki/File:Tuning_forks_-_Various_frequencies.jpg",
+      "license": "CC0-1.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g10-dalgalar-enine-boyuna.png",
+      "title": "Enine ve boyuna dalga",
+      "license": "own"
+    },
+    {
+      "file": "g10-dalgalar-girisim.png",
+      "title": "Yapıcı ve yıkıcı girişim",
+      "license": "own"
+    },
+    {
+      "file": "g10-dalgalar-huygens-saati.jpg",
+      "title": "Huygens'in sarkaçlı saati ve Horologium Oscillatorium",
+      "author": "Rob Koopman",
+      "source": "https://commons.wikimedia.org/wiki/File:Christiaan_Huygens_Clock_and_Horologii_Oscillatorii.jpg",
+      "license": "CC-BY-SA-1.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g10-dalgalar-izolator.jpg",
+      "title": "Egekent İZBAN istasyonunda sismik yalıtım",
+      "author": "Ayratayrat",
+      "source": "https://commons.wikimedia.org/wiki/File:Seismic_isolation_in_Egekent_IzBAN_station,_Izmir.jpg",
+      "license": "CC-BY-SA-4.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g10-dalgalar-kirilma.png",
+      "title": "Derinden sığa geçerken kırılma",
+      "license": "own"
+    },
+    {
+      "file": "g10-dalgalar-liman.jpg",
+      "title": "Liman girişinde dalgaların ayrılması",
+      "author": "Eric Jones",
+      "source": "https://commons.wikimedia.org/wiki/File:Diffraction_of_waves_at_the_entrance_to_Newcastle_Harbour_-_geograph.org.uk_-_5399527.jpg",
+      "license": "CC-BY-SA-2.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g10-dalgalar-metronom.jpg",
+      "title": "Mekanik metronom",
+      "author": "Vincent Quach (Invincible)",
+      "source": "https://commons.wikimedia.org/wiki/File:Metronome_Nikko.jpg",
+      "license": "CC-BY-SA-3.0",
+      "changes": "küçültüldü; marka yazısı ve logosu bulanıklaştırıldı"
+    },
+    {
+      "file": "g10-dalgalar-radyo-teleskop.jpg",
+      "title": "Stanford radyo teleskobu",
+      "author": "Steve Jurvetson",
+      "source": "https://commons.wikimedia.org/wiki/File:Radio_telescope_The_Dish.jpg",
+      "license": "CC-BY-2.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g10-dalgalar-sarsma-masasi.jpg",
+      "title": "Sarsma masasında iki bina modeli",
+      "author": "Valentin Shustov",
+      "source": "https://commons.wikimedia.org/wiki/File:Kinematically_equivalent_building_models_on_a_shake-table.jpg",
+      "license": "CC-BY-SA-3.0",
+      "changes": "sağ kenar kırpıldı; kurum pankartı bulanıklaştırıldı"
+    },
+    {
+      "file": "g10-dalgalar-saz.jpg",
+      "title": "Cura, çöğür, bağlama ve divan sazı",
+      "author": "Sven Kraus",
+      "source": "https://commons.wikimedia.org/wiki/File:Cura_cogur_baglama_divan_saz.jpg",
+      "license": "CC-BY-SA-4.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g10-dalgalar-ses-surati.png",
+      "title": "Sesin farklı ortamlardaki sürati",
+      "license": "own"
+    },
+    {
+      "file": "g10-dalgalar-sismograf-ilkesi.png",
+      "title": "Sismografın çalışma ilkesi",
+      "license": "own"
+    },
+    {
+      "file": "g10-dalgalar-sismograf.jpg",
+      "title": "Kandilli Rasathanesi'nde sergilenen sismograf",
+      "author": "Ilyacadiz",
+      "source": "https://commons.wikimedia.org/wiki/File:Historischer_Seismograph.jpg",
+      "license": "CC-BY-SA-4.0",
+      "changes": "küçültüldü; üretici logosu ve model adı bulanıklaştırıldı"
+    },
+    {
+      "file": "g10-dalgalar-soru-kirilma.png",
+      "title": "Soru şekli: iki bölgede dalga tepeleri",
+      "license": "own"
+    },
+    {
+      "file": "g10-dalgalar-soru-milimetrik.png",
+      "title": "Soru şekli: kareli kâğıtta dalga",
+      "license": "own"
+    },
+    {
+      "file": "g10-dalgalar-soru-yansima.png",
+      "title": "Soru şekli: engele gelen dalga",
+      "license": "own"
+    },
+    {
+      "file": "g10-dalgalar-yagmur.jpg",
+      "title": "Su yüzeyinde yağmur halkaları",
+      "author": "Amos777eligius",
+      "source": "https://commons.wikimedia.org/wiki/File:Rain_water_ripples.jpg",
+      "license": "CC-BY-4.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g10-dalgalar-yansima-kapak.jpg",
+      "title": "Liman arkasında kıyıya yaklaşırken bükülen dalgalar",
+      "author": "Eric Jones",
+      "source": "https://commons.wikimedia.org/wiki/File:Refracted_waves_to_the_lee_of_Newcastle_Harbour_-_geograph.org.uk_-_6931809.jpg",
+      "license": "CC-BY-SA-2.0",
+      "changes": "kırpıldı ve küçültüldü"
+    },
+    {
+      "file": "g10-dalgalar-yansima.png",
+      "title": "Düz engelden yansıma",
+      "license": "own"
+    },
+    {
+      "file": "g10-dalgalar-yay.jpg",
+      "title": "Sarmal oyuncak yay",
+      "author": "Roger McLassus",
+      "source": "https://commons.wikimedia.org/wiki/File:2006-02-04_Metal_spiral.jpg",
+      "license": "CC-BY-SA-3.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g10-dalgalar-yazili-dalga-yansima-duz.png",
+      "title": "Düz engele eğik gelen doğrusal su dalgası",
+      "license": "own"
+    },
+    {
+      "file": "g10-dalgalar-yazili-uc-ortam-legen.png",
+      "title": "Üç farklı derinlikteki dalga leğeninde tepeler",
+      "license": "own"
+    },
+    {
+      "file": "g10-elektrik-ampul.jpg",
+      "title": "Akkor lambanın parlayan teli",
+      "author": "Gauravggs",
+      "source": "https://commons.wikimedia.org/wiki/File:Incandescent_Lamp_Filament.jpg",
+      "license": "CC-BY-SA-4.0",
+      "changes": "alttan kırpıldı ve küçültüldü"
+    },
+    {
+      "file": "g10-elektrik-baglama-turleri.png",
+      "title": "Dirençlerin bağlama türleri",
+      "license": "own"
+    },
+    {
+      "file": "g10-elektrik-direncler.jpg",
+      "title": "Renk kodlu dirençler",
+      "author": "Evan-Amos",
+      "source": "https://commons.wikimedia.org/wiki/File:Electronic-Axial-Lead-Resistors-Array.jpg",
+      "license": "public-domain",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g10-elektrik-elma-pili.jpg",
+      "title": "Elmalardan pil deneyi",
+      "author": "SalzPeter",
+      "source": "https://commons.wikimedia.org/wiki/File:Apfelbatterie.jpg",
+      "license": "CC-BY-SA-4.0",
+      "changes": "küçültüldü; kart üzerindeki model yazısı bulanıklaştırıldı"
+    },
+    {
+      "file": "g10-elektrik-kacak-akim-rolesi.jpg",
+      "title": "Kaçak akım rölesi ve sigorta (RCBO)",
+      "author": "Jahoe",
+      "source": "https://commons.wikimedia.org/wiki/File:ABB_RCBO.jpg",
+      "license": "public-domain",
+      "changes": "üretici logosu bulanıklaştırıldı; model kodu bulanıklaştırıldı"
+    },
+    {
+      "file": "g10-elektrik-kesitten-gecen-yuk.png",
+      "title": "Debi ve elektrik akımı: kesitten geçen su ve yük",
+      "license": "own"
+    },
+    {
+      "file": "g10-elektrik-multimetre.jpg",
+      "title": "Dijital multimetre",
+      "author": "K.Venkataramana",
+      "source": "https://commons.wikimedia.org/wiki/File:Digital_Multimeter_(To_measure_Voltage,_Current_and_Resistance).jpg",
+      "license": "CC0-1.0",
+      "changes": "küçültüldü; marka ve model yazısı bulanıklaştırıldı"
+    },
+    {
+      "file": "g10-elektrik-olcum.png",
+      "title": "Ampermetre ve voltmetrenin bağlanması",
+      "license": "own"
+    },
+    {
+      "file": "g10-elektrik-paratoner.jpg",
+      "title": "Çatıda paratoner",
+      "author": "Infrogmation of New Orleans",
+      "source": "https://commons.wikimedia.org/wiki/File:Lightning_rod,_Woodland_Plantation_House,_LaPlace,_Louisiana.jpg",
+      "license": "CC-BY-SA-4.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g10-elektrik-pil-baglama.png",
+      "title": "Pillerin bağlama türleri",
+      "license": "own"
+    },
+    {
+      "file": "g10-elektrik-pil-etiketi.jpg",
+      "title": "Şarj edilebilir AA piller",
+      "author": "RAIL P (RAIL.PHOTOGRAPHY)",
+      "source": "https://commons.wikimedia.org/wiki/File:IKEA_LADDA_rechargeable_AA-batteries.jpg",
+      "license": "CC0-1.0",
+      "changes": "küçültüldü; marka logosu ve ürün adı bulanıklaştırıldı"
+    },
+    {
+      "file": "g10-elektrik-piller.jpg",
+      "title": "AA piller",
+      "author": "ajay_suresh",
+      "source": "https://commons.wikimedia.org/wiki/File:AA_Batteries_(51825378856).jpg",
+      "license": "CC-BY-2.0",
+      "changes": "alttan kırpıldı ve küçültüldü"
+    },
+    {
+      "file": "g10-elektrik-priz.jpg",
+      "title": "Topraklı priz",
+      "author": "Retired electrician",
+      "source": "https://commons.wikimedia.org/wiki/File:Small-outline_Schuko_socket_module_02(DXO).jpg",
+      "license": "CC0-1.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g10-elektrik-renk-kodlari.png",
+      "title": "Direnç renk kodları",
+      "license": "own"
+    },
+    {
+      "file": "g10-elektrik-semboller.png",
+      "title": "Devre sembolleri",
+      "license": "own"
+    },
+    {
+      "file": "g10-elektrik-simsek.jpg",
+      "title": "Akşam şehir üzerinde yıldırım",
+      "author": "Валерия Бобыленко",
+      "source": "https://commons.wikimedia.org/wiki/File:Lightning_strike_in_the_evening.jpg",
+      "license": "CC-BY-4.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g10-elektrik-soru-birlesik.png",
+      "title": "Soru devresi: birleşik bağlama",
+      "license": "own"
+    },
+    {
+      "file": "g10-elektrik-soru-kisa-devre.png",
+      "title": "Soru devresi: kısa devre",
+      "license": "own"
+    },
+    {
+      "file": "g10-elektrik-soru-ters-pil.png",
+      "title": "Soru devresi: ters bağlı pil",
+      "license": "own"
+    },
+    {
+      "file": "g10-elektrik-soru-tukenme.png",
+      "title": "Soru devreleri: pillerin tükenme süresi",
+      "license": "own"
+    },
+    {
+      "file": "g10-elektrik-su-benzetmesi.png",
+      "title": "Su devresi ve elektrik devresi benzetmesi",
+      "license": "own"
+    },
+    {
+      "file": "g10-elektrik-topraklama.png",
+      "title": "Topraklama yok ve var",
+      "license": "own"
+    },
+    {
+      "file": "g10-elektrik-topraklayicilar.png",
+      "title": "Topraklayıcılar: çubuk, levha, şerit ve temel topraklayıcısı",
+      "license": "own"
+    },
+    {
+      "file": "g10-elektrik-uyari.jpg",
+      "title": "Yüksek gerilim uyarı işareti",
+      "author": "Pittigrilli",
+      "source": "https://commons.wikimedia.org/wiki/File:High_voltage_warning_sign_(pictogram)_on_fuse_box_in_German_shop.jpg",
+      "license": "CC-BY-4.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g10-elektrik-wheatstone.png",
+      "title": "Wheatstone köprüsü",
+      "license": "own"
+    },
+    {
+      "file": "g10-elektrik-yazili-karma-devre-1.png",
+      "title": "Birleşik direnç devresi ve ampermetreler",
+      "license": "own"
+    },
+    {
+      "file": "g10-elektrik-yazili-kisa-devre-anahtar.png",
+      "title": "Kısa devre anahtarlı üç özdeş lamba",
+      "license": "own"
+    },
+    {
+      "file": "g10-elektrik-yazili-piller-lamba.png",
+      "title": "İki farklı pil bağlama devresi",
+      "license": "own"
+    },
+    {
+      "file": "g10-enerji-ataturk-baraji.jpg",
+      "title": "Atatürk Barajı, Şanlıurfa",
+      "author": "Bernard Gagnon",
+      "source": "https://commons.wikimedia.org/wiki/File:Atat%C3%BCrk_Dam.jpg",
+      "license": "CC-BY-SA-3.0",
+      "changes": "kırpıldı ve küçültüldü"
+    },
+    {
+      "file": "g10-enerji-gunes-santrali.jpg",
+      "title": "Güneş enerjisi santrali",
+      "author": "Chris Allan, ABD Enerji Bakanlığı",
+      "source": "https://commons.wikimedia.org/wiki/File:A_photovoltaic_power_station_in_the_United_States_(36130544874).jpg",
+      "license": "public-domain",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g10-enerji-gunes.jpg",
+      "title": "Güneş (SDO uydusu, morötesi)",
+      "author": "NASA/GSFC/SDO",
+      "source": "https://commons.wikimedia.org/wiki/File:Full_disk_view_of_the_sun_June_21,_2010_(4721839258).jpg",
+      "license": "public-domain",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g10-enerji-halterci.png",
+      "title": "Halterci barı kaldırırken ve başının üstünde tutarken: kuvvet ve yer değiştirme",
+      "license": "own"
+    },
+    {
+      "file": "g10-enerji-havai-fisek.jpg",
+      "title": "Havai fişek gösterisi",
+      "author": "Lacie Collins, ABD Hava Kuvvetleri",
+      "source": "https://commons.wikimedia.org/wiki/File:Fireworks_light_up_the_sky,_July_5,_2014,_at_Lake_Bled,_Slovenia.jpg",
+      "license": "public-domain",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g10-enerji-jeotermal.jpg",
+      "title": "Kızıldere jeotermal santral tesisleri",
+      "author": "Ray Swi-hymn",
+      "source": "https://commons.wikimedia.org/wiki/File:K%C4%B1z%C4%B1ldere_Geothermal_Power_Plant_in_western_Turkey.jpg",
+      "license": "CC-BY-SA-2.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g10-enerji-kizak.jpg",
+      "title": "Karlı yamaçta kızakla kayan çocuklar",
+      "author": "PEO ACWA",
+      "source": "https://commons.wikimedia.org/wiki/File:Children_Sledding_in_Kentucky_(46754088121).jpg",
+      "license": "CC-BY-2.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g10-enerji-lunapark-rayi.png",
+      "title": "Lunapark rayı: 45 m yükseklikteki A ve 25 m yükseklikteki B noktaları",
+      "license": "own"
+    },
+    {
+      "file": "g10-enerji-lunapark.jpg",
+      "title": "Döngülü lunapark treni",
+      "author": "Jeremy Thompson",
+      "source": "https://commons.wikimedia.org/wiki/File:Loop_Coaster_MOMOnGA_-_Yomiuriland.jpg",
+      "license": "CC-BY-2.0",
+      "changes": "kırpıldı ve küçültüldü"
+    },
+    {
+      "file": "g10-enerji-ruzgar.jpg",
+      "title": "Rüzgâr santrali, Çanakkale",
+      "author": "canonim",
+      "source": "https://commons.wikimedia.org/wiki/File:Wind_Farm_in_G%C3%B6k%C3%A7eada.jpg",
+      "license": "CC-BY-2.0",
+      "changes": "küçültüldü; otomobilin logosu ve plakası bulanıklaştırıldı"
+    },
+    {
+      "file": "g10-enerji-simsek.jpg",
+      "title": "Şimşekler",
+      "author": "C. Clark, NOAA",
+      "source": "https://commons.wikimedia.org/wiki/File:Lightning_NOAA.jpg",
+      "license": "public-domain",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g10-enerji-sirikla-atlama.png",
+      "title": "Sırıkla atlamada enerji biçimleri: koşu, bükülen sırık, çıtanın üstü",
+      "license": "own"
+    },
+    {
+      "file": "g10-enerji-termik.jpg",
+      "title": "Afşin-Elbistan termik santrali, Kahramanmaraş",
+      "author": "Hüseyin Öcal",
+      "source": "https://commons.wikimedia.org/wiki/File:Af%C5%9Fin_Elbistan_B_Termik_Santral.jpg",
+      "license": "CC-BY-3.0",
+      "changes": "kırpıldı ve küçültüldü"
+    },
+    {
+      "file": "g10-enerji-vinc.jpg",
+      "title": "Yük kaldıran kule vinci",
+      "author": "Globetrotter19",
+      "source": "https://commons.wikimedia.org/wiki/File:Tower_crane_loading,_Cs%C3%B6rsz_Street,_2017_Budapest.jpg",
+      "license": "CC-BY-SA-3.0",
+      "changes": "kırpıldı ve küçültüldü; trafik levhası bulanıklaştırıldı"
+    },
+    {
+      "file": "g10-enerji-yazili-egik-duzlem-kutu.png",
+      "title": "Eğik düzlemde çekilen sandık",
+      "license": "own"
+    },
+    {
+      "file": "g10-enerji-yazili-iki-yay-blok.png",
+      "title": "Yaydan fırlayan cismin sürtünmeli yolda durması",
+      "license": "own"
+    },
+    {
+      "file": "g10-enerji-yazili-rollercoaster-ray.png",
+      "title": "Sürtünmesiz rayda mekanik enerji",
+      "license": "own"
+    },
+    {
+      "file": "g10-kuvvet-ve-hareket-ivme-yonleri.png",
+      "title": "Hız ve ivme vektörlerinin dört yön kombinasyonu",
+      "license": "own"
+    },
+    {
+      "file": "g10-kuvvet-ve-hareket-konum-yol-yer-degistirme.png",
+      "title": "Referans noktası, konum, alınan yol ve yer değiştirme",
+      "license": "own"
+    },
+    {
+      "file": "g10-kuvvet-ve-hareket-start.jpg",
+      "title": "100 m koşusunda starttan çıkış",
+      "author": "Joshua Sheppard, ABD Donanması",
+      "source": "https://commons.wikimedia.org/wiki/File:2014_Invictus_Games_140911-N-PW494-556.jpg",
+      "license": "public-domain",
+      "changes": "kırpıldı ve küçültüldü"
+    },
+    {
+      "file": "g10-kuvvet-ve-hareket-trafik.jpg",
+      "title": "İstanbul'da trafik",
+      "author": "Ibrahim Husain Meraj",
+      "source": "https://commons.wikimedia.org/wiki/File:Traffic_jam_in_Istanbul%27s_road.JPG",
+      "license": "CC-BY-SA-4.0",
+      "changes": "plakalar bulanıklaştırıldı, kırpıldı ve küçültüldü"
+    },
+    {
+      "file": "g10-kuvvet-ve-hareket-yazili-dikdortgen-pist.png",
+      "title": "Dikdörtgen koşu pistinde yol ve yer değiştirme",
+      "license": "own"
+    },
+    {
+      "file": "g10-kuvvet-ve-hareket-yazili-iki-tunel.png",
+      "title": "Trenin tünel ve köprü geçişi",
+      "license": "own"
+    },
+    {
+      "file": "g10-kuvvet-ve-hareket-yht.jpg",
+      "title": "Yüksek hızlı tren (YHT), Konya Garı",
+      "author": "Satirdan kahraman",
+      "source": "https://commons.wikimedia.org/wiki/File:TCDD_HT80000_Konya%27da_02.jpg",
+      "license": "CC-BY-SA-4.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g10-kuvvet-ve-hareket-yuruyen-yol.jpg",
+      "title": "Brüksel Havalimanı'nda yürüyen yol",
+      "author": "Trougnouf",
+      "source": "https://commons.wikimedia.org/wiki/File:Moving_walkway_through_the_A-gates_of_Brussels_Airport_(DSCF7310).jpg",
+      "license": "CC-BY-4.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g11-elektrik-akim-makarasi.png",
+      "title": "Akım makarasının manyetik alanı",
+      "license": "own"
+    },
+    {
+      "file": "g11-elektrik-alan-cizgileri.png",
+      "title": "Noktasal yüklerin elektriksel alan çizgileri",
+      "license": "own"
+    },
+    {
+      "file": "g11-elektrik-doner-cerceve.png",
+      "title": "Manyetik alanda dönen çerçevede akı ve gerilim",
+      "license": "own"
+    },
+    {
+      "file": "g11-elektrik-elektrik-motoru.png",
+      "title": "Elektrik motorunun çalışma ilkesi",
+      "license": "own"
+    },
+    {
+      "file": "g11-elektrik-elektroskop.png",
+      "title": "Elektroskoba yaklaştırılan yüklü çubuk",
+      "license": "own"
+    },
+    {
+      "file": "g11-elektrik-faraday-kafesi.jpg",
+      "title": "Bilim müzesinde Faraday kafesi (Bengaluru)",
+      "author": "Amanjosan2008",
+      "source": "https://commons.wikimedia.org/wiki/File:Faraday_Cage.JPG",
+      "license": "CC-BY-SA-4.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g11-elektrik-iletim-hatti.jpg",
+      "title": "Yüksek gerilim iletim hattı",
+      "author": "Stefan Andrej Shambora (St_A_Sh)",
+      "source": "https://commons.wikimedia.org/wiki/File:High_voltage_transmission_towers_and_lines.jpg",
+      "license": "CC-BY-2.0",
+      "changes": "değiştirilmedi"
+    },
+    {
+      "file": "g11-elektrik-jenerator.jpg",
+      "title": "Hidroelektrik santralin makine salonunda jeneratörler (Wienerbruck, Avusturya)",
+      "author": "Herbert Ortner",
+      "source": "https://commons.wikimedia.org/wiki/File:Kraftwerk_Wienerbruck_Maschinenhalle_Generator_3_und_4_2023-06-17.jpg",
+      "license": "CC-BY-4.0",
+      "changes": "kırpıldı ve küçültüldü"
+    },
+    {
+      "file": "g11-elektrik-kapak.jpg",
+      "title": "Çubuk mıknatısın çevresinde demir tozları",
+      "author": "MikeRun, Vera Wurmsdobler",
+      "source": "https://commons.wikimedia.org/wiki/File:Bar-magnet-iron-filings_max.jpg",
+      "license": "CC-BY-SA-4.0",
+      "changes": "kırpıldı ve küçültüldü"
+    },
+    {
+      "file": "g11-elektrik-manyetik-aki.png",
+      "title": "Manyetik akıya etki eden etmenler",
+      "license": "own"
+    },
+    {
+      "file": "g11-elektrik-manyetik-kuvvet.png",
+      "title": "Manyetik alanda akım geçen tele etki eden kuvvet",
+      "license": "own"
+    },
+    {
+      "file": "g11-elektrik-metal-dedektoru.jpg",
+      "title": "Metal dedektörünün arama bobini",
+      "author": "Santeri Viinamäki",
+      "source": "https://commons.wikimedia.org/wiki/File:Metal_detecting_20180805.jpg",
+      "license": "CC-BY-SA-4.0",
+      "changes": "kırpıldı ve küçültüldü"
+    },
+    {
+      "file": "g11-elektrik-miknatis-etkilesim.png",
+      "title": "Mıknatısların etkileşimi ve alan çizgileri",
+      "license": "own"
+    },
+    {
+      "file": "g11-elektrik-orsted.png",
+      "title": "Ørsted deneyi: akım geçen telin çevresinde pusulalar",
+      "license": "own"
+    },
+    {
+      "file": "g11-elektrik-pusula.jpg",
+      "title": "Manyetik pusula",
+      "author": "Evan-Amos",
+      "source": "https://commons.wikimedia.org/wiki/File:Plastic-compass.jpg",
+      "license": "public-domain",
+      "changes": "değiştirilmedi"
+    },
+    {
+      "file": "g11-elektrik-trafo.jpg",
+      "title": "Direk tipi dağıtım transformatörü",
+      "author": "Bidgee",
+      "source": "https://commons.wikimedia.org/wiki/File:Pole_mounted_Transformer.jpg",
+      "license": "CC-BY-3.0",
+      "changes": "değiştirilmedi"
+    },
+    {
+      "file": "g11-elektrik-transformator.png",
+      "title": "Transformatörün yapısı",
+      "license": "own"
+    },
+    {
+      "file": "g11-elektrik-van-de-graaff.jpg",
+      "title": "Van de Graaff üretecinden çıkan elektrik boşalmaları (Round Hill, ABD)",
+      "author": "John G. Trump",
+      "source": "https://commons.wikimedia.org/wiki/File:Round_Hill_van_de_Graaff_generator_1.png",
+      "license": "public-domain",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g11-kuvvet-ve-hareket-cembersel-hiz-vektoru.png",
+      "title": "Düzgün çembersel harekette hız ve merkezcil ivme vektörleri",
+      "license": "own"
+    },
+    {
+      "file": "g11-kuvvet-ve-hareket-donme-dolap-kuvvetler.png",
+      "title": "Dönme dolabın en üst ve en alt noktasında yolcuya etkiyen kuvvetler (fark abartılı)",
+      "license": "own"
+    },
+    {
+      "file": "g11-kuvvet-ve-hareket-donme-dolap.jpg",
+      "title": "Dönme dolap (Aue, Almanya)",
+      "author": "Aagnverglaser",
+      "source": "https://commons.wikimedia.org/wiki/File:Riesenrad_auf_dem_Anton-G%C3%BCnther-Platz_(Aue)_zum_Tag_der_Sachsen_2023_(4).jpg",
+      "license": "CC-BY-SA-4.0",
+      "changes": "kırpıldı ve küçültüldü"
+    },
+    {
+      "file": "g11-kuvvet-ve-hareket-egimli-viraj.png",
+      "title": "Eğimli virajda normal kuvvet ve bileşenleri",
+      "license": "own"
+    },
+    {
+      "file": "g11-kuvvet-ve-hareket-fiskiye.jpg",
+      "title": "Fıskiyeden çıkan suyun eğri yörüngesi",
+      "author": "GuidoB",
+      "source": "https://commons.wikimedia.org/wiki/File:ParabolicWaterTrajectory.jpg",
+      "license": "CC-BY-SA-3.0",
+      "changes": "kırpıldı ve küçültüldü"
+    },
+    {
+      "file": "g11-kuvvet-ve-hareket-hiz-bilesenleri.png",
+      "title": "Hız vektörünün yatay ve düşey bileşenleri",
+      "license": "own"
+    },
+    {
+      "file": "g11-kuvvet-ve-hareket-ibni-sina.jpg",
+      "title": "İbni Sina'nın Kitâbü'ş-Şifâ adlı eserinin bir el yazması nüshasından iki sayfa (mantık bölümü; Fransa Millî Kütüphanesi)",
+      "author": "Fransa Millî Kütüphanesi (BnF), Arabe 6527",
+      "source": "https://commons.wikimedia.org/wiki/File:Bourhan_mantik_al-shifa,_et,_d'apr%C3%A8s_la_souscription,_al-Bourhan_min_al-shifa,_la_cinqui%C3%A8me_section_du_trait%C3%A9_sur_la_logique,_par_Avicenne._-_btv1b10030471f_(102_of_306).jpg",
+      "license": "public-domain",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g11-kuvvet-ve-hareket-iki-bilye.png",
+      "title": "Bırakılan ve yatay doğrultuda fırlatılan iki bilyenin eşit aralıklı görüntüleri",
+      "license": "own"
+    },
+    {
+      "file": "g11-kuvvet-ve-hareket-kapak.jpg",
+      "title": "Zıplayan topun çakarlı (stroboskopik) fotoğrafı",
+      "author": "MichaelMaggs Edit by Richard Bartz",
+      "source": "https://commons.wikimedia.org/wiki/File:Bouncing_ball_strobe_edit.jpg",
+      "license": "CC-BY-SA-3.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g11-kuvvet-ve-hareket-karahindiba.jpg",
+      "title": "Karahindiba tohumları",
+      "author": "Meganbeckett27",
+      "source": "https://commons.wikimedia.org/wiki/File:Dandelion_seeds_flying_off.jpg",
+      "license": "CC-BY-SA-3.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g11-kuvvet-ve-hareket-lastik-sirti.jpg",
+      "title": "Lastik sırtının diş yapısı",
+      "author": "Lee Coursey from Decatur, GA",
+      "source": "https://commons.wikimedia.org/wiki/File:Texture_-_tire_tread_(30784753).jpg",
+      "license": "CC-BY-2.0",
+      "changes": "değiştirilmedi"
+    },
+    {
+      "file": "g11-kuvvet-ve-hareket-limit-hiz-uc-an.png",
+      "title": "Düşen cisimde ağırlık, hava direnci ve hız: limit hıza giden üç an",
+      "license": "own"
+    },
+    {
+      "file": "g11-kuvvet-ve-hareket-principia.jpg",
+      "title": "Newton'ın Philosophiae Naturalis Principia Mathematica (1687) adlı eserinin başlık sayfası",
+      "author": "Isaac Newton (1687 baskısı)",
+      "source": "https://commons.wikimedia.org/wiki/File:Newton's_Principia_title_page.png",
+      "license": "public-domain",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g11-kuvvet-ve-hareket-serbest-cisim-diyagrami.png",
+      "title": "Üç serbest cisim diyagramı: masadaki kitap, kızak, kova",
+      "license": "own"
+    },
+    {
+      "file": "g11-kuvvet-ve-hareket-serbest-dusme-kapak.jpg",
+      "title": "Serbest düşen topun çakarlı ışıkla eşit zaman aralıklarında çekilmiş görüntüleri",
+      "author": "MichaelMaggs",
+      "source": "https://commons.wikimedia.org/wiki/File:Falling_ball.jpg",
+      "license": "CC-BY-SA-3.0",
+      "changes": "iki yanına siyah zemin eklendi ve küçültüldü"
+    },
+    {
+      "file": "g11-kuvvet-ve-hareket-serbest-dusme-uc-durum.png",
+      "title": "Serbest düşmenin üç durumu: bırakılan, aşağı atılan, yukarı atılan cisim",
+      "license": "own"
+    },
+    {
+      "file": "g11-kuvvet-ve-hareket-surtunme-uc-durum.png",
+      "title": "Kaymayan dolap, kayan kutu ve pedalla döndürülen tekerlekte sürtünme kuvveti",
+      "license": "own"
+    },
+    {
+      "file": "g11-kuvvet-ve-hareket-tuy-ve-para.jpg",
+      "title": "Tüy ve para deneyi düzeneği (George Adams, 1761; Bilim Müzesi, Londra)",
+      "author": "Daderot",
+      "source": "https://commons.wikimedia.org/wiki/File:Apparatus_for_the_guinea_and_feather_demonstration,_made_by_George_Adams_the_Elder,_1761_-_Science_Museum,_London_-_DSC05639.jpg",
+      "license": "CC0-1.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g11-kuvvet-ve-hareket-yagmur-damlalari.jpg",
+      "title": "Su birikintisine düşen yağmur damlaları",
+      "author": "Pink Sherbet Photography from USA",
+      "source": "https://commons.wikimedia.org/wiki/File:Moody_Raindrops_In_Dark_Blue_Puddle_(2387754376).jpg",
+      "license": "CC-BY-2.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g11-optik-ampul-kutusu.png",
+      "title": "Ampul kutusundaki ışık akısı ve güç değerleri",
+      "license": "own"
+    },
+    {
+      "file": "g11-optik-aynali-teleskop.png",
+      "title": "Aynalı teleskopta ışığın yolu",
+      "license": "own"
+    },
+    {
+      "file": "g11-optik-berrak-su.jpg",
+      "title": "Berrak, sığ suyun dibindeki çakıllar",
+      "author": "W.carter",
+      "source": "https://commons.wikimedia.org/wiki/File:Small_clear_pool_at_Myrstigen_1.jpg",
+      "license": "CC-BY-SA-4.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g11-optik-birlesik-prizma.png",
+      "title": "Prizmalı periskop ve ters yerleştirilmiş iki prizma",
+      "license": "own"
+    },
+    {
+      "file": "g11-optik-buyutec.jpg",
+      "title": "Büyüteçte uzaktaki evin ters görüntüsü",
+      "author": "AntanO",
+      "source": "https://commons.wikimedia.org/wiki/File:Convex_lens_(magnifying_glass)_and_upside-down_image.jpg",
+      "license": "CC-BY-SA-4.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g11-optik-canak-anten.jpg",
+      "title": "Uydu yer istasyonunda büyük çanak anten (Raisting, Almanya)",
+      "author": "Richard Bartz, Munich aka Makro Freak",
+      "source": "https://commons.wikimedia.org/wiki/File:Erdfunkstelle_Raisting_2.jpg",
+      "license": "CC-BY-SA-2.5",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g11-optik-cukur-ayna-goruntu.png",
+      "title": "Çukur aynada gerçek ve sanal görüntü",
+      "license": "own"
+    },
+    {
+      "file": "g11-optik-cukur-ozel-isinlar.png",
+      "title": "Çukur aynada özel ışınlar",
+      "license": "own"
+    },
+    {
+      "file": "g11-optik-derslik-aydinlatma.jpg",
+      "title": "Tavandaki lambalarla aydınlatılan bir derslik (Paris)",
+      "author": "Marie-Lan Nguyen",
+      "source": "https://commons.wikimedia.org/wiki/File:Grande_salle_ENC_n1.jpg",
+      "license": "CC-BY-2.5",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g11-optik-duzlem-ayna-goruntu.png",
+      "title": "Düzlem aynada görüntü oluşumu",
+      "license": "own"
+    },
+    {
+      "file": "g11-optik-egik-gelis.png",
+      "title": "Dik ve eğik gelen ışık demeti",
+      "license": "own"
+    },
+    {
+      "file": "g11-optik-fiber-lifler.jpg",
+      "title": "İçinden lazer ışığı geçen saydam kılıflı optik kablo",
+      "author": "Hustvedt",
+      "source": "https://commons.wikimedia.org/wiki/File:Fiber_optic_illuminated.jpg",
+      "license": "CC-BY-SA-3.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g11-optik-fiber-yapi.png",
+      "title": "Fiber optik kablonun yapısı ve ışığın yolu",
+      "license": "own"
+    },
+    {
+      "file": "g11-optik-fresnel-mercegi.jpg",
+      "title": "Deniz fenerinin Fresnel merceği (St. Augustine, ABD)",
+      "author": "CynthiaCola",
+      "source": "https://commons.wikimedia.org/wiki/File:St_Aug_Lighthouse_Fresnel_Lens_Close-up.jpg",
+      "license": "CC-BY-4.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g11-optik-gol-yansimasi.jpg",
+      "title": "Durgun göl yüzeyinde dağların yansıması (Gunn Gölü, Yeni Zelanda)",
+      "author": "Pseudopanax at English Wikipedia",
+      "source": "https://commons.wikimedia.org/wiki/File:Disappearing_Peaks_reflecting_in_Lake_Gunn_on_a_calm_winter_morning.jpg",
+      "license": "public-domain",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g11-optik-gorunur-derinlik.png",
+      "title": "Gerçek ve görünür derinlik",
+      "license": "own"
+    },
+    {
+      "file": "g11-optik-iki-gozlemci.png",
+      "title": "Sudaki ve havadaki gözlemci",
+      "license": "own"
+    },
+    {
+      "file": "g11-optik-iraksak-ozel-isinlar.png",
+      "title": "Iraksak mercekte özel ışınlar",
+      "license": "own"
+    },
+    {
+      "file": "g11-optik-kapak.jpg",
+      "title": "Prizmada ışığın renklerine ayrılması",
+      "author": "Kelvinsong",
+      "source": "https://commons.wikimedia.org/wiki/File:Prism_flat_rainbow_(cropped).jpg",
+      "license": "CC0-1.0",
+      "changes": "kırpıldı ve küçültüldü"
+    },
+    {
+      "file": "g11-optik-kayma.png",
+      "title": "Paralel yüzlü camda ışığın kayması",
+      "license": "own"
+    },
+    {
+      "file": "g11-optik-kirik-kalem.jpg",
+      "title": "Su dolu bardaktaki kalemin kırık görünmesi",
+      "author": "ShineÆXLVII",
+      "source": "https://commons.wikimedia.org/wiki/File:A_pencil_in_water.jpg",
+      "license": "CC-BY-SA-4.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g11-optik-kirilma-isinlari.png",
+      "title": "Havadan suya ve sudan havaya kırılma",
+      "license": "own"
+    },
+    {
+      "file": "g11-optik-kuresel-ayna-kavramlar.png",
+      "title": "Çukur ve tümsek aynanın elemanları",
+      "license": "own"
+    },
+    {
+      "file": "g11-optik-masa-lambasi.jpg",
+      "title": "Yanan bir masa lambası",
+      "author": "FASTILY",
+      "source": "https://commons.wikimedia.org/wiki/File:Desk_Lamp_1_2013-07-12.jpg",
+      "license": "CC-BY-SA-3.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g11-optik-mercek-turleri.png",
+      "title": "Yakınsak ve ıraksak mercek türleri",
+      "license": "own"
+    },
+    {
+      "file": "g11-optik-periskop.png",
+      "title": "İki düzlem aynalı periskop",
+      "license": "own"
+    },
+    {
+      "file": "g11-optik-prizma-isin-yolu.png",
+      "title": "Işığın prizmadaki yolu ve sapma açısı",
+      "license": "own"
+    },
+    {
+      "file": "g11-optik-serap-yol.jpg",
+      "title": "Çölde serap: ufuktaki su görüntüsü gerçek değildir",
+      "author": "Brocken Inaglory",
+      "source": "https://commons.wikimedia.org/wiki/File:Desertmirage.jpg",
+      "license": "public-domain",
+      "changes": "değiştirilmedi"
+    },
+    {
+      "file": "g11-optik-serap.png",
+      "title": "Serabın oluşumu",
+      "license": "own"
+    },
+    {
+      "file": "g11-optik-sinir-acisi.png",
+      "title": "Sınır açısı ve tam yansıma",
+      "license": "own"
+    },
+    {
+      "file": "g11-optik-tam-yansimali-prizmalar.png",
+      "title": "Tam yansımalı prizmalar",
+      "license": "own"
+    },
+    {
+      "file": "g11-optik-ters-kare.png",
+      "title": "Uzaklık arttıkça ışık daha büyük alana yayılır",
+      "license": "own"
+    },
+    {
+      "file": "g11-optik-trafik-aynasi.jpg",
+      "title": "Kör virajda tümsek trafik aynası",
+      "author": "Neil Theasby",
+      "source": "https://commons.wikimedia.org/wiki/File:Convex_traffic_mirror_by_a_bend_at_Ford_-_geograph.org.uk_-_6059314.jpg",
+      "license": "CC-BY-SA-2.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g11-optik-tumsek-ozel-isinlar.png",
+      "title": "Tümsek aynada özel ışınlar",
+      "license": "own"
+    },
+    {
+      "file": "g11-optik-yakinsak-goruntu.png",
+      "title": "Yakınsak mercekte gerçek ve sanal görüntü",
+      "license": "own"
+    },
+    {
+      "file": "g11-optik-yakinsak-ozel-isinlar.png",
+      "title": "Yakınsak mercekte özel ışınlar",
+      "license": "own"
+    },
+    {
+      "file": "g11-optik-yansima-yasalari.png",
+      "title": "Düzlem aynada yansıma yasaları",
+      "license": "own"
+    },
+    {
+      "file": "g12-atom-fizigine-giris-alev-testi.jpg",
+      "title": "Farklı metal tuzlarının alevde verdiği renkler",
+      "author": "Hegelrast",
+      "source": "https://commons.wikimedia.org/wiki/File:Coloured_flames_of_methanol_solutions_of_metal_salts_and_compounds.jpg",
+      "license": "CC-BY-SA-4.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g12-atom-fizigine-giris-atom-modelleri.png",
+      "title": "Dalton, Thomson, Rutherford, Bohr ve modern atom modelleri",
+      "license": "own"
+    },
+    {
+      "file": "g12-atom-fizigine-giris-derin-alan.jpg",
+      "title": "Hubble Ultra Derin Alan görüntüsü",
+      "author": "NASA ve ESA",
+      "source": "https://commons.wikimedia.org/wiki/File:Hubble_ultra_deep_field.jpg",
+      "license": "public-domain",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g12-atom-fizigine-giris-enerji-seviyeleri.png",
+      "title": "Bohr modelinde enerji seviyeleri: uyarılma, ışıma ve iyonlaşma",
+      "license": "own"
+    },
+    {
+      "file": "g12-atom-fizigine-giris-gaz-tupleri.jpg",
+      "title": "Soy gazlarla dolu boşalma tüpleri: helyum, neon, argon, kripton, ksenon",
+      "author": "Alchemist-hp (www.pse-mendelejew.de)",
+      "source": "https://commons.wikimedia.org/wiki/File:Edelgase_in_Entladungsroehren.jpg",
+      "license": "CC-BY-SA-2.0-DE",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g12-atom-fizigine-giris-geiger-sayaci.jpg",
+      "title": "Yassı algılayıcılı el tipi Geiger–Müller sayacı",
+      "author": "TimVickers",
+      "source": "https://commons.wikimedia.org/wiki/File:Geiger_counter_2.jpg",
+      "license": "public-domain",
+      "changes": "küçültüldü; üretici etiketi bulanıklaştırıldı"
+    },
+    {
+      "file": "g12-atom-fizigine-giris-hubble-teleskobu.jpg",
+      "title": "Bakım görevinden sonra yörüngeye bırakılan Hubble Uzay Teleskobu (2009)",
+      "author": "NASA",
+      "source": "https://commons.wikimedia.org/wiki/File:Hubble_Released_2009.jpg",
+      "license": "public-domain",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g12-atom-fizigine-giris-isinlarin-sapmasi.png",
+      "title": "Alfa, beta ve gama ışınlarının elektrik alanda sapması",
+      "license": "own"
+    },
+    {
+      "file": "g12-atom-fizigine-giris-kapak.jpg",
+      "title": "Bulut odasında radyoaktif kaynaktan çıkan parçacık izleri",
+      "author": "Kebuk awan",
+      "source": "https://commons.wikimedia.org/wiki/File:Particle_Tracks_in_AWAN_Expansion_Cloud_Chamber.jpg",
+      "license": "CC-BY-SA-4.0",
+      "changes": "kırpıldı ve küçültüldü"
+    },
+    {
+      "file": "g12-atom-fizigine-giris-kozmik-mikrodalga.jpg",
+      "title": "Planck uydusunun kozmik mikrodalga arka plan ışıması haritası",
+      "author": "ESA ve Planck İş Birliği",
+      "source": "https://commons.wikimedia.org/wiki/File:Cosmic_Microwave_Background_(Planck-CMB-SMICA).jpg",
+      "license": "CC-BY-4.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g12-atom-fizigine-giris-madde-olusumu.png",
+      "title": "Evrenin ilk anlarından gökadalara madde oluşum süreci",
+      "license": "own"
+    },
+    {
+      "file": "g12-atom-fizigine-giris-marie-curie.jpg",
+      "title": "Marie Curie (yaklaşık 1920)",
+      "author": "Henri Manuel",
+      "source": "https://commons.wikimedia.org/wiki/File:Marie_Curie_c1920_(cropped).jpg",
+      "license": "public-domain",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g12-atom-fizigine-giris-rontgen-el.jpg",
+      "title": "Röntgen'in 1895'te çektiği ilk X ışını görüntülerinden: yüzüklü el",
+      "author": "Wilhelm Conrad Röntgen",
+      "source": "https://commons.wikimedia.org/wiki/File:First_medical_X-ray_by_Wilhelm_R%C3%B6ntgen_of_his_wife_Anna_Bertha_Ludwig's_hand_-_18951222.jpg",
+      "license": "public-domain",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g12-atom-fizigine-giris-rutherford-sacilma.png",
+      "title": "Rutherford saçılma deneyinin düzeneği",
+      "license": "own"
+    },
+    {
+      "file": "g12-atom-fizigine-giris-sis-odasi.jpg",
+      "title": "Genleşmeli sis odasında Am-241 kaynağından çıkan alfa parçacıklarının izleri",
+      "author": "Kebuk awan",
+      "source": "https://commons.wikimedia.org/wiki/File:Particle_Tracks_in_AWAN_Expansion_Cloud_Chamber.jpg",
+      "license": "CC-BY-SA-4.0",
+      "changes": "kırpıldı ve küçültüldü"
+    },
+    {
+      "file": "g12-atom-fizigine-giris-standart-model.png",
+      "title": "Standart modeldeki temel parçacıklar",
+      "license": "own"
+    },
+    {
+      "file": "g12-atom-fizigine-giris-stern-gerlach.png",
+      "title": "Stern–Gerlach deneyi: beklenen ve gözlenen izler",
+      "license": "own"
+    },
+    {
+      "file": "g12-atom-fizigine-giris-zincirleme-tepkime.png",
+      "title": "Uranyum-235'in zincirleme fisyon tepkimesi",
+      "license": "own"
+    },
+    {
+      "file": "g12-basit-harmonik-barton-sarkaclari.png",
+      "title": "Barton sarkaçları: gergin ipe asılı farklı boylarda sarkaçlar ve sürücü sarkaç",
+      "license": "own"
+    },
+    {
+      "file": "g12-basit-harmonik-basit-sarkac.png",
+      "title": "Basit sarkaçta ip uzunluğu, açı, denge noktası ve geri çağırıcı kuvvet",
+      "license": "own"
+    },
+    {
+      "file": "g12-basit-harmonik-konuma-gore.png",
+      "title": "Basit harmonik harekette hız ve ivmenin konuma göre değişimi",
+      "license": "own"
+    },
+    {
+      "file": "g12-basit-harmonik-saat.jpg",
+      "title": "Eski sarkaçlı duvar saati",
+      "author": "Av.kumar85 (İngilizce Vikipedi)",
+      "source": "https://commons.wikimedia.org/wiki/File:Old_Pendulum_clock.jpg",
+      "license": "public-domain",
+      "changes": "kenarları kırpıldı ve küçültüldü"
+    },
+    {
+      "file": "g12-basit-harmonik-salincak.jpg",
+      "title": "Parkta salıncak",
+      "author": "Brandon Couch",
+      "source": "https://commons.wikimedia.org/wiki/File:Swingset_in_playground_(Unsplash).jpg",
+      "license": "CC0-1.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g12-basit-harmonik-seri-paralel.png",
+      "title": "Seri ve paralel bağlı yaylar",
+      "license": "own"
+    },
+    {
+      "file": "g12-basit-harmonik-suspansiyon.jpg",
+      "title": "Tekerleği sökülmüş bir otomobilde helezon süspansiyon yayı ve amortisör",
+      "author": "Bukk",
+      "source": "https://commons.wikimedia.org/wiki/File:Federbein_Seicento.JPG",
+      "license": "public-domain",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g12-basit-harmonik-yay-sarkaci.png",
+      "title": "Yay sarkacında denge noktası, genlik, uzanım ve geri çağırıcı kuvvet",
+      "license": "own"
+    },
+    {
+      "file": "g12-cembersel-hareket-acisal-momentum-yonu.png",
+      "title": "Çembersel hareket yapan cismin açısal momentumunun yönü",
+      "license": "own"
+    },
+    {
+      "file": "g12-cembersel-hareket-alan-cizgileri.png",
+      "title": "Homojen kürenin içinde ve dışında kütle çekim alanı çizgileri",
+      "license": "own"
+    },
+    {
+      "file": "g12-cembersel-hareket-bisiklet-tekerlegi.jpg",
+      "title": "Şehirde ilerleyen bisiklet (kamera bisikleti izlerken arka plan bulanık)",
+      "author": "Sascha Kohlmann",
+      "source": "https://commons.wikimedia.org/wiki/File:Cyclist_(72524909).jpeg",
+      "license": "CC-BY-SA-3.0",
+      "changes": "kırpıldı ve küçültüldü; marka yazısı bulanıklaştırıldı"
+    },
+    {
+      "file": "g12-cembersel-hareket-doner-tabure.png",
+      "title": "Döner taburede kollarını açan ve kapatan öğrenci",
+      "license": "own"
+    },
+    {
+      "file": "g12-cembersel-hareket-dunya-ay.jpg",
+      "title": "DSCOVR uydusundan Dünya'nın önünden geçen Ay (2015)",
+      "author": "NASA, DSCOVR EPIC ekibi",
+      "source": "https://commons.wikimedia.org/wiki/File:Globe_epc_2015198_lrg.jpg",
+      "license": "public-domain",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g12-cembersel-hareket-egimli-viraj.jpg",
+      "title": "Mortefontaine test pistinde eğimli viraj (Fransa)",
+      "author": "Y. Leclercq",
+      "source": "https://commons.wikimedia.org/wiki/File:Circuit_de_Mortefontaine_(1).jpg",
+      "license": "CC-BY-SA-4.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g12-cembersel-hareket-elips-yorunge.png",
+      "title": "Elips yörünge, odaklar, günberi ve günöte",
+      "license": "own"
+    },
+    {
+      "file": "g12-cembersel-hareket-esit-alanlar.png",
+      "title": "Kepler'in ikinci kanunu: eşit sürelerde eşit alanlar",
+      "license": "own"
+    },
+    {
+      "file": "g12-cembersel-hareket-eylemsizlik-cubuk.png",
+      "title": "Kütlelerin eksene uzaklığı ve eylemsizlik momenti",
+      "license": "own"
+    },
+    {
+      "file": "g12-cembersel-hareket-hiz-degisimi.png",
+      "title": "Düzgün çembersel harekette iki noktadaki hız vektörleri ve farkları",
+      "license": "own"
+    },
+    {
+      "file": "g12-cembersel-hareket-iki-kutle.png",
+      "title": "İki kütle arasındaki kütle çekim kuvvetleri",
+      "license": "own"
+    },
+    {
+      "file": "g12-cembersel-hareket-kapak.jpg",
+      "title": "Dünya yörüngesinde Uluslararası Uzay İstasyonu",
+      "author": "NASA",
+      "source": "https://commons.wikimedia.org/wiki/File:STS-135_final_flyaround_of_ISS_1.jpg",
+      "license": "public-domain",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g12-cembersel-hareket-kepler.jpg",
+      "title": "Johannes Kepler'in portresi (1627, Strazburg)",
+      "author": "Bilinmeyen ressam; fotoğraf: Claude Truong-Ngoc",
+      "source": "https://commons.wikimedia.org/wiki/File:Jean_Keppler.jpg",
+      "license": "public-domain",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g12-cembersel-hareket-sarmal-gokada.jpg",
+      "title": "Sarmal gökada M101 (Hubble Uzay Teleskobu)",
+      "author": "ESA ve NASA",
+      "source": "https://commons.wikimedia.org/wiki/File:M101_hires_STScI-PRC2006-10a.jpg",
+      "license": "CC-BY-4.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g12-cembersel-hareket-serbest-cisim.png",
+      "title": "Yatay ve düşey düzlemde çembersel hareket yapan cisimlerin serbest cisim diyagramları",
+      "license": "own"
+    },
+    {
+      "file": "g12-cembersel-hareket-sidereus-nuncius.jpg",
+      "title": "Sidereus Nuncius'ta (1610) Jüpiter ve uydularının konum çizimleri",
+      "author": "Galileo Galilei; tarama: Oklahoma Üniversitesi Bilim Tarihi Koleksiyonları",
+      "source": "https://commons.wikimedia.org/wiki/File:Sample_of_Sidereus_Nuncius_drawings_of_Jupiter_and_the_Medicean_Stars_(medicean_stars_iautheme).jpg",
+      "license": "CC-BY-4.0",
+      "changes": "değiştirilmedi"
+    },
+    {
+      "file": "g12-cembersel-hareket-topac.png",
+      "title": "Topaçta ağırlığın torku ve presesyon",
+      "license": "own"
+    },
+    {
+      "file": "g12-cembersel-hareket-uc-hareket.png",
+      "title": "Öteleme, dönme ve dönerek öteleme hareketi",
+      "license": "own"
+    },
+    {
+      "file": "g12-cembersel-hareket-ulugbey-gozlemevi.jpg",
+      "title": "Semerkant'taki Uluğ Bey Gözlemevi'nin büyük ölçüm yayının kalıntısı",
+      "author": "Alaexis",
+      "source": "https://commons.wikimedia.org/wiki/File:Ulugh_Beg_observatory.JPG",
+      "license": "CC-BY-SA-2.5",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g12-cembersel-hareket-viraj.png",
+      "title": "Düz ve eğimli virajda araca etki eden kuvvetler",
+      "license": "own"
+    },
+    {
+      "file": "g12-cembersel-hareket-yuvarlanan-teker.png",
+      "title": "Kaymadan yuvarlanan tekerleğin noktalarının hızları",
+      "license": "own"
+    },
+    {
+      "file": "g12-cembersel-hareket-zincirli-salincak.jpg",
+      "title": "Dönen zincirli salıncak (Tripsdrill, Almanya)",
+      "author": "Pedemann",
+      "source": "https://commons.wikimedia.org/wiki/File:Tripsdrill_Wellenflug_2022.jpg",
+      "license": "CC-BY-SA-4.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g12-dalga-mekanigi-doppler.png",
+      "title": "Hareket eden kaynağın dalga tepeleri: önde sık, arkada seyrek",
+      "license": "own"
+    },
+    {
+      "file": "g12-dalga-mekanigi-em-dalga.png",
+      "title": "Elektromanyetik dalgada birbirine dik elektrik ve manyetik alanlar",
+      "license": "own"
+    },
+    {
+      "file": "g12-dalga-mekanigi-girisim-deseni.png",
+      "title": "İki noktasal kaynağın oluşturduğu girişim deseni: dal ve düğüm çizgileri",
+      "license": "own"
+    },
+    {
+      "file": "g12-dalga-mekanigi-herschel.png",
+      "title": "Herschel'in kızılötesi deneyi: prizma ve termometreler",
+      "license": "own"
+    },
+    {
+      "file": "g12-dalga-mekanigi-kapak.jpg",
+      "title": "Tek yarıkta kırınım deseni (lazer)",
+      "author": "Luiz.Sauerbronn",
+      "source": "https://commons.wikimedia.org/wiki/File:Fresnel_Diffraction_experiment_DSC04565.JPG",
+      "license": "public-domain",
+      "changes": "kırpıldı ve küçültüldü"
+    },
+    {
+      "file": "g12-dalga-mekanigi-kirinim-aralik.png",
+      "title": "Geniş ve dar aralıktan geçen doğrusal su dalgalarının kırınımı",
+      "license": "own"
+    },
+    {
+      "file": "g12-dalga-mekanigi-liman.jpg",
+      "title": "Charlestown limanının girişinde dalgaların kırınımı (İngiltere)",
+      "author": "Stephen Craven",
+      "source": "https://commons.wikimedia.org/wiki/File:Charlestown_-_wave_diffraction_-_geograph.org.uk_-_6002891.jpg",
+      "license": "CC-BY-SA-2.0",
+      "changes": "değiştirilmedi"
+    },
+    {
+      "file": "g12-dalga-mekanigi-maxwell.jpg",
+      "title": "James Clerk Maxwell'in gravür portresi (G. J. Stodart, 1890)",
+      "author": "G. J. Stodart",
+      "source": "https://commons.wikimedia.org/wiki/File:James_Clerk_Maxwell,_G.J._Stodart,_1890.jpg",
+      "license": "public-domain",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g12-dalga-mekanigi-radyo-teleskop.jpg",
+      "title": "Very Large Array radyo teleskop dizisi (New Mexico, ABD)",
+      "author": "dconvertini",
+      "source": "https://commons.wikimedia.org/wiki/File:NRAO_Very_Large_Array,_New_Mexico,_USA_2024_4.jpg",
+      "license": "CC-BY-SA-2.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g12-dalga-mekanigi-spektrum.png",
+      "title": "Elektromanyetik spektrum: bölgeler, dalga boyları ve kullanım örnekleri",
+      "license": "own"
+    },
+    {
+      "file": "g12-dalga-mekanigi-yarik-desenleri.png",
+      "title": "Çift yarık ve tek yarık desenlerinin karşılaştırılması",
+      "license": "own"
+    },
+    {
+      "file": "g12-dalga-mekanigi-young-duzenek.png",
+      "title": "Young'ın çift yarık düzeneği: lazer, çift yarık ve perde",
+      "license": "own"
+    },
+    {
+      "file": "g12-modern-fizigin-diyot.png",
+      "title": "Diyodun doğru ve ters yönde bağlanması",
+      "license": "own"
+    },
+    {
+      "file": "g12-modern-fizigin-gunes-paneli.jpg",
+      "title": "Arazide sıra sıra güneş panelleri (Devon, İngiltere)",
+      "author": "Partonez",
+      "source": "https://commons.wikimedia.org/wiki/File:Field_of_Solar_Panels_near_Ogwell.jpg",
+      "license": "CC-BY-SA-4.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g12-modern-fizigin-gunes-pili.png",
+      "title": "Güneş pilinde ışıktan elektrik akımına",
+      "license": "own"
+    },
+    {
+      "file": "g12-modern-fizigin-kapak.jpg",
+      "title": "Süper iletkenin mıknatıs üzerinde havada durması (Meissner etkisi)",
+      "author": "Garrett Pennell",
+      "source": "https://commons.wikimedia.org/wiki/File:Tile_levitates_by_Meissner_effect.jpeg",
+      "license": "CC-BY-SA-3.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g12-modern-fizigin-laser-duzenegi.png",
+      "title": "LASER düzeneğinin bölümleri",
+      "license": "own"
+    },
+    {
+      "file": "g12-modern-fizigin-laser-isinlari.jpg",
+      "title": "Gece gösterisinde havada görünen LASER ışınları",
+      "author": "Nakonana",
+      "source": "https://commons.wikimedia.org/wiki/File:Laserbeam_laser_show_during_the_Lampionfest_in_Bad_Westernkotten_2024-08-17.jpg",
+      "license": "CC-BY-SA-4.0",
+      "changes": "kırpıldı ve küçültüldü"
+    },
+    {
+      "file": "g12-modern-fizigin-laser-kesim.jpg",
+      "title": "Çalışırken LASER kesim makinesinin kesme başlığı",
+      "author": "Henrysz",
+      "source": "https://commons.wikimedia.org/wiki/File:CNC_Laser_Cutting_Head_in_Use_at_Martin_Guitar_Factory.jpg",
+      "license": "CC-BY-4.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g12-modern-fizigin-lcd-katmanlari.png",
+      "title": "LCD ekranın katmanları",
+      "license": "own"
+    },
+    {
+      "file": "g12-modern-fizigin-led-trafik-lambasi.jpg",
+      "title": "Kırmızıda yanan LED trafik lambası",
+      "author": "Kevin Payravi",
+      "source": "https://commons.wikimedia.org/wiki/File:LED_traffic_light_on_red.jpg",
+      "license": "CC-BY-SA-4.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g12-modern-fizigin-maglev-tren.jpg",
+      "title": "Yamanashi deneme hattında süper iletken mıknatıslı maglev treni (Japonya)",
+      "author": "Hisagi",
+      "source": "https://commons.wikimedia.org/wiki/File:JR_Central_SCMaglev_L0_Series_Shinkansen_201408081002.jpg",
+      "license": "CC-BY-SA-4.0",
+      "changes": "değiştirilmedi"
+    },
+    {
+      "file": "g12-modern-fizigin-meissner-olayi.jpg",
+      "title": "Soğutulmuş süper iletkenin üstünde havada duran mıknatıs (Meissner olayı)",
+      "author": "Mai-Linh Doan",
+      "source": "https://commons.wikimedia.org/wiki/File:Meissner_effect_p1390048.jpg",
+      "license": "CC-BY-SA-3.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g12-modern-fizigin-meissner.png",
+      "title": "Meissner olayı: süper iletken manyetik alanı dışlar",
+      "license": "own"
+    },
+    {
+      "file": "g12-modern-fizigin-morpho-kelebegi.jpg",
+      "title": "Morpho kelebeği (müze örneği, sırt görünüşü)",
+      "author": "Didier Descouens",
+      "source": "https://commons.wikimedia.org/wiki/File:Morpho_didius_Male_Dos_MHNT.jpg",
+      "license": "CC-BY-SA-4.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g12-modern-fizigin-mr-cihazi.jpg",
+      "title": "Hastanede manyetik rezonans (MR) cihazı ve hasta masası",
+      "author": "Jan Ainali",
+      "source": "https://commons.wikimedia.org/wiki/File:MRI-Philips.JPG",
+      "license": "CC-BY-3.0",
+      "changes": "küçültüldü; üretici logosu bulanıklaştırıldı"
+    },
+    {
+      "file": "g12-modern-fizigin-nilufer-yapragi.jpg",
+      "title": "Nilüfer yaprağı üzerinde küre biçimli su damlaları",
+      "author": "Aathavan jaffna",
+      "source": "https://commons.wikimedia.org/wiki/File:Water_droplets_in_a_lotus_leaf.JPG",
+      "license": "CC-BY-SA-3.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g12-modern-fizigin-olcek.png",
+      "title": "Metreden nanometreye büyüklük ölçeği",
+      "license": "own"
+    },
+    {
+      "file": "g12-modern-fizigin-silisyum-dilim.jpg",
+      "title": "Silisyum dilim üzerindeki çip desenleri (yakın çekim)",
+      "author": "Sangitiana Fararano",
+      "source": "https://commons.wikimedia.org/wiki/File:Wafer_20110212.jpg",
+      "license": "CC-BY-SA-2.0",
+      "changes": "kırpıldı"
+    },
+    {
+      "file": "g12-modern-fizigin-uc-olay.png",
+      "title": "Soğurma, kendiliğinden ışıma ve uyarılmış ışıma",
+      "license": "own"
+    },
+    {
+      "file": "g12-modern-fizigin-ultrason-goruntusu.jpg",
+      "title": "Ekranda 20 haftalık bebeğin yandan ultrason görüntüsü",
+      "author": "Goleisureintl",
+      "source": "https://commons.wikimedia.org/wiki/File:Obstetric_ultrasound_scan_monitor_showing_20-week_human_fetus_profile_in_Navi_Mumbai_2015.jpg",
+      "license": "CC-BY-4.0",
+      "changes": "kırpıldı"
+    },
+    {
+      "file": "g12-modern-fizigin-yanki-ilkesi.png",
+      "title": "Yankı ile uzaklık ölçme: sonar",
+      "license": "own"
+    },
+    {
+      "file": "g12-modern-fizik-compton-carpisma.png",
+      "title": "Compton saçılması: foton ile elektronun çarpışması",
+      "license": "own"
+    },
+    {
+      "file": "g12-modern-fizik-compton-deneyi.png",
+      "title": "Compton'ın deneyi: grafitten saçılan X-ışınlarının dalga boyu uzar",
+      "license": "own"
+    },
+    {
+      "file": "g12-modern-fizik-elektron-kirinimi.jpg",
+      "title": "G. P. Thomson'ın elektron kırınımı fotoğraflarından biri: halkalar",
+      "author": "Science Museum Group",
+      "source": "https://commons.wikimedia.org/wiki/File:A565_G_P_Thomson_Electron_Diffraction.jpg",
+      "license": "CC-BY-4.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g12-modern-fizik-es-zamanlilik.png",
+      "title": "Eş zamanlılık düşünce deneyi: trenin iki ucuna düşen şimşekler",
+      "license": "own"
+    },
+    {
+      "file": "g12-modern-fizik-fotosel.png",
+      "title": "Fotosel düzeneği: ışık katottan elektron söker, devreden akım geçer",
+      "license": "own"
+    },
+    {
+      "file": "g12-modern-fizik-fotoselli-musluk.jpg",
+      "title": "Algılayıcılı (fotoselli) musluk",
+      "author": "BPE innovationas",
+      "source": "https://commons.wikimedia.org/wiki/File:Sensor_Tap.jpg",
+      "license": "CC-BY-SA-4.0",
+      "changes": "küçültüldü; etiket ve marka yazısı bulanıklaştırıldı"
+    },
+    {
+      "file": "g12-modern-fizik-girisimolcer.png",
+      "title": "Michelson–Morley deneyindeki girişimölçer: kaynak, yarı geçirgen ayna, iki kol ve dürbün",
+      "license": "own"
+    },
+    {
+      "file": "g12-modern-fizik-gps-uydusu.jpg",
+      "title": "Yörüngedeki GPS uydusu (sanatçı canlandırması)",
+      "author": "NASA",
+      "source": "https://commons.wikimedia.org/wiki/File:GPS_Satellite_NASA_art-iif.jpg",
+      "license": "public-domain",
+      "changes": "değiştirilmedi"
+    },
+    {
+      "file": "g12-modern-fizik-hizlandirici.jpg",
+      "title": "Büyük Hadron Çarpıştırıcısı (LHC) tüneli, CERN",
+      "author": "Maximilien Brice (CERN)",
+      "source": "https://commons.wikimedia.org/wiki/File:Views_of_the_LHC_tunnel_sector_3-4,_tirage_2.jpg",
+      "license": "CC-BY-SA-3.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g12-modern-fizik-isik-saati.png",
+      "title": "Işık saati düşünce deneyi: vagondan ve yerden bakınca ışığın yolu",
+      "license": "own"
+    },
+    {
+      "file": "g12-modern-fizik-kapak.jpg",
+      "title": "Büyük foto çoğaltıcı tüp (fotoelektrik olay)",
+      "author": "Motokoka",
+      "source": "https://commons.wikimedia.org/wiki/File:Photomultiplier_Tube_(PMT).jpg",
+      "license": "CC-BY-SA-4.0",
+      "changes": "kırpıldı ve küçültüldü"
+    },
+    {
+      "file": "g12-modern-fizik-kizgin-demir.jpg",
+      "title": "Örste dövülen kızgın demir",
+      "author": "Jeff Kubina",
+      "source": "https://commons.wikimedia.org/wiki/File:Blacksmith_working.jpg",
+      "license": "CC-BY-SA-2.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g12-modern-fizik-planck.jpg",
+      "title": "Max Planck (yaklaşık 1930)",
+      "author": "Bilinmiyor (Transocean Berlin)",
+      "source": "https://commons.wikimedia.org/wiki/File:Max_Planck_(1858-1947).jpg",
+      "license": "public-domain",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g9-akiskanlar-arsimet.jpg",
+      "title": "Arşimet küvette (16. yüzyıl ağaç baskısı)",
+      "author": "Bilinmeyen sanatçı (16. yüzyıl)",
+      "source": "https://commons.wikimedia.org/wiki/File:Archimede_bain.jpg",
+      "license": "public-domain",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g9-akiskanlar-atmosfer.jpg",
+      "title": "Uluslararası Uzay İstasyonu'ndan Dünya'nın ufku ve atmosfer katmanları (SAGE III, 2022)",
+      "author": "NASA",
+      "source": "https://commons.wikimedia.org/wiki/File:Earth-limb-sage-iii.webp",
+      "license": "public-domain",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g9-akiskanlar-bilesik-kaplar.png",
+      "title": "Bileşik kaplarda su düzeyi",
+      "license": "own"
+    },
+    {
+      "file": "g9-akiskanlar-buzdagi.jpg",
+      "title": "Kuzey Kutbu'nda suyun altındaki bölümü görünen bir buzdağı",
+      "author": "AWeith",
+      "source": "https://commons.wikimedia.org/wiki/File:Iceberg_in_the_Arctic_with_its_underside_exposed.jpg",
+      "license": "CC-BY-SA-4.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g9-akiskanlar-catisi-ucmus-ev.jpg",
+      "title": "Blum'da (Teksas, ABD) hortumda çatısı uçan ev (2021)",
+      "author": "ABD Ulusal Hava Durumu Servisi (NWS Fort Worth)",
+      "source": "https://commons.wikimedia.org/wiki/File:EF2_tornado_damage_near_Blum,_Texas_May_2021.jpg",
+      "license": "public-domain",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g9-akiskanlar-gemi.jpg",
+      "title": "MİLGEM projesindeki Ada sınıfı korvet TCG Heybeliada (F-511), İstanbul Boğazı, 2023",
+      "author": "Adem",
+      "source": "https://commons.wikimedia.org/wiki/File:TCG_Heybeliada_(F-511)_(cropped).jpg",
+      "license": "CC-BY-SA-4.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g9-akiskanlar-kapak.jpg",
+      "title": "Kapadokya'da sıcak hava balonları",
+      "author": "Wolfgang Moroder",
+      "source": "https://commons.wikimedia.org/wiki/File:Hot_air_balloon_ride_at_sunrise_in_Cappadocia.JPG",
+      "license": "CC-BY-SA-3.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g9-akiskanlar-kar-raketi.jpg",
+      "title": "Tillamook Ormanı'nda (ABD) kar raketleriyle yürüyüş",
+      "author": "Mattsjc",
+      "source": "https://commons.wikimedia.org/wiki/File:Snowshoeing_in_Tillamook_State_Forest.jpg",
+      "license": "CC-BY-4.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g9-akiskanlar-palet.jpg",
+      "title": "Güney Kutbu üssünde karda paletli bir araç (1957)",
+      "author": "Cliff Dickey (ABD Deniz Kuvvetleri)",
+      "source": "https://commons.wikimedia.org/wiki/File:Tracked_vehicle_in_Antarctica.JPG",
+      "license": "public-domain",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g9-akiskanlar-serbest-dalis.jpg",
+      "title": "Moalboal'da (Filipinler) ip boyunca serbest dalış",
+      "author": "Andy Moreno",
+      "source": "https://commons.wikimedia.org/wiki/File:Freediver_Moalboal.jpg",
+      "license": "public-domain",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g9-akiskanlar-tugla.png",
+      "title": "Tuğlanın üç konumu",
+      "license": "own"
+    },
+    {
+      "file": "g9-akiskanlar-yelkenli.jpg",
+      "title": "Konstanz Gölü'nde yelkenli",
+      "author": "Matti Blume",
+      "source": "https://commons.wikimedia.org/wiki/File:Sailing_on_Lake_Constance_(1X7A9998).jpg",
+      "license": "CC-BY-SA-4.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g9-enerji-buzlu-su.jpg",
+      "title": "Dışında yoğuşma damlaları olan bir bardak soğuk su",
+      "author": "ume-y",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%B7%9D%E8%B6%8A_%E6%B0%B4_(5071234910).jpg",
+      "license": "CC-BY-2.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g9-enerji-buzul.jpg",
+      "title": "Alaska'da Hubbard Buzulu'ndan kopup denize düşen buz kütlesi",
+      "author": "Bernard Spragg",
+      "source": "https://commons.wikimedia.org/wiki/File:Hubbard_Glacier_calving_Alaska._(12027161386).jpg",
+      "license": "CC0-1.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g9-enerji-cay-buhari.jpg",
+      "title": "İnce belli bardakta çay",
+      "author": "Cemallamec",
+      "source": "https://commons.wikimedia.org/wiki/File:Turkish_tea_in_fine_glass.jpg",
+      "license": "CC-BY-SA-4.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g9-enerji-gunes-isitici.jpg",
+      "title": "Çatıda güneş enerjili su ısıtıcısı",
+      "author": "Mk2010",
+      "source": "https://commons.wikimedia.org/wiki/File:Solar_water_heater.jpg",
+      "license": "CC-BY-SA-3.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g9-enerji-hal-degisimleri.png",
+      "title": "Hâl değişimleri: ısı alan ve ısı veren dönüşümler",
+      "license": "own"
+    },
+    {
+      "file": "g9-enerji-kapak.jpg",
+      "title": "Dökümhanede kalıba dökülen erimiş demir",
+      "author": "Sm faysal",
+      "source": "https://commons.wikimedia.org/wiki/File:In-stream_inoculation_addition_while_molten_cast_iron_is_poured_to_a_green_sand_mold_in_a_foundry_in_Bangladesh.jpg",
+      "license": "CC-BY-SA-4.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g9-enerji-kavram-tablosu.png",
+      "title": "Sınıflama tablosu: sıcaklık, ısı ve iç enerji",
+      "license": "own"
+    },
+    {
+      "file": "g9-enerji-kumsal.jpg",
+      "title": "Patara Plajı (Antalya)",
+      "author": "Esginmurat",
+      "source": "https://commons.wikimedia.org/wiki/File:Patara_Plaj%C4%B1.jpg",
+      "license": "CC-BY-SA-4.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g9-enerji-mantolama.jpg",
+      "title": "Apartman cephesine yalıtım levhası (EPS) kaplanması",
+      "author": "Cjp24",
+      "source": "https://commons.wikimedia.org/wiki/File:Insulation_boards_on_a_building_facade.jpg",
+      "license": "CC-BY-SA-4.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g9-enerji-siniflama.png",
+      "title": "Isı aktarım yollarının sınıflanması",
+      "license": "own"
+    },
+    {
+      "file": "g9-enerji-soba.jpg",
+      "title": "Bir dağ evinde yanan odun sobası (Ontake Dağı, Japonya)",
+      "author": "Alpsdake",
+      "source": "https://commons.wikimedia.org/wiki/File:Wood-burning_stove_in_Gonoikegoya.jpg",
+      "license": "CC-BY-SA-4.0",
+      "changes": "kırpıldı ve küçültüldü"
+    },
+    {
+      "file": "g9-enerji-termal-kamera.jpg",
+      "title": "Termal görüntü: yalıtımlı bina (önde) ve yalıtımsız bina (arkada)",
+      "author": "Passivhaus Institut",
+      "source": "https://commons.wikimedia.org/wiki/File:Passivhaus_thermogram_gedaemmt_ungedaemmt.png",
+      "license": "CC-BY-SA-3.0",
+      "changes": "değiştirilmedi"
+    },
+    {
+      "file": "g9-enerji-termometre.jpg",
+      "title": "Cam laboratuvar termometresi",
+      "author": "Lilly_M",
+      "source": "https://commons.wikimedia.org/wiki/File:Laboratory_thermometer-03.jpg",
+      "license": "CC-BY-SA-3.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g9-fizik-bilimi-alt-dallar-1.png",
+      "title": "Fizik biliminin alt dalları: görseller 1–8",
+      "license": "own"
+    },
+    {
+      "file": "g9-fizik-bilimi-alt-dallar-2.png",
+      "title": "Fizik biliminin alt dalları: görseller 9–16",
+      "license": "own"
+    },
+    {
+      "file": "g9-fizik-bilimi-dedektor.jpg",
+      "title": "CERN'deki CMS parçacık dedektörü",
+      "author": "SimonWaldherr",
+      "source": "https://commons.wikimedia.org/wiki/File:CERN_LHC_CMS_11.jpg",
+      "license": "CC-BY-SA-4.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g9-fizik-bilimi-einstein.jpg",
+      "title": "Albert Einstein, Viyana, 1921 (Ferdinand Schmutzer)",
+      "author": "Ferdinand Schmutzer / Adam Cuerden",
+      "source": "https://commons.wikimedia.org/wiki/File:Einstein_1921_by_F_Schmutzer_-_restoration.jpg",
+      "license": "public-domain",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g9-fizik-bilimi-galileo-ay.jpg",
+      "title": "Galileo'nun Sidereus Nuncius'ta (1610) yayımladığı Ay çizimi",
+      "author": "Galileo Galilei; tarama: Wellcome Collection",
+      "source": "https://commons.wikimedia.org/wiki/File:Sidereus,_nuncius_magna_longeqve_admirabilia_spectacula..._Wellcome_L0072633.jpg",
+      "license": "CC-BY-4.0",
+      "changes": "kırpıldı ve küçültüldü"
+    },
+    {
+      "file": "g9-fizik-bilimi-gokkusagi.jpg",
+      "title": "Conwy Haliç üzerinde çift gökkuşağı (Galler)",
+      "author": "Steve Fareham",
+      "source": "https://commons.wikimedia.org/wiki/File:Double_rainbow_over_The_Conwy_estuary_-_geograph.org.uk_-_4218814.jpg",
+      "license": "CC-BY-SA-2.0",
+      "changes": "kırpıldı ve küçültüldü"
+    },
+    {
+      "file": "g9-fizik-bilimi-hubble.jpg",
+      "title": "Dünya yörüngesinde Hubble Uzay Teleskobu (2009)",
+      "author": "NASA Hubble Space Telescope",
+      "source": "https://commons.wikimedia.org/wiki/File:View_of_Hubble_after_Being_Released_from_the_Shuttle_Atlantis_(28223588012).jpg",
+      "license": "public-domain",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g9-fizik-bilimi-kapak.jpg",
+      "title": "CERN'deki Büyük Hadron Çarpıştırıcısı tüneli",
+      "author": "Maximilien Brice (CERN)",
+      "source": "https://commons.wikimedia.org/wiki/File:Views_of_the_LHC_tunnel_sector_3-4,_tirage_2.jpg",
+      "license": "CC-BY-SA-3.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g9-fizik-bilimi-karanlik-oda.png",
+      "title": "Karanlık oda (iğne deliği kamerası) ve ters görüntü",
+      "license": "own"
+    },
+    {
+      "file": "g9-fizik-bilimi-kariyer-yol-haritasi.png",
+      "title": "Fizikle ilgili bir meslek için kariyer yol haritası",
+      "license": "own"
+    },
+    {
+      "file": "g9-fizik-bilimi-opticae-thesaurus.jpg",
+      "title": "İbnülheysem'in optik eserinin Latince baskısı Opticae Thesaurus'un (1572) başlık gravürü",
+      "author": "Bilinmeyen gravürcü (1572 baskısı)",
+      "source": "https://commons.wikimedia.org/wiki/File:Thesaurus_opticus_Titelblatt.jpg",
+      "license": "public-domain",
+      "changes": "kırpıldı ve küçültüldü"
+    },
+    {
+      "file": "g9-fizik-bilimi-simsek.jpg",
+      "title": "Gece buluttan yere inen yıldırımlar (NOAA)",
+      "author": "C. Clark (NOAA)",
+      "source": "https://commons.wikimedia.org/wiki/File:Cloud-to-ground_lightning2_-_NOAA.jpg",
+      "license": "public-domain",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g9-fizik-bilimi-zaman-seridi.png",
+      "title": "Fizik bilimine yön verenler: zaman şeridi",
+      "license": "own"
+    },
+    {
+      "file": "g9-fizik-bilimi-zihin-haritasi.png",
+      "title": "Fizik ve öteki disiplinler: örnek zihin haritası",
+      "license": "own"
+    },
+    {
+      "file": "g9-kuvvet-ve-hareket-anemometre.jpg",
+      "title": "Katar'da bir meteoroloji istasyonu: anemometre ve rüzgâr gülü",
+      "author": "Alex Sergeev",
+      "source": "https://commons.wikimedia.org/wiki/File:Weather_station_in_Al_Kharrarah.jpg",
+      "license": "CC-BY-SA-3.0",
+      "changes": "kırpıldı ve küçültüldü"
+    },
+    {
+      "file": "g9-kuvvet-ve-hareket-ayni-dogrultu-vektorler.png",
+      "title": "Kareli düzlemde aynı doğrultudaki altı vektör",
+      "license": "own"
+    },
+    {
+      "file": "g9-kuvvet-ve-hareket-ayni-dogrultuda-toplama.png",
+      "title": "Aynı doğrultudaki vektörlerin uç uca eklenmesi: aynı ve zıt yönlü",
+      "license": "own"
+    },
+    {
+      "file": "g9-kuvvet-ve-hareket-bilesenlere-ayirma.png",
+      "title": "Bir vektörün dik bileşenlerine ayrılması (kareli düzlem)",
+      "license": "own"
+    },
+    {
+      "file": "g9-kuvvet-ve-hareket-carpilmis-vektorleri-toplama.png",
+      "title": "Gerçek sayıyla çarpılmış vektörlerin toplanması: 2A + B",
+      "license": "own"
+    },
+    {
+      "file": "g9-kuvvet-ve-hareket-cekirdek-kuvvetleri.png",
+      "title": "Çekirdekte protonlar arasındaki elektriksel itme ve güçlü nükleer çekme",
+      "license": "own"
+    },
+    {
+      "file": "g9-kuvvet-ve-hareket-dunya-ay.jpg",
+      "title": "Dünya'nın Ay ufkundan doğuşu (Apollo 8, 1968)",
+      "author": "NASA/Bill Anders",
+      "source": "https://commons.wikimedia.org/wiki/File:NASA-Apollo8-Dec24-Earthrise.jpg",
+      "license": "public-domain",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g9-kuvvet-ve-hareket-grid-skaler-vektorel.png",
+      "title": "Yapılandırılmış grid: skaler ve vektörel nicelikler",
+      "license": "own"
+    },
+    {
+      "file": "g9-kuvvet-ve-hareket-grid-temel-turetilmis.png",
+      "title": "Yapılandırılmış grid: temel ve türetilmiş nicelikler",
+      "license": "own"
+    },
+    {
+      "file": "g9-kuvvet-ve-hareket-gunes.jpg",
+      "title": "Güneş, beyaz ışıkta (SDO, 10 Ağustos 2024)",
+      "author": "NASA/SDO ve HMI bilim ekibi",
+      "source": "https://commons.wikimedia.org/wiki/File:SDO_20240810_000000_4096_HMIIC_(HMI).jpg",
+      "license": "public-domain",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g9-kuvvet-ve-hareket-hareket-turleri.png",
+      "title": "Üç hareket türü: öteleme, dönme ve titreşim",
+      "license": "own"
+    },
+    {
+      "file": "g9-kuvvet-ve-hareket-hiz-gostergesi-modeli.png",
+      "title": "Sürat göstergesi ve önerilen oklu hız göstergesi modeli",
+      "license": "own"
+    },
+    {
+      "file": "g9-kuvvet-ve-hareket-iki-tren.jpg",
+      "title": "Montreal metrosunda yan yana duran iki tren",
+      "author": "Skinflec0",
+      "source": "https://commons.wikimedia.org/wiki/File:Two_MR-73_Trains_Side_by_Side_at_Guy-Concordia_Station.jpg",
+      "license": "CC-BY-4.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g9-kuvvet-ve-hareket-isik-izleri.jpg",
+      "title": "Dali'de (Çin) gece uzun pozlamayla araç ışık izleri",
+      "author": "Jason Zhang",
+      "source": "https://commons.wikimedia.org/wiki/File:Dali_City_night_automobile_light_trails.jpg",
+      "license": "CC-BY-SA-3.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g9-kuvvet-ve-hareket-kapak.jpg",
+      "title": "Uzay mekiğinin fırlatılışı",
+      "author": "NASA",
+      "source": "https://commons.wikimedia.org/wiki/File:Space_Shuttle_Discovery_leaves_the_launch_pad_for_the_final_time_on_STS-133,_February_2011.jpg",
+      "license": "public-domain",
+      "changes": "kırpıldı ve küçültüldü"
+    },
+    {
+      "file": "g9-kuvvet-ve-hareket-kilogram.jpg",
+      "title": "ABD'nin ulusal kilogram prototiplerinden K4, cam fanuslar altında (1915)",
+      "author": "ABD Ulusal Standartlar Bürosu",
+      "source": "https://commons.wikimedia.org/wiki/File:Standard_kilogram,_2.jpg",
+      "license": "public-domain",
+      "changes": "değiştirilmedi"
+    },
+    {
+      "file": "g9-kuvvet-ve-hareket-konum-ve-yer-degistirme.png",
+      "title": "Düz yolda konum, alınan yol ve yer değiştirme",
+      "license": "own"
+    },
+    {
+      "file": "g9-kuvvet-ve-hareket-kuvvetler-ve-olcek.png",
+      "title": "Farklı ölçeklerde baskın olan temel kuvvetler",
+      "license": "own"
+    },
+    {
+      "file": "g9-kuvvet-ve-hareket-ornek-olay-tekne.png",
+      "title": "Örnek olay: limandan 6 km uzaktaki tekne ve kuzeydoğu yönü",
+      "license": "own"
+    },
+    {
+      "file": "g9-kuvvet-ve-hareket-paralelkenar-yontemi.png",
+      "title": "Paralelkenar yöntemi: aynı noktadan çizilen K ve L, köşegen R",
+      "license": "own"
+    },
+    {
+      "file": "g9-kuvvet-ve-hareket-pusula.jpg",
+      "title": "Plastik bir pusula",
+      "author": "Evan-Amos",
+      "source": "https://commons.wikimedia.org/wiki/File:Plastic-compass.jpg",
+      "license": "public-domain",
+      "changes": "değiştirilmedi"
+    },
+    {
+      "file": "g9-kuvvet-ve-hareket-romorkor.jpg",
+      "title": "Saint-Nazaire limanında bir yük gemisini iten iki römorkör",
+      "author": "Hellotheworld",
+      "source": "https://commons.wikimedia.org/wiki/File:Ship_Pietersgracht_with_tugboats_in_Saint_Nazaire_harbour_01.jpg",
+      "license": "CC-BY-SA-4.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g9-kuvvet-ve-hareket-si-temel-nicelikler.png",
+      "title": "SI birim sisteminin yedi temel niceliği ve birimleri",
+      "license": "own"
+    },
+    {
+      "file": "g9-kuvvet-ve-hareket-soru-kizak-kuvveti.png",
+      "title": "Kuşbakışı kareli zeminde kızağa uygulanan kuvvet",
+      "license": "own"
+    },
+    {
+      "file": "g9-kuvvet-ve-hareket-surat-siniri.jpg",
+      "title": "50 km/h sürat sınırı levhası (Avustralya)",
+      "author": "HutheMeow",
+      "source": "https://commons.wikimedia.org/wiki/File:50_km_speed_limit_road_sign_2.jpg",
+      "license": "CC-BY-SA-4.0",
+      "changes": "küçültüldü"
+    },
+    {
+      "file": "g9-kuvvet-ve-hareket-temel-kuvvetler-tablosu.png",
+      "title": "Dört temel kuvvetin karşılaştırma tablosu",
+      "license": "own"
+    },
+    {
+      "file": "g9-kuvvet-ve-hareket-uc-uca-ekleme.png",
+      "title": "Uç uca ekleme yöntemi: K + L = R",
+      "license": "own"
+    },
+    {
+      "file": "g9-kuvvet-ve-hareket-vektorun-ogeleri.png",
+      "title": "Vektörün öğeleri: başlangıç noktası, doğrultu, yön ve büyüklük",
+      "license": "own"
+    },
+    {
+      "file": "g9-kuvvet-ve-hareket-yesil-dalga.png",
+      "title": "Yeşil dalga: ardışık trafik ışıklarının yeşil yanma anları",
+      "license": "own"
+    },
+    {
+      "file": "kimya-genel-atom-ve-periyodik.png",
+      "title": "Bohr atom modeli ve periyodik sistem eğilimleri",
+      "license": "own"
+    },
+    {
+      "file": "kimya-genel-baglar-ve-tepkimeler.png",
+      "title": "İyonik ve kovalent kimyasal bağlar",
+      "license": "own"
+    },
+    {
+      "file": "kimya-genel-ph-ve-denge.png",
+      "title": "pH ölçeği, asit-baz ve nötralleşme",
+      "license": "own"
+    },
+    {
+      "file": "m10-matematik-algoritma-oklid-akisi.png",
+      "title": "Öklid EBOB algoritması akış şeması",
+      "license": "own"
+    },
+    {
+      "file": "m10-matematik-analitik-dogru.png",
+      "title": "Analitik düzlemde iki nokta arası uzaklık ve orta nokta",
+      "license": "own"
+    },
+    {
+      "file": "m10-matematik-birim-cember-trig.png",
+      "title": "Birim çember ve trigonometrik oranlar",
+      "license": "own"
+    },
+    {
+      "file": "m10-matematik-bolunebilme-asal-carpan.png",
+      "title": "Asal çarpan ağacı ve bölünebilme kuralları",
+      "license": "own"
+    },
+    {
+      "file": "m10-matematik-ebob-ekok-karsilastirma.png",
+      "title": "EBOB ve EKOK Venn şeması modeli",
+      "license": "own"
+    },
+    {
+      "file": "m10-matematik-fonksiyon-dikey-yatay-test.png",
+      "title": "Düşey doğru testi ve yatay doğru testi",
+      "license": "own"
+    },
+    {
+      "file": "m10-matematik-iki-yonlu-tablo.png",
+      "title": "İki kategorik değişken ve iki yönlü sıklık tablosu",
+      "license": "own"
+    },
+    {
+      "file": "m10-matematik-isaret-tablosu-parabol.png",
+      "title": "Parabol ve ikinci dereceden işaret tablosu",
+      "license": "own"
+    },
+    {
+      "file": "m10-matematik-karesel-karekok-ters.png",
+      "title": "Karesel ve karekök fonksiyonlarının y = x simetrisi",
+      "license": "own"
+    },
+    {
+      "file": "m10-matematik-kosullu-olasilik-agaci.png",
+      "title": "Koşullu olasılık ve Bayes olasılık ağacı",
+      "license": "own"
+    },
+    {
+      "file": "m10-matematik-nokta-uzaklik-bolme.png",
+      "title": "İki nokta arası uzaklık ve orta nokta",
+      "license": "own"
+    },
+    {
+      "file": "m10-matematik-rasyonel-hiperbol-asimptot.png",
+      "title": "Rasyonel referans fonksiyon 1/x ve asimptotlar",
+      "license": "own"
+    },
+    {
+      "file": "m10-matematik-sayma-agaci-permutasyon.png",
+      "title": "Ağaç diyagramı ile çarpma ilkesi ve permütasyon",
+      "license": "own"
+    },
+    {
+      "file": "m10-matematik-sinus-kosinus-teoremleri.png",
+      "title": "Sinüs ve Kosinüs teoremleri görsel özeti",
+      "license": "own"
+    },
+    {
+      "file": "m10-matematik-ucgende-alan-degisim.png",
+      "title": "Üçgende taban, yükseklik ve alanın değişimi",
+      "license": "own"
+    },
+    {
+      "file": "m11-matematik-duzgun-cokgen-acilar.png",
+      "title": "Düzgün altıgende iç açı, dış açı ve eşkenar üçgen bölünmesi",
+      "license": "own"
+    },
+    {
+      "file": "m11-matematik-fonksiyon-bileske-makine.png",
+      "title": "Bileşke fonksiyon (f ∘ g)(x) = f(g(x)) akış modeli",
+      "license": "own"
+    },
+    {
+      "file": "m11-matematik-ozel-dortgenler.png",
+      "title": "Özel dörtgenler ve alan formülleri",
+      "license": "own"
+    },
+    {
+      "file": "m11-matematik-serpme-korelasyon.png",
+      "title": "Serpme diyagramı ve korelasyon yönleri",
+      "license": "own"
+    },
+    {
+      "file": "m11-matematik-trig-denklem-iki-kok.png",
+      "title": "sin x = a denkleminin iki kök ailesi: birim çember ve sinüs eğrisi",
+      "license": "own"
+    },
+    {
+      "file": "m11-matematik-trig-sinus-dalga-periyot.png",
+      "title": "Trigonometrik fonksiyonlarda genlik ve periyot",
+      "license": "own"
+    },
+    {
+      "file": "m11-matematik-ustel-buyume-azalma.png",
+      "title": "Üstel büyüme ve üstel azalma eğrileri",
+      "license": "own"
+    },
+    {
+      "file": "m11-matematik-ustel-logaritma-simetri.png",
+      "title": "Üstel ve logaritmik fonksiyonların y = x simetrisi",
+      "license": "own"
+    },
+    {
+      "file": "m12-matematik-analitik-donusumler.png",
+      "title": "Analitik düzlemde öteleme, +90° dönme ve y = x simetrisi",
+      "license": "own"
+    },
+    {
+      "file": "m12-matematik-aritmetik-dizi-merdiven.png",
+      "title": "Aritmetik dizinin sabit fark (+d) basamakları",
+      "license": "own"
+    },
+    {
+      "file": "m12-matematik-belirsiz-integral-aile.png",
+      "title": "Belirsiz integral eğri ailesi F(x) + c",
+      "license": "own"
+    },
+    {
+      "file": "m12-matematik-cember-dogru-uc-durum.png",
+      "title": "Doğru ile çemberin üç göreli konumu",
+      "license": "own"
+    },
+    {
+      "file": "m12-matematik-cember-standart-denklem.png",
+      "title": "Merkez M(a, b) ve yarıçap r ile çember denklemi",
+      "license": "own"
+    },
+    {
+      "file": "m12-matematik-geometrik-dizi-katlanma.png",
+      "title": "Geometrik dizinin sabit çarpan (×r) büyümesi",
+      "license": "own"
+    },
+    {
+      "file": "m12-matematik-integral-alan.png",
+      "title": "Belirli integral ve eğri altında kalan alan",
+      "license": "own"
+    },
+    {
+      "file": "m12-matematik-limit-sag-sol-sureklilik.png",
+      "title": "Süreklilik, kaldırılabilir süreksizlik ve sıçrama süreksizliği",
+      "license": "own"
+    },
+    {
+      "file": "m12-matematik-toplam-fark-dikdortgen.png",
+      "title": "Açı toplamı (α + β) geometrik bileşen modeli",
+      "license": "own"
+    },
+    {
+      "file": "m12-matematik-trig-ileri-denklem-kokler.png",
+      "title": "sin(2x) = sin x denkleminin birim çemberdeki 4 kökü",
+      "license": "own"
+    },
+    {
+      "file": "m12-matematik-turev-teget-egimi.png",
+      "title": "Türevin geometrik anlamı ve teğet eğimi",
+      "license": "own"
+    },
+    {
+      "file": "m9-algoritma-ve-bilisim-akis-semasi-ve-mantik.png",
+      "title": "Akış şeması ve mantık bağlaçları doğruluk tablosu",
+      "license": "own"
+    },
+    {
+      "file": "m9-eslik-ve-benzerlik-geometrik-donusumler.png",
+      "title": "Öteleme, yansıma ve dönme dönüşümleri",
+      "license": "own"
+    },
+    {
+      "file": "m9-eslik-ve-benzerlik-oklid-pisagor.png",
+      "title": "Dik üçgende Pisagor ve Öklid bağıntıları",
+      "license": "own"
+    },
+    {
+      "file": "m9-eslik-ve-benzerlik-tales-teoremi.png",
+      "title": "Temel orantı (Tales) teoremi",
+      "license": "own"
+    },
+    {
+      "file": "m9-eslik-ve-benzerlik-ucgenlerde-benzerlik.png",
+      "title": "Benzer üçgenlerde kenar, çevre ve alan oranları",
+      "license": "own"
+    },
+    {
+      "file": "m9-geometrik-sekiller-ikizkenar-simetri.png",
+      "title": "İkizkenar üçgende simetri ekseni (YA-Kİ)",
+      "license": "own"
+    },
+    {
+      "file": "m9-geometrik-sekiller-ucgen-esitsizligi.png",
+      "title": "Üçgen eşitsizliği: oluşan ve oluşmayan üçgen örneği",
+      "license": "own"
+    },
+    {
+      "file": "m9-geometrik-sekiller-ucgende-ic-dis-aci.png",
+      "title": "Üçgende iç açılar toplamı ve dış açı bağıntısı",
+      "license": "own"
+    },
+    {
+      "file": "m9-geometrik-sekiller-yardimci-elemanlar.png",
+      "title": "Üçgende açıortay, kenarortay ve yükseklik",
+      "license": "own"
+    },
+    {
+      "file": "m9-istatistiksel-arastirma-veri-dagilimi-sapma.png",
+      "title": "Aynı ortalamaya sahip küçük ve büyük standart sapmalı iki dağılım",
+      "license": "own"
+    },
+    {
+      "file": "m9-nicelikler-ve-degisimler-dogrusal-fonksiyon-egim.png",
+      "title": "Doğrusal fonksiyon grafiği, eğim ve başlangıç değeri",
+      "license": "own"
+    },
+    {
+      "file": "m9-nicelikler-ve-degisimler-mutlak-deger-v-grafik.png",
+      "title": "Mutlak değer fonksiyonunun V biçimli grafiği ve tepe noktası",
+      "license": "own"
+    },
+    {
+      "file": "m9-sayilar-ozdeslik-alan-modeli.png",
+      "title": "İki terimin toplamının karesi için alan modeli",
+      "license": "own"
+    },
+    {
+      "file": "m9-sayilar-sayi-kumeleri-aralik.png",
+      "title": "Gerçek sayılar kümesi Venn şeması ve sayı doğrusunda aralık gösterimi",
+      "license": "own"
+    },
+    {
+      "file": "m9-veriden-olasiliga-ornek-uzay-olasilik.png",
+      "title": "Olasılık ölçeği ve hilesiz zar örnek uzayı",
+      "license": "own"
+    }
+  ]
+}
