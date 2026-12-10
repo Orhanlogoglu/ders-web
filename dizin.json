@@ -867,6 +867,13 @@
 "m10-analitik-dogru": 20,
 "m10-analitik-nokta": 20
 },
+"m10-geometrik-sekiller": {
+"karma": 10,
+"m10-geometri-ucgende-alan": 20,
+"m10-trig-oranlar-ve-birim-cember": 20,
+"m10-trig-sinus-kosinus-teoremleri": 20,
+"m9-geometri-ucgende-yardimci-elemanlar": 20
+},
 "m10-istatistik": {
 "karma": 10,
 "m10-istatistik-iki-yonlu-tablo": 20

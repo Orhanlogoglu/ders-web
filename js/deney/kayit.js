@@ -10,6 +10,7 @@ export const DENEYLER = {
   constantAccelerationMotion: () => import("./deneyler/constantAccelerationMotion.js"),
   energyConservation: () => import("./deneyler/energyConservation.js"),
   uniformCircularMotion: () => import("./deneyler/uniformCircularMotion.js"),
+  heatAndTemperature: () => import("./deneyler/heatAndTemperature.js"),
 };
 
 export const deneyVarMi = (kimlik) => Object.hasOwn(DENEYLER, kimlik);
