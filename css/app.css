@@ -125,6 +125,7 @@ a.kart:active, .daire-dugme:active, .ok-dugme:not(:disabled):active, .kapsul:act
 .sahne { flex: 1; display: flex; justify-content: center; min-height: 0; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; }
 /* Tek ekran: sığmayan slayt, ölçü birimi (--u) küçültülerek sığdırılır (js/sigdir.js). */
 .sahne { --u: calc(var(--u0) * var(--olcek, 1)); }
+.sahne[data-genis] .slayt { max-width: calc(1100 * var(--u0)); }
 .slayt { width: 100%; max-width: calc(1100 * var(--u)); height: max-content; min-height: 100%; padding: var(--l); display: flex; flex-direction: column; gap: var(--m); overflow-wrap: anywhere; }
 .sunum-alt { display: flex; align-items: center; justify-content: space-between; gap: var(--m); min-height: var(--gezinme); }
 .ok-dugme { flex: none; width: var(--gezinme); height: var(--gezinme); border-radius: 50%; display: grid; place-items: center; padding: 0; cursor: pointer; background: var(--yuzey); border: var(--cizgi) solid var(--kenar); color: var(--vurgu); }

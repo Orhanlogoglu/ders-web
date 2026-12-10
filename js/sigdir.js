@@ -9,6 +9,9 @@ export function sigdir(sahne) {
   const u0 = Math.min(Math.max(Math.min(innerWidth / 1180, innerHeight / 820), TABAN_PX), 1.5);
   const alt = Math.min(1, Math.max(ALT, TABAN_PX / u0));
   const tasiyor = () => sahne.scrollHeight - sahne.clientHeight > 1;
+  // Yalnızca metinli slaytta (görsel, tuval, şekil yok) genişlik ölçekle daralmaz: satırlar uzun kalır, yükseklik azalır.
+  const metinli = !kok.querySelector("img, canvas, svg:not(.sg):not(.ok-sg)");
+  sahne.toggleAttribute("data-genis", metinli);
   let son = 1, bekle = 0, calisiyor = false;
 
   function uygula(s) { sahne.style.setProperty("--olcek", s.toFixed(3)); }
@@ -21,6 +24,8 @@ export function sigdir(sahne) {
       if (!tasiyor()) {
         for (let i = 0; i < 8; i++) { const m = (lo + hi) / 2; uygula(m); if (tasiyor()) hi = m; else lo = m; }
         uygula(lo);
+        // Doğrulama: ölçek değişince satır kırılması tekdüze olmayabilir; sığana kadar biraz daha küçült.
+        for (let g = 0; g < 14 && tasiyor() && lo > alt; g++) { lo = Math.max(alt, lo - 0.02); uygula(lo); }
       }
     }
     son = +sahne.style.getPropertyValue("--olcek") || 1;
