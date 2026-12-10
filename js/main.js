@@ -263,9 +263,16 @@ async function bankaSayfasi(uniteId) {
   if (!k) return ciz(`<main class="ekran"><header class="ust">${daireDugme("chevron.left", "Geri", 'href="#/"')}<div class="ust-metin"><h1>Soru bankası yok</h1><p>Bu ünite için soru bankası henüz web sürümünde yok.</p></div></header></main>`, null, "acik-zemin");
   const d = dersOfSinif(k.konum.sinif.id);
   const geri = `#/ders/${d.id}/${k.konum.sinif.id}/${uniteId}`;
+  const etkinlikler = etkinlikListesi(uniteId, (await etkinlikDizini())[uniteId]);
   const goster = () => {
-    uygulama.querySelector(".banka-icerik").innerHTML = listeHtml({ unite: uniteId, konular: k.konular, secim: k.secim, sorular: k.sorular, bankaUnitesi: k.b });
-    const yenile = async () => { k.sorular = await sorulariSec(k.b, k.konular.map((x) => x.ad), k.secim); goster(); };
+    const kap = uygulama.querySelector(".banka-icerik");
+    const eski = { panel: kap.querySelector(".banka-panel")?.scrollTop ?? 0, sonuc: kap.querySelector(".banka-sonuc")?.scrollTop ?? 0 };
+    kap.innerHTML = listeHtml({ unite: uniteId, konular: k.konular, secim: k.secim, sorular: k.sorular, etkinlikler, panelAcik: k.panelAcik });
+    kap.querySelector(".banka-panel").scrollTop = eski.panel;
+    if (k.kaydirmaSakla !== false) kap.querySelector(".banka-sonuc").scrollTop = eski.sonuc;
+    k.kaydirmaSakla = true;
+    kap.querySelector('[data-islem="panel"]')?.addEventListener("click", () => { k.panelAcik = !k.panelAcik; kap.querySelector(".banka-govde").classList.toggle("panel-acik", k.panelAcik); });
+    const yenile = async () => { k.kaydirmaSakla = false; k.sorular = await sorulariSec(k.b, k.konular.map((x) => x.ad), k.secim); goster(); };
     uygulama.querySelectorAll(".secim").forEach((bt) => bt.addEventListener("click", async () => {
       if (bt.dataset.grup === "disi") { k.secim.disi = !k.secim.disi; return yenile(); }
       const grup = { dosya: k.secim.dosyalar, zorluk: k.secim.zorluk, tur: k.secim.tur, kalip: k.secim.kalip, kaynak: k.secim.kaynak, durum: k.secim.durum }[bt.dataset.grup];
@@ -285,7 +292,6 @@ async function bankaSayfasi(uniteId) {
   ciz(`<main class="ekran sinif-ekrani banka-ekrani" style="--alan:${alanRengi(k.konum.unite.field)}">
     <header class="ust">${daireDugme("chevron.left", "Ünite", `href="${geri}"`)}
       <div class="ust-metin"><h1 class="orta">Soru bankası</h1><p class="program">${kac(k.konum.sinif.title)} · ${satirIci(k.konum.unite.title)}</p></div></header>
-    ${etkinlikListesi(uniteId, (await etkinlikDizini())[uniteId])}
     <div class="banka-icerik"></div></main>`, d.renk, "acik-zemin");
   goster();
 }

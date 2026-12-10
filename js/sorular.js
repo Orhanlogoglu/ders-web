@@ -16,9 +16,8 @@ const ROMEN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII"];
 /** Seçime uyan sorular: dosyalar verilen sırada (konular, sonra karma), her dosyada dosyadaki sırada. */
 export async function sorulariSec(bankaUnitesi, dosyalar, secim) {
   const gelen = await Promise.all(dosyalar.map(async (ad) => ({ ad, d: await soruDosyasi(bankaUnitesi, ad) })));
-  const liste = [];
+  const tum = [], sayilar = {};
   for (const { ad, d } of gelen) {
-    if (secim.dosyalar.size && !secim.dosyalar.has(ad)) continue;
     for (const q of d.questions) {
       if (!(secim.disi ? q.verified && !q.enrichment : gorunur(q))) continue;
       if (secim.zorluk.size && !secim.zorluk.has(q.difficulty)) continue;
@@ -26,50 +25,61 @@ export async function sorulariSec(bankaUnitesi, dosyalar, secim) {
       if (secim.kalip.size && !kaliplari(q).some((k) => secim.kalip.has(k))) continue;
       if (secim.kaynak.size && !secim.kaynak.has(q.similarTo || q.source === "ÖSYM tarzı" ? "osym" : "ozgun")) continue;
       if (secim.durum.size) {
-        const r = soruSonucu(q.id), d = r === undefined ? "yeni" : r ? "dogru" : "yanlis";
-        if (!secim.durum.has(d)) continue;
+        const r = soruSonucu(q.id), dd = r === undefined ? "yeni" : r ? "dogru" : "yanlis";
+        if (!secim.durum.has(dd)) continue;
       }
       if (secim.ara) {
         const m = [q.story, q.stem, ...(q.statements ?? []), ...(q.options ?? [])].join(" ").toLocaleLowerCase("tr");
         if (!secim.ara.toLocaleLowerCase("tr").split(/\s+/).every((k) => m.includes(k))) continue;
       }
-      liste.push({ dosya: ad, q });
+      sayilar[ad] = (sayilar[ad] ?? 0) + 1;
+      tum.push({ dosya: ad, q });
     }
   }
+  const liste = secim.dosyalar.size ? tum.filter((x) => secim.dosyalar.has(x.dosya)) : tum;
+  liste.sayilar = sayilar; // her konudaki (konu süzgeci hariç) eşleşen soru sayısı
   return liste;
 }
 
 const ozet = (q) => {
-  const m = (q.stem || q.story || "").replace(/<\/?u>|[*]|_\{|\}/g, "");
-  return m.length > 110 ? m.slice(0, 108) + "…" : m;
+  const m = (q.story || q.stem || "").replace(/<\/?u>|[*]|_\{|\}/g, "");
+  return m.length > 150 ? m.slice(0, 148) + "…" : m;
 };
 const rozet = (q) => (ZORLUK[q.difficulty] ? `<span class="zorluk-rozeti ${ZORLUK[q.difficulty][1]}">${ZORLUK[q.difficulty][0]}</span>` : "");
 
-/** Süzgeç düğmeleri: tek düğme = bir değeri aç/kapat; "Hepsi" boşaltır. */
-const dugme = (grup, deger, ad, secili) => `<button class="kapsul secim ${secili ? "secili" : ""}" data-grup="${grup}" data-deger="${kac(deger)}" aria-pressed="${secili}">${kac(ad)}</button>`;
+/** Süzgeç düğmeleri: tek düğme = bir değeri aç/kapat. */
+const dugme = (grup, deger, ad, secili, sayi) => `<button class="kapsul secim ${secili ? "secili" : ""}" data-grup="${grup}" data-deger="${kac(deger)}" aria-pressed="${secili}">${kac(ad)}${sayi !== undefined ? ` <small>${sayi}</small>` : ""}</button>`;
+const SEKIL_ADI = { oncullu: "Öncüllü", sekilli: "Şekilli", grafikli: "Grafikli", seri: "Seri" };
 
-export function listeHtml({ unite, konular, secim, sorular, geri, bankaUnitesi }) {
-  const zorluklar = [1, 2, 3].map((z) => dugme("zorluk", z, ZORLUK[z][0], secim.zorluk.has(z))).join("");
-  const turler = Object.entries(TUR).map(([k, ad]) => dugme("tur", k, ad, secim.tur.has(k))).join("");
-  const kaliplar = Object.entries(KALIP).map(([k, ad]) => dugme("kalip", k, ad, secim.kalip.has(k))).join("");
-  const kaynaklar = Object.entries(KAYNAK).map(([k, ad]) => dugme("kaynak", k, ad, secim.kaynak.has(k))).join("");
-  const durumlar = Object.entries(DURUM).map(([k, ad]) => dugme("durum", k, ad, secim.durum.has(k))).join("");
-  const dosyalar = konular.map((k) => dugme("dosya", k.ad, k.baslik, secim.dosyalar.has(k.ad))).join("");
-  const satirlar = sorular.map((s, i) => `<a class="kart soru-satiri" href="#/soru/${unite}/${i}">
-      <span class="rakam-rozeti dolu">${i + 1}</span><span class="soru-ozet">${satirIci(ozet(s.q))}</span>
-      <span class="soru-etiket">${rozet(s.q)}${TUR[s.q.questionType] ? `<small>${TUR[s.q.questionType]}</small>` : ""}</span></a>`).join("");
-  return `<div class="banka-suzgec">
-      <div class="suzgec-satir"><b>Konu</b><div class="kapsullar">${dosyalar}</div></div>
-      <div class="suzgec-satir"><b>Zorluk</b><div class="kapsullar">${zorluklar}</div></div>
-      <div class="suzgec-satir"><b>Tür</b><div class="kapsullar">${turler}</div></div>
-      <div class="suzgec-satir"><b>Kalıp</b><div class="kapsullar">${kaliplar}</div></div>
-      <div class="suzgec-satir"><b>Kaynak</b><div class="kapsullar">${kaynaklar}</div></div>
-      <div class="suzgec-satir"><b>Durum</b><div class="kapsullar">${durumlar}</div></div>
-      <div class="suzgec-satir"><b>Ara</b><div class="kapsullar"><input type="search" class="suzgec-ara" placeholder="Sorularda ara (örn. transformatör)" value="${kac(secim.ara ?? "")}" aria-label="Sorularda ara">
-        <button class="kapsul secim ${secim.disi ? "secili" : ""}" data-grup="disi" data-deger="1" aria-pressed="${!!secim.disi}">Program dışı soruları da göster</button>
-        <button class="kapsul" data-islem="temizle">Süzgeçleri temizle</button></div></div></div>
-    <p class="banka-sayi" role="status">${sorular.length} soru${sorular.length ? "" : " — seçime uyan soru yok"}</p>
-    <div class="soru-listesi">${satirlar}</div>`;
+/** İki bölmeli soru bankası: solda süzgeç paneli (kendi içinde kayar), sağda kart ızgarası (kendi içinde kayar). */
+export function listeHtml({ unite, konular, secim, sorular, etkinlikler = "", panelAcik = false }) {
+  const grup = (baslik, ic) => `<section class="p-grup"><h3>${baslik}</h3>${ic}</section>`;
+  const say = sorular.sayilar ?? {};
+  const konuOge = (k) => `<button class="konu-oge secim ${secim.dosyalar.has(k.ad) ? "secili" : ""}" data-grup="dosya" data-deger="${kac(k.ad)}" aria-pressed="${secim.dosyalar.has(k.ad)}"><span>${satirIci(k.baslik)}</span><small>${say[k.ad] ?? 0}</small></button>`;
+  const panel = `<aside class="banka-panel" aria-label="Süzgeçler">
+      <input type="search" class="suzgec-ara" placeholder="Sorularda ara…" value="${kac(secim.ara ?? "")}" aria-label="Sorularda ara">
+      ${grup("Konu", `<div class="p-konular">${konular.map(konuOge).join("")}</div>`)}
+      ${grup("Zorluk", `<div class="kapsullar">${[1, 2, 3].map((z) => dugme("zorluk", z, ZORLUK[z][0], secim.zorluk.has(z))).join("")}</div>`)}
+      ${grup("Tür", `<div class="kapsullar">${Object.entries(TUR).map(([k, ad]) => dugme("tur", k, ad, secim.tur.has(k))).join("")}</div>`)}
+      ${grup("Kalıp", `<div class="kapsullar">${Object.entries(KALIP).map(([k, ad]) => dugme("kalip", k, ad, secim.kalip.has(k))).join("")}</div>`)}
+      ${grup("Kaynak", `<div class="kapsullar">${Object.entries(KAYNAK).map(([k, ad]) => dugme("kaynak", k, ad, secim.kaynak.has(k))).join("")}</div>`)}
+      ${grup("Durum", `<div class="kapsullar">${Object.entries(DURUM).map(([k, ad]) => dugme("durum", k, ad, secim.durum.has(k))).join("")}</div>`)}
+      <div class="p-alt"><button class="kapsul secim ${secim.disi ? "secili" : ""}" data-grup="disi" data-deger="1" aria-pressed="${!!secim.disi}">Program dışı da göster</button>
+        <button class="kapsul" data-islem="temizle">Temizle</button></div></aside>`;
+  let dogru = 0, yanlis = 0;
+  for (const s of sorular) { const r = soruSonucu(s.q.id); if (r === true) dogru++; else if (r === false) yanlis++; }
+  const kartlar = sorular.map((s, i) => {
+    const r = soruSonucu(s.q.id);
+    const etiket = kaliplari(s.q).map((k) => `<span class="sk-kalip">${SEKIL_ADI[k]}</span>`).join("");
+    return `<a class="kart soru-karti ${r === true ? "cozuldu" : r === false ? "yanlisti" : ""}" href="#/soru/${unite}/${i}">
+      <div class="sk-ust"><span class="rakam-rozeti dolu">${i + 1}</span>${rozet(s.q)}${TUR[s.q.questionType] ? `<small>${TUR[s.q.questionType]}</small>` : ""}<span class="sk-durum" aria-label="${r === true ? "Doğru çözüldü" : r === false ? "Yanlış cevaplandı" : ""}">${r === true ? "✓" : r === false ? "✗" : ""}</span></div>
+      <p class="sk-ozet">${satirIci(ozet(s.q))}</p>${etiket ? `<div class="sk-alt">${etiket}</div>` : ""}</a>`;
+  }).join("");
+  return `<div class="banka-govde ${panelAcik ? "panel-acik" : ""}">${panel}
+    <section class="banka-sonuc"><div class="sonuc-ust"><button class="kapsul panel-dugme" data-islem="panel">Süzgeçler</button>
+      <p class="banka-sayi" role="status"><b>${sorular.length}</b> soru${sorular.length ? "" : " — seçime uyan soru yok"}${dogru + yanlis ? ` · <span class="d">${dogru} doğru</span> · <span class="y">${yanlis} yanlış</span>` : ""}</p></div>
+      ${etkinlikler}
+      <div class="soru-izgara">${kartlar}</div></section></div>`;
 }
 
 /** Tek soru: öykü, öncüller, kök, görsel/grafik, seçenekler; işaretleyince doğru/yanlış, çözüm adım adım. */

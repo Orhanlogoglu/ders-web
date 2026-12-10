@@ -25,9 +25,7 @@ const sayiYaz = (n) => {
 
 export function listeHtml(birimId, liste) {
   if (!liste?.length) return "";
-  return `<section class="etkinlik-bolum"><h2>Köprü kurma etkinlikleri</h2>
-    <p class="etkinlik-not">Açık uçlu etkinlikler: veriden tabloya, grafiğe ve matematiksel modele.</p>
-    <div class="etkinlik-kartlar">${liste.map((e) => `<a class="kart etkinlik-karti" href="#/etkinlik/${e.id}"><b>${satirIci(e.baslik)}</b><small>${kac(e.kazanim)} · ${kac(e.sure)} dk</small></a>`).join("")}</div></section>`;
+  return `<div class="etkinlik-serit"><b>Köprü kurma</b>${liste.map((e) => `<a class="kart etkinlik-karti" href="#/etkinlik/${e.id}" title="${kac(e.baslik)}"><span>${satirIci(e.baslik)}</span><small>${kac(e.kazanim)} · ${kac(e.sure)} dk</small></a>`).join("")}</div>`;
 }
 
 // ── aşamalar ────────────────────────────────────────────────────
