@@ -1,6 +1,7 @@
 import { DERSLER, ders, dersOfSinif, siniflar, dizin, konu, mufredat } from "./content.js";
 import { slaytCiz } from "./slides/index.js";
 import { satirIci, kac } from "./richtext.js";
+import { ac as geriBildirimAc } from "./geribildirim.js";
 import { sonDers, sonDersYaz, konuIlerleme, konuIlerlemeYaz } from "./state.js";
 
 const uygulama = document.getElementById("app");
@@ -52,12 +53,16 @@ async function konuSayfasi(konuId, indeks) {
   konuIlerlemeYaz(konuId, i);
   const { html, baglan } = slaytCiz(k.slides[i]);
   ciz(`<div class="sunum">
-    <header class="sunum-ust"><a class="geri" href="#/ders/${d.id}/${sinif?.id ?? ""}">‹ ${kac(k.title)}</a><span class="sayac">${i + 1} / ${n}</span></header>
+    <header class="sunum-ust"><a class="geri" href="#/ders/${d.id}/${sinif?.id ?? ""}">‹ ${kac(k.title)}</a><span class="sayac">${i + 1} / ${n}</span><button class="dugme ikincil kucuk" data-islem="geri-bildirim">Geri bildirim</button></header>
     <div class="ilerleme"><i style="width:${((i + 1) / n) * 100}%"></i></div>
     <article class="slayt tur-${k.slides[i].type}">${html}</article>
     <footer class="sunum-alt"><button class="dugme ikincil" data-git="${i - 1}" ${i === 0 ? "disabled" : ""}>‹ Önceki</button>
       <button class="dugme" data-git="${i + 1}" ${i === n - 1 ? "disabled" : ""}>Sonraki ›</button></footer></div>`, d.renk);
   baglan?.(uygulama.querySelector(".slayt"));
+  uygulama.querySelector('[data-islem="geri-bildirim"]').addEventListener("click", () => geriBildirimAc({
+    ders: d.ad, sinif: sinif?.title ?? "", konu: k.title, slayt: i + 1, toplam: n,
+    baslik: (k.slides[i].title ?? "").replace(/[*_]|<\/?u>/g, ""), adres: location.href,
+  }));
   const git = (j) => { if (j >= 0 && j < n) location.hash = `#/konu/${konuId}/${j}`; };
   uygulama.querySelectorAll("[data-git]").forEach((b) => b.addEventListener("click", () => git(+b.dataset.git)));
   konuSayfasi.klavye = (e) => {

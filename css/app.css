@@ -88,3 +88,13 @@ th { background:#eef2f9; color:var(--ders-rengi); }
 .anlatim { margin-top:16px; }
 em { font-style:italic; } sub { font-size:.7em; }
 @media (prefers-reduced-motion:reduce) { * { transition:none !important; } }
+
+.dugme.kucuk { padding:5px 14px; font-size:.8em; }
+.sunum-ust { gap:12px; } .sunum-ust .sayac { margin-left:auto; }
+dialog.geribildirim { width:min(480px,92vw); border:0; border-radius:20px; padding:22px; box-shadow:0 12px 40px #0005; }
+dialog.geribildirim::backdrop { background:#0007; }
+.geribildirim h3 { margin:0 0 4px; color:var(--ders-rengi); }
+.geribildirim label { display:grid; gap:4px; margin-top:12px; font-weight:600; }
+.geribildirim select,.geribildirim textarea { font:inherit; padding:8px 10px; border:1px solid var(--cizgi); border-radius:10px; }
+.geribildirim .dugmeler { display:flex; justify-content:flex-end; gap:10px; margin-top:16px; }
+.geribildirim .durum { color:#1f6b3a; min-height:1.4em; margin:8px 0 0; }
