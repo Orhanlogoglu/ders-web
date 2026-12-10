@@ -707,3 +707,5 @@ table.adimli tr.simdiki td:first-child { box-shadow: inset 4px 0 0 var(--vurgu);
   body.yazdirma .kitap-soru { margin-bottom: 8mm; }
   body.yazdirma .kitap-metin .soru-sekil img { max-height: 55mm; }
 }
+
+.kitap-secenek:disabled { cursor: default; opacity: 1; color: inherit; }

@@ -299,7 +299,7 @@ async function bankaSayfasi(uniteId) {
       const T = Math.max(1, Math.ceil(k.sorular.length / k.adet));
       const alan = document.createElement("div");
       alan.id = "yazdir-alan";
-      alan.innerHTML = Array.from({ length: T }, (_, p) => kitapHtml(k.sorular, { sayfa: p, adet: k.adet, bankaUnitesi: k.b, baslik: `${k.konum.unite.title} · Soru bankası`, cevaplar: k.cevaplar, secilen: k.secilen, unite: uniteId }).html).join("").replace(/ loading="lazy"/g, "");
+      alan.innerHTML = Array.from({ length: T }, (_, p) => kitapHtml(k.sorular, { sayfa: p, adet: k.adet, bankaUnitesi: k.b, baslik: `${k.konum.unite.title} · Soru bankası`, cevaplar: k.cevaplar, secilen: k.cevaplar ? k.secilen : {}, unite: uniteId }).html).join("").replace(/ loading="lazy"/g, "");
       document.body.append(alan);
       document.body.classList.add("yazdirma");
       await Promise.all([...alan.querySelectorAll("img")].map((im) => (im.complete ? 0 : new Promise((r) => { im.onload = im.onerror = r; }))));
@@ -312,11 +312,15 @@ async function bankaSayfasi(uniteId) {
       if (k.cevaplar) for (const s of k.sorular) { const i = k.secilen[s.q.id]; if (i !== undefined) soruSonucuYaz(s.q.id, i === s.q.answerIndex); }
       goster();
     });
+    // Şık işaretlenince hemen doğru/yanlış gösterilir (çözüm açılmaz); sonuç "Doğrularım/Yanlışlarım" için kaydedilir.
     kap.querySelectorAll(".kitap-secenek").forEach((bt) => bt.addEventListener("click", () => {
-      if (k.cevaplar) return;
       const id = bt.dataset.soru, i = +bt.dataset.i;
-      if (k.secilen[id] === i) delete k.secilen[id]; else k.secilen[id] = i;
-      bt.closest(".kitap-sec").querySelectorAll(".kitap-secenek").forEach((x) => x.classList.toggle("secili", k.secilen[id] === +x.dataset.i));
+      if (k.cevaplar || k.secilen[id] !== undefined) return;
+      const s = k.sorular.find((x) => x.q.id === id);
+      if (!s) return;
+      k.secilen[id] = i;
+      soruSonucuYaz(id, i === s.q.answerIndex);
+      goster();
     }));
     kap.querySelector('[data-islem="panel"]')?.addEventListener("click", () => { k.panelAcik = !k.panelAcik; kap.querySelector(".banka-govde").classList.toggle("panel-acik", k.panelAcik); });
     const yenile = async () => { k.kaydirmaSakla = false; k.sayfa = 0; k.sorular = await sorulariSec(k.b, k.konular.map((x) => x.ad), k.secim); goster(); };

@@ -93,7 +93,7 @@ const kitapSoru = (s, no, bankaUnitesi, cevaplar, secilen) => {
   const sec = secilen[q.id];
   return `<article class="kitap-soru" data-id="${kac(q.id)}"><a class="kitap-no" href="#/soru/${s.unite}/${no}" title="Tek soru ve çözüm">${no + 1}.</a>
     <div class="kitap-metin">${q.story ? `<div class="soru-hikaye">${paragraflar(q.story)}</div>` : ""}${oncul}<p class="soru-kok">${satirIci(q.stem)}</p>${sekil}${grafik}
-    <div class="kitap-sec">${q.options.map((o, i) => `<button class="kitap-secenek ${sec === i ? "secili" : ""} ${cevaplar ? (i === q.answerIndex ? "dogru" : sec === i ? "yanlis" : "") : ""}" data-soru="${kac(q.id)}" data-i="${i}"><b>${"ABCDE"[i]})</b><span>${satirIci(o)}</span></button>`).join("")}</div></div></article>`;
+    <div class="kitap-sec">${q.options.map((o, i) => `<button class="kitap-secenek ${sec === i && !cevaplar && sec === q.answerIndex ? "" : ""} ${cevaplar || sec !== undefined ? (i === q.answerIndex ? "dogru" : sec === i ? "yanlis" : "") : ""}" ${sec !== undefined || cevaplar ? "disabled" : ""} data-soru="${kac(q.id)}" data-i="${i}"><b>${"ABCDE"[i]})</b><span>${satirIci(o)}</span></button>`).join("")}</div></div></article>`;
 };
 export function kitapHtml(sorular, { sayfa, adet, bankaUnitesi, baslik, cevaplar, secilen, unite }) {
   const toplamSayfa = Math.max(1, Math.ceil(sorular.length / adet)), p = Math.min(Math.max(0, sayfa), toplamSayfa - 1);
