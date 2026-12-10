@@ -252,7 +252,7 @@ function kabukKur(kap, modul) {
   function grafikPanelHtml() {
     const gs = tanim.grafikler, i = Math.min(Math.max(grafikNo, 0), gs.length - 1), g = gs[i];
     const nokta = oturum.noktalar(g), uyum = oturum.enUygun(g);
-    const cipler = gs.length > 1 ? `<div class="dn-cipler">${gs.map((x, j) => `<button class="dn-cip${j === i ? " secili" : ""}" data-g="${j}" aria-pressed="${j === i}">${kac(duzMetin(grafikBasligi(tanim, x)))}</button>`).join("")}</div>` : "";
+    const cipler = gs.length > 1 ? `<div class="dn-cipler">${gs.map((x, j) => `<button class="dn-cip${j === i ? " secili" : ""}" data-g="${j}" aria-pressed="${j === i}" aria-label="${kac(duzMetin(grafikBasligi(tanim, x)))}">${satirIci(grafikBasligi(tanim, x))}</button>`).join("")}</div>` : "";
     const genislik = Math.max(300, Math.round(panelKap.clientWidth || 440));
     const svg = grafikSvg({ genislik, nokta, uyum: doguGoster ? uyum : null, xEtiket: eksenEtiketi(tanim, g.x, g.xDonusum), yEtiket: eksenEtiketi(tanim, g.y, g.yDonusum) });
     const birim = egimBirimi(tanim, g);

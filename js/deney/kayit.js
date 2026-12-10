@@ -13,6 +13,7 @@ export const DENEYLER = {
   heatAndTemperature: () => import("./deneyler/heatAndTemperature.js"),
   phaseChange: () => import("./deneyler/phaseChange.js"),
   iceWaterMix: () => import("./deneyler/iceWaterMix.js"),
+  thermalEquilibrium: () => import("./deneyler/thermalEquilibrium.js"),
 };
 
 export const deneyVarMi = (kimlik) => Object.hasOwn(DENEYLER, kimlik);
