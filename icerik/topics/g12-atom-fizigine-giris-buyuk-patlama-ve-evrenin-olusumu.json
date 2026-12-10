@@ -1,0 +1,375 @@
+{
+  "id": "g12-atom-fizigine-giris-buyuk-patlama-ve-evrenin-olusumu",
+  "title": "Büyük Patlama ve Evrenin Oluşumu",
+  "reviewed": false,
+  "slides": [
+    {
+      "type": "title",
+      "title": "Büyük Patlama ve Evrenin Oluşumu",
+      "subtitle": "Evrenin başlangıcından atomlara",
+      "image": "g12-atom-fizigine-giris-derin-alan.jpg"
+    },
+    {
+      "type": "imageText",
+      "title": "Uzaklara bakmak, geçmişe bakmaktır",
+      "body": "Gökyüzünün çok küçük bir parçasına uzun süre bakan teleskoplar binlerce gökada görür. Bu gökadalardan gelen ışık yola milyarlarca yıl önce çıkmıştır.\n\nGökbilimciler bu ışığı inceleyerek evrenin bir başlangıcı olup olmadığını ve nasıl değiştiğini araştırır."
+    },
+    {
+      "type": "steps",
+      "title": "Büyük patlama teorisi",
+      "steps": [
+        "**Başlangıç:** evren yaklaşık 13,8 milyar yıl önce çok sıcak ve çok yoğun bir hâlden genişlemeye başladı.",
+        "**Genişleme:** uzayın kendisi genişler; gökadalar arasındaki uzaklıklar zamanla artar.",
+        "**Soğuma:** evren genişledikçe soğudu; parçacıklar, çekirdekler ve atomlar sırayla oluşabildi.",
+        "**Patlama değil:** boş uzayın bir noktasında olan bir patlama değildir; genişleme her yerde birlikte olur.",
+        "**İlk öneriler:** Georges Lemaître 1927'de genişleyen evreni, 1931'de evrenin çok yoğun bir başlangıçtan doğduğunu önerdi."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: Doppler olayı",
+      "recallFrom": [
+        "g12-dalga-mekanigi-dalgalarda-kirinim-girisim"
+      ],
+      "steps": [
+        "Kaynak yaklaşırken dalga tepeleri sıkışır: dalga boyu kısalır, algılanan frekans artar.",
+        "Kaynak uzaklaşırken dalga boyu uzar, algılanan frekans azalır.",
+        "Işıkta da aynısı olur: uzaklaşan gökadaların ışığı kırmızıya, yaklaşanlarınki maviye kayar.",
+        "Kaynağın yaydığı frekans değişmez; değişen, gözlemcinin algıladığı frekanstır."
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "Hubble Yasası: uzaklık ve uzaklaşma hızı",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Uzaklık (milyon ışık yılı)",
+        "yLabel": "Uzaklaşma hızı (km/s)",
+        "series": [
+          {
+            "name": "Gökadalar",
+            "points": [
+              [
+                50,
+                1100
+              ],
+              [
+                120,
+                2500
+              ],
+              [
+                200,
+                4300
+              ],
+              [
+                280,
+                5900
+              ],
+              [
+                350,
+                7600
+              ],
+              [
+                450,
+                9500
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false,
+        "xStep": 50,
+        "yStep": 2000,
+        "note": "Örnek veri (gerçek ölçüm değildir). Her nokta bir gökada. Edwin Hubble 1929'da uzak gökadaların bizden uzaklaştığını, daha uzaktakilerin daha hızlı uzaklaştığını gösterdi."
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Teoriyi destekleyen gözlemler",
+      "steps": [
+        "**Kırmızıya kayma:** uzak gökadaların spektrum çizgileri uzun dalga boylarına kaymıştır: gökadalar uzaklaşır.",
+        "**Hubble Yasası:** daha uzaktaki gökadalar bizden daha hızlı uzaklaşır; evren genişlemektedir.",
+        "**Kozmik mikrodalga arka plan ışıması:** her yönden gelen zayıf ışıma; sıcak genç evrenden kalan iz (1965).",
+        "**Hafif elementler:** evrendeki maddenin çoğu hidrojen ve helyumdur; oranlar teorinin öngörüsüne uyar."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Evrenin bebeklik fotoğrafı",
+      "image": "g12-atom-fizigine-giris-kozmik-mikrodalga.jpg",
+      "body": "Kozmik mikrodalga arka plan ışıması, evren yaklaşık 380 000 yaşındayken atomlar oluşup ışık serbestçe yayılmaya başladığında salınan ışımadır.\n\nUydularla çıkarılan haritalardaki çok küçük sıcaklık farkları, sonradan gökadaların oluşacağı yoğunluk farklarını gösterir."
+    },
+    {
+      "type": "steps",
+      "title": "Evrenin oluşumu ve geleceği: farklı teoriler",
+      "steps": [
+        "**Kararlı durum teorisi:** evrenin başlangıcı yoktur; genişledikçe yeni madde oluşur, evren hep aynı görünür.",
+        "**Neden geride kaldı?** Kozmik arka plan ışımasını ve evrenin geçmişte farklı olduğunu açıklayamadı.",
+        "**Sürekli genişleme:** evren sonsuza dek genişler ve soğur; gözlemler genişlemenin hızlandığını gösteriyor.",
+        "**Büyük çöküş:** genişleme bir gün durur, evren yeniden büzülür.",
+        "**Bugün:** gözlemlerle en çok desteklenen teori büyük patlamadır; evrenin geleceği hâlâ araştırılıyor."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Etkinlik: balonla genişleyen evren modeli",
+      "steps": [
+        "**Malzeme:** balon, keçeli kalem, ip ve cetvel.",
+        "**Yöntem:** az şişirilmiş balonun üzerine noktalar çizin; noktalar arasındaki uzaklıkları ölçün.",
+        "**Değişken:** balonun şişirilme miktarı; noktalar aynı kalır.",
+        "**Gözlem:** balon şişince her nokta ötekilerden uzaklaşır; uzak noktalar arasındaki uzaklık daha çok artar.",
+        "**Sonuç:** yüzeyde merkez yoktur. Modelin sınırı: gerçekte gökadalar genişlemeyle büyümez."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Araştırma ve rapor: teoriyi destekleyen çalışmalar",
+      "steps": [
+        "**Konu:** büyük patlama teorisini destekleyen bir çalışma seçin (ör. Hubble'ın gözlemleri, kozmik arka plan ışıması).",
+        "**Kaynak:** bilim kurumlarının ve üniversitelerin yayınlarını kullanın; kaynaklarınızı listeleyin.",
+        "**Rapor:** çalışmanın sorusu, yöntemi, bulgusu ve teoriye katkısı.",
+        "**Sunum:** raporunuzu sınıfta sunun; bulguları farklı teorilerle karşılaştırın."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: atom ve çekirdek",
+      "recallFrom": [
+        "g12-atom-fizigine-giris-atom-kavraminin-tarihsel",
+        "g9-kuvvet-ve-hareket-dogadaki-temel-kuvvetler"
+      ],
+      "steps": [
+        "Atomun kütlesinin neredeyse tamamı çekirdektedir; elektronlar çekirdeğin çevresinde dolanır.",
+        "Ölçülen bütün yükler en küçük bir yükün (temel yük, *e*) tam katlarıdır.",
+        "Güçlü nükleer kuvvet atom çekirdeğindeki proton ve nötronları bir arada tutar."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Standart model: maddenin temel parçacıkları ve kuvvet taşıyıcılar",
+      "image": "g12-atom-fizigine-giris-standart-model.png",
+      "body": ""
+    },
+    {
+      "type": "steps",
+      "title": "Atom altı parçacıklar",
+      "steps": [
+        "**Temel parçacık:** daha küçük parçalardan oluştuğu bilinmeyen parçacık: kuarklar, leptonlar, bozonlar.",
+        "**Kuark:** altı çeşidi var; yükleri temel yükün kesirleri (+2/3 *e* ya da −1/3 *e*); tek başına bulunmaz.",
+        "**Lepton:** elektron, müon, tau ve üç nötrino; güçlü kuvvetten etkilenmez.",
+        "**Hadron:** kuarklardan oluşur. Baryon üç kuarktan (proton, nötron), mezon bir kuark ve bir antikuarktan.",
+        "**Kuvvet taşıyıcılar:** foton, gluon, W ve Z bozonları parçacıklar arasındaki etkileşimi taşır.",
+        "**Higgs bozonu:** temel parçacıkların kütle kazanmasıyla ilişkili alanın parçacığı; 2012'de CERN'de gözlendi."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Kuarklardan proton ve nötron",
+      "formula": "Proton (uud): +2/3 + 2/3 − 1/3 = +1",
+      "notes": [
+        "u: yukarı kuark, yükü +2/3 *e*",
+        "d: aşağı kuark, yükü −1/3 *e*",
+        "Nötron (udd): +2/3 − 1/3 − 1/3 = 0",
+        "Antikuarkın yükü kuarkınkinin zıttıdır: ū için −2/3 *e*, d̄ için +1/3 *e*."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Dört temel kuvvet",
+      "steps": [
+        "**Güçlü nükleer kuvvet:** kuarkları ve çekirdekteki nükleonları bir arada tutar; menzili çekirdek kadar. Taşıyıcısı gluon.",
+        "**Elektromanyetik kuvvet:** yüklü parçacıklar arasında; elektronu çekirdeğe bağlar. Taşıyıcısı foton, menzili sonsuz.",
+        "**Zayıf nükleer kuvvet:** beta bozunmasından sorumludur; menzili çok kısa. Taşıyıcıları W ve Z bozonları.",
+        "**Kütle çekim kuvveti:** kütleler arasında; en zayıfı ama menzili sonsuz. Gezegenleri ve gökadaları bir arada tutar.",
+        "**Büyüklük sırası:** güçlü > elektromanyetik > zayıf > kütle çekim."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Elektrozayıf birleşme",
+      "steps": [
+        "Elektromanyetik ve zayıf kuvvet ilk bakışta çok farklıdır: biri sonsuz menzilli, öteki çok kısa menzilli.",
+        "Abdus Salam, Sheldon Lee Glashow ve Steven Weinberg, ikisinin tek bir elektrozayıf kuvvetin iki görünümü olduğunu gösterdi.",
+        "Bu çalışmaları için 1979 Nobel Fizik Ödülü'nü paylaştılar.",
+        "Kuram W ve Z bozonlarını öngördü; bu parçacıklar 1983'te CERN'de gözlendi.",
+        "Evrenin ilk anlarındaki çok yüksek enerjilerde iki kuvvet birleşik hâldeydi."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Korunum yasaları",
+      "steps": [
+        "Parçacık tepkimelerinde enerji, momentum ve elektrik yükü her zaman korunur.",
+        "Baryon sayısı korunur: tepkimeden önceki ve sonraki baryon sayıları aynıdır.",
+        "Lepton sayısı korunur: tepkimeden önceki ve sonraki toplam lepton sayısı aynıdır (karşıt lepton eksi sayılır).",
+        "Nötron bozunması n → p + e⁻ + ν̄: yük 0 → (+1) + (−1) + 0 = 0.",
+        "Korunum yasalarından birini bozan bir tepkime doğada gerçekleşmez."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Maddenin oluşumu: evren soğudukça parçacıklar adım adım birleşti",
+      "image": "g12-atom-fizigine-giris-madde-olusumu.png",
+      "body": ""
+    },
+    {
+      "type": "steps",
+      "title": "Kuarklardan atomlara",
+      "steps": [
+        "İlk anlarda evren çok sıcaktı; kuarklar, gluonlar, leptonlar ve fotonlar serbestçe dolaşıyordu.",
+        "Evren soğuyunca kuarklar güçlü kuvvetle birleşip proton ve nötronları oluşturdu.",
+        "İlk birkaç dakikada proton ve nötronlar birleşip hafif çekirdekleri, çoğunlukla helyumu oluşturdu.",
+        "Yaklaşık 380 000 yıl sonra elektronlar çekirdeklere bağlandı: ilk atomlar oluştu.",
+        "Kütle çekim gaz bulutlarını topladı; yıldızlar ve gökadalar doğdu.",
+        "Daha ağır elementler yıldızların içinde füzyonla ve yıldız patlamalarında oluştu."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Madde ve antimadde",
+      "steps": [
+        "**Karşıt parçacık:** her parçacığın kütlesi aynı, yükü zıt bir karşıt parçacığı vardır.",
+        "**Pozitron:** elektronun karşıt parçacığı, yükü +*e*. Dirac'ın kuramı öngördü; Anderson 1932'de gözledi.",
+        "**Antiproton ve antinötron:** antiproton −*e* yüklüdür; yüksüz nötronun da karşıt parçacığı (antinötron) vardır.",
+        "**Yok olma:** parçacık ile karşıt parçacığı karşılaşınca yok olur; kütleleri enerjiye dönüşür.",
+        "**Çift oluşumu:** yeterince enerjili bir gama fotonu bir çekirdeğin yakınında elektron–pozitron çiftine dönüşebilir.",
+        "**Açık soru:** evrende madde neden antimaddeden çok daha fazla? Bu soru hâlâ araştırılıyor."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: antiprotonun yükü",
+      "lead": "Antiproton iki yukarı antikuark (ū) ve bir aşağı antikuarktan (d̄) oluşur. Antiprotonun yükü nedir? Bir protonla karşılaşırsa ne olur?",
+      "steps": [
+        "Antikuarkların yükleri kuarklarınkinin zıttıdır: ū için −2/3 *e*, d̄ için +1/3 *e*.",
+        "Toplam yük: (−2/3) + (−2/3) + (+1/3) = −1, yani −*e*.",
+        "Antiprotonun kütlesi protonunkine eşit, yükü zıttır.",
+        "Proton ile karşılaşırsa ikisi de yok olur; enerji açığa çıkar (çoğunlukla fotonlar ya da başka parçacıklar)."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: hangi tepkime olabilir?",
+      "lead": "Aşağıdaki iki tepkimeden hangisi elektrik yükünün korunumuna uyar? I. e⁻ + e⁺ → γ + γ   II. γ → e⁻ + e⁻",
+      "steps": [
+        "Her tepkimede önceki ve sonraki toplam yükler karşılaştırılır.",
+        "I: önce (−1) + (+1) = 0; sonra fotonlar yüksüz: 0. Yük korunur; bu, yok olmadır.",
+        "II: önce 0; sonra (−1) + (−1) = −2. Yük korunmaz; tepkime gerçekleşmez.",
+        "Gerçekleşen çift oluşumu (bir çekirdeğin yakınında): γ → e⁻ + e⁺. Parçacık ile karşıt parçacığı birlikte oluşur."
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Evren yaklaşık 13,8 milyar yıl önce çok sıcak ve yoğun bir hâlden genişlemeye başladı.",
+        "Kırmızıya kayma, Hubble Yasası, kozmik arka plan ışıması ve hafif element bolluğu teoriyi destekler.",
+        "Standart model: kuarklar, leptonlar, kuvvet taşıyıcı bozonlar ve Higgs bozonu.",
+        "Dört temel kuvvet: güçlü, elektromanyetik, zayıf, kütle çekim; elektromanyetik ve zayıf kuvvet çok yüksek enerjilerde birleşir.",
+        "Kuarklar → proton ve nötron → çekirdekler → atomlar → yıldızlar ve gökadalar.",
+        "Her parçacığın aynı kütleli, zıt yüklü bir karşıt parçacığı vardır; karşılaşınca yok olurlar."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "g12-atom-fizigine-giris-buyuk-patlama-ve-evrenin-olusumu-ornek-1",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Tuna, bir belgeselde karbon-14 ile yaş tayinini izliyor. Karbon-14 çekirdeğinde bir nötronun protona dönüştüğünü ve bu sırada bir elektronun çekirdekten fırladığını öğreniyor.",
+      "stem": "Bu dönüşümden sorumlu temel kuvvet hangisidir?",
+      "options": [
+        "Güçlü nükleer kuvvet",
+        "Zayıf nükleer kuvvet",
+        "Elektromanyetik kuvvet",
+        "Kütle çekim kuvveti"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Nötronun protona dönüşmesi beta (β⁻) bozunmasıdır.",
+        "Güçlü kuvvet nükleonları bir arada tutar, ama bir kuark türünü ötekine çevirmez.",
+        "Beta bozunmasından zayıf nükleer kuvvet sorumludur; taşıyıcısı W bozonudur."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g12-atom-fizigine-giris-buyuk-patlama-ve-evrenin-olusumu-ornek-2",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Barış, kuark yüklerinin yazılı olduğu kartlarla bir oyun oynuyor: her kartta u (+2/3 *e*) ya da d (−1/3 *e*) yazıyor. Elindeki kartlardan üçünü seçip bir baryon oluşturacak.",
+      "stem": "Barış toplam yükü sıfır olan bir baryon için hangi üç kartı seçmelidir?",
+      "options": [
+        "uuu",
+        "uud",
+        "ddd",
+        "udd"
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "uuu: 3 · (+2/3) = +2; uud: +2/3 + 2/3 − 1/3 = +1 (proton).",
+        "ddd: 3 · (−1/3) = −1.",
+        "udd: +2/3 − 1/3 − 1/3 = 0. Bu, nötronun kuark yapısıdır."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g12-atom-fizigine-giris-buyuk-patlama-ve-evrenin-olusumu-ornek-3",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Okan, nötronun yüksüz olduğunu bildiği için “antinötron diye bir parçacık olamaz” diyor. Arkadaşı Ceren bu düşüncenin yanlış olduğunu söylüyor.",
+      "stem": "Antinötronla ilgili hangisi doğrudur?",
+      "options": [
+        "Antinötron vardır; yükü sıfırdır ama antikuarklardan oluşur.",
+        "Antinötron yoktur; yüksüz parçacıkların karşıt parçacığı olmaz.",
+        "Antinötron vardır; yükü −1'dir.",
+        "Antinötron vardır; kütlesi nötronunkinden küçüktür."
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "Karşıt parçacığın kütlesi parçacığınkine eşit, yükü zıttır; sıfırın zıttı yine sıfırdır.",
+        "Nötron udd kuarklarından, antinötron ise ū, d̄, d̄ antikuarklarından oluşur.",
+        "Yük: −2/3 + 1/3 + 1/3 = 0. Antinötron vardır ve yüksüzdür."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g12-atom-fizigine-giris-buyuk-patlama-ve-evrenin-olusumu-ornek-4",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Duru, evrenin oluşumunu anlatan dört kartı sınıf panosuna sıralayacak. Kartlarda “atomlar”, “gökadalar”, “proton ve nötronlar” ve “helyum çekirdekleri” yazıyor.",
+      "stem": "Duru kartları eskiden yeniye doğru nasıl sıralamalıdır?",
+      "options": [
+        "Atomlar → proton ve nötronlar → helyum çekirdekleri → gökadalar",
+        "Helyum çekirdekleri → proton ve nötronlar → atomlar → gökadalar",
+        "Proton ve nötronlar → helyum çekirdekleri → atomlar → gökadalar",
+        "Proton ve nötronlar → atomlar → helyum çekirdekleri → gökadalar"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Önce kuarklar birleşip proton ve nötronları oluşturdu.",
+        "İlk birkaç dakikada proton ve nötronlar helyum gibi hafif çekirdekleri oluşturdu.",
+        "Yaklaşık 380 000 yıl sonra elektronlar çekirdeklere bağlanıp atomları; çok daha sonra kütle çekim yıldızları ve gökadaları oluşturdu."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g12-atom-fizigine-giris-buyuk-patlama-ve-evrenin-olusumu-ornek-5",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Sena, dört temel kuvveti karşılaştıran bir tablo hazırlıyor. Tablonun “menzil” sütununu doldururken hangi kuvvetlerin çok uzak mesafelere kadar etki ettiğini bulması gerekiyor.",
+      "stem": "Menzili sonsuz kabul edilen kuvvetler hangileridir?",
+      "options": [
+        "Güçlü ve zayıf nükleer kuvvet",
+        "Elektromanyetik kuvvet ve kütle çekim kuvveti",
+        "Güçlü nükleer kuvvet ve kütle çekim kuvveti",
+        "Zayıf nükleer kuvvet ve elektromanyetik kuvvet"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Güçlü ve zayıf nükleer kuvvetler çok kısa menzillidir; çekirdek boyutlarının ötesinde etkisizdir.",
+        "En güçlü kuvvetin menzili en uzun değildir.",
+        "Elektromanyetik kuvvet ile kütle çekim kuvvetinin menzili sonsuzdur; uzaklık arttıkça zayıflar ama sıfır olmaz."
+      ],
+      "difficulty": 2
+    }
+  ]
+}

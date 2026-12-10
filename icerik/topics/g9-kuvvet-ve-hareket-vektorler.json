@@ -1,0 +1,370 @@
+{
+  "id": "g9-kuvvet-ve-hareket-vektorler",
+  "title": "Vektörler",
+  "reviewed": false,
+  "slides": [
+    {
+      "type": "title",
+      "title": "Vektörler",
+      "subtitle": "Kareli düzlemde yön, büyüklük ve toplama",
+      "image": "g9-kuvvet-ve-hareket-romorkor.jpg"
+    },
+    {
+      "type": "steps",
+      "title": "İki römorkör, bir gemi",
+      "lead": "Büyük gemiler limana girerken küçük ama güçlü römorkörler onları iter ya da çeker.",
+      "steps": [
+        "İki römorkör gemiyi aynı yönde çekerse kuvvetlerin etkisi toplanır.",
+        "Zıt yönlerde çekerlerse etkileri birbirini azaltır.",
+        "Farklı yönlerde çekerlerse gemi ikisinin arasındaki bir yönde ilerler.",
+        "İki kuvvetin birlikte etkisini tek bir okla nasıl gösterebiliriz?"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: vektörün öğeleri",
+      "recallFrom": [
+        "g9-kuvvet-ve-hareket-skaler-ve-vektorel-nicelikler"
+      ],
+      "steps": [
+        "Vektörel nicelik büyüklüğü, birimi ve yönüyle birlikte verilir: 30 N, doğuya.",
+        "Vektör bir oktur: başlangıç noktası, doğrultusu, yönü ve büyüklüğü (okun boyu) vardır.",
+        "Vektör kalın harfle yazılır: **F**. Yalnızca büyüklüğü kastedilirse italik yazılır: *F* = 20 N.",
+        "Aynı doğrultuda yön işaretle de gösterilir: doğu +, batı −."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Kareli düzlemde aynı doğrultuda vektörler",
+      "image": "g9-kuvvet-ve-hareket-ayni-dogrultu-vektorler.png",
+      "body": ""
+    },
+    {
+      "type": "steps",
+      "title": "Etkinlik: vektörleri incele, verileri kaydet",
+      "lead": "Soru–cevapla ilerleyin; her grup bulduğunu arkadaşlarına açıklasın.",
+      "steps": [
+        "**Düzenek:** Kareli düzlemde çizilmiş altı vektör (önceki şekil); 1 kare 1 birimdir.",
+        "**Ölçün:** Her vektörün uzunluğunu kare sayarak bulun, yönünü (sağa ya da sola) yazın.",
+        "**Değişkenler:** Vektörün büyüklüğü ve yönü; doğrultu hepsinde aynıdır (yatay).",
+        "**Karşılaştırın:** Her vektörü **A** ile karşılaştırın: aynı mı, ters mi, kaç katı?",
+        "**Beklenen sonuç:** Eşit, zıt ve bir sayıyla çarpılmış vektörleri ayırt etmek."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Veriler ve yorum",
+      "lead": "Sağa giden vektörün yönü +, sola giden vektörün yönü − alındı.",
+      "steps": [
+        "**A**: 2 birim, sağa (+2)",
+        "**B**: 2 birim, sağa (+2) → **B** = **A**, eşit vektörler",
+        "**C**: 2 birim, sola (−2) → **C** = −**A**, zıt vektör",
+        "**D**: 4 birim, sağa (+4) → **D** = 2**A**",
+        "**E**: 6 birim, sola (−6) → **E** = −3**A**",
+        "**F**: 1 birim, sağa (+1) → **F** = ½**A**"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Eşit, zıt ve çarpılmış vektörler",
+      "steps": [
+        "**Eşit vektörler:** Büyüklükleri ve yönleri aynı olan vektörler; başlangıç noktaları farklı olabilir.",
+        "**Zıt vektör:** **A** ile aynı büyüklükte, ters yönlü vektör: −**A**.",
+        "**Gerçek sayıyla çarpma:** *k*·**A**, **A** ile aynı doğrultudadır; boyu, *k*'nın mutlak değeriyle çarpılır (*k* = ½ ise yarıya iner).",
+        "**Çarpanın işareti:** *k* artıysa yön aynı kalır, *k* eksiyse yön ters döner."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Vektörü bir gerçek sayıyla çarpmak",
+      "formula": "**B** = *k*·**A**",
+      "notes": [
+        "*k*: gerçek sayı (çarpan)",
+        "*k* = 2: **B**, **A** ile aynı yönde ve iki katı uzunlukta",
+        "*k* = −1: **B** = −**A**, zıt vektör",
+        "*k* = ½: **B**, **A** ile aynı yönde ve yarı uzunlukta",
+        "*k* = −3: **B**, **A** ile ters yönde ve üç katı uzunlukta"
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Aynı doğrultudaki vektörleri toplamak",
+      "image": "g9-kuvvet-ve-hareket-ayni-dogrultuda-toplama.png",
+      "body": ""
+    },
+    {
+      "type": "imageText",
+      "title": "Uç uca ekleme yöntemi",
+      "image": "g9-kuvvet-ve-hareket-uc-uca-ekleme.png",
+      "body": "1. **K** (5 kare sağa, 1 kare yukarı) çizilir. **L** (1 kare sola, 2 kare yukarı) yönü ve boyu değişmeden taşınır; başlangıcı **K**'nın ucuna konur.\n\n2. Bileşke **R**, ilk vektörün başlangıcından son vektörün ucuna çizilir.\n\n3. Kareler sayılır: **R** = 4 kare sağa, 3 kare yukarı."
+    },
+    {
+      "type": "imageText",
+      "title": "Paralelkenar yöntemi",
+      "image": "g9-kuvvet-ve-hareket-paralelkenar-yontemi.png",
+      "body": "1. **K** ve **L** vektörleri aynı başlangıç noktasından çizilir.\n\n2. **K**'nın ucundan **L**'ye, **L**'nin ucundan **K**'ya paralel kesikli çizgiler çizilir; bir paralelkenar oluşur.\n\n3. Ortak başlangıç noktasından karşı köşeye çizilen köşegen bileşke **R**'dir: yine 4 kare sağa, 3 kare yukarı."
+    },
+    {
+      "type": "steps",
+      "title": "İki yöntemi karşılaştıralım",
+      "steps": [
+        "**Çizim:** Uç uca eklemede vektörler art arda, paralelkenarda aynı noktadan çizilir.",
+        "**Sonuç:** İki yöntem de aynı bileşkeyi verir.",
+        "**Sıra:** Toplama sırası bileşkeyi değiştirmez: **K** + **L** = **L** + **K**.",
+        "**Çok vektör:** Üç ve daha çok vektör uç uca ekleme yöntemiyle kolayca toplanır.",
+        "**Aynı doğrultu:** Aynı yönlü vektörlerin büyüklükleri toplanır, zıt yönlülerin çıkarılır."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Bileşenlerine ayırma",
+      "image": "g9-kuvvet-ve-hareket-bilesenlere-ayirma.png",
+      "body": "Kareli düzlemdeki her vektör, biri yatay biri düşey iki dik vektörün toplamı olarak yazılabilir. Bu iki vektöre bileşen denir.\n\nŞekilde **R**'nin yatay bileşeni 4 kare sağa, düşey bileşeni 3 kare yukarıdır. Bileşenler kareler sayılarak bulunur.\n\nBileşenler dik olduğundan Pisagor bağıntısı kullanılır: *R*² = 4² + 3² = 25, *R* = 5 birim."
+    },
+    {
+      "type": "formula",
+      "title": "Bileşenlerle toplama",
+      "formula": "*R*² = (yatay bileşen)² + (düşey bileşen)²",
+      "notes": [
+        "Bileşkenin yatay bileşeni, vektörlerin yatay bileşenlerinin toplamıdır.",
+        "Bileşkenin düşey bileşeni, vektörlerin düşey bileşenlerinin toplamıdır.",
+        "Sağ ve yukarı +, sol ve aşağı − alınır.",
+        "Örnekte yatay: 5 + (−1) = 4 kare; düşey: 1 + 2 = 3 kare.",
+        "*R*² = 4² + 3² = 25 → *R* = 5 birim",
+        "Açı ve trigonometri kullanılmaz; bileşenler kareli düzlemde sayılır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Deney: açı değişince bileşke nasıl değişir?",
+      "steps": [
+        "**Düzenek:** Masadaki halkaya iki dinamometre bağlanır; biri 4 N, diğeri 3 N gösterecek biçimde çekilir.",
+        "**Ölçüm:** Üçüncü bir dinamometre halkayı dengeler; gösterdiği değer bileşkenin büyüklüğüdür.",
+        "**Bağımsız değişken:** İki kuvvet arasındaki açı (0°, 30°, … 180°).",
+        "**Bağımlı değişken:** Bileşke kuvvetin büyüklüğü (N).",
+        "**Sabit tutulanlar:** Kuvvetlerin büyüklükleri: 4 N ve 3 N.",
+        "**Beklenen sonuç:** Açı büyüdükçe bileşke küçülür: aynı yönde 7 N, zıt yönde 1 N."
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "Kuvvetler arasındaki açı ve bileşke",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Kuvvetler arasındaki açı (°)",
+        "yLabel": "Bileşke kuvvet (N)",
+        "series": [
+          {
+            "name": "4 N ve 3 N",
+            "points": [
+              [
+                0,
+                7
+              ],
+              [
+                30,
+                6.8
+              ],
+              [
+                60,
+                6.1
+              ],
+              [
+                90,
+                5
+              ],
+              [
+                120,
+                3.6
+              ],
+              [
+                150,
+                2.1
+              ],
+              [
+                180,
+                1
+              ]
+            ]
+          }
+        ],
+        "xStep": 30,
+        "yStep": 1,
+        "note": "Örnek veri (gerçek ölçüm değildir). Aynı yönde 4 N + 3 N = 7 N, zıt yönde 4 N − 3 N = 1 N, dik iken 5 N: bileşke 1 N ile 7 N arasındadır."
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: havuzdaki oyuncak tekne",
+      "lead": "Kuşbakışı kareli zeminde tekneye iki ip bağlı. **F**₁: 2 kare batıya, 6 kare kuzeye; **F**₂: 5 kare doğuya, 2 kare güneye. Her kare 2 N gösteriyor. Bileşke kaç N?",
+      "steps": [
+        "Doğu ve kuzey yönlerini + alalım.",
+        "Doğu–batı bileşeni: −2 + 5 = +3 kare, doğuya.",
+        "Kuzey–güney bileşeni: +6 + (−2) = +4 kare, kuzeye.",
+        "*R*² = 3² + 4² = 25 → bileşke 5 kare uzunluğunda.",
+        "*R* = 5 · 2 N = 10 N; yönü 3 kare doğuya, 4 kare kuzeye."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: halat çekme",
+      "lead": "Sağdaki iki öğrenci halatı 200 N ve 150 N kuvvetle, soldaki üç öğrencinin her biri 120 N kuvvetle çekiyor. Bileşke kuvvet nedir?",
+      "steps": [
+        "Sağ yönü + alalım; sağdakiler: (+200 N) + (+150 N) = +350 N.",
+        "Soldakiler: 3 · (−120 N) = −360 N; aynı vektörün 3 katı.",
+        "Bileşke: (+350 N) + (−360 N) = −10 N.",
+        "Bileşke 10 N, sola: soldaki takım üstün gelir."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Çalışma yaprağı: doğru mu, yanlış mı?",
+      "lead": "Her ifadeyi okuyun, yanlışsa düzeltin.",
+      "steps": [
+        "“Eşit vektörlerin başlangıç noktaları aynı olmalıdır.” → **Yanlış:** büyüklük ve yön aynıysa yer önemli değildir.",
+        "“−2**A** vektörü **A**'ya ters yönlü ve iki katı uzunluktadır.” → **Doğru**",
+        "“Büyüklükleri 4 N ve 3 N olan iki kuvvetin bileşkesi her zaman 7 N olur.” → **Yanlış:** 1 N ile 7 N arasındadır.",
+        "“Uç uca ekleme ile paralelkenar yöntemi farklı bileşke verir.” → **Yanlış:** ikisi aynı sonucu verir.",
+        "“Bir vektör, yatay ve düşey iki dik bileşenin toplamı olarak yazılabilir.” → **Doğru**"
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Gerçek sayıyla çarpılmış vektörleri toplamak",
+      "image": "g9-kuvvet-ve-hareket-carpilmis-vektorleri-toplama.png",
+      "body": "**A**: 2 kare sağa, 1 kare yukarı. **B**: 1 kare sola, 2 kare yukarı.\n\nÖnce 2**A** çizilir (4 kare sağa, 2 kare yukarı), sonra **B** onun ucuna eklenir.\n\n2**A** + **B**: 3 kare sağa, 4 kare yukarı; büyüklüğü 5 birim.",
+      "enrichment": true
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: farklı çarpanlar, farklı bileşkeler",
+      "lead": "Zenginleştirme: aynı **A** (2 sağa, 1 yukarı) ve **B** (1 sola, 2 yukarı) vektörleriyle.",
+      "steps": [
+        "2**A** + **B**: yatay 4 − 1 = 3, düşey 2 + 2 = 4 → 5 birim.",
+        "**A** + 2**B**: yatay 2 − 2 = 0, düşey 1 + 4 = 5 → 5 birim, yukarı.",
+        "Büyüklükler aynı çıksa da yönler farklıdır: 2**A** + **B** ≠ **A** + 2**B**.",
+        "**A** − **B** = **A** + (−**B**): yatay 2 + 1 = 3, düşey 1 − 2 = −1 → 3 kare sağa, 1 kare aşağı."
+      ],
+      "enrichment": true
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Eşit vektörlerin büyüklüğü ve yönü aynıdır; zıt vektör −**A** aynı büyüklükte ve ters yönlüdür.",
+        "*k*·**A**, **A** ile aynı doğrultudadır; *k* eksiyse yönü terstir, boyu *k*'nın mutlak değeriyle çarpılır.",
+        "Aynı doğrultudaki vektörlerde aynı yönlülerin büyüklükleri toplanır, zıt yönlülerinki çıkarılır.",
+        "Uç uca ekleme ve paralelkenar yöntemi aynı bileşkeyi verir; toplama sırası önemli değildir.",
+        "Kareli düzlemde yatay ve düşey bileşenler ayrı toplanır; *R*² = (yatay)² + (düşey)².",
+        "İki kuvvetin bileşkesinin büyüklüğü, büyüklüklerinin farkı ile toplamı arasındadır: 4 N ve 3 N için 1 N ile 7 N."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "g9-kuvvet-ve-hareket-vektorler-ornek-1",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Kuzey kareli kâğıda aynı doğrultuda üç vektör çiziyor: **A** 4 kare sağa, **B** 2 kare sola, **C** 4 kare sola. Sonra vektörler arasındaki ilişkileri eşitlik olarak yazmaya çalışıyor.",
+      "stem": "Bu vektörlerle ilgili hangi eşitlik doğrudur?",
+      "options": [
+        "**B** = −½**A**",
+        "**C** = **A**",
+        "**B** = −2**A**",
+        "**C** = −2**B**"
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "Sağı + alalım: **A** = +4, **B** = −2, **C** = −4 birim.",
+        "−½**A** = −½ · (+4) = −2; bu **B**'dir: eşitlik doğrudur.",
+        "**C** ile **A** aynı büyüklükte ama ters yönlüdür: **C** = −**A**.",
+        "−2**A** = −8 ≠ **B**; −2**B** = +4 ≠ **C** (doğrusu **C** = 2**B**)."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-vektorler-ornek-2",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Rana kuvvet masasında bir halkaya 4 N ve 7 N büyüklüğünde iki kuvvet uyguluyor. Kuvvetler arasındaki açıyı değiştirerek bileşkeyi ölçüyor.",
+      "stem": "Rana'nın ölçtüğü bileşke kuvvet kaç N <u>olamaz</u>?",
+      "options": [
+        "3",
+        "6",
+        "11",
+        "12"
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "Kuvvetler aynı yönde olunca bileşke en büyüktür: 4 N + 7 N = 11 N.",
+        "Zıt yönde olunca en küçüktür: 7 N − 4 N = 3 N.",
+        "Bileşke 3 N ile 11 N arasındaki her değeri alabilir; 6 N de olabilir.",
+        "12 N en büyük değeri aştığı için olamaz."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-vektorler-ornek-3",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Talha karda kızağını bir iple çekiyor. Şekilde ipin kızağa uyguladığı **F** kuvveti kuşbakışı kareli zeminde gösterilmiştir; 1 kare 10 N kuvveti gösteriyor.",
+      "image": "g9-kuvvet-ve-hareket-soru-kizak-kuvveti.png",
+      "stem": "**F** kuvvetinin doğuya doğru olan bileşeni kaç newtondur?",
+      "options": [
+        "60",
+        "80",
+        "100",
+        "140"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Doğu bileşeni için kareler yatay olarak sayılır: 8 kare.",
+        "8 · 10 N = 80 N.",
+        "6 kare (60 N) kuzey bileşenidir; 10 kare (100 N) kuvvetin büyüklüğüdür: 8² + 6² = 10²."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-vektorler-ornek-4",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Egemen bir halkaya iki kuvvet uyguluyor: kareli zeminde **F**₁ 3 kare doğuya, **F**₂ 4 kare kuzeye çiziliyor. Halkayı dengede tutmak için üçüncü bir kuvvet uygulayacak.",
+      "stem": "Üç kuvvetin bileşkesinin sıfır olması için üçüncü kuvvet nasıl olmalıdır?",
+      "options": [
+        "3 kare doğuya ve 4 kare kuzeye",
+        "4 kare batıya ve 3 kare güneye",
+        "3 kare batıya ve 4 kare güneye",
+        "7 kare batıya"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "**F**₁ + **F**₂: 3 kare doğuya, 4 kare kuzeye (büyüklüğü 5 kare).",
+        "Bileşkenin sıfır olması için üçüncü kuvvet bu toplamın zıt vektörü olmalıdır.",
+        "Zıt vektör: 3 kare batıya ve 4 kare güneye."
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-vektorler-ornek-5",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Elçin kareli kâğıda iki vektör çiziyor: **M** 2 kare sola ve 1 kare yukarı, **N** 1 kare sağa ve 2 kare aşağı. Öğretmeni **M** + 2**N** vektörünü bulmasını istiyor.",
+      "stem": "**M** + 2**N** vektörü aşağıdakilerden hangisidir?",
+      "options": [
+        "1 kare sola ve 1 kare aşağı",
+        "3 kare aşağı",
+        "3 kare sola",
+        "5 kare yukarı"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Sağ ve yukarı + alınır: **M** yatay −2, düşey +1; **N** yatay +1, düşey −2.",
+        "2**N**: yatay +2, düşey −4.",
+        "**M** + 2**N**: yatay −2 + 2 = 0, düşey 1 + (−4) = −3.",
+        "Sonuç: 3 kare aşağı."
+      ],
+      "difficulty": 3,
+      "enrichment": true
+    }
+  ]
+}

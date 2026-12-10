@@ -1,0 +1,338 @@
+{
+  "id": "g11-optik-duzlem-aynalar",
+  "title": "Düzlem Aynalar",
+  "reviewed": false,
+  "slides": [
+    {
+      "type": "title",
+      "title": "Düzlem Aynalar",
+      "subtitle": "Yansımanın kuralları ve aynadaki görüntü",
+      "image": "g11-optik-gol-yansimasi.jpg"
+    },
+    {
+      "type": "steps",
+      "title": "Aynalar her yerde",
+      "lead": "Bu örneklerde ayna ne işe yarıyor? Bildiklerinizi paylaşın.",
+      "steps": [
+        "**Banyo aynası:** Kendimizi görürüz; görüntüde sağ ile sol yer değiştirmiş gibidir.",
+        "**Ambulans yazısı:** Ters yazılır; öndeki sürücü yazıyı dikiz aynasında doğru okur.",
+        "**Periskop:** İki ayna, bir engelin üstünden bakmayı sağlar.",
+        "**Kaleydoskop:** Açılı aynalar bir cismin çok sayıda görüntüsünü oluşturur.",
+        "**Karşılıklı aynalar:** Kuaförde iki paralel ayna arka arkaya dizilen görüntüler verir."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: dalgalarda yansıma",
+      "recallFrom": [
+        "g10-dalgalar-su-dalgalarinda-yansima",
+        "g10-dalgalar-dalgalarin-siniflandirilmasi"
+      ],
+      "steps": [
+        "Işık enine ve elektromanyetik bir dalgadır; boşlukta da yayılır.",
+        "Işın dalganın ilerleme yönünü gösterir; normal, engelin yüzeyine dik çizilen çizgidir.",
+        "Düz engelden yansımada yansıma açısı gelme açısına eşittir; sürat, dalga boyu ve frekans değişmez."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Yansıma yasaları",
+      "image": "g11-optik-yansima-yasalari.png",
+      "body": ""
+    },
+    {
+      "type": "steps",
+      "title": "Yansımanın kuralları",
+      "steps": [
+        "**Normal:** Işının yüzeye çarptığı noktada yüzeye dik çizilen doğru.",
+        "**Gelme açısı:** Gelen ışın ile normal arasındaki açı, *i*.",
+        "**Yansıma açısı:** Yansıyan ışın ile normal arasındaki açı, *r*.",
+        "**1. yasa:** Gelen ışın, normal ve yansıyan ışın aynı düzlemdedir.",
+        "**2. yasa:** Gelme açısı yansıma açısına eşittir.",
+        "**Dağınık yansıma:** Pürüzlü yüzeyde de her noktada *i* = *r*'dir; normaller farklı olduğu için ışınlar dağılır."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Yansıma yasası",
+      "formula": "*i* = *r*",
+      "notes": [
+        "*i*: gelme açısı (normalle ölçülür)",
+        "*r*: yansıma açısı (normalle ölçülür)",
+        "Açılar yüzeyle değil, normalle ölçülür; ışının yüzeyle yaptığı açı 90° − *i*'dir.",
+        "Normal boyunca (yüzeye dik) gelen ışın kendi üstüne geri döner."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Deney: yansıma yasasını sınayalım",
+      "lead": "Lazer kalem (ya da ışık kutusu), düzlem ayna, açıölçer ve beyaz kâğıt yeterlidir.",
+      "steps": [
+        "**Düzenek:** Ayna kâğıda dik konur; ayna çizgisi ve normal çizilir, ışın normalin yanından aynaya gönderilir.",
+        "**Değişkenler:** Bağımsız: gelme açısı. Bağımlı: yansıma açısı. Sabit: ayna, ışık kaynağı.",
+        "**Ölçüm:** Gelme açısı 10°'den 70°'ye kadar 10'ar derece artırılır; yansıyan ışının yolu işaretlenip ölçülür.",
+        "**Beklenen sonuç:** Her ölçümde yansıma açısı gelme açısına eşit çıkar (ölçme hatası içinde).",
+        "**Güvenlik:** Lazer ışınını kimsenin gözüne tutmayın; yansıyan ışına da dikkat edin."
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "Örnek ölçümler",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Gelme açısı (°)",
+        "yLabel": "Yansıma açısı (°)",
+        "series": [
+          {
+            "name": "Ölçülen",
+            "points": [
+              [
+                10,
+                10
+              ],
+              [
+                20,
+                21
+              ],
+              [
+                30,
+                29
+              ],
+              [
+                40,
+                40
+              ],
+              [
+                50,
+                51
+              ],
+              [
+                60,
+                59
+              ],
+              [
+                70,
+                70
+              ]
+            ]
+          },
+          {
+            "name": "*i* = *r*",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                80,
+                80
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false,
+        "note": "Örnek veri (gerçek ölçüm değildir). Noktalar *i* = *r* doğrusunun çevresinde; 1°'lik sapmalar ölçme hatasıdır.",
+        "xStep": 10,
+        "yStep": 10
+      }
+    },
+    {
+      "type": "imageText",
+      "title": "Düzlem aynada görüntü",
+      "image": "g11-optik-duzlem-ayna-goruntu.png",
+      "body": ""
+    },
+    {
+      "type": "steps",
+      "title": "Düzlem aynadaki görüntünün özellikleri",
+      "steps": [
+        "**Yeri:** Görüntü aynanın arkasında, cismin aynaya uzaklığı kadar uzaktadır.",
+        "**Boyu:** Görüntü cisimle aynı boydadır.",
+        "**Duruşu:** Görüntü düzdür; baş aşağı dönmez.",
+        "**Türü:** Sanaldır; ışınların kendisi değil uzantıları kesişir, perdeye düşürülemez.",
+        "**Sağ-sol:** Aynaya dik doğrultuda ön ile arka yer değiştirir; sağ el, sol el gibi görünür.",
+        "**Görme:** Görüntüyü görmek için aynadan yansıyan ışınların göze gelmesi gerekir."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Periskop",
+      "image": "g11-optik-periskop.png",
+      "body": "Birbirine paralel ve ışığa 45° eğik iki ayna, ışını iki kez 90° saptırır.\n\nGöz, engelin üstündeki cisimleri görür. Denizaltılarda ve kalabalıkta bakmak için kullanılır."
+    },
+    {
+      "type": "steps",
+      "title": "Performans görevi: aynalarla bir çözüm tasarlayın",
+      "lead": "Örnek problem: penceresiz bir koridora ya da gölgedeki bir saksıya gün ışığını aynalarla taşımak.",
+      "steps": [
+        "**Problem:** Grubunuzun gözlemlediği ve aynalarla çözülebilecek bir günlük hayat problemi seçin.",
+        "**Bilgi toplama:** Yansıma yasaları, ayna boyutu, malzeme ve maliyet hakkında bilgi toplayın.",
+        "**Sınırlılıklar:** Bütçe, güvenlik, ayna boyutu ve güneşin gün içinde yer değiştirmesi gibi kısıtları yazın.",
+        "**Çizim:** Işınların yolunu açıölçerle ölçerek çizin; her aynada *i* = *r* olmalı.",
+        "**Model:** Karton ve küçük aynalarla modeli kurun; lazer ya da el feneriyle sınayın.",
+        "**Geliştirme:** Sınıfın dönütleriyle modeli yeni bir duruma uyarlayın; öz değerlendirme formunu doldurun."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Açılı aynalarda görüntü sayısı",
+      "formula": "*n* = 360° / *α* − 1",
+      "notes": [
+        "*n*: görüntü sayısı",
+        "*α*: aynalar arasındaki açı (°)",
+        "Açılı aynalar birbirinin görüntüsünü de yansıtır; açı küçüldükçe görüntü sayısı artar.",
+        "Bağıntı için 360° / *α* tam sayı olmalıdır. Çift sayıysa cismin her konumunda, tek sayıysa yalnızca cisim açıortaydayken geçerlidir; öteki konumlarda görüntü sayısı değişir.",
+        "90° → 3 görüntü, 60° → 5 görüntü, 45° → 7 görüntü",
+        "Paralel aynalarda görüntü sayısı kuramsal olarak sonsuzdur; her yansımada görüntü soluklaşır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: kuaförde karşılıklı aynalar",
+      "lead": "Birbirine paralel A ve B aynaları arası 3 m. Koltuk, önündeki A aynasına 1 m, arkadaki B aynasına 2 m uzakta. A ve B'deki ilk görüntüler koltuğa kaç metre uzaktadır? A, B'deki görüntüyü yansıtınca ne olur?",
+      "steps": [
+        "A'daki ilk görüntü A'nın 1 m arkasındadır; koltuğa uzaklığı 1 + 1 = 2 m.",
+        "B'deki ilk görüntü B'nin 2 m arkasındadır; koltuğa uzaklığı 2 + 2 = 4 m.",
+        "A, B'deki görüntüyü de yansıtır: o görüntü A'ya 4 + 1 = 5 m uzakta, görüntüsü A'nın 5 m arkasındadır.",
+        "Bu görüntü koltuğa 1 + 5 = 6 m uzaktadır; görüntüler giderek uzaklaşır ve soluklaşır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "İbnülheysem ve ışığın yansıması",
+      "steps": [
+        "İbnülheysem (yaklaşık 965–1040) Basra'da doğdu; çalışmalarının çoğunu Kahire'de yaptı.",
+        "*Kitâb el-Menâzır* (Optik Kitabı) adlı eserinde görmenin, cisimlerden gelen ışığın göze girmesiyle olduğunu savundu.",
+        "Görüşlerini deneylerle sınadı; karanlık odayla ışığın doğrusal yayıldığını gösterdi.",
+        "Yansımayı, sert bir yüzeye çarpıp geri seken topun hareketine benzetti.",
+        "Kırılmayı da ışığın hareketini yüzeye dik ve paralel iki bileşene ayırarak açıklamaya çalıştı.",
+        "Eseri Latinceye çevrildi ve Avrupa'daki optik çalışmalarını uzun süre etkiledi."
+      ],
+      "enrichment": true
+    },
+    {
+      "type": "steps",
+      "title": "Araştırma: optik ve mekanik analojisi",
+      "lead": "Gruplar İbnülheysem'in benzetmesini bugünkü bilgilerle karşılaştırsın.",
+      "steps": [
+        "**Benzetme:** Duvara çarpan topun duvara dik hız bileşeni tersine döner; paralel bileşeni değişmez.",
+        "**Sonuç:** Top duvardan, geldiği açıyla ayrılır; bu, yansıma yasasına benzer.",
+        "**Sınırlılık:** Çarpışma esnek değilse dik bileşen küçülür; top geldiği açıyla ayrılmaz. Işıkta *i* = *r* tam geçerlidir.",
+        "**Araştırma sorusu:** İbnülheysem kırılmayı nasıl açıklamaya çalıştı? Açıklama hangi noktada eksik kaldı?"
+      ],
+      "enrichment": true
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Gelen ışın, normal ve yansıyan ışın aynı düzlemdedir; gelme açısı yansıma açısına eşittir.",
+        "Açılar yüzeyle değil, normalle ölçülür.",
+        "Düzlem aynada görüntü sanal, düz, cisimle aynı boyda ve aynaya cisimle aynı uzaklıktadır.",
+        "Periskop gibi düzenekler, aynaları belli açılarla yerleştirerek ışığı istenen yöne yönlendirir.",
+        "Açılı aynalarda görüntü sayısı açı küçüldükçe artar: *n* = 360° / *α* − 1."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "g11-optik-duzlem-aynalar-ornek-1",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Gökay düzlem aynaya gönderdiği lazer ışınının normalle 25° açı yaptığını ölçüyor.",
+      "stem": "Gelen ışın ile yansıyan ışın arasındaki açı kaç derecedir?",
+      "options": [
+        "25",
+        "50",
+        "65",
+        "130"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Yansıma yasası: *r* = *i* = 25°",
+        "Gelen ve yansıyan ışın arasındaki açı: *i* + *r* = 25° + 25° = 50°"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g11-optik-duzlem-aynalar-ornek-2",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Hilal duvardaki rakamsız, yuvarlak bir saatin karşı duvardaki aynada görünen görüntüsüne bakıyor. Görüntüde akrep 3'ü, yelkovan 12'yi gösteriyor gibi duruyor.",
+      "stem": "Saat gerçekte kaçı göstermektedir?",
+      "options": [
+        "Saat üçü",
+        "Saat altıyı",
+        "Saat dokuzu",
+        "Saat on ikiyi"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Ayna, aynaya dik doğrultuda ön ile arkayı değiştirir; saat görüntüde sağ-sol yer değiştirmiş görünür.",
+        "Görüntüde saatin sağında görünen 3 konumu, gerçekte solundaki 9 konumudur.",
+        "Yelkovan 12'de kalır; saat gerçekte dokuzu gösterir."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g11-optik-duzlem-aynalar-ornek-3",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Işıl boy aynasının 1,5 m önünde duruyor. Arkasındaki duvarda, kendisinden 2 m geride bir tablo asılı.",
+      "stem": "Işıl, tablonun aynadaki görüntüsünü kendisinden kaç metre uzakta görür?",
+      "options": [
+        "2",
+        "3",
+        "3,5",
+        "5"
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "Tablonun aynaya uzaklığı: 1,5 m + 2 m = 3,5 m",
+        "Tablonun görüntüsü aynanın 3,5 m arkasındadır.",
+        "Işıl'a uzaklık: 1,5 m + 3,5 m = 5 m"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g11-optik-duzlem-aynalar-ornek-4",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Koray, bir kenarlarından birleştirilmiş iki düzlem aynanın arasına bir bilye koyuyor. Aynalar arasındaki açıyı 36° yapıyor.",
+      "stem": "Koray aynalarda bilyenin kaç görüntüsünü görür?",
+      "options": [
+        "5",
+        "9",
+        "10",
+        "11"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "360° / 36° = 10; bu sayı çift olduğundan bilyenin yeri sonucu değiştirmez.",
+        "*n* = 360° / *α* − 1 = 10 − 1 = 9"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g11-optik-duzlem-aynalar-ornek-5",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Lara yere paralel ilerleyen bir lazer ışınını bir düzlem aynayla yukarı yönlendirmek istiyor. Yansıyan ışının, gelen ışının devamıyla 60° açı yaparak yukarı doğru gitmesini istiyor.",
+      "stem": "Ayna yüzeyi ile yer arasındaki açı kaç derece olmalıdır?",
+      "options": [
+        "30",
+        "45",
+        "60",
+        "120"
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "Gelen ışının devamı ile yansıyan ışın arası 60° ise gelen ve yansıyan ışın arasındaki açı 180° − 60° = 120°'dir.",
+        "Bu açı *i* + *r* = 2*i* olduğundan *i* = 60°",
+        "Gelme açısı normalle ölçülür; ışın ile ayna arasındaki açı 90° − 60° = 30°",
+        "Işın yere paralel olduğundan ayna yerle 30° açı yapar."
+      ],
+      "difficulty": 3
+    }
+  ]
+}

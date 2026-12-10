@@ -1,0 +1,718 @@
+{
+  "id": "g10-dalgalar-rezonans-ve-deprem",
+  "title": "Rezonans ve Deprem",
+  "reviewed": false,
+  "slides": [
+    {
+      "type": "title",
+      "title": "Rezonans ve Deprem",
+      "subtitle": "Doğal frekans, deprem kavramları, sismograf ve izolatör",
+      "image": "g10-dalgalar-sismograf.jpg"
+    },
+    {
+      "type": "steps",
+      "title": "Salıncağı itmek",
+      "lead": "Salıncaktaki arkadaşınızı küçük itişlerle yükseltmek istiyorsunuz.",
+      "steps": [
+        "Rastgele anlarda iterseniz ne olur?",
+        "Her geri gelişinde tam dönerken iterseniz ne olur?",
+        "İtişlerinizin frekansı salıncağın hangi özelliğine eşit olmalı?"
+      ],
+      "leadKind": "prompt"
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: periyot, frekans ve doğal frekans",
+      "recallFrom": [
+        "g10-dalgalar-periyodik-hareketler"
+      ],
+      "steps": [
+        "Periyot (*T*) bir tam salınımın süresi, frekans (*f*) bir saniyedeki tam salınım sayısıdır: *f* = 1 / *T*.",
+        "Genlik: cismin denge konumundan en çok uzaklaştığı mesafe.",
+        "Dürtülüp kendi hâline bırakılan cisim kendine özgü bir frekansla titreşir: doğal titreşim frekansı.",
+        "Binaların ve köprülerin de doğal frekansları vardır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Rezonans",
+      "steps": [
+        "**Doğal frekans:** Her cismin kendi kendine titreştiği kendine özgü bir (ya da birkaç) frekansı vardır.",
+        "**Rezonans:** Bir cisim kendi doğal frekansına eşit frekanslı bir etkiyle titreştirilirse genliği giderek büyür.",
+        "**Salıncak:** İtişler salıncağın doğal frekansına uyunca küçük itişlerle büyük salınım elde edilir."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Rezonans koşulu",
+      "formula": "*f* = *f*₀",
+      "notes": [
+        "*f*: zorlayan etkinin frekansı (Hz)",
+        "*f*₀: cismin doğal frekansı (Hz)",
+        "İki frekans eşit olunca titreşimin genliği en büyük olur."
+      ]
+    },
+    {
+      "type": "animation",
+      "title": "Salıncakta rezonans: doğru ritimde itmek",
+      "scene": "swingResonance",
+      "beats": [
+        {
+          "phase": "setup",
+          "caption": "Her salıncağın kendine özgü bir doğal salınım frekansı (*f*₀) vardır."
+        },
+        {
+          "phase": "mismatch",
+          "caption": "Rastgele aralıklarla (*f* ≠ *f*₀) itildiğinde salınım küçük kalır, büyümez."
+        },
+        {
+          "phase": "resonance",
+          "caption": "Doğal frekansla uyumlu (*f* = *f*₀) itilince rezonans oluşur: genlik hızla büyür!"
+        }
+      ],
+      "start": {}
+    },
+    {
+      "type": "quickCheck",
+      "title": "Düşündüren soru: yalnız bir bina neden şiddetle sallandı?",
+      "question": "Sarsma masasına sabitlenen kısa, orta ve uzun üç model binadan masanın belirli bir titreşim hızında yalnız orta boylu bina şiddetle sallanıyor. Bunun nedeni nedir?",
+      "options": [
+        "Orta boylu bina en ağır olduğu için",
+        "Sarsıntı yalnız orta binaya ulaştığı için",
+        "Kısa ve uzun binalarda yer çekimi daha büyük olduğu için",
+        "Masanın titreşim frekansı orta boylu binanın doğal frekansına eşit olduğu için"
+      ],
+      "answerIndex": 3,
+      "explanation": "Zorlayıcı sarsıntının frekansı bir yapının doğal titreşim frekansıyla çakıştığında rezonans oluşur ve salınım genliği tehlikeli biçimde büyür."
+    },
+    {
+      "type": "steps",
+      "title": "Gösteri deneyi: diyapozonlar",
+      "steps": [
+        "**Diyapozon:** Vurulunca belli tek bir frekansla titreşen, çatal biçimli metal.",
+        "**Düzenek:** Frekansları aynı iki diyapozonu ses kutularıyla karşı karşıya koyun; birine vurun.",
+        "**Gözlem:** Vurulanı elinizle susturun; öbürünün sesini duyarsınız: o da titreşmeye başlamıştır.",
+        "**Neden?** Havadaki ses dalgası öbür diyapozonu kendi doğal frekansında iter: rezonans.",
+        "**Değişken:** Frekansı farklı bir diyapozonla deneyin; öbürü titreşmez."
+      ]
+    },
+    {
+      "type": "simulation",
+      "title": "Sarsma masası: üç model bina",
+      "simulation": "shakeTable",
+      "start": {
+        "frequency": 1.5,
+        "isolator": 0
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Gözlemlerimiz",
+      "steps": [
+        "**Doğal frekanslar:** A binasının doğal frekansı 3 Hz, B'ninki 1,5 Hz, C'ninki 0,75 Hz.",
+        "**Rezonans:** Masa 1,5 Hz ile sarsılınca en büyük salınımı B yapar; genliği zamanla büyür.",
+        "**Ötekiler:** Aynı sarsıntıda A ve C çok daha az salınır.",
+        "**Masa durunca:** Her bina kendi doğal frekansıyla bir süre salınır, sonra durur."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: çamaşır makinesi ve zemin",
+      "lead": "Ahşap zeminli bir odada çamaşır makinesinin tamburu dakikada 600 tur dönüyor ve her turda makineyi bir kez sarsıyor. Zeminin doğal frekansı 10 Hz'dir (örnek değerler). Zemin rezonansa girer mi? Tambur dakikada 1200 tura çıkınca ne olur?",
+      "steps": [
+        "Sarsıntının frekansı: 60 s'de 600 sarsıntı → *f* = 600 / 60 s = 10 Hz",
+        "*f* = *f*₀ = 10 Hz: zemin rezonansa girer, titreşimin genliği büyür.",
+        "Dakikada 1200 turda *f* = 1200 / 60 s = 20 Hz; doğal frekanstan farklı, rezonans olmaz.",
+        "Makine hızlanırken bir an çok sarsılır, sonra sakinleşir: o an sarsıntı frekansı doğal frekanstan geçer."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Köprüler ve rezonans",
+      "steps": [
+        "**Adım uydurmayın:** 1831'de İngiltere'de bir asma köprü, üzerinden uygun adım geçen askerlerle yıkıldı.",
+        "**Neden?** Anlatıldığına göre adımların düzenli itişi yıkılmada etkili oldu; askerler bu yüzden köprüde adım uydurmaz.",
+        "**Milenyum Köprüsü (Londra, 2000):** Açılış günü yürüyenlerin adımları köprüyü yana salladı; iki gün sonra kapatıldı.",
+        "**Çözüm:** Köprüye sönümleyiciler takıldı; 2002'de yeniden açıldı.",
+        "**Tacoma Narrows Köprüsü (ABD, 1940):** Rüzgârla salınımları büyüyen köprü yıkıldı; videosu sık izletilir."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: dalga türleri",
+      "recallFrom": [
+        "g10-dalgalar-dalgalarin-siniflandirilmasi",
+        "g10-dalgalar-dalgalarin-temel-kavramlari"
+      ],
+      "steps": [
+        "Dalga enerjiyi taşır; ortamın tanecikleri dalgayla gitmez, yerinde titreşir.",
+        "Mekanik dalgalar yayılmak için maddesel ortam ister.",
+        "Enine dalgada titreşim ilerlemeye dik, boyuna dalgada ilerleme doğrultusundadır.",
+        "Deprem dalgaları boyuna (P) ve enine (S) dalgalardan oluşur."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Deprem nedir?",
+      "steps": [
+        "**Deprem:** Yer kabuğundaki kırılmayla biriken enerjinin aniden dalgalar hâlinde yayılması ve yeri sarsması.",
+        "**Fay:** Yer kabuğunda iki kaya bloğunun birbirine göre kaydığı kırık.",
+        "**Deprem dalgaları:** Kırılmanın başladığı yerden her yöne yayılan mekanik dalgalar."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Odak noktası ve merkez üssü",
+      "image": "g10-dalgalar-deprem-kavramlari.png",
+      "body": ""
+    },
+    {
+      "type": "steps",
+      "title": "Depremle ilgili kavramlar",
+      "steps": [
+        "**Odak noktası (iç merkez):** Yerin altında kırılmanın başladığı, enerjinin ilk açığa çıktığı yer.",
+        "**Merkez üssü (dış merkez):** Odak noktasının tam üstünde, yer yüzeyindeki nokta.",
+        "**Büyüklük (magnitüd):** Açığa çıkan enerjinin ölçüsü; sismograf kayıtlarından hesaplanır, yerden yere değişmez.",
+        "**Şiddet:** Depremin belli bir yerdeki etkisi: insanlarda, binalarda ve doğada gözlenen sonuçlar. Yerden yere değişir."
+      ]
+    },
+    {
+      "type": "comparison",
+      "title": "Deprem büyüklüğü ve şiddeti",
+      "subtitle": "Sık karıştırılan iki kavramı 6 Şubat 2023 örneğiyle ayıralım.",
+      "columns": [
+        "Ölçüt",
+        "Büyüklük (magnitüd)",
+        "Şiddet"
+      ],
+      "rows": [
+        [
+          "Neyi anlatır?",
+          "Depremde açığa çıkan enerjinin ölçüsü",
+          "Depremin belli bir yerdeki etkisi ve hasarı"
+        ],
+        [
+          "Nasıl belirlenir?",
+          "Sismograf kayıtlarından hesaplanır",
+          "İnsan, bina ve doğadaki gözlemlerle"
+        ],
+        [
+          "Yerden yere değişir mi?",
+          "Hayır, her ilde tek bir değer",
+          "Evet; uzaklık, zemin ve yapıya göre değişir"
+        ],
+        [
+          "6 Şubat 2023 Pazarcık",
+          "Her yerde Mw 7,7 (AFAD)",
+          "Merkez üssünde ve yumuşak zeminde çok büyük; uzak illerde hafif"
+        ]
+      ],
+      "note": "Aynı büyüklükteki deprem, zemin etüdü ve yapı sağlamlığına göre çok farklı şiddette yaşanabilir."
+    },
+    {
+      "type": "quickCheck",
+      "title": "Düşündüren soru: aynı deprem, iki farklı ilçe",
+      "question": "Aynı deprem odak noktasına eşit uzaklıktaki iki ilçeden birinde ağır hasar verirken sağlam kayalık zemindeki diğerinde hafif hissediliyor. İki ilçe için hangisi doğrudur?",
+      "options": [
+        "Depremin büyüklüğü farklı, şiddeti aynıdır.",
+        "Depremin hem büyüklüğü hem şiddeti aynıdır.",
+        "Depremin büyüklüğü aynı, şiddeti farklıdır.",
+        "Depremin hem büyüklüğü hem şiddeti farklıdır."
+      ],
+      "answerIndex": 2,
+      "explanation": "Büyüklük depremin kaynağında açığa çıkan enerjiyi ölçer (tek değerdir). Şiddet ise zemin ve yapı kalitesine göre hissedilen etki ve hasardır, yerden yere değişir."
+    },
+    {
+      "type": "steps",
+      "title": "Büyüklük ölçeği",
+      "beyondProgram": true,
+      "steps": [
+        "**Logaritmik ölçek:** Büyüklük 1 artınca yer hareketinin genliği yaklaşık 10 kat büyür (USGS).",
+        "**Enerji:** Büyüklük 1 artınca açığa çıkan enerji yaklaşık 32 kat büyür.",
+        "**Örnek:** 7,7 büyüklüğündeki deprem, 6,7'likten yaklaşık 32 kat fazla enerji açığa çıkarır.",
+        "**İki birim fark:** 7,7'lik deprem, 5,7'likten yaklaşık 1000 kat fazla enerji açığa çıkarır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Deprem ve rezonans: çıkarımlar",
+      "steps": [
+        "**Binanın doğal frekansı:** Her binanın yapısına bağlı bir doğal frekansı vardır.",
+        "**Tehlike:** Sarsıntının frekansı binanın doğal frekansına yakınsa bina rezonansa girer; hasar artar.",
+        "**Zemin ve uzaklık:** Yumuşak zemin sarsıntıyı büyütebilir; merkez üssüne yakın yerde şiddet genellikle büyüktür.",
+        "**Yapı:** Yan yana iki binadan biri ağır, öbürü az hasar görebilir; zemin etüdü ve yapı denetimi önemlidir.",
+        "**Ev içi:** Dolapları ve ağır eşyaları duvara sabitlemek devrilmeyi önler.",
+        "**Deprem anında:** Çök, kapan, tutun."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Sismograf nasıl çalışır?",
+      "image": "g10-dalgalar-sismograf-ilkesi.png",
+      "body": ""
+    },
+    {
+      "type": "steps",
+      "title": "Sismograf",
+      "steps": [
+        "**Gövde:** Yere sabitlenir; deprem olunca yerle birlikte sarsılır.",
+        "**Kütle:** Yaya ya da ipe asılı ağır kütle eylemsizliği nedeniyle yerinde kalmaya çalışır.",
+        "**Kayıt:** Gövde ile kütle arasındaki göreli hareket dönen silindirdeki kâğıda çizilir: sismogram.",
+        "**Sismogram:** Sarsıntı yokken düz bir çizgidir; deprem dalgaları gelince önce küçük, sonra büyük genlikle dalgalanır.",
+        "**Bugün:** Sismometreler hareketi elektrik sinyaline çevirir; kayıtlar anında bilgisayara ulaşır."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Sismik izolatör",
+      "image": "g10-dalgalar-izolator.jpg",
+      "body": "Sismik izolatörler yapıyı zemine doğrudan bağlamaz; zemin yatayda sarsılırken yapının mesnetler üstünde yavaşça kaymasına izin verir.\n\nİzolatörlü yapının doğal frekansı deprem sarsıntısının frekansından çok küçüktür: rezonans olmaz, yapı yavaş ve az salınır.\n\nAdana Şehir Hastanesi 1512 izolatör üzerindedir. Fotoğraf: İzmir Egekent İZBAN istasyonunda bir sismik yalıtım mesneti.",
+      "style": "spotlight"
+    },
+    {
+      "type": "simulation",
+      "title": "İzolatörü açıp kapatın",
+      "simulation": "shakeTable",
+      "start": {
+        "frequency": 1.5,
+        "isolator": 1
+      }
+    },
+    {
+      "type": "steps",
+      "title": "STEM: bir model geliştirelim",
+      "steps": [
+        "**Problem:** Sarsıntıda model binanın üst katı çok sallanıyor ya da raftaki eşyalar devriliyor.",
+        "**Çözüm önerisi:** Tabana bilye ya da kauçuk yastık, çapraz destek, eşyaları duvara sabitlemek.",
+        "**Model:** Spagetti ve oyun hamurundan ya da kartondan bina; sarsmak için tepsi ve lastik bant.",
+        "**Sınama:** Aynı sarsıntıda izolatörlü ve izolatörsüz modelin üst katını karşılaştırın.",
+        "**Çizim:** Model yerine bir sismograf modelinin çizimi de yapılabilir."
+      ]
+    },
+    {
+      "type": "claimCheck",
+      "title": "Rezonans ve deprem: doğru mu, yanlış mı?",
+      "prompt": "Günlük hayatta sık karıştırılan şu üç ifadeyi sınayalım.",
+      "items": [
+        {
+          "statement": "Bir depremin büyüklüğü merkez üssünden uzaklaştıkça azalır.",
+          "verdict": "false",
+          "explanation": "Uzaklaştıkça azalan depremin şiddetidir; büyüklük açığa çıkan enerjinin ölçüsüdür ve tek bir değerdir."
+        },
+        {
+          "statement": "Aynı depremde yan yana iki binadan biri ağır hasar alırken öbürü ayakta kalabilir.",
+          "verdict": "true",
+          "explanation": "Yapı kalitesi, zemin özellikleri ve binanın doğal frekansının sarsıntı frekansıyla rezonansa girip girmemesi sonucu belirler."
+        },
+        {
+          "statement": "Sismik izolatör, binayı zemine daha sert bağlayarak sarsıntıyı durdurur.",
+          "verdict": "false",
+          "explanation": "Tersine yapıyı mesnetler üzerinde zeminden ayırır; doğal frekansı düşürerek rezonansı önler."
+        }
+      ]
+    },
+    {
+      "type": "title",
+      "title": "Deprem dalgaları ve rasathaneler",
+      "subtitle": "Zenginleştirme etkinlikleri",
+      "enrichment": true
+    },
+    {
+      "type": "steps",
+      "title": "Cisim ve yüzey dalgaları",
+      "enrichment": true,
+      "steps": [
+        "**P dalgası (birincil):** Boyuna cisim dalgası; en hızlısıdır, katı, sıvı ve gazda yayılır. İstasyona ilk o ulaşır.",
+        "**S dalgası (ikincil):** Enine cisim dalgası; P'den yavaştır, sıvılarda yayılmaz.",
+        "**Love dalgası:** Yüzey dalgası; yeri yatayda, ilerleme doğrultusuna dik sallar.",
+        "**Rayleigh dalgası:** Yüzey dalgası; yeri su dalgası gibi dönerek (eliptik) sallar.",
+        "**Hasar:** Yüzey dalgaları genellikle en büyük genlikli ve en yıkıcı dalgalardır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: depremin uzaklığı",
+      "enrichment": true,
+      "lead": "Bir istasyona S dalgası P dalgasından 10 s sonra ulaşıyor. P 6 km/s, S 4 km/s ile ilerlediğine göre deprem kaç km uzaktadır? Örnek veri (gerçek ölçüm değildir).",
+      "steps": [
+        "P'nin süresi *x* / 6, S'nin süresi *x* / 4",
+        "*x* / 4 − *x* / 6 = 10 s → *x* / 12 = 10",
+        "*x* = 120 km"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Rasathaneler ve kurumlar",
+      "enrichment": true,
+      "steps": [
+        "**Kandilli Rasathanesi:** 1868'de İstanbul'da Rasathane-i Âmire adıyla kuruldu; 1911'de Kandilli'ye taşındı.",
+        "**Kandilli bugün:** Boğaziçi Üniversitesine bağlı olarak depremleri izler.",
+        "**AFAD:** Deprem gözlem ağını işletir; öncesinde eğitim, sonrasında arama kurtarma ve barınma çalışmaları yürütür.",
+        "**Kızılay ve AKUT:** Deprem sonrasında barınma, beslenme ve arama kurtarma çalışmalarına katılır.",
+        "**Dünyada:** ABD Jeoloji Araştırmaları Kurumu (USGS) gibi kurumlar bütün dünyadaki depremleri anında izler."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Bina yüksekliği ve doğal frekans",
+      "enrichment": true,
+      "steps": [
+        "**Kaba kural:** Bir binanın doğal titreşim periyodu, kat sayısının yaklaşık 0,1 katı saniyedir: 10 katlı bina ≈ 1 s.",
+        "**Sonuç:** Alçak binalar hızlı (yüksek frekanslı), yüksek binalar yavaş (düşük frekanslı) salınır.",
+        "**Maket:** Farklı boyda kâğıt kuleler aynı tepside sarsılınca her frekansta farklı bir kule en çok sallanır.",
+        "**Simülasyon:** Sarsma masasındaki A (3 kat), B (6 kat) ve C (12 kat) binaları yaklaşık bu kurala göre seçildi."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Sarsma masasında deney",
+      "enrichment": true,
+      "image": "g10-dalgalar-sarsma-masasi.jpg",
+      "body": "Mühendisler bina modellerini sarsma masalarında dener.\n\nFotoğrafta sağdaki bina modeli sarsma masasının üstünde duruyor."
+    },
+    {
+      "type": "steps",
+      "title": "Depreme dayanıklı yapı ve mobil uygulama fikri",
+      "enrichment": true,
+      "steps": [
+        "**Dayanıklı yapı fikri:** Sağlam zemin, düzgün ve simetrik plan, perde duvarlar, izolatör ya da sönümleyici.",
+        "**Model:** Doğal frekans, rezonans ve izolatör kavramlarıyla bir yapı modeli tasarlayıp sarsma tepsisinde sınayın.",
+        "**Mobil uygulama fikri:** Deprem çantası listesi, toplanma alanı haritası, “güvendeyim” bildirimi, dayanışma platformu."
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Bir cisim doğal frekansına eşit frekanslı bir etkiyle titreştirilirse genliği büyür: rezonans.",
+        "Odak noktası yer altında kırılmanın başladığı yer, merkez üssü onun tam üstündeki yüzey noktasıdır.",
+        "Büyüklük açığa çıkan enerjinin ölçüsüdür, yerden yere değişmez; şiddet bir yerdeki etkidir ve yerden yere değişir.",
+        "Sismograf, eylemsizliği nedeniyle yerinde kalmaya çalışan kütle ile sarsılan gövde arasındaki hareketi kaydeder.",
+        "İzolatör yapının doğal frekansını küçültür; zemin sarsılırken yapı az hareket eder."
+      ]
+    },
+    {
+      "type": "title",
+      "title": "Yazılı Soruları",
+      "subtitle": "Açık uçlu pekiştirme ve değerlendirme soruları"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 1",
+      "difficulty": "standard",
+      "question": "Esnek bir yapının üzerine uygulanan dış zorlayıcı frekansa bağlı titreşim genliği grafiği verilmiştir.\na) Yapının doğal frekansını ve rezonans anındaki en büyük genliğini grafikten belirleyin.\nb) Rezonansın günlük hayatta yararlı olduğu bir ve tehlikeli olduğu bir örnek verin.",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Zorlayıcı frekans (Hz)",
+        "yLabel": "Titreşim genliği (cm)",
+        "xStep": 1,
+        "yStep": 2,
+        "series": [
+          {
+            "name": "Esnek yapı",
+            "points": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                4,
+                12
+              ],
+              [
+                5,
+                4
+              ],
+              [
+                6,
+                2
+              ],
+              [
+                7,
+                1
+              ]
+            ]
+          }
+        ]
+      },
+      "solution": [
+        "a) Titreşim genliğinin keskin bir tepe yaptığı 4 Hz değeri yapının doğal frekansıdır; bu rezonans anında genlik 12 cm'ye çıkar.",
+        "b) Yararlı örnekler: salıncakta doğru zamanlamayla küçük itişlerle yükselme, radyo alıcısının tek bir istasyona ayarlanması, müzik aletlerinin ses kutusu, MR görüntüleme.",
+        "Tehlikeli örnekler: rüzgâr frekansının köprü doğal frekansıyla çakışması (Tacoma Narrows Köprüsü) veya deprem dalgalarının bina doğal frekansıyla rezonansa girmesi."
+      ],
+      "answer": "a) Doğal frekans 4 Hz, en büyük genlik 12 cm  ·  b) Yararlı: radyo/salıncak; Tehlikeli: köprü/bina yıkımı"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 2",
+      "difficulty": "standard",
+      "question": "Şekildeki deprem şemasına dayanarak aşağıdaki temel kavramları karşılaştırın.\na) Odak noktası (hiposantr) ile merkez üssü (episantr) arasındaki fark nedir?\nb) Depremin büyüklüğü (magnitüd) ile şiddeti arasındaki farkı açıklayın.",
+      "image": "g10-dalgalar-deprem-kavramlari.png",
+      "solution": [
+        "a) Odak noktası, yer kabuğunun derinliğinde fay kırılmasının başladığı ve enerjinin açığa çıktığı noktadır.",
+        "Merkez üssü ise odak noktasının tam düşey yukarısındaki yeryüzü noktasıdır (odağa en yakın yüzey noktası).",
+        "b) Büyüklük, depremde açığa çıkan enerjiyi ifade eden ve aletle ölçülen tek bir sayısal değerdir (örneğin 6,8).",
+        "Şiddet ise depremin yeryüzünde insan, bina ve doğa üzerindeki gözlenen hasar etkisidir; uzaklığa, zemin türüne ve yapı kalitesine göre bölgeden bölgeye değişir."
+      ],
+      "answer": "a) Odak yer altında, merkez üssü düşey üstündeki yeryüzünde  ·  b) Büyüklük enerji ölçümü (tek), şiddet gözlenen hasar (yerel)"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 3",
+      "difficulty": "medium",
+      "question": "Bir sismograf istasyonunda yer sarsıntısı sırasında P dalgaları 6 km/s, S dalgaları ise 3 km/s süratle yayılmaktadır. İstasyon, S dalgasını P dalgasından tam 8 s sonra kaydediyor.\na) Deprem odağı istasyondan kaç kilometre uzaktadır?\nb) Deprem erken uyarı sistemleri P ve S dalgalarının bu sürat farkından nasıl yararlanır?",
+      "image": "g10-dalgalar-sismograf-ilkesi.png",
+      "solution": [
+        "a) Uzaklık *d* olsun: P dalgasının geliş süresi *d*/6, S dalgasının geliş süresi *d*/3 olur.",
+        "Varış süresi farkı: *d*/3 − *d*/6 = 8 → *d*/6 = 8 → *d* = 48 km.",
+        "b) Daha hızlı ancak genellikle daha az yıkıcı olan P dalgası sensörlerce algılandığı anda, yıkıcı S ve yüzey dalgaları ulaşmadan saniyeler önce uyarı sinyali gönderilir.",
+        "Bu birkaç saniyelik sürede doğal gaz vanaları, hızlı trenler, asansörler ve ameliyathane sistemleri otomatik olarak güvenli konuma alınabilir."
+      ],
+      "answer": "a) 48 km  ·  b) Hızlı P dalgası algılanınca yıkıcı S dalgası gelmeden otomatik güvenlik sistemleri devreye girer"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 4",
+      "difficulty": "medium",
+      "question": "Betonarme binaların doğal salınım periyodunun kat sayısına bağlı yaklaşık grafiği verilmiştir.\na) Grafikteki 10 katlı bir binanın doğal periyodu ve doğal frekansı kaç olur?\nb) Yumuşak alüvyon bir zeminde baskın periyodu 1,0 s olan deprem dalgaları oluştuğunda 2 katlı, 10 katlı ve 20 katlı binalardan hangisi en büyük rezonans riski altındadır? Neden?",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Bina kat sayısı",
+        "yLabel": "Doğal periyot (s)",
+        "xStep": 5,
+        "yStep": 0.5,
+        "series": [
+          {
+            "name": "Bina doğal periyodu",
+            "points": [
+              [
+                2,
+                0.2
+              ],
+              [
+                5,
+                0.5
+              ],
+              [
+                10,
+                1.0
+              ],
+              [
+                15,
+                1.5
+              ],
+              [
+                20,
+                2.0
+              ]
+            ]
+          }
+        ]
+      },
+      "solution": [
+        "a) Grafikten 10 katlı binanın doğal periyodu *T* = 1,0 s'dir → doğal frekansı *f* = 1 / 1,0 = 1 Hz.",
+        "b) 10 katlı bina en büyük rezonans tehlikesi altındadır.",
+        "Çünkü 10 katlı binanın doğal periyodu (1,0 s), zeminden gelen deprem dalgasının baskın periyoduyla (1,0 s) birebir çakışır.",
+        "Rezonans sonucu binanın yatay salınım genliği hızla büyür ve kolon–kiriş bağlantılarında yıkıcı gerilmeler doğar."
+      ],
+      "answer": "a) *T* = 1,0 s, *f* = 1 Hz  ·  b) 10 katlı bina (doğal periyodu deprem periyoduyla çakışır)"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 5",
+      "difficulty": "hard",
+      "question": "Deprem büyüklük ölçeğinde büyüklüğün 1 birim artması sismograftaki salınım genliğinin 10 katına, açığa çıkan enerjinin ise yaklaşık 32 katına çıkması demektir.\na) 7,0 büyüklüğündeki bir depremde sismograf genliği ve açığa çıkan enerji, 5,0 büyüklüğündeki bir depremin yaklaşık kaç katıdır?\nb) Aynı büyüklükteki bir deprem neden sağlam kayalık zemine kıyasla gevşek alüvyon (ovasal) zeminde çok daha büyük yıkıma yol açar?",
+      "solution": [
+        "a) Büyüklük farkı 7,0 − 5,0 = 2 birimdir.",
+        "Sismograf genliği = 10 · 10 = 100 kat; açığa çıkan enerji = 32 · 32 = 1024 (yaklaşık 1000) kat daha büyüktür!",
+        "b) Gevşek ve suya doygun alüvyon zeminde deprem dalgaları yavaşlar ancak genlikleri büyür (zemin büyütmesi).",
+        "Ayrıca alüvyon zeminlerde zemin sıvılaşması ve uzun periyotlu binalarla rezonans riski çok daha yüksektir."
+      ],
+      "answer": "a) Genlik 100 kat, enerji ~1000 kat (1024 kat)  ·  b) Zemin büyütmesi, sıvılaşma ve rezonans riski artar"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 6",
+      "difficulty": "hard",
+      "question": "Deprem kuşağındaki bir kentte afet sonrası da kesintisiz çalışması gereken yeni bir hastane inşa edilecektir.\na) Hastane temelinde kullanılan sismik izolatörlerin binayı depremden koruma ilkesini dalga ve rezonans kavramlarıyla açıklayın.\nb) Evlerde deprem öncesi, sırası ve sonrası için fiziksel gerekçesiyle birer hayati önlem yazın.",
+      "solution": [
+        "a) Sismik izolatörler, kauçuk–çelik esnek katmanlarıyla zemin ile bina üst yapısını mekanik olarak ayırır.",
+        "İzolatörler sarsıntı enerjisinin büyük kısmını esneyerek soğurur ve binanın doğal periyodunu uzatarak deprem dalgalarıyla rezonansa girmesini önler.",
+        "b) Öncesi: Ağır dolap ve beyaz eşyaları duvara sabitlemek (yatay ivmede devrilmeyi önler). Sırası: Sağlam eşya yanında çök–kapan–tutun yapmak (düşen cisimlerden korur; asansör ve merdivenlerden uzak durmak).",
+        "Sonrası: Doğal gaz, elektrik ve su vanalarını kapatıp açık toplanma alanına çıkmak (ikincil yangın ve gaz patlamalarını önler)."
+      ],
+      "answer": "a) Enerjiyi soğurur ve doğal periyodu uzatarak rezonansı önler  ·  b) Eşya sabitleme, çök–kapan–tutun, vanaları kapatma"
+    }
+  ],
+  "questions": [
+    {
+      "id": "dal-d1",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Haberlerde bir depremin “10 km derinlikte” olduğu söyleniyor.",
+      "stem": "Yer altında kırılmanın başladığı noktaya ne denir?",
+      "options": [
+        "Merkez üssü",
+        "Fay",
+        "Odak noktası",
+        "Sismograf"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Kırılma yer altında başlar; enerji ilk orada açığa çıkar.",
+        "Bu noktaya odak noktası (iç merkez) denir.",
+        "Merkez üssü, odak noktasının tam üstündeki yüzey noktasıdır."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "dal-d2",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Bir deprem üzerine öğrenciler şunları tartışıyor: I. Bu depremin büyüklüğü her ilde aynı değerdir. II. Şiddet merkez üssünden uzaklaştıkça genellikle azalır. III. Şiddet binaların yapısından etkilenmez.",
+      "stem": "Hangileri doğrudur?",
+      "options": [
+        "I ve II",
+        "I ve III",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "I doğru: büyüklük açığa çıkan enerjinin ölçüsüdür, yerden yere değişmez.",
+        "II doğru: şiddet genellikle merkez üssünden uzaklaştıkça azalır.",
+        "III yanlış: şiddet binaların sağlamlığından ve zeminden etkilenir."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "dal-d3",
+      "kind": "original",
+      "source": "Özgün (çıkmış soru tarzında)",
+      "story": "Sarsma masasındaki K, L ve M model binalarının doğal frekansları sırasıyla 2 Hz, 1 Hz ve 0,5 Hz'dir.",
+      "stem": "Masa 1 Hz ile sarsılınca en büyük genlikle hangi bina salınır?",
+      "options": [
+        "K",
+        "L",
+        "M",
+        "Üçü eşit genlikle"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Rezonans, sarsıntının frekansı binanın doğal frekansına eşit olunca olur.",
+        "L'nin doğal frekansı 1 Hz.",
+        "En büyük genlikle L salınır."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "dal-d4",
+      "kind": "original",
+      "source": "Özgün (çıkmış soru tarzında)",
+      "story": "Masada frekansları sırasıyla 256 Hz, 440 Hz ve 512 Hz olan K, L ve M diyapozonları duruyor. Öğretmen yanlarındaki 440 Hz'lik başka bir diyapozona vuruyor.",
+      "stem": "K, L ve M diyapozonlarından hangisi titreşmeye başlar?",
+      "options": [
+        "K",
+        "L",
+        "M",
+        "Üçü de"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Ses dalgası masadaki diyapozonları 440 Hz ile iter.",
+        "Yalnızca doğal frekansı 440 Hz olan L rezonansa girer.",
+        "L titreşmeye başlar."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "dal-d5",
+      "kind": "original",
+      "source": "Özgün (çıkmış soru tarzında)",
+      "story": "Yeni yapılan bir hastanenin temeline yüzlerce sismik izolatör yerleştiriliyor.",
+      "stem": "İzolatör binayı nasıl korur?",
+      "options": [
+        "Binanın doğal frekansını sarsıntınınkine eşitler",
+        "Binayı zemine daha sıkı bağlar",
+        "Deprem dalgalarının hızını artırır",
+        "Binanın doğal frekansını sarsıntının frekansından çok küçük yapar"
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "İzolatör binayı zeminden ayıran esnek bir katmandır.",
+        "İzolatörlü binanın doğal frekansı sarsıntınınkinden çok küçüktür; rezonans olmaz.",
+        "Zemin hızlı sarsılırken bina yavaş ve az hareket eder."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "dal-d6",
+      "kind": "original",
+      "source": "Özgün (çıkmış soru tarzında)",
+      "story": "Kandilli Rasathanesi'nde sergilenen eski bir sismografın kalemi dönen silindirdeki kâğıda dalgalı bir çizgi çizmiş.",
+      "stem": "Sismografın kalemi nasıl iz bırakır?",
+      "options": [
+        "Kütle yerinde kalır, gövde ve kâğıt yerle sarsılır",
+        "Kalem deprem dalgasıyla birlikte ilerleyerek çizer",
+        "Kâğıt yerinde kalır, kütle ve kalem yerle sarsılır",
+        "Yay, kalemi kâğıda doğru sürekli iterek titretir"
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "Gövde ve dönen silindir yere sabittir; deprem olunca yerle birlikte sarsılır.",
+        "Asılı ağır kütle eylemsizliği nedeniyle yerinde kalmaya çalışır.",
+        "Kütleye bağlı kalem ile sarsılan kâğıt arasındaki göreli hareket sismogramı çizer."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "dal-d7",
+      "kind": "original",
+      "source": "Özgün (çıkmış soru tarzında)",
+      "story": "Bir bölük asker, bir asma köprüye gelince komutanları “Adımları bozun!” diye bağırıyor.",
+      "stem": "Askerler köprüde neden adım uydurmadan yürür?",
+      "options": [
+        "Adım uydurmak askerleri yorar, yürüyüşü yavaşlatır",
+        "Aynı anda basan askerler köprünün kütlesini artırır",
+        "Adım frekansı köprünün doğal frekansına denk gelebilir",
+        "Uygun adımın sesi köprüde yankı yapıp onu sarsar"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Uygun adım yürüyen askerler köprüyü belli bir frekansla iter.",
+        "Bu frekans köprünün doğal frekansına eşitse salınım büyür: rezonans.",
+        "Adım uydurmadan yürümek bu düzenli itişi önler."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "dal-d8",
+      "kind": "original",
+      "source": "Özgün (çıkmış soru tarzında)",
+      "story": "Bir istasyonun sismografına S dalgası P dalgasından 20 s sonra ulaşıyor. P dalgası 5 km/s, S dalgası 3 km/s ile ilerliyor (örnek değerler).",
+      "stem": "Deprem istasyondan kaç km uzaktadır?",
+      "options": [
+        "40",
+        "60",
+        "100",
+        "150"
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "*x* km uzaklık için P'nin yolculuk süresi *x* / 5, S'ninki *x* / 3 saniye.",
+        "*x* / 3 − *x* / 5 = 20 → 2·*x* / 15 = 20",
+        "*x* = 150 km"
+      ],
+      "difficulty": 3,
+      "enrichment": true
+    }
+  ]
+}

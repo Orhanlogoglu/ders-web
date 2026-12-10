@@ -1,0 +1,532 @@
+{
+  "id": "g11-kuvvet-ve-hareket-newton-in-hareket-yasalari",
+  "title": "Newton'ın Hareket Yasaları",
+  "reviewed": false,
+  "slides": [
+    {
+      "type": "title",
+      "title": "Newton'ın Hareket Yasaları",
+      "subtitle": "Kuvvet ile hareket arasındaki ilişki",
+      "image": "g11-kuvvet-ve-hareket-principia.jpg"
+    },
+    {
+      "type": "steps",
+      "title": "Gündelik üç gözlem",
+      "steps": [
+        "**Ani fren:** otobüs aniden durunca ayaktaki yolcular öne doğru savrulur.",
+        "**Boş ve dolu araba:** aynı kuvvetle itilen boş market arabası, dolusundan çabuk hızlanır.",
+        "**Duvarı itmek:** kaykaydaki biri duvarı itince kendisi geriye doğru kayar.",
+        "**Soru:** bu üç gözlemi hangi genellemeler açıklar?"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: kuvvet ve bileşke",
+      "recallFrom": [
+        "g9-kuvvet-ve-hareket-dogadaki-temel-kuvvetler",
+        "g9-kuvvet-ve-hareket-vektorler"
+      ],
+      "steps": [
+        "Kuvvet duran cismi harekete geçirir, hızlandırır ya da yavaşlatır, yönünü değiştirir.",
+        "Kütle çekim kuvveti kütlesi olan her cisme etki eder; ağırlığımız buradan gelir.",
+        "Aynı doğrultudaki kuvvetlerde aynı yönlülerin büyüklükleri toplanır, zıt yönlülerinki çıkarılır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Temel kavramlar",
+      "steps": [
+        "**Net (bileşke) kuvvet:** cisme etkiyen bütün kuvvetlerin vektörel toplamı.",
+        "**Eylemsizlik:** cismin hareket durumunu koruma eğilimi; kütle büyüdükçe artar.",
+        "**Ağırlık (*m*·*g*):** Dünya'nın cismi çekme kuvveti; düşey ve aşağı doğru.",
+        "**Normal kuvvet (*N*):** yüzeyin cisme dik olarak uyguladığı itme kuvveti.",
+        "**Gerilme kuvveti (*T*):** gergin ipin bağlı olduğu cisme uyguladığı çekme kuvveti.",
+        "**Etki-tepki:** iki cisim birbirine eşit büyüklükte ve zıt yönde kuvvet uygular."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "İbni Sina ve “meyl”",
+      "image": "g11-kuvvet-ve-hareket-ibni-sina.jpg",
+      "body": "İbni Sina (980–1037), Kitâbü'ş-Şifâ adlı eserinde fırlatılan cisimlerin hareketini tartıştı.\n\nOna göre fırlatan, cisme “meyl” adını verdiği bir eğilim kazandırır; cisim bu eğilimle hareketini sürdürür. Direnç olmasa bu eğilimin azalmayacağını savundu.\n\nBu fikir, yüzyıllar sonra Newton'ın eylemsizlik yasasında kesinleşti."
+    },
+    {
+      "type": "animation",
+      "title": "Eylemsizlik: hava masası ve pürüzlü yüzey",
+      "scene": "inertia",
+      "beats": [
+        {
+          "phase": "setup",
+          "caption": "Üç disk duruyor: net kuvvet sıfır, duran disk durur. Her biri aynı kuvvetle (1 N) 0,5 s itilecek."
+        },
+        {
+          "phase": "glide",
+          "caption": "Hava masasında bırakılan disk: net kuvvet sıfır. İzler eşit aralıklı, hız değişmez; disk kendiliğinden durmaz."
+        },
+        {
+          "phase": "rough",
+          "caption": "Pürüzlü yüzeyde sürtünme net kuvvettir: disk yavaşlar, izler sıklaşır, durur. Direnç olmasa durmazdı."
+        },
+        {
+          "phase": "mass",
+          "caption": "1 kg'lık diske aynı kuvvet, aynı süre: hızı yalnızca 0,5 m/s olur. Kütle büyüdükçe eylemsizlik artar."
+        }
+      ],
+      "start": {}
+    },
+    {
+      "type": "animation",
+      "title": "Eylemsizlik: bardak, kart ve bozuk para",
+      "scene": "coinCard",
+      "beats": [
+        {
+          "phase": "setup",
+          "caption": "Para kartın üstünde duruyor: ağırlığı ile kartın tepkisi dengede, net kuvvet sıfır."
+        },
+        {
+          "phase": "pull",
+          "caption": "Kart hızla çekilir: sürtünme paraya çok kısa süre etkir, hızı az değişir. Para neredeyse yerinde kalır."
+        },
+        {
+          "phase": "drop",
+          "caption": "Altında destek kalmadı: tek kuvvet ağırlık. Para düşer ve bardağa girer."
+        },
+        {
+          "phase": "slow",
+          "caption": "Kart yavaş çekilirse sürtünme uzun süre etkir: para kartla birlikte hızlanır, bardağa düşmez."
+        }
+      ],
+      "start": {}
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: ivme",
+      "recallFrom": [
+        "g10-kuvvet-ve-hareket-bir-boyutta-sabit-ivmeli-hareket"
+      ],
+      "steps": [
+        "İvme birim zamandaki hız değişimidir: *a* = Δ*v* / Δ*t*; birimi m/s².",
+        "İvme hızla aynı yöndeyse cisim hızlanır, zıt yöndeyse yavaşlar.",
+        "Hız değişmiyorsa ivme sıfırdır; hareket sabit hızlıdır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Deney: kuvvet, kütle ve ivme",
+      "lead": "Sürtünmesi az bir rayda duran arabayı, makaradan sarkan kütlelerle çekin; ivmeyi sensörle ya da videoyla ölçün. Ray sürtünmesi ve hava direnci önemsenmeyecek kadar küçüktür.",
+      "steps": [
+        "**Düzenek:** düz ray, araba, makara, ip, askı ve küçük kütleler, hareket sensörü ya da telefon kamerası.",
+        "**1. bölüm:** arabadaki kütleler tek tek askıya aktarılır; çeken kuvvet artar, toplam kütle değişmez.",
+        "**2. bölüm:** askıdaki kütle sabit; arabaya kütle eklenir.",
+        "**Değişkenler:** bağımsız: net kuvvet ya da kütle; bağımlı: ivme; sabit: ray ve ölçüm yöntemi.",
+        "**Beklenen sonuç:** ivme net kuvvetle doğru, kütleyle ters orantılıdır."
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "Örnek veri: ivme–net kuvvet",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Net kuvvet (N)",
+        "yLabel": "İvme (m/s²)",
+        "series": [
+          {
+            "name": "0,5 kg",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                0.5,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1.5,
+                3
+              ],
+              [
+                2,
+                4
+              ]
+            ]
+          },
+          {
+            "name": "1 kg",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                0.5,
+                0.5
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                1.5,
+                1.5
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false,
+        "note": "Doğrular orijinden geçer: ivme net kuvvetle doğru orantılı. Kütlesi büyük olanın doğrusu daha yatık.",
+        "xStep": 0.5,
+        "yStep": 1
+      }
+    },
+    {
+      "type": "graph",
+      "title": "Örnek veri: ivme–kütle (*F* = 2 N)",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Kütle (kg)",
+        "yLabel": "İvme (m/s²)",
+        "series": [
+          {
+            "name": "*a*",
+            "points": [
+              [
+                0.5,
+                4
+              ],
+              [
+                0.75,
+                2.667
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1.25,
+                1.6
+              ],
+              [
+                1.5,
+                1.333
+              ],
+              [
+                1.75,
+                1.143
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                2.25,
+                0.889
+              ],
+              [
+                2.5,
+                0.8
+              ],
+              [
+                2.75,
+                0.727
+              ],
+              [
+                3,
+                0.667
+              ],
+              [
+                3.25,
+                0.615
+              ],
+              [
+                3.5,
+                0.571
+              ],
+              [
+                3.75,
+                0.533
+              ],
+              [
+                4,
+                0.5
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false,
+        "note": "Kütle 2 katına çıkınca ivme yarıya iner: ivme kütleyle ters orantılı.",
+        "xStep": 0.5,
+        "yStep": 1
+      }
+    },
+    {
+      "type": "animation",
+      "title": "Net kuvvet, kütle ve ivme: üç araba",
+      "scene": "netForceCart",
+      "beats": [
+        {
+          "phase": "setup",
+          "caption": "1 kg'lık araba sürtünmesiz yatay yolda 2 m/s hızla gidiyor; ağırlığını normal kuvvet dengeliyor."
+        },
+        {
+          "phase": "coast",
+          "caption": "Net kuvvet sıfır: hız oku değişmez, araba her 1 s'de aynı yolu (2 m) alır. Eylemsizlik, 1. yasa."
+        },
+        {
+          "phase": "force",
+          "caption": "1 N'luk net kuvvet: ivme 1 m/s², kuvvetle aynı yönde. Hız oku her 1 s'de aynı miktarda (1 m/s) uzar."
+        },
+        {
+          "phase": "doubleForce",
+          "caption": "Aynı arabaya 2 N uygulanınca ivme 2 katına çıkar: 2 m/s². Hız her 1 s'de 2 m/s artar."
+        },
+        {
+          "phase": "doubleMass",
+          "caption": "2 kg'lık arabaya 1 N: ivme yarıya iner, 0,5 m/s². İvme net kuvvetle doğru, kütleyle ters orantılı."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Newton'ın üç yasası",
+      "steps": [
+        "**1. yasa (eylemsizlik):** net kuvvet sıfırsa duran cisim durur, hareket eden cisim sabit hızla gider.",
+        "**2. yasa (temel yasa):** net kuvvet, kütle ile ivmenin çarpımıdır; ivme net kuvvetle aynı yöndedir.",
+        "**3. yasa (etki-tepki):** A, B'ye kuvvet uygularsa B de A'ya eşit büyüklükte, zıt yönde kuvvet uygular.",
+        "**Ani fren:** yolcular eylemsizlikle hareketlerini sürdürdüğü için öne savrulur.",
+        "**Dolu araba:** kütlesi büyük olduğundan aynı kuvvetle daha küçük ivme kazanır.",
+        "**Duvarı itmek:** duvar da kaykaydakini eşit büyüklükte, zıt yönde iter."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Dinamiğin temel yasası",
+      "formula": "**F**ₙₑₜ = *m*·**a**",
+      "notes": [
+        "**F**ₙₑₜ: net kuvvet (N)",
+        "*m*: kütle (kg)",
+        "**a**: ivme (m/s²)",
+        "1 N = 1 kg·m/s²",
+        "Net kuvvet sıfırsa ivme de sıfırdır; birinci yasa bu bağıntının özel durumudur.",
+        "Kuvvet ve ivme vektördür; ivme her zaman net kuvvetle aynı yöndedir."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Serbest cisim diyagramı",
+      "image": "g11-kuvvet-ve-hareket-serbest-cisim-diyagrami.png",
+      "body": "Kitap durgun: *N* ile *m*·*g* dengede, net kuvvet sıfır.\n\nKızak ile buz arasındaki sürtünme ve hava direnci önemsenmiyor; yatayda yalnızca *F* etkir, ivme *F* yönündedir.\n\nKova yukarı doğru hızlanıyor: ipteki gerilme ağırlıktan büyük."
+    },
+    {
+      "type": "steps",
+      "title": "Serbest cisim diyagramı nasıl çizilir?",
+      "steps": [
+        "Cismi tek başına, bir nokta ya da kutu olarak çizin.",
+        "Ağırlığı (*m*·*g*) her zaman düşey ve aşağı doğru çizin.",
+        "Cisme dokunan her şey için bir kuvvet ekleyin: yüzey (*N*, sürtünme), ip (*T*), iten el (*F*).",
+        "Okları cismin üzerinden başlatın; uzunlukları büyüklükle orantılı olsun.",
+        "Yalnızca cisme etkiyen kuvvetleri çizin; cismin başka cisimlere uyguladığı kuvvetleri çizmeyin.",
+        "Net kuvveti bulun: ivmenin yönü net kuvvetin yönüdür."
+      ]
+    },
+    {
+      "type": "animation",
+      "title": "Birbirini iten iki patenci",
+      "scene": "skatersPush",
+      "beats": [
+        {
+          "phase": "setup",
+          "caption": "Sürtünmesiz buzda durgun iki patenci: A 60 kg, B 30 kg. Düşeyde ağırlık ile normal kuvvet dengede."
+        },
+        {
+          "phase": "forces",
+          "caption": "Birbirlerini iterken A, B'ye **F** uygular; B de A'ya −**F** uygular: eşit büyüklükte, zıt yönde (3. yasa)."
+        },
+        {
+          "phase": "balance",
+          "caption": "Eşit ve zıt kuvvetler dengeler mi? Hayır: biri A'ya, biri B'ye etki eder. Her patencinin net kuvveti 120 N."
+        },
+        {
+          "phase": "push",
+          "caption": "Temas sürerken *a* = *F*/*m*: kuvvet aynı, B'nin kütlesi yarı, ivmesi 2 katı. Hızlar *v* = *a*·*t* ile artar."
+        },
+        {
+          "phase": "glide",
+          "caption": "Ayrılınca net kuvvet sıfır: ikisi de sabit hızla kayar (1. yasa). B'nin hızı 2 m/s, A'nınki 1 m/s."
+        },
+        {
+          "phase": "ratio",
+          "caption": "Aynı kuvvet, aynı süre: kütle oranı 2 : 1 iken hız oranı 1 : 2. Hız, kütleyle ters orantılı."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Etki-tepki mi, denge mi?",
+      "steps": [
+        "**Kitabın ağırlığı:** Dünya kitabı aşağı çeker; tepkisi, kitabın Dünya'yı yukarı çekmesidir.",
+        "**Normal kuvvet:** masa kitabı yukarı iter; tepkisi, kitabın masayı aşağı itmesidir.",
+        "**Ağırlık ve normal kuvvet:** ikisi de kitaba etkir ve birbirini dengeler; etki-tepki çifti değildir.",
+        "**Etki-tepki çifti:** iki farklı cisme etkir; bu yüzden birbirini dengelemez.",
+        "**Çarpışma:** otomobil ve kamyon birbirine eşit kuvvet uygular; kütlesi küçük olan otomobilin ivmesi büyüktür."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: yukarı hızlanan asansör",
+      "lead": "Yolcularıyla birlikte kütlesi 1000 kg olan bir asansör, yukarı doğru 0,5 m/s² ivmeyle hızlanıyor. Sürtünme ve hava direnci önemsenmiyor. Asansörü taşıyan halattaki gerilme kuvveti kaç N'dur?",
+      "steps": [
+        "Serbest cisim diyagramı: yukarı *T*, aşağı toplam ağırlık *m*·*g* = 1000 kg · 10 m/s² = 10 000 N",
+        "İvme yukarı, öyleyse net kuvvet de yukarı: *T* − *m*·*g* = *m*·*a*",
+        "*T* = 10 000 N + 1000 kg · 0,5 m/s² = 10 000 N + 500 N = 10 500 N",
+        "Asansör durgun ya da sabit hızlı olsaydı *T* = 10 000 N olurdu."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: birlikte itilen iki kutu",
+      "lead": "Yatay zeminde yan yana duran 4 kg'lık K ve 2 kg'lık L kutularından K, 18 N yatay kuvvetle L'ye doğru itiliyor. Sürtünme ve hava direnci önemsenmiyor. Kutuların ivmesi ve birbirine uyguladığı kuvvet nedir?",
+      "steps": [
+        "Kutular birlikte, aynı ivmeyle hareket eder; toplam kütle 6 kg.",
+        "*a* = *F* / *m* = 18 N / 6 kg = 3 m/s²",
+        "L'ye yatayda yalnızca K'nin itmesi etkir: 2 kg · 3 m/s² = 6 N",
+        "Etki-tepki: L de K'yi 6 N ile geri iter. K için denetim: 18 N − 6 N = 4 kg · 3 m/s²"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Kuvvetleri bileşenlerle toplamak",
+      "lead": "Buzda duran 20 kg'lık bir kızağa iki yatay kuvvet etkiyor: doğu yönüyle kuzeye doğru 37° açı yapan 50 N ve güneye doğru 30 N. Sürtünme önemsenmiyor (sin 37° = 0,6; cos 37° = 0,8).",
+      "steps": [
+        "50 N'luk kuvvetin bileşenleri: doğuya 50 · cos 37° = 40 N, kuzeye 50 · sin 37° = 30 N",
+        "Kuzey–güney doğrultusu: 30 N − 30 N = 0",
+        "Doğu–batı doğrultusu: net kuvvet 40 N, doğuya",
+        "*a* = 40 N / 20 kg = 2 m/s², doğuya",
+        "Başka açılar için bileşenler hesap makinesiyle bulunur: 50 N ve 30° için doğuya ≈ 43,3 N."
+      ],
+      "enrichment": true
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Net kuvvet sıfırsa cisim hareket durumunu korur: durur ya da sabit hızla gider (eylemsizlik).",
+        "**F**ₙₑₜ = *m*·**a**: ivme net kuvvetle doğru, kütleyle ters orantılı; yönü net kuvvetin yönüdür.",
+        "Etki-tepki kuvvetleri eşit büyüklükte, zıt yönlüdür ve farklı cisimlere etkir; birbirini dengelemez.",
+        "Serbest cisim diyagramında yalnızca cisme etkiyen kuvvetler çizilir; ağırlık her zaman aşağı doğrudur.",
+        "Birlikte hareket eden cisimler aynı ivmeyle hızlanır; ivme toplam kütleyle bulunur.",
+        "İbni Sina, fırlatılan cismin hareketini “meyl” kavramıyla açıklamış, eylemsizlik fikrine yaklaşmıştı."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "g11-kuvvet-ve-hareket-newton-in-hareket-yasalari-ornek-1",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Alp buz pistinde paten yaparken pistin kenarındaki duvarı elleriyle 60 N kuvvetle itiyor ve geriye doğru kaymaya başlıyor. Buz ile paten arasındaki sürtünme önemsenmiyor.",
+      "stem": "Duvarın Alp'e uyguladığı kuvvet için aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Sıfırdır; çünkü duvar hareket etmez.",
+        "60 N'dan küçüktür; çünkü Alp duvarı itmeyi başarmıştır.",
+        "60 N'dur ve Alp'i duvardan uzaklaştıran yöndedir.",
+        "60 N'dan büyüktür; çünkü Alp geriye doğru hareket etmiştir."
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Alp'in duvara uyguladığı kuvvet etki, duvarın Alp'e uyguladığı kuvvet tepkidir.",
+        "Etki-tepki kuvvetleri eşit büyüklükte ve zıt yönlüdür: 60 N.",
+        "Bu kuvvet Alp'e etkir ve onu duvardan uzaklaştırır; Alp bu yüzden geriye kayar."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g11-kuvvet-ve-hareket-newton-in-hareket-yasalari-ornek-2",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Ceren masasında duran 2 kg'lık kitaba etkiyen kuvvetleri tartışıyor. Arkadaşı, kitabın ağırlığının tepkisinin masanın kitabı yukarı itmesi olduğunu söylüyor.",
+      "stem": "Kitabın ağırlığının (Dünya'nın kitabı çekmesinin) tepkisi aşağıdakilerden hangisidir?",
+      "options": [
+        "Kitabın Dünya'yı 20 N ile yukarı doğru çekmesi",
+        "Masanın kitabı 20 N ile yukarı doğru itmesi",
+        "Kitabın masayı 20 N ile aşağı doğru itmesi",
+        "Masanın yeri 20 N ile aşağı doğru itmesi"
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "Ağırlık, Dünya'nın kitaba uyguladığı kuvvettir.",
+        "Tepkisi, kitabın Dünya'ya uyguladığı eşit büyüklükte, zıt yönlü kuvvettir: kitap Dünya'yı 20 N ile yukarı çeker.",
+        "Masanın normal kuvveti de kitaba etkir; ağırlığı dengeler ama onun tepkisi değildir."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g11-kuvvet-ve-hareket-newton-in-hareket-yasalari-ornek-3",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Batu, kardeşinin oturduğu kızağı karlı düz zeminde 100 N yatay kuvvetle çekiyor. Kızak ile kardeşinin toplam kütlesi 40 kg; kızağa harekete zıt yönde 20 N sürtünme kuvveti etkiyor. Hava direnci önemsenmiyor.",
+      "stem": "Kızağın ivmesi kaç m/s²'dir?",
+      "options": [
+        "0,5",
+        "2",
+        "2,5",
+        "3"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Net kuvvet: 100 N − 20 N = 80 N, hareket yönünde",
+        "*a* = *F*ₙₑₜ / *m* = 80 N / 40 kg = 2 m/s²"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g11-kuvvet-ve-hareket-newton-in-hareket-yasalari-ornek-4",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Görkem, kütlesi 500 kg olan bir yük asansörüne toplam 300 kg koli yüklüyor. Asansör aşağı inerken duracağı kata yaklaşıyor ve 2 m/s² büyüklüğünde ivmeyle yavaşlıyor. Sürtünme ve hava direnci önemsenmiyor.",
+      "stem": "Yavaşlama sırasında asansörü taşıyan halattaki gerilme kuvveti kaç N'dur?",
+      "options": [
+        "6000",
+        "6400",
+        "8000",
+        "9600"
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "Toplam kütle: 500 kg + 300 kg = 800 kg; toplam ağırlık 8000 N",
+        "Aşağı inerken yavaşlayan asansörün ivmesi yukarı doğrudur.",
+        "*T* − *m*·*g* = *m*·*a* → *T* = 8000 N + 800 kg · 2 m/s²",
+        "*T* = 8000 N + 1600 N = 9600 N"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g11-kuvvet-ve-hareket-newton-in-hareket-yasalari-ornek-5",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Efe buz hokeyi oynarken diske sopasıyla vuruyor. Disk sopadan ayrıldıktan sonra buzda sabit hızla kayıyor. Sürtünme ve hava direnci önemsenmiyor.",
+      "stem": "Disk sopadan ayrıldıktan sonra diske etkiyen kuvvetler aşağıdakilerin hangisinde doğru verilmiştir?",
+      "options": [
+        "Ağırlık ve buzun uyguladığı normal kuvvet",
+        "Ağırlık, normal kuvvet ve hareket yönünde vuruş kuvveti",
+        "Yalnızca hareket yönünde vuruş kuvveti",
+        "Diske hiç kuvvet etkimez."
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "Disk sopadan ayrılınca sopa artık ona kuvvet uygulamaz.",
+        "Diske Dünya'nın çekimi (ağırlık) ve buzun normal kuvveti etkir; ikisi birbirini dengeler.",
+        "Net kuvvet sıfır olduğundan disk eylemsizlikle sabit hızla gider; hareket için kuvvet gerekmez."
+      ],
+      "difficulty": 1
+    }
+  ]
+}

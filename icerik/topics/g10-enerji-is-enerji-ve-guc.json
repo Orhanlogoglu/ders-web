@@ -1,0 +1,681 @@
+{
+  "id": "g10-enerji-is-enerji-ve-guc",
+  "title": "İş, Enerji ve Güç",
+  "reviewed": false,
+  "slides": [
+    {
+      "type": "title",
+      "title": "İş, Enerji ve Güç",
+      "subtitle": "Kuvvet ne zaman iş yapar?",
+      "image": "g10-enerji-vinc.jpg"
+    },
+    {
+      "type": "steps",
+      "title": "Tahmin edelim: kim iş yapıyor?",
+      "lead": "Önce tahmininizi ve gerekçenizi yazın; dersin sonunda yeniden bakacağız.",
+      "steps": [
+        "Ayşe sınıfın duvarını bütün gücüyle itiyor; duvar hiç kıpırdamıyor.",
+        "Kemal yerdeki sırt çantasını masanın üstüne kaldırıyor.",
+        "Nil bir saat boyunca masada kitap okuyor ve çok yoruluyor.",
+        "Mert sırtındaki çantayla yatay koridorda sabit hızla yürüyor."
+      ],
+      "leadKind": "prompt"
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: kuvvet ve yer değiştirme",
+      "recallFrom": [
+        "g9-kuvvet-ve-hareket-dogadaki-temel-kuvvetler",
+        "g9-kuvvet-ve-hareket-hareket-ve-hareket-turleri"
+      ],
+      "steps": [
+        "Kuvvet duran cismi harekete geçirir, hızlandırır ya da yavaşlatır, yönünü değiştirir.",
+        "Yer değiştirme son konum ile ilk konumun farkıdır; vektöreldir, alınan yoldan farklıdır.",
+        "Düz bir yolda bir yön +, ters yön − alınır."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Halterci iş yapıyor mu?",
+      "image": "g10-enerji-halterci.png",
+      "body": "Halterci barı göğüs hizasından başının üstüne kaldırırken bara yukarı doğru kuvvet uygular ve bar yukarı doğru yer değiştirir: halterci iş yapar.\n\nBarı başının üstünde hareketsiz tutarken çok yorulur ama bar yer değiştirmez. Fizikteki anlamıyla bu sırada bara iş yapılmaz."
+    },
+    {
+      "type": "steps",
+      "title": "Kuvvet ne zaman iş yapar?",
+      "steps": [
+        "Cisme bir *F* kuvveti etki eder.",
+        "Cisim Δ*x* kadar yer değiştirir.",
+        "Kuvvet ile yer değiştirme aynı yöndeyse kuvvet pozitif iş yapar.",
+        "Kuvvet yer değiştirmeye zıt yöndeyse yaptığı iş negatiftir.",
+        "Kuvvet yer değiştirmeye dikse iş yapmaz.",
+        "Cisim yer değiştirmiyorsa kuvvet ne kadar büyük olsa da iş yapılmaz."
+      ]
+    },
+    {
+      "type": "comparison",
+      "title": "İş, enerji ve güç",
+      "subtitle": "Günlük dilde sık karıştırılan üç kavramı ayıralım.",
+      "columns": [
+        "Kavram",
+        "Ne anlatır?",
+        "Birimi",
+        "Not"
+      ],
+      "rows": [
+        [
+          "İş (*W*)",
+          "Kuvvetin cismi kendi doğrultusunda yer değiştirmesiyle aktarılan enerji",
+          "joule (J)",
+          "Aynı yönde +, zıt yönde −"
+        ],
+        [
+          "Enerji (*E*)",
+          "İş yapabilme yeteneği",
+          "joule (J)",
+          "İş yapılınca cismin enerjisi değişir"
+        ],
+        [
+          "Güç (*P*)",
+          "Birim zamanda yapılan iş ya da aktarılan enerji",
+          "watt (W)",
+          "Aynı işi kısa sürede yapan daha güçlüdür"
+        ]
+      ],
+      "note": "İş ve enerjinin birimi joule (J), gücün birimi watt'tır (W)."
+    },
+    {
+      "type": "formula",
+      "title": "İşin tanımı",
+      "formula": "*W* = *F*·Δ*x*",
+      "notes": [
+        "*W*: iş (J, joule)",
+        "*F*: yer değiştirme doğrultusundaki kuvvet (N)",
+        "Δ*x*: yer değiştirme (m)",
+        "1 J = 1 N·m",
+        "Kuvvet yer değiştirmeye zıt yöndeyse *W* negatif alınır."
+      ]
+    },
+    {
+      "type": "quickCheck",
+      "title": "Düşündüren soru: sürtünmeli yolda net iş",
+      "question": "Yatay yolda 30 N'luk yatay kuvvetle 4 m çekilen bir sandığa hareket yönüne zıt 12 N sürtünme kuvveti etki ediyor. Sandık üzerindeki net kuvvetin yaptığı iş kaç J'dür?",
+      "options": [
+        "48 J",
+        "72 J",
+        "120 J",
+        "168 J"
+      ],
+      "answerIndex": 1,
+      "explanation": "Net kuvvet 30 N − 12 N = 18 N'dur. Net iş 18 N · 4 m = 72 J (çekme kuvveti +120 J, sürtünme −48 J iş yapar)."
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: grafiğin altındaki alan",
+      "recallFrom": [
+        "g10-kuvvet-ve-hareket-sabit-hizli-hareket",
+        "g10-kuvvet-ve-hareket-bir-boyutta-sabit-ivmeli-hareket"
+      ],
+      "steps": [
+        "Hız–zaman grafiğinin altındaki alan yer değiştirmeyi verir: Δ*x* = *v*·Δ*t*.",
+        "Eksenin altındaki alan eksi yer değiştirmedir: cisim ters yönde gider.",
+        "Hız–zaman grafiği eğik doğru olsa da altındaki alan (yamuk) yer değiştirmeyi verir."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Deney: simülasyondan kuvvet–konum grafiği",
+      "steps": [
+        "**Düzenek:** Simülasyonda kuvvet–konum grafiğinin beş noktası (0, 5, 10, 15, 20 m) sürüklenerek kuvvet ayarlanır.",
+        "**Değişkenler:** Bağımsız: kuvvetin konuma göre değişimi. Bağımlı: yapılan iş.",
+        "**Tahmin:** Kuvvet sabitken, azalırken ve yön değiştirirken iş nasıl değişir?",
+        "**Veri:** Her konumdaki kuvveti ve toplam işi tabloya yazın; kuvvet–konum grafiğini kendiniz çizin.",
+        "**Beklenen sonuç:** Toplam iş, grafikle konum ekseni arasındaki alana eşittir; eksenin altındaki alan negatiftir."
+      ]
+    },
+    {
+      "type": "simulation",
+      "title": "Simülasyon: grafiği sen değiştir",
+      "simulation": "forcePositionWork"
+    },
+    {
+      "type": "animation",
+      "title": "Kuvvet–konum grafiğinin altındaki alan iştir",
+      "scene": "workAreaMotion",
+      "beats": [
+        {
+          "phase": "setup",
+          "caption": "Kargo robotu 10 m'lik düz koridorda motor kuvvetiyle ilerleyecek."
+        },
+        {
+          "phase": "constantPush",
+          "caption": "0–5 m: sabit 40 N kuvvet; dikdörtgen alan 40 N · 5 m = +200 J iş."
+        },
+        {
+          "phase": "fadePush",
+          "caption": "5–8 m: kuvvet 40'tan 0'a azalır; üçgen alan 40 · 3 / 2 = +60 J."
+        },
+        {
+          "phase": "brakePull",
+          "caption": "8–10 m: kuvvet ters yönde (−20 N); eksen altı üçgen −20 J negatif iş."
+        },
+        {
+          "phase": "total",
+          "caption": "Toplam iş alanların işaretli toplamıdır: 200 + 60 − 20 = 240 J."
+        }
+      ],
+      "start": {}
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: grafikten iş",
+      "lead": "Bir kargo robotu düz bir koridorda hep aynı yönde ilerliyor. Motorun hareket doğrultusundaki kuvveti 0–5 m'de 40 N; 5–8 m'de 40 N'dan 0'a azalıyor; 8–10 m'de 0'dan −20 N'a iniyor. Motorun kuvveti 0–10 m'de kaç J iş yapar?",
+      "steps": [
+        "0–5 m: dikdörtgen, 40 N · 5 m = 200 J",
+        "5–8 m: üçgen, 40 N · 3 m / 2 = 60 J",
+        "8–10 m: eksenin altında üçgen, −(20 N · 2 m / 2) = −20 J",
+        "Toplam iş: *W* = 200 J + 60 J − 20 J = 240 J",
+        "8–10 m'de kuvvet harekete zıttır: negatif iş yapar, robotu yavaşlatır."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Güç: işin ne kadar hızlı yapıldığı",
+      "formula": "*P* = *W* / Δ*t*",
+      "notes": [
+        "*P*: güç (W, watt)",
+        "*W*: yapılan iş (J)",
+        "Δ*t*: geçen süre (s)",
+        "1 W = 1 J/s",
+        "1 kW = 1000 W"
+      ]
+    },
+    {
+      "type": "animation",
+      "title": "İki vinç: aynı iş, farklı güç",
+      "scene": "cranePowerRace",
+      "beats": [
+        {
+          "phase": "setup",
+          "caption": "İki vinç aynı 2000 N'luk yükü 10 m yukarı kaldıracak: hedef *W* = 20 000 J."
+        },
+        {
+          "phase": "firstHalf",
+          "caption": "20. saniyede Vinç A 10 m'ye ulaşır (*P* = 1000 W); Vinç B henüz yarıda (5 m)."
+        },
+        {
+          "phase": "secondHalf",
+          "caption": "40. saniyede Vinç B de 10 m'ye ulaşır (*P* = 500 W)."
+        },
+        {
+          "phase": "compare",
+          "caption": "İkisi de 20 000 J iş yaptı; yarı sürede bitiren Vinç A'nın gücü 2 katıdır."
+        }
+      ],
+      "start": {}
+    },
+    {
+      "type": "steps",
+      "title": "Aynı iş, farklı güç",
+      "lead": "İki vinç 2000 N ağırlığındaki yükü sabit hızla 10 m yukarı çıkarıyor. Vinç A bunu 20 s'de, vinç B 40 s'de yapıyor. Hangisi daha güçlüdür?",
+      "steps": [
+        "İkisi de aynı işi yapar: *W* = 2000 N · 10 m = 20 000 J",
+        "Vinç A'nın gücü: *P* = 20 000 J / 20 s = 1000 W",
+        "Vinç B'nin gücü: *P* = 20 000 J / 40 s = 500 W",
+        "Aynı işi daha kısa sürede yapan daha güçlüdür."
+      ]
+    },
+    {
+      "type": "quickCheck",
+      "title": "Hızlı yoklama: aynı iş, farklı süre",
+      "question": "Aynı kütledeki iki öğrenci, aynı merdiveni sabit süratle çıkıyor. Ali 10 s'de, Burak 20 s'de yukarı ulaşıyor. Hangisi doğrudur?",
+      "options": [
+        "Ali daha çok iş yapar, güçleri eşittir.",
+        "İkisi de aynı işi yapar, Ali'nin gücü 2 katıdır.",
+        "Burak daha çok iş yapar çünkü daha uzun süre çıkmıştır.",
+        "İkisinin de işi ve gücü eşittir."
+      ],
+      "answerIndex": 1,
+      "explanation": "Aynı ağırlığı aynı yüksekliğe çıkardıkları için yapılan işler eşittir. Ali bu işi yarı sürede yaptığı için gücü 2 katıdır."
+    },
+    {
+      "type": "formula",
+      "title": "Güç etiketinden harcanan enerji",
+      "formula": "*W* = *P*·Δ*t*",
+      "notes": [
+        "*W*: cihazın harcadığı elektrik enerjisi (J)",
+        "*P*: cihazın etiketindeki güç (W)",
+        "Δ*t*: çalışma süresi (s)",
+        "1 J = 1 W·s",
+        "Süreyi saniyeye çevirin: 1 dk = 60 s, 1 sa = 3600 s."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: ütü mü, televizyon mu?",
+      "lead": "Evdeki ütünün etiketinde 2000 W, televizyonun etiketinde 100 W yazıyor. Ütü 10 dk, televizyon 2 sa çalışıyor. Hangisi daha çok elektrik enerjisi harcar?",
+      "steps": [
+        "Süreleri saniyeye çevir: 10 dk = 600 s; 2 sa = 7200 s",
+        "Ütü: *W* = 2000 W · 600 s = 1 200 000 J",
+        "Televizyon: *W* = 100 W · 7200 s = 720 000 J",
+        "Ütü daha çok enerji harcar. Harcanan enerji hem güce hem çalışma süresine bağlıdır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Aile bütçesinde tasarruf",
+      "steps": [
+        "**Etiketi okuyun:** Aynı işi gören iki cihazdan gücü küçük olan, aynı sürede daha az enerji harcar.",
+        "**Süreyi kısaltın:** Harcanan enerji çalışma süresiyle orantılıdır; boşta çalışan cihaz boşuna enerji harcar.",
+        "**Faturayı izleyin:** Harcanan enerji arttıkça elektrik faturası da artar.",
+        "**Topluma katkı:** Evlerde yapılan küçük tasarruflar toplanınca ülkenin enerji ihtiyacını azaltır."
+      ]
+    },
+    {
+      "type": "quickCheck",
+      "title": "Düşündüren soru: yüksek güç mü, uzun süre mi?",
+      "question": "1500 W'lık bir saç kurutma makinesi 8 dk, 60 W'lık bir masa lambası 4 sa çalıştırılıyor. Harcadıkları elektrik enerjileri nasıl karşılaştırılır?",
+      "options": [
+        "Masa lambası daha çok enerji harcar.",
+        "İkisi de eşit enerji harcar.",
+        "Kurutma makinesi daha çok enerji harcar.",
+        "Süre bilinmeden karşılaştırılamaz."
+      ],
+      "answerIndex": 0,
+      "explanation": "Kurutma makinesi: 1500 W · 480 s = 720 000 J. Masa lambası: 60 W · 14 400 s = 864 000 J. Gücü çok küçük olsa da uzun süre yanan lamba daha fazla enerji harcar."
+    },
+    {
+      "type": "claimCheck",
+      "title": "Başta ne demiştik: kim iş yaptı?",
+      "prompt": "Dersin başındaki dört duruma fizikteki iş tanımıyla yeniden bakalım.",
+      "items": [
+        {
+          "statement": "Ayşe kıpırdamayan duvarı iterek fiziksel iş yapmıştır.",
+          "verdict": "false",
+          "explanation": "Kuvvet var ama yer değiştirme sıfır; duvar üzerinde iş yapılmaz."
+        },
+        {
+          "statement": "Kemal çantayı yerden masaya kaldırarak iş yapmıştır.",
+          "verdict": "true",
+          "explanation": "Uyguladığı kuvvet yukarı, çantanın yer değiştirmesi de yukarı yöndedir."
+        },
+        {
+          "statement": "Nil bir saat kitap okuyup yorulduğu için fiziksel iş yapmıştır.",
+          "verdict": "false",
+          "explanation": "Zihinsel çaba ve yorgunluk, kuvvetle yer değiştirme anlamına gelmez."
+        },
+        {
+          "statement": "Mert çantayı yatay koridorda taşırken çantaya dik yönde iş yapmıştır.",
+          "verdict": "false",
+          "explanation": "Çantayı tutan kuvvet yukarı, yer değiştirme yataydır; birbirine dik oldukları için iş sıfırdır."
+        }
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Kuvvet, cisim kuvvet doğrultusunda yer değiştirirse iş yapar: *W* = *F*·Δ*x*",
+        "Kuvvet yer değiştirmeye zıtsa iş negatiftir; dikse ya da cisim yer değiştirmiyorsa iş yapılmaz.",
+        "Kuvvet–konum grafiğiyle konum ekseni arasındaki alan işi verir; eksenin altındaki alan negatiftir.",
+        "Enerji iş yapabilme yeteneğidir; iş, aktarılan enerjidir. İkisinin birimi joule.",
+        "Güç, birim zamanda yapılan iştir: *P* = *W* / Δ*t*; birimi watt.",
+        "Bir cihazın harcadığı enerji: *W* = *P*·Δ*t*; güç ve çalışma süresi arttıkça artar."
+      ]
+    },
+    {
+      "type": "title",
+      "title": "Yazılı Soruları",
+      "subtitle": "Açık uçlu pekiştirme ve değerlendirme soruları"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 1",
+      "difficulty": "standard",
+      "question": "Bir halterci 120 kg kütleli halteri yerden 2 m yüksekliğe sabit süratle 3 s'de kaldırıyor, ardından 5 s boyunca başının üzerinde hareketsiz tutuyor (*g* = 10 m/s²).\na) Kaldırma sırasında haltercinin yerçekimine karşı yaptığı işi ve ortalama gücünü hesaplayın.\nb) Halteri 5 s sabit tutarken yorulmasına karşın fiziksel anlamda iş neden sıfırdır?",
+      "image": "g10-enerji-halterci.png",
+      "solution": [
+        "a) Sabit süratle kaldırmak için gereken kuvvet halterin ağırlığına eşittir: *F* = *m* · *g* = 120 · 10 = 1200 N.",
+        "Yapılan iş: *W* = *F* · *h* = 1200 · 2 = 2400 J.",
+        "Ortalama güç: *P* = *W* / Δ*t* = 2400 / 3 = 800 W.",
+        "b) Halteri sabit tutarken yer değiştirme Δ*x* = 0 olduğundan fiziksel iş *W* = *F* · 0 = 0 olur; kaslar kimyasal enerjiyi ısıya çevirdiği için yorgunluk hissedilir."
+      ],
+      "answer": "a) *W* = 2400 J, *P* = 800 W  ·  b) Yer değiştirme sıfır olduğu için fiziksel iş 0'dır"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 2",
+      "difficulty": "standard",
+      "question": "Yatay yolda hareket eden bir cisme etki eden net kuvvetin konuma bağlı grafiği verilmiştir.\na) 0–8 m aralığında net kuvvetin yaptığı işi hesaplayın.\nb) 8–12 m aralığındaki işi ve 0–12 m boyunca yapılan toplam net işi bulun.",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Konum (m)",
+        "yLabel": "Net kuvvet (N)",
+        "xStep": 2,
+        "yStep": 10,
+        "series": [
+          {
+            "name": "Net kuvvet",
+            "points": [
+              [
+                0,
+                20
+              ],
+              [
+                4,
+                20
+              ],
+              [
+                8,
+                0
+              ],
+              [
+                10,
+                -10
+              ],
+              [
+                12,
+                -10
+              ]
+            ]
+          }
+        ]
+      },
+      "solution": [
+        "a) Kuvvet–konum grafiğinin altındaki alan işi verir. 0–4 m dikdörtgeni: 4 · 20 = +80 J.",
+        "4–8 m üçgeni: (4 · 20) / 2 = +40 J. Böylece 0–8 m işi = 80 + 40 = +120 J.",
+        "b) 8–10 m üçgeni: (2 · (−10)) / 2 = −10 J; 10–12 m dikdörtgeni: 2 · (−10) = −20 J → 8–12 m işi = −30 J.",
+        "0–12 m toplam net iş = 120 − 30 = +90 J."
+      ],
+      "answer": "a) +120 J  ·  b) −30 J; toplam net iş +90 J"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 3",
+      "difficulty": "medium",
+      "question": "Şekildeki eğik düzlemin altındaki K noktasında durgun olan 4 kg kütleli sandık, eğik yüzeye paralel 30 N sabit kuvvetle 5 m çekilerek *h* = 3 m yükseklikteki L noktasına çıkarılıyor (*g* = 10 m/s²).\na) *F* kuvvetinin yaptığı işi ve sandığın kazandığı yerçekimi potansiyel enerjisini hesaplayın.\nb) Yüzey sürtünmesizse sandığın L noktasındaki kinetik enerjisi kaç J olur? Sandık sürtünmeli yüzeyde sabit süratle çıkarılsaydı sürtünme kuvveti kaç N olurdu?",
+      "image": "g10-enerji-yazili-egik-duzlem-kutu.png",
+      "solution": [
+        "a) Kuvvet yol boyunca aynı yönde etki eder: *W* = *F* · *d* = 30 · 5 = 150 J.",
+        "Kazanılan yerçekimi potansiyel enerjisi: Δ*E*ₚ = *m* · *g* · *h* = 4 · 10 · 3 = 120 J.",
+        "b) Sürtünmesiz yüzeyde aradaki fark kinetik enerjiye dönüşür: *E*ₖ = 150 − 120 = 30 J.",
+        "Sabit süratle çıkıyorsa kinetik enerji artmaz; 30 J sürtünmeyle ısıya gider: *f*ₛ = 30 / 5 = 6 N."
+      ],
+      "answer": "a) *W* = 150 J, Δ*E*ₚ = 120 J  ·  b) *E*ₖ = 30 J; sürtünmelide *f*ₛ = 6 N"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 4",
+      "difficulty": "medium",
+      "question": "İki elektrikli vincin (K ve L) yaptıkları işin zamana bağlı grafiği verilmiştir.\na) K ve L vinçlerinin güçlerini grafiğin eğiminden hesaplayın.\nb) İki vinç de 6000 J iş yaptığında hangisi yüke daha fazla enerji aktarmıştır? İkisi arasındaki fiziksel fark nedir?",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Zaman (s)",
+        "yLabel": "Yapılan iş (J)",
+        "xStep": 2,
+        "yStep": 1500,
+        "series": [
+          {
+            "name": "K vinci",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                4,
+                6000
+              ]
+            ]
+          },
+          {
+            "name": "L vinci",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                6,
+                6000
+              ]
+            ]
+          }
+        ]
+      },
+      "solution": [
+        "a) İş–zaman grafiğinin eğimi gücü verir: *P* = *W* / Δ*t*.",
+        "*P*(K) = 6000 / 4 = 1500 W;  *P*(L) = 6000 / 6 = 1000 W.",
+        "b) İkisi de 6000 J iş yaptığından yüke aktardıkları toplam enerji eşittir (6000 J).",
+        "Fark aktarılan enerji miktarında değil, enerji aktarım hızındadır: K vinci aynı işi daha kısa sürede tamamlar."
+      ],
+      "answer": "a) *P*(K) = 1500 W, *P*(L) = 1000 W  ·  b) Aktarılan enerji eşit; K daha hızlı iş yapar"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 5",
+      "difficulty": "medium",
+      "question": "Yatay pürüzlü zeminde durgun duran 5 kg kütleli sandığa yatay doğrultuda 35 N sabit çekme kuvveti uygulanıyor. Zemin ile sandık arasındaki sabit sürtünme kuvveti 15 N'dır ve sandık 8 m sürükleniyor.\na) Çekme kuvvetinin yaptığı işi, sürtünme kuvvetinin yaptığı işi ve net kuvvetin yaptığı işi ayrı ayrı bulun.\nb) 8 m sonunda sandığın kinetik enerjisi ve ısıya dönüşen enerji kaçar joule olur?",
+      "solution": [
+        "a) Çekme kuvvetinin işi: *W*(çekme) = 35 · 8 = +280 J.",
+        "Sürtünme kuvveti harekete zıt yönde olduğundan negatif iş yapar: *W*(sürtünme) = −15 · 8 = −120 J.",
+        "Net kuvvet *F*(net) = 35 − 15 = 20 N → net iş *W*(net) = 20 · 8 = +160 J (= 280 − 120).",
+        "b) İş–enerji ilişkisine göre sandığın kinetik enerjisi +160 J, ısıya dönüşen enerji 120 J olur."
+      ],
+      "answer": "a) +280 J, −120 J, +160 J  ·  b) *E*ₖ = 160 J, ısı = 120 J"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 6",
+      "difficulty": "hard",
+      "question": "Bir evde 2000 W gücündeki çamaşır makinesi haftada 3 kez 1,5 saat, 20 W gücündeki LED lamba ise her gün 5 saat çalıştırılmaktadır.\na) İki cihazın 1 haftada (7 gün) tükettiği elektrik enerjilerini kWh cinsinden ayrı ayrı hesaplayın.\nb) Elektriğin 1 kWh birim fiyatı 3 TL ise iki cihazın 4 haftalık toplam elektrik maliyeti kaç TL olur?",
+      "solution": [
+        "a) Güçleri kW birimine çevirelim: 2000 W = 2 kW ve 20 W = 0,02 kW.",
+        "Çamaşır makinesi (haftalık): 2 kW · (3 · 1,5 h) = 2 · 4,5 = 9 kWh.",
+        "LED lamba (haftalık): 0,02 kW · (7 · 5 h) = 0,02 · 35 = 0,7 kWh.",
+        "b) 4 haftalık toplam tüketim = 4 · (9 + 0,7) = 38,8 kWh; maliyet = 38,8 · 3 = 116,4 TL."
+      ],
+      "answer": "a) Makine 9 kWh, LED 0,7 kWh  ·  b) 116,4 TL"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 7",
+      "difficulty": "hard",
+      "question": "Bir inşaat asansörünün elektrik motoru yüke 4000 W mekanik güç aktarabilmektedir. Asansör toplam 800 kg kütleli yükü sabit süratle 15 m yüksekliğe çıkaracaktır (*g* = 10 m/s²).\na) Yükü bu yüksekliğe çıkarmak için yapılması gereken en az işi ve en kısa süreyi bulun.\nb) Motorun verimi %80 ise bu kaldırma sırasında şebekeden çekilen toplam elektrik enerjisi kaç kilojoule (kJ) olur?",
+      "solution": [
+        "a) Yerçekimine karşı yapılan en az iş: *W* = *m* · *g* · *h* = 800 · 10 · 15 = 120 000 J = 120 kJ.",
+        "En kısa süre: Δ*t* = *W* / *P* = 120 000 / 4000 = 30 s.",
+        "b) Verim = Yararlı iş / Harcanan elektrik enerjisi → 0,80 = 120 kJ / *E*(şebeke).",
+        "*E*(şebeke) = 120 / 0,80 = 150 kJ (aradaki 30 kJ motorda ısıya dönüşür)."
+      ],
+      "answer": "a) 120 000 J, 30 s  ·  b) 150 kJ"
+    }
+  ],
+  "questions": [
+    {
+      "id": "is-1",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Bir lise robotik kulübü yük taşıyan bir araç yaptı. Araç düz bir pistte yük vagonu çekerken motorun çekiş kuvveti ölçülüyor: ilk 10 m boyunca kuvvet 30 N, sonraki 10 m boyunca 30 N'dan 10 N'a doğrusal olarak azalıyor.",
+      "stem": "Çekiş kuvvetinin 0–20 m aralığında yaptığı iş kaç J'dür?",
+      "options": [
+        "200",
+        "300",
+        "400",
+        "500",
+        "600"
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "Kuvvet–konum grafiğinin altındaki alan yapılan işi verir.",
+        "0–10 m: dikdörtgen, 30 N · 10 m = 300 J",
+        "10–20 m: yamuk, (30 N + 10 N) · 10 m / 2 = 200 J",
+        "*W* = 300 J + 200 J = 500 J"
+      ],
+      "difficulty": 2,
+      "graph": {
+        "kind": "line",
+        "xLabel": "Konum (m)",
+        "yLabel": "Kuvvet (N)",
+        "series": [
+          {
+            "name": "*F*",
+            "points": [
+              [
+                0,
+                30
+              ],
+              [
+                10,
+                30
+              ],
+              [
+                20,
+                10
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false
+      }
+    },
+    {
+      "id": "is-2",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Robotik kulübünün aracı, okulun yük taşıma yarışında motoruyla yarım dakikada 450 J iş yapıyor.",
+      "stem": "Motorun ortalama gücü kaç W'tır?",
+      "options": [
+        "7,5",
+        "15",
+        "450",
+        "900",
+        "13 500"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Süreyi saniyeye çevir: yarım dakika = 30 s",
+        "Ortalama güç, yapılan işin geçen süreye oranıdır: *P* = *W* / Δ*t*",
+        "*P* = 450 J / 30 s = 15 W"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "is-3",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Bir öğrenci 40 N ağırlığındaki çantasını yerden 1,5 m yükseklikteki rafa sabit hızla kaldırıyor.",
+      "stem": "Öğrencinin çantaya uyguladığı kuvvetin yaptığı iş kaç J'dür?",
+      "options": [
+        "0",
+        "26,7",
+        "30",
+        "40",
+        "60"
+      ],
+      "answerIndex": 4,
+      "solutionSteps": [
+        "Çanta sabit hızla kaldırıldığı için öğrencinin uyguladığı kuvvet çantanın ağırlığına eşittir: *F* = 40 N",
+        "Kuvvet ile yer değiştirme aynı yönde (yukarı).",
+        "*W* = *F*·Δ*x* = 40 N · 1,5 m = 60 J"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "is-4",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Bir asansör motoru 6000 N ağırlığındaki kabini 30 m yukarıya 1 dakikada sabit hızla çıkarıyor.",
+      "stem": "Motorun gücü kaç W'tır?",
+      "options": [
+        "300",
+        "1800",
+        "3000",
+        "6000",
+        "180 000"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Kabin sabit hızla çıktığı için motorun uyguladığı kuvvet kabinin ağırlığına eşittir: *F* = 6000 N",
+        "*W* = *F*·Δ*x* = 6000 N · 30 m = 180 000 J",
+        "Süre: 1 dakika = 60 s",
+        "*P* = *W* / Δ*t* = 180 000 J / 60 s = 3000 W"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "is-5",
+      "kind": "original",
+      "source": "Özgün (çıkmış soru tarzında)",
+      "story": "I. Öğrenci, sırt çantasını omzunda taşıyarak otobüs durağında hareketsiz bekliyor (öğrencinin çantaya uyguladığı kuvvet).\nII. Garson, tepsiyi yatay tutarak sabit hızla yürüyor (garsonun tepsiye uyguladığı kuvvet).\nIII. Vinç, yükü düşey doğrultuda yukarı çıkarıyor (vincin yüke uyguladığı kuvvet).",
+      "stem": "Hangilerinde belirtilen kuvvet iş yapar?",
+      "options": [
+        "Yalnız III",
+        "I ve II",
+        "I ve III",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "I: Çanta yer değiştirmiyor; kuvvet ne kadar büyük olsa da iş yapılmaz.",
+        "II: Garsonun kuvveti yukarı, yer değiştirme yatay; kuvvet yer değiştirmeye dik, iş yapılmaz.",
+        "III: Vincin kuvveti ve yükün yer değiştirmesi aynı yönde (yukarı); iş yapılır.",
+        "Cevap: yalnız III"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "is-6",
+      "kind": "original",
+      "source": "Özgün (çıkmış soru tarzında)",
+      "story": "Düz bir yolda hareket eden bir cisme etki eden ve hareket doğrultusundaki kuvvetin konuma göre grafiği verilmiştir.",
+      "stem": "Kuvvetin 0–10 m aralığında yaptığı toplam iş kaç J'dür?",
+      "options": [
+        "80",
+        "110",
+        "120",
+        "130",
+        "160"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "İş, grafikle konum ekseni arasındaki alandır; eksenin altındaki alan negatif iştir.",
+        "0–4 m: dikdörtgen, 20 N · 4 m = 80 J",
+        "4–8 m: üçgen, 20 N · 4 m / 2 = 40 J",
+        "8–10 m: eksenin altında üçgen, −(10 N · 2 m / 2) = −10 J",
+        "*W* = 80 J + 40 J − 10 J = 110 J"
+      ],
+      "difficulty": 3,
+      "graph": {
+        "kind": "line",
+        "xLabel": "Konum (m)",
+        "yLabel": "Kuvvet (N)",
+        "series": [
+          {
+            "name": "*F*",
+            "points": [
+              [
+                0,
+                20
+              ],
+              [
+                4,
+                20
+              ],
+              [
+                8,
+                0
+              ],
+              [
+                10,
+                -10
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,763 @@
+{
+  "id": "g10-enerji-enerji-kaynaklari",
+  "title": "Enerji Kaynakları",
+  "reviewed": false,
+  "slides": [
+    {
+      "type": "title",
+      "title": "Enerji Kaynakları",
+      "subtitle": "Yenilenebilen ve yenilenemeyen kaynaklar",
+      "image": "g10-enerji-ruzgar.jpg"
+    },
+    {
+      "type": "steps",
+      "title": "Tartışalım: elektriğimiz nereden geliyor?",
+      "lead": "Evinizdeki prizden gelen elektrik hangi kaynaktan, nerede üretiliyor olabilir?",
+      "steps": [
+        "Elektrik santralleri hangi kaynakları kullanır?",
+        "Bu kaynakların hangileri bir gün tükenebilir?",
+        "Hangi kaynak havayı kirletir, hangisi kirletmez?",
+        "Güneş battığında ya da rüzgâr durduğunda elektrik kesilmemesi için ne yapılır?"
+      ],
+      "leadKind": "prompt"
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: enerji biçimleri ve dönüşüm",
+      "recallFrom": [
+        "g10-enerji-enerji-bicimleri",
+        "g10-enerji-mekanik-enerji"
+      ],
+      "steps": [
+        "Başlıca enerji biçimleri: mekanik (kinetik + potansiyel), kimyasal, nükleer, ısı, ışık, ses, elektrik.",
+        "Enerji yoktan var olmaz, yok olmaz; yalnızca biçim değiştirir.",
+        "Yükseklik azalırken çekim potansiyel enerjisi kinetik enerjiye dönüşür."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "İki büyük grup",
+      "steps": [
+        "**Yenilenebilen kaynaklar:** Doğada sürekli yenilenir. Güneş, rüzgâr, akarsu, jeotermal, biyokütle, dalga.",
+        "**Yenilenemeyen kaynaklar:** Doğada sınırlı miktarda bulunur, kullandıkça azalır. Fosil yakıtlar ve uranyum.",
+        "**Fosil yakıtlar:** Kömür, petrol ve doğal gaz; canlı kalıntılarından milyonlarca yılda oluşmuştur.",
+        "**Kaynak seçimi:** Maliyet, süreklilik, çevreye etkisi ve ülkenin olanakları birlikte düşünülür."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Güneş",
+      "image": "g10-enerji-gunes-santrali.jpg",
+      "body": "Güneş panelleri ışık enerjisini doğrudan elektrik enerjisine dönüştürür. Yakıt gerekmez, çalışırken gaz salınmaz.\n\nTürkiye'nin güney bölgeleri bol güneş alır; aynı panel buralarda bir yılda daha çok elektrik üretir.\n\nGece ve bulutlu havada üretim düşer; geceleri pillerde depolanan enerji ya da şebeke kullanılır."
+    },
+    {
+      "type": "imageText",
+      "title": "Rüzgâr",
+      "image": "g10-enerji-ruzgar.jpg",
+      "body": "Rüzgârın kinetik enerjisi türbin kanatlarını döndürür; jeneratör bu hareketi elektrik enerjisine dönüştürür. Fotoğraf: Çanakkale'de, Ege kıyısında bir rüzgâr santrali.\n\nYakıt gerektirmez, sera gazı salmaz; ama rüzgâr her zaman aynı hızda esmez ve türbinler ancak rüzgârlı yerlere kurulabilir."
+    },
+    {
+      "type": "imageText",
+      "title": "Akarsu: hidroelektrik",
+      "image": "g10-enerji-ataturk-baraji.jpg",
+      "body": "Baraj gölündeki suyun çekim potansiyel enerjisi, su türbinlere inerken kinetik enerjiye, jeneratörde elektrik enerjisine dönüşür.\n\nFırat Nehri üzerindeki Atatürk Barajı Türkiye'nin en büyük barajlarındandır. Barajlar akarsu ekosistemini ve çevredeki yerleşimi de etkiler."
+    },
+    {
+      "type": "imageText",
+      "title": "Jeotermal",
+      "image": "g10-enerji-jeotermal.jpg",
+      "body": "Yer altındaki sıcak su ve buharın enerjisi elektrik üretiminde ve ısıtmada kullanılır.\n\nFotoğraf: Kızıldere'deki jeotermal santral tesisleri (Denizli–Aydın). Türkiye'nin ilk jeotermal elektrik santrali Kızıldere'de kurulmuştur."
+    },
+    {
+      "type": "imageText",
+      "title": "Kömür: termik santral",
+      "image": "g10-enerji-termik.jpg",
+      "body": "Kömürdeki kimyasal enerji yakılarak ısıya dönüştürülür; ısı suyu buhara çevirir, buhar türbini döndürür, jeneratör elektrik üretir.\n\nİstenen anda kesintisiz üretim yapılabilir; ama kaynak tükenir, yanma sırasında karbondioksit ve kirletici gazlar açığa çıkar.\n\nFotoğraf: yerli linyitle çalışan Afşin-Elbistan santrallerinden biri. Kulelerden çıkan beyaz bulut yoğuşmuş su buharıdır (su damlacıkları); karbondioksit görünmez."
+    },
+    {
+      "type": "comparison",
+      "title": "Enerji kaynaklarını karşılaştıralım",
+      "columns": [
+        "Kaynak grubu",
+        "Üstün yanı",
+        "Sınırlılığı",
+        "Örnek"
+      ],
+      "rows": [
+        [
+          "Yenilenebilen",
+          "Tükenmez, çoğunda sera gazı salımı çok az",
+          "Hava ve mevsime bağlı olabilir; ilk kurulum maliyeti",
+          "Güneş, rüzgâr, akarsu, jeotermal"
+        ],
+        [
+          "Fosil yakıtlar",
+          "İstenen anda yüksek güçte kesintisiz üretim",
+          "Tükenir; yanarken CO₂ ve kirletici gaz salar",
+          "Kömür, petrol, doğal gaz"
+        ],
+        [
+          "Nükleer",
+          "Çalışırken sera gazı salmaz, kesintisiz üretim",
+          "Radyoaktif atık saklama ve yüksek güvenlik gerektirir",
+          "Uranyum"
+        ]
+      ],
+      "note": "Kaynak seçiminde süreklilik, maliyet, çevreye etkisi ve yerli kaynak birlikte tartılır."
+    },
+    {
+      "type": "quickCheck",
+      "title": "Düşündüren soru: neden tek kaynak yetmez?",
+      "question": "Güneş ve rüzgâr santralleri yakıt tüketmediği ve havayı kirletmediği hâlde bir ülkenin elektriğini tek başına kesintisiz sağlamakta neden zorlanır?",
+      "options": [
+        "Üretimleri hava ve gün saatine bağlı olduğundan depolama ya da yedek kaynak gerektirdikleri için",
+        "Kısa sürede tükendikleri için",
+        "Elektrik akımı yerine yalnızca ısı ürettikleri için",
+        "Yüksek gerilim hatlarına bağlanamadıkları için"
+      ],
+      "answerIndex": 0,
+      "explanation": "Güneş gece üretmez, rüzgâr her saat aynı esmez. Süreklilik için enerji depolama sistemleri ve farklı kaynakların dengeli birleşimi gerekir."
+    },
+    {
+      "type": "steps",
+      "title": "Tartışma: küresel ısınma ve kaynak seçimi",
+      "steps": [
+        "**Sera etkisi:** Karbondioksit gibi sera gazları atmosferde ısının bir kısmını tutar.",
+        "**Küresel ısınma:** Fosil yakıtların yanmasıyla artan sera gazları Dünya'nın ortalama sıcaklığını yükseltir.",
+        "**Münazara:** İki grup kurun; biri yenilenebilen, öbürü yenilenemeyen kaynakları savunsun.",
+        "**Ölçütler:** Süreklilik, maliyet, çevresel temizlik, sürdürülebilirlik ve yerli kaynak (millî servet).",
+        "**Kural:** Görüşler kanıta dayansın; karşı görüşe saygıyla yanıt verilsin."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: güç ve harcanan enerji",
+      "recallFrom": [
+        "g10-enerji-is-enerji-ve-guc"
+      ],
+      "steps": [
+        "Güç, birim zamanda yapılan iş ya da aktarılan enerjidir; birimi watt (W).",
+        "Bir cihazın harcadığı enerji: *W* = *P*·Δ*t*; güç ve çalışma süresi arttıkça artar.",
+        "Süreyi saniyeye çevirin: 1 dk = 60 s, 1 sa = 3600 s."
+      ]
+    },
+    {
+      "type": "comparison",
+      "title": "Aydınlatma: akkor, tasarruflu ve LED",
+      "subtitle": "Aynı parlaklıkta ışık veren üç ampulü karşılaştıralım.",
+      "columns": [
+        "Ampul türü",
+        "Yaklaşık güç",
+        "Öne çıkan özelliği",
+        "Dikkat"
+      ],
+      "rows": [
+        [
+          "Akkor",
+          "60 W",
+          "Tel ısınarak ışık verir; enerjinin çoğu ısıya gider",
+          "En çok elektrik harcar"
+        ],
+        [
+          "Tasarruflu (CFL)",
+          "15 W",
+          "Akkordan çok daha az enerji harcar",
+          "Az miktarda cıva içerir, çöpe atılmaz"
+        ],
+        [
+          "LED",
+          "10 W",
+          "En az ısınan ve en uzun ömürlü seçenek",
+          "Akkorun yaklaşık altıda biri kadar enerji harcar"
+        ]
+      ],
+      "note": "Aynı ışığı veren LED ampul, 60 W'lık akkor ampule göre her saatte büyük tasarruf sağlar."
+    },
+    {
+      "type": "formula",
+      "title": "Ampul değiştirince ne kazanırız?",
+      "formula": "*W* = *P*·Δ*t*",
+      "notes": [
+        "*W*: harcanan elektrik enerjisi (J)",
+        "*P*: ampulün gücü (W)",
+        "Δ*t*: yanma süresi (s)",
+        "Aynı süre yanan iki ampulden gücü küçük olan daha az enerji harcar.",
+        "Tasarruf = (akkorun gücü − LED'in gücü) · süre"
+      ]
+    },
+    {
+      "type": "animation",
+      "title": "Aynı ışık, farklı enerji",
+      "scene": "bulbEnergyCompare",
+      "beats": [
+        {
+          "phase": "setup",
+          "caption": "Aynı parlaklığı veren üç ampul: Akkor (60 W), CFL (15 W) ve LED (10 W)."
+        },
+        {
+          "phase": "run",
+          "caption": "60 dk sonunda akkor 216 kJ, CFL 54 kJ, LED yalnızca 36 kJ enerji harcar."
+        },
+        {
+          "phase": "compare",
+          "caption": "Doğrunun eğimi güçtür: akkor enerjinin çoğunu ısıya verir, LED 6 kat tasarruf sağlar."
+        }
+      ],
+      "start": {}
+    },
+    {
+      "type": "quickCheck",
+      "title": "Düşündüren soru: günlük LED tasarrufu",
+      "question": "Bir odada günde 2 sa yanan 5 adet 60 W akkor ampul yerine 10 W LED takılıyor. Yalnızca bir günde kaç J elektrik enerjisi tasarruf edilir?",
+      "options": [
+        "360 000 J",
+        "900 000 J",
+        "1 800 000 J",
+        "3 600 000 J"
+      ],
+      "answerIndex": 2,
+      "explanation": "Güç tasarrufu: 5 · (60 − 10) = 250 W. Süre: 2 sa = 7200 s. Tasarruf: 250 W · 7200 s = 1 800 000 J."
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: sınıfın ampulleri",
+      "lead": "Bir sınıftaki 8 akkor ampul (her biri 60 W), aynı ışığı veren 8 LED ampulle (her biri 10 W) değiştiriliyor. Lambalar bir okul gününde 5 sa yanıyor. Bir günde kaç J enerji tasarruf edilir?",
+      "steps": [
+        "Bir ampulde güç farkı: 60 W − 10 W = 50 W",
+        "8 ampulde: 8 · 50 W = 400 W",
+        "Süre: 5 sa = 5 · 3600 s = 18 000 s",
+        "Tasarruf: *W* = 400 W · 18 000 s = 7 200 000 J",
+        "Bütün okulda yapılırsa tasarruf çok büyür; fatura ve santrallerin üretmesi gereken enerji azalır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Vampir cihazlar ve enerji etiketi",
+      "steps": [
+        "**Vampir cihaz:** Kapalı görünse de fişte takılı kaldıkça güç çekmeyi sürdüren cihaz (televizyon, şarj aleti).",
+        "**Çözüm:** Kullanılmayan cihazı fişten çekin ya da anahtarlı uzatma kablosuyla tamamen kapatın.",
+        "**Enerji etiketi:** Cihazın verimlilik sınıfını harfle (A en verimli) ve yıllık enerji tüketimini gösterir.",
+        "**Cihaz alırken:** Aynı işi gören cihazlardan verimlilik sınıfı yüksek olanı seçin.",
+        "**Millî servet:** Tasarruf, aile bütçesini ve ülkenin dışarıdan aldığı yakıta ödediği parayı korur.",
+        "**Görev:** Cihaz alırken dikkat edilecekleri anlatan bir broşür, poster ya da afiş hazırlayıp sunun."
+      ]
+    },
+    {
+      "type": "claimCheck",
+      "title": "Enerji tasarrufu: doğru mu, yanlış mı?",
+      "prompt": "Evdeki elektrik alışkanlıklarımızı fizik bilgisiyle sınayalım.",
+      "items": [
+        {
+          "statement": "Televizyonu kumandadan kapatınca hiç elektrik harcamaz.",
+          "verdict": "false",
+          "explanation": "Bekleme konumundaki vampir cihazlar fişte kaldıkça az da olsa güç çekmeyi sürdürür."
+        },
+        {
+          "statement": "Watt değeri büyük olan ampul her zaman daha parlak ışık verir.",
+          "verdict": "false",
+          "explanation": "Watt harcanan gücü gösterir: 10 W'lık LED, 60 W'lık akkor kadar ışık verebilir."
+        },
+        {
+          "statement": "Aynı işi gören iki cihazdan enerji etiketi A sınıfı olan daha verimlidir.",
+          "verdict": "true",
+          "explanation": "Enerji etiketinde yüksek sınıf, aynı iş için daha az elektrik enerjisi harcandığını gösterir."
+        }
+      ]
+    },
+    {
+      "type": "quickCheck",
+      "title": "Düşündüren soru: bekleme konumunda harcanan enerji",
+      "question": "Bir evde fişte bırakılan 4 vampir cihaz kapalı görünürken toplam 20 W güç çekiyor. Yalnızca 10 sa boyunca boşa harcanan elektrik enerjisi kaç J'dür?",
+      "options": [
+        "200 J",
+        "12 000 J",
+        "72 000 J",
+        "720 000 J"
+      ],
+      "answerIndex": 3,
+      "explanation": "10 sa = 36 000 s'dir. *W* = *P*·Δ*t* = 20 W · 36 000 s = 720 000 J (0,2 kWh) enerji hiç kullanılmadan harcanır."
+    },
+    {
+      "type": "formula",
+      "beyondProgram": true,
+      "title": "Elektrik faturasındaki birim",
+      "formula": "*W* = *P*·Δ*t*",
+      "notes": [
+        "1 kWh: 1 kW gücündeki bir cihazın 1 sa çalışınca harcadığı enerji",
+        "1 kWh = 1000 W · 3600 s = 3 600 000 J",
+        "Elektrik sayacı ve fatura, harcanan enerjiyi kWh ile ölçer."
+      ]
+    },
+    {
+      "type": "steps",
+      "beyondProgram": true,
+      "title": "Örnek: su ısıtıcısı",
+      "lead": "Gücü 2 kW olan bir su ısıtıcısı 15 dk çalışıyor. Isıtıcının harcadığı elektrik enerjisi kaç kWh'tir? Kaç joule'dür?",
+      "steps": [
+        "Süreyi saate çevir: 15 dk = 0,25 sa",
+        "*W* = *P*·Δ*t* = 2 kW · 0,25 sa = 0,5 kWh",
+        "Aynı enerji joule ile: *W* = 2000 W · 900 s = 1 800 000 J"
+      ]
+    },
+    {
+      "type": "animation",
+      "beyondProgram": true,
+      "title": "Çatıdaki güneş panellerinin bir günü",
+      "scene": "solarDayCycle",
+      "beats": [
+        {
+          "phase": "setup",
+          "caption": "Çatıda 4 kW anma güçlü güneş panelleri: 06:00'da güneş doğarken üretim başlar."
+        },
+        {
+          "phase": "morning",
+          "caption": "Güneş yükseldikçe güç artar; öğlen 12:00'de 3,0 kW tepe değerine ulaşır."
+        },
+        {
+          "phase": "afternoon",
+          "caption": "Öğleden sonra ışınlar eğikleşir; 18:00'de güneş batınca güç 0'a iner."
+        },
+        {
+          "phase": "night",
+          "caption": "Gece üretim sıfırdır: süreklilik için pil depolaması ya da şebeke desteği gerekir."
+        }
+      ],
+      "start": {}
+    },
+    {
+      "type": "steps",
+      "title": "Anket: okulumuzda enerji tasarrufu",
+      "enrichment": true,
+      "steps": [
+        "**Anket:** Öğrencilere ve ailelere evde ve okulda enerji kullanma alışkanlıklarını soran kısa sorular hazırlayın.",
+        "**Veri:** Yanıtları tabloya geçirin; en sık görülen israf alışkanlıklarını belirleyin.",
+        "**Öneriler:** Okulda yapılabilecek tasarruf faaliyetlerini araştırın: aydınlatma, ısıtma, bekleme konumu.",
+        "**Rapor:** Bulguları ve önerilerinizi bir raporla okul yönetimine sunun."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Araştırma: Sürdürülebilir Kalkınma Amaçları",
+      "enrichment": true,
+      "steps": [
+        "**Amaçlar:** Birleşmiş Milletler'in 2015'te kabul ettiği 17 amaç; 2030'a kadar ulaşılması hedeflenir.",
+        "**Erişilebilir ve temiz enerji:** Herkesin uygun fiyatlı, güvenilir ve temiz enerjiye erişmesi amaçlanır.",
+        "**İklim eylemi:** İklim değişikliği ve etkileriyle mücadele; fosil yakıt kullanımıyla doğrudan ilgilidir.",
+        "**Araştırma:** Yenilenebilen ve yenilenemeyen kaynakların bu amaçlara katkısını ve zararını karşılaştırın."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "STEM: enerji tasarruflu bina modeli",
+      "enrichment": true,
+      "steps": [
+        "**Problem:** Bir binada aydınlatma ve ısıtma için harcanan enerji nasıl azaltılır?",
+        "**Tasarım:** Karton maket; pencere yönü, yalıtım, gün ışığı, LED aydınlatma ve hareket sensörü fikirleri.",
+        "**Test:** İçine küçük bir lamba ve termometre konan yalıtımlı ve yalıtımsız iki maketi karşılaştırın.",
+        "**Değişkenler:** Bağımsız: yalıtım. Bağımlı: lamba söndükten sonra iç sıcaklığın düşme hızı.",
+        "**Sunum:** Modelin önlemleriyle sağlanacak tasarrufu *W* = *P*·Δ*t* ile tahmin edin."
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Yenilenebilen kaynaklar: Güneş, rüzgâr, akarsu, jeotermal, biyokütle, dalga.",
+        "Yenilenemeyen kaynaklar: fosil yakıtlar (kömür, petrol, doğal gaz) ve uranyum.",
+        "Her kaynağın avantajı ve dezavantajı vardır; seçimde süreklilik, maliyet ve çevreye etkisi tartılır.",
+        "Fosil yakıtların yanmasıyla artan karbondioksit küresel ısınmaya yol açar.",
+        "Aynı ışığı veren LED, akkor ampulden çok daha az enerji harcar: *W* = *P*·Δ*t*.",
+        "Bekleme konumundaki cihazları kapatmak ve enerji etiketine bakmak tasarruf sağlar."
+      ]
+    },
+    {
+      "type": "title",
+      "title": "Yazılı Soruları",
+      "subtitle": "Açık uçlu pekiştirme ve değerlendirme soruları"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 1",
+      "difficulty": "standard",
+      "question": "Kömür, rüzgâr, jeotermal, doğal gaz, biyokütle ve nükleer enerji kaynakları veriliyor.\na) Bu kaynakları yenilenebilir ve yenilenemez olarak iki gruba ayırın.\nb) Nükleer santraller elektrik üretirken doğrudan karbon salımı yapmadığı hâlde neden yenilenebilir kaynak sayılmaz?",
+      "solution": [
+        "a) Yenilenebilir kaynaklar: rüzgâr, jeotermal, biyokütle.",
+        "Yenilenemez kaynaklar: kömür, doğal gaz, nükleer enerji.",
+        "b) Yenilenebilirlik ölçütü yalnızca karbon salımı değil, kaynağın doğada kısa sürede kendini yenileyebilmesidir.",
+        "Nükleer yakıt (uranyum, toryum) yer kabuğunda sınırlı rezerv hâlindedir ve tüketildiğinde yeniden oluşmaz."
+      ],
+      "answer": "a) Yenilenebilir: rüzgâr, jeotermal, biyokütle; Yenilenemez: kömür, doğal gaz, nükleer  ·  b) Uranyum rezervi sınırlıdır"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 2",
+      "difficulty": "standard",
+      "question": "Bir okulun çatısındaki güneş paneli sisteminin açık bir yaz günündeki güç–saat grafiği verilmiştir.\na) Panel sisteminin 06:00–18:00 saatleri arasında ürettiği toplam elektrik enerjisini grafiğin altındaki alandan kWh cinsinden hesaplayın.\nb) Güneş enerjisinin geceleri kesintiye uğraması sorununu çözmek için okulda hangi mühendislik çözümü uygulanabilir?",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Saat",
+        "yLabel": "Güç (kW)",
+        "xStep": 3,
+        "yStep": 3,
+        "series": [
+          {
+            "name": "Güneş paneli",
+            "points": [
+              [
+                6,
+                0
+              ],
+              [
+                9,
+                6
+              ],
+              [
+                12,
+                12
+              ],
+              [
+                15,
+                6
+              ],
+              [
+                18,
+                0
+              ]
+            ]
+          }
+        ]
+      },
+      "solution": [
+        "a) Güç–zaman grafiğinin altındaki alan üretilen enerjiyi verir (*E* = *P* · Δ*t*).",
+        "Grafik tabanı 18 − 6 = 12 h, yüksekliği 12 kW olan bir üçgendir.",
+        "Üretilen toplam enerji: *E* = (12 h · 12 kW) / 2 = 72 kWh.",
+        "b) Gündüz üretilen fazla enerji batarya depolama sisteminde saklanabilir ya da çift yönlü sayaçla şebekeye verilip gece şebekeden çekilebilir."
+      ],
+      "answer": "a) 72 kWh  ·  b) Batarya depolama veya çift yönlü şebeke bağlantısı"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 3",
+      "difficulty": "medium",
+      "question": "Bir rüzgâr türbininin ürettiği elektrik gücünün rüzgâr süratine bağlı grafiği verilmiştir.\na) Türbin hangi rüzgâr süratinde elektrik üretmeye başlar? 12–15 m/s aralığında gücü neden 1500 kW'ta sabit kalır?\nb) Rüzgâr sürati 6 m/s'den 12 m/s'ye (2 katına) çıktığında gücün 200 kW'tan 1500 kW'a (7,5 katına) çıkması türbin sahası seçimi açısından ne anlatır?",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Rüzgâr sürati (m/s)",
+        "yLabel": "Güç (kW)",
+        "xStep": 3,
+        "yStep": 300,
+        "series": [
+          {
+            "name": "Rüzgâr türbini",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                6,
+                200
+              ],
+              [
+                9,
+                700
+              ],
+              [
+                12,
+                1500
+              ],
+              [
+                15,
+                1500
+              ]
+            ]
+          }
+        ]
+      },
+      "solution": [
+        "a) 0–3 m/s aralığında kanatlar dönmeye yetecek torku üretemez; üretim 3 m/s'de başlar.",
+        "12 m/s üzerinde kanat açısı otomatik ayarlanarak mekanik hasar ve aşırı ısınma önlenir, güç nominal değerde (1500 kW) sabit tutulur.",
+        "b) Rüzgâr gücü süratin yaklaşık küpüyle artar; süratteki küçük bir artış bile enerji üretimini katlar.",
+        "Bu nedenle türbin kurmadan önce uzun süreli rüzgâr ölçümüyle en verimli koridorları seçmek kritik önem taşır."
+      ],
+      "answer": "a) 3 m/s'de başlar; mekanik güvenlik için sabitlenir  ·  b) Süratteki küçük artış gücü katladığından saha ölçümü kritiktir"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 4",
+      "difficulty": "medium",
+      "question": "Türkiye'nin yenilenebilir enerji potansiyelini coğrafi özelliklerle ilişkilendirin.\na) Güneş, rüzgâr, jeotermal ve hidroelektrik santrallerin her biri için Türkiye'de öne çıkan birer bölge önerip fiziksel gerekçesini yazın.\nb) Elektrik üretiminde tek bir kaynağa bağlı kalmak yerine kaynak çeşitliliği sağlamak neden stratejik önem taşır?",
+      "solution": [
+        "a) Güneş: Güneydoğu Anadolu ve Akdeniz (yıllık güneşlenme süresi ve ışınım şiddeti yüksektir).",
+        "Rüzgâr: Ege ve Marmara (düzenli ve yüksek ortalama süratli rüzgâr koridorları vardır).",
+        "Jeotermal: Batı Anadolu/Ege (aktif fay hatlarına bağlı yüksek sıcaklıklı yeraltı suları); Hidroelektrik: Doğu Anadolu ve Karadeniz (yüksek eğimli, bol debili akarsular).",
+        "b) Kaynak çeşitliliği dışa bağımlılığı, kuraklık ya da yakıt kesintisi riskini azaltır; karbon salımını düşürerek enerji arz güvenliğini güçlendirir."
+      ],
+      "answer": "a) Güneş: Güneydoğu/Akdeniz, Rüzgâr: Ege/Marmara, Jeotermal: Ege, Hidro: Doğu Anadolu/Karadeniz  ·  b) Arz güvenliği ve düşük karbon"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 5",
+      "difficulty": "hard",
+      "question": "Bir okul binasının ısı yalıtımı öncesi ve sonrası 5 kış ayındaki doğal gaz tüketim grafiği verilmiştir.\na) 5 kış ayı boyunca ısı yalıtımıyla sağlanan toplam enerji tasarrufunu (MWh) ve tasarruf yüzdesini hesaplayın.\nb) 1 MWh doğal gaz tüketimi atmosfere 200 kg CO₂ salıyorsa okulun tek bir kışta önlediği karbon salımı kaç ton olur?",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Kış ayı sırası",
+        "yLabel": "Isıtma enerjisi (MWh)",
+        "xStep": 1,
+        "yStep": 4,
+        "series": [
+          {
+            "name": "Yalıtımsız",
+            "points": [
+              [
+                1,
+                14
+              ],
+              [
+                2,
+                20
+              ],
+              [
+                3,
+                24
+              ],
+              [
+                4,
+                20
+              ],
+              [
+                5,
+                12
+              ]
+            ]
+          },
+          {
+            "name": "Yalıtımlı",
+            "points": [
+              [
+                1,
+                8
+              ],
+              [
+                2,
+                12
+              ],
+              [
+                3,
+                14
+              ],
+              [
+                4,
+                12
+              ],
+              [
+                5,
+                8
+              ]
+            ]
+          }
+        ]
+      },
+      "solution": [
+        "a) Yalıtımsız 5 aylık toplam tüketim: 14 + 20 + 24 + 20 + 12 = 90 MWh.",
+        "Yalıtımlı 5 aylık toplam tüketim: 8 + 12 + 14 + 12 + 8 = 54 MWh.",
+        "Tasarruf = 90 − 54 = 36 MWh; tasarruf oranı = (36 / 90) · 100 = %40.",
+        "b) Önlenen CO₂ salımı = 36 · 200 = 7200 kg = 7,2 ton."
+      ],
+      "answer": "a) 36 MWh (%40 tasarruf)  ·  b) 7,2 ton CO₂"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 6",
+      "difficulty": "hard",
+      "question": "Bir ilçe yönetimi 10 MW gücünde yeni bir elektrik santrali için iki seçenek arasında karar verecektir: Proje A (kömür yakıtlı termik santral) ve Proje B (güneş tarlası + batarya depolama).\na) İki projeyi yakıt sürekliliği, sera gazı salımı ve işletme maliyeti bakımından karşılaştırın.\nb) Güneş panellerinin ve bataryaların üretim aşamasında da enerji harcandığı hâlde Proje B neden uzun vadede daha sürdürülebilir kabul edilir?",
+      "solution": [
+        "a) Yakıt sürekliliği: Kömür sınırlı ve ithalata/madenciliğe bağlıdır; güneş tükenmezdir, ancak depolama gerektirir.",
+        "Sera gazı: Termik santral çalıştığı her gün yüksek CO₂ ve kül/kükürt salar; güneş santrali çalışma sırasında doğrudan salım yapmaz.",
+        "İşletme maliyeti: Termik santral sürekli yakıt satın alır; güneş santralinde ilk kurulum yüksek olsa da yakıt maliyeti sıfırdır.",
+        "b) Panel ve bataryaların üretim ayak izi 1–3 yıl içinde temiz üretimle dengelenir ve geri dönüşümle yaşam döngüsü karbon salımı kömürün çok altında kalır."
+      ],
+      "answer": "a) Proje B sıfır yakıt maliyeti ve sıfır işletme salımı sunar  ·  b) Yaşam döngüsü karbon ayak izi çok daha düşüktür"
+    }
+  ],
+  "questions": [
+    {
+      "id": "ek-1",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Bir belediye, ilçenin elektriğini karşılamak için kullandıkça tükenmeyen bir kaynakla çalışan santral kurmak istiyor.",
+      "stem": "Aşağıdakilerden hangisi yenilenebilen bir enerji kaynağıdır?",
+      "options": [
+        "Kömür",
+        "Doğal gaz",
+        "Petrol",
+        "Jeotermal",
+        "Uranyum"
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "Kömür, doğal gaz ve petrol fosil yakıtlardır; oluşmaları milyonlarca yıl sürer.",
+        "Uranyum nükleer yakıttır; o da kullandıkça azalır.",
+        "Yer altındaki ısı sürekli yenilenir: jeotermal yenilenebilen bir kaynaktır."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "ek-2",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Bir adadaki rüzgâr santralinde türbinler, adada sık ve güçlü esen rüzgârla elektrik üretiyor.",
+      "stem": "Rüzgâr santrallerinin avantajı hangisidir?",
+      "options": [
+        "Yakıt gerektirmez",
+        "Her zaman aynı güçte üretim yapar",
+        "Her yere kurulabilir",
+        "Rüzgârsız havada da üretim yapar",
+        "Hiç bakım gerektirmez"
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "Rüzgârın hızı değişir; üretim de değişir.",
+        "Türbinler ancak rüzgârlı yerlere kurulabilir ve bakım ister.",
+        "Rüzgâr ücretsiz ve tükenmez bir kaynaktır: santral yakıt gerektirmez."
+      ],
+      "difficulty": 1,
+      "image": "g10-enerji-ruzgar.jpg"
+    },
+    {
+      "id": "ek-3",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Kahramanmaraş'taki Afşin-Elbistan santralleri, bölgeden çıkarılan linyit kömürünü yakarak elektrik üretiyor.",
+      "stem": "Kömürle çalışan termik santrallerin dezavantajı hangisidir?",
+      "options": [
+        "Gece üretim yapamaz",
+        "Rüzgâr olmadan çalışmaz",
+        "Kaynağı tükenir ve havaya karbondioksit salınır",
+        "Yalnızca akarsu kenarına kurulabilir",
+        "Elektrik üretemez, yalnızca ısıtma yapar"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Termik santral gece gündüz çalışabilir; rüzgâra bağlı değildir.",
+        "Kömür yenilenemeyen bir kaynaktır; kullandıkça azalır.",
+        "Yanma sırasında karbondioksit ve kirletici gazlar açığa çıkar."
+      ],
+      "difficulty": 1,
+      "image": "g10-enerji-termik.jpg"
+    },
+    {
+      "id": "ek-4",
+      "kind": "original",
+      "source": "Özgün (çıkmış soru tarzında)",
+      "story": "I. Güneş\nII. Doğal gaz\nIII. Biyokütle\nIV. Akarsu",
+      "stem": "Bunlardan hangileri yenilenebilen enerji kaynağıdır?",
+      "options": [
+        "Yalnız I",
+        "I ve IV",
+        "II ve III",
+        "I, II ve IV",
+        "I, III ve IV"
+      ],
+      "answerIndex": 4,
+      "solutionSteps": [
+        "I. Güneş: sürekli yenilenir. Yenilenebilen.",
+        "II. Doğal gaz: fosil yakıt. Yenilenemeyen.",
+        "III. Biyokütle (bitki ve hayvan atıkları): yeniden üretilebilir. Yenilenebilen.",
+        "IV. Akarsu: su döngüsüyle yenilenir. Yenilenebilen.",
+        "Cevap: I, III ve IV"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "ek-5",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Tarık'ın ailesi yeni bir buzdolabı alacak. Mağazada aynı büyüklükteki iki buzdolabının enerji etiketlerini karşılaştırıyorlar. K buzdolabının verimlilik sınıfı A, L'ninki D; L biraz daha ucuz.",
+      "stem": "Tarık'ın ailesine yapılabilecek en uygun öneri hangisidir?",
+      "options": [
+        "L'yi alsınlar; ucuz olan cihaz her zaman daha az enerji harcar.",
+        "K'yi alsınlar; yıllar boyunca daha az enerji harcar, aile bütçesi ve çevre için daha iyidir.",
+        "Hangisini aldıkları fark etmez; aynı büyüklükteki cihazlar aynı enerjiyi harcar.",
+        "L'yi alsınlar; sınıf harfi alfabede ilerledikçe cihaz daha az güç çeker.",
+        "Etikete bakmasınlar; etiket yalnızca cihazın boyutlarını gösterir."
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Enerji etiketi cihazın verimlilik sınıfını ve yıllık enerji tüketimini gösterir; A en verimli sınıftır.",
+        "Buzdolabı yıl boyunca fişte takılı çalışır; küçük bir güç farkı bile bir yılda büyük enerji farkı yapar.",
+        "K daha az enerji harcar: fatura düşer, santrallerin üretmesi gereken enerji azalır.",
+        "Cevap: K'yi almaları önerilir."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "ek-6",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Bir evin çatısındaki güneş panellerinin (anma gücü 4 kW) bir yaz günündeki gücü grafikteki gibi basitleştirilmiştir.",
+      "stem": "Paneller bu günde kaç kWh elektrik enerjisi üretir?",
+      "options": [
+        "12",
+        "18",
+        "24",
+        "36",
+        "48"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Enerji, güç–zaman grafiğinin altındaki alandır: *W* = *P*·Δ*t*.",
+        "Saat 6–10 arası üçgen: ½ · 4 sa · 3 kW = 6 kWh",
+        "Saat 10–14 arası dikdörtgen: 4 sa · 3 kW = 12 kWh",
+        "Saat 14–18 arası üçgen: ½ · 4 sa · 3 kW = 6 kWh",
+        "Toplam: 6 + 12 + 6 = 24 kWh"
+      ],
+      "difficulty": 2,
+      "graph": {
+        "kind": "line",
+        "xLabel": "Saat (sa)",
+        "yLabel": "Güç (kW)",
+        "series": [
+          {
+            "name": "*P*",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                6,
+                0
+              ],
+              [
+                10,
+                3
+              ],
+              [
+                14,
+                3
+              ],
+              [
+                18,
+                0
+              ],
+              [
+                24,
+                0
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false,
+        "xStep": 6,
+        "note": "Örnek veri (gerçek ölçüm değildir)."
+      },
+      "beyondProgram": true
+    }
+  ]
+}

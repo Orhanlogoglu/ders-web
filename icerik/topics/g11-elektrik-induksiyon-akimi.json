@@ -1,0 +1,1171 @@
+{
+  "id": "g11-elektrik-induksiyon-akimi",
+  "title": "İndüksiyon Akımı",
+  "reviewed": false,
+  "slides": [
+    {
+      "type": "title",
+      "title": "İndüksiyon Akımı",
+      "subtitle": "Değişen manyetik akı elektrik üretir",
+      "image": "g11-elektrik-jenerator.jpg"
+    },
+    {
+      "type": "imageText",
+      "title": "Barajdan elektrik",
+      "image": "g10-enerji-ataturk-baraji.jpg",
+      "body": "Atatürk Barajı ve Keban Barajı gibi hidroelektrik santrallerde yüksekten düşen su türbinleri döndürür.\n\nTürbinler jeneratörleri döndürür; jeneratörde suyun mekanik enerjisi elektrik enerjisine dönüşür.\n\nSoru: Dönen bir mıknatıs ya da bobin nasıl elektrik üretir? Biz de elimizle elektrik üretebilir miyiz?"
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: manyetik alan ve akım makarası",
+      "recallFrom": [
+        "g11-elektrik-manyetik-alan-ve-manyetik-kuvvet"
+      ],
+      "steps": [
+        "Manyetik alan (*B*): mıknatısın çevresinde manyetik kuvvet uyguladığı bölge; birimi tesla (T).",
+        "Alan çizgileri dışarıda N'den çıkar, S'ye girer; sık oldukları yerde alan büyüktür.",
+        "Tel sarmal biçimde sarılınca akım makarası (bobin) olur; içinde alan çizgileri paralel ve sıktır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Deney: hareketten elektrik",
+      "lead": "1831'de Michael Faraday, bir mıknatısın bobine sokulup çıkarılmasıyla bobinde akım oluştuğunu gösterdi. Benzer bir düzeneği siz kurun.",
+      "steps": [
+        "**Düzenek:** Bobinin uçları duyarlı bir ampermetreye (galvanometre) bağlanır; elde bir çubuk mıknatıs vardır.",
+        "**Gözlem 1:** Mıknatıs bobine itilirken ibre bir yöne, geri çekilirken öteki yöne sapar.",
+        "**Gözlem 2:** Mıknatıs bobinin içinde hareketsiz dururken ibre sapmaz.",
+        "**Değişkenler:** Mıknatısın hızı, mıknatısın gücü ve bobinin sarım sayısı ayrı ayrı değiştirilir.",
+        "**Tahmin:** Mıknatıs hızlı itilirse, mıknatıs güçlüyse ya da sarım çoksa ibre nasıl sapar? Önce tahmin edin, sonra deneyin.",
+        "**Soru:** Akım için mıknatısın hareketi mi gerekir, yoksa bobinden geçen alanın değişmesi mi?"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Manyetik akı",
+      "steps": [
+        "**Manyetik akı** (*Φ*): Bir yüzeyden geçen manyetik alan çizgilerinin miktarı.",
+        "**Alan büyürse:** Yüzeyden daha çok çizgi geçer; akı artar.",
+        "**Yüzey büyürse:** Aynı alanda daha geniş yüzeyden daha çok çizgi geçer; akı artar.",
+        "**Yüzey eğilirse:** Alana dik yüzeyden en çok çizgi geçer. Yüzey eğildikçe akı azalır, paralel olunca sıfırdır.",
+        "**Birim:** Manyetik akının birimi weberdir (Wb)."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Benzetme: püskürtme boya",
+      "lead": "Bir kâğıda tek seferde boya püskürtülüyor. Kâğıda düşen boya tanecikleriyle manyetik akı arasında bir benzerlik kuralım.",
+      "steps": [
+        "Boya ne kadar yoğun püskürtülürse kâğıda o kadar çok tanecik düşer: alan büyürse akı artar.",
+        "Kâğıt büyürse daha çok tanecik tutar: yüzey büyürse akı artar.",
+        "Kâğıt eğik tutulursa daha az tanecik tutar: yüzey eğilirse akı azalır.",
+        "Dikkat: Manyetik alan boya gibi taneciklerden oluşmaz; benzetme yalnızca ilişkileri anlamak içindir."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Manyetik akıya etki eden etmenler",
+      "image": "g11-elektrik-manyetik-aki.png",
+      "body": ""
+    },
+    {
+      "type": "formula",
+      "title": "Manyetik akı bağıntısı",
+      "formula": "*Φ* = *B*·*A*",
+      "notes": [
+        "*Φ*: manyetik akı (Wb, weber)",
+        "*B*: manyetik alan (T)",
+        "*A*: yüzey alanı (m²)",
+        "Bağıntı yüzey manyetik alana dikken geçerlidir; yüzey alana paralelse akı sıfırdır.",
+        "1 Wb = 1 T·m²"
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "İndüksiyon gerilimi",
+      "formula": "*ε* = *N*·Δ*Φ* / Δ*t*",
+      "notes": [
+        "*ε*: indüksiyon gerilimi (V)",
+        "*N*: bobinin sarım sayısı",
+        "Δ*Φ*: bir sarımdan geçen akının değişimi (Wb)",
+        "Δ*t*: değişimin süresi (s)",
+        "Akı değişmiyorsa gerilim oluşmaz; akı ne kadar hızlı değişirse gerilim o kadar büyüktür.",
+        "Kapalı devrede indüksiyon akımı Ohm yasasıyla bulunur: *I* = *ε* / *R*"
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "Akı–zaman grafiğinden gerilim",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Zaman (s)",
+        "yLabel": "Bir sarımdan geçen akı (Wb)",
+        "series": [
+          {
+            "name": "*Φ*",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0.02
+              ],
+              [
+                3,
+                0.02
+              ],
+              [
+                7,
+                0
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false,
+        "xStep": 1,
+        "yStep": 0.005,
+        "note": "100 sarımlı bobin. 0–1 s: *ε* = 100 · 0,02 Wb / 1 s = 2 V. 1–3 s: akı değişmiyor, gerilim yok. 3–7 s: *ε* = 100 · 0,02 Wb / 4 s = 0,5 V, akım ters yönde."
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Örnek 1: bobinde indüksiyon gerilimi",
+      "lead": "400 sarımlı bir bobinin her sarımından geçen manyetik akı 0,6 s'de düzgün olarak 0,05 Wb'den 0,02 Wb'ye düşüyor. Bobinin uçları 10 Ω'luk bir dirence bağlı. Gerilim ve akım nedir? (Bobinin direnci önemsenmiyor.)",
+      "steps": [
+        "Bir sarımdaki akı değişimi: Δ*Φ* = 0,05 Wb − 0,02 Wb = 0,03 Wb",
+        "*ε* = *N*·Δ*Φ* / Δ*t* = 400 · 0,03 Wb / 0,6 s = 20 V",
+        "*I* = *ε* / *R* = 20 V / 10 Ω = 2 A",
+        "Akı azalırken de gerilim oluşur; önemli olan akının değişmesidir."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Örnek 2: çeyrek turda ortalama gerilim",
+      "lead": "20 cm × 10 cm boyutlarında, 50 sarımlı dikdörtgen bir çerçeve 0,5 T'lık manyetik alana dik duruyor. Çerçeve, bir kenarına paralel ve alana dik bir eksen etrafında 0,1 s'de çeyrek tur dönüyor. Bu sürede oluşan ortalama gerilim nedir?",
+      "steps": [
+        "Yüzey alanı: *A* = 0,2 m · 0,1 m = 0,02 m²",
+        "Başta her sarımdan geçen akı: *Φ* = *B*·*A* = 0,5 T · 0,02 m² = 0,01 Wb",
+        "Çeyrek tur sonra yüzey manyetik alana paralel olur, akı sıfırdır: Δ*Φ* = 0,01 Wb",
+        "*ε* = *N*·Δ*Φ* / Δ*t* = 50 · 0,01 Wb / 0,1 s = 5 V"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Dönen çerçeve ve alternatif akım",
+      "steps": [
+        "**Düzenek:** Düzgün manyetik alanda bir tel çerçeve, alana dik bir eksen etrafında sabit hızla döndürülür.",
+        "**Akı:** Çerçeve dönerken içinden geçen akı sürekli değişir; bu yüzden gerilim ve akım oluşur.",
+        "**Yön:** Akımın yönü her yarım turda değişir; bir tam turda iki kez yön değiştirir.",
+        "**Alternatif akım:** Büyüklüğü ve yönü zamanla düzenli olarak değişen akım.",
+        "**Etmenler:** Hızlı döndürmek, güçlü alan, büyük çerçeve ve çok sarım gerilimi artırır.",
+        "**Şebeke:** Evlerimizdeki elektrik 50 Hz'lik alternatif akımdır: akım saniyede 100 kez yön değiştirir."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Dönen çerçevede akı ve gerilim",
+      "image": "g11-elektrik-doner-cerceve.png",
+      "body": ""
+    },
+    {
+      "type": "steps",
+      "title": "Deney: LED ile alternatif akım",
+      "steps": [
+        "**Düzenek:** İki LED, çok sarımlı bobinin uçlarına paralel ve birbirine ters bağlanır; önünde güçlü bir mıknatıs döndürülür.",
+        "**Gözlem:** İki LED aynı anda mı, sırayla mı yanıyor? Bu, akımın yönü hakkında ne söyler?",
+        "**Değişkenler:** Dönme hızı, mıknatısın gücü ve sarım sayısı ayrı ayrı değiştirilir.",
+        "**Kayıt:** Her durumda LED'lerin parlaklığı ve yanıp sönme sıklığı tabloya yazılır.",
+        "**Tartışma:** Hızlı döndürünce parlaklık ve yanıp sönme sıklığı nasıl değişti? Verilerinizle açıklayın.",
+        "**Not:** LED akımı tek yönde geçirir; ters bağlı iki LED akımın iki yönünü de gösterir."
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "Alternatif gerilim: hızlı dönüşün etkisi",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Zaman (s)",
+        "yLabel": "Gerilim (V)",
+        "series": [
+          {
+            "name": "Yavaş dönüş",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                0.025,
+                0.313
+              ],
+              [
+                0.05,
+                0.618
+              ],
+              [
+                0.075,
+                0.908
+              ],
+              [
+                0.1,
+                1.176
+              ],
+              [
+                0.125,
+                1.414
+              ],
+              [
+                0.15,
+                1.618
+              ],
+              [
+                0.175,
+                1.782
+              ],
+              [
+                0.2,
+                1.902
+              ],
+              [
+                0.225,
+                1.975
+              ],
+              [
+                0.25,
+                2
+              ],
+              [
+                0.275,
+                1.975
+              ],
+              [
+                0.3,
+                1.902
+              ],
+              [
+                0.325,
+                1.782
+              ],
+              [
+                0.35,
+                1.618
+              ],
+              [
+                0.375,
+                1.414
+              ],
+              [
+                0.4,
+                1.176
+              ],
+              [
+                0.425,
+                0.908
+              ],
+              [
+                0.45,
+                0.618
+              ],
+              [
+                0.475,
+                0.313
+              ],
+              [
+                0.5,
+                0
+              ],
+              [
+                0.525,
+                -0.313
+              ],
+              [
+                0.55,
+                -0.618
+              ],
+              [
+                0.575,
+                -0.908
+              ],
+              [
+                0.6,
+                -1.176
+              ],
+              [
+                0.625,
+                -1.414
+              ],
+              [
+                0.65,
+                -1.618
+              ],
+              [
+                0.675,
+                -1.782
+              ],
+              [
+                0.7,
+                -1.902
+              ],
+              [
+                0.725,
+                -1.975
+              ],
+              [
+                0.75,
+                -2
+              ],
+              [
+                0.775,
+                -1.975
+              ],
+              [
+                0.8,
+                -1.902
+              ],
+              [
+                0.825,
+                -1.782
+              ],
+              [
+                0.85,
+                -1.618
+              ],
+              [
+                0.875,
+                -1.414
+              ],
+              [
+                0.9,
+                -1.176
+              ],
+              [
+                0.925,
+                -0.908
+              ],
+              [
+                0.95,
+                -0.618
+              ],
+              [
+                0.975,
+                -0.313
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1.025,
+                0.313
+              ],
+              [
+                1.05,
+                0.618
+              ],
+              [
+                1.075,
+                0.908
+              ],
+              [
+                1.1,
+                1.176
+              ],
+              [
+                1.125,
+                1.414
+              ],
+              [
+                1.15,
+                1.618
+              ],
+              [
+                1.175,
+                1.782
+              ],
+              [
+                1.2,
+                1.902
+              ],
+              [
+                1.225,
+                1.975
+              ],
+              [
+                1.25,
+                2
+              ],
+              [
+                1.275,
+                1.975
+              ],
+              [
+                1.3,
+                1.902
+              ],
+              [
+                1.325,
+                1.782
+              ],
+              [
+                1.35,
+                1.618
+              ],
+              [
+                1.375,
+                1.414
+              ],
+              [
+                1.4,
+                1.176
+              ],
+              [
+                1.425,
+                0.908
+              ],
+              [
+                1.45,
+                0.618
+              ],
+              [
+                1.475,
+                0.313
+              ],
+              [
+                1.5,
+                0
+              ],
+              [
+                1.525,
+                -0.313
+              ],
+              [
+                1.55,
+                -0.618
+              ],
+              [
+                1.575,
+                -0.908
+              ],
+              [
+                1.6,
+                -1.176
+              ],
+              [
+                1.625,
+                -1.414
+              ],
+              [
+                1.65,
+                -1.618
+              ],
+              [
+                1.675,
+                -1.782
+              ],
+              [
+                1.7,
+                -1.902
+              ],
+              [
+                1.725,
+                -1.975
+              ],
+              [
+                1.75,
+                -2
+              ],
+              [
+                1.775,
+                -1.975
+              ],
+              [
+                1.8,
+                -1.902
+              ],
+              [
+                1.825,
+                -1.782
+              ],
+              [
+                1.85,
+                -1.618
+              ],
+              [
+                1.875,
+                -1.414
+              ],
+              [
+                1.9,
+                -1.176
+              ],
+              [
+                1.925,
+                -0.908
+              ],
+              [
+                1.95,
+                -0.618
+              ],
+              [
+                1.975,
+                -0.313
+              ],
+              [
+                2,
+                0
+              ]
+            ]
+          },
+          {
+            "name": "2 kat hızlı",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                0.025,
+                1.236
+              ],
+              [
+                0.05,
+                2.351
+              ],
+              [
+                0.075,
+                3.236
+              ],
+              [
+                0.1,
+                3.804
+              ],
+              [
+                0.125,
+                4
+              ],
+              [
+                0.15,
+                3.804
+              ],
+              [
+                0.175,
+                3.236
+              ],
+              [
+                0.2,
+                2.351
+              ],
+              [
+                0.225,
+                1.236
+              ],
+              [
+                0.25,
+                0
+              ],
+              [
+                0.275,
+                -1.236
+              ],
+              [
+                0.3,
+                -2.351
+              ],
+              [
+                0.325,
+                -3.236
+              ],
+              [
+                0.35,
+                -3.804
+              ],
+              [
+                0.375,
+                -4
+              ],
+              [
+                0.4,
+                -3.804
+              ],
+              [
+                0.425,
+                -3.236
+              ],
+              [
+                0.45,
+                -2.351
+              ],
+              [
+                0.475,
+                -1.236
+              ],
+              [
+                0.5,
+                0
+              ],
+              [
+                0.525,
+                1.236
+              ],
+              [
+                0.55,
+                2.351
+              ],
+              [
+                0.575,
+                3.236
+              ],
+              [
+                0.6,
+                3.804
+              ],
+              [
+                0.625,
+                4
+              ],
+              [
+                0.65,
+                3.804
+              ],
+              [
+                0.675,
+                3.236
+              ],
+              [
+                0.7,
+                2.351
+              ],
+              [
+                0.725,
+                1.236
+              ],
+              [
+                0.75,
+                0
+              ],
+              [
+                0.775,
+                -1.236
+              ],
+              [
+                0.8,
+                -2.351
+              ],
+              [
+                0.825,
+                -3.236
+              ],
+              [
+                0.85,
+                -3.804
+              ],
+              [
+                0.875,
+                -4
+              ],
+              [
+                0.9,
+                -3.804
+              ],
+              [
+                0.925,
+                -3.236
+              ],
+              [
+                0.95,
+                -2.351
+              ],
+              [
+                0.975,
+                -1.236
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1.025,
+                1.236
+              ],
+              [
+                1.05,
+                2.351
+              ],
+              [
+                1.075,
+                3.236
+              ],
+              [
+                1.1,
+                3.804
+              ],
+              [
+                1.125,
+                4
+              ],
+              [
+                1.15,
+                3.804
+              ],
+              [
+                1.175,
+                3.236
+              ],
+              [
+                1.2,
+                2.351
+              ],
+              [
+                1.225,
+                1.236
+              ],
+              [
+                1.25,
+                0
+              ],
+              [
+                1.275,
+                -1.236
+              ],
+              [
+                1.3,
+                -2.351
+              ],
+              [
+                1.325,
+                -3.236
+              ],
+              [
+                1.35,
+                -3.804
+              ],
+              [
+                1.375,
+                -4
+              ],
+              [
+                1.4,
+                -3.804
+              ],
+              [
+                1.425,
+                -3.236
+              ],
+              [
+                1.45,
+                -2.351
+              ],
+              [
+                1.475,
+                -1.236
+              ],
+              [
+                1.5,
+                0
+              ],
+              [
+                1.525,
+                1.236
+              ],
+              [
+                1.55,
+                2.351
+              ],
+              [
+                1.575,
+                3.236
+              ],
+              [
+                1.6,
+                3.804
+              ],
+              [
+                1.625,
+                4
+              ],
+              [
+                1.65,
+                3.804
+              ],
+              [
+                1.675,
+                3.236
+              ],
+              [
+                1.7,
+                2.351
+              ],
+              [
+                1.725,
+                1.236
+              ],
+              [
+                1.75,
+                0
+              ],
+              [
+                1.775,
+                -1.236
+              ],
+              [
+                1.8,
+                -2.351
+              ],
+              [
+                1.825,
+                -3.236
+              ],
+              [
+                1.85,
+                -3.804
+              ],
+              [
+                1.875,
+                -4
+              ],
+              [
+                1.9,
+                -3.804
+              ],
+              [
+                1.925,
+                -3.236
+              ],
+              [
+                1.95,
+                -2.351
+              ],
+              [
+                1.975,
+                -1.236
+              ],
+              [
+                2,
+                0
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false,
+        "xStep": 0.25,
+        "yStep": 1,
+        "note": "Örnek veri. Çerçeve 2 kat hızlı dönünce gerilimin en büyük değeri 2 katına, yön değiştirme sıklığı da 2 katına çıkar."
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Jeneratör: akı değişimiyle elektrik",
+      "enrichment": true,
+      "steps": [
+        "**Yapı:** Jeneratörün dönen kısmı (rotor) mıknatıs ya da elektromıknatıstır; çevresinde sabit bobinler (stator) bulunur.",
+        "**İlke:** Rotor döndükçe bobinlerden geçen akı sürekli değişir; bobinlerde alternatif gerilim oluşur.",
+        "**Enerji:** Türbini döndüren su, buhar ya da rüzgârın mekanik enerjisi elektrik enerjisine dönüşür.",
+        "**Frekans:** Şebekeye bağlı jeneratörler 50 Hz'lik gerilim üretecek hızda döndürülür.",
+        "**Bisiklet dinamosu:** Tekerlekle dönen küçük bir mıknatıs, sabit bobinde akım oluşturarak farı yakar.",
+        "**Ters işlem:** Motor elektrik enerjisini hareket enerjisine, jeneratör hareket enerjisini elektrik enerjisine dönüştürür."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Metal dedektörü",
+      "enrichment": true,
+      "image": "g11-elektrik-metal-dedektoru.jpg",
+      "body": "Dedektörün bobininden zamanla değişen bir akım geçer; bobinin çevresinde değişken bir manyetik alan oluşur.\n\nBu alan topraktaki metal parçasında indüksiyon akımları oluşturur. Bu akımların manyetik alanı dedektörün bobininde algılanır ve cihaz ses verir.\n\nKullanım: maden ve altın arama, arkeolojik kazılar, havalimanlarındaki güvenlik kapıları."
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Manyetik akı yüzeyden geçen alan çizgilerinin miktarıdır: *Φ* = *B*·*A* (yüzey alana dikken). Birimi weber (Wb).",
+        "Akı, alan ya da yüzey büyüyünce artar; yüzey eğilince azalır, alana paralel olunca sıfırdır.",
+        "Bobinden geçen akı değişirse bobinde indüksiyon gerilimi, kapalı devrede indüksiyon akımı oluşur.",
+        "*ε* = *N*·Δ*Φ* / Δ*t* (Δ*Φ*: bir sarımdaki akı değişimi); akı değişmiyorsa gerilim yoktur.",
+        "Manyetik alanda dönen çerçevede akımın büyüklüğü ve yönü düzenli olarak değişir: alternatif akım.",
+        "Hızlı dönüş, güçlü alan, büyük çerçeve ve çok sarım alternatif gerilimin en büyük değerini artırır."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "g11-elektrik-induksiyon-akimi-ornek-1",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Şule bir tel çerçeveyi düzgün bir manyetik alana dik tutuyor; çerçeveden geçen akı *Φ*. Sonra yüzey alanı 2 katı olan bir çerçeveyi, büyüklüğü yarıya indirilmiş manyetik alana yine dik tutuyor.",
+      "stem": "İkinci çerçeveden geçen akı kaç *Φ* olur?",
+      "options": [
+        "*Φ*/2",
+        "*Φ*",
+        "2*Φ*",
+        "4*Φ*"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "*Φ* = *B*·*A*: akı hem manyetik alanla hem yüzey alanıyla doğru orantılıdır.",
+        "Yüzey alanı 2 katına çıkınca akı 2 katına çıkar; manyetik alan yarıya inince akı yarıya iner.",
+        "Yeni akı = *Φ*·2 / 2 = *Φ*"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g11-elektrik-induksiyon-akimi-ornek-2",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Volkan 250 sarımlı bir bobine güçlü bir mıknatıs yaklaştırıyor. Bobinin her sarımından geçen akı 0,5 s içinde düzgün olarak 0,0004 Wb'den 0,0012 Wb'ye çıkıyor.",
+      "stem": "Bobinde oluşan indüksiyon geriliminin büyüklüğü kaç V'tur?",
+      "options": [
+        "0,0016",
+        "0,2",
+        "0,4",
+        "0,6"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Bir sarımdaki akı değişimi: Δ*Φ* = 0,0012 Wb − 0,0004 Wb = 0,0008 Wb",
+        "*ε* = *N*·Δ*Φ* / Δ*t* = 250 · 0,0008 Wb / 0,5 s",
+        "*ε* = 0,4 V"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g11-elektrik-induksiyon-akimi-ornek-3",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Emre düzgün manyetik alanda sabit hızla dönen bir tel çerçevenin uçları arasındaki gerilimi ölçüp grafiğe geçiriyor. *t* = 0 anında çerçevenin düzlemi manyetik alana diktir.",
+      "stem": "*t* = 0,05 s anında çerçeve için hangisi doğrudur?",
+      "options": [
+        "Düzlemi manyetik alana paraleldir; içinden geçen akı sıfırdır.",
+        "Düzlemi manyetik alana diktir; içinden geçen akı en büyüktür.",
+        "Düzlemi manyetik alana paraleldir; içinden geçen akı en büyüktür.",
+        "Düzlemi manyetik alana diktir; içinden geçen akı sıfırdır."
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "Grafikte *t* = 0,05 s anında gerilim en büyük değerindedir (6 V).",
+        "Gerilim, akının en hızlı değiştiği anda en büyüktür: çerçeve düzlemi manyetik alana paraleldir, akı sıfırdır.",
+        "*t* = 0'da düzlem alana dik, akı en büyük ve gerilim sıfırdı; çeyrek tur sonra durum tersine döndü."
+      ],
+      "difficulty": 2,
+      "graph": {
+        "kind": "line",
+        "xLabel": "Zaman (s)",
+        "yLabel": "Gerilim (V)",
+        "series": [
+          {
+            "name": "*ε*",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                0.01,
+                1.854
+              ],
+              [
+                0.02,
+                3.527
+              ],
+              [
+                0.03,
+                4.854
+              ],
+              [
+                0.04,
+                5.706
+              ],
+              [
+                0.05,
+                6
+              ],
+              [
+                0.06,
+                5.706
+              ],
+              [
+                0.07,
+                4.854
+              ],
+              [
+                0.08,
+                3.527
+              ],
+              [
+                0.09,
+                1.854
+              ],
+              [
+                0.1,
+                0
+              ],
+              [
+                0.11,
+                -1.854
+              ],
+              [
+                0.12,
+                -3.527
+              ],
+              [
+                0.13,
+                -4.854
+              ],
+              [
+                0.14,
+                -5.706
+              ],
+              [
+                0.15,
+                -6
+              ],
+              [
+                0.16,
+                -5.706
+              ],
+              [
+                0.17,
+                -4.854
+              ],
+              [
+                0.18,
+                -3.527
+              ],
+              [
+                0.19,
+                -1.854
+              ],
+              [
+                0.2,
+                0
+              ],
+              [
+                0.21,
+                1.854
+              ],
+              [
+                0.22,
+                3.527
+              ],
+              [
+                0.23,
+                4.854
+              ],
+              [
+                0.24,
+                5.706
+              ],
+              [
+                0.25,
+                6
+              ],
+              [
+                0.26,
+                5.706
+              ],
+              [
+                0.27,
+                4.854
+              ],
+              [
+                0.28,
+                3.527
+              ],
+              [
+                0.29,
+                1.854
+              ],
+              [
+                0.3,
+                0
+              ],
+              [
+                0.31,
+                -1.854
+              ],
+              [
+                0.32,
+                -3.527
+              ],
+              [
+                0.33,
+                -4.854
+              ],
+              [
+                0.34,
+                -5.706
+              ],
+              [
+                0.35,
+                -6
+              ],
+              [
+                0.36,
+                -5.706
+              ],
+              [
+                0.37,
+                -4.854
+              ],
+              [
+                0.38,
+                -3.527
+              ],
+              [
+                0.39,
+                -1.854
+              ],
+              [
+                0.4,
+                0
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false,
+        "xStep": 0.05,
+        "yStep": 2
+      }
+    },
+    {
+      "id": "g11-elektrik-induksiyon-akimi-ornek-4",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Uğur dik tuttuğu plastik bir borunun çevresine tel sarıp bobin yapıyor ve uçlarını bir galvanometreye bağlıyor. Borunun üstünden bir çubuk mıknatıs bırakıyor; mıknatıs borunun içinden düşüp alttan çıkıyor.",
+      "stem": "Mıknatıs düşerken galvanometrenin ibresi için hangisi beklenir?",
+      "options": [
+        "İbre hiç sapmaz; çünkü mıknatıs bobine değmez.",
+        "İbre, mıknatıs bobinin içindeyken hep aynı yöne sapmış kalır.",
+        "İbre yalnızca mıknatıs bobinin tam ortasındayken sapar.",
+        "İbre mıknatıs bobine girerken bir yöne, çıkarken ters yöne sapar."
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "Mıknatıs bobine yaklaşırken bobinden geçen akı artar; indüksiyon akımı oluşur, ibre bir yöne sapar.",
+        "Mıknatıs bobinden uzaklaşırken akı azalır; akım ters yönde oluşur, ibre öteki yöne sapar.",
+        "Akının değişmediği anlarda akım oluşmaz; mıknatısın bobine değmesi gerekmez."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g11-elektrik-induksiyon-akimi-ornek-5",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Rana bir çubuk mıknatısı, uçları voltmetreye bağlı bir bobinin içine 1 s'de itiyor; bu sürede ortalama 0,3 V gerilim oluşuyor. Sonra aynı mıknatısı aynı bobinin aynı yerine kadar 0,5 s'de itiyor.",
+      "stem": "İkinci denemede oluşan ortalama indüksiyon gerilimi kaç V olur?",
+      "options": [
+        "0,15",
+        "0,3",
+        "0,6",
+        "1,2"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "İki denemede de bobinden geçen akının değişimi (Δ*Φ*) ve sarım sayısı aynıdır.",
+        "*ε* = *N*·Δ*Φ* / Δ*t*: gerilim süreyle ters orantılıdır.",
+        "Süre yarıya inince gerilim 2 katına çıkar: 2 · 0,3 V = 0,6 V"
+      ],
+      "difficulty": 1
+    }
+  ]
+}

@@ -1,0 +1,732 @@
+{
+  "id": "g11-kuvvet-ve-hareket-limit-hiz",
+  "title": "Limit Hız",
+  "reviewed": false,
+  "slides": [
+    {
+      "type": "title",
+      "title": "Limit Hız",
+      "subtitle": "Hava direnci ağırlığı dengelediğinde",
+      "image": "g11-kuvvet-ve-hareket-karahindiba.jpg"
+    },
+    {
+      "type": "imageText",
+      "title": "Yağmur damlaları neden zarar vermez?",
+      "image": "g11-kuvvet-ve-hareket-yagmur-damlalari.jpg",
+      "body": "Yağmur damlaları yüzlerce, hatta binlerce metre yükseklikten düşer. Hava olmasaydı yere çok büyük hızlarla çarparlardı.\n\nHava direnci damlaların hızlanmasını sınırlar. İri bir yağmur damlası saniyede yaklaşık 9 metreden hızlı düşmez; küçük damlalar daha yavaş iner."
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: serbest düşme ve net kuvvet",
+      "recallFrom": [
+        "g11-kuvvet-ve-hareket-serbest-dusme",
+        "g11-kuvvet-ve-hareket-newton-in-hareket-yasalari"
+      ],
+      "steps": [
+        "Hava direnci önemsenmezse düşen her cisim aynı *g* ivmesiyle hızlanır; hız–zaman grafiği bir doğrudur.",
+        "**F**ₙₑₜ = *m*·**a**: ivme her zaman net kuvvetle aynı yöndedir.",
+        "Net kuvvet sıfırsa hareket eden cisim sabit hızla gider."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Temel kavramlar",
+      "steps": [
+        "**Hava direnci (*F*ₕ):** havanın, içinde hareket eden cisme harekete zıt yönde uyguladığı sürtünme kuvveti.",
+        "**Sürtünmeyle ilişki:** hava ve su direnci bir sürtünme kuvvetidir; yüzey sürtünmesinden farklı olarak hız arttıkça artar.",
+        "**Net kuvvet:** düşen cisimde *m*·*g* − *F*ₕ; hava direnci arttıkça azalır.",
+        "**Limit hız:** hava direnci ağırlığa eşit olunca net kuvvet sıfırlanır; cisim sabit hızla düşer.",
+        "**Serbest düşmeden farkı:** serbest düşmede ivme hep *g*; havada giderek azalır, hız limit hıza yaklaştıkça sıfıra yaklaşır."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Limit hıza giden üç an",
+      "image": "g11-kuvvet-ve-hareket-limit-hiz-uc-an.png",
+      "body": "Bırakıldığı an hız sıfırdır, hava direnci yoktur; cisim *g* ivmesiyle hızlanmaya başlar.\n\nHız arttıkça hava direnci büyür; net kuvvet ve ivme küçülür.\n\nHava direnci ağırlığa eşitlenince ivme sıfır olur; cisim limit hızla, sabit hızla düşer."
+    },
+    {
+      "type": "steps",
+      "title": "Etkinlik: düz ve buruşuk kâğıt",
+      "steps": [
+        "**Düzenek:** aynı kâğıttan iki yaprak; biri düz, biri sıkıca buruşturulmuş.",
+        "**Deneme:** ikisini aynı yükseklikten aynı anda bırakın.",
+        "**Gözlem:** buruşuk kâğıt önce yere değer; düz kâğıt salınarak yavaş iner.",
+        "**Açıklama:** kütleler aynı; düz kâğıdın kesit alanı büyük, hava direnci de büyük.",
+        "**Sonuç:** limit hız cismin şekline ve kesit alanına bağlıdır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Deney: kek kâğıtlarıyla limit hız",
+      "lead": "Kek kâğıtlarını iç içe geçirip en az 2 m yükseklikten bırakın; düşüşü ağır çekimde kaydedip son 1 m'deki hızı ölçün.",
+      "steps": [
+        "**Düzenek:** iç içe geçen kek kâğıtları, şerit metre, ağır çekim çekebilen telefon.",
+        "**Değişkenler:** bağımsız: kâğıt sayısı (kütle); bağımlı: limit hız; sabit: şekil ve kesit alanı.",
+        "**Süre ölçümü:** son 1 m'nin süresi = kare sayısı / kare hızı; ör. 240 kare/s'lik kayıtta 120 kare 0,5 s'dir.",
+        "**Örnek veri:** 1 kâğıt ≈ 1 m/s, 4 kâğıt ≈ 2 m/s, 9 kâğıt ≈ 3 m/s",
+        "**Beklenen sonuç:** kütle arttıkça limit hız artar; kütle 4 katına çıkınca limit hız yaklaşık 2 katına çıkar.",
+        "**Simülasyon:** veriler bir düşme simülasyonuyla da toplanabilir."
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "Hava direnciyle düşüş: hız–zaman",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Zaman (s)",
+        "yLabel": "Hız (m/s)",
+        "series": [
+          {
+            "name": "Hafif top",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                0.25,
+                2.449
+              ],
+              [
+                0.5,
+                4.621
+              ],
+              [
+                0.75,
+                6.351
+              ],
+              [
+                1,
+                7.616
+              ],
+              [
+                1.25,
+                8.483
+              ],
+              [
+                1.5,
+                9.051
+              ],
+              [
+                1.75,
+                9.414
+              ],
+              [
+                2,
+                9.64
+              ],
+              [
+                2.25,
+                9.78
+              ],
+              [
+                2.5,
+                9.866
+              ],
+              [
+                2.75,
+                9.919
+              ],
+              [
+                3,
+                9.951
+              ],
+              [
+                3.25,
+                9.97
+              ],
+              [
+                3.5,
+                9.982
+              ],
+              [
+                3.75,
+                9.989
+              ],
+              [
+                4,
+                9.993
+              ],
+              [
+                4.25,
+                9.996
+              ],
+              [
+                4.5,
+                9.998
+              ],
+              [
+                4.75,
+                9.999
+              ],
+              [
+                5,
+                9.999
+              ],
+              [
+                5.25,
+                9.999
+              ],
+              [
+                5.5,
+                10
+              ],
+              [
+                5.75,
+                10
+              ],
+              [
+                6,
+                10
+              ]
+            ]
+          },
+          {
+            "name": "Ağır top (4 kat kütle)",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                0.25,
+                2.487
+              ],
+              [
+                0.5,
+                4.898
+              ],
+              [
+                0.75,
+                7.167
+              ],
+              [
+                1,
+                9.242
+              ],
+              [
+                1.25,
+                11.092
+              ],
+              [
+                1.5,
+                12.703
+              ],
+              [
+                1.75,
+                14.078
+              ],
+              [
+                2,
+                15.232
+              ],
+              [
+                2.25,
+                16.186
+              ],
+              [
+                2.5,
+                16.966
+              ],
+              [
+                2.75,
+                17.597
+              ],
+              [
+                3,
+                18.103
+              ],
+              [
+                3.25,
+                18.507
+              ],
+              [
+                3.5,
+                18.828
+              ],
+              [
+                3.75,
+                19.081
+              ],
+              [
+                4,
+                19.281
+              ],
+              [
+                4.25,
+                19.437
+              ],
+              [
+                4.5,
+                19.561
+              ],
+              [
+                4.75,
+                19.657
+              ],
+              [
+                5,
+                19.732
+              ],
+              [
+                5.25,
+                19.791
+              ],
+              [
+                5.5,
+                19.837
+              ],
+              [
+                5.75,
+                19.873
+              ],
+              [
+                6,
+                19.901
+              ]
+            ]
+          },
+          {
+            "name": "Hava olmasaydı",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                2,
+                20
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false,
+        "note": "Aynı büyüklükte iki top için hesaplanmış eğriler. İkisi de havasız düşüşle aynı eğimle başlar, sonra yatıklaşır. Kütle 4 katına çıkınca limit hız 2 katına çıkar.",
+        "xStep": 1,
+        "yStep": 5
+      }
+    },
+    {
+      "type": "animation",
+      "title": "Paraşütçü: limit hız ve paraşütün açılması",
+      "scene": "parachuteFall",
+      "beats": [
+        {
+          "phase": "jump",
+          "caption": "Atlama anı: *v* = 0, hava direnci yok. Net kuvvet ağırlığa eşit (800 N); ivme *g*."
+        },
+        {
+          "phase": "speedUp",
+          "caption": "Hız arttıkça hava direnci büyür; net kuvvet (*m*·*g* − *F*ₕ) ve ivme küçülür, eğri yatıklaşır."
+        },
+        {
+          "phase": "terminal",
+          "caption": "*F*ₕ = *m*·*g* = 800 N: net kuvvet ve ivme sıfır. Paraşütçü ≈ 50 m/s limit hızla düşer."
+        },
+        {
+          "phase": "open",
+          "caption": "Paraşüt açılınca *F*ₕ ağırlığı aşar, net kuvvet yukarı döner. Paraşütçü yavaşlar ama hâlâ aşağı iner."
+        },
+        {
+          "phase": "newTerminal",
+          "caption": "Yeni limit hız ≈ 5 m/s; hava direnci yine 800 N. Büyük kanopi aynı kuvveti küçük hızda sağlar."
+        }
+      ],
+      "start": {}
+    },
+    {
+      "type": "graph",
+      "title": "Paraşütçünün hız–zaman grafiği (şematik)",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Zaman (s)",
+        "yLabel": "Hız (m/s)",
+        "series": [
+          {
+            "name": "*v*",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                9.869
+              ],
+              [
+                2,
+                18.997
+              ],
+              [
+                3,
+                26.852
+              ],
+              [
+                4,
+                33.202
+              ],
+              [
+                5,
+                38.08
+              ],
+              [
+                6,
+                41.683
+              ],
+              [
+                7,
+                44.268
+              ],
+              [
+                8,
+                46.083
+              ],
+              [
+                9,
+                47.34
+              ],
+              [
+                10,
+                48.201
+              ],
+              [
+                11,
+                48.787
+              ],
+              [
+                12,
+                49.184
+              ],
+              [
+                13,
+                49.451
+              ],
+              [
+                14,
+                49.632
+              ],
+              [
+                15,
+                49.753
+              ],
+              [
+                16,
+                49.834
+              ],
+              [
+                17,
+                49.889
+              ],
+              [
+                18,
+                49.925
+              ],
+              [
+                19,
+                49.95
+              ],
+              [
+                20,
+                49.966
+              ],
+              [
+                21,
+                22
+              ],
+              [
+                22,
+                11
+              ],
+              [
+                23,
+                7
+              ],
+              [
+                24,
+                5.6
+              ],
+              [
+                25,
+                5.2
+              ],
+              [
+                26,
+                5
+              ],
+              [
+                30,
+                5
+              ],
+              [
+                35,
+                5
+              ],
+              [
+                40,
+                5
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false,
+        "note": "Paraşüt açılmadan limit hız yaklaşık 50 m/s. 20. saniyede paraşüt açılınca hava direnci ağırlığı aşar, net kuvvet yukarı olur ve paraşütçü yavaşlar; yeni limit hız yaklaşık 5 m/s.",
+        "xStep": 5,
+        "yStep": 10
+      }
+    },
+    {
+      "type": "formula",
+      "title": "Hava direncinin modeli",
+      "formula": "*F*ₕ = *k*·*A*·*v*²",
+      "notes": [
+        "*F*ₕ: hava direnci kuvveti (N)",
+        "*k*: havanın yoğunluğuna ve cismin şekline bağlı sabit (kg/m³)",
+        "*A*: cismin harekete dik kesit alanı (m²)",
+        "*v*: cismin havaya göre hızı (m/s)",
+        "Hız 2 katına çıkarsa hava direnci 4 katına çıkar."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Limit hızda denge",
+      "formula": "*m*·*g* = *k*·*A*·*v*ₗᵢₘ²",
+      "notes": [
+        "*v*ₗᵢₘ: limit hız (m/s)",
+        "Kütle büyürse limit hız büyür; kütle 4 katına çıkarsa limit hız 2 katına çıkar.",
+        "Kesit alanı büyürse limit hız küçülür; alan 4 katına çıkarsa limit hız yarıya iner.",
+        "*k* büyürse (daha yoğun ortam, akışa uygun olmayan şekil) limit hız küçülür."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Günlük hayatta limit hız",
+      "steps": [
+        "**Paraşüt:** açılınca kesit alanı büyür, limit hız güvenli bir değere iner.",
+        "**Karahindiba tohumu:** hafif ve tüylü; limit hızı çok küçük olduğundan rüzgârla uzağa taşınır.",
+        "**Dolu:** iri dolu taneleri daha büyük limit hızla düşer, daha çok hasar verir.",
+        "**Bisikletli:** öne eğilerek kesit alanını küçültür, hava direncini azaltır.",
+        "**Baldaki bilye:** sıvılar da direnç uygular; bilye kısa sürede sabit hıza ulaşır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: limit hızdaki paraşütçü",
+      "lead": "Donanımıyla birlikte kütlesi 80 kg olan bir paraşütçü önce paraşütsüz, sonra paraşütü açık olarak limit hızla iniyor. İki durumda hava direnci ne kadardır?",
+      "steps": [
+        "Limit hızda ivme sıfırdır, öyleyse net kuvvet sıfırdır.",
+        "*F*ₕ = *m*·*g* = 80 kg · 10 m/s² = 800 N",
+        "Paraşütsüz (≈ 50 m/s) ve paraşütlü (≈ 5 m/s) limit hızlarda hava direnci aynıdır: 800 N.",
+        "Paraşüt, büyük kesit alanıyla aynı 800 N'u çok daha küçük hızda sağlar."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: kütle ve limit hız",
+      "lead": "Aynı şekil ve büyüklükteki iki toptan K'nin kütlesi L'ninkinin 9 katı. K'nin limit hızı L'ninkinin kaç katıdır?",
+      "steps": [
+        "Limit hızda *m*·*g* = *k*·*A*·*v*ₗᵢₘ²; *k* ve *A* iki topta aynı.",
+        "*v*ₗᵢₘ² kütleyle doğru orantılı: kütle 9 katı → *v*ₗᵢₘ² 9 katı",
+        "*v*ₗᵢₘ 3 katı olur.",
+        "Havada, aynı şekildeki ağır cisim daha hızlı düşer: hava direnci onu daha büyük hızda dengeler."
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Havada düşen cisme ağırlığın yanında, harekete zıt yönde hava direnci (bir sürtünme kuvveti) etkir; hızla artar.",
+        "Hız arttıkça net kuvvet ve ivme azalır; hava direnci ağırlığa eşitlenince cisim sabit hızla düşer.",
+        "Bu sabit hıza limit hız denir; limit hızda *F*ₕ = *m*·*g*.",
+        "Model: *F*ₕ = *k*·*A*·*v*²; limit hız kütle arttıkça artar, kesit alanı ve *k* arttıkça azalır.",
+        "Paraşüt, kesit alanını büyüterek limit hızı güvenli bir değere düşürür.",
+        "Hava direnci olmasaydı yağmur damlaları ve dolu çok büyük hızlarla yere çarpardı."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "g11-kuvvet-ve-hareket-limit-hiz-ornek-1",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Melek, kütlesi 0,5 kg olan bir topun yüksek bir kuleden düşüşünü izliyor. Top bir süre sonra limit hıza ulaşıp sabit hızla düşmeye başlıyor.",
+      "stem": "Top limit hızla düşerken ona etkiyen hava direnci kuvveti kaç N'dur?",
+      "options": [
+        "0",
+        "0,5",
+        "2,5",
+        "5"
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "Limit hızda hız sabittir, ivme sıfırdır.",
+        "Net kuvvet sıfır olduğundan hava direnci ağırlığa eşittir.",
+        "*F*ₕ = *m*·*g* = 0,5 kg · 10 m/s² = 5 N"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g11-kuvvet-ve-hareket-limit-hiz-ornek-2",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Nazlı aynı kütledeki iki kâğıttan K ve L model paraşütlerini yapıyor. İki paraşütün şekli aynı; L'nin kesit alanı K'ninkinin 4 katı.",
+      "stem": "L'nin limit hızı K'ninkinin kaç katıdır?",
+      "options": [
+        "1/4",
+        "1/2",
+        "2",
+        "4"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Limit hızda *m*·*g* = *k*·*A*·*v*ₗᵢₘ²; kütle ve *k* iki paraşütte aynı.",
+        "*v*ₗᵢₘ² kesit alanıyla ters orantılı: alan 4 katı → *v*ₗᵢₘ² 1/4 katı",
+        "*v*ₗᵢₘ 1/2 katı olur."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g11-kuvvet-ve-hareket-limit-hiz-ornek-3",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Ozan aynı bilyeyi önce suyla, sonra balla dolu iki uzun tüpe bırakıyor. Bilye iki sıvıda da kısa bir süre sonra sabit hızla inmeye başlıyor.",
+      "stem": "Bilyenin balda ulaştığı limit hız sudakine göre nasıldır ve neden?",
+      "options": [
+        "Daha küçüktür; bal bilyeye daha büyük direnç uygular.",
+        "Daha büyüktür; bal daha koyu olduğu için bilyeyi aşağı iter.",
+        "Aynıdır; limit hız yalnızca bilyenin kütlesine bağlıdır.",
+        "Sıfırdır; balda bilye hiç hızlanmaz."
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "Sıvılar da hareket eden cisme harekete zıt yönde direnç uygular.",
+        "Bal, aynı hızda bilyeye sudan çok daha büyük direnç uygular.",
+        "Direnç ağırlığı daha küçük hızda dengeler: balda limit hız daha küçüktür."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g11-kuvvet-ve-hareket-limit-hiz-ornek-4",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Ilgaz, bir kuleden bırakılan topa düşerken etkiyen hava direnci kuvvetini sensörle ölçüyor. Hava direnci–zaman grafiği verilmiştir; kuvvet bir süre sonra 6 N'da sabit kalıyor.",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Zaman (s)",
+        "yLabel": "Hava direnci (N)",
+        "series": [
+          {
+            "name": "*F*ₕ",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                0.25,
+                0.36
+              ],
+              [
+                0.5,
+                1.281
+              ],
+              [
+                0.75,
+                2.42
+              ],
+              [
+                1,
+                3.48
+              ],
+              [
+                1.25,
+                4.318
+              ],
+              [
+                1.5,
+                4.916
+              ],
+              [
+                1.75,
+                5.317
+              ],
+              [
+                2,
+                5.576
+              ],
+              [
+                2.25,
+                5.739
+              ],
+              [
+                2.5,
+                5.84
+              ],
+              [
+                2.75,
+                5.903
+              ],
+              [
+                3,
+                5.941
+              ],
+              [
+                3.25,
+                5.964
+              ],
+              [
+                3.5,
+                5.978
+              ],
+              [
+                3.75,
+                5.987
+              ],
+              [
+                4,
+                5.992
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false,
+        "xStep": 1,
+        "yStep": 1
+      },
+      "stem": "Topun kütlesi kaç kg'dır?",
+      "options": [
+        "0,6",
+        "1,2",
+        "6",
+        "60"
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "Hava direnci sabitlenince top limit hıza ulaşmıştır; ivme sıfırdır.",
+        "Limit hızda hava direnci ağırlığa eşittir: *m*·*g* = 6 N",
+        "*m* = 6 N / 10 m/s² = 0,6 kg"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g11-kuvvet-ve-hareket-limit-hiz-ornek-5",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Esra şekilleri aynı iki model paraşüt (K ve L) yapıyor; L'nin kesit alanı K'ninkinin 2 katı. L'ye ayrıca bir yük asıyor; böylece L'nin toplam kütlesi K'ninkinin 8 katı oluyor.",
+      "stem": "L'nin limit hızı K'ninkinin kaç katıdır?",
+      "options": [
+        "1/4",
+        "1/2",
+        "2",
+        "4"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Limit hızda *m*·*g* = *k*·*A*·*v*ₗᵢₘ²; şekil aynı olduğundan *k* aynı.",
+        "*v*ₗᵢₘ² kütle / alan oranıyla doğru orantılı: L'de bu oran 8 / 2 = 4 katı",
+        "*v*ₗᵢₘ² 4 katı → *v*ₗᵢₘ 2 katı"
+      ],
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "id": "b10-mitoz-ve-mayoz",
+  "title": "Mitoz ve Mayoz Bölünme",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Mitoz ve Mayoz Bölünme",
+      "subtitle": "Hücre döngüsü, kromozom sayısı ve kalıtsal çeşitlilik"
+    },
+    {
+      "type": "imageText",
+      "title": "Mitoz vs Mayoz",
+      "image": "biyoloji-genel-dna-ve-protein.png",
+      "body": "Mitoz bölünmede kromozom sayısı (2*n* → 2*n*) ve kalıtsal yapı korunur (büyüme, onarım). Mayozda ise kromozom sayısı yarıya iner (2*n* → *n*), krossing over ve homolog kromozom ayrılmasıyla kalıtsal çeşitlilik sağlanır."
+    },
+    {
+      "type": "formula",
+      "title": "Bölünme sonuçları",
+      "formula": "Mitoz: 1 hücre → 2 eş hücre (2n)   |   Mayoz: 1 hücre → 4 farklı hücre (n)",
+      "notes": [
+        "Krossing over mayozun profaz I evresinde gerçekleşir."
+      ]
+    },
+    {
+      "type": "quickCheck",
+      "title": "Hızlı yoklama: kromozom sayısı",
+      "question": "2*n* = 46 kromozomlu bir üreme ana hücresi mayoz geçirdiğinde oluşan her gamette kaç kromozom bulunur?",
+      "options": [
+        "46",
+        "23",
+        "92",
+        "12"
+      ],
+      "answerIndex": 1,
+      "explanation": "Mayozda kromozom sayısı yarıya iner: *n* = 23."
+    },
+    {
+      "type": "graph",
+      "title": "Grafik: mitozla hücre sayısının artışı (2ⁿ)",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Bölünme sayısı (n)",
+        "yLabel": "Hücre sayısı",
+        "series": [
+          {
+            "name": "2ⁿ",
+            "points": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                3,
+                8
+              ],
+              [
+                4,
+                16
+              ]
+            ]
+          }
+        ],
+        "note": "Her mitoz bölünmede hücre sayısı iki katına çıkar."
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Mitoz kalıtsal devamlılık, mayoz kalıtsal çeşitlilik sağlar.",
+        "Mitozda 2 hücre, mayozda 4 hücre oluşur."
+      ]
+    },
+    {
+      "type": "title",
+      "title": "Yazılı Soruları",
+      "subtitle": "Açık uçlu pekiştirme ve değerlendirme soruları"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 1",
+      "difficulty": "medium",
+      "question": "Mitoz ve mayoz bölünme arasındaki üç temel farkı yazınız.",
+      "image": "biyoloji-genel-dna-ve-protein.png",
+      "solution": [
+        "1) Mitozda 2, mayozda 4 hücre oluşur. 2) Mitozda kromozom sayısı sabit, mayozda yarıya iner. 3) Mitozda çeşitlilik olmaz, mayozda krossing over ile çeşitlilik olur."
+      ],
+      "answer": "Hücre sayısı, kromozom sayısı ve kalıtsal çeşitlilik"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b10-mitoz-ve-mayoz-q1",
+      "kind": "example",
+      "story": "Öğrenci mitoz ve mayoz bölünme konusundaki 1. soruyu çözüyor.",
+      "stem": "Krossing over hangi bölünmede görülür?",
+      "options": [
+        "Mitoz",
+        "Mayoz",
+        "Bölünerek üreme",
+        "Tomurcuklanma"
+      ],
+      "answerIndex": 1,
+      "explanation": "Mayoz (Profaz I).",
+      "solutionSteps": [
+        "Mayoz (Profaz I)."
+      ]
+    },
+    {
+      "id": "b10-mitoz-ve-mayoz-q2",
+      "kind": "example",
+      "story": "Öğrenci mitoz ve mayoz bölünme konusundaki 2. soruyu çözüyor.",
+      "stem": "2n = 16 kromozomlu hücre art arda 3 mitoz geçirirse kaç hücre oluşur?",
+      "options": [
+        "6",
+        "8",
+        "16",
+        "4"
+      ],
+      "answerIndex": 1,
+      "explanation": "2³ = 8 hücre (her biri 2n = 16).",
+      "solutionSteps": [
+        "2³ = 8 hücre (her biri 2n = 16)."
+      ]
+    },
+    {
+      "id": "b10-mitoz-ve-mayoz-q3",
+      "kind": "example",
+      "story": "Öğrenci mitoz ve mayoz bölünme konusundaki 3. soruyu çözüyor.",
+      "stem": "Kromozomların ekvator düzleminde dizildiği evre hangisidir?",
+      "options": [
+        "Profaz",
+        "Metafaz",
+        "Anafaz",
+        "Telofaz"
+      ],
+      "answerIndex": 1,
+      "explanation": "Metafaz.",
+      "solutionSteps": [
+        "Metafaz."
+      ]
+    },
+    {
+      "id": "b10-mitoz-ve-mayoz-q4",
+      "kind": "example",
+      "story": "Öğrenci mitoz ve mayoz bölünme konusundaki 4. soruyu çözüyor.",
+      "stem": "Eşeysiz üremenin temeli hangi bölünmedir?",
+      "options": [
+        "Mitoz",
+        "Mayoz",
+        "Döllenme",
+        "Krossing over"
+      ],
+      "answerIndex": 0,
+      "explanation": "Mitoz.",
+      "solutionSteps": [
+        "Mitoz."
+      ]
+    }
+  ]
+}

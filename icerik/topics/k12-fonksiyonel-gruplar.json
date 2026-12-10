@@ -1,0 +1,166 @@
+{
+  "id": "k12-fonksiyonel-gruplar",
+  "title": "Fonksiyonel Gruplar ve Esterler",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Fonksiyonel Gruplar ve Esterler",
+      "subtitle": "Alkol, eter, aldehit, keton, karboksilik asit ve ester"
+    },
+    {
+      "type": "imageText",
+      "title": "Organik bileşiklere kimlik veren gruplar",
+      "image": "kimya-genel-atom-ve-periyodik.png",
+      "body": "Organik bileşiklerin kimyasal özelliklerini belirleyen atom gruplarına fonksiyonel grup denir: −OH (alkol), −O− (eter), −CHO (aldehit), −CO− (keton), −COOH (karboksilik asit)."
+    },
+    {
+      "type": "formula",
+      "title": "Esterleşme tepkimesi",
+      "formula": "Karboksilik asit + Alkol  ⇌  Ester + Su",
+      "notes": [
+        "Esterler meyvelere hoş kokularını veren organik bileşiklerdir."
+      ]
+    },
+    {
+      "type": "quickCheck",
+      "title": "Hızlı yoklama: fonksiyonel grup",
+      "question": "−COOH fonksiyonel grubunu içeren organik bileşik sınıfı hangisidir?",
+      "options": [
+        "Alkol",
+        "Eter",
+        "Karboksilik asit",
+        "Keton"
+      ],
+      "answerIndex": 2,
+      "explanation": "−COOH karboksil grubudur → karboksilik asit."
+    },
+    {
+      "type": "graph",
+      "title": "Grafik: alkollerde karbon sayısı arttıkça kaynama noktası",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Karbon sayısı",
+        "yLabel": "Kaynama noktası (°C)",
+        "series": [
+          {
+            "name": "KN (°C)",
+            "points": [
+              [
+                1,
+                65
+              ],
+              [
+                2,
+                78
+              ],
+              [
+                3,
+                97
+              ],
+              [
+                4,
+                118
+              ]
+            ]
+          }
+        ],
+        "note": "Hidrojen bağı ve artan molekül kütlesi kaynama noktasını yükseltir."
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "−OH: alkol, −COOH: karboksilik asit, −COO−: ester.",
+        "Karboksilik asit + alkol → ester + su."
+      ]
+    },
+    {
+      "type": "title",
+      "title": "Yazılı Soruları",
+      "subtitle": "Açık uçlu pekiştirme ve değerlendirme soruları"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 1",
+      "difficulty": "medium",
+      "question": "CH₃−OH ve CH₃−COOH bileşiklerinin sınıflarını yazıp aralarındaki tepkimenin adını belirtiniz.",
+      "image": "kimya-genel-atom-ve-periyodik.png",
+      "solution": [
+        "CH₃−OH: alkol (metanol), CH₃−COOH: karboksilik asit (asetik asit).",
+        "Tepkime: esterleşme (metil asetat + su oluşur)."
+      ],
+      "answer": "Alkol ve karboksilik asit; esterleşme"
+    }
+  ],
+  "questions": [
+    {
+      "id": "k12-fonksiyonel-gruplar-q1",
+      "kind": "example",
+      "story": "Öğrenci fonksiyonel gruplar ve esterler konusundaki 1. soruyu çözüyor.",
+      "stem": "Etanol (C₂H₅OH) hangi sınıftadır?",
+      "options": [
+        "Alkol",
+        "Eter",
+        "Aldehit",
+        "Alkan"
+      ],
+      "answerIndex": 0,
+      "explanation": "Alkol.",
+      "solutionSteps": [
+        "Alkol."
+      ]
+    },
+    {
+      "id": "k12-fonksiyonel-gruplar-q2",
+      "kind": "example",
+      "story": "Öğrenci fonksiyonel gruplar ve esterler konusundaki 2. soruyu çözüyor.",
+      "stem": "Sirkeye ekşi tadını veren asetik asit hangi gruptadır?",
+      "options": [
+        "Alkol",
+        "Karboksilik asit",
+        "Keton",
+        "Eter"
+      ],
+      "answerIndex": 1,
+      "explanation": "Karboksilik asit.",
+      "solutionSteps": [
+        "Karboksilik asit."
+      ]
+    },
+    {
+      "id": "k12-fonksiyonel-gruplar-q3",
+      "kind": "example",
+      "story": "Öğrenci fonksiyonel gruplar ve esterler konusundaki 3. soruyu çözüyor.",
+      "stem": "Karboksilik asit + Alkol tepkimesinden ne oluşur?",
+      "options": [
+        "Alkan",
+        "Ester + Su",
+        "Alkin",
+        "Tuz"
+      ],
+      "answerIndex": 1,
+      "explanation": "Ester + su.",
+      "solutionSteps": [
+        "Ester + su."
+      ]
+    },
+    {
+      "id": "k12-fonksiyonel-gruplar-q4",
+      "kind": "example",
+      "story": "Öğrenci fonksiyonel gruplar ve esterler konusundaki 4. soruyu çözüyor.",
+      "stem": "Aseton (CH₃−CO−CH₃) hangi sınıfa örnektir?",
+      "options": [
+        "Keton",
+        "Aldehit",
+        "Alkol",
+        "Asit"
+      ],
+      "answerIndex": 0,
+      "explanation": "En küçük ketondur.",
+      "solutionSteps": [
+        "En küçük ketondur."
+      ]
+    }
+  ]
+}

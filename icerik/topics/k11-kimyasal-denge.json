@@ -1,0 +1,172 @@
+{
+  "id": "k11-kimyasal-denge",
+  "title": "Kimyasal Denge ve pH",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Kimyasal Denge ve pH",
+      "subtitle": "Dinamik denge, *K*c sabiti ve Le Chatelier ilkesi"
+    },
+    {
+      "type": "imageText",
+      "title": "Dinamik denge ve Le Chatelier ilkesi",
+      "image": "kimya-genel-ph-ve-denge.png",
+      "body": "Tersinir bir tepkimede ileri hız geri hıza eşitlendiğinde kimyasal denge kurulur (gözle görülür değişim durur ama tepkime mikroskobik düzeyde sürer). Dengeye dışarıdan etki yapıldığında sistem bu etkiyi azaltacak yöne kayar (Le Chatelier)."
+    },
+    {
+      "type": "formula",
+      "title": "Denge sabiti ve pH",
+      "formula": "*K*c = [Ürünler] / [Girenler]   |   pH + pOH = 14 (25 °C)",
+      "notes": [
+        "Katı ve saf sıvılar *K*c ifadesine yazılmaz.",
+        "*K*c değerini yalnızca sıcaklık değiştirir."
+      ]
+    },
+    {
+      "type": "quickCheck",
+      "title": "Hızlı yoklama: *K*c sabiti",
+      "question": "Kimyasal denge sabiti *K*c aşağıdakilerden hangisine bağlıdır?",
+      "options": [
+        "Derişime",
+        "Basınca",
+        "Yalnızca sıcaklığa",
+        "Katalizöre"
+      ],
+      "answerIndex": 2,
+      "explanation": "*K*c yalnızca sıcaklıkla değişir."
+    },
+    {
+      "type": "graph",
+      "title": "Grafik: dengeye ulaşırken ileri ve geri hızların eşitlenmesi",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Süre (dk)",
+        "yLabel": "İleri hız",
+        "series": [
+          {
+            "name": "İleri hız",
+            "points": [
+              [
+                0,
+                10
+              ],
+              [
+                2,
+                7
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                6,
+                4
+              ],
+              [
+                8,
+                4
+              ]
+            ]
+          }
+        ],
+        "note": "t = 6 dk'dan sonra ileri ve geri hız eşitlenir (dinamik denge)."
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Dengede ileri hız = geri hız.",
+        "*K*c yalnızca sıcaklığa bağlıdır.",
+        "Le Chatelier: sistem dış etkiyi azaltacak yöne kayar."
+      ]
+    },
+    {
+      "type": "title",
+      "title": "Yazılı Soruları",
+      "subtitle": "Açık uçlu pekiştirme ve değerlendirme soruları"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 1",
+      "difficulty": "medium",
+      "question": "25 °C'ta [H⁺] = 10⁻³ M olan HCl çözeltisinin pH ve pOH değerlerini bulunuz.",
+      "image": "kimya-genel-ph-ve-denge.png",
+      "solution": [
+        "pH = −log(10⁻³) = 3.",
+        "pOH = 14 − 3 = 11."
+      ],
+      "answer": "pH = 3, pOH = 11"
+    }
+  ],
+  "questions": [
+    {
+      "id": "k11-kimyasal-denge-q1",
+      "kind": "example",
+      "story": "Öğrenci kimyasal denge ve ph konusundaki 1. soruyu çözüyor.",
+      "stem": "Kimyasal dengede tepkime durur mu?",
+      "options": [
+        "Evet",
+        "Hayır, ileri ve geri hızlar eşit olarak sürer",
+        "Sadece gazlarda durur",
+        "Katılarda durur"
+      ],
+      "answerIndex": 1,
+      "explanation": "Dinamik dengedir.",
+      "solutionSteps": [
+        "Dinamik dengedir."
+      ]
+    },
+    {
+      "id": "k11-kimyasal-denge-q2",
+      "kind": "example",
+      "story": "Öğrenci kimyasal denge ve ph konusundaki 2. soruyu çözüyor.",
+      "stem": "Katı maddeler *K*c bağıntısında yer alır mı?",
+      "options": [
+        "Evet",
+        "Hayır",
+        "Sadece ürünlerde",
+        "Sadece girenlerde"
+      ],
+      "answerIndex": 1,
+      "explanation": "Katı ve saf sıvılar yazılmaz.",
+      "solutionSteps": [
+        "Katı ve saf sıvılar yazılmaz."
+      ]
+    },
+    {
+      "id": "k11-kimyasal-denge-q3",
+      "kind": "example",
+      "story": "Öğrenci kimyasal denge ve ph konusundaki 3. soruyu çözüyor.",
+      "stem": "25 °C'ta pH = 9 olan çözeltinin pOH değeri kaçtır?",
+      "options": [
+        "5",
+        "7",
+        "9",
+        "14"
+      ],
+      "answerIndex": 0,
+      "explanation": "14 − 9 = 5.",
+      "solutionSteps": [
+        "14 − 9 = 5."
+      ]
+    },
+    {
+      "id": "k11-kimyasal-denge-q4",
+      "kind": "example",
+      "story": "Öğrenci kimyasal denge ve ph konusundaki 4. soruyu çözüyor.",
+      "stem": "Katalizör denge konumunu değiştirir mi?",
+      "options": [
+        "Evet",
+        "Hayır, sadece dengeye ulaşma süresini kısaltır",
+        "Ürünlere kaydırır",
+        "Girenlere kaydırır"
+      ],
+      "answerIndex": 1,
+      "explanation": "Denge konumunu değiştirmez.",
+      "solutionSteps": [
+        "Denge konumunu değiştirmez."
+      ]
+    }
+  ]
+}

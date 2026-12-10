@@ -1,0 +1,694 @@
+{
+  "id": "g10-elektrik-ohm-yasasi",
+  "title": "Ohm Yasası",
+  "reviewed": false,
+  "slides": [
+    {
+      "type": "title",
+      "title": "Ohm Yasası",
+      "subtitle": "Potansiyel fark, akım ve direnç arasındaki ilişki",
+      "image": "g10-elektrik-ampul.jpg"
+    },
+    {
+      "type": "steps",
+      "title": "Parlaklığı ne değiştirir?",
+      "lead": "Evde, okulda, oyuncaklarda aynı soru: devredeki akımı ne belirler?",
+      "steps": [
+        "El fenerinin pilleri zayıfladıkça ışığı neden sönükleşir?",
+        "Aynı pile bağlanan iki farklı lamba neden farklı parlaklıkta yanar?",
+        "Oyuncak arabaya daha çok pil takılınca motor neden daha hızlı döner?",
+        "Lambadan geçen akım neye bağlı? Ölçerek bulalım."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: potansiyel fark, akım ve direnç",
+      "recallFrom": [
+        "g10-elektrik-basit-elektrik-devreleri",
+        "g10-elektrik-elektrik-akimi"
+      ],
+      "steps": [
+        "Potansiyel fark (*V*) yükleri hareket ettiren sebeptir; birimi volt (V), voltmetreyle ölçülür.",
+        "Elektrik akımı bir kesitten birim zamanda geçen yüktür: *I* = *q* / Δ*t*; birimi amper (A).",
+        "Direnç (*R*) akıma karşı koymadır; birimi ohm (Ω). Dar borunun su akışını azaltması gibi."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Hipotez kuralım",
+      "lead": "Bir direncin uçlarındaki potansiyel farkı artırırsak akım nasıl değişir?",
+      "steps": [
+        "**Hipotez 1:** Potansiyel fark artarsa akım da artar.",
+        "**Hipotez 2:** Potansiyel fark iki katına çıkarsa akım da iki katına çıkar.",
+        "**Hipotez 3:** Direnç büyürse aynı potansiyel farkta akım azalır.",
+        "**Test:** Direnci sabit tutup potansiyel farkı değiştirelim, akımı ölçelim."
+      ],
+      "leadKind": "prompt"
+    },
+    {
+      "type": "imageText",
+      "title": "Akım ve potansiyel fark nasıl ölçülür?",
+      "image": "g10-elektrik-olcum.png",
+      "body": ""
+    },
+    {
+      "type": "steps",
+      "title": "Deneyden önce güvenlik",
+      "steps": [
+        "Küçük potansiyel farklı üreteç (pil ya da ayarlı güç kaynağı) kullanın; prizle deney yapmayın.",
+        "Devreyi anahtar açıkken kurun; bağlantıları öğretmeninize gösterin.",
+        "Ampermetreyi doğrudan üretecin uçlarına bağlamayın.",
+        "Isınan dirence ve tellere dokunmayın; ölçüm bitince anahtarı açın."
+      ]
+    },
+    {
+      "type": "simulation",
+      "title": "Deney: direnç sabit, potansiyel farkı değiştirin",
+      "simulation": "ohmsLaw",
+      "start": {
+        "voltage": 2,
+        "resistance": 4
+      }
+    },
+    {
+      "type": "comparison",
+      "title": "Ölçüm tablosu: sabit direnç",
+      "subtitle": "Direnç sabit tutulup potansiyel fark artırıldıkça ölçülen değerler.",
+      "columns": [
+        "Potansiyel fark (*V*)",
+        "Akım (*I*)",
+        "Oran (*V* / *I*)"
+      ],
+      "rows": [
+        [
+          "2 V",
+          "0,5 A",
+          "4 Ω"
+        ],
+        [
+          "4 V",
+          "1 A",
+          "4 Ω"
+        ],
+        [
+          "6 V",
+          "1,5 A",
+          "4 Ω"
+        ],
+        [
+          "8 V",
+          "2 A",
+          "4 Ω"
+        ]
+      ],
+      "note": "Örnek veri (gerçek ölçüm değildir). Oran hep 4 Ω: bu sabit oran direncin kendisidir."
+    },
+    {
+      "type": "animation",
+      "title": "Potansiyel fark–akım grafiği ve direnç eğimi",
+      "scene": "ohmLawSlope",
+      "beats": [
+        {
+          "phase": "setup",
+          "caption": "Sabit 4 Ω dirence uygulanan potansiyel farkı 0'dan 8 V'a çıkaracağız."
+        },
+        {
+          "phase": "sweep4",
+          "caption": "*V* ile *I* orantılı artar (8 V'ta 2 A): *V*–*I* doğrusu, eğim = 4 Ω."
+        },
+        {
+          "phase": "compareTwo",
+          "caption": "6 V'ta 6 Ω'dan 1 A, 3 Ω'dan 2 A geçer: daha dik doğru, daha büyük direnç."
+        }
+      ],
+      "start": {}
+    },
+    {
+      "type": "quickCheck",
+      "title": "Hızlı yoklama: *V*–*I* grafiğinin eğimi",
+      "question": "İki direncin *V*–*I* grafiğinde K doğrusu L doğrusundan daha dik çizilmiş. Aynı potansiyel fark altında hangisinden daha büyük akım geçer?",
+      "options": [
+        "K direncinden, çünkü direnci daha büyüktür.",
+        "L direncinden, çünkü eğimi ve direnci daha küçüktür.",
+        "İkisinden de eşit akım geçer.",
+        "Grafikten akım karşılaştırılamaz."
+      ],
+      "answerIndex": 1,
+      "explanation": "*V*–*I* grafiğinin eğimi direnci verir. Daha yatık olan L'nin direnci küçüktür; aynı potansiyel farkta küçük dirençten büyük akım geçer."
+    },
+    {
+      "type": "formula",
+      "title": "Ohm Yasası",
+      "formula": "*V* = *I*·*R*",
+      "notes": [
+        "*V*: elemanın uçları arasındaki potansiyel fark (V)",
+        "*I*: elemandan geçen akım (A)",
+        "*R*: elemanın direnci (Ω)",
+        "1 Ω: uçları arasında 1 V varken içinden 1 A akım geçen direnç.",
+        "Sıcaklığı değişmeyen metal bir iletkenin direnci sabittir."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: aynı direnç, farklı potansiyel fark",
+      "lead": "12 V'luk üretece bağlı bir dirençten 3 A akım geçiyor.",
+      "steps": [
+        "*R* = *V* / *I* = 12 V / 3 A = 4 Ω",
+        "Potansiyel fark 6 V'a düşürülürse: *I* = 6 V / 4 Ω = 1,5 A",
+        "Potansiyel fark yarıya inince akım da yarıya iner."
+      ],
+      "leadKind": "note"
+    },
+    {
+      "type": "steps",
+      "title": "Direnç neye bağlı?",
+      "steps": [
+        "**Boy:** Aynı maddeden, aynı kalınlıkta tel uzadıkça direnci artar; boy 2 katına çıkarsa direnç 2 katına çıkar.",
+        "**Kesit alanı:** Tel kalınlaştıkça direnci azalır; kesit alanı 2 katına çıkarsa direnç yarıya iner.",
+        "**Madde cinsi:** Aynı boy ve kalınlıkta bakır telin direnci demir telinkinden küçüktür.",
+        "**Sıcaklık:** Metal bir telin direnci ısındıkça artar.",
+        "**Potansiyel fark değil:** *V* 2 katına çıkınca *I* de 2 katına çıkar; *V* / *I* oranı, yani direnç değişmez."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Reosta: ayarlanabilir direnç",
+      "lead": "Reostada sürgü kaydırılarak devreye giren telin boyu değiştirilir.",
+      "steps": [
+        "Devredeki tel boyu uzarsa direnç artar.",
+        "Potansiyel fark sabitken direnç artarsa akım azalır.",
+        "Örnek: 12 V'luk üretece bağlı reostanın direnci 6 Ω'dan 3 Ω'a indirilirse akım 2 A'den 4 A'e çıkar.",
+        "Ses düzeyi düğmelerindeki potansiyometre de ayarlanabilir bir dirençtir."
+      ],
+      "leadKind": "note"
+    },
+    {
+      "type": "quickCheck",
+      "title": "Düşündüren soru: reosta sürgüsü",
+      "question": "Sabit gerilimli pile bağlı bir lambayla seri bağlanmış reostanın sürgüsü, akımın geçtiği tel boyunu artıracak yönde kaydırılıyor. Ne gözlenir?",
+      "options": [
+        "Direnç artar, akım azalır, lamba sönükleşir.",
+        "Direnç azalır, akım artar, lamba parlar.",
+        "Direnç artar, akım değişmez.",
+        "Yalnızca pilin gerilimi azalır."
+      ],
+      "answerIndex": 0,
+      "explanation": "Akımın geçtiği tel uzayınca direnç büyür; *I* = *V* / *R* gereği devre akımı azalır ve lambanın parlaklığı düşer."
+    },
+    {
+      "type": "steps",
+      "title": "Genelleme",
+      "steps": [
+        "Direnç sabitken akım potansiyel farkla doğru orantılıdır.",
+        "Potansiyel fark sabitken akım dirençle ters orantılıdır.",
+        "Ohm Yasası her eleman için ayrı uygulanır: o elemanın *V*'si, *I*'sı ve *R*'si.",
+        "Dirençli bir elemanın uçları arasında potansiyel fark yoksa ondan akım geçmez.",
+        "Dirençsiz tel, uçları arasında potansiyel fark olmadan akım taşır; bir elemanı böyle telle köprülemek kısa devredir."
+      ]
+    },
+    {
+      "type": "claimCheck",
+      "title": "Ohm Yasası: doğru mu, yanlış mı?",
+      "prompt": "En sık düşülen üç yanılgıyı sınıfta kontrol edelim.",
+      "items": [
+        {
+          "statement": "Bir metal direncin uçlarındaki potansiyel fark 2 katına çıkarsa direnci de 2 katına çıkar.",
+          "verdict": "false",
+          "explanation": "*V* 2 katına çıkınca *I* de 2 katına çıkar; *V* / *I* oranı (sıcaklık sabitken direnç) değişmez."
+        },
+        {
+          "statement": "Aynı maddeden, aynı kalınlıkta tel 2 kat uzatılırsa direnci 2 katına çıkar.",
+          "verdict": "true",
+          "explanation": "Direnç telin boyuyla doğru, kesit alanıyla ters orantılıdır."
+        },
+        {
+          "statement": "Potansiyel fark sabitken reostanın direnci artırılırsa devredeki akım azalır.",
+          "verdict": "true",
+          "explanation": "*I* = *V* / *R* olduğundan *V* sabitken *R* büyüdükçe *I* küçülür."
+        }
+      ]
+    },
+    {
+      "type": "quickCheck",
+      "title": "Düşündüren soru: boyu 2 kat, kesiti yarıya inen tel",
+      "question": "Aynı metalden yapılmış bir telin boyu 2 katına çıkarılır, kesit alanı ise yarıya indirilirse yeni telin direnci ilk direncin kaç katı olur?",
+      "options": [
+        "Değişmez (1 katı)",
+        "2 katı",
+        "4 katı",
+        "8 katı"
+      ],
+      "answerIndex": 2,
+      "explanation": "Direnç boyla doğru, kesit alanıyla ters orantılıdır: boy 2 katına çıkınca ×2, kesit yarıya inince ×2 → toplam 4 katına çıkar."
+    },
+    {
+      "type": "title",
+      "title": "Direnç ve sıcaklık",
+      "subtitle": "Zenginleştirme etkinlikleri",
+      "enrichment": true
+    },
+    {
+      "type": "animation",
+      "title": "Lamba ile direncin grafikleri",
+      "enrichment": true,
+      "scene": "bulbVsResistorVI",
+      "beats": [
+        {
+          "phase": "setup",
+          "caption": "Sabit 10 Ω direnç ile akkor lamba aynı 0–6 V kaynağına bağlanıyor."
+        },
+        {
+          "phase": "rampVoltage",
+          "caption": "Direnç doğrusal kalırken lambanın teli ısınır; direnci büyüyüp eğrisi kıvrılır."
+        },
+        {
+          "phase": "compare",
+          "caption": "6 V'ta sabit direnç 0,60 A, ısınan lamba yalnızca 0,50 A akım geçirir."
+        }
+      ],
+      "start": {}
+    },
+    {
+      "type": "steps",
+      "title": "Neden?",
+      "enrichment": true,
+      "steps": [
+        "Metal ısınınca atomları daha çok titreşir; elektronların sürüklenmesi zorlaşır, direnç artar.",
+        "Akkor lambanın teli 2000 °C'nin üzerine ısınır; sıcak telin direnci soğuk telinkinin 10 katından fazla olabilir.",
+        "Bu yüzden sıcaklıkla direnci değişen iletkenlerde *V*–*I* grafiği doğru olmaz.",
+        "Termometrelerde bazı dirençlerin sıcaklıkla değişmesinden yararlanılır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Programlama ile sanal deney",
+      "enrichment": true,
+      "steps": [
+        "Bir tablo ya da blok tabanlı programlama ortamında 0–12 V arası *V* değerleri üretin.",
+        "Her *V* için *I* = *V* / *R* hesaplatın; *R*'yi kullanıcı girsin.",
+        "Sonuçları tablo ve *V*–*I* grafiği olarak gösterin; eğimin *R*'yi verdiğini kontrol edin.",
+        "Gerçek ölçümlere benzesin diye değerlere küçük rastgele hatalar ekleyin.",
+        "Sanal deneyinizi sınıfla paylaşın; ölçümlerinizi karşılaştırın."
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Ampermetre seri, voltmetre paralel bağlanır.",
+        "Direnç sabitken *V* ile *I* doğru orantılıdır: *V* = *I*·*R*.",
+        "*V*–*I* grafiğinin eğimi direnci verir.",
+        "Direnç tel boyu ile artar, kesit alanı ile azalır; maddeye ve sıcaklığa bağlıdır. Reosta direnci ayarlar."
+      ]
+    },
+    {
+      "type": "title",
+      "title": "Yazılı Soruları",
+      "subtitle": "Açık uçlu pekiştirme ve değerlendirme soruları"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 1",
+      "difficulty": "standard",
+      "question": "K ve L iletken tellerinin uçlarına uygulanan gerilimin akım şiddetine bağlı grafiği verilmiştir.\na) K ve L tellerinin elektrik dirençlerini grafiğin eğiminden hesaplayın.\nb) İki tel ayrı ayrı 12 V'luk ideal bir üretece bağlanırsa hangisinden kaç amper daha fazla akım geçer?",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Akım (A)",
+        "yLabel": "Gerilim (V)",
+        "xStep": 1,
+        "yStep": 6,
+        "series": [
+          {
+            "name": "K teli",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                4,
+                24
+              ]
+            ]
+          },
+          {
+            "name": "L teli",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                4,
+                8
+              ]
+            ]
+          }
+        ]
+      },
+      "solution": [
+        "a) *V*–*I* grafiğinin eğimi direnci verir: *R* = *V* / *I*.",
+        "*R*(K) = 24 / 4 = 6 Ω;  *R*(L) = 8 / 4 = 2 Ω.",
+        "b) 12 V altında akımlar: *I*(K) = 12 / 6 = 2 A ve *I*(L) = 12 / 2 = 6 A.",
+        "L telinden K teline göre 6 − 2 = 4 A daha fazla akım geçer."
+      ],
+      "answer": "a) *R*(K) = 6 Ω, *R*(L) = 2 Ω  ·  b) L telinden 4 A daha fazla akım geçer"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 2",
+      "difficulty": "standard",
+      "question": "X ve Y iletkenlerinin akım–gerilim (*I*–*V*) grafiği verilmiştir.\na) Eksenlere dikkat ederek X ve Y iletkenlerinin dirençlerini hesaplayın.\nb) Bir öğrenci \"X doğrusu daha dik olduğu için direnci Y'den büyüktür\" diyor. Bu öğrencinin hatasını açıklayın.",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Gerilim (V)",
+        "yLabel": "Akım (A)",
+        "xStep": 3,
+        "yStep": 1,
+        "series": [
+          {
+            "name": "X iletkeni",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                12,
+                3
+              ]
+            ]
+          },
+          {
+            "name": "Y iletkeni",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                12,
+                1
+              ]
+            ]
+          }
+        ]
+      },
+      "solution": [
+        "a) Grafik *I*–*V* grafiğidir; her noktadan *R* = *V* / *I* oranını okuruz.",
+        "*V* = 12 V iken *I*(X) = 3 A → *R*(X) = 12 / 3 = 4 Ω;  *I*(Y) = 1 A → *R*(Y) = 12 / 1 = 12 Ω.",
+        "b) *V*–*I* grafiğinde eğim *R* iken, eksenleri yer değiştirmiş *I*–*V* grafiğinde eğim 1 / *R* değerini verir.",
+        "Bu yüzden *I*–*V* grafiğinde daha dik olan X iletkeninin direnci daha küçük, yatık olan Y'nin direnci daha büyüktür."
+      ],
+      "answer": "a) *R*(X) = 4 Ω, *R*(Y) = 12 Ω  ·  b) *I*–*V* grafiğinde eğim 1/*R* olduğundan dik çizgi küçük dirençtir"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 3",
+      "difficulty": "medium",
+      "question": "Aynı metalden yapılmış silindirik X ve Y tellerinden X'in uzunluğu *L*, kesit alanı *A* ve direnci 8 Ω'dur. Y telinin uzunluğu 3*L*, kesit alanı 2*A*'dır.\na) Y telinin direncini hesaplayın.\nb) X teli hacmi sabit kalacak şekilde çekilip boyu 2*L* yapılırsa (kesit alanı *A*/2'ye inerse) yeni direnci kaç ohm olur?",
+      "solution": [
+        "a) İletkenin direnci *R* = *ρ* · *L* / *A* bağıntısıyla bulunur.",
+        "*R*(Y) = *ρ* · (3*L*) / (2*A*) = (3 / 2) · (*ρ* · *L* / *A*) = 1,5 · 8 = 12 Ω.",
+        "b) Tel uzatıldığında hem boyu 2 katına çıkar hem kesit alanı yarıya iner: *R*(yeni) = *ρ* · (2*L*) / (*A*/2) = 4 · *R*(X).",
+        "*R*(yeni) = 4 · 8 = 32 Ω (2 kat değil 4 kat artar)."
+      ],
+      "answer": "a) 12 Ω  ·  b) 32 Ω"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 4",
+      "difficulty": "medium",
+      "question": "Sabit sıcaklıktaki bir omik direnç ile akkor flamanlı bir ampulün gerilim–akım (*V*–*I*) grafiği birlikte verilmiştir.\na) Akkor ampulün 1 A, 2 A ve 3 A akımlarındaki direnç değerlerini hesaplayın.\nb) Akkor ampulün grafiği neden doğru çizgi değildir? Fiziksel nedenini açıklayın.",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Akım (A)",
+        "yLabel": "Gerilim (V)",
+        "xStep": 1,
+        "yStep": 6,
+        "series": [
+          {
+            "name": "Omik direnç",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                10
+              ],
+              [
+                2,
+                20
+              ],
+              [
+                3,
+                30
+              ]
+            ]
+          },
+          {
+            "name": "Akkor ampul",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                2,
+                12
+              ],
+              [
+                3,
+                30
+              ]
+            ]
+          }
+        ]
+      },
+      "solution": [
+        "a) Her akım değerinde *R* = *V* / *I* hesaplanır: 1 A'de 4 / 1 = 4 Ω.",
+        "2 A'de 12 / 2 = 6 Ω;  3 A'de 30 / 3 = 10 Ω.",
+        "b) Akım arttıkça ampulün ince tungsten filamanı binlerce derece ısınır.",
+        "Metaller ısındıkça atomların ısıl titreşimi artar, elektronların geçişi zorlaşır ve direnç büyür; bu yüzden akkor ampul omik değildir."
+      ],
+      "answer": "a) 4 Ω, 6 Ω, 10 Ω  ·  b) Filaman ısındıkça direnci artar (omik değildir)"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 5",
+      "difficulty": "medium",
+      "question": "12 V'luk ideal üretece direnci 4 Ω olan bir lamba ve sürgülü bir reosta seri bağlanmıştır. Başlangıçta reostanın devreye giren bölümünün direnci 2 Ω'dur.\na) Başlangıçta devreden geçen akım kaç amperdir?\nb) Reosta sürgüsü kaydırılarak devreye giren direnç teli uzunluğu 4 katına çıkarılırsa devrenin yeni akımı ve lambanın parlaklığı nasıl değişir?",
+      "solution": [
+        "a) Başlangıç toplam direnci: *R*₁ = 4 + 2 = 6 Ω → akım *I*₁ = 12 / 6 = 2 A.",
+        "b) Tel uzunluğu 4 katına çıkınca reosta direnci de 4 katına çıkar: 4 · 2 = 8 Ω.",
+        "Yeni toplam direnç: *R*₂ = 4 + 8 = 12 Ω → yeni akım *I*₂ = 12 / 12 = 1 A.",
+        "Akım 2 A'den 1 A'e düştüğü için lamba belirgin biçimde sönükleşir."
+      ],
+      "answer": "a) 2 A  ·  b) Akım 1 A'e düşer, lamba sönükleşir"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 6",
+      "difficulty": "hard",
+      "question": "Sıcaklığı sabit tutulan 20 Ω'luk metal bir dirence 10 V gerilim uygulandığında 0,5 A akım geçiyor.\na) Uygulanan gerilim 30 V'a çıkarılırsa direncin yeni değeri ve devreden geçen akım ne olur?\nb) \"*R* = *V* / *I* formülüne göre gerilim 3 katına çıkarsa direnç de 3 katına çıkar\" diyen bir öğrencinin kavram yanılgısını açıklayarak düzeltin.",
+      "solution": [
+        "a) Direncin değeri değişmez, yine 20 Ω kalır.",
+        "Yeni akım: *I* = *V* / *R* = 30 / 20 = 1,5 A.",
+        "b) Direnç, iletkenin cinsine, boyuna, kesit alanına ve sıcaklığına bağlı fiziksel bir özelliktir; uygulanan gerilimle değişmez.",
+        "Gerilim 3 katına çıkınca akım da 3 katına (0,5 A → 1,5 A) çıkar ve *V* / *I* oranı sabit (20 Ω) kalır."
+      ],
+      "answer": "a) *R* = 20 Ω (değişmez), *I* = 1,5 A  ·  b) *V* artınca *I* de orantılı artar, *R* sabit kalır"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 7",
+      "difficulty": "hard",
+      "question": "220 V şebeke gerilimiyle çalışan bir elektrikli ısıtıcıdan 5,5 A akım geçmesi planlanmaktadır. Kullanılacak krom–nikel direnç telinin her 1 m'sinin direnci 5 Ω'dur.\na) Isıtıcının toplam direnci kaç ohm olmalı ve bu direnç için kaç metre tel kullanılmalıdır?\nb) Bu ısıtıcı 2 dakika çalıştırıldığında telin kesitinden toplam kaç coulomb yük geçer?",
+      "solution": [
+        "a) Ohm yasasından gereken toplam direnç: *R* = *V* / *I* = 220 / 5,5 = 40 Ω.",
+        "Her 1 m tel 5 Ω direnç verdiğine göre gereken tel uzunluğu: *L* = 40 / 5 = 8 m.",
+        "b) Süre 2 dakika = 120 s.",
+        "Geçen toplam yük: *q* = *I* · Δ*t* = 5,5 · 120 = 660 C."
+      ],
+      "answer": "a) 40 Ω ve 8 m tel  ·  b) 660 C"
+    }
+  ],
+  "questions": [
+    {
+      "id": "ohm-1",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Nazlı laboratuvarda 4 Ω'luk bir direnci 12 V'luk bir üretece bağlıyor. Üretecin iç direnci önemsizdir.",
+      "stem": "Dirençten geçen akım kaç amperdir?",
+      "options": [
+        "3",
+        "8",
+        "12",
+        "16",
+        "48"
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "*I* = *V* / *R*",
+        "*I* = 12 V / 4 Ω",
+        "*I* = 3 A"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "ohm-2",
+      "kind": "original",
+      "source": "Özgün (çıkmış soru tarzında)",
+      "story": "Onur bir iletkenin uçları arasındaki potansiyel farkı değiştirip akımı ölçüyor. Potansiyel farkın akıma göre grafiği verilmiştir.",
+      "stem": "İletkenin direnci kaç ohmdur?",
+      "options": [
+        "0,2",
+        "2",
+        "5",
+        "10",
+        "20"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "*V*–*I* grafiğinin eğimi direnci verir.",
+        "*R* = 10 V / 2 A",
+        "*R* = 5 Ω"
+      ],
+      "difficulty": 1,
+      "graph": {
+        "kind": "line",
+        "xLabel": "Akım (A)",
+        "yLabel": "Potansiyel fark (V)",
+        "series": [
+          {
+            "name": "*V*",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                2,
+                10
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false,
+        "xStep": 0.5
+      }
+    },
+    {
+      "id": "ohm-3",
+      "kind": "original",
+      "source": "Özgün (çıkmış soru tarzında)",
+      "story": "Melis 6 Ω'luk K ve 2 Ω'luk L dirençlerini ayrı ayrı 12 V'luk bir üretece bağlıyor. Her seferinde dirençten geçen akımı ampermetreyle ölçüyor.",
+      "stem": "K'den geçen akımın L'den geçen akıma oranı kaçtır?",
+      "options": [
+        "1/6",
+        "1/3",
+        "1",
+        "3",
+        "6"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "*I*(K) = 12 V / 6 Ω = 2 A",
+        "*I*(L) = 12 V / 2 Ω = 6 A",
+        "2 A / 6 A = 1/3"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "ohm-4",
+      "kind": "original",
+      "source": "Özgün (çıkmış soru tarzında)",
+      "story": "Barış'ın elindeki bakır telin direnci 6 Ω'dur. Aynı maddeden yapılmış ikinci bir telin boyu ilkinin 2 katı, kesit alanı 3 katıdır. İki tel aynı sıcaklıktadır.",
+      "stem": "Yeni telin direnci kaç ohmdur?",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "9",
+        "36"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Aynı maddeden ve aynı sıcaklıktaki tellerde direnç boyla doğru, kesit alanıyla ters orantılıdır.",
+        "Boy 2 katına çıktı: direnç 2 katına çıkar.",
+        "Kesit alanı 3 katına çıktı: direnç 3'te birine iner.",
+        "Yeni telin direnci: 6 Ω · 2 / 3 = 4 Ω"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "ohm-5",
+      "kind": "original",
+      "source": "Özgün (çıkmış soru tarzında)",
+      "story": "İrem bir reostayı, potansiyel farkı sabit bir üretecin uçlarına bağlıyor (iç direnç önemsiz). Sürgüyü kaydırarak reostanın direncini artırıyor.",
+      "stem": "Reostanın uçları arasındaki potansiyel fark ve reostadan geçen akım nasıl değişir?",
+      "options": [
+        "Akım artar, potansiyel fark değişmez.",
+        "Akım değişmez, potansiyel fark artar.",
+        "Akım değişmez, potansiyel fark azalır.",
+        "Akım ve potansiyel fark azalır.",
+        "Akım azalır, potansiyel fark değişmez."
+      ],
+      "answerIndex": 4,
+      "solutionSteps": [
+        "Reosta doğrudan üretecin uçlarına bağlı; uçlarındaki potansiyel fark üretecinkine eşittir ve değişmez.",
+        "*I* = *V* / *R*: *V* sabitken *R* artarsa *I* azalır."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "ohm-6",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Kaan bir direncin uçlarına 3 V uygulayınca 0,2 A akım geçtiğini ölçüyor. Direncin sıcaklığı deney boyunca değişmiyor.",
+      "stem": "Potansiyel fark 9 V'a çıkarılırsa akım kaç amper olur?",
+      "options": [
+        "0,2",
+        "0,6",
+        "1,8",
+        "15",
+        "45"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "*R* = 3 V / 0,2 A = 15 Ω",
+        "*I* = 9 V / 15 Ω = 0,6 A",
+        "Kısa yol: potansiyel fark 3 katına çıktı, akım da 3 katına çıkar."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "ohm-z1",
+      "kind": "original",
+      "source": "Özgün (çıkmış soru tarzında)",
+      "story": "Derya bir lambanın uçlarına 1,5 V uygulayınca 0,3 A, 12 V uygulayınca 0,6 A akım geçtiğini ölçüyor. Ölçümlerini bir tabloya yazıyor.",
+      "stem": "Lambanın direnci nasıl değişmiştir?",
+      "options": [
+        "Yarıya inmiştir.",
+        "Değişmemiştir.",
+        "2 katına çıkmıştır.",
+        "4 katına çıkmıştır.",
+        "8 katına çıkmıştır."
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "1,5 V'ta: *R* = 1,5 V / 0,3 A = 5 Ω",
+        "12 V'ta: *R* = 12 V / 0,6 A = 20 Ω",
+        "20 Ω / 5 Ω = 4: lambanın teli ısındıkça direnci artmıştır."
+      ],
+      "difficulty": 2,
+      "enrichment": true
+    }
+  ]
+}

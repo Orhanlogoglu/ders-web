@@ -1,0 +1,286 @@
+{
+  "id": "g9-kuvvet-ve-hareket-skaler-ve-vektorel-nicelikler",
+  "title": "Skaler ve Vektörel Nicelikler",
+  "reviewed": false,
+  "exemptions": {
+    "graph": "Programda (FİZ.9.2.2) veri, grafik ya da simülasyon etkinliği yok; skaler ve vektörel nicelikler örnek olay ve yapılandırılmış gridle karşılaştırılır."
+  },
+  "slides": [
+    {
+      "type": "title",
+      "title": "Skaler ve Vektörel Nicelikler",
+      "subtitle": "Yalnızca büyüklük mü, yön de mi?",
+      "image": "g9-kuvvet-ve-hareket-anemometre.jpg"
+    },
+    {
+      "type": "imageText",
+      "title": "Örnek olay: Kayıp tekne",
+      "image": "g9-kuvvet-ve-hareket-ornek-olay-tekne.png",
+      "body": "Sisli bir sabah kaptan telsizle haber verir: “Limandan 6 km uzaktayız.” Kurtarma ekibi tekneyi saatlerce arar ama bulamaz.\n\nİkinci mesaj gelir: “Limanın 6 km kuzeydoğusundayız.” Ekip tekneye doğrudan ulaşır.\n\nİlk mesajda eksik olan bilgi neydi?"
+    },
+    {
+      "type": "steps",
+      "title": "Örnek olaydaki bilgiler",
+      "steps": [
+        "“6 km uzakta” bilgisi, limanı merkez alan çemberin her noktası için doğrudur.",
+        "“6 km kuzeydoğuda” bilgisi tek bir noktayı gösterir: büyüklük ve yön birlikte verilmiştir.",
+        "Teknenin yakıtı 40 L, yolculuk süresi 2 saat: bu bilgiler yönsüz de tamdır.",
+        "Nicelikleri iki gruba ayırırız: yalnızca büyüklükle tam olanlar ve yön de gerektirenler."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: nicelik ve birim",
+      "recallFrom": [
+        "g9-kuvvet-ve-hareket-temel-ve-turetilmis-nicelikler"
+      ],
+      "steps": [
+        "Nicelik, ölçülebilen ve sayıyla ifade edilebilen özelliktir: uzunluk, kütle, zaman, sıcaklık.",
+        "Her ölçüm sonucu bir sayı ve bir birimden oluşur: 1,5 m. Birim yazılmazsa ölçüm anlaşılmaz.",
+        "Türetilmiş niceliğin birimi temel birimlerden kurulur: m/s, kg/m³, m².",
+        "Ağırlık bir kuvvettir; birimi newton (N) türetilmiş bir birimdir."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Skaler ve vektörel nicelik",
+      "steps": [
+        "**Skaler nicelik:** Yalnızca büyüklüğü ve birimiyle tam olarak ifade edilen nicelik: 5 kg, 20 s, 25 °C.",
+        "**Vektörel nicelik:** Büyüklüğü ve birimiyle birlikte yönü de verilmesi gereken nicelik: 30 N, doğuya.",
+        "**Vektör:** Vektörel niceliği gösteren yönlü doğru parçası, yani ok.",
+        "**Büyüklük:** Vektörün sayısal değeri; aynı ölçekte uzun ok büyük değeri gösterir."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Vektörün öğeleri",
+      "image": "g9-kuvvet-ve-hareket-vektorun-ogeleri.png",
+      "body": "Okun başladığı yer **başlangıç noktası**, okun boyu **büyüklük**, okun ucu **yöndür**. 1 kare 5 N ise 4 kare uzunluğundaki ok 20 N büyüklüğünde kuvveti gösterir.\n\nOkun üzerinde bulunduğu doğruya **doğrultu** denir. Bir doğrultuda iki yön vardır: sağa ve sola, kuzeye ve güneye.\n\nVektör kalın harfle yazılır: **F**. Yalnızca büyüklüğü kastedilirse italik yazılır: *F* = 20 N."
+    },
+    {
+      "type": "steps",
+      "title": "Günlük hayattan örnekler",
+      "steps": [
+        "**Kütle:** 2 kg → skaler",
+        "**Ağırlık:** 20 N, aşağı doğru → vektörel",
+        "**Sürat:** 50 km/h → skaler",
+        "**Hız:** 50 km/h, kuzeye → vektörel",
+        "**Alınan yol:** 400 m → skaler",
+        "**Yer değiştirme:** 300 m, doğuya → vektörel"
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Vektörel nicelik nasıl yazılır?",
+      "formula": "Vektörel nicelik: büyüklük, birim ve yön",
+      "notes": [
+        "**F**: kuvvet vektörü (kalın yazılır)",
+        "*F*: vektörün büyüklüğü (italik; 30 N gibi)",
+        "**F** → 30 N, doğuya: büyüklük, birim ve yön birlikte.",
+        "Aynı doğrultuda yön işaretle de gösterilir: doğu +, batı −.",
+        "Skaler niceliğe yön eklenmez: *m* = 5 kg yeterlidir."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Etkinlik: yapılandırılmış grid",
+      "image": "g9-kuvvet-ve-hareket-grid-skaler-vektorel.png",
+      "body": ""
+    },
+    {
+      "type": "steps",
+      "title": "Etkinlik: grid nasıl doldurulur?",
+      "steps": [
+        "**Malzeme:** Gridin çıktısı her gruba verilir; iki renk kalem yeterlidir.",
+        "**Ölçüt:** Yön söylemeden tam anlatılamayan ve yönleri hesaba katılarak toplanan nicelikler vektöreldir.",
+        "**Boyayın:** Vektörel nicelikleri bir renge, skaler nicelikleri başka bir renge boyayın.",
+        "**Beklenen sonuç:** Vektörel: 1, 3, 6, 8 (kuvvet, hız, yer değiştirme, ağırlık).",
+        "**Skaler kalanlar:** 2, 4, 5, 7, 9 (sıcaklık, enerji, zaman, kütle, hacim).",
+        "**Not:** Elektrik akımının devrede bir yönü vardır ama akım skalerdir; kollardaki akımlar sayı gibi toplanır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Benzerlikler ve farklılıklar",
+      "lead": "Sınıfça soru–cevapla listeleyelim.",
+      "steps": [
+        "**Benzerlik:** İkisinin de sayı ve birimle verilen bir büyüklüğü vardır.",
+        "**Benzerlik:** İkisi de SI birimleriyle yazılır.",
+        "**Fark – yön:** Skalerin yönü yoktur; vektörelin yönü de vardır ve okla, kalın harfle gösterilir.",
+        "**Fark – toplama:** Skalerler sayı gibi toplanır: 2 kg + 3 kg = 5 kg. Vektörlerde yön de hesaba katılır.",
+        "**Fark – eşitlik:** İki vektörün eşit olması için büyüklükleri ve yönleri aynı olmalıdır.",
+        "**Fark – SI:** Vektörel nicelikler hep türetilmiştir (kuvvet, hız); skalerler temel (kütle) de türetilmiş (enerji) de olabilir."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: dron komutları",
+      "lead": "Berkay dronuna dört komut yazıyor: “5 m yüksel”, “3 s bekle”, “10 m git”, “Hızın 2 m/s olsun”. Hangi komutlar eksik?",
+      "steps": [
+        "“5 m yüksel”: yer değiştirme vektöreldir; “yüksel” yönü (yukarı) verir → tam.",
+        "“3 s bekle”: zaman skalerdir; yön gerekmez → tam.",
+        "“10 m git”: yer değiştirmenin yönü yok; dron nereye gideceğini bilemez → eksik.",
+        "“Hızın 2 m/s olsun”: hız vektöreldir ama yön verilmemiştir → eksik.",
+        "Düzeltme: “10 m kuzeye git”, “Hızın 2 m/s, kuzeye olsun”."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: göldeki kayık",
+      "lead": "Pınar kayıkla önce 300 m doğuya, sonra 500 m batıya kürek çekiyor. Alınan yol ve yer değiştirme nedir?",
+      "steps": [
+        "Alınan yol skalerdir; yönler dikkate alınmaz: 300 m + 500 m = 800 m.",
+        "Yer değiştirme vektöreldir; doğu + alınır: (+300 m) + (−500 m) = −200 m.",
+        "Eksi işaret yönü gösterir: yer değiştirme 200 m, batıya.",
+        "Aynı hareketi iki nicelik farklı anlatır: 800 m ile 200 m batıya."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Doğru mu, yanlış mı?",
+      "lead": "Önce tek başınıza karar verin, sonra gerekçenizi grubunuzla tartışın.",
+      "steps": [
+        "“Sıcaklık −5 °C ise eksi işaret yön gösterir.” → **Yanlış:** sıcaklık skalerdir; eksi, sıfırın altını belirtir.",
+        "“Büyüklüğü 30 N olan iki kuvvet her zaman eşittir.” → **Yanlış:** yönleri de aynı olmalıdır.",
+        "“Bir vektörün büyüklüğü skaler bir niceliktir.” → **Doğru:** büyüklük yalnızca sayı ve birimdir.",
+        "“Kütle ve ağırlık aynı niceliktir.” → **Yanlış:** kütle skalerdir (kg), ağırlık vektöreldir (N).",
+        "“Hız vektörel, sürat skalerdir.” → **Doğru:** hız, süratin yanında hareketin yönünü de verir."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Sürat göstergesinden hız göstergesine",
+      "lead": "Zenginleştirme: Arabaların sürat göstergesini hız göstergesine dönüştürecek bir teknolojik model önerin.",
+      "steps": [
+        "**Sorun:** Araç göstergesi yalnızca sürati gösterir; aracın hangi yöne gittiğini söylemez.",
+        "**Hedef:** Hem büyüklüğü hem yönü gösteren bir hız göstergesi tasarlamak.",
+        "**İpucu:** Yön bilgisi pusuladan, uydu konum sisteminden ya da haritadan alınabilir.",
+        "**Tasarım:** Ok kullanın: okun boyu sürati, ucu hareketin yönünü göstersin.",
+        "**Sınama:** Viraj dönerken ya da geri giderken gösterge ne gösterir? Modelinizi sınayın.",
+        "**Sunum:** Çizim, maket ya da kısa bir tanıtım videosuyla modelinizi sınıfa tanıtın."
+      ],
+      "enrichment": true
+    },
+    {
+      "type": "imageText",
+      "title": "Örnek model: oklu hız göstergesi",
+      "image": "g9-kuvvet-ve-hareket-hiz-gostergesi-modeli.png",
+      "body": "Bugünkü gösterge “72 km/h” der: yalnızca sürat. Araç hangi yöne giderse gitsin ibre aynı yeri gösterir.\n\nÖnerilen gösterge “72 km/h, kuzeydoğu” der: ok hareketin yönünü gösterir; süratle birlikte hız tam verilir.\n\nViraj dönerken sürat aynı kalsa bile ok döner: yön değiştiği için hız değişmiştir.",
+      "enrichment": true
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Skaler nicelikler yalnızca büyüklük ve birimle tam verilir: kütle, zaman, sıcaklık, enerji, hacim, sürat.",
+        "Vektörel niceliklerde yön de gerekir: kuvvet, ağırlık, hız, yer değiştirme.",
+        "Vektör; başlangıç noktası, doğrultusu, yönü ve büyüklüğü olan oktur; kalın harfle yazılır: **F**.",
+        "Ölçüt: Yön söylemeden tam anlatılamayan ve yönleriyle birlikte toplanan nicelikler vektöreldir.",
+        "Alınan yol skaler, yer değiştirme vektöreldir; ikisi aynı hareket için farklı olabilir.",
+        "Bir vektörün büyüklüğü skalerdir; iki vektör ancak büyüklükleri ve yönleri aynıysa eşittir."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "g9-kuvvet-ve-hareket-skaler-ve-vektorel-nicelikler-ornek-1",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Atlas'ın kedisi kaybolmuştur. Komşusu telefonda “Kedini evinizden 200 m uzakta gördüm.” diyor. Atlas kediyi bulmak için komşusuna bir soru daha soracak.",
+      "stem": "Kediyi doğrudan bulabilmesi için Atlas hangi bilgiyi öğrenmelidir?",
+      "options": [
+        "Kedinin kütlesi",
+        "Kedinin görüldüğü saat",
+        "Kedinin evden hangi yönde görüldüğü",
+        "Kedinin o anki sürati"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "“200 m uzakta” yalnızca büyüklüktür; kedi, ev merkezli 200 m yarıçaplı çemberin her noktasında olabilir.",
+        "Konumu tek bir noktaya indirmek için yön gerekir: ör. “200 m kuzeyde”.",
+        "Kütle, saat ve sürat skalerdir; yön bilgisi vermez."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-skaler-ve-vektorel-nicelikler-ornek-2",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Beril sınıfta niceliklerin adlarını “skaler” ya da “vektörel” kartlarıyla eşleştiren bir oyun oynuyor. Dört eşleştirme yapmıştır.",
+      "stem": "Beril'in yaptığı eşleştirmelerden hangisi doğrudur?",
+      "options": [
+        "Enerji – vektörel",
+        "Yer değiştirme – skaler",
+        "Sıcaklık – vektörel",
+        "Ağırlık – vektörel"
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "Ağırlık bir kuvvettir; yönü vardır (yere doğru) → vektörel.",
+        "Enerji ve sıcaklık skalerdir; yönleri yoktur.",
+        "Yer değiştirme vektöreldir; yönü vardır."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-skaler-ve-vektorel-nicelikler-ornek-3",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Onat düz bir koridorda topu önce 12 m ileri sürüyor, sonra 5 m geri, ardından 8 m ileri sürüyor. Top hep aynı doğru üzerinde hareket ediyor.",
+      "stem": "Topun aldığı toplam yol ve yer değiştirmesi aşağıdakilerden hangisidir?",
+      "options": [
+        "25 m; 15 m ileri",
+        "25 m; 25 m ileri",
+        "15 m; 15 m ileri",
+        "15 m; 25 m ileri"
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "Alınan yol skalerdir; bütün parçalar toplanır: 12 m + 5 m + 8 m = 25 m.",
+        "İleri yönü + alalım. Yer değiştirme: (+12 m) + (−5 m) + (+8 m) = +15 m.",
+        "Yer değiştirme 15 m, ileri."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-skaler-ve-vektorel-nicelikler-ornek-4",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Feyza çıkış kartına skaler ve vektörel niceliklerin ortak bir özelliğini yazacak. Aklına dört cümle geliyor.",
+      "stem": "Feyza'nın yazması gereken ortak özellik hangisidir?",
+      "options": [
+        "İkisinin de bir yönü vardır.",
+        "İkisinin de sayı ve birimle verilen bir büyüklüğü vardır.",
+        "İkisi de okla gösterilir.",
+        "İkisi de sayılar gibi doğrudan toplanır."
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Skaler niceliklerin yönü yoktur ve okla gösterilmez.",
+        "Vektörler sayılar gibi doğrudan toplanmaz; yönleri hesaba katılır.",
+        "İki türün de sayı ve birimle verilen bir büyüklüğü vardır."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-skaler-ve-vektorel-nicelikler-ornek-5",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Okan fırtınayla ilgili bir haber okuyor. Habere göre fırtına 90 km/h süratle kuzeybatıya ilerliyor; sıcaklık 6 °C düştü; fırtınanın 12 saat sürmesi bekleniyor; rüzgâr bazı çatılara 2000 N kuvvet uyguladı.",
+      "stem": "Haberdeki niceliklerden hangisi vektörel olup büyüklüğü ve yönüyle eksiksiz verilmiştir?",
+      "options": [
+        "Fırtınanın hızı",
+        "Sıcaklıktaki değişim",
+        "Fırtınanın süresi",
+        "Rüzgârın çatıya uyguladığı kuvvet"
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "Fırtınanın hızı için 90 km/h ve kuzeybatı yönü birlikte verilmiştir: eksiksiz vektörel nicelik.",
+        "Sıcaklıktaki değişim ve süre skalerdir.",
+        "Kuvvet vektöreldir ama haberde yönü verilmemiştir; eksiktir."
+      ],
+      "difficulty": 3
+    }
+  ]
+}

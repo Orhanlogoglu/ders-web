@@ -1,0 +1,169 @@
+{
+  "id": "b10-madde-donguleri",
+  "title": "Madde Döngüleri ve Çevre",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Madde Döngüleri ve Çevre",
+      "subtitle": "Karbon, azot ve su döngüleri ile ekolojik ayak izi"
+    },
+    {
+      "type": "imageText",
+      "title": "Karbon ve azot döngüsü",
+      "image": "biyoloji-genel-ekosistem-piramidi.png",
+      "body": "Fotosentez atmosferdeki CO₂'yi azaltırken hücresel solunum ve fosil yakıt yanması artırır. Azot döngüsünde ise baklagil köklerindeki azot bağlayıcı bakteriler havadaki N₂'yi bitkilerin kullanabileceği nitrata dönüştürür."
+    },
+    {
+      "type": "formula",
+      "title": "Karbon dengesi",
+      "formula": "Fotosentez (CO₂ alır)  ⇌  Solunum + Yanma (CO₂ verir)",
+      "notes": [
+        "Fosil yakıt kullanımının artması sera etkisini ve küresel ısınmayı güçlendirir."
+      ]
+    },
+    {
+      "type": "quickCheck",
+      "title": "Hızlı yoklama: CO₂ azaltan süreç",
+      "question": "Aşağıdakilerden hangisi atmosferdeki CO₂ miktarını azaltır?",
+      "options": [
+        "Fosil yakıt yakma",
+        "Hücresel solunum",
+        "Fotosentez",
+        "Orman yangını"
+      ],
+      "answerIndex": 2,
+      "explanation": "Fotosentez atmosferden CO₂ tüketir."
+    },
+    {
+      "type": "graph",
+      "title": "Grafik: atmosferik CO₂ artış eğilimi (temsili)",
+      "graph": {
+        "kind": "line",
+        "xLabel": "On yıl",
+        "yLabel": "CO₂ (ppm)",
+        "series": [
+          {
+            "name": "CO₂",
+            "points": [
+              [
+                1,
+                320
+              ],
+              [
+                2,
+                340
+              ],
+              [
+                3,
+                360
+              ],
+              [
+                4,
+                390
+              ],
+              [
+                5,
+                420
+              ]
+            ]
+          }
+        ],
+        "note": "Fosil yakıt kullanımı atmosferdeki CO₂ derişimini yükseltmektedir."
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Fotosentez CO₂ azaltır, solunum ve yanma artırır.",
+        "Azot bağlayıcı bakteriler atmosfer azotunu canlılara kazandırır."
+      ]
+    },
+    {
+      "type": "title",
+      "title": "Yazılı Soruları",
+      "subtitle": "Açık uçlu pekiştirme ve değerlendirme soruları"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 1",
+      "difficulty": "medium",
+      "question": "Ekolojik ayak izini küçültmek için bireysel olarak yapılabilecek üç uygulamayı yazınız.",
+      "image": "biyoloji-genel-ekosistem-piramidi.png",
+      "solution": [
+        "Toplu taşıma kullanmak, enerji ve su tasarrufu yapmak, geri dönüşüm ve yenilenebilir enerjiyi tercih etmek."
+      ],
+      "answer": "Toplu taşıma, enerji tasarrufu, geri dönüşüm"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b10-madde-donguleri-q1",
+      "kind": "example",
+      "story": "Öğrenci madde döngüleri ve çevre konusundaki 1. soruyu çözüyor.",
+      "stem": "Atmosferdeki serbest azotu (N₂) bitkiler doğrudan kullanabilir mi?",
+      "options": [
+        "Evet",
+        "Hayır, bakterilerle nitrata dönüşmelidir",
+        "Sadece geceleri",
+        "Sadece yağmurda"
+      ],
+      "answerIndex": 1,
+      "explanation": "Azot bağlayıcı bakteriler gereklidir.",
+      "solutionSteps": [
+        "Azot bağlayıcı bakteriler gereklidir."
+      ]
+    },
+    {
+      "id": "b10-madde-donguleri-q2",
+      "kind": "example",
+      "story": "Öğrenci madde döngüleri ve çevre konusundaki 2. soruyu çözüyor.",
+      "stem": "Sera etkisinin temel gazlarından biri hangisidir?",
+      "options": [
+        "CO₂",
+        "O₂",
+        "N₂",
+        "He"
+      ],
+      "answerIndex": 0,
+      "explanation": "Karbondioksit (CO₂).",
+      "solutionSteps": [
+        "Karbondioksit (CO₂)."
+      ]
+    },
+    {
+      "id": "b10-madde-donguleri-q3",
+      "kind": "example",
+      "story": "Öğrenci madde döngüleri ve çevre konusundaki 3. soruyu çözüyor.",
+      "stem": "Su döngüsünde bitkilerin havaya su buharı vermesine ne denir?",
+      "options": [
+        "Terleme",
+        "Yoğuşma",
+        "Donma",
+        "Erime"
+      ],
+      "answerIndex": 0,
+      "explanation": "Terleme.",
+      "solutionSteps": [
+        "Terleme."
+      ]
+    },
+    {
+      "id": "b10-madde-donguleri-q4",
+      "kind": "example",
+      "story": "Öğrenci madde döngüleri ve çevre konusundaki 4. soruyu çözüyor.",
+      "stem": "Geri dönüşüm ekolojik ayak izini nasıl etkiler?",
+      "options": [
+        "Artırır",
+        "Azaltır",
+        "Değiştirmez",
+        "Sıfırlar"
+      ],
+      "answerIndex": 1,
+      "explanation": "Azaltır.",
+      "solutionSteps": [
+        "Azaltır."
+      ]
+    }
+  ]
+}

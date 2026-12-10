@@ -1,0 +1,368 @@
+{
+  "id": "g12-fen-cembersel-hareket-acisal-momentum",
+  "title": "Açısal Momentum",
+  "reviewed": false,
+  "slides": [
+    {
+      "type": "title",
+      "title": "Açısal Momentum",
+      "subtitle": "Dönme hareketinin momentumu",
+      "image": "g12-cembersel-hareket-sarmal-gokada.jpg"
+    },
+    {
+      "type": "imageText",
+      "title": "Kollarını çeken patenci",
+      "body": "Buz patencisi kollarını göğsüne çekince birden hızlanır; atlama kulesinden atlayan sporcu vücudunu toplayınca daha hızlı takla atar.\n\nBu hareketlerde korunan nicelik açısal momentumdur. Çizgisel momentum ötelemede neyse, açısal momentum da dönmede odur."
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: açısal hız ve eylemsizlik momenti",
+      "recallFrom": [
+        "g12-fen-cembersel-hareket-duzgun-cembersel-hareket",
+        "g12-fen-cembersel-hareket-donerek-oteleme-hareketi"
+      ],
+      "steps": [
+        "Düzgün çembersel harekette hız çembere teğettir, yarıçapa diktir; *v* = *ω*·*r*.",
+        "Açısal hız: *ω* = 2π / *T*; birimi rad/s.",
+        "Eylemsizlik momenti (*I*) ötelemedeki kütlenin karşılığıdır; kütle eksenden uzaklaştıkça *I* artar.",
+        "Ötelemede kuvvetin dönmedeki karşılığı torktur: *F* (N) ↔ *τ* (N·m)."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Temel kavramlar",
+      "steps": [
+        "**Çizgisel momentum (*p*):** *p* = *m*·*v*; öteleme hareketinin momentumu, vektörel (kg·m/s).",
+        "**Açısal momentum (*L*):** dönme hareketinin momentumu; vektörel (kg·m²/s).",
+        "**Eylemsizlik momenti (*I*):** dönmedeki değişime karşı koyma eğilimi (kg·m²).",
+        "**Tork (*τ*):** kuvvetin döndürme etkisi; *τ* = *F*·*d*, *d* kuvvet kolu (N·m).",
+        "**Açısal ivme (*α*):** açısal hızın birim zamandaki değişimi (rad/s²).",
+        "**Korunum:** net dış tork sıfırsa açısal momentum değişmez."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Açısal momentumun yönü",
+      "image": "g12-cembersel-hareket-acisal-momentum-yonu.png",
+      "body": "Çember üzerinde dönen cismin açısal momentumu, yarıçap ve hız vektörlerine diktir.\n\nSağ elin dört parmağı dönme yönünde kıvrılınca başparmak **L**'nin yönünü gösterir.\n\nYukarıdan bakınca saat ibrelerinin tersi yönünde dönen cismin **L**'si yukarı doğrudur."
+    },
+    {
+      "type": "formula",
+      "title": "Açısal momentum ve çizgisel momentum",
+      "formula": "*L* = *m*·*v*·*r*",
+      "notes": [
+        "*L*: açısal momentum (kg·m²/s)",
+        "*r*: dönme eksenine uzaklık (m)",
+        "*m*·*v* = *p* olduğundan *L* = *p*·*r* (hız yarıçapa dik)",
+        "*v* = *ω*·*r* yazılınca *L* = *m*·*r*²·*ω*",
+        "Noktasal cisim için *I* = *m*·*r*²: *L* = *I*·*ω*",
+        "Dönen katı cisim için de *L* = *I*·*ω*; yönü dönme ekseni boyuncadır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Tork, eylemsizlik momenti ve açısal ivme",
+      "steps": [
+        "Çembersel yolda dönen *m* kütleli cisme teğet doğrultuda *F* kuvveti etki etsin: *F* = *m*·*a*.",
+        "Teğet doğrultudaki ivme açısal ivmeyle ilişkilidir: *a* = *α*·*r*.",
+        "İki yan *r* ile çarpılır: *F*·*r* = *m*·*r*²·*α* → *τ* = *I*·*α*.",
+        "*α* = Δ*ω* / Δ*t* yazılınca *τ* = *I*·Δ*ω* / Δ*t* = Δ*L* / Δ*t*.",
+        "*F* = Δ*p* / Δ*t* ötelemede neyse, *τ* = Δ*L* / Δ*t* dönmede odur."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Tork ve açısal momentum",
+      "formula": "*τ* = Δ*L* / Δ*t*",
+      "notes": [
+        "*τ*: net tork (N·m)",
+        "Δ*t*: torkun etki süresi (s)",
+        "*τ* = *I*·*α*; *α* = Δ*ω* / Δ*t*: açısal ivme (rad/s²)",
+        "Net tork sıfırsa Δ*L* = 0: açısal momentum korunur.",
+        "1 N·m·s = 1 kg·m²/s"
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "Açısal momentum–zaman grafiği",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Zaman (s)",
+        "yLabel": "Açısal momentum (kg·m²/s)",
+        "series": [
+          {
+            "name": "*L*",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                4,
+                8
+              ],
+              [
+                8,
+                8
+              ],
+              [
+                12,
+                0
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false,
+        "xStep": 2,
+        "yStep": 2,
+        "note": "Örnek veri: motorla döndürülen bir tabla. 0–4 s: eğim 2 N·m, net tork tablayı hızlandırır. 4–8 s: net tork sıfır, *L* korunur. 8–12 s: 2 N·m'lik fren torku tablayı durdurur."
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Atom boyutunda açısal momentum",
+      "steps": [
+        "Açısal momentum yalnızca dönen tekerleklerin ve gezegenlerin değil, atomdaki parçacıkların da bir niceliğidir.",
+        "Elektronun çekirdek çevresindeki hareketinin bir açısal momentumu vardır.",
+        "Bu açısal momentum her değeri alamaz, yalnızca belirli değerleri alabilir.",
+        "Elektron, proton ve nötronun ayrıca kendine özgü bir açısal momentumu vardır: spin."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: ipe bağlı top",
+      "lead": "0,2 kg'lık bir top 0,5 m'lik ipin ucunda yatay düzlemde düzgün dönüyor; bir turu 0,5 s'de tamamlıyor. Topun açısal momentumunu iki yoldan bulun (π = 3).",
+      "steps": [
+        "*v* = 2π·*r* / *T* = 2 · 3 · 0,5 m / 0,5 s = 6 m/s",
+        "*L* = *m*·*v*·*r* = 0,2 kg · 6 m/s · 0,5 m = 0,6 kg·m²/s",
+        "*ω* = 2π / *T* = 12 rad/s; *I* = *m*·*r*² = 0,2 kg · (0,5 m)² = 0,05 kg·m²",
+        "*L* = *I*·*ω* = 0,05 kg·m² · 12 rad/s = 0,6 kg·m²/s: iki yol aynı sonucu verir."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: motorun döndürdüğü pervane",
+      "lead": "Eylemsizlik momenti 0,2 kg·m² olan durgun bir pervaneye motor 4 s boyunca 0,5 N·m'lik sabit net tork uyguluyor. Pervanenin son açısal momentumu ve açısal hızı nedir?",
+      "steps": [
+        "Δ*L* = *τ*·Δ*t* = 0,5 N·m · 4 s = 2 kg·m²/s; başta *L* = 0 olduğundan *L* = 2 kg·m²/s",
+        "*ω* = *L* / *I* = 2 kg·m²/s / 0,2 kg·m² = 10 rad/s",
+        "Denetim: *α* = *τ* / *I* = 0,5 / 0,2 = 2,5 rad/s²; *ω* = *α*·*t* = 2,5 · 4 = 10 rad/s"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Açısal momentumun korunumu",
+      "steps": [
+        "Bir sisteme etki eden net dış tork sıfırsa sistemin açısal momentumu değişmez.",
+        "*L* = *I*·*ω* sabitken eylemsizlik momenti azalırsa açısal hız artar; artarsa açısal hız azalır.",
+        "Açısal momentumun yönü de korunur: hızlı dönen tekerleğin ekseni kolay kolay yön değiştirmez.",
+        "Sistemin parçaları birbirine tork uygulayabilir; toplam açısal momentum yine değişmez."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Açısal momentumun korunumu",
+      "formula": "*I*₁·*ω*₁ = *I*₂·*ω*₂",
+      "notes": [
+        "*I*₁, *ω*₁: ilk eylemsizlik momenti ve açısal hız",
+        "*I*₂, *ω*₂: son eylemsizlik momenti ve açısal hız",
+        "Yalnızca net dış tork sıfırken geçerlidir.",
+        "Dönme kinetik enerjisi korunmayabilir: kollarını çeken patenci iş yapar."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: patencinin dönüşü",
+      "lead": "Kolları açıkken eylemsizlik momenti 3 kg·m² olan bir patenci 2 rad/s açısal hızla dönüyor. Kollarını göğsüne çekince eylemsizlik momenti 1,2 kg·m²'ye iniyor. Yeni açısal hızı ve dönme kinetik enerjisindeki değişim nedir?",
+      "steps": [
+        "Buzun torku önemsenmez: *I*₁·*ω*₁ = *I*₂·*ω*₂",
+        "3 kg·m² · 2 rad/s = 1,2 kg·m² · *ω*₂ → *ω*₂ = 5 rad/s",
+        "İlk enerji: ½ · 3 · 2² = 6 J; son enerji: ½ · 1,2 · 5² = 15 J",
+        "Enerji 9 J artar: patenci kollarını içe çekerken kaslarıyla iş yapar."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Döner taburede ağırlıklar",
+      "image": "g12-cembersel-hareket-doner-tabure.png",
+      "body": ""
+    },
+    {
+      "type": "steps",
+      "title": "Deney: döner taburede ağırlıklar",
+      "steps": [
+        "**Düzenek:** sürtünmesi az döner tabure, iki dambıl, kronometre; öğrenci kolları açık otururken döndürülür.",
+        "**Bağımsız değişken:** kolların konumu (açık ya da göğüste).",
+        "**Bağımlı değişken:** açısal hız; kollar açıkken ve çekildikten hemen sonra 3 turun süresi ölçülür.",
+        "**Sabit tutulanlar:** ilk dönme ve dambılların kütlesi; deney sırasında kimse tabureye dokunmaz.",
+        "**Beklenen sonuç:** kollar çekilince *I* azalır, tabure hızlanır; kollar açılınca yavaşlar.",
+        "**Güvenlik:** dönüş yavaş başlatılır; bir arkadaş taburenin yanında bekler."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Günlük hayattan örnekler",
+      "steps": [
+        "**Buz patencisi:** kollarını çekince *I* küçülür, açısal hızı artar.",
+        "**Atlayıcı:** vücudunu toplayıp hızlı takla atar; suya girmeden önce açılarak dönüşünü yavaşlatır.",
+        "**Helikopter:** motor ana pervaneyi döndürürken gövdeye ters yönde tork uygular; kuyruk pervanesi bunu dengeler.",
+        "**Nötron yıldızı:** çöken yıldızın yarıçapı küçülür; yıldız çok hızlı dönmeye başlar.",
+        "**Gezegenler:** Güneş'in çekim kuvveti Güneş'e göre tork oluşturmaz; gezegenin açısal momentumu korunur."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Topaç neden devrilmez?",
+      "image": "g12-cembersel-hareket-topac.png",
+      "body": "Dönmeyen topaç, ağırlığının torku yüzünden hemen devrilir.\n\nHızlı dönen topaçta aynı tork açısal momentumun büyüklüğünü değil yönünü değiştirir: topacın ekseni düşey doğru çevresinde yavaşça döner. Bu harekete presesyon denir."
+    },
+    {
+      "type": "steps",
+      "title": "Topaç ve jiroskop",
+      "steps": [
+        "**Topaç:** sivri ucu üzerinde hızla döner; ağırlığın torku eksenin yönünü değiştirir, topaç devrilmeden presesyon yapar.",
+        "**Hız azalınca:** açısal momentum küçülür, presesyon hızlanır; topaç sonunda devrilir.",
+        "**Jiroskop:** serbestçe dönebilen çerçeveler içinde hızla dönen tekerlek.",
+        "**Yön koruma:** dış tork yoksa jiroskobun ekseni uzayda aynı yönü korur.",
+        "**Kullanım:** uçak ve gemilerdeki yön ve yatay göstergeleri, uzay araçlarının yönlendirilmesi."
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Açısal momentum: noktasal cisim *L* = *m*·*v*·*r*, katı cisim *L* = *I*·*ω*; yönü sağ el kuralıyla bulunur.",
+        "Açısal momentum atom boyutunda da vardır: elektronun yörünge açısal momentumu ve spin.",
+        "*τ* = Δ*L* / Δ*t* = *I*·*α*: net tork açısal momentumu değiştirir.",
+        "Net dış tork sıfırsa *I*₁·*ω*₁ = *I*₂·*ω*₂; dönme kinetik enerjisi korunmayabilir.",
+        "Topaçta ağırlığın torku *L*'nin yönünü değiştirir: presesyon.",
+        "Jiroskobun ekseni dış tork yokken yönünü korur; yön göstergelerinde kullanılır."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "g12-fen-cembersel-hareket-acisal-momentum-ornek-1",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Doruk, dedesinin pikabında bir plak çalıyor. Plak, yukarıdan bakıldığında saat ibrelerinin tersi yönünde düzgün dönüyor.",
+      "stem": "Plağın açısal momentumunun yönü nedir?",
+      "options": [
+        "Düşey doğrultuda yukarı",
+        "Düşey doğrultuda aşağı",
+        "Plağın düzleminde, dönme yönünde",
+        "Plağın merkezinden dışa doğru"
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "Sağ elin dört parmağı dönme yönünde (yukarıdan bakınca saat ibrelerinin tersi) kıvrılır.",
+        "Başparmak yukarıyı gösterir.",
+        "Açısal momentum dönme düzlemine diktir: düşey doğrultuda yukarı."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g12-fen-cembersel-hareket-acisal-momentum-ornek-2",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Yasemin'in masa vantilatörünün pervanesinin eylemsizlik momenti 0,002 kg·m²'dir. Pervane dakikada 600 tur atarak düzgün dönüyor; π = 3 alınıyor.",
+      "stem": "Pervanenin açısal momentumu kaç kg·m²/s'dir?",
+      "options": [
+        "0,02",
+        "0,12",
+        "1,2",
+        "7,2"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "*f* = 600 tur / 60 s = 10 Hz",
+        "*ω* = 2π·*f* = 2 · 3 · 10 Hz = 60 rad/s",
+        "*L* = *I*·*ω* = 0,002 kg·m² · 60 rad/s = 0,12 kg·m²/s"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g12-fen-cembersel-hareket-acisal-momentum-ornek-3",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "İlgaz'ın atölyesindeki taşlama makinesinin taşı, eylemsizlik momenti 0,01 kg·m² olan bir disktir. Taş dakikada 3000 tur atarken makine kapatılıyor; fren taşı 5 s'de durduruyor. π = 3 alınıyor.",
+      "stem": "Frenin taşa uyguladığı ortalama torkun büyüklüğü kaç N·m'dir?",
+      "options": [
+        "0,1",
+        "0,6",
+        "3",
+        "60"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "*f* = 3000 tur / 60 s = 50 Hz; *ω* = 2π·*f* = 2 · 3 · 50 Hz = 300 rad/s",
+        "İlk açısal momentum: *L* = *I*·*ω* = 0,01 kg·m² · 300 rad/s = 3 kg·m²/s; son *L* = 0",
+        "*τ* = Δ*L* / Δ*t* = 3 kg·m²/s / 5 s = 0,6 N·m",
+        "Denetim: *α* = 300 rad/s / 5 s = 60 rad/s²; *τ* = *I*·*α* = 0,01 · 60 = 0,6 N·m"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g12-fen-cembersel-hareket-acisal-momentum-ornek-4",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Pelin, kendi ekseni çevresinde dönerek ilerleyen bir uzay sondasının görev planını okuyor. Sonda, gövdesinden dışa doğru uzanan uzun antenlerini açacak; sondaya dış tork etki etmiyor.",
+      "stem": "Antenler açılınca sondanın dönmesi için aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Hızlanır; antenler dışa doğru savrulduğu için",
+        "Değişmez; sondaya dış tork etki etmediği için",
+        "Yavaşlar; açısal momentum azaldığı için",
+        "Yavaşlar; eylemsizlik momenti artar, açısal momentum korunur"
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "Dış tork yok: sondanın açısal momentumu *L* = *I*·*ω* korunur.",
+        "Antenler açılınca kütlenin bir kısmı eksenden uzaklaşır: *I* artar.",
+        "*L* sabitken *I* artarsa *ω* azalır: sonda daha yavaş döner.",
+        "Dış tork yokken korunan nicelik açısal hız değil, açısal momentumdur."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g12-fen-cembersel-hareket-acisal-momentum-ornek-5",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Şule'nin oyuncak helikopterinin kuyruk pervanesi kırılmış. Şule helikopteri kumandayla havada sabit tutarken motor ana pervaneyi yukarıdan bakıldığında saat ibreleri yönünde hızlandırıyor.",
+      "stem": "Bu sırada helikopterin gövdesi için aşağıdakilerden hangisi beklenir?",
+      "options": [
+        "Ana pervaneyle aynı yönde dönmeye başlar.",
+        "Dönmez; gövde pervaneden çok daha ağırdır.",
+        "Ana pervanenin tersi yönünde dönmeye başlar.",
+        "Dönmez; ana pervanenin açısal momentumu düşeydir, gövdeyi yalnızca yukarı kaldırır."
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Motor pervaneye tork uygularken pervane de gövdeye eşit büyüklükte, zıt yönlü tork uygular.",
+        "Pervane ile gövdenin toplam açısal momentumu, dış tork olmadıkça değişmez.",
+        "Pervanenin açısal momentumu bir yönde artarken gövdeninki ters yönde artar: gövde ters döner.",
+        "Ağır gövde daha yavaş döner ama yine döner; kuyruk pervanesi bu dönmeyi engellemek içindir."
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "g12-fen-cembersel-hareket-acisal-momentum-ornek-6",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Bora, sürtünmesi önemsenmeyen yatay bir döner tablayı 6 rad/s açısal hızla döndürüyor; tablanın eylemsizlik momenti 0,4 kg·m²'dir. Tablanın dönme ekseninden 0,5 m uzağa yukarıdan 0,8 kg'lık bir kil parçası bırakıyor ve kil tablaya yapışıyor.",
+      "stem": "Kil yapıştıktan sonra tablanın açısal hızı kaç rad/s olur?",
+      "options": [
+        "3",
+        "4",
+        "6",
+        "9"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "İlk açısal momentum: *L* = 0,4 kg·m² · 6 rad/s = 2,4 kg·m²/s",
+        "Kilin eylemsizlik momenti: *m*·*r*² = 0,8 kg · (0,5 m)² = 0,2 kg·m²; toplam *I* = 0,6 kg·m²",
+        "Dış tork yok, *L* korunur: *ω* = 2,4 / 0,6 = 4 rad/s"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,313 @@
+{
+  "id": "g9-fizik-bilimi-fizik-bilimi",
+  "title": "Fizik Bilimi",
+  "reviewed": false,
+  "slides": [
+    {
+      "type": "title",
+      "title": "Fizik Bilimi",
+      "subtitle": "Doğayı anlamaya çalışan temel bilim",
+      "image": "g9-fizik-bilimi-gokkusagi.jpg"
+    },
+    {
+      "type": "steps",
+      "title": "Bir günde kaç fizik olayı?",
+      "steps": [
+        "Sabah çaydanlıktaki su kaynar; buhar kapağı titretir.",
+        "Otobüs aniden fren yapınca yolcular öne doğru savrulur.",
+        "Şarj olan telefon hafifçe ısınır.",
+        "Yağmurdan sonra Güneş'i arkamıza alınca gökkuşağı görürüz.",
+        "Akşam Ay'ın görünüşü günden güne değişir.",
+        "Bu olayların ortak yanı ne? Hangileri fiziğin konusu?"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Etkinlik: bilgi kartları",
+      "steps": [
+        "**Grup kurun:** Her grup bir disiplin seçer: matematik, kimya, biyoloji, müzik, astronomi ve uzay bilimleri.",
+        "**Tahmin edin:** Seçtiğiniz disiplinin fizikle ilişkisi ne olabilir? Tahmininizi bir cümleyle yazın.",
+        "**Kartları inceleyin:** Her kartta bir olay var. Olay hangi disipline ait? Fizik bu olayı nasıl açıklıyor?",
+        "**Dinleyin:** Herkes söz alır; arkadaşınızı sonuna kadar dinleyin, sonra katılın ya da itiraz edin.",
+        "**Karşılaştırın:** Tahmininizle kartlardan öğrendiklerinizi karşılaştırın ve sınıfla paylaşın.",
+        "**Beklenen sonuç:** Her disiplinin fizikle karşılıklı ilişkisini bir örnekle açıklayabilirsiniz."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Bilgi kartları: fizik ve öteki disiplinler",
+      "steps": [
+        "**Matematik:** Fizik, ölçtüğü ilişkileri tablo, grafik ve denklemlerle anlatır. Matematik fiziğin dilidir.",
+        "**Kimya:** Pil, kimyasal tepkimeyle elektrik enerjisi üretir. Atomun yapısı iki bilimin ortak konusudur.",
+        "**Biyoloji:** Kaslar kemiklere kuvvet uygular; göz merceği ışığı kırar; kalp elektrik sinyalleriyle çalışır.",
+        "**Müzik:** Çalgılar titreşerek ses üretir; tel kısaldıkça ya da gerildikçe ses incelir."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Astronomi ve uzay bilimlerinde fizik",
+      "image": "g9-fizik-bilimi-hubble.jpg",
+      "body": "Teleskoplar ışığı mercek ve aynalarla toplar. Galileo teleskopla Ay'daki dağları ve Jüpiter'in uydularını gözledi.\n\nGezegenlerin, uyduların ve uzay araçlarının yolu kütle çekimi bilgisiyle hesaplanır.\n\nYıldızlardan gelen ışık incelenerek yıldızların sıcaklığı ve neyden oluştuğu anlaşılır."
+    },
+    {
+      "type": "steps",
+      "title": "Bu bilgi hangi disipline ait?",
+      "lead": "Her kartın hangi disipline ait olduğunu söyleyin. Sonra fiziğin bu olaydaki payını bulun.",
+      "steps": [
+        "Ney üflenirken parmakla delikler kapatılınca ses değişir.",
+        "Fırında pişen kek kabarır; kabarma fırının sıcaklığına bağlıdır.",
+        "Kuşlar kanatlarını çırparak havada kalır.",
+        "Kuyruklu yıldızın kuyruğu Güneş'in ters yönünü gösterir.",
+        "Havaya atılan topun izlediği yol bir eğriyle çizilir ve denklemle yazılır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Kartların yanıtları",
+      "steps": [
+        "**Müzik:** Neyin içindeki hava titreşir; delikler açılıp kapandıkça titreşen hava sütunu, dolayısıyla ses değişir.",
+        "**Kimya:** Pişerken kekteki maddeler değişir (tepkime); ısı ve sıcaklık fiziğin konusudur.",
+        "**Biyoloji:** Kanat havayı iter, hava da kanadı iter; kuşun uçuşu kuvvet ve hareketle açıklanır.",
+        "**Astronomi:** Güneş'ten gelen ışık ve parçacıklar kuyruğu Güneş'ten uzağa doğru iter.",
+        "**Matematik:** Fizik topun hareketini ölçer; matematik bu hareketi eğri ve denklemle anlatır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Ortak noktayı bulalım: tümevarım",
+      "steps": [
+        "Kartlardaki olaylar farklı disiplinlerden: müzik, kimya, biyoloji, astronomi, matematik.",
+        "Her olayda madde var: hava, kek, kanat, kuyruklu yıldız, top.",
+        "Her olayda enerji aktarılıyor ya da kuvvet uygulanıyor: ses, ısı, itme, ışık, hareket.",
+        "Fizik, her olayda madde ile enerji arasındaki etkileşimi açıklıyor.",
+        "Tek tek örneklerden genel bir sonuca varmaya tümevarım denir."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Fizik biliminin tanımı",
+      "formula": "Fizik; madde, enerji ve aralarındaki etkileşimleri inceler.",
+      "notes": [
+        "Madde, kütlesi ve hacmi olan her şeydir: hava, su, taş, yıldız.",
+        "Enerji bir cisimden ötekine iş (itme, çekme), ısı, ışık ya da ses yoluyla aktarılabilir.",
+        "Etkileşim, cisimlerin birbirine kuvvet uygulaması ya da enerji aktarmasıdır.",
+        "Fizik bilgisini gözlem, deney ve ölçümle elde eder; bulduğu ilişkileri matematikle anlatır.",
+        "Fizik temel bir bilimdir: kimya, biyoloji, astronomi gibi disiplinler fizikten yararlanır, fizik de onlardan."
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "Fizik ve matematik: ölçümden grafiğe",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Zaman (dk)",
+        "yLabel": "Sıcaklık (°C)",
+        "series": [
+          {
+            "name": "Su",
+            "points": [
+              [
+                0,
+                20
+              ],
+              [
+                1,
+                36
+              ],
+              [
+                2,
+                52
+              ],
+              [
+                3,
+                68
+              ],
+              [
+                4,
+                84
+              ],
+              [
+                5,
+                100
+              ],
+              [
+                6,
+                100
+              ],
+              [
+                7,
+                100
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false,
+        "xStep": 1,
+        "yStep": 20,
+        "note": "Örnek veri (gerçek ölçüm değildir). Çaydanlıktaki su ısınırken sıcaklığı düzenli artıyor, kaynarken sabit kalıyor. Fizik ölçer; matematik bu düzeni grafikle gösterir."
+      }
+    },
+    {
+      "type": "imageText",
+      "title": "Örnek bir zihin haritası",
+      "image": "g9-fizik-bilimi-zihin-haritasi.png",
+      "body": ""
+    },
+    {
+      "type": "steps",
+      "title": "Etkinlik: zihin haritanızı çizin",
+      "steps": [
+        "**Merkez:** Ortaya “Fizik” yazın ve tanımını kendi cümlelerinizle ekleyin.",
+        "**Dallar:** En az beş disiplini dallara yazın; her dala günlük hayattan bir örnek ekleyin.",
+        "**Evren:** En az bir dala evrende gerçekleşen bir olay ekleyin: gezegen, yıldız, Güneş.",
+        "**Bağlantı:** Dallardaki ortak kavramları (ses, ısı, ışık) çizgilerle birleştirin.",
+        "**Ölçütler:** Tanım doğru mu? Örnekler doğru dalda mı? Harita düzenli ve okunaklı mı?",
+        "**Paylaşım:** Haritanızı sınıfa anlatın; öbür grupları dinleyip sorular sorun."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: yarasalar yolu nasıl bulur?",
+      "lead": "Yarasalar karanlıkta ses çıkarır; ses engellere çarpıp geri döner ve yarasa bu yankıyı duyar. Bu bilgi, fizik ile hangi disiplin arasındaki ilişkiye örnektir? Fiziğin payı nedir?",
+      "steps": [
+        "Olay bir canlının yaşamını sürdürmesiyle ilgilidir: biyoloji.",
+        "Sesin bir engele çarpıp geri dönmesi (yankı) bir fizik olayıdır.",
+        "Yankının gecikmesi engelin uzaklığı hakkında bilgi verir; yarasa yolunu buna göre bulur.",
+        "Fizik, biyolojinin incelediği bir davranışı açıklamaya yardım eder: fizik–biyoloji ilişkisi."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: üç karttan bir genelleme",
+      "lead": "Üç bilgi kartı: (1) Deprem dalgaları yer kabuğunda yayılır. (2) Bitkiler Güneş ışığını kullanarak besin üretir. (3) Düdüklü tencerede yemek daha kısa sürede pişer. Bu kartlardan fizik hakkında hangi genellemeye ulaşılır?",
+      "steps": [
+        "Kart 1, yer bilimi: Yer kabuğu titreşir; dalga, enerjiyi uzaklara taşır.",
+        "Kart 2, biyoloji: Bitki, Güneş'ten gelen ışık enerjisini kullanır.",
+        "Kart 3, kimya: Basınç artınca su daha yüksek sıcaklıkta kaynar; yemekteki maddeler bu sıcaklıkta daha hızlı değişir.",
+        "Ortak nokta: Her kartta madde ile enerji etkileşiyor; fizik bu etkileşimi açıklıyor.",
+        "Genelleme: Fizik, farklı disiplinlerin incelediği olaylarda madde ve enerji etkileşimini açıklar."
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Fizik; madde, enerji ve bunlar arasındaki etkileşimleri inceleyen temel bir bilimdir.",
+        "Fizik, ilişkileri gözlem, deney ve ölçümle bulur; matematikle anlatır.",
+        "Kimya, biyoloji, müzik, astronomi ve uzay bilimleri fizikten yararlanır; fizik de onlardan.",
+        "Fizik günlük hayattaki ve evrendeki olayları açıklar: ses, ısı, ışık, hareket, kütle çekimi.",
+        "Örneklerden genel bir sonuca varmaya tümevarım denir; fiziğin tanımına böyle ulaştık."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "g9-fizik-bilimi-fizik-bilimi-ornek-1",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Irmak bir hastane gezisinde iki cihazı tanıyor. Ultrason cihazı, vücuttan yansıyan ses dalgalarıyla iç organların görüntüsünü oluşturuyor. Tansiyon aleti ise damarlardaki kanın basıncını ölçüyor.",
+      "stem": "Bu cihazlar, fizik biliminin daha çok hangi disiplinle ilişkisine örnektir?",
+      "options": [
+        "Müzik",
+        "Biyoloji",
+        "Kimya",
+        "Matematik"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "İki cihaz da insan vücudunu, yani bir canlıyı inceliyor: biyoloji ve sağlık.",
+        "Ultrasonda sesin yansıması, tansiyon aletinde basınç ölçümü fizik bilgisidir.",
+        "Cihazlar fizik ile biyoloji arasındaki ilişkiye örnektir; “ses” sözcüğü olayı müziğin konusu yapmaz."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g9-fizik-bilimi-fizik-bilimi-ornek-2",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Poyraz'ın grubu üç bilgi kartı inceliyor: arıların kanat çırparken vızıltı sesi çıkarması, kutup ayısının kalın kürküyle ısı kaybını azaltması ve yıldızlardan gelen ışığın Dünya'ya yıllar sonra ulaşması. Grup bu kartlardan yola çıkarak fizik hakkında bir genelleme yapacak.",
+      "stem": "Grubun ulaşabileceği en uygun genelleme hangisidir?",
+      "options": [
+        "Kartlar biyoloji ve astronomiye aittir; fizikle ilgileri yoktur.",
+        "Olaylar farklı disiplinlere ait olduğundan ortak bir genelleme yapılamaz.",
+        "Kartlardaki olayların ortak noktası, hepsinin canlılarda görülmesidir.",
+        "Fizik; canlılarda, günlük hayatta ve evrende görülen olayları açıklar."
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "Kartlarda ses (arı), ısı (kutup ayısı) ve ışık (yıldız) var; bunlar fiziğin incelediği olaylardır.",
+        "Kartlar farklı disiplinlerden olsa da ortak bir yanları var: hepsinde fiziğin açıkladığı bir olay görülüyor.",
+        "Yıldız ışığı bir canlıda görülmez; olaylar canlılarda, günlük hayatta ve evrende geçiyor.",
+        "Örneklerden genel bir sonuca varılır (tümevarım): fizik bu olayların hepsini açıklar."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g9-fizik-bilimi-fizik-bilimi-ornek-3",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Yağız fizik ile diğer disiplinlerin ilişkisini gösteren bir zihin haritası hazırlıyor. Matematik dalına “ölçümleri grafiğe dökmek”, kimya dalına “pilde kimyasal tepkimeyle elektrik üretilmesi”, müzik dalına “sınıfın en sevdiği şarkıların listesi” örneklerini yazıyor.",
+      "statements": [
+        "Matematik dalındaki örnek, fiziğin ilişkileri matematiksel araçlarla ifade etmesine uygundur.",
+        "Kimya dalındaki örnek, fizik ile kimyanın ortak bir konusuna uygundur.",
+        "Müzik dalındaki örnek, fizik ile müzik arasındaki ilişkiye uygundur."
+      ],
+      "stem": "Buna göre, I, II ve III ifadelerinden hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "I. Doğru: ölçümleri grafiğe dökmek, fiziğin matematiği kullanmasıdır.",
+        "II. Doğru: pilde kimyasal tepkime (kimya) elektrik enerjisi (fizik) üretir.",
+        "III. Yanlış: şarkıların sevilme sırası bir tercih listesidir; titreşim ya da ses olayıyla ilgili değildir.",
+        "Doğru olanlar: I ve II."
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "g9-fizik-bilimi-fizik-bilimi-ornek-4",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Ebrar bilim şenliği için dört araştırma sorusu yazıyor. Öğretmeni, bunlardan hangisinin fizik biliminin çalışma alanına girdiğini bulmasını istiyor.",
+      "stem": "Ebrar'ın sorularından hangisi fizik biliminin çalışma alanındadır?",
+      "options": [
+        "Hangi meyvede daha çok C vitamini vardır?",
+        "Hangi şarkı geçen ay daha çok dinlendi?",
+        "Bir kâğıt uçağın kanat genişliği uçuş uzaklığını nasıl etkiler?",
+        "Mahalledeki kedi sayısı yıllar içinde nasıl değişti?"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Fizik madde, enerji, kuvvet ve hareket arasındaki etkileşimleri inceler.",
+        "Kâğıt uçağın uçuşu kuvvet ve hareketle ilgilidir: fiziğin çalışma alanındadır.",
+        "Vitamin miktarı kimya ve beslenmenin, dinlenme ve kedi sayısı ise sayım ve istatistiğin konusudur."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g9-fizik-bilimi-fizik-bilimi-ornek-5",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Zehra, uzay araçlarının Güneş Sistemi'nde yolculuk ederken gezegenlerin kütle çekiminden yararlanarak hızlandırılabildiğini okuyor. Ayrıca yıldızlardan gelen ışık incelenerek yıldızların neyden oluştuğunun anlaşıldığını öğreniyor.",
+      "stem": "Zehra'nın okuduklarına göre aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Astronomi ve uzay bilimleri, fiziğin kütle çekimi ve ışık bilgisinden yararlanır.",
+        "Uzay araçlarının yolu matematikle hesaplanır; bu hesapta fizik bilgisi kullanılmaz.",
+        "Bir yıldızın neyden oluştuğunu anlamak için yıldıza araç göndermek gerekir.",
+        "Gezegenlerin kütle çekimi uzay araçlarını her zaman yavaşlattığı için yanlarından geçilmez."
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "Uzay aracının gezegenin yanından geçerken hızlandırılması kütle çekimi bilgisine dayanır; yolu hesaplayan matematik bu fizik bilgisini kullanır.",
+        "Yıldızların neyden oluştuğu, gelen ışığın incelenmesiyle anlaşılır; yıldıza gitmek gerekmez.",
+        "Zehra'nın okuduğuna göre gezegenin kütle çekimi aracı hızlandırabilir; “her zaman yavaşlatır” yanlıştır.",
+        "Doğru seçenek: astronomi ve uzay bilimleri fiziğin kütle çekimi ve ışık bilgisinden yararlanır."
+      ],
+      "difficulty": 2
+    }
+  ]
+}

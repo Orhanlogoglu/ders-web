@@ -1,0 +1,272 @@
+{
+  "id": "m12-integral-belirli-ve-alan",
+  "title": "Belirli İntegral ve Alan Hesabı",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Belirli İntegral ve Alan Hesabı",
+      "subtitle": "Newton–Leibniz formülü ve eğri altında kalan alan"
+    },
+    {
+      "type": "imageText",
+      "title": "Belirli integral ve alan ilişkisi",
+      "image": "m12-matematik-integral-alan.png",
+      "body": "Newton–Leibniz teoremine göre ∫ₐᵇ *f*(*x*) d*x* = *F*(*b*) − *F*(*a*). *x*-ekseninin üstünde kalan bölgede belirli integral doğrudan o bölgenin alanını verir."
+    },
+    {
+      "type": "formula",
+      "title": "Newton–Leibniz teoremi",
+      "formula": "∫ₐᵇ *f*(*x*) d*x* = *F*(*b*) − *F*(*a*)",
+      "notes": [
+        "Sınırlar yer değiştirirse integral işaret değiştirir: ∫ₐᵇ = −∫_b^a.",
+        "*x*-ekseninin altında kalan bölgenin alanı integralin mutlak değeridir."
+      ]
+    },
+    {
+      "type": "animation",
+      "title": "Riemann dikdörtgenlerinden belirli integrale",
+      "scene": "riemannIntegral",
+      "beats": [
+        {
+          "phase": "setup",
+          "caption": "f(x) = x² eğrisi altında [0, 3] aralığındaki alanı arıyoruz."
+        },
+        {
+          "phase": "coarse",
+          "caption": "n = 3 geniş dikdörtgende sağ Riemann toplamı 14 çıkar (fazla tahmin)."
+        },
+        {
+          "phase": "refine",
+          "caption": "n = 6 → 12 → 24 inceledikçe dikdörtgen taşmaları hızla küçülür."
+        },
+        {
+          "phase": "exact",
+          "caption": "Limit n → ∞ değerinde alan tam belirli integrale eşit olur: ∫₀³ x² dx = 9."
+        }
+      ],
+      "start": {}
+    },
+    {
+      "type": "quickCheck",
+      "title": "Hızlı yoklama: belirli integral",
+      "question": "∫₀³ 2*x* d*x* belirli integralinin değeri kaçtır?",
+      "options": [
+        "6",
+        "9",
+        "12",
+        "18"
+      ],
+      "answerIndex": 1,
+      "explanation": "[*x*²]₀³ = 3² − 0² = 9."
+    },
+    {
+      "type": "steps",
+      "title": "Çözümlü örnek: iki eğri arasındaki alan",
+      "lead": "*y* = *x* ve *y* = *x*² eğrileri arasında kalan kapalı bölgenin alanını bulunuz.",
+      "leadKind": "question",
+      "steps": [
+        "Kesişim noktaları: *x*² = *x* ⇒ *x*(*x* − 1) = 0 ⇒ *x* = 0 ve *x* = 1.",
+        "[0, 1] aralığında *x* ≥ *x*² (üstteki eğri *y* = *x*).",
+        "Alan = ∫₀¹ (*x* − *x*²) d*x* = [*x*²/2 − *x*³/3]₀¹.",
+        "= (1/2 − 1/3) − 0 = 1/6 birimkare."
+      ]
+    },
+    {
+      "type": "claimCheck",
+      "title": "Yanılgı avı: belirli integral her zaman alan mıdır?",
+      "prompt": "Belirli integralin işareti ve alan ilişkisiyle ilgili iki iddiayı sınayalım.",
+      "items": [
+        {
+          "statement": "∫₋₂² *x*³ d*x* = 0 çıktığına göre *y* = *x*³ eğrisiyle *x* ekseni arasındaki alan 0'dır.",
+          "verdict": "false",
+          "explanation": "Belirli integral İŞARETLİ alandır: (−2, 0) aralığındaki −4 ile (0, 2) aralığındaki +4 birbirini götürür. Gerçek alan |−4| + |+4| = 8 birimkaredir!"
+        },
+        {
+          "statement": "Riemann toplamında dikdörtgen sayısı sonsuza giderken toplam belirli integrale yakınsar.",
+          "verdict": "true",
+          "explanation": "Belirli integral, ince dikdörtgen alanları toplamının limitidir."
+        }
+      ]
+    },
+    {
+      "type": "comparison",
+      "title": "Belirli integral vs Gerçek alan",
+      "columns": [
+        "Bölge",
+        "Belirli integral ∫ₐᵇ *f*(*x*) d*x*",
+        "Geometrik alan"
+      ],
+      "rows": [
+        [
+          "*f*(*x*) ≥ 0 (*x* ekseni üstü)",
+          "Pozitif (+*A*)",
+          "*A*"
+        ],
+        [
+          "*f*(*x*) ≤ 0 (*x* ekseni altı)",
+          "Negatif (−*A*)",
+          "*A* = −∫ₐᵇ *f*(*x*) d*x*"
+        ],
+        [
+          "İşaret değiştiren eğri",
+          "Üst − Alt net fark",
+          "Köklerde bölüp mutlak değerle topla"
+        ]
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "Grafik: *y* = 2*x* doğrusu altında [0, 4] aralığı alanı = 16",
+      "graph": {
+        "kind": "line",
+        "xLabel": "x",
+        "yLabel": "y = 2x",
+        "series": [
+          {
+            "name": "2x",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                4,
+                8
+              ]
+            ]
+          }
+        ],
+        "note": "∫₀⁴ 2x dx = [x²]₀⁴ = 16 (üçgen alanı 4·8/2 = 16!)."
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Belirli integral bir sayıdır (+ *C* sabiti sadeleşir).",
+        "Eğri üstteyse belirli integral = alan."
+      ]
+    },
+    {
+      "type": "title",
+      "title": "Yazılı Soruları",
+      "subtitle": "Açık uçlu pekiştirme ve değerlendirme soruları"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 1",
+      "difficulty": "medium",
+      "question": "*y* = 3*x*² eğrisi, *x*-ekseni ve *x* = 0, *x* = 2 doğruları arasında kalan bölgenin alanını bulunuz.",
+      "solution": [
+        "Alan = ∫₀² 3*x*² d*x* = [*x*³]₀² = 2³ − 0³ = 8 birimkare."
+      ],
+      "answer": "8 birimkare",
+      "image": "m12-matematik-integral-alan.png"
+    },
+    {
+      "type": "writtenQuestion",
+      "difficulty": "standard",
+      "question": "∫₁³ (2*x* + 1) d*x* belirli integralinin değerini hesaplayınız.",
+      "solution": [
+        "İlkel fonksiyon: *F*(*x*) = *x*² + *x*.",
+        "*F*(3) − *F*(1) = (9 + 3) − (1 + 1) = 12 − 2 = 10."
+      ],
+      "answer": "10",
+      "title": "Yazılı Soru 2"
+    },
+    {
+      "type": "writtenQuestion",
+      "difficulty": "hard",
+      "question": "*f*(*x*) = *x*² − 4 eğrisi ile *x* ekseni arasında kalan sınırlı bölgenin alanını bulunuz.",
+      "solution": [
+        "*x* eksenini kestiği noktalar: *x*² − 4 = 0 ⇒ *x* = −2 ve *x* = 2.",
+        "[−2, 2] aralığında eğri *x* ekseninin altındadır (*f*(*x*) ≤ 0).",
+        "Alan = −∫₋₂² (*x*² − 4) d*x* = −[*x*³/3 − 4*x*]₋₂² = −[(8/3 − 8) − (−8/3 + 8)] = −(−32/3) = 32/3."
+      ],
+      "answer": "32/3",
+      "title": "Yazılı Soru 3"
+    }
+  ],
+  "questions": [
+    {
+      "id": "m12-integral-belirli-ve-alan-q1",
+      "kind": "example",
+      "story": "Öğrenci belirli i̇ntegral ve alan hesabı konusundaki 1. uygulamayı çözüyor.",
+      "stem": "∫₁² 2*x* d*x* kaçtır?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "1"
+      ],
+      "answerIndex": 1,
+      "explanation": "2² − 1² = 3.",
+      "solutionSteps": [
+        "2² − 1² = 3."
+      ]
+    },
+    {
+      "id": "m12-integral-belirli-ve-alan-q2",
+      "kind": "example",
+      "story": "Öğrenci belirli i̇ntegral ve alan hesabı konusundaki 2. uygulamayı çözüyor.",
+      "stem": "∫ₐᵃ *f*(*x*) d*x* kaçtır?",
+      "options": [
+        "1",
+        "0",
+        "*a*",
+        "*f*(*a*)"
+      ],
+      "answerIndex": 1,
+      "explanation": "Alt ve üst sınır eşitse 0.",
+      "solutionSteps": [
+        "Alt ve üst sınır eşitse 0."
+      ]
+    },
+    {
+      "id": "m12-integral-belirli-ve-alan-q3",
+      "kind": "example",
+      "story": "Öğrenci belirli i̇ntegral ve alan hesabı konusundaki 3. uygulamayı çözüyor.",
+      "stem": "∫₀¹ 3*x*² d*x* kaçtır?",
+      "options": [
+        "1",
+        "3",
+        "1/3",
+        "2"
+      ],
+      "answerIndex": 0,
+      "explanation": "1³ − 0³ = 1.",
+      "solutionSteps": [
+        "1³ − 0³ = 1."
+      ]
+    },
+    {
+      "id": "m12-integral-belirli-ve-alan-q4",
+      "kind": "example",
+      "story": "Öğrenci belirli i̇ntegral ve alan hesabı konusundaki 4. uygulamayı çözüyor.",
+      "stem": "∫₀⁴ 5 d*x* kaçtır?",
+      "options": [
+        "5",
+        "9",
+        "20",
+        "0"
+      ],
+      "answerIndex": 2,
+      "explanation": "5·4 = 20.",
+      "solutionSteps": [
+        "5·4 = 20."
+      ]
+    }
+  ]
+}

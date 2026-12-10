@@ -1,0 +1,372 @@
+{
+  "id": "g12-dalga-mekanigi-elektromanyetik-dalgalar",
+  "title": "Elektromanyetik Dalgalar",
+  "reviewed": false,
+  "slides": [
+    {
+      "type": "title",
+      "title": "Elektromanyetik Dalgalar",
+      "subtitle": "Radyodan gama ışınlarına aynı dalga ailesi",
+      "image": "g12-dalga-mekanigi-radyo-teleskop.jpg"
+    },
+    {
+      "type": "steps",
+      "title": "Görünmeyen dalgalarla çevriliyiz",
+      "steps": [
+        "**Radyo:** Arabadaki radyo, kilometrelerce uzaktaki vericinin dalgalarını alır.",
+        "**Telefon:** Cep telefonu konuşmayı mikrodalgalarla baz istasyonuna iletir.",
+        "**Kumanda:** Televizyon kumandası gözle görülmeyen kızılötesi ışınım yayar.",
+        "**Güneş:** Güneş ışığı aydınlatır ve ısıtır; içindeki morötesi ışınım cildi yakar.",
+        "**Röntgen:** X ışınları vücuttan geçerek kemiklerin görüntüsünü verir.",
+        "**Ortak nokta:** Hepsi elektromanyetik dalgadır; ışık da öyle."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: elektriksel alan ve manyetik alan",
+      "recallFrom": [
+        "g11-elektrik-elektriksel-kuvvet",
+        "g11-elektrik-manyetik-alan-ve-manyetik-kuvvet",
+        "g11-elektrik-induksiyon-akimi"
+      ],
+      "steps": [
+        "Elektriksel alan: yüklü bir cismin çevresinde, başka yüklere kuvvet uyguladığı bölge.",
+        "Manyetik alan (*B*): mıknatısın çevresinde manyetik kuvvet uyguladığı bölge; birimi tesla (T).",
+        "Akım geçen tel çevresinde çembersel bir manyetik alan oluşturur.",
+        "Bobinden geçen manyetik akı değişirse bobinde indüksiyon gerilimi oluşur."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Maxwell ve elektromanyetik kuram",
+      "image": "g12-dalga-mekanigi-maxwell.jpg",
+      "body": "1860'larda James Clerk Maxwell, elektrik ve manyetizmayı tek bir kuramda birleştirdi: elektromanyetik kuramın kurucusu odur.\n\nKuramına göre değişen elektrik alan manyetik alan, değişen manyetik alan da elektrik alan oluşturur. Bu alanlar birlikte boşlukta dalga olarak ilerler.\n\nMaxwell bu dalgaların süratini ışığın süratine eşit buldu ve ışığın bir elektromanyetik dalga olduğunu öne sürdü."
+    },
+    {
+      "type": "steps",
+      "title": "Kuramdan deneye",
+      "steps": [
+        "Maxwell'in öngördüğü dalgalar, kuramından yaklaşık 20 yıl sonra deneyle gösterildi.",
+        "Heinrich Hertz 1880'lerin sonunda elektrik kıvılcımlarıyla bu dalgaları üretti ve birkaç metre ötede algıladı.",
+        "Hertz, dalgaların ışık gibi yansıdığını ve kırıldığını da gösterdi.",
+        "Frekansın birimi hertz (Hz) onun adını taşır.",
+        "Radyo, televizyon ve cep telefonu bu dalgalarla çalışır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Elektromanyetik dalga nasıl oluşur?",
+      "steps": [
+        "Durgun bir yük çevresinde elektrik alan oluşturur.",
+        "Sabit hızla hareket eden yük manyetik alan da oluşturur ama dalga yaymaz.",
+        "İvmeli hareket eden yükün alanları sürekli değişir; değişen elektrik ve manyetik alanlar birbirini oluşturur.",
+        "Birbirini oluşturan bu alanlar ışık süratiyle uzaklaşır: elektromanyetik dalga.",
+        "Verici antende elektronlar ileri geri salınır; yayılan dalganın frekansı salınım frekansına eşittir."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: dalgaların sınıflandırılması",
+      "recallFrom": [
+        "g10-dalgalar-dalgalarin-siniflandirilmasi",
+        "g10-dalgalar-dalgalarin-temel-kavramlari"
+      ],
+      "steps": [
+        "Enine dalgada titreşim ilerlemeye dik, boyuna dalgada ilerleme doğrultusundadır.",
+        "Mekanik dalgalar maddesel ortam ister; elektromanyetik dalgalar boşlukta da yayılır.",
+        "Yayılma sürati *v* = *λ*·*f*; frekansı kaynak belirler."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Elektrik alan, manyetik alan ve ilerleme yönü birbirine dik",
+      "image": "g12-dalga-mekanigi-em-dalga.png",
+      "body": ""
+    },
+    {
+      "type": "steps",
+      "title": "Elektromanyetik dalgaların ortak özellikleri",
+      "steps": [
+        "**Enine dalga:** Elektrik ve manyetik alanlar birbirine ve ilerleme yönüne diktir.",
+        "**Ortam gerekmez:** Boşlukta da yayılır; Güneş ışığı Dünya'ya böyle ulaşır.",
+        "**Sürat:** Boşlukta hepsi aynı süratle, *c* ≈ 3·10⁸ m/s ile yayılır.",
+        "**Yüksüz:** Elektrik ve manyetik alanda sapmaz.",
+        "**Dalga davranışı:** Yansıma, kırılma, kırınım ve girişim gösterir.",
+        "**Enerji taşır:** Frekans büyüdükçe ışınımın her bir enerji paketinin (fotonun) enerjisi artar."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Elektromanyetik spektrum: sağa doğru dalga boyu kısalır",
+      "image": "g12-dalga-mekanigi-spektrum.png",
+      "body": ""
+    },
+    {
+      "type": "steps",
+      "title": "Radyo dalgaları ve mikrodalgalar",
+      "steps": [
+        "**Radyo dalgaları:** Dalga boyu en büyük olanlar. Radyo ve televizyon yayını, telsiz.",
+        "**Kaynağı:** Verici antende ileri geri salınan elektronlar.",
+        "**Mikrodalgalar:** Dalga boyu kabaca 1 mm ile 30 cm arası; bölgelerin sınırları kesin değildir.",
+        "**Mikrodalga fırın:** Yiyeceklerdeki su moleküllerini döndürerek (sallayarak) ısıtır.",
+        "**Haberleşme:** Cep telefonu, kablosuz ağ ve uydu yayınları mikrodalga kullanır.",
+        "**Radar:** Uçakların, gemilerin ve yağmur bulutlarının yerini ve hızını belirler."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Kızılötesi, görünür ışık ve morötesi",
+      "steps": [
+        "**Kızılötesi:** Sıcak cisimler yayar; ısıtır. Kumanda, termal kamera, ısıtıcı lamba.",
+        "**Görünür ışık:** Gözün algıladığı dar bölge, yaklaşık 400–700 nm. Kırmızıdan mora frekans artar.",
+        "**Morötesi:** Güneş ışığında bulunur; cildi bronzlaştırır, fazlası yakar.",
+        "**Morötesinin kullanımı:** Mikrop öldürme, sahte para denetimi; deride D vitamini üretimi.",
+        "**Korunma:** Güneş gözlüğü ve güneş kremi göze ve cilde ulaşan morötesini azaltır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "X ışınları ve gama ışınları",
+      "steps": [
+        "**X ışınları:** Hızlı elektronlar metal bir hedefte aniden yavaşlayınca oluşur. 1895'te Wilhelm Röntgen buldu.",
+        "**Kullanımı:** Röntgen filmi, bilgisayarlı tomografi, havalimanında bagaj taraması.",
+        "**Gama ışınları:** Atom çekirdeklerinden yayılır; frekansı en büyük, fotonları en enerjili ışınımdır.",
+        "**Kullanımı:** Kanser tedavisi, tıbbi aletlerin mikroptan arındırılması.",
+        "**Korunma:** X ve gama ışınları canlı dokuya zarar verebilir; bunlara karşı kurşun önlük ve perde kullanılır."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Kızılötesiyle görmek",
+      "image": "g9-enerji-termal-kamera.jpg",
+      "body": "Her cisim sıcaklığına bağlı olarak kızılötesi ışınım yayar; sıcak cisimler daha çok yayar. Termal kamera bu ışınımı algılar ve sıcak yerleri parlak renklerle gösterir.\n\nFotoğrafta sağdaki büyük bina (mavi) yalıtımlı. Soldaki, ağaçların arkasında kalan bina yalıtımsız; sarı-kırmızı renklerle görünüyor: duvarlarından ve pencerelerinden ısı kaçıyor.\n\nTermal kamera ısı kaybını bulmak, karanlıkta canlıları ya da sönmemiş közleri aramak için de kullanılır."
+    },
+    {
+      "type": "imageText",
+      "title": "Deney: Herschel ve kızılötesi",
+      "image": "g12-dalga-mekanigi-herschel.png",
+      "body": "1800'de William Herschel, prizmayla renklere ayırdığı güneş ışığının ısıtma etkisini hazneleri siyaha boyanmış termometrelerle ölçtü; en büyük sıcaklık artışını kırmızının ötesindeki karanlık bölgede buldu.\n\nSınıfta canlandırma: termometreler morda (1), kırmızıda (2), kırmızının ötesinde (3) ve karşılaştırma için gölgede (4). Değiştirdiğimiz: termometrenin yeri. Ölçtüğümüz: aynı sürede sıcaklık artışı.\n\nBeklenen sonuç: en çok 3 ısınır. Gözle görülmeyen bu ışınıma bugün kızılötesi diyoruz."
+    },
+    {
+      "type": "formula",
+      "title": "Dalga boyu ve frekans",
+      "formula": "*c* = *λ*·*f*",
+      "notes": [
+        "*c*: ışık sürati; boşlukta yaklaşık 3·10⁸ m/s",
+        "*λ*: dalga boyu (m)",
+        "*f*: frekans (Hz)",
+        "Boşlukta bütün elektromanyetik dalgaların sürati aynıdır: frekans büyüdükçe dalga boyu küçülür.",
+        "Bir ortama geçince sürat ve dalga boyu küçülür; frekans değişmez.",
+        "1 GHz = 10⁹ Hz"
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "Frekans büyüdükçe dalga boyu kısalır",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Frekans (MHz)",
+        "yLabel": "Dalga boyu (m)",
+        "series": [
+          {
+            "name": "*λ*",
+            "points": [
+              [
+                50,
+                6.0
+              ],
+              [
+                60,
+                5.0
+              ],
+              [
+                75,
+                4.0
+              ],
+              [
+                100,
+                3.0
+              ],
+              [
+                120,
+                2.5
+              ],
+              [
+                150,
+                2.0
+              ],
+              [
+                200,
+                1.5
+              ],
+              [
+                250,
+                1.2
+              ],
+              [
+                300,
+                1.0
+              ],
+              [
+                400,
+                0.75
+              ],
+              [
+                500,
+                0.6
+              ],
+              [
+                600,
+                0.5
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false,
+        "xStep": 100,
+        "yStep": 1,
+        "note": "*λ* = *c* / *f* ile hesaplanmış değerler. Frekans 2 katına çıkınca dalga boyu yarıya iner. FM radyo bandı (88–108 MHz) dalgalarının boyu yaklaşık 3 m'dir."
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: kablosuz ağın dalga boyu",
+      "lead": "Evdeki kablosuz ağ modemi 5 GHz frekanslı dalgalarla veri gönderiyor. Bu dalgaların dalga boyu kaç cm'dir? (*c* = 3·10⁸ m/s)",
+      "steps": [
+        "*f* = 5 GHz = 5·10⁹ Hz",
+        "*λ* = *c* / *f* = 3·10⁸ m/s / 5·10⁹ Hz",
+        "*λ* = 0,06 m = 6 cm",
+        "Dalga boyu santimetre ölçeğinde: mikrodalga bölgesi (kabaca 1 mm ile 30 cm arası)."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: evdeki ışınımları sıralayın",
+      "lead": "FM radyo yayını, mikrodalga fırın, televizyon kumandası ve para denetim lambasının kullandığı ışınımları frekansı küçükten büyüğe sıralayın.",
+      "steps": [
+        "**FM radyo yayını:** radyo dalgası.",
+        "**Mikrodalga fırın:** mikrodalga.",
+        "**Televizyon kumandası:** kızılötesi.",
+        "**Para denetim lambası:** morötesi.",
+        "**Sıralama:** radyo < mikrodalga < kızılötesi < morötesi. Dalga boyu sıralaması bunun tersidir."
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Maxwell 1860'larda elektrik ve manyetizmayı birleştirdi; ışığın bir elektromanyetik dalga olduğunu öngördü.",
+        "İvmeli hareket eden yükler elektromanyetik dalga yayar; elektrik ve manyetik alanlar birbirine ve ilerleme yönüne diktir.",
+        "Elektromanyetik dalgalar enine dalgadır, ortam gerektirmez, boşlukta *c* ≈ 3·10⁸ m/s süratle yayılır.",
+        "*c* = *λ*·*f*: frekans büyüdükçe dalga boyu küçülür.",
+        "Frekans artan sırada: radyo, mikrodalga, kızılötesi, görünür ışık, morötesi, X ışınları, gama ışınları.",
+        "Frekans büyüdükçe her bir fotonun enerjisi artar; morötesi, X ve gama ışınlarına karşı korunmak gerekir."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "g12-dalga-mekanigi-elektromanyetik-dalgalar-ornek-1",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Kerem, bilim tarihi dersi için 1860'larda elektrik ve manyetizmayı tek bir kuramda birleştiren James Clerk Maxwell'i araştırıyor. Maxwell'in kuramından çıkan en önemli öngörüyü sunumuna yazmak istiyor.",
+      "stem": "Kerem sunumuna aşağıdakilerden hangisini yazmalıdır?",
+      "options": [
+        "Sabit süratle hareket eden yükler çevrelerine elektromanyetik dalga yayar.",
+        "Işık, boşlukta yayılamayan bir tanecik akımıdır.",
+        "Değişen elektrik ve manyetik alanlar boşlukta ışık süratiyle dalga olarak yayılır; ışık da bir elektromanyetik dalgadır.",
+        "Elektromanyetik dalgalar yalnızca metal teller boyunca ilerleyebilir."
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Maxwell'e göre değişen elektrik alan manyetik alanı, değişen manyetik alan elektrik alanı oluşturur.",
+        "Birbirini oluşturan alanlar boşlukta dalga olarak ilerler; hesapladığı sürat ışığın süratine eşitti.",
+        "Buradan ışığın bir elektromanyetik dalga olduğu sonucunu çıkardı.",
+        "Dalga yayan yük ivmeli hareket eden yüktür; sabit süratli yük dalga yaymaz."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g12-dalga-mekanigi-elektromanyetik-dalgalar-ornek-2",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Hastanede çalışan Pelin, aynı binada hem radyo dalgalarıyla haberleşen telsizlerin hem de X ışınlarıyla görüntü alan röntgen cihazlarının kullanıldığını fark ediyor. İki ışınımın neden aynı aileden sayıldığını merak ediyor.",
+      "stem": "Radyo dalgaları ile X ışınlarının ortak özelliği aşağıdakilerden hangisidir?",
+      "options": [
+        "Frekansları eşittir.",
+        "Dalga boyları eşittir.",
+        "İkisi de yayılmak için maddesel bir ortama gerek duyar.",
+        "Boşlukta aynı süratle yayılırlar."
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "İkisi de elektromanyetik dalgadır.",
+        "Bütün elektromanyetik dalgalar boşlukta aynı süratle, *c* ≈ 3·10⁸ m/s ile yayılır ve ortam gerektirmez.",
+        "Frekansları ve dalga boyları ise çok farklıdır: X ışınlarının frekansı radyo dalgalarınınkinden çok büyüktür."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g12-dalga-mekanigi-elektromanyetik-dalgalar-ornek-3",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Ozan, babasının balıkçı teknesindeki radarın yaklaşık 10 GHz frekanslı mikrodalgalar yaydığını okuyor. Mikrodalgaların havadaki sürati yaklaşık 3·10⁸ m/s'dir.",
+      "stem": "Bu mikrodalgaların dalga boyu kaç cm'dir?",
+      "options": [
+        "0,03",
+        "3",
+        "30",
+        "3000"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "*f* = 10 GHz = 10¹⁰ Hz",
+        "*λ* = *c* / *f* = 3·10⁸ m/s / 10¹⁰ Hz = 3·10⁻² m",
+        "*λ* = 3 cm",
+        "0,03 metre cinsinden sonuçtur; 30 ve 3000, GHz'i 10⁹ ya da 10⁷ ile çevirmekten çıkar."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g12-dalga-mekanigi-elektromanyetik-dalgalar-ornek-4",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Aslı, bulutlu bir yaz gününde güneş kremi sürmeden saatlerce sahilde kalıyor. Güneşin ısıtmasını pek hissetmediği hâlde akşam cildinin yandığını görüyor.",
+      "stem": "Aslı'nın cildinin yanmasına yol açan ışınım ve özelliği aşağıdakilerden hangisidir?",
+      "options": [
+        "Kızılötesi; frekansı görünür ışığınkinden büyüktür.",
+        "Morötesi; frekansı ve fotonlarının enerjisi görünür ışığınkinden büyüktür, bulutlardan da geçebilir.",
+        "Mikrodalga; cildin içindeki suyu ısıtır.",
+        "Morötesi; dalga boyu görünür ışığınkinden büyüktür."
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Güneş yanığına morötesi ışınım yol açar.",
+        "Morötesinin frekansı görünür ışığınkinden büyük, dalga boyu küçüktür; frekans büyüdükçe her bir fotonun enerjisi artar.",
+        "Morötesi ışınımın bir kısmı bulutlardan geçer; ısıtma hissi vermediği için fark edilmez.",
+        "Kızılötesinin frekansı görünür ışığınkinden küçüktür; ısıtır ama cildi yakmaz."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g12-dalga-mekanigi-elektromanyetik-dalgalar-ornek-5",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Orman yangını söndürüldükten sonra itfaiyeci Berk, toprağın altında için için yanan kökleri termal kamerayla arıyor. Kamera ekranında çevresinden sıcak olan yerler parlak renklerle görünüyor.",
+      "stem": "Termal kameranın algıladığı ışınım aşağıdakilerden hangisidir?",
+      "options": [
+        "Kızılötesi ışınım",
+        "Morötesi ışınım",
+        "X ışınları",
+        "Radyo dalgaları"
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "Her cisim sıcaklığına bağlı olarak ışınım yayar; oda sıcaklığındaki ve biraz daha sıcak cisimler en çok kızılötesi yayar.",
+        "Sıcak bölgeler daha çok kızılötesi yayar; kamera bunu algılayıp parlak renklerle gösterir.",
+        "Termal kamera kızılötesi ışınımı algılar."
+      ],
+      "difficulty": 1
+    }
+  ]
+}

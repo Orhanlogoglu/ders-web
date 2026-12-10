@@ -1,0 +1,213 @@
+{
+  "id": "m9-algoritma-algoritmik-dusunme",
+  "title": "Algoritmik Düşünme ve Akış Şemaları",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Algoritmik Düşünme ve Akış Şemaları",
+      "subtitle": "Problemleri sonlu ve açık adımlara ayırmak"
+    },
+    {
+      "type": "imageText",
+      "title": "Algoritma ve akış şeması nedir?",
+      "image": "m9-algoritma-ve-bilisim-akis-semasi-ve-mantik.png",
+      "body": "Algoritma, bir problemi çözmek için başlangıcı ve sonu belli, açık ve sıralı adımlar dizisidir. Akış şemasında elips Başla/Bitir, paralelkenar Giriş/Çıkış, dikdörtgen İşlem ve baklava dilimi Karar (Evet/Hayır) adımını gösterir."
+    },
+    {
+      "type": "formula",
+      "title": "İyi bir algoritmanın 4 ölçütü",
+      "formula": "Girdi  →  Açık İşlem Adımları  →  Sonluluk  →  Çıktı",
+      "notes": [
+        "Her adım tek bir anlama gelmeli (belirsizlik olmamalıdır).",
+        "Algoritma mutlaka sonlu sayıda adımda durmalıdır (sonsuz döngüye girmemelidir)."
+      ]
+    },
+    {
+      "type": "quickCheck",
+      "title": "Hızlı yoklama: akış şeması sembolü",
+      "question": "Bir akış şemasında \"Sayı 0'dan büyük mü?\" koşulu hangi şekil içine yazılır?",
+      "options": [
+        "Dikdörtgen",
+        "Elips",
+        "Baklava dilimi (eşkenar dörtgen)",
+        "Paralelkenar"
+      ],
+      "answerIndex": 2,
+      "explanation": "Karar ve dallanma (Evet/Hayır) adımları baklava dilimi içine yazılır."
+    },
+    {
+      "type": "graph",
+      "title": "Grafik: 1'den *n*'e kadar toplam döngüsü (*S* = *n*(*n* + 1)/2)",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Adım sayısı (n)",
+        "yLabel": "Toplam (S)",
+        "series": [
+          {
+            "name": "S(n)",
+            "points": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                4,
+                10
+              ],
+              [
+                5,
+                15
+              ],
+              [
+                6,
+                21
+              ]
+            ]
+          }
+        ],
+        "note": "Döngü her adımda S ← S + i güncellemesiyle toplamı büyütür."
+      }
+    },
+    {
+      "type": "quickCheck",
+      "title": "Düşündüren soru: döngü izleme",
+      "question": "Başlangıçta *s* = 1 ve *i* = 1 olsun. \"*i* ≤ 4 iken *s* ← *s* · *i*, *i* ← *i* + 1\" döngüsü bittiğinde *s* kaç olur?",
+      "options": [
+        "10",
+        "16",
+        "24",
+        "6"
+      ],
+      "answerIndex": 2,
+      "explanation": "*s* sırasıyla 1·1 = 1, 1·2 = 2, 2·3 = 6, 6·4 = 24 (4! = 24) olur."
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Algoritma açık, sıralı ve sonlu adımlar bütünüdür.",
+        "Akış şemasında karar adımları baklava dilimiyle gösterilir.",
+        "Döngü ve koşul yapıları tekrarlı matematiksel işlemleri otomatikleştirir."
+      ]
+    },
+    {
+      "type": "title",
+      "title": "Yazılı Soruları",
+      "subtitle": "Açık uçlu pekiştirme ve değerlendirme soruları"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 1",
+      "difficulty": "standard",
+      "question": "Girilen iki *a* ve *b* sayısından büyük olanı ekrana yazdıran algoritmanın adımlarını sırayla yazınız.",
+      "image": "m9-algoritma-ve-bilisim-akis-semasi-ve-mantik.png",
+      "solution": [
+        "1. Başla.  2. *a* ve *b* sayılarını oku.",
+        "3. Eğer *a* > *b* ise *a* yazdır; değilse *b* > *a* ise *b* yazdır; aksi hâlde \"Eşit\" yazdır.",
+        "4. Bitir."
+      ],
+      "answer": "Başla → Oku(*a*, *b*) → Karşılaştır(*a* > *b* / *b* > *a* / Eşit) → Yazdır → Bitir"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 2",
+      "difficulty": "medium",
+      "question": "Başlangıçta *T* = 0 ve *k* = 2 veriliyor. \"*k* ≤ 10 iken *T* ← *T* + *k* ve *k* ← *k* + 2\" algoritmasının adım tablosunu çıkarıp son *T* değerini bulunuz.",
+      "solution": [
+        "*k* = 2 → *T* = 2; *k* = 4 → *T* = 6; *k* = 6 → *T* = 12.",
+        "*k* = 8 → *T* = 20; *k* = 10 → *T* = 30; sonra *k* = 12 olunca döngü biter."
+      ],
+      "answer": "*T* = 30"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 3",
+      "difficulty": "hard",
+      "question": "Üç kenar uzunluğu (*a*, *b*, *c*) girilen çubukların bir üçgen oluşturup oluşturmadığını kontrol eden algoritmanın karar koşulunu mantık bağlacı kullanarak yazınız.",
+      "solution": [
+        "Üçgen eşitsizliği her üç kenar için aynı anda sağlanmalıdır.",
+        "Koşul: (*a* + *b* > *c*) ∧ (*a* + *c* > *b*) ∧ (*b* + *c* > *a*).",
+        "Koşul doğruysa \"Üçgen oluşur\", yanlışsa \"Üçgen oluşmaz\" yazdırılır."
+      ],
+      "answer": "(*a* + *b* > *c*) ∧ (*a* + *c* > *b*) ∧ (*b* + *c* > *a*)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "m9-alg-q1",
+      "kind": "example",
+      "story": "Akış şeması sembolleri eşleştiriliyor.",
+      "stem": "Akış şemasında hesaplama ve atama işlemleri hangi sembolle gösterilir?",
+      "options": [
+        "Elips",
+        "Dikdörtgen",
+        "Baklava dilimi",
+        "Ok"
+      ],
+      "answerIndex": 1,
+      "explanation": "İşlem ve atamalar dikdörtgen içine yazılır.",
+      "solutionSteps": [
+        "İşlem = dikdörtgen."
+      ]
+    },
+    {
+      "id": "m9-alg-q2",
+      "kind": "example",
+      "story": "Bir algoritmanın çıktısı izleniyor.",
+      "stem": "*x* = 5 için \"*x* ← 2*x* + 3; *x* ← *x* − 4\" adımlarından sonra *x* kaç olur?",
+      "options": [
+        "9",
+        "13",
+        "6",
+        "11"
+      ],
+      "answerIndex": 0,
+      "explanation": "Önce *x* = 13, sonra *x* = 13 − 4 = 9.",
+      "solutionSteps": [
+        "2·5 + 3 = 13; 13 − 4 = 9."
+      ]
+    },
+    {
+      "id": "m9-alg-q3",
+      "kind": "example",
+      "story": "Algoritma özellikleri inceleniyor.",
+      "stem": "Bir algoritmanın sonsuz döngüye girmemesi hangi özelliğin gereğidir?",
+      "options": [
+        "Girdi",
+        "Sonluluk",
+        "Çıktı",
+        "Paralellik"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sonluluk, algoritmanın sınırlı adımda bitmesini gerektirir.",
+      "solutionSteps": [
+        "Sonluluk özelliği."
+      ]
+    },
+    {
+      "id": "m9-alg-q4",
+      "kind": "example",
+      "story": "Mod alma işlemi uygulanıyor.",
+      "stem": "17 mod 5 işleminin sonucu kaçtır?",
+      "options": [
+        "3",
+        "2",
+        "1",
+        "0"
+      ],
+      "answerIndex": 1,
+      "explanation": "17 = 5·3 + 2 olduğundan kalan 2'dir.",
+      "solutionSteps": [
+        "17'nin 5 ile bölümünden kalan 2."
+      ]
+    }
+  ]
+}
