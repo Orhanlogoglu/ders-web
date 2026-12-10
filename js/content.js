@@ -32,7 +32,27 @@ export const dersOfSinif = (sinifId) => DERSLER.find((d) => d.onek === sinifId[0
 
 export const mufredat = () => getir("curriculum.json");
 export const dizin = () => fetch(new URL("../dizin.json", import.meta.url)).then((r) => r.json());
-export const konu = (id) => getir(`topics/${id}.json`);
+// Yalnızca web'de olan ek slaytlar (iPad henüz bilmeyen sahneler): web/ek/<konuKimliği>.json, { ek: [{ sonra: "slayt başlığı", slayt }] }.
+// iPad bu sahneyi alınca slayt ortak içeriğe taşınır ve ek dosyası silinir.
+const konuOnbellek = new Map();
+export const konu = (id) => {
+  if (!konuOnbellek.has(id)) {
+    konuOnbellek.set(id, (async () => {
+      const [t, ek] = await Promise.all([
+        getir(`topics/${id}.json`),
+        fetch(new URL(`../ek/${id}.json`, import.meta.url)).then((r) => (r.ok ? r.json() : null)).catch(() => null),
+      ]);
+      if (!ek?.ek?.length) return t;
+      const slides = [...t.slides];
+      for (const { sonra, slayt } of ek.ek) {
+        const i = slides.findIndex((s) => s.title === sonra);
+        slides.splice(i < 0 ? slides.length : i + 1, 0, slayt);
+      }
+      return { ...t, slides };
+    })());
+  }
+  return konuOnbellek.get(id);
+};
 /** Soru bankası dosyası: konu kimliği ya da "karma" (ünite karma testi). */
 export const soruDosyasi = (bankaUnitesi, ad) => getir(`questions/${bankaUnitesi}/${ad}.json`);
 /** Ekranda görünen banka soruları: doğrulanmış, zenginleştirme ve program dışı olmayanlar (QuestionBankBrowse.isVisible). */

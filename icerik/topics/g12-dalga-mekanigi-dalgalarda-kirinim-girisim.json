@@ -238,6 +238,38 @@
       "body": "Siren çalan bir ambulans yaklaşırken dalga tepeleri gözlemcinin önünde sıkışır: dalga boyu kısalır, duyulan frekans artar, ses incelir. Ambulans uzaklaşırken ses kalınlaşır.\n\nIşıkta da aynısı olur: bizden uzaklaşan gökadaların ışığı kırmızıya, yaklaşanlarınki maviye kayar. Trafik ve hava durumu radarları ile Doppler ultrason bu olaydan yararlanır.\n\nKaynağın yaydığı frekans değişmez; değişen, gözlemcinin algıladığı frekanstır. Olayı 1842'de Christian Doppler öne sürdü."
     },
     {
+      "type": "comparison",
+      "title": "Doppler olayı: ses, su ve ışık",
+      "subtitle": "Aynı olay üç dalga türünde nasıl görünür?",
+      "columns": [
+        "Dalga",
+        "Kaynak yaklaşırken",
+        "Kaynak uzaklaşırken",
+        "Örnek"
+      ],
+      "rows": [
+        [
+          "Ses (mekanik, havada)",
+          "Dalga boyu kısalır, frekans artar: ses incelir.",
+          "Dalga boyu uzar, frekans azalır: ses kalınlaşır.",
+          "Ambulans ya da itfaiye sireni"
+        ],
+        [
+          "Su dalgası (mekanik, su yüzeyinde)",
+          "Önde dalga tepeleri sıklaşır.",
+          "Arkada dalga tepeleri seyrekleşir.",
+          "Suda ilerleyen tekne ya da yüzen böcek"
+        ],
+        [
+          "Işık (elektromanyetik, boşlukta da yayılır)",
+          "Maviye kayar: frekans artar.",
+          "Kırmızıya kayar: frekans azalır.",
+          "Gökadaların ışığı, trafik radarı"
+        ]
+      ],
+      "note": "Üçünde de değişen, gözlemcinin algıladığı frekans ve dalga boyudur; kaynağın yaydığı frekans değişmez. Işıktaki kayma yalnızca çok büyük hızlarda gözle görülür."
+    },
+    {
       "type": "summary",
       "title": "Özet",
       "bullets": [

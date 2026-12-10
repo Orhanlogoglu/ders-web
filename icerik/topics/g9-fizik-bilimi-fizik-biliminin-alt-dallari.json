@@ -57,24 +57,16 @@
       "body": ""
     },
     {
-      "type": "steps",
+      "type": "imageText",
       "title": "Alt dallar ve çalışma alanları (1)",
-      "steps": [
-        "**Mekanik** (görsel 1 ve 11): Kuvvet, hareket ve denge. Rampadan inen top, dengedeki tahterevalli, köprü.",
-        "**Elektromanyetizma** (görsel 6 ve 10): Elektrik yükleri, akım, mıknatıslar. Pusula, pille yanan ampul, motor.",
-        "**Termodinamik** (görsel 4 ve 13): Isı, sıcaklık, ısının başka enerjilere dönüşmesi. Kaynayan su, eriyen buz.",
-        "**Optik** (görsel 2 ve 15): Işığın yayılması, yansıması, kırılması ve renkler. Prizma, ayna, mercek."
-      ]
+      "image": "g9-fizik-bilimi-alt-dallar-aciklama-1.png",
+      "body": "**Mekanik** (görsel 1 ve 11): Kuvvet, hareket ve denge. Rampadan inen top, dengedeki tahterevalli, köprü.\n\n**Elektromanyetizma** (görsel 6 ve 10): Elektrik yükleri, akım, mıknatıslar. Pusula, pille yanan ampul, motor.\n\n**Termodinamik** (görsel 4 ve 13): Isı, sıcaklık, ısının başka enerjilere dönüşmesi. Kaynayan su, eriyen buz.\n\n**Optik** (görsel 2 ve 15): Işığın yayılması, yansıması, kırılması ve renkler. Prizma, ayna, mercek."
     },
     {
-      "type": "steps",
+      "type": "imageText",
       "title": "Alt dallar ve çalışma alanları (2)",
-      "steps": [
-        "**Katı hâl fiziği** (görsel 3 ve 16): Katıların yapısı ve özellikleri, yarı iletkenler. Kristal, çip, LED.",
-        "**Atom fiziği** (görsel 8 ve 9): Elektronların atomdaki düzeni ve enerji düzeyleri. Gazlı lambanın ışığı, lazer.",
-        "**Nükleer fizik** (görsel 5 ve 14): Çekirdeğin yapısı, radyoaktiflik, çekirdek tepkimeleri. Nükleer santral.",
-        "**Yüksek enerji ve plazma fiziği** (görsel 7 ve 12): Temel parçacıklar ve plazma hâli. Hızlandırıcı, yıldırım."
-      ]
+      "image": "g9-fizik-bilimi-alt-dallar-aciklama-2.png",
+      "body": "**Katı hâl fiziği** (görsel 3 ve 16): Katıların yapısı ve özellikleri, yarı iletkenler. Kristal, çip, LED.\n\n**Atom fiziği** (görsel 8 ve 9): Elektronların atomdaki düzeni ve enerji düzeyleri. Gazlı lambanın ışığı, lazer.\n\n**Nükleer fizik** (görsel 5 ve 14): Çekirdeğin yapısı, radyoaktiflik, çekirdek tepkimeleri. Nükleer santral.\n\n**Yüksek enerji ve plazma fiziği** (görsel 7 ve 12): Temel parçacıklar ve plazma hâli. Hızlandırıcı, yıldırım."
     },
     {
       "type": "formula",

@@ -81,7 +81,16 @@ const cizicilar = {
     const kart = !paragraf.length ? "" : spot
       ? `<div class="sk ton spot-kart ${boy(paragraf.join("").length, 200, 330)}">${alanSimgesi()}<p class="spot-ilk">${satirIci(paragraf[0])}</p>${paragraf.slice(1).map((p) => `<p class="spot-diger">${satirIci(p)}</p>`).join("")}</div>`
       : `<div class="sk metin-kart ${boy(paragraf.join("").length, 330, 480)}">${paragraf.map((p) => `<p>${satirIci(p).replace(/\n/g, "<br>")}</p>`).join("")}</div>`;
-    return { html: `${baslik(s)}<div class="gorsel-metin ${spot ? "spot" : ""}">${resim(s.image, s.title, spot)}${kart}</div>` };
+    return {
+      html: `${baslik(s)}<div class="gorsel-metin ${spot ? "spot" : ""}">${resim(s.image, s.title, spot)}${kart}</div>`,
+      baglan(kok) {
+        // Çok yatay görsel (kolaj) yan yana sığmaz: metnin üstüne tam genişlikte yerleşir.
+        const im = kok.querySelector(".gorsel-kap img"), kap = kok.querySelector(".gorsel-metin");
+        if (!im || !kap || !kart) return;
+        const dene = () => { if (im.naturalHeight && im.naturalWidth / im.naturalHeight > 1.9) kap.classList.add("yatay"); };
+        im.complete ? dene() : im.addEventListener("load", dene, { once: true });
+      },
+    };
   },
 
   summary: (s) => ({ html: `${baslik({ title: s.title ?? "Özet" })}<ul class="ozet ${s.bullets.length >= 4 ? "iki" : ""} ${boy(s.bullets.join("").length, s.bullets.length >= 4 ? 330 : 500, 600)}">${s.bullets.map((b) => `<li class="sk">${ok("sag", 3.5)}<span>${satirIci(b)}</span></li>`).join("")}</ul>` }),

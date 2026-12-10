@@ -52,18 +52,21 @@ export function listeHtml({ unite, konular, secim, sorular, geri, bankaUnitesi }
 export function soruHtml(q, bankaUnitesi) {
   const oncul = q.statements?.length
     ? `<ul class="onculler">${q.statements.map((t, i) => `<li><b>${ROMEN[i] ?? i + 1}.</b><span>${satirIci(t)}</span></li>`).join("")}</ul>` : "";
-  let gorsel_ = "";
+  // Şekil solda (soruyla birlikte), grafik sağda (seçeneklerin üstünde); ikisi de varsa ikisi de gösterilir.
+  let gorsel_ = "", grafik_ = "";
   if (q.figure) gorsel_ = `<figure class="soru-sekil"><img src="${gorsel(`questions/${bankaUnitesi}/${q.figure.file}`)}" alt="${kac(q.figure.alt ?? "")}" loading="lazy"></figure>`;
-  else if (q.graph) { try { gorsel_ = `<div class="sk grafik-kart">${grafikHtml(q.graph)}</div>`; } catch { gorsel_ = ""; } }
-  return `<div class="soru-ust">${rozet(q)}${TUR[q.questionType] ? `<span class="soru-tur">${TUR[q.questionType]}</span>` : ""}</div>
+  if (q.graph) { try { grafik_ = `<div class="sk grafik-kart">${grafikHtml(q.graph)}</div>`; } catch { grafik_ = ""; } }
+  // İki sütun: solda soru (öykü, öncüller, kök, şekil), sağda seçenekler ve çözüm; dar ekranda alt alta.
+  return `<div class="soru-ikili"><div class="soru-sol"><div class="soru-ust">${rozet(q)}${TUR[q.questionType] ? `<span class="soru-tur">${TUR[q.questionType]}</span>` : ""}</div>
     ${q.story ? `<div class="sk soru-hikaye">${paragraflar(q.story)}</div>` : ""}
     ${oncul}
     <p class="soru-kok">${satirIci(q.stem)}</p>
     ${gorsel_}
-    <div class="secenekler">${q.options.map((o, i) => `<button class="secenek sk" data-i="${i}"><b>${"ABCDE"[i]}</b><span>${satirIci(o)}</span></button>`).join("")}</div>
+    <div class="adim-denetim"><button class="dugme" data-islem="cozum">Çözümü göster</button></div></div>
+    <div class="soru-sag">${grafik_}<div class="secenekler">${q.options.map((o, i) => `<button class="secenek sk" data-i="${i}"><b>${"ABCDE"[i]}</b><span>${satirIci(o)}</span></button>`).join("")}</div>
     <p class="soru-geri gizli" role="status"></p>
     <ol class="cozum">${(q.solutionSteps ?? []).map((a, i) => `<li class="adim sk gizli" data-no="${i + 1}"><span class="adim-metin">${satirIci(a)}</span></li>`).join("")}</ol>
-    <div class="adim-denetim"><button class="dugme" data-islem="cozum">Çözümü göster</button></div>`;
+</div></div>`;
 }
 
 /** Soru ekranının etkileşimi; { ileri, geri } kancası döner (ok tuşları önce çözüm adımlarını açar/kapatır). */
@@ -84,7 +87,9 @@ export function soruBaglan(kok, q) {
   };
   secenekler.forEach((b, i) => b.addEventListener("click", () => isaretle(i)));
   const aciklar = () => adimlar.filter((a) => !a.classList.contains("gizli"));
-  const guncelle = () => { dugme_.textContent = aciklar().length ? (aciklar().length < adimlar.length ? "Sonraki adım" : "") : "Çözümü göster"; dugme_.hidden = aciklar().length === adimlar.length && adimlar.length > 0; };
+  // Çözüm başlayınca yanlış seçenekler gizlenir: çözüm adımları aynı ekrana sığar (kaydırma yok).
+  const cozumDurumu = () => kok.classList.toggle("cozumde", aciklar().length > 0);
+  const guncelle = () => { cozumDurumu(); dugme_.textContent = aciklar().length ? (aciklar().length < adimlar.length ? "Sonraki adım" : "") : "Çözümü göster"; dugme_.hidden = aciklar().length === adimlar.length && adimlar.length > 0; };
   const ileriAdim = () => {
     const g = adimlar.find((a) => a.classList.contains("gizli"));
     if (!g) return false;

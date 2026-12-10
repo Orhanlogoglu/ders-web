@@ -1,0 +1,17 @@
+{
+  "ek": [
+    {
+      "sonra": "Doppler olayı",
+      "slayt": {
+        "type": "simulation",
+        "title": "Simülasyon: hareketli kaynakta dalga cepheleri",
+        "simulation": "dopplerEffect",
+        "start": {
+          "dalga": 0,
+          "hizSes": 0.3,
+          "frekans": 2
+        }
+      }
+    }
+  ]
+}
