@@ -515,3 +515,15 @@ table.adimli tr.simdiki td:first-child { box-shadow: inset 4px 0 0 var(--vurgu);
 .dn-soru { display: flex; flex-direction: column; gap: var(--s); max-height: max(320px, calc(480 * var(--u))); overflow: auto; }
 .dn-adim h4 { margin: 0 0 4px; font-size: max(16px, var(--f-ikincil)); color: var(--vurgu); }
 .dn-adim p { margin: 0; font-size: max(16px, var(--f-ikincil)); line-height: 1.38; }
+
+/* tahta kalemi */
+.kalem-kat { position: absolute; z-index: 20; }
+.kalem-kat[hidden] { display: none; }
+.kalem-tuval { display: block; touch-action: none; cursor: crosshair; }
+.kalem-bar { position: absolute; left: 50%; bottom: var(--s); transform: translateX(-50%); display: flex; align-items: center; gap: var(--xs); padding: var(--xs) var(--s); border-radius: 99px; background: var(--yuzey); border: var(--cizgi) solid var(--kenar); box-shadow: 0 4px 16px rgba(0,0,0,.14); }
+.kalem-bar button { width: max(36px, calc(48 * var(--u))); height: max(36px, calc(48 * var(--u))); border-radius: 50%; border: calc(3 * var(--u)) solid transparent; display: grid; place-items: center; background: transparent; color: var(--yazi2); cursor: pointer; padding: 0; }
+.kalem-bar button.kalem-renk { background: var(--k); background-clip: content-box; padding: calc(6 * var(--u)); }
+.kalem-bar button.secili { border-color: var(--vurgu); }
+.kalem-bar button:disabled { opacity: .35; cursor: default; }
+.kalem-bar .sg { width: 70%; height: 70%; }
+[data-islem="kalem"].secili { background: var(--vurgu); color: var(--vurgu-ustu); border-color: var(--vurgu); }

@@ -4,6 +4,7 @@ import { sorulariSec, listeHtml, soruHtml, soruBaglan } from "./sorular.js";
 import { slaytCiz } from "./slides/index.js";
 import { satirIci, kac } from "./richtext.js";
 import { ac as geriBildirimAc } from "./geribildirim.js";
+import { kalemKur } from "./kalem.js";
 import { sonDers, sonDersYaz, konuIlerleme, konuIlerlemeYaz } from "./state.js";
 import { alanRengi, alanSimgesi, DERS_SIMGELERI } from "./giris/tema.js";
 import { kapakDosyasi } from "./giris/kapaklar.js";
@@ -185,7 +186,7 @@ async function konuSayfasi(konuId, indeks) {
   ciz(`<div class="sunum-zemin"><div class="sunum" style="--alan:${alanRengi(alan)}">
     <header class="sunum-ust">${daireDugme("xmark", "Kapat", `href="${geri}"`)}
       <span class="sunum-simge">${simge(simgeAdi)}</span><span class="sunum-baslik">${satirIci(k.title)}</span>
-      <span class="sunum-ek">${rozet(s)}<button class="kapsul" data-islem="geri-bildirim">${simge("pencil")}<span>Geri bildirim</span></button></span></header>
+      <span class="sunum-ek">${rozet(s)}<button class="kapsul" data-islem="kalem" aria-pressed="false">${simge("scribble.variable")}<span>Tahtaya çiz</span></button><button class="kapsul" data-islem="geri-bildirim">${simge("pencil")}<span>Geri bildirim</span></button></span></header>
     <div class="sahne"><article class="slayt tur-${s.type}">${html}</article></div>
     <footer class="sunum-alt">
       <button class="ok-dugme" data-git="${i - 1}" aria-label="Önceki slayt" ${i === 0 ? "disabled" : ""}>${ok("sol")}</button>
@@ -193,6 +194,7 @@ async function konuSayfasi(konuId, indeks) {
       <button class="ok-dugme birincil" data-git="${i + 1}" aria-label="Sonraki slayt" ${i === n - 1 ? "disabled" : ""}>${ok("sag")}</button></footer></div></div>`, d.renk, "sunum-sayfasi");
   kanca?.temizle?.();
   kanca = baglan?.(uygulama.querySelector(".slayt")) ?? null;
+  kalemKur(uygulama.querySelector(".sunum"));
   // Önceki slayta dönülünce adımlı slayt iPad'deki gibi tamamen açık gelir.
   if (sonSlayt.konu === konuId && sonSlayt.i === i + 1) kanca?.hepsiniAc?.();
   sonSlayt = { konu: konuId, i };
@@ -285,7 +287,7 @@ async function soruSayfasi(uniteId, indeks) {
   ciz(`<div class="sunum-zemin"><div class="sunum" style="--alan:${alanRengi(alan)}">
     <header class="sunum-ust">${daireDugme("xmark", "Soru listesi", `href="${geri}"`)}
       <span class="sunum-simge">${simge("questionmark.circle.fill")}</span><span class="sunum-baslik">${satirIci(konuAdi)}</span>
-      <span class="sunum-ek"><button class="kapsul" data-islem="geri-bildirim">${simge("pencil")}<span>Geri bildirim</span></button></span></header>
+      <span class="sunum-ek"><button class="kapsul" data-islem="kalem" aria-pressed="false">${simge("scribble.variable")}<span>Tahtaya çiz</span></button><button class="kapsul" data-islem="geri-bildirim">${simge("pencil")}<span>Geri bildirim</span></button></span></header>
     <div class="sahne"><article class="slayt tur-bankaSorusu">${soruHtml(q, k.b)}</article></div>
     <footer class="sunum-alt">
       <button class="ok-dugme" data-git="${i - 1}" aria-label="Önceki soru" ${i === 0 ? "disabled" : ""}>${ok("sol")}</button>
@@ -293,6 +295,7 @@ async function soruSayfasi(uniteId, indeks) {
       <button class="ok-dugme birincil" data-git="${i + 1}" aria-label="Sonraki soru" ${i === n - 1 ? "disabled" : ""}>${ok("sag")}</button></footer></div></div>`, d.renk, "sunum-sayfasi");
   kanca?.temizle?.();
   kanca = soruBaglan(uygulama.querySelector(".slayt"), q);
+  kalemKur(uygulama.querySelector(".sunum"));
   uygulama.querySelector('[data-islem="geri-bildirim"]').addEventListener("click", () => geriBildirimAc({
     ders: d.ad, sinif: k.konum.sinif.title, konu: `Soru bankası: ${konuAdi}`, slayt: i + 1, toplam: n,
     baslik: q.id, adres: location.href,

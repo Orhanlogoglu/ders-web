@@ -71,6 +71,9 @@ const ICERIK = {
   hourglass: L("M6.5 3h11M6.5 21h11M7.5 3c0 5 4.5 6 4.5 9s-4.5 4-4.5 9M16.5 3c0 5-4.5 6-4.5 9s4.5 4 4.5 9"),
   photo: `<rect x="3" y="4.5" width="18" height="15" rx="2.5"/>` + L("M3 16l5-5 4 4 3-3 6 5") + C(15.5, 9, 1.4),
   pencil: L("M16 4l4 4L8 20H4v-4z"),
+  "scribble.variable": L("M3 17c3-9 5-9 6-3s3 6 6-2 4-6 6-3"),
+  eraser: L("M9 20h11M5.5 15.5l9-9a2 2 0 0 1 2.8 0l2.2 2.2a2 2 0 0 1 0 2.8L12 20H8z"),
+  "trash": L("M4 7h16M9 7V4h6v3M6.5 7l1 13h9l1-13"),
 };
 
 /** SF Symbols adına karşılık gelen SVG işaretlemesi; bilinmeyen ad için nokta. */
