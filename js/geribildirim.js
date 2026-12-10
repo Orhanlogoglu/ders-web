@@ -1,11 +1,13 @@
 import { kac } from "./richtext.js";
 
-// Geri bildirim: her slaytta bir düğme. Sunucu yoktur; mesaj paylaşım menüsüyle (WhatsApp, e-posta, mesaj…)
-// ya da panoya kopyalanarak gider. Bir Google Form bağlanırsa form açılır ve konu/slayt bilgisi önceden doldurulur.
-// Form bağlamak için aşağıdaki ayarı doldurun (adres ve alan kimlikleri Google Form "Önceden doldurulmuş bağlantı"dan alınır).
+// Geri bildirim: her slaytta bir düğme. Sunucu yoktur.
+// FORM doluysa mesaj arka planda Google Form'a gönderilir (kullanıcı bir şey yapıştırmaz, hesap gerekmez).
+// FORM boşsa ya da gönderim ağ hatasıyla düşerse mesaj paylaşım menüsüyle (WhatsApp, e-posta…) ya da panoya kopyalanarak gider.
+// Form bağlamak için: formu açın → ⋮ → "Önceden doldurulmuş bağlantı al" → üç alanı doldurup bağlantıyı alın;
+// adres "…/viewform" ile biter, alan kimlikleri bağlantıdaki entry.123456 değerleridir.
 export const FORM = {
-  adres: "", // örn. "https://docs.google.com/forms/d/e/1FAIpQLS.../viewform"
-  alanlar: { slayt: "", tur: "", mesaj: "" }, // örn. { slayt: "entry.123456", tur: "entry.234567", mesaj: "entry.345678" }
+  adres: "https://docs.google.com/forms/d/e/1FAIpQLSfBPDewnY7_nIprJafy7qB-GCQOFN6RfdtSYkQRjiiqQ0xO7A/viewform",
+  alanlar: { slayt: "entry.967513734", tur: "entry.142008020", mesaj: "entry.1725450503" },
 };
 
 export const TURLER = ["Yanlış bilgi", "Anlaşılmıyor", "Eksik var", "Görsel/yerleşim sorunu", "Öneri", "Beğendim"];
@@ -14,15 +16,20 @@ export function metin({ ders, sinif, konu, slayt, toplam, baslik, tur, mesaj, ad
   return [`[${ders} · ${sinif}] ${konu}`, `Slayt ${slayt}/${toplam}: ${baslik}`, `Tür: ${tur}`, mesaj ? `Not: ${mesaj}` : "", adres].filter(Boolean).join("\n");
 }
 
-function formAdresi(b, tamMetin) {
-  if (!FORM.adres) return null;
-  const u = new URL(FORM.adres);
-  u.searchParams.set("usp", "pp_url");
-  const yaz = (anahtar, deger) => FORM.alanlar[anahtar] && u.searchParams.set(FORM.alanlar[anahtar], deger);
-  yaz("slayt", `${b.konu} — slayt ${b.slayt}/${b.toplam} (${b.baslik}) ${b.adres}`);
-  yaz("tur", b.tur);
-  yaz("mesaj", b.mesaj);
-  return u.href;
+/** Form tam bağlıysa mesajı formun cevap adresine sessizce gönderir; gönderildi sayılırsa true. */
+async function formaGonder(b) {
+  const { adres, alanlar } = FORM;
+  if (!adres || !alanlar.slayt || !alanlar.tur || !alanlar.mesaj) return false;
+  const cevap = adres.replace(/\/(viewform|prefill)(\?.*)?$/, "/formResponse");
+  const govde = new URLSearchParams();
+  govde.set(alanlar.slayt, `${b.ders} · ${b.sinif} · ${b.konu} — slayt ${b.slayt}/${b.toplam} (${b.baslik}) ${b.adres}`);
+  govde.set(alanlar.tur, b.tur);
+  govde.set(alanlar.mesaj, b.mesaj || "(not yazılmadı)");
+  try {
+    // no-cors: Google yanıtı okunamaz (opak); ağ hatası yoksa gönderilmiş kabul edilir.
+    await fetch(cevap, { method: "POST", mode: "no-cors", body: govde, keepalive: true });
+    return true;
+  } catch { return false; }
 }
 
 /** Diyalogu açar; gönderilince form ya da paylaşım/kopyalama yoluyla iletir. */
@@ -43,8 +50,10 @@ export function ac(bilgi) {
     e.preventDefault();
     const b = { ...bilgi, tur: form.tur.value, mesaj: form.mesaj.value.trim() };
     const tam = metin(b);
-    const adres = formAdresi(b, tam);
-    if (adres) { window.open(adres, "_blank", "noopener"); d.close(); return; }
+    if (await formaGonder(b)) {
+      form.innerHTML = '<h3>Teşekkürler!</h3><p class="durum">Geri bildiriminiz iletildi.</p><div class="dugmeler"><button class="dugme" value="iptal">Kapat</button></div>';
+      return;
+    }
     try {
       if (navigator.share) { await navigator.share({ title: "Geri bildirim", text: tam }); d.close(); return; }
     } catch (err) {
