@@ -1,3 +1,7 @@
+@font-face { font-family: "Comfortaa"; src: url("../fonts/Comfortaa-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Comfortaa"; src: url("../fonts/Comfortaa-Medium.ttf") format("truetype"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "Comfortaa"; src: url("../fonts/Comfortaa-SemiBold.ttf") format("truetype"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "Comfortaa"; src: url("../fonts/Comfortaa-Bold.ttf") format("truetype"); font-weight: 700; font-display: swap; }
 /* Web arayüzü, iPad uygulamasının görünüşünü taşır (FizikKit/Sources/FizikTheme/Theme.swift, yalnızca açık tema).
    Tasarım boyutu 1180×820 pt yatay. --u = 1 pt'in ekrandaki karşılığı: genişlik/1180 ile yükseklik/820'nin küçüğü,
    .6…1.5 px aralığında. Bütün yazı boyları ve boşluklar pt değerlerinin --u katıdır (ör. gövde 28 pt = calc(28*var(--u))). */
@@ -18,7 +22,7 @@
   --dokunma: max(44px, calc(60 * var(--u))); --gezinme: max(52px, calc(72 * var(--u)));
   --koseler: calc(24 * var(--u)); --cizgi: calc(1.5 * var(--u)); --kart-kose: calc(20 * var(--u)); --kart-ic: calc(20 * var(--u));
   --vurgu-cizgi: calc(3 * var(--u)); --gorsel-kose: calc(16 * var(--u)); --serit: calc(8 * var(--u));
-  --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Inter", "Segoe UI", system-ui, Roboto, "Helvetica Neue", sans-serif;
+  --font: "Comfortaa", -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Inter", "Segoe UI", system-ui, Roboto, "Helvetica Neue", sans-serif;
   --sayi: "SF Pro Text", -apple-system, "Inter", system-ui, sans-serif;
   --yay: cubic-bezier(.3, 1.25, .5, 1);
 }
