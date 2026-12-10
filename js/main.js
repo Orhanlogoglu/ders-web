@@ -280,6 +280,7 @@ async function bankaSayfasi(uniteId) {
         <button class="daire-dugme kucuk" data-islem="yakin-azalt" aria-label="Küçült" ${k.yakin <= 0.6 ? "disabled" : ""}>−</button><span class="kitap-yuzde">%${Math.round(k.yakin * 100)}</span><button class="daire-dugme kucuk" data-islem="yakin-art" aria-label="Büyüt" ${k.yakin >= 2 ? "disabled" : ""}>+</button>
         <span class="ayrac"></span>
         <label class="kitap-adet">Sayfada <select data-islem="adet">${[2, 4, 6, 8].map((n) => `<option ${n === k.adet ? "selected" : ""}>${n}</option>`).join("")}</select> soru</label>
+        <button class="kapsul" data-islem="yazdir" title="Bütün sayfaları kâğıda yazdır (tarayıcıdan PDF olarak da kaydedebilirsiniz)">Yazdır</button>
         <button class="kapsul ${k.cevaplar ? "secili" : ""}" data-islem="cevaplar" aria-pressed="${k.cevaplar}">${k.cevaplar ? "Cevapları gizle" : "Cevapları göster"}</button></div>` };
     }
     kap.innerHTML = listeHtml({ unite: uniteId, konular: k.konular, secim: k.secim, sorular: k.sorular, etkinlikler, panelAcik: k.panelAcik, gorunum: k.gorunum, kitap, bankaUnitesi: k.b, yakin: k.yakin });
@@ -293,6 +294,19 @@ async function bankaSayfasi(uniteId) {
     kap.querySelector('[data-islem="yakin-azalt"]')?.addEventListener("click", () => { k.yakin = Math.max(0.6, +(k.yakin - 0.1).toFixed(2)); goster(); });
     kap.querySelector('[data-islem="yakin-art"]')?.addEventListener("click", () => { k.yakin = Math.min(2, +(k.yakin + 0.1).toFixed(2)); goster(); });
     kap.querySelector('select[data-islem="adet"]')?.addEventListener("change", (ev) => { const ilk = k.sayfa * k.adet; k.adet = +ev.target.value; k.sayfa = Math.floor(ilk / k.adet); goster(); });
+    kap.querySelector('[data-islem="yazdir"]')?.addEventListener("click", async () => {
+      // Süzgeçteki bütün sorular, seçilen "sayfada soru" sayısıyla sayfa sayfa; yalnızca yazdırma sırasında oluşturulur.
+      const T = Math.max(1, Math.ceil(k.sorular.length / k.adet));
+      const alan = document.createElement("div");
+      alan.id = "yazdir-alan";
+      alan.innerHTML = Array.from({ length: T }, (_, p) => kitapHtml(k.sorular, { sayfa: p, adet: k.adet, bankaUnitesi: k.b, baslik: `${k.konum.unite.title} · Soru bankası`, cevaplar: k.cevaplar, secilen: k.secilen, unite: uniteId }).html).join("").replace(/ loading="lazy"/g, "");
+      document.body.append(alan);
+      document.body.classList.add("yazdirma");
+      await Promise.all([...alan.querySelectorAll("img")].map((im) => (im.complete ? 0 : new Promise((r) => { im.onload = im.onerror = r; }))));
+      const bitir = () => { document.body.classList.remove("yazdirma"); alan.remove(); window.removeEventListener("afterprint", bitir); };
+      window.addEventListener("afterprint", bitir);
+      window.print();
+    });
     kap.querySelector('[data-islem="cevaplar"]')?.addEventListener("click", () => {
       k.cevaplar = !k.cevaplar;
       if (k.cevaplar) for (const s of k.sorular) { const i = k.secilen[s.q.id]; if (i !== undefined) soruSonucuYaz(s.q.id, i === s.q.answerIndex); }

@@ -692,3 +692,18 @@ table.adimli tr.simdiki td:first-child { box-shadow: inset 4px 0 0 var(--vurgu);
 .kitap-anahtar { margin-top: .6em; padding-top: .5em; border-top: 1px dashed var(--kenar); font-size: .9em; }
 .kitap-alt { text-align: center; color: var(--yazi2); font-size: .85em; margin-top: .6em; }
 @media (max-width: 860px) { .kitap-sutunlar { column-count: 1; } }
+
+/* yazdırma: yalnızca sayfa görünümünün bütün sayfaları; her kitap sayfası bir kâğıt */
+#yazdir-alan { display: none; }
+@media print {
+  @page { size: A4; margin: 12mm; }
+  body.yazdirma > *:not(#yazdir-alan) { display: none !important; }
+  body.yazdirma #yazdir-alan { display: block; font-size: 10.5pt; color: #000; }
+  body.yazdirma .kitap-sayfa { box-shadow: none; border: none; border-radius: 0; max-width: none; margin: 0; padding: 0; break-after: page; }
+  body.yazdirma .kitap-sayfa:last-child { break-after: auto; }
+  body.yazdirma .kitap-secenek { cursor: default; }
+  body.yazdirma .kitap-secenek.secili { background: none; border-color: transparent; }
+  body.yazdirma .kitap-no { color: #000; text-decoration: none; }
+  body.yazdirma .kitap-soru { margin-bottom: 8mm; }
+  body.yazdirma .kitap-metin .soru-sekil img { max-height: 55mm; }
+}
