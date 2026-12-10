@@ -49,6 +49,10 @@ export function ac(bilgi) {
   form.addEventListener("submit", async (e) => {
     if (e.submitter?.value !== "gonder") return; // Kapat: diyalog kendiliğinden kapanır
     e.preventDefault();
+    // Çift gönderimi önle: yavaş ağda tekrar basılan Gönder aynı mesajı defalarca yollamıştı.
+    const dugme = e.submitter;
+    if (dugme.disabled) return;
+    dugme.disabled = true; dugme.textContent = "Gönderiliyor…";
     const b = { ...bilgi, tur: form.tur.value, mesaj: form.mesaj.value.trim() };
     const tam = metin(b);
     if (await formaGonder(b)) {
@@ -58,13 +62,14 @@ export function ac(bilgi) {
     try {
       if (navigator.share) { await navigator.share({ title: "Geri bildirim", text: tam }); d.close(); return; }
     } catch (err) {
-      if (err?.name === "AbortError") return;
+      if (err?.name === "AbortError") { dugme.disabled = false; dugme.textContent = "Gönder"; return; }
     }
     // Paylaşım menüsü yoksa (bilgisayar): metin hazır gösterilir, panoya kopyalama denenir.
     form.mesaj.value = tam;
     form.mesaj.select();
     const kopya = navigator.clipboard?.writeText(tam).then(() => true, () => false) ?? Promise.resolve(false);
     const oldu = await Promise.race([kopya, new Promise((r) => setTimeout(() => r(false), 1500))]);
+    dugme.disabled = false; dugme.textContent = "Gönder";
     durum.textContent = oldu
       ? "Mesaj panoya kopyalandı; mesaj uygulamanıza yapıştırıp gönderebilirsiniz."
       : "Metni kopyalayıp (Ctrl/Cmd+C) mesaj uygulamanıza yapıştırarak gönderebilirsiniz.";

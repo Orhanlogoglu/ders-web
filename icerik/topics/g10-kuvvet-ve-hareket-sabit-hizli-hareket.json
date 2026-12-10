@@ -264,7 +264,7 @@
       "lead": "Boyu 300 m olan bir yük treni 20 m/s, boyu 200 m olan bir yolcu treni 30 m/s sabit hızla paralel raylarda gidiyor. Trenler birbirini zıt yönde giderken kaç saniyede, aynı yönde giderken kaç saniyede tamamen geçer?",
       "leadKind": "question",
       "steps": [
-        "Geçişte kapanacak uzaklık: 300 m + 200 m = 500 m",
+        "Geçiş, trenler birbirine ilk kavuştuğu anda başlar, son vagonlar birbirini geçince biter (zıt yönde ön uçlar karşılaşınca, aynı yönde yolcu treninin ön ucu yük treninin arka ucuna ulaşınca başlar). Bu sürede kapanacak uzaklık: 300 m + 200 m = 500 m",
         "Zıt yönde: uzaklık her saniye 30 m + 20 m = 50 m kapanır → *t* = 500 m / 50 m/s = 10 s",
         "Aynı yönde (yolcu treni arkadan gelir): her saniye 30 m − 20 m = 10 m kapanır → *t* = 500 m / 10 m/s = 50 s",
         "Sık hata: tren boylarını hiç almamak ya da yalnızca bir trenin boyunu almak."
@@ -469,8 +469,9 @@
           }
         ],
         "shadeArea": false,
-        "xStep": 2,
-        "note": "4–8 s arasında doğru daha az eğimli: hız 6 m/s'den 4 m/s'ye inmiş, sonra yeniden 6 m/s olmuş."
+        "xStep": 4,
+        "note": "4–8 s arasında doğru daha az eğimli: hız 6 m/s'den 4 m/s'ye inmiş, sonra yeniden 6 m/s olmuş.",
+        "yStep": 8
       }
     },
     {
@@ -524,7 +525,7 @@
       "type": "writtenQuestion",
       "title": "Yazılı Soru 2",
       "difficulty": "standard",
-      "question": "Doğrusal yolda hareket eden bir robotun konum–zaman grafiği verilmiştir.\na) Robotun 0–4 s, 4–8 s ve 8–12 s aralıklarındaki hızlarını yönleriyle birlikte hesaplayın.\nb) 0–12 s aralığında robotun aldığı toplam yolu ve net yer değiştirmesini bulun.",
+      "question": "Doğrusal yolda hareket eden bir robotun konum–zaman grafiği verilmiştir.\na) Robotun 0–4 s, 4–8 s ve 8–12 s aralıklarındaki hızlarını yönleriyle hesaplayın.\nb) 0–12 s aralığında robotun aldığı toplam yolu ve net yer değiştirmesini bulun.",
       "graph": {
         "kind": "line",
         "xLabel": "Zaman (s)",
