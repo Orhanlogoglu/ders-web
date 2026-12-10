@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="430" fill="#FFFFFF"/>
+<rect x="20" y="10" width="840" height="66" rx="0" fill="#EFEBE2" stroke="none" stroke-width="0"/>
+<text x="110.0" y="56" font-size="38" text-anchor="middle" fill="#151B26">Deneme</text>
+<text x="300.0" y="56" font-size="38" text-anchor="middle" fill="#151B26"><tspan font-style="italic">q</tspan>₁ (μC)</text>
+<text x="510.0" y="56" font-size="38" text-anchor="middle" fill="#151B26"><tspan font-style="italic">q</tspan>₂ (μC)</text>
+<text x="740.0" y="56" font-size="38" text-anchor="middle" fill="#151B26"><tspan font-style="italic">d</tspan> (cm)</text>
+<line x1="20" y1="76" x2="860" y2="76" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<text x="110.0" y="124" font-size="38" text-anchor="middle" fill="#151B26">1</text>
+<text x="300.0" y="124" font-size="38" text-anchor="middle" fill="#151B26">2</text>
+<text x="510.0" y="124" font-size="38" text-anchor="middle" fill="#151B26">3</text>
+<text x="740.0" y="124" font-size="38" text-anchor="middle" fill="#151B26">10</text>
+<line x1="20" y1="144" x2="860" y2="144" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<text x="110.0" y="192" font-size="38" text-anchor="middle" fill="#151B26">2</text>
+<text x="300.0" y="192" font-size="38" text-anchor="middle" fill="#151B26">4</text>
+<text x="510.0" y="192" font-size="38" text-anchor="middle" fill="#151B26">3</text>
+<text x="740.0" y="192" font-size="38" text-anchor="middle" fill="#151B26">10</text>
+<line x1="20" y1="212" x2="860" y2="212" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<text x="110.0" y="260" font-size="38" text-anchor="middle" fill="#151B26">3</text>
+<text x="300.0" y="260" font-size="38" text-anchor="middle" fill="#151B26">4</text>
+<text x="510.0" y="260" font-size="38" text-anchor="middle" fill="#151B26">6</text>
+<text x="740.0" y="260" font-size="38" text-anchor="middle" fill="#151B26">10</text>
+<line x1="20" y1="280" x2="860" y2="280" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<text x="110.0" y="328" font-size="38" text-anchor="middle" fill="#151B26">4</text>
+<text x="300.0" y="328" font-size="38" text-anchor="middle" fill="#151B26">4</text>
+<text x="510.0" y="328" font-size="38" text-anchor="middle" fill="#151B26">6</text>
+<text x="740.0" y="328" font-size="38" text-anchor="middle" fill="#151B26">20</text>
+<line x1="20" y1="348" x2="860" y2="348" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<text x="110.0" y="396" font-size="38" text-anchor="middle" fill="#151B26">5</text>
+<text x="300.0" y="396" font-size="38" text-anchor="middle" fill="#151B26">2</text>
+<text x="510.0" y="396" font-size="38" text-anchor="middle" fill="#151B26">6</text>
+<text x="740.0" y="396" font-size="38" text-anchor="middle" fill="#151B26">20</text>
+<line x1="20" y1="416" x2="860" y2="416" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<line x1="20" y1="10" x2="860" y2="10" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+</svg>

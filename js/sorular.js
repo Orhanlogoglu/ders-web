@@ -56,15 +56,17 @@ export function soruHtml(q, bankaUnitesi) {
   let gorsel_ = "", grafik_ = "";
   if (q.figure) gorsel_ = `<figure class="soru-sekil"><img src="${gorsel(`questions/${bankaUnitesi}/${q.figure.file}`)}" alt="${kac(q.figure.alt ?? "")}" loading="lazy"></figure>`;
   if (q.graph) { try { grafik_ = `<div class="sk grafik-kart">${grafikHtml(q.graph)}</div>`; } catch { grafik_ = ""; } }
-  // İki sütun: solda soru (öykü, öncüller, kök, şekil), sağda seçenekler ve çözüm; dar ekranda alt alta.
-  return `<div class="soru-ikili"><div class="soru-sol"><div class="soru-ust">${rozet(q)}${TUR[q.questionType] ? `<span class="soru-tur">${TUR[q.questionType]}</span>` : ""}</div>
-    ${q.story ? `<div class="sk soru-hikaye">${paragraflar(q.story)}</div>` : ""}
+  // İki sütun: solda büyük soru kartı (öykü, öncüller, kök, şekil ve grafik), sağda seçenekler, geri bildirim ve çözüm;
+  // dar ekranda alt alta. Bütün görseller soru kartında: seçenekler sağda tam yükseklikte kullanılır.
+  const gorseller = gorsel_ || grafik_ ? `<div class="soru-gorseller ${gorsel_ && grafik_ ? "cift" : ""}">${gorsel_}${grafik_}</div>` : "";
+  return `<div class="soru-ikili"><section class="soru-kart-buyuk"><div class="soru-ust">${rozet(q)}${TUR[q.questionType] ? `<span class="soru-tur">${TUR[q.questionType]}</span>` : ""}</div>
+    ${q.story ? `<div class="soru-hikaye">${paragraflar(q.story)}</div>` : ""}
     ${oncul}
     <p class="soru-kok">${satirIci(q.stem)}</p>
-    ${gorsel_}
-    <div class="adim-denetim"><button class="dugme" data-islem="cozum">Çözümü göster</button></div></div>
-    <div class="soru-sag">${grafik_}<div class="secenekler">${q.options.map((o, i) => `<button class="secenek sk" data-i="${i}"><b>${"ABCDE"[i]}</b><span>${satirIci(o)}</span></button>`).join("")}</div>
+    ${gorseller}</section>
+    <div class="soru-sag"><div class="secenekler">${q.options.map((o, i) => `<button class="secenek sk" data-i="${i}"><b>${"ABCDE"[i]}</b><span>${satirIci(o)}</span></button>`).join("")}</div>
     <p class="soru-geri gizli" role="status"></p>
+    <div class="adim-denetim"><button class="dugme" data-islem="cozum">Çözümü göster</button></div>
     <ol class="cozum">${(q.solutionSteps ?? []).map((a, i) => `<li class="adim sk gizli" data-no="${i + 1}"><span class="adim-metin">${satirIci(a)}</span></li>`).join("")}</ol>
 </div></div>`;
 }

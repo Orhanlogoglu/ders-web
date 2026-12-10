@@ -548,3 +548,20 @@ table.adimli tr.simdiki td:first-child { box-shadow: inset 4px 0 0 var(--vurgu);
 .kalem-bar button:disabled { opacity: .35; cursor: default; }
 .kalem-bar .sg { width: 70%; height: 70%; }
 [data-islem="kalem"].secili { background: var(--vurgu); color: var(--vurgu-ustu); border-color: var(--vurgu); }
+
+/* soru ekranı (yenilenen): büyük soru kartı + geniş seçenekler */
+.sahne[data-genis] .slayt.tur-bankaSorusu { max-width: calc(1320 * var(--u0)); }
+.soru-ikili { grid-template-columns: minmax(0, 1.12fr) minmax(0, .88fr); gap: var(--l); align-items: stretch; }
+.soru-kart-buyuk { display: flex; flex-direction: column; gap: var(--m); background: var(--yuzey); border: var(--cizgi) solid var(--kenar); border-radius: var(--kart-kose); padding: calc(var(--kart-ic) * 1.15); min-width: 0; }
+.soru-kart-buyuk .soru-hikaye { padding: 0 0 0 var(--m); border-left: calc(4 * var(--u)) solid color-mix(in srgb, var(--alan, var(--vurgu)) 45%, transparent); font-size: var(--f-govde); line-height: 1.45; color: var(--yazi); }
+.soru-kart-buyuk .soru-kok { font-size: calc(var(--f-govde) * 1.05); line-height: 1.4; }
+.soru-gorseller { display: grid; gap: var(--m); align-content: start; flex: 1; min-height: 0; justify-items: center; }
+.soru-gorseller.cift { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.soru-gorseller .soru-sekil img { max-height: calc(300 * var(--u)); }
+.soru-gorseller .grafik-kart { width: 100%; padding: calc(var(--kart-ic) * .6); }
+.soru-sag { gap: var(--s); }
+.soru-ikili .secenekler { gap: calc(var(--s) * .8); }
+.soru-ikili .secenek { font-size: calc(var(--f-govde) * .94); padding: calc(9 * var(--u)) var(--m); }
+.soru-ikili .secenek b { width: calc(48 * var(--u)); height: calc(48 * var(--u)); }
+.soru-sag .adim-denetim .dugme { width: 100%; justify-content: center; min-height: max(44px, calc(56 * var(--u))); }
+@media (max-width: 760px) { .soru-gorseller.cift { grid-template-columns: minmax(0, 1fr); } }

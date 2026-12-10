@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="440" fill="#FFFFFF"/>
+<rect x="250" y="70" width="24" height="340" rx="0" fill="#4A5464" stroke="none" stroke-width="0"/>
+<rect x="626" y="70" width="24" height="340" rx="0" fill="#4A5464" stroke="none" stroke-width="0"/>
+<text x="262" y="55" font-size="48" text-anchor="middle" fill="#151B26">+</text>
+<text x="638" y="55" font-size="48" text-anchor="middle" fill="#151B26">−</text>
+<line x1="290" y1="130" x2="594.0" y2="130.0" stroke="#4A5464" stroke-width="4" stroke-linecap="round"/>
+<polygon points="610.0,130.0 594.0,138.8 594.0,121.2" fill="#4A5464"/>
+<line x1="290" y1="200" x2="594.0" y2="200.0" stroke="#4A5464" stroke-width="4" stroke-linecap="round"/>
+<polygon points="610.0,200.0 594.0,208.8 594.0,191.2" fill="#4A5464"/>
+<line x1="290" y1="370" x2="594.0" y2="370.0" stroke="#4A5464" stroke-width="4" stroke-linecap="round"/>
+<polygon points="610.0,370.0 594.0,378.8 594.0,361.2" fill="#4A5464"/>
+<text x="450" y="108" font-size="40" text-anchor="middle" fill="#4A5464"><tspan font-style="italic">E</tspan></text>
+<circle cx="450" cy="285" r="30" fill="#DCE8FA" stroke="#0066E6" stroke-width="4"/>
+<line x1="435" y1="285" x2="465" y2="285" stroke="#151B26" stroke-width="6" stroke-linecap="round"/>
+<text x="510" y="298" font-size="40" text-anchor="start" fill="#151B26">−<tspan font-style="italic">q</tspan></text>
+</svg>

@@ -766,7 +766,7 @@
 "karma": 10
 },
 "g11-elektrik": {
-"g11-elektrik-elektriksel-kuvvet": 23,
+"g11-elektrik-elektriksel-kuvvet": 45,
 "g11-elektrik-induksiyon-akimi": 19,
 "g11-elektrik-manyetik-alan-ve-manyetik-kuvvet": 24,
 "g11-elektrik-transformatorler": 19,
@@ -878,15 +878,83 @@
 "karma": 10,
 "m10-istatistik-iki-yonlu-tablo": 20
 },
+"m10-nicelikler": {
+"karma": 10,
+"m10-fonksiyon-denklem-esitsizlik": 20,
+"m10-fonksiyon-karesel-ve-ters": 20,
+"m10-fonksiyon-rasyonel": 20,
+"m10-fonksiyon-temel-ozellikler": 20
+},
 "m10-olasilik": {
 "karma": 10,
 "m10-olasilik-kosullu-ve-bayes": 20
+},
+"m10-sayilar": {
+"karma": 10,
+"m10-sayilar-bolunebilme": 20,
+"m10-sayilar-ebob-ekok": 20
 },
 "m10-sayma-algoritma": {
 "karma": 10,
 "m10-algoritma-cebirsel-islemler": 20,
 "m10-sayma-kombinasyon-binom": 20,
 "m10-sayma-permutasyon": 20
+},
+"m11-fonksiyon-islemleri": {
+"karma": 10,
+"m11-fonksiyon-bileske": 20
+},
+"m11-geometri": {
+"karma": 10,
+"m11-geometri-cokgenler": 20,
+"m11-geometri-ozel-dortgenler": 20
+},
+"m11-istatistik": {
+"karma": 10,
+"m11-istatistik-korelasyon": 20
+},
+"m11-trigonometri": {
+"karma": 10,
+"m11-trig-denklemler": 20,
+"m11-trig-fonksiyon-grafikler": 20
+},
+"m11-ustel-logaritma": {
+"karma": 10,
+"m11-logaritma-ve-denklemler": 20,
+"m11-ustel-fonksiyonlar": 20
+},
+"m12-cember-analitik": {
+"karma": 10,
+"m12-cember-denklemi": 20,
+"m12-cember-dogru-durumlari": 20
+},
+"m12-diziler": {
+"karma": 10,
+"m12-diziler-aritmetik": 20,
+"m12-diziler-geometrik": 20
+},
+"m12-donusumler": {
+"karma": 10,
+"m12-donusumler-analitik": 20
+},
+"m12-ileri-trigonometri": {
+"karma": 10,
+"m12-trig-ileri-denklemler": 20,
+"m12-trig-toplam-fark-iki-kat": 20
+},
+"m12-integral": {
+"karma": 10,
+"m12-integral-belirli-ve-alan": 20,
+"m12-integral-belirsiz": 20
+},
+"m12-limit-turev": {
+"karma": 10,
+"m12-limit-ve-sureklilik": 20,
+"m12-turev-ve-uygulamalari": 20
+},
+"m12-ustel-logaritma": {
+"karma": 10,
+"m12-ustel-logaritma-tekrar": 20
 },
 "m9-algoritma-ve-bilisim": {
 "karma": 10,
