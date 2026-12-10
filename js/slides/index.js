@@ -121,11 +121,25 @@ const cizicilar = {
         <div class="adim-denetim" ${s.steps.length < 2 ? "hidden" : ""}>${ipucu("Sonraki adım", "sonraki-adim")}</div>`,
       baglan(kok) {
         const dugme = kok.querySelector('[data-islem="sonraki-adim"]');
-        dugme?.addEventListener("click", () => {
+        const ac = () => {
           const g = kok.querySelector(".adim.gizli");
-          g?.classList.remove("gizli");
-          if (!kok.querySelector(".adim.gizli")) dugme.closest(".adim-denetim").hidden = true;
-        });
+          if (!g) return false;
+          g.classList.remove("gizli");
+          if (!kok.querySelector(".adim.gizli")) dugme?.closest(".adim-denetim")?.setAttribute("hidden", "");
+          return true;
+        };
+        dugme?.addEventListener("click", ac);
+        // İleri oku önce adımları açar, hepsi açılınca sonraki slayta geçer; geri oku adımları sondan kapatır (iPad gibi).
+        return {
+          ileri: ac,
+          geri() {
+            const acik = [...kok.querySelectorAll(".adim:not(.gizli)")];
+            if (acik.length <= 1) return false;
+            acik.at(-1).classList.add("gizli");
+            dugme?.closest(".adim-denetim")?.removeAttribute("hidden");
+            return true;
+          },
+        };
       },
     };
   },
@@ -182,6 +196,18 @@ const cizicilar = {
         kok.querySelector(".yanit").classList.remove("gizli");
         dugme.hidden = true;
       });
+      const yanit = kok.querySelector(".yanit");
+      return {
+        ileri() { if (dugme.hidden) return false; dugme.click(); return true; },
+        geri() {
+          if (!yanit.classList.contains("gizli")) { yanit.classList.add("gizli"); dugme.hidden = false; dugme.textContent = "Cevabı göster"; return true; }
+          const acik = [...kok.querySelectorAll(".cozum .adim:not(.gizli)")];
+          if (!acik.length) return false;
+          acik.at(-1).classList.add("gizli");
+          dugme.textContent = acik.length > 1 ? "Sonraki adım" : "Çözümü göster";
+          return true;
+        },
+      };
     },
   }),
 
