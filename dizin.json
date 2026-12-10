@@ -767,10 +767,10 @@
 },
 "g11-elektrik": {
 "g11-elektrik-elektriksel-kuvvet": 49,
-"g11-elektrik-induksiyon-akimi": 19,
+"g11-elektrik-induksiyon-akimi": 45,
 "g11-elektrik-manyetik-alan-ve-manyetik-kuvvet": 41,
-"g11-elektrik-transformatorler": 19,
-"karma": 10
+"g11-elektrik-transformatorler": 44,
+"karma": 32
 },
 "g11-kuvvet-ve-hareket": {
 "g11-kuvvet-ve-hareket-duzgun-cembersel-hareket": 19,

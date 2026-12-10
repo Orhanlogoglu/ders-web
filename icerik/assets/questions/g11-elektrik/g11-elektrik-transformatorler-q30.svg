@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" width="860" height="400" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="860" height="400" fill="#FFFFFF"/>
+<circle cx="85" cy="200" r="34" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<path d="M66.3,200 C75.7,175.7 80.3,175.7 85,200 S94.3,224.3 103.7,200" fill="none" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<path d="M20,200 L51,200" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M119,200 L150,200" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20,40 L20,360" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M150,170 L150,230" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="85" y="286" font-size="38" text-anchor="middle" fill="#151B26"><tspan font-style="italic">V</tspan></text>
+<path d="M330,63 A14,14 0 0 0 330,91 A14,14 0 0 0 330,119 A14,14 0 0 0 330,147" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<path d="M430,63 A14,14 0 0 1 430,91 A14,14 0 0 1 430,119 A14,14 0 0 1 430,147" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="374" y1="57" x2="374" y2="153" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="386" y1="57" x2="386" y2="153" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<path d="M330,253 A14,14 0 0 0 330,281 A14,14 0 0 0 330,309 A14,14 0 0 0 330,337" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<path d="M430,253 A14,14 0 0 1 430,281 A14,14 0 0 1 430,309 A14,14 0 0 1 430,337" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="374" y1="247" x2="374" y2="343" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="386" y1="247" x2="386" y2="343" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<path d="M20,40 L330,40 L330,63" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M150,170 L330,170 L330,147" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M150,230 L330,230 L330,253" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20,360 L330,360 L330,337" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M430,63 L430,40 L720,40 L720,63" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M430,147 L430,170 L720,170 L720,147" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="702.0" y="63.0" width="36" height="84" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<path d="M430,253 L430,230 L720,230 L720,253" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M430,337 L430,360 L720,360 L720,337" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="702.0" y="253.0" width="36" height="84" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<text x="380" y="45" font-size="38" text-anchor="middle" fill="#151B26" font-weight="bold"><tspan>X</tspan></text>
+<text x="380" y="235" font-size="38" text-anchor="middle" fill="#151B26" font-weight="bold"><tspan>Y</tspan></text>
+<text x="300" y="118" font-size="38" text-anchor="end" fill="#151B26"><tspan font-style="italic">N</tspan></text>
+<text x="460" y="118" font-size="38" text-anchor="start" fill="#151B26"><tspan>2</tspan><tspan font-style="italic">N</tspan></text>
+<text x="300" y="308" font-size="38" text-anchor="end" fill="#151B26"><tspan>2</tspan><tspan font-style="italic">N</tspan></text>
+<text x="460" y="308" font-size="38" text-anchor="start" fill="#151B26"><tspan font-style="italic">N</tspan></text>
+<text x="762" y="118" font-size="38" text-anchor="start" fill="#151B26"><tspan>2</tspan><tspan font-style="italic">R</tspan></text>
+<text x="762" y="308" font-size="38" text-anchor="start" fill="#151B26"><tspan font-style="italic">R</tspan><tspan>/2</tspan></text>
+</svg>

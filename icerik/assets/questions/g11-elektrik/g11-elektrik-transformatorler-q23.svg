@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 910 340" width="910" height="340" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="910" height="340" fill="#FFFFFF"/>
+<circle cx="100" cy="165" r="34" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<path d="M81.3,165 C90.7,140.7 95.3,140.7 100,165 S109.3,189.3 118.7,165" fill="none" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<path d="M206,109 A14,14 0 0 0 206,137 A14,14 0 0 0 206,165 A14,14 0 0 0 206,193 A14,14 0 0 0 206,221" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<path d="M294,109 A14,14 0 0 1 294,137 A14,14 0 0 1 294,165 A14,14 0 0 1 294,193 A14,14 0 0 1 294,221" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="244" y1="103" x2="244" y2="227" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="256" y1="103" x2="256" y2="227" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<path d="M606,109 A14,14 0 0 0 606,137 A14,14 0 0 0 606,165 A14,14 0 0 0 606,193 A14,14 0 0 0 606,221" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<path d="M694,109 A14,14 0 0 1 694,137 A14,14 0 0 1 694,165 A14,14 0 0 1 694,193 A14,14 0 0 1 694,221" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="644" y1="103" x2="644" y2="227" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="656" y1="103" x2="656" y2="227" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<path d="M100,131 L100,65 L206,65 L206,109" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M100,199 L100,265 L206,265 L206,221" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M294,109 L294,65 L435,65" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M525,65 L606,65 L606,109" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M294,221 L294,265 L606,265 L606,221" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="435.0" y="47.0" width="90" height="36" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<path d="M694,109 L694,65 L820,65 L820,135" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M694,221 L694,265 L820,265 L820,195" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="820" cy="165" r="30" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<line x1="798.787" y1="143.787" x2="841.213" y2="186.213" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<line x1="798.787" y1="186.213" x2="841.213" y2="143.787" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<text x="100" y="49" font-size="38" text-anchor="middle" fill="#151B26"><tspan>santral</tspan></text>
+<text x="480" y="127" font-size="38" text-anchor="middle" fill="#151B26"><tspan>hat</tspan></text>
+<text x="250" y="315" font-size="38" text-anchor="middle" fill="#151B26"><tspan>yükseltici</tspan></text>
+<text x="650" y="315" font-size="38" text-anchor="middle" fill="#151B26"><tspan>alçaltıcı</tspan></text>
+<text x="820" y="315" font-size="38" text-anchor="middle" fill="#151B26"><tspan>kullanıcı</tspan></text>
+</svg>

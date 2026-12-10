@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 380" width="700" height="380" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="700" height="380" fill="#FFFFFF"/>
+<rect x="10" y="10" width="680" height="350" fill="none" stroke="#151B26" stroke-width="3"/>
+<rect x="10" y="10" width="680" height="70" fill="#E6E2D8" stroke="#151B26" stroke-width="3"/>
+<line x1="100" y1="10" x2="100" y2="360" stroke="#151B26" stroke-width="2" stroke-linecap="round"/>
+<line x1="10" y1="80" x2="690" y2="80" stroke="#151B26" stroke-width="2" stroke-linecap="round"/>
+<line x1="10" y1="150" x2="690" y2="150" stroke="#151B26" stroke-width="2" stroke-linecap="round"/>
+<line x1="10" y1="220" x2="690" y2="220" stroke="#151B26" stroke-width="2" stroke-linecap="round"/>
+<line x1="10" y1="290" x2="690" y2="290" stroke="#151B26" stroke-width="2" stroke-linecap="round"/>
+<text x="55.0" y="57.6" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700"><tspan>No</tspan></text>
+<text x="395.0" y="57.6" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700"><tspan>Sistem</tspan></text>
+<text x="55.0" y="127.6" font-size="36" text-anchor="middle" fill="#151B26"><tspan>1</tspan></text>
+<text x="395.0" y="127.6" font-size="36" text-anchor="middle" fill="#151B26"><tspan>Uçak gövdesi (Faraday kafesi)</tspan></text>
+<text x="55.0" y="197.6" font-size="36" text-anchor="middle" fill="#151B26"><tspan>2</tspan></text>
+<text x="395.0" y="197.6" font-size="36" text-anchor="middle" fill="#151B26"><tspan>Vinç elektromıknatısı</tspan></text>
+<text x="55.0" y="267.6" font-size="36" text-anchor="middle" fill="#151B26"><tspan>3</tspan></text>
+<text x="395.0" y="267.6" font-size="36" text-anchor="middle" fill="#151B26"><tspan>Bisiklet dinamosu</tspan></text>
+<text x="55.0" y="337.6" font-size="36" text-anchor="middle" fill="#151B26"><tspan>4</tspan></text>
+<text x="395.0" y="337.6" font-size="36" text-anchor="middle" fill="#151B26"><tspan>Dağıtım transformatörü</tspan></text>
+</svg>

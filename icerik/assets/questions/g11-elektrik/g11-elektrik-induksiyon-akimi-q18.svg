@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" width="800" height="330" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="800" height="330" fill="#FFFFFF"/>
+<line x1="25" y1="65" x2="359" y2="65" stroke="#4A5464" stroke-width="4" stroke-linecap="round"/>
+<polygon points="375,65 357,74 357,56" fill="#4A5464" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<line x1="25" y1="165" x2="359" y2="165" stroke="#4A5464" stroke-width="4" stroke-linecap="round"/>
+<polygon points="375,165 357,174 357,156" fill="#4A5464" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<line x1="25" y1="265" x2="359" y2="265" stroke="#4A5464" stroke-width="4" stroke-linecap="round"/>
+<polygon points="375,265 357,274 357,256" fill="#4A5464" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<line x1="425" y1="65" x2="759" y2="65" stroke="#4A5464" stroke-width="4" stroke-linecap="round"/>
+<polygon points="775,65 757,74 757,56" fill="#4A5464" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<line x1="425" y1="165" x2="759" y2="165" stroke="#4A5464" stroke-width="4" stroke-linecap="round"/>
+<polygon points="775,165 757,174 757,156" fill="#4A5464" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<line x1="425" y1="265" x2="759" y2="265" stroke="#4A5464" stroke-width="4" stroke-linecap="round"/>
+<polygon points="775,265 757,274 757,256" fill="#4A5464" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<line x1="200" y1="80" x2="200" y2="250" stroke="#151B26" stroke-width="12" stroke-linecap="round"/>
+<text x="200" y="318" font-size="36" text-anchor="middle" fill="#151B26"><tspan>X: 2</tspan><tspan font-style="italic">A</tspan></text>
+<text x="200" y="42" font-size="36" text-anchor="middle" fill="#4A5464"><tspan font-style="italic">B</tspan></text>
+<line x1="491.75" y1="102.5" x2="708.25" y2="227.5" stroke="#151B26" stroke-width="12" stroke-linecap="round"/>
+<line x1="600" y1="165" x2="631" y2="111.31" stroke="#676B71" stroke-width="5" stroke-linecap="round"/>
+<polygon points="640,95.72 638.66,118.04 621.34,108.04" fill="#676B71" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="674" y="103.72" font-size="34" text-anchor="middle" fill="#676B71"><tspan font-style="italic">n</tspan></text>
+<path d="M662,165 A62,62 0 0,0 640.14,117.75" fill="none" stroke="#4A5464" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="631,111.31 647.12,111.38 639.12,125.23" fill="#4A5464" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="705" y="152" font-size="32" text-anchor="middle" fill="#4A5464"><tspan>60°</tspan></text>
+<text x="600" y="318" font-size="36" text-anchor="middle" fill="#151B26"><tspan>Y: 3</tspan><tspan font-style="italic">A</tspan></text>
+<text x="600" y="42" font-size="36" text-anchor="middle" fill="#4A5464"><tspan>2</tspan><tspan font-style="italic">B</tspan></text>
+</svg>
