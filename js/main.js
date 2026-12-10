@@ -1,6 +1,7 @@
 import { DERSLER, ders, dersOfSinif, siniflar, dizin, konu, mufredat, konuKonumu, kaynakSatiri, gorsel, bankaUnitesi } from "./content.js";
 import { belgeHtml } from "./belgeler.js";
-import { sorulariSec, listeHtml, soruHtml, soruBaglan } from "./sorular.js";
+import { sorulariSec, listeHtml, soruHtml, soruBaglan, kitapHtml } from "./sorular.js";
+import { soruSonucuYaz } from "./state.js";
 import { etkinlikDizini, etkinlikYukle, etkinlikHtml, etkinlikBaglan, listeHtml as etkinlikListesi } from "./etkinlik.js";
 import { slaytCiz } from "./slides/index.js";
 import { satirIci, kac } from "./richtext.js";
@@ -253,7 +254,7 @@ async function bankaHazirla(uniteId) {
       return { ad, baslik: t.title };
     }).filter((k) => var_[k.ad]);
     const karma = var_.karma ? [{ ad: "karma", baslik: "Ünite karması" }] : [];
-    banka = { unite: uniteId, b, konum, konular: [...konular, ...karma], secim: { dosyalar: new Set(), zorluk: new Set(), tur: new Set(), kalip: new Set(), kaynak: new Set(), durum: new Set(), ara: "", disi: false }, sorular: [] };
+    banka = { unite: uniteId, b, konum, konular: [...konular, ...karma], secim: { dosyalar: new Set(), zorluk: new Set(), tur: new Set(), kalip: new Set(), kaynak: new Set(), durum: new Set(), ara: "", disi: false }, sorular: [], gorunum: "kart", sayfa: 0, yakin: 1, adet: 6, cevaplar: false, secilen: {} };
   }
   banka.sorular = await sorulariSec(b, banka.konular.map((k) => k.ad), banka.secim);
   return banka;
@@ -267,12 +268,44 @@ async function bankaSayfasi(uniteId) {
   const goster = () => {
     const kap = uygulama.querySelector(".banka-icerik");
     const eski = { panel: kap.querySelector(".banka-panel")?.scrollTop ?? 0, sonuc: kap.querySelector(".banka-sonuc")?.scrollTop ?? 0 };
-    kap.innerHTML = listeHtml({ unite: uniteId, konular: k.konular, secim: k.secim, sorular: k.sorular, etkinlikler, panelAcik: k.panelAcik });
+    let kitap = null;
+    if (k.gorunum === "sayfa") {
+      const r = kitapHtml(k.sorular, { sayfa: k.sayfa, adet: k.adet, bankaUnitesi: k.b, baslik: `${k.konum.unite.title} · Soru bankası`, cevaplar: k.cevaplar, secilen: k.secilen, unite: uniteId });
+      k.sayfa = r.p;
+      kitap = { html: r.html, araclar: `<div class="kitap-araclar" role="toolbar" aria-label="Sayfa araçları">
+        <button class="daire-dugme kucuk" data-islem="sayfa-onceki" aria-label="Önceki sayfa" ${r.p === 0 ? "disabled" : ""}>‹</button>
+        <span class="kitap-sayfa-no">Sayfa <b>${r.p + 1}</b> / ${r.toplamSayfa}</span>
+        <button class="daire-dugme kucuk" data-islem="sayfa-sonraki" aria-label="Sonraki sayfa" ${r.p >= r.toplamSayfa - 1 ? "disabled" : ""}>›</button>
+        <span class="ayrac"></span>
+        <button class="daire-dugme kucuk" data-islem="yakin-azalt" aria-label="Küçült" ${k.yakin <= 0.6 ? "disabled" : ""}>−</button><span class="kitap-yuzde">%${Math.round(k.yakin * 100)}</span><button class="daire-dugme kucuk" data-islem="yakin-art" aria-label="Büyüt" ${k.yakin >= 2 ? "disabled" : ""}>+</button>
+        <span class="ayrac"></span>
+        <label class="kitap-adet">Sayfada <select data-islem="adet">${[2, 4, 6, 8].map((n) => `<option ${n === k.adet ? "selected" : ""}>${n}</option>`).join("")}</select> soru</label>
+        <button class="kapsul ${k.cevaplar ? "secili" : ""}" data-islem="cevaplar" aria-pressed="${k.cevaplar}">${k.cevaplar ? "Cevapları gizle" : "Cevapları göster"}</button></div>` };
+    }
+    kap.innerHTML = listeHtml({ unite: uniteId, konular: k.konular, secim: k.secim, sorular: k.sorular, etkinlikler, panelAcik: k.panelAcik, gorunum: k.gorunum, kitap, bankaUnitesi: k.b, yakin: k.yakin });
     kap.querySelector(".banka-panel").scrollTop = eski.panel;
     if (k.kaydirmaSakla !== false) kap.querySelector(".banka-sonuc").scrollTop = eski.sonuc;
     k.kaydirmaSakla = true;
+    kap.querySelectorAll('[data-islem="gorunum"]').forEach((bt) => bt.addEventListener("click", () => { k.gorunum = bt.dataset.deger; k.kaydirmaSakla = false; goster(); }));
+    const sayfaGit = (d) => { k.sayfa = Math.max(0, k.sayfa + d); k.kaydirmaSakla = false; goster(); };
+    kap.querySelector('[data-islem="sayfa-onceki"]')?.addEventListener("click", () => sayfaGit(-1));
+    kap.querySelector('[data-islem="sayfa-sonraki"]')?.addEventListener("click", () => sayfaGit(1));
+    kap.querySelector('[data-islem="yakin-azalt"]')?.addEventListener("click", () => { k.yakin = Math.max(0.6, +(k.yakin - 0.1).toFixed(2)); goster(); });
+    kap.querySelector('[data-islem="yakin-art"]')?.addEventListener("click", () => { k.yakin = Math.min(2, +(k.yakin + 0.1).toFixed(2)); goster(); });
+    kap.querySelector('select[data-islem="adet"]')?.addEventListener("change", (ev) => { const ilk = k.sayfa * k.adet; k.adet = +ev.target.value; k.sayfa = Math.floor(ilk / k.adet); goster(); });
+    kap.querySelector('[data-islem="cevaplar"]')?.addEventListener("click", () => {
+      k.cevaplar = !k.cevaplar;
+      if (k.cevaplar) for (const s of k.sorular) { const i = k.secilen[s.q.id]; if (i !== undefined) soruSonucuYaz(s.q.id, i === s.q.answerIndex); }
+      goster();
+    });
+    kap.querySelectorAll(".kitap-secenek").forEach((bt) => bt.addEventListener("click", () => {
+      if (k.cevaplar) return;
+      const id = bt.dataset.soru, i = +bt.dataset.i;
+      if (k.secilen[id] === i) delete k.secilen[id]; else k.secilen[id] = i;
+      bt.closest(".kitap-sec").querySelectorAll(".kitap-secenek").forEach((x) => x.classList.toggle("secili", k.secilen[id] === +x.dataset.i));
+    }));
     kap.querySelector('[data-islem="panel"]')?.addEventListener("click", () => { k.panelAcik = !k.panelAcik; kap.querySelector(".banka-govde").classList.toggle("panel-acik", k.panelAcik); });
-    const yenile = async () => { k.kaydirmaSakla = false; k.sorular = await sorulariSec(k.b, k.konular.map((x) => x.ad), k.secim); goster(); };
+    const yenile = async () => { k.kaydirmaSakla = false; k.sayfa = 0; k.sorular = await sorulariSec(k.b, k.konular.map((x) => x.ad), k.secim); goster(); };
     uygulama.querySelectorAll(".secim").forEach((bt) => bt.addEventListener("click", async () => {
       if (bt.dataset.grup === "disi") { k.secim.disi = !k.secim.disi; return yenile(); }
       const grup = { dosya: k.secim.dosyalar, zorluk: k.secim.zorluk, tur: k.secim.tur, kalip: k.secim.kalip, kaynak: k.secim.kaynak, durum: k.secim.durum }[bt.dataset.grup];
@@ -358,5 +391,10 @@ async function yonlendir() {
     ciz(`<main class="ekran"><header class="ust">${daireDugme("chevron.left", "Derslere dön", 'href="#/"')}<div class="ust-metin"><h1>Açılamadı</h1><p>İçerik yüklenemedi: ${kac(e.message)}</p></div></header></main>`, null, "acik-zemin");
   }
 }
+document.addEventListener("keydown", (ev) => {
+  if (!location.hash.startsWith("#/sorular/") || banka?.gorunum !== "sayfa" || /INPUT|TEXTAREA|SELECT/.test(ev.target.tagName)) return;
+  const d = ev.key === "ArrowRight" || ev.key === "PageDown" ? '[data-islem="sayfa-sonraki"]' : ev.key === "ArrowLeft" || ev.key === "PageUp" ? '[data-islem="sayfa-onceki"]' : ev.key === "+" || ev.key === "=" ? '[data-islem="yakin-art"]' : ev.key === "-" ? '[data-islem="yakin-azalt"]' : null;
+  if (d) { ev.preventDefault(); uygulama.querySelector(d)?.click(); }
+});
 window.addEventListener("hashchange", yonlendir);
 yonlendir();

@@ -662,3 +662,33 @@ table.adimli tr.simdiki td:first-child { box-shadow: inset 4px 0 0 var(--vurgu);
 .kapsul.panel-dugme { min-height: 36px; }
 
 .banka-sonuc { overflow-x: hidden; }
+
+/* sayfa görünümü (basılı soru bankası gibi) */
+.gorunum-anahtar { display: flex; gap: 4px; margin-left: auto; order: 3; }
+.kapsul.secili { background: var(--alan, var(--vurgu)); color: #fff; border-color: transparent; }
+.kitap-araclar { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s); padding: var(--xs) 0; }
+.kitap-araclar .ayrac { width: 1px; align-self: stretch; background: var(--kenar); }
+.daire-dugme.kucuk { width: 34px; height: 34px; min-width: 34px; min-height: 34px; font-size: 20px; line-height: 1; }
+.daire-dugme:disabled { opacity: .35; }
+.kitap-adet select { padding: 4px 8px; border-radius: 8px; font: inherit; }
+.kitap-alan { font-size: calc(var(--f-govde) * var(--yakin, 1) * .85); }
+.kitap-sayfa { background: #fff; border: 1px solid var(--kenar); border-radius: 6px; box-shadow: 0 2px 10px rgba(0,0,0,.08); padding: 1.1em 1.3em 0.8em; max-width: 56em; margin: 0 auto var(--l); }
+.kitap-ust { display: flex; justify-content: space-between; color: var(--yazi2); font-size: .8em; border-bottom: 2px solid var(--alan, var(--vurgu)); padding-bottom: .4em; margin-bottom: .8em; }
+.kitap-sutunlar { column-count: 2; column-gap: 2.2em; column-rule: 1px solid var(--kenar); }
+.kitap-soru { break-inside: avoid; display: flex; gap: .5em; margin: 0 0 1.2em; }
+.kitap-no { flex: none; font-weight: 700; color: var(--alan, var(--vurgu)); text-decoration: none; min-width: 1.8em; }
+.kitap-metin { flex: 1; min-width: 0; }
+.kitap-metin .soru-hikaye { font-size: .92em; margin-bottom: .4em; border-left: 3px solid var(--kenar); padding-left: .6em; }
+.kitap-metin .soru-kok { margin: .3em 0 .5em; font-weight: 600; }
+.kitap-metin .soru-sekil img { max-width: 100%; max-height: 12em; display: block; margin: .3em auto; }
+.kitap-metin .grafik-kart { margin: .3em 0; }
+.kitap-sec { display: grid; gap: .2em; }
+.kitap-secenek { display: flex; gap: .4em; text-align: left; padding: .2em .4em; border: 1px solid transparent; border-radius: 6px; background: transparent; font: inherit; color: inherit; cursor: pointer; }
+.kitap-secenek b { flex: none; }
+.kitap-secenek:hover { background: rgba(0,0,0,.04); }
+.kitap-secenek.secili { background: #e3efff; border-color: var(--vurgu); }
+.kitap-secenek.dogru { background: #e6f5ea; border-color: var(--dogru); }
+.kitap-secenek.yanlis { background: #fdecee; border-color: var(--kuvvet); }
+.kitap-anahtar { margin-top: .6em; padding-top: .5em; border-top: 1px dashed var(--kenar); font-size: .9em; }
+.kitap-alt { text-align: center; color: var(--yazi2); font-size: .85em; margin-top: .6em; }
+@media (max-width: 860px) { .kitap-sutunlar { column-count: 1; } }

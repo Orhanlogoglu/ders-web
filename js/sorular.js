@@ -52,7 +52,7 @@ const dugme = (grup, deger, ad, secili, sayi) => `<button class="kapsul secim ${
 const SEKIL_ADI = { oncullu: "Öncüllü", sekilli: "Şekilli", grafikli: "Grafikli", seri: "Seri" };
 
 /** İki bölmeli soru bankası: solda süzgeç paneli (kendi içinde kayar), sağda kart ızgarası (kendi içinde kayar). */
-export function listeHtml({ unite, konular, secim, sorular, etkinlikler = "", panelAcik = false }) {
+export function listeHtml({ unite, konular, secim, sorular, etkinlikler = "", panelAcik = false, gorunum = "kart", kitap = null, bankaUnitesi, yakin = 1, adet = 6, sayfa = 0 }) {
   const grup = (baslik, ic) => `<section class="p-grup"><h3>${baslik}</h3>${ic}</section>`;
   const say = sorular.sayilar ?? {};
   const konuOge = (k) => `<button class="konu-oge secim ${secim.dosyalar.has(k.ad) ? "secili" : ""}" data-grup="dosya" data-deger="${kac(k.ad)}" aria-pressed="${secim.dosyalar.has(k.ad)}"><span>${satirIci(k.baslik)}</span><small>${say[k.ad] ?? 0}</small></button>`;
@@ -77,9 +77,31 @@ export function listeHtml({ unite, konular, secim, sorular, etkinlikler = "", pa
   }).join("");
   return `<div class="banka-govde ${panelAcik ? "panel-acik" : ""}">${panel}
     <section class="banka-sonuc"><div class="sonuc-ust"><button class="kapsul panel-dugme" data-islem="panel">Süzgeçler</button>
+      <div class="gorunum-anahtar" role="group" aria-label="Görünüm"><button class="kapsul gorunum-dugme ${gorunum === "kart" ? "secili" : ""}" data-islem="gorunum" data-deger="kart">Kartlar</button><button class="kapsul gorunum-dugme ${gorunum === "sayfa" ? "secili" : ""}" data-islem="gorunum" data-deger="sayfa">Sayfalar</button></div>
       <p class="banka-sayi" role="status"><b>${sorular.length}</b> soru${sorular.length ? "" : " — seçime uyan soru yok"}${dogru + yanlis ? ` · <span class="d">${dogru} doğru</span> · <span class="y">${yanlis} yanlış</span>` : ""}</p></div>
-      ${etkinlikler}
-      <div class="soru-izgara">${kartlar}</div></section></div>`;
+      ${gorunum === "sayfa" ? kitap.araclar : etkinlikler}
+      ${gorunum === "sayfa" ? `<div class="kitap-alan" style="--yakin:${yakin}">${kitap.html}</div>` : `<div class="soru-izgara">${kartlar}</div>`}</section></div>`;
+}
+
+
+/** Basılı soru bankası gibi sayfa görünümü: sayfada birkaç soru, iki sütun, yakınlaştırma. */
+const kitapSoru = (s, no, bankaUnitesi, cevaplar, secilen) => {
+  const q = s.q;
+  const oncul = q.statements?.length ? `<ul class="onculler">${q.statements.map((t, i) => `<li><b>${ROMEN[i] ?? i + 1}.</b><span>${satirIci(t)}</span></li>`).join("")}</ul>` : "";
+  const sekil = q.figure ? `<figure class="soru-sekil"><img src="${gorsel(`questions/${bankaUnitesi}/${q.figure.file}`)}" alt="${kac(q.figure.alt ?? "")}" loading="lazy"></figure>` : "";
+  let grafik = ""; if (q.graph) { try { grafik = `<div class="sk grafik-kart">${grafikHtml(q.graph)}</div>`; } catch { grafik = ""; } }
+  const sec = secilen[q.id];
+  return `<article class="kitap-soru" data-id="${kac(q.id)}"><a class="kitap-no" href="#/soru/${s.unite}/${no}" title="Tek soru ve çözüm">${no + 1}.</a>
+    <div class="kitap-metin">${q.story ? `<div class="soru-hikaye">${paragraflar(q.story)}</div>` : ""}${oncul}<p class="soru-kok">${satirIci(q.stem)}</p>${sekil}${grafik}
+    <div class="kitap-sec">${q.options.map((o, i) => `<button class="kitap-secenek ${sec === i ? "secili" : ""} ${cevaplar ? (i === q.answerIndex ? "dogru" : sec === i ? "yanlis" : "") : ""}" data-soru="${kac(q.id)}" data-i="${i}"><b>${"ABCDE"[i]})</b><span>${satirIci(o)}</span></button>`).join("")}</div></div></article>`;
+};
+export function kitapHtml(sorular, { sayfa, adet, bankaUnitesi, baslik, cevaplar, secilen, unite }) {
+  const toplamSayfa = Math.max(1, Math.ceil(sorular.length / adet)), p = Math.min(Math.max(0, sayfa), toplamSayfa - 1);
+  const dilim = sorular.slice(p * adet, p * adet + adet);
+  const anahtar = cevaplar && dilim.length ? `<div class="kitap-anahtar"><b>Cevap anahtarı:</b> ${dilim.map((s, i) => `${p * adet + i + 1}-${"ABCDE"[s.q.answerIndex]}`).join(" · ")}</div>` : "";
+  return { p, toplamSayfa, html: `<div class="kitap-sayfa"><header class="kitap-ust"><span>${satirIci(baslik)}</span><span>${dilim.length ? `${p * adet + 1}–${p * adet + dilim.length}` : ""}</span></header>
+    <div class="kitap-sutunlar">${dilim.map((s, i) => kitapSoru({ ...s, unite }, p * adet + i, bankaUnitesi, cevaplar, secilen)).join("") || '<p class="bos">Seçime uyan soru yok.</p>'}</div>${anahtar}
+    <footer class="kitap-alt">${p + 1}</footer></div>` };
 }
 
 /** Tek soru: öykü, öncüller, kök, görsel/grafik, seçenekler; işaretleyince doğru/yanlış, çözüm adım adım. */
