@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" font-family="Noto Sans, DejaVu Sans, sans-serif">
-<rect x="0" y="0" width="900" height="400" fill="#FFFFFF"/>
-<rect x="230" y="250" width="220.0" height="100" fill="#F8DDE2" stroke="#151B26" stroke-width="4" rx="0"/><rect x="450.0" y="250" width="220.0" height="100" fill="#DCE9FB" stroke="#151B26" stroke-width="4" rx="0"/><text x="340.0" y="318.72" font-size="52" text-anchor="middle" fill="#151B26" font-weight="700">N</text><text x="560.0" y="318.72" font-size="52" text-anchor="middle" fill="#151B26" font-weight="700">S</text><line x1="450" y1="150" x2="450" y2="240" stroke="#DCD7CB" stroke-width="3" stroke-linecap="round" stroke-dasharray="8 8"/><circle cx="450" cy="140" r="11" fill="#151B26"/><text x="490" y="154" font-size="44" text-anchor="start" fill="#151B26">K</text>
-</svg>

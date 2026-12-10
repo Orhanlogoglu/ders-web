@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" font-family="Noto Sans, DejaVu Sans, sans-serif">
-<rect x="0" y="0" width="900" height="440" fill="#FFFFFF"/>
-<rect x="150" y="0" width="600" height="40" rx="0" fill="#E9E6DF" stroke="none" stroke-width="0"/>
-<line x1="150" y1="40" x2="750" y2="40" stroke="#151B26" stroke-width="4" stroke-linecap="butt"/>
-<line x1="450" y1="40" x2="450" y2="250" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
-<polygon points="400,250 500,250 560,340 340,340" fill="#F3D9A4" stroke="#151B26" stroke-width="3" stroke-linejoin="round"/>
-<circle cx="450" cy="360" r="24" fill="#FFF4C2" stroke="#151B26" stroke-width="3"/>
-</svg>

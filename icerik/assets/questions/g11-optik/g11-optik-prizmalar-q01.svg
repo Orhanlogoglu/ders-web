@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 510" width="900" height="510" font-family="Noto Sans, DejaVu Sans, sans-serif">
-<rect x="0" y="0" width="900" height="510" fill="#FFFFFF"/>
-<polygon points="450,60 220,450 680,450" fill="#E4EEF4" stroke="#4A6A80" stroke-width="3.5" stroke-linejoin="round"/>
-<line x1="60" y1="325" x2="335" y2="255" stroke="#CC1F3A" stroke-width="4" stroke-linecap="round"/>
-<polygon points="207.2,287.5 190.3,302.2 185.3,282.8" fill="#CC1F3A"/>
-<text x="480" y="80" font-size="36" text-anchor="start" fill="#151B26">tepe</text>
-<text x="450" y="492" font-size="36" text-anchor="middle" fill="#151B26">taban</text>
-<text x="70" y="305" font-size="36" text-anchor="start" fill="#151B26">ışın</text>
-</svg>

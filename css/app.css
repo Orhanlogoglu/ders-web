@@ -5,9 +5,10 @@
 /* Web arayüzü, iPad uygulamasının görünüşünü taşır (FizikKit/Sources/FizikTheme/Theme.swift, yalnızca açık tema).
    Tasarım boyutu 1180×820 pt yatay. --u = 1 pt'in ekrandaki karşılığı: genişlik/1180 ile yükseklik/820'nin küçüğü,
    .6…1.5 px aralığında. Bütün yazı boyları ve boşluklar pt değerlerinin --u katıdır (ör. gövde 28 pt = calc(28*var(--u))). */
-:root {
+:root, .sahne {
   color-scheme: light;
-  --u: clamp(0.6px, min(calc(100vw / 1180), calc(100dvh / 820)), 1.5px);
+  --u0: clamp(0.6px, min(calc(100vw / 1180), calc(100dvh / 820)), 1.5px);
+  --u: var(--u0);
   /* Renkler (Theme.Palette, açık) */
   --zemin: #F7F5F0; --yuzey: #FFFFFF; --kenar: #DCD7CB; --yazi: #151B26; --yazi2: #4A5464;
   --izgara-ince: #EDEAE3; --izgara-kalin: #E0DCD2; --grafik-izgara: #B9B2A3;
@@ -122,6 +123,8 @@ a.kart:active, .daire-dugme:active, .ok-dugme:not(:disabled):active, .kapsul:act
 .kapsul, .etiket { display: inline-flex; align-items: center; gap: var(--xs); min-height: var(--dokunma); padding: 0 var(--m); border-radius: 99px; background: var(--yuzey); border: var(--cizgi) solid var(--kenar); color: var(--vurgu); font-size: var(--f-govde); font-weight: 500; line-height: 1; cursor: pointer; white-space: nowrap; }
 .etiket { min-height: 0; padding: 6px var(--s); color: var(--yazi2); font-size: var(--f-ikincil); font-weight: 600; cursor: default; }
 .sahne { flex: 1; display: flex; justify-content: center; min-height: 0; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; }
+/* Tek ekran: sığmayan slayt, ölçü birimi (--u) küçültülerek sığdırılır (js/sigdir.js). */
+.sahne { --u: calc(var(--u0) * var(--olcek, 1)); }
 .slayt { width: 100%; max-width: calc(1100 * var(--u)); height: max-content; min-height: 100%; padding: var(--l); display: flex; flex-direction: column; gap: var(--m); overflow-wrap: anywhere; }
 .sunum-alt { display: flex; align-items: center; justify-content: space-between; gap: var(--m); min-height: var(--gezinme); }
 .ok-dugme { flex: none; width: var(--gezinme); height: var(--gezinme); border-radius: 50%; display: grid; place-items: center; padding: 0; cursor: pointer; background: var(--yuzey); border: var(--cizgi) solid var(--kenar); color: var(--vurgu); }

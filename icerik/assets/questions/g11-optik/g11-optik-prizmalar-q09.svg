@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 490" width="900" height="490" font-family="Noto Sans, DejaVu Sans, sans-serif">
-<rect x="0" y="0" width="900" height="490" fill="#FFFFFF"/>
-<polygon points="150,430 410,430 280,180" fill="#E4EEF4" stroke="#4A6A80" stroke-width="3.5" stroke-linejoin="round"/>
-<polygon points="310,180 570,180 440,430" fill="#E4EEF4" stroke="#4A6A80" stroke-width="3.5" stroke-linejoin="round"/>
-<line x1="40" y1="345" x2="215" y2="305" stroke="#CC1F3A" stroke-width="4" stroke-linecap="round"/>
-<polygon points="137.2,322.8 120.0,337.0 115.5,317.5" fill="#CC1F3A"/>
-<text x="150" y="470" font-size="36" text-anchor="middle" fill="#151B26">1. prizma</text>
-<text x="600" y="150" font-size="36" text-anchor="start" fill="#151B26">2. prizma</text>
-</svg>

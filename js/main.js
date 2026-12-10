@@ -5,6 +5,7 @@ import { slaytCiz } from "./slides/index.js";
 import { satirIci, kac } from "./richtext.js";
 import { ac as geriBildirimAc } from "./geribildirim.js";
 import { kalemKur } from "./kalem.js";
+import { sigdir } from "./sigdir.js";
 import { sonDers, sonDersYaz, konuIlerleme, konuIlerlemeYaz } from "./state.js";
 import { alanRengi, alanSimgesi, DERS_SIMGELERI } from "./giris/tema.js";
 import { kapakDosyasi } from "./giris/kapaklar.js";
@@ -195,6 +196,7 @@ async function konuSayfasi(konuId, indeks) {
   kanca?.temizle?.();
   kanca = baglan?.(uygulama.querySelector(".slayt")) ?? null;
   kalemKur(uygulama.querySelector(".sunum"));
+  sigdir(uygulama.querySelector(".sahne"));
   // Önceki slayta dönülünce adımlı slayt iPad'deki gibi tamamen açık gelir.
   if (sonSlayt.konu === konuId && sonSlayt.i === i + 1) kanca?.hepsiniAc?.();
   sonSlayt = { konu: konuId, i };
@@ -296,6 +298,7 @@ async function soruSayfasi(uniteId, indeks) {
   kanca?.temizle?.();
   kanca = soruBaglan(uygulama.querySelector(".slayt"), q);
   kalemKur(uygulama.querySelector(".sunum"));
+  sigdir(uygulama.querySelector(".sahne"));
   uygulama.querySelector('[data-islem="geri-bildirim"]').addEventListener("click", () => geriBildirimAc({
     ders: d.ad, sinif: k.konum.sinif.title, konu: `Soru bankası: ${konuAdi}`, slayt: i + 1, toplam: n,
     baslik: q.id, adres: location.href,
