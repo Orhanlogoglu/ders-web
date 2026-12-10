@@ -13,7 +13,8 @@ export const FORM = {
 export const TURLER = ["Yanlış bilgi", "Anlaşılmıyor", "Eksik var", "Görsel/yerleşim sorunu", "Öneri", "Beğendim"];
 
 export function metin({ ders, sinif, konu, slayt, toplam, baslik, tur, mesaj, adres }) {
-  return [`[${ders} · ${sinif}] ${konu}`, `Slayt ${slayt}/${toplam}: ${baslik}`, `Tür: ${tur}`, mesaj ? `Not: ${mesaj}` : "", adres].filter(Boolean).join("\n");
+  const yer = [ders, sinif].filter(Boolean).join(" · ");
+  return [`${yer ? `[${yer}] ` : ""}${konu}`, slayt ? `Slayt ${slayt}/${toplam}: ${baslik}` : baslik ? `Sayfa: ${baslik}` : "", `Tür: ${tur}`, mesaj ? `Not: ${mesaj}` : "", adres].filter(Boolean).join("\n");
 }
 
 /** Form tam bağlıysa mesajı formun cevap adresine sessizce gönderir; gönderildi sayılırsa true. */
@@ -22,7 +23,7 @@ async function formaGonder(b) {
   if (!adres || !alanlar.slayt || !alanlar.tur || !alanlar.mesaj) return false;
   const cevap = adres.replace(/\/(viewform|prefill)(\?.*)?$/, "/formResponse");
   const govde = new URLSearchParams();
-  govde.set(alanlar.slayt, `${b.ders} · ${b.sinif} · ${b.konu} — slayt ${b.slayt}/${b.toplam} (${b.baslik}) ${b.adres}`);
+  govde.set(alanlar.slayt, `${[b.ders, b.sinif].filter(Boolean).join(" · ")} · ${b.konu} — ${b.slayt ? `slayt ${b.slayt}/${b.toplam} ` : "sayfa "}(${b.baslik ?? ""}) ${b.adres}`);
   govde.set(alanlar.tur, b.tur);
   govde.set(alanlar.mesaj, b.mesaj || "(not yazılmadı)");
   try {
@@ -38,7 +39,7 @@ export function ac(bilgi) {
   d.className = "geribildirim";
   d.innerHTML = `<form method="dialog">
     <h3>Bu slayt hakkında geri bildirim</h3>
-    <p class="alt">${kac(bilgi.konu)} · slayt ${bilgi.slayt}/${bilgi.toplam}</p>
+    <p class="alt">${kac(bilgi.konu)}${bilgi.slayt ? ` · slayt ${bilgi.slayt}/${bilgi.toplam}` : ""}</p>
     <label>Tür<select name="tur">${TURLER.map((t) => `<option>${t}</option>`).join("")}</select></label>
     <label>Notunuz<textarea name="mesaj" rows="4" placeholder="Ne görüyorsunuz, ne olmalı?"></textarea></label>
     <p class="durum" role="status"></p>

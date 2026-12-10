@@ -421,3 +421,5 @@ dialog.geribildirim::backdrop { background: #0006; }
 .secenek:disabled { opacity: 1; cursor: default; }
 .soru-geri { margin: 0; line-height: 1.35; }
 .soru-geri.gizli { display: none; }
+
+.geribildirim-yuzer { position: fixed; right: var(--kenar-boy, 24px); bottom: var(--s, 16px); z-index: 20; box-shadow: 0 6px 18px rgba(0,0,0,.14); background: var(--yuzey, #fff); cursor: pointer; }

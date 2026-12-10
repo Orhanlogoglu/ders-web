@@ -20,6 +20,18 @@ function ciz(html, renk, sinif = "") {
   uygulama.innerHTML = html;
   window.scrollTo(0, 0);
   logolariBaglan(uygulama);
+  // Sunum ekranlarında düğme üst çubukta; diğer her sayfada (ders listesi, sınıf, ünite, soru listesi) köşede yüzer.
+  if (sinif !== "sunum-sayfasi") {
+    const dugme = document.createElement("button");
+    dugme.className = "kapsul geribildirim-yuzer";
+    dugme.innerHTML = `${simge("pencil")}<span>Geri bildirim</span>`;
+    dugme.addEventListener("click", () => {
+      const baslik = uygulama.querySelector("h1")?.textContent?.trim() ?? "";
+      const altBaslik = uygulama.querySelector(".ust-metin p")?.textContent?.trim() ?? "";
+      geriBildirimAc({ ders: "", sinif: "", konu: [baslik, altBaslik].filter(Boolean).join(" — ") || "Ana sayfa", baslik: "", adres: location.href });
+    });
+    uygulama.append(dugme);
+  }
 }
 
 const uniteSimgesi = (unite) => UNITE_SIMGELERI[unite.id] ?? alanSimgesi(unite.field);

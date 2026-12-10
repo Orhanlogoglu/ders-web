@@ -8,7 +8,7 @@ export function kac(metin) {
 
 /** Birimlerde "/" sonrası satır kırılmasın: harften önceki "/" ardına U+2060 (m/s, N/kg). */
 function birimleriBirlestir(metin) {
-  return metin.replace(/\/(?=\p{L})/gu, "/⁠");
+  return metin.replace(/(?<!<)\/(?=\p{L})/gu, "/⁠"); // "</u>" kapanışına dokunma
 }
 
 export function satirIci(metin) {
