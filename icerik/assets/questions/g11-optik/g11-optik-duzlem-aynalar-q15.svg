@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="520" fill="#FFFFFF"/>
+<line x1="100.0" y1="80.0" x2="100.0" y2="480.0" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="200.0" y1="80.0" x2="200.0" y2="480.0" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="300.0" y1="80.0" x2="300.0" y2="480.0" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="400.0" y1="80.0" x2="400.0" y2="480.0" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="500.0" y1="80.0" x2="500.0" y2="480.0" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="600.0" y1="80.0" x2="600.0" y2="480.0" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="700.0" y1="80.0" x2="700.0" y2="480.0" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="800.0" y1="80.0" x2="800.0" y2="480.0" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="100.0" y1="80.0" x2="800.0" y2="80.0" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="100.0" y1="180.0" x2="800.0" y2="180.0" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="100.0" y1="280.0" x2="800.0" y2="280.0" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="100.0" y1="380.0" x2="800.0" y2="380.0" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="100.0" y1="480.0" x2="800.0" y2="480.0" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<rect x="100.0" y="62.0" width="700.0" height="18.0" rx="0" fill="#C9D3DE" stroke="none" stroke-width="0"/>
+<line x1="100.0" y1="80.0" x2="800.0" y2="80.0" stroke="#151B26" stroke-width="5" stroke-linecap="butt"/>
+<line x1="110.0" y1="60.0" x2="96.0" y2="46.0" stroke="#4A5464" stroke-width="2" stroke-linecap="butt"/>
+<line x1="138.0" y1="60.0" x2="124.0" y2="46.0" stroke="#4A5464" stroke-width="2" stroke-linecap="butt"/>
+<line x1="166.0" y1="60.0" x2="152.0" y2="46.0" stroke="#4A5464" stroke-width="2" stroke-linecap="butt"/>
+<line x1="194.0" y1="60.0" x2="180.0" y2="46.0" stroke="#4A5464" stroke-width="2" stroke-linecap="butt"/>
+<line x1="222.0" y1="60.0" x2="208.0" y2="46.0" stroke="#4A5464" stroke-width="2" stroke-linecap="butt"/>
+<line x1="250.0" y1="60.0" x2="236.0" y2="46.0" stroke="#4A5464" stroke-width="2" stroke-linecap="butt"/>
+<line x1="278.0" y1="60.0" x2="264.0" y2="46.0" stroke="#4A5464" stroke-width="2" stroke-linecap="butt"/>
+<line x1="306.0" y1="60.0" x2="292.0" y2="46.0" stroke="#4A5464" stroke-width="2" stroke-linecap="butt"/>
+<line x1="334.0" y1="60.0" x2="320.0" y2="46.0" stroke="#4A5464" stroke-width="2" stroke-linecap="butt"/>
+<line x1="362.0" y1="60.0" x2="348.0" y2="46.0" stroke="#4A5464" stroke-width="2" stroke-linecap="butt"/>
+<line x1="390.0" y1="60.0" x2="376.0" y2="46.0" stroke="#4A5464" stroke-width="2" stroke-linecap="butt"/>
+<line x1="418.0" y1="60.0" x2="404.0" y2="46.0" stroke="#4A5464" stroke-width="2" stroke-linecap="butt"/>
+<line x1="446.0" y1="60.0" x2="432.0" y2="46.0" stroke="#4A5464" stroke-width="2" stroke-linecap="butt"/>
+<line x1="474.0" y1="60.0" x2="460.0" y2="46.0" stroke="#4A5464" stroke-width="2" stroke-linecap="butt"/>
+<line x1="502.0" y1="60.0" x2="488.0" y2="46.0" stroke="#4A5464" stroke-width="2" stroke-linecap="butt"/>
+<line x1="530.0" y1="60.0" x2="516.0" y2="46.0" stroke="#4A5464" stroke-width="2" stroke-linecap="butt"/>
+<line x1="558.0" y1="60.0" x2="544.0" y2="46.0" stroke="#4A5464" stroke-width="2" stroke-linecap="butt"/>
+<line x1="586.0" y1="60.0" x2="572.0" y2="46.0" stroke="#4A5464" stroke-width="2" stroke-linecap="butt"/>
+<line x1="614.0" y1="60.0" x2="600.0" y2="46.0" stroke="#4A5464" stroke-width="2" stroke-linecap="butt"/>
+<line x1="642.0" y1="60.0" x2="628.0" y2="46.0" stroke="#4A5464" stroke-width="2" stroke-linecap="butt"/>
+<line x1="670.0" y1="60.0" x2="656.0" y2="46.0" stroke="#4A5464" stroke-width="2" stroke-linecap="butt"/>
+<line x1="698.0" y1="60.0" x2="684.0" y2="46.0" stroke="#4A5464" stroke-width="2" stroke-linecap="butt"/>
+<line x1="726.0" y1="60.0" x2="712.0" y2="46.0" stroke="#4A5464" stroke-width="2" stroke-linecap="butt"/>
+<line x1="754.0" y1="60.0" x2="740.0" y2="46.0" stroke="#4A5464" stroke-width="2" stroke-linecap="butt"/>
+<line x1="782.0" y1="60.0" x2="768.0" y2="46.0" stroke="#4A5464" stroke-width="2" stroke-linecap="butt"/>
+<text x="88.0" y="92.0" font-size="36" text-anchor="end" fill="#4A5464">ayna</text>
+<line x1="300.0" y1="74.0" x2="300.0" y2="90.0" stroke="#151B26" stroke-width="4" stroke-linecap="butt"/>
+<text x="300.0" y="130.0" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round" paint-order="stroke">K</text>
+<line x1="400.0" y1="74.0" x2="400.0" y2="90.0" stroke="#151B26" stroke-width="4" stroke-linecap="butt"/>
+<text x="400.0" y="130.0" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round" paint-order="stroke">L</text>
+<line x1="500.0" y1="74.0" x2="500.0" y2="90.0" stroke="#151B26" stroke-width="4" stroke-linecap="butt"/>
+<text x="500.0" y="130.0" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round" paint-order="stroke">M</text>
+<line x1="600.0" y1="74.0" x2="600.0" y2="90.0" stroke="#151B26" stroke-width="4" stroke-linecap="butt"/>
+<text x="600.0" y="130.0" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round" paint-order="stroke">N</text>
+<line x1="700.0" y1="74.0" x2="700.0" y2="90.0" stroke="#151B26" stroke-width="4" stroke-linecap="butt"/>
+<text x="700.0" y="130.0" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round" paint-order="stroke">P</text>
+<circle cx="300.0" cy="380.0" r="12.0" fill="#151B26" stroke="#151B26" stroke-width="3"/>
+<text x="322.0" y="426.0" font-size="38" text-anchor="start" fill="#151B26" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round" paint-order="stroke">Kemal</text>
+<circle cx="700.0" cy="180.0" r="12.0" fill="#4A5464" stroke="#151B26" stroke-width="3"/>
+<text x="722.0" y="226.0" font-size="38" text-anchor="start" fill="#151B26" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round" paint-order="stroke">kardeşi</text>
+</svg>

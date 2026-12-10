@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="900" height="360" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="360" fill="#FFFFFF"/>
+<line x1="20.0" y1="20.0" x2="880.0" y2="20.0" stroke="#151B26" stroke-width="3"/>
+<line x1="20.0" y1="84.0" x2="880.0" y2="84.0" stroke="#151B26" stroke-width="3"/>
+<line x1="20.0" y1="148.0" x2="880.0" y2="148.0" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="20.0" y1="212.0" x2="880.0" y2="212.0" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="20.0" y1="276.0" x2="880.0" y2="276.0" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="20.0" y1="340.0" x2="880.0" y2="340.0" stroke="#151B26" stroke-width="3"/>
+<line x1="20.0" y1="20.0" x2="20.0" y2="340.0" stroke="#151B26" stroke-width="3"/>
+<line x1="120.0" y1="20.0" x2="120.0" y2="340.0" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="540.0" y1="20.0" x2="540.0" y2="340.0" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="880.0" y1="20.0" x2="880.0" y2="340.0" stroke="#151B26" stroke-width="3"/>
+<text x="70.0" y="65.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke" font-weight="700">No</text>
+<text x="330.0" y="65.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke" font-weight="700">Etkileşen cisimler</text>
+<text x="710.0" y="65.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke" font-weight="700">Aradaki uzaklık</text>
+<text x="70.0" y="129.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">1</text>
+<text x="330.0" y="129.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">Dünya – Ay</text>
+<text x="710.0" y="129.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">384 000 km</text>
+<text x="70.0" y="193.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">2</text>
+<text x="330.0" y="193.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">Proton – nötron</text>
+<text x="710.0" y="193.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">≈ 10⁻¹⁵ m</text>
+<text x="70.0" y="257.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">3</text>
+<text x="330.0" y="257.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">Elektron – çekirdek</text>
+<text x="710.0" y="257.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">≈ 10⁻¹⁰ m</text>
+<text x="70.0" y="321.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">4</text>
+<text x="330.0" y="321.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">Mıknatıs – mıknatıs</text>
+<text x="710.0" y="321.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">2 cm</text>
+</svg>

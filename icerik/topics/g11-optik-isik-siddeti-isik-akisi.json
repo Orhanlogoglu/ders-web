@@ -1,0 +1,374 @@
+{
+  "id": "g11-optik-isik-siddeti-isik-akisi",
+  "title": "Işık Şiddeti, Işık Akısı ve Aydınlanma",
+  "reviewed": false,
+  "slides": [
+    {
+      "type": "title",
+      "title": "Işık Şiddeti, Işık Akısı ve Aydınlanma",
+      "subtitle": "Bir kaynak ne kadar ışık verir, bir yüzey ne kadar aydınlanır?",
+      "image": "g11-optik-masa-lambasi.jpg"
+    },
+    {
+      "type": "imageText",
+      "title": "Sınıfın aydınlatılması",
+      "image": "g11-optik-derslik-aydinlatma.jpg",
+      "body": "Akşam etüdünde arka sıralar kitabı okumakta zorlanıyor. Daha çok lamba mı takılmalı, lambalar sıralara mı yaklaştırılmalı, yoksa daha çok lümen veren lambalar mı alınmalı?\n\nHer seçenek aydınlanmayı farklı bir yoldan artırır. Hangisinin neyi değiştirdiğini bu konuda birlikte bulacağız."
+    },
+    {
+      "type": "steps",
+      "title": "Üç nicelik",
+      "lead": "Üçü de ölçülebilen niceliklerdir.",
+      "steps": [
+        "**Işık şiddeti:** Kaynağın belli bir yönde ne kadar güçlü ışık verdiği. Simgesi *I*, birimi kandela (cd).",
+        "**Işık akısı:** Kaynaktan birim zamanda çıkan toplam görünür ışık. Simgesi *Φ*, birimi lümen (lm).",
+        "**Aydınlanma:** Bir yüzeyin birim alanına düşen ışık akısı. Simgesi *E*, birimi lüks (lx).",
+        "**Işık ölçer:** Bir yüzeydeki aydınlanmayı lüks cinsinden ölçen aygıt (lüksmetre)."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Işık şiddeti ile ışık akısı",
+      "lead": "Işık akısı kaynağın toplam ışığını, ışık şiddeti ise tek bir yöne giden ışığı anlatır.",
+      "steps": [
+        "**Akı:** Kaynaktan her yöne çıkan ışığın toplamıdır; kaynağın ne kadar ışık verdiğini anlatır.",
+        "**Şiddet:** Bu ışığın belli bir yöne ne kadar yoğun gönderildiğini anlatır.",
+        "**Orantı:** Işığı yönlere aynı biçimde dağıtan iki kaynaktan akısı 2 kat olanın her yöndeki şiddeti de 2 kattır.",
+        "**Yansıtıcı:** El feneri ışığı dar bir demete toplar; akı neredeyse aynı kalır, demet yönündeki şiddet artar.",
+        "**Aydınlanma:** Şiddet büyüdükçe o yöndeki yüzeylere daha çok akı düşer; yüzeyler daha çok aydınlanır."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Ampul kutusunda ne yazıyor?",
+      "image": "g11-optik-ampul-kutusu.png",
+      "body": "Kutudaki 806 lm, ampulün her yöne saldığı toplam ışık akısıdır. 8,5 W ise ampulün çektiği elektriksel güçtür.\n\nİki ampulden hangisinin daha çok ışık vereceğini watt değil, lümen değeri söyler."
+    },
+    {
+      "type": "steps",
+      "title": "Güç, enerji ve ışık (hatırlatma)",
+      "lead": "Elektrik konusundan: güç, birim zamanda aktarılan enerjidir; 1 W = 1 J/s.",
+      "steps": [
+        "8,5 W'lık bir ampul her saniye 8,5 J elektrik enerjisi harcar.",
+        "Bu enerjinin yalnızca bir kısmı görünür ışığa dönüşür; kalanı ısı olarak çevreye verilir.",
+        "Yaklaşık 800 lm veren eski tip akkor ampul yaklaşık 60 W, LED ampul ise 8–10 W çeker.",
+        "Aynı ışık akısını daha az güçle veren ampul daha verimlidir: daha az enerji harcar, daha az ısınır.",
+        "Kutudaki ampul için 806 lm / 8,5 W ≈ 95 lm/W; bu oran verimlilik karşılaştırmasında kullanılır."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Aydınlanma: birim alana düşen akı",
+      "formula": "*E* = *Φ* / *A*",
+      "notes": [
+        "*E*: aydınlanma (lx, lüks)",
+        "*Φ*: yüzeye düşen ışık akısı (lm, lümen)",
+        "*A*: yüzeyin alanı (m²)",
+        "1 lx = 1 lm/m²",
+        "Aynı akı daha küçük bir alana toplanırsa aydınlanma artar."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: tahtanın aydınlanması",
+      "lead": "Bir yansıtıcı lamba, 1800 lm'lik ışık akısını 3 m × 1,2 m boyutlu tahtaya eşit dağıtıyor. Tahtanın aydınlanması kaç lükstür?",
+      "steps": [
+        "Tahtanın alanı: *A* = 3 m · 1,2 m = 3,6 m²",
+        "*E* = *Φ* / *A* = 1800 lm / 3,6 m² = 500 lx",
+        "Aynı akı iki katı büyüklükte bir yüzeye yayılsaydı aydınlanma yarıya, 250 lx'e inerdi."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Kaynaktan uzaklaştıkça",
+      "image": "g11-optik-ters-kare.png",
+      "body": ""
+    },
+    {
+      "type": "steps",
+      "title": "Benzetme etkinliği: püskürtme boya",
+      "lead": "Boya damlacıkları, kaynaktan çıkan ışığın modeli olsun.",
+      "steps": [
+        "**Düzenek:** Duvara beyaz kâğıtlar asılır; sprey boya kâğıda dik tutularak 10, 20 ve 30 cm uzaktan birer saniye sıkılır.",
+        "**Değişkenler:** Bağımsız: uzaklık. Bağımlı: lekenin alanı ve koyuluğu. Sabit: sıkma süresi, sprey.",
+        "**Beklenen sonuç:** Uzaklık arttıkça aynı boya daha geniş alana yayılır; leke büyür ve açılır.",
+        "**Benzetme:** Boya miktarı ışık akısına, lekenin koyuluğu aydınlanmaya karşılık gelir.",
+        "**Güvenlik:** Açık havada ya da iyi havalanan yerde, maske ve eldivenle çalışın."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Deney: ışık ölçerle veri toplayalım",
+      "lead": "Karanlık bir odada küçük bir lamba ve ışık ölçer (ya da telefonun ışık algılayıcısı) kullanılır.",
+      "steps": [
+        "**Düzenek:** Lamba sabit; ışık ölçer lambaya bakacak biçimde bir cetvel boyunca kaydırılır.",
+        "**Değişkenler:** Bağımsız: uzaklık *d*. Bağımlı: aydınlanma *E*. Sabit: lamba, ölçerin açısı.",
+        "**Ölçüm:** *d* = 0,5 m'den 2 m'ye kadar her 0,25 m'de *E* okunup tabloya yazılır.",
+        "**Beklenen sonuç:** Uzaklık iki katına çıkınca aydınlanma yaklaşık dörtte birine iner.",
+        "**İkinci deney:** Uzaklık sabitken lamba sayısı 1, 2, 3 yapılır; aydınlanma lamba sayısıyla artar."
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "Örnek veri seti: aydınlanma–uzaklık",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Uzaklık (m)",
+        "yLabel": "Aydınlanma (lx)",
+        "series": [
+          {
+            "name": "*I* = 100 cd",
+            "points": [
+              [
+                0.5,
+                400
+              ],
+              [
+                0.75,
+                177.78
+              ],
+              [
+                1,
+                100
+              ],
+              [
+                1.25,
+                64
+              ],
+              [
+                1.5,
+                44.44
+              ],
+              [
+                1.75,
+                32.65
+              ],
+              [
+                2,
+                25
+              ]
+            ]
+          },
+          {
+            "name": "*I* = 50 cd",
+            "points": [
+              [
+                0.5,
+                200
+              ],
+              [
+                0.75,
+                88.89
+              ],
+              [
+                1,
+                50
+              ],
+              [
+                1.25,
+                32
+              ],
+              [
+                1.5,
+                22.22
+              ],
+              [
+                1.75,
+                16.33
+              ],
+              [
+                2,
+                12.5
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false,
+        "note": "Örnek veri (gerçek ölçüm değildir). Uzaklık 1 m'den 2 m'ye çıkınca aydınlanma 100 lx'ten 25 lx'e iner: dörtte biri. Işık şiddeti yarıya inince her uzaklıkta aydınlanma da yarıya iner.",
+        "xStep": 0.25,
+        "yStep": 50
+      }
+    },
+    {
+      "type": "formula",
+      "title": "Aydınlanma neye bağlı?",
+      "formula": "*E* = *I* / *d*²",
+      "notes": [
+        "*E*: aydınlanma (lx)",
+        "*I*: kaynağın ışık şiddeti (cd)",
+        "*d*: kaynağın yüzeye uzaklığı (m)",
+        "Işık yüzeye dik geldiğinde ve kaynak uzaklığa göre küçük (noktasal) olduğunda geçerlidir.",
+        "Uzaklık 2 katına çıkarsa aydınlanma 4'te 1'ine, 3 katına çıkarsa 9'da 1'ine iner."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: masa lambası",
+      "lead": "Işık şiddeti 180 cd olan bir masa lambası, kitabın 0,6 m tam üstünde duruyor. Kitabın aydınlanması kaç lükstür? Lamba kitaba 1,2 m uzaklığa çıkarılırsa aydınlanma ne olur?",
+      "steps": [
+        "*E* = *I* / *d*² = 180 / 0,6² = 180 / 0,36 = 500 lx",
+        "Uzaklık 1,2 m olursa: *E* = 180 / 1,2² = 180 / 1,44 = 125 lx",
+        "Uzaklık 2 katına çıktı, aydınlanma 4'te 1'ine indi: 500 / 4 = 125 lx.",
+        "Okuma için genellikle birkaç yüz lüks önerilir; lambayı kitaba yakın tutmak daha iyidir."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Işık yüzeye eğik gelirse",
+      "image": "g11-optik-egik-gelis.png",
+      "body": "Aynı ışık demeti eğik gelince daha geniş bir alana yayılır. Akı aynı, alan büyük: aydınlanma azalır.\n\nKışın Güneş ışınları yere daha eğik geldiği için yer birim alan başına daha az ışık alır."
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Işık şiddeti *I* (cd), ışık akısı *Φ* (lm) ve aydınlanma *E* (lx) ölçülebilen niceliklerdir; ampul kutusundaki lümen değeri akıyı, watt değeri çekilen gücü gösterir.",
+        "Işığı aynı biçimde dağıtan kaynaklardan akısı büyük olanın ışık şiddeti de büyüktür; yansıtıcı, ışığı toplayarak bir yöndeki şiddeti artırır.",
+        "*E* = *Φ* / *A*: aynı akı küçük bir alana düşerse aydınlanma artar.",
+        "*E* = *I* / *d*²: uzaklık 2 katına çıkınca aydınlanma 4'te 1'ine iner.",
+        "Işık yüzeye eğik gelince aydınlanma azalır.",
+        "Sınıfta: daha çok lamba toplam akıyı, daha çok lümen veren lamba her lambanın akısını ve şiddetini artırır; lambayı yaklaştırmak *d*'yi küçültür. Üçü de aydınlanmayı artırır."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "g11-optik-isik-siddeti-isik-akisi-ornek-1",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Bade marketin rafında iki LED ampulü karşılaştırıyor. Birinin kutusunda 1055 lm ve 11 W, ötekinde 806 lm ve 8,5 W yazıyor.",
+      "stem": "Bade odasını daha çok aydınlatacak ampulü seçmek için hangi değere bakmalıdır?",
+      "options": [
+        "Watt değerine; çünkü watt, ampulün verdiği ışığı gösterir.",
+        "Lümen değerine; çünkü lümen, ampulün verdiği toplam ışık akısını gösterir.",
+        "Volt değerine; çünkü yüksek gerilim daha parlak ışık demektir.",
+        "Kandela değerine; çünkü kandela, odadaki aydınlanmayı gösterir."
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Lümen, kaynaktan çıkan toplam görünür ışık akısıdır.",
+        "Watt, ampulün çektiği elektriksel güçtür; aynı ışığı daha az güçle veren ampuller vardır.",
+        "1055 lm > 806 lm olduğundan birinci ampul daha çok ışık verir."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g11-optik-isik-siddeti-isik-akisi-ornek-2",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Cemre masa lambasının 240 lm'lik ışık akısının tamamının, 1,2 m × 0,5 m boyutlu çalışma masasına eşit dağıldığını varsayıyor.",
+      "stem": "Masanın aydınlanması kaç lükstür?",
+      "options": [
+        "144",
+        "200",
+        "400",
+        "480"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Masanın alanı: *A* = 1,2 m · 0,5 m = 0,6 m²",
+        "*E* = *Φ* / *A* = 240 lm / 0,6 m² = 400 lx"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g11-optik-isik-siddeti-isik-akisi-ornek-3",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Doruk, ışık ölçeri bir lambadan 0,5 m uzağa koyduğunda 180 lx okuyor. Sonra ölçeri aynı doğrultuda lambadan 1,5 m uzağa taşıyor.",
+      "stem": "Işık ölçer bu kez kaç lüks gösterir?",
+      "options": [
+        "20",
+        "30",
+        "60",
+        "540"
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "Uzaklık 0,5 m'den 1,5 m'ye çıktı: 3 katı.",
+        "Aydınlanma uzaklığın karesiyle ters orantılıdır: 3² = 9",
+        "*E* = 180 lx / 9 = 20 lx"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g11-optik-isik-siddeti-isik-akisi-ornek-4",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Eda karanlık bir odada bir lambanın önüne ışık ölçeri farklı uzaklıklarda koyuyor. Ölçtüğü aydınlanma değerlerini uzaklığa karşı grafiğe geçiriyor.",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Uzaklık (m)",
+        "yLabel": "Aydınlanma (lx)",
+        "series": [
+          {
+            "name": "Ölçüm",
+            "points": [
+              [
+                0.8,
+                100
+              ],
+              [
+                1,
+                64
+              ],
+              [
+                1.6,
+                25
+              ],
+              [
+                2,
+                16
+              ],
+              [
+                3.2,
+                6.25
+              ],
+              [
+                4,
+                4
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false,
+        "xStep": 0.5,
+        "yStep": 20
+      },
+      "stem": "Lambanın ışık şiddeti kaç kandeladır?",
+      "options": [
+        "8",
+        "16",
+        "32",
+        "64"
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "Grafikten *d* = 2 m'de *E* = 16 lx okunur.",
+        "*E* = *I* / *d*² → *I* = *E* · *d*² = 16 · 2² = 64 cd",
+        "Denetim: *d* = 1 m'de *E* = 64 / 1² = 64 lx; grafikle uyumlu."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g11-optik-isik-siddeti-isik-akisi-ornek-5",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Okul koridorundaki lambalar, aynı ışık akısını veren ama daha az güç çeken LED lambalarla değiştirilecek. Ferhat bu değişikliğin koridora etkisini düşünüyor.",
+      "stem": "Değişiklikten sonra aşağıdakilerden hangisi beklenir?",
+      "options": [
+        "Koridorun aydınlanması azalır, elektrik tüketimi değişmez.",
+        "Koridorun aydınlanması artar, elektrik tüketimi de artar.",
+        "Koridorun aydınlanması yaklaşık aynı kalır, elektrik tüketimi azalır.",
+        "Koridorun aydınlanması yaklaşık aynı kalır, elektrik tüketimi artar."
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Aydınlanma yüzeye düşen ışık akısına bağlıdır; lambaların ışık akısı aynı olduğu için aydınlanma yaklaşık aynı kalır.",
+        "Daha az güç çeken lamba aynı sürede daha az elektrik enerjisi harcar.",
+        "Aynı aydınlanma daha az enerjiyle sağlanır."
+      ],
+      "difficulty": 1
+    }
+  ]
+}

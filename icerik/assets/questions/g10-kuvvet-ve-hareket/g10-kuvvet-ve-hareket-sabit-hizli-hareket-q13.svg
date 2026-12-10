@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 918 384" width="918" height="384" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="918" height="384" fill="#FFFFFF"/>
+<text x="229" y="80.4" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">Zaman (s)</text>
+<text x="491.5" y="80.4" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">0</text>
+<text x="606.5" y="80.4" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">2</text>
+<text x="721.5" y="80.4" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">4</text>
+<text x="836.5" y="80.4" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">6</text>
+<text x="229" y="164.4" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">P'nin konumu (m)</text>
+<text x="491.5" y="164.4" font-size="40" text-anchor="middle" fill="#151B26">2</text>
+<text x="606.5" y="164.4" font-size="40" text-anchor="middle" fill="#151B26">5</text>
+<text x="721.5" y="164.4" font-size="40" text-anchor="middle" fill="#151B26">8</text>
+<text x="836.5" y="164.4" font-size="40" text-anchor="middle" fill="#151B26">11</text>
+<text x="229" y="248.4" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">R'nin konumu (m)</text>
+<text x="491.5" y="248.4" font-size="40" text-anchor="middle" fill="#151B26">8</text>
+<text x="606.5" y="248.4" font-size="40" text-anchor="middle" fill="#151B26">10</text>
+<text x="721.5" y="248.4" font-size="40" text-anchor="middle" fill="#151B26">12</text>
+<text x="836.5" y="248.4" font-size="40" text-anchor="middle" fill="#151B26">14</text>
+<text x="229" y="332.4" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">S'nin konumu (m)</text>
+<text x="491.5" y="332.4" font-size="40" text-anchor="middle" fill="#151B26">20</text>
+<text x="606.5" y="332.4" font-size="40" text-anchor="middle" fill="#151B26">16</text>
+<text x="721.5" y="332.4" font-size="40" text-anchor="middle" fill="#151B26">12</text>
+<text x="836.5" y="332.4" font-size="40" text-anchor="middle" fill="#151B26">8</text>
+<line x1="24" y1="108" x2="894" y2="108" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="24" y1="192" x2="894" y2="192" stroke="#4A5464" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="24" y1="276" x2="894" y2="276" stroke="#4A5464" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="434" y1="24" x2="434" y2="360" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="549" y1="24" x2="549" y2="360" stroke="#4A5464" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="664" y1="24" x2="664" y2="360" stroke="#4A5464" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="779" y1="24" x2="779" y2="360" stroke="#4A5464" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="24" y="24" width="870" height="336" rx="0" fill="none" stroke="#151B26" stroke-width="3"/>
+</svg>

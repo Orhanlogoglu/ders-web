@@ -1,0 +1,171 @@
+{
+  "id": "k9-periyodik-sistem",
+  "title": "Periyodik Sistem ve Özellikler",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Periyodik Sistem ve Özellikler",
+      "subtitle": "Periyot, grup ve periyodik özellik eğilimleri"
+    },
+    {
+      "type": "imageText",
+      "title": "Periyodik tabloda eğilimler",
+      "image": "kimya-genel-atom-ve-periyodik.png",
+      "body": "Katman sayısı periyot numarasını, son katmandaki değerlik elektron sayısı A grubu numarasını verir. Aynı periyotta soldan sağa atom yarıçapı küçülür, iyonlaşma enerjisi artar."
+    },
+    {
+      "type": "formula",
+      "title": "Katman dizilimi → yer bulma",
+      "formula": "Katman sayısı = Periyot   |   Son katman e⁻ = Grup (A)",
+      "notes": [
+        "Soygazlar (8A) kararlıdır ve bağ yapmaya yatkın değildir.",
+        "Metaller elektron vermeye, ametaller elektron almaya yatkındır."
+      ]
+    },
+    {
+      "type": "quickCheck",
+      "title": "Hızlı yoklama: periyot ve grup",
+      "question": "Elektron dizilimi 2, 8, 1 olan sodyum (₁₁Na) hangi periyot ve gruptadır?",
+      "options": [
+        "2. periyot 1A",
+        "3. periyot 1A",
+        "1. periyot 3A",
+        "3. periyot 8A"
+      ],
+      "answerIndex": 1,
+      "explanation": "3 katman → 3. periyot; son katmanda 1 e⁻ → 1A."
+    },
+    {
+      "type": "graph",
+      "title": "Grafik: 2. periyot elementlerinde değerlik elektronu",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Grup (A)",
+        "yLabel": "Değerlik e⁻",
+        "series": [
+          {
+            "name": "e⁻",
+            "points": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                7,
+                7
+              ],
+              [
+                8,
+                8
+              ]
+            ]
+          }
+        ],
+        "note": "A grubu numarası son katmandaki elektron sayısına eşittir."
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Soldan sağa atom yarıçapı azalır, iyonlaşma enerjisi artar.",
+        "Yukarıdan aşağıya atom yarıçapı artar."
+      ]
+    },
+    {
+      "type": "title",
+      "title": "Yazılı Soruları",
+      "subtitle": "Açık uçlu pekiştirme ve değerlendirme soruları"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 1",
+      "difficulty": "medium",
+      "question": "Atom numarası 17 olan klor (₁₇Cl) elementinin periyot, grup ve sınıfını (metal/ametal) belirleyiniz.",
+      "image": "kimya-genel-atom-ve-periyodik.png",
+      "solution": [
+        "Dizilim: 2, 8, 7 → 3. periyot, 7A grubu (halojen).",
+        "7A grubu olduğundan ametaldir."
+      ],
+      "answer": "3. periyot, 7A grubu, ametal"
+    }
+  ],
+  "questions": [
+    {
+      "id": "k9-periyodik-sistem-q1",
+      "kind": "example",
+      "story": "Öğrenci periyodik sistem ve özellikler konusundaki 1. soruyu çözüyor.",
+      "stem": "1A grubu elementlerine (H hariç) ne ad verilir?",
+      "options": [
+        "Soygaz",
+        "Alkali metal",
+        "Halojen",
+        "Toprak alkali"
+      ],
+      "answerIndex": 1,
+      "explanation": "Alkali metaller.",
+      "solutionSteps": [
+        "Alkali metaller."
+      ]
+    },
+    {
+      "id": "k9-periyodik-sistem-q2",
+      "kind": "example",
+      "story": "Öğrenci periyodik sistem ve özellikler konusundaki 2. soruyu çözüyor.",
+      "stem": "Periyodik tabloda yukarıdan aşağıya atom yarıçapı nasıl değişir?",
+      "options": [
+        "Azalır",
+        "Artar",
+        "Değişmez",
+        "Sıfırlanır"
+      ],
+      "answerIndex": 1,
+      "explanation": "Katman sayısı arttığı için yarıçap artar.",
+      "solutionSteps": [
+        "Katman sayısı arttığı için yarıçap artar."
+      ]
+    },
+    {
+      "id": "k9-periyodik-sistem-q3",
+      "kind": "example",
+      "story": "Öğrenci periyodik sistem ve özellikler konusundaki 3. soruyu çözüyor.",
+      "stem": "8A grubundaki elementler hangisidir?",
+      "options": [
+        "Halojenler",
+        "Soygazlar",
+        "Metaller",
+        "Lantanitler"
+      ],
+      "answerIndex": 1,
+      "explanation": "Soygazlar.",
+      "solutionSteps": [
+        "Soygazlar."
+      ]
+    },
+    {
+      "id": "k9-periyodik-sistem-q4",
+      "kind": "example",
+      "story": "Öğrenci periyodik sistem ve özellikler konusundaki 4. soruyu çözüyor.",
+      "stem": "2, 6 dizilimli element kaçıncı gruptadır?",
+      "options": [
+        "2A",
+        "6A",
+        "8A",
+        "4A"
+      ],
+      "answerIndex": 1,
+      "explanation": "Son katman 6 → 6A.",
+      "solutionSteps": [
+        "Son katman 6 → 6A."
+      ]
+    }
+  ]
+}

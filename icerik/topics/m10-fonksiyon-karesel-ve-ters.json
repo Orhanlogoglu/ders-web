@@ -1,0 +1,270 @@
+{
+  "id": "m10-fonksiyon-karesel-ve-ters",
+  "title": "Karesel, Karekök ve Ters Fonksiyonlar",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Karesel, Karekök ve Ters Fonksiyonlar",
+      "subtitle": "Parabol tepe noktası, karekök tanım kümesi ve *f*⁻¹"
+    },
+    {
+      "type": "imageText",
+      "title": "Karesel fonksiyon (parabol) ve ters fonksiyon",
+      "image": "m10-matematik-karesel-karekok-ters.png",
+      "body": "Karesel fonksiyon *f*(*x*) = *a*(*x* − *r*)² + *k* biçiminde tepe noktası *T*(*r*, *k*) olan bir parabol çizer. Bire bir ve örten bir fonksiyonun tersi *f*⁻¹(*y*) = *x* kuralıyla bulunur."
+    },
+    {
+      "type": "formula",
+      "title": "Tepe noktası ve ters fonksiyon",
+      "formula": "*T*(*r*, *k*): *r* = −*b*/(2*a*)   |   *f*(*a*) = *b* ⇔ *f*⁻¹(*b*) = *a*",
+      "notes": [
+        "*a* > 0 ise parabol kolları yukarı, *a* < 0 ise aşağı bakar.",
+        "Karekök fonksiyonu *f*(*x*) = √(*x* − *a*) yalnızca *x* ≥ *a* için tanımlıdır."
+      ]
+    },
+    {
+      "type": "animation",
+      "title": "Parabolde tepe noktası ve baş katsayı",
+      "scene": "quadraticVertex",
+      "beats": [
+        {
+          "phase": "setup",
+          "caption": "Referans parabol y = x² tepe noktası orijindedir."
+        },
+        {
+          "phase": "shiftVertex",
+          "caption": "y = (x − 2)² − 1 dönüşümü tepe noktasını T(2; −1)'e taşır."
+        },
+        {
+          "phase": "flipA",
+          "caption": "Baş katsayı a = +1 → −1 olunca kollar aşağı döner."
+        }
+      ],
+      "start": {}
+    },
+    {
+      "type": "quickCheck",
+      "title": "Hızlı yoklama: doğrusal fonksiyonun tersi",
+      "question": "*f*(*x*) = 3*x* − 5 fonksiyonunun tersi *f*⁻¹(*x*) hangisidir?",
+      "options": [
+        "(*x* + 5) / 3",
+        "(*x* − 5) / 3",
+        "3*x* + 5",
+        "(*x* + 3) / 5"
+      ],
+      "answerIndex": 0,
+      "explanation": "*y* = 3*x* − 5 → *x* = (*y* + 5)/3 → *f*⁻¹(*x*) = (*x* + 5)/3."
+    },
+    {
+      "type": "steps",
+      "title": "Çözümlü örnek: tepe noktası ve karekök tersi",
+      "lead": "*f*(*x*) = *x*² − 4*x* + 1 parabolünün tepe noktasını bulunuz ve *x* ≥ 2 için ters fonksiyonunu yazınız.",
+      "leadKind": "question",
+      "steps": [
+        "Tam kareye tamamlayalım: *f*(*x*) = (*x* − 2)² − 3.",
+        "Tepe noktası *T*(2, −3), en küçük değer −3'tür; görüntü kümesi [−3, +∞).",
+        "*x* ≥ 2 iken bire bir olduğu için tersi vardır: *y* = (*x* − 2)² − 3 ⇒ (*x* − 2)² = *y* + 3.",
+        "*x* ≥ 2 olduğundan pozitif kök seçilir: *x* = 2 + √(*y* + 3) ⇒ *f*⁻¹(*x*) = 2 + √(*x* + 3)."
+      ]
+    },
+    {
+      "type": "claimCheck",
+      "title": "Yanılgı avı: *f*(*x*) = *x*²'nin tersi tüm ℝ'de var mı?",
+      "prompt": "Karesel fonksiyonların tersiyle ilgili iki yaygın iddiayı inceleyelim.",
+      "items": [
+        {
+          "statement": "*f*: ℝ → ℝ, *f*(*x*) = *x*² fonksiyonunun tersi *f*⁻¹(*x*) = √*x*'tir.",
+          "verdict": "false",
+          "explanation": "Tüm ℝ üzerinde *f*(−2) = *f*(2) = 4 olduğundan bire bir değildir; tersinin olması için tanım kümesi [0, +∞) veya (−∞, 0] olarak kısıtlanmalıdır."
+        },
+        {
+          "statement": "*g*(*x*) = (*x* − 3)² + 5 parabolünün simetri ekseni *x* = 3 doğrusudur.",
+          "verdict": "true",
+          "explanation": "Tepe noktası *T*(3, 5) olduğundan grafik *x* = 3 doğrusuna göre simetriktir."
+        }
+      ]
+    },
+    {
+      "type": "comparison",
+      "title": "Karesel ve karekök referans fonksiyonlar",
+      "columns": [
+        "Özellik",
+        "*f*(*x*) = *x*² (*x* ≥ 0)",
+        "*g*(*x*) = √*x* (*x* ≥ 0)"
+      ],
+      "rows": [
+        [
+          "Tanım kümesi",
+          "[0, +∞)",
+          "[0, +∞)"
+        ],
+        [
+          "Görüntü kümesi",
+          "[0, +∞)",
+          "[0, +∞)"
+        ],
+        [
+          "İlişki",
+          "*g*'nin tersi (*y* = *x* simetriği)",
+          "*f*'nin tersi (*y* = *x* simetriği)"
+        ]
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "Grafik: parabol *f*(*x*) = (*x* − 2)² + 1",
+      "graph": {
+        "kind": "line",
+        "xLabel": "x",
+        "yLabel": "f(x)",
+        "series": [
+          {
+            "name": "(x − 2)² + 1",
+            "points": [
+              [
+                0,
+                5
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                4,
+                5
+              ]
+            ]
+          }
+        ],
+        "note": "Tepe noktası T(2, 1) fonksiyonun en küçük değeridir."
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Parabolün tepe noktası *r* = −*b*/(2*a*), *k* = *f*(*r*).",
+        "Ters fonksiyonun grafiği *y* = *x* doğrusuna göre simetriktir.",
+        "Karekök içi negatif olamaz."
+      ]
+    },
+    {
+      "type": "title",
+      "title": "Yazılı Soruları",
+      "subtitle": "Açık uçlu pekiştirme ve değerlendirme soruları"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 1",
+      "difficulty": "standard",
+      "question": "*f*(*x*) = *x*² − 6*x* + 11 parabolünün tepe noktasını ve en küçük değerini bulunuz.",
+      "solution": [
+        "*r* = −(−6)/2 = 3; *k* = 3² − 6·3 + 11 = 2.",
+        "Tepe noktası (3, 2), en küçük değer 2."
+      ],
+      "answer": "Tepe (3, 2), en küçük değer 2",
+      "image": "m10-matematik-karesel-karekok-ters.png"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 2",
+      "difficulty": "medium",
+      "question": "*f*(*x*) = 2*x* + 7 için *f*⁻¹(15) değerini bulunuz.",
+      "solution": [
+        "2*x* + 7 = 15 → 2*x* = 8 → *x* = 4."
+      ],
+      "answer": "4"
+    },
+    {
+      "type": "writtenQuestion",
+      "difficulty": "hard",
+      "question": "*f*: [1, +∞) → [−4, +∞), *f*(*x*) = (*x* − 1)² − 4 fonksiyonunun tersi *f*⁻¹(*x*)'i bulunuz ve *f*⁻¹(5) değerini hesaplayınız.",
+      "solution": [
+        "*y* = (*x* − 1)² − 4 ⇒ (*x* − 1)² = *y* + 4.",
+        "*x* ≥ 1 olduğu için *x* − 1 ≥ 0: *x* − 1 = √(*y* + 4) ⇒ *x* = 1 + √(*y* + 4).",
+        "*f*⁻¹(*x*) = 1 + √(*x* + 4).",
+        "*f*⁻¹(5) = 1 + √9 = 4 (kontrol: *f*(4) = 3² − 4 = 5)."
+      ],
+      "answer": "*f*⁻¹(*x*) = 1 + √(*x* + 4) ve *f*⁻¹(5) = 4",
+      "title": "Yazılı Soru 3"
+    }
+  ],
+  "questions": [
+    {
+      "id": "m10-fonksiyon-karesel-ve-ters-q1",
+      "kind": "example",
+      "story": "Öğrenci karesel, karekök ve ters fonksiyonlar konusundaki 1. uygulamayı çözüyor.",
+      "stem": "*f*(*x*) = √(*x* − 4) fonksiyonunun en geniş tanım kümesi nedir?",
+      "options": [
+        "[4, +∞)",
+        "(4, +∞)",
+        "[0, +∞)",
+        "ℝ"
+      ],
+      "answerIndex": 0,
+      "explanation": "*x* − 4 ≥ 0 → *x* ≥ 4.",
+      "solutionSteps": [
+        "*x* − 4 ≥ 0 → *x* ≥ 4."
+      ]
+    },
+    {
+      "id": "m10-fonksiyon-karesel-ve-ters-q2",
+      "kind": "example",
+      "story": "Öğrenci karesel, karekök ve ters fonksiyonlar konusundaki 2. uygulamayı çözüyor.",
+      "stem": "*f*(3) = 10 ise *f*⁻¹(10) kaçtır?",
+      "options": [
+        "10",
+        "3",
+        "1/3",
+        "−3"
+      ],
+      "answerIndex": 1,
+      "explanation": "*f*⁻¹(10) = 3.",
+      "solutionSteps": [
+        "*f*⁻¹(10) = 3."
+      ]
+    },
+    {
+      "id": "m10-fonksiyon-karesel-ve-ters-q3",
+      "kind": "example",
+      "story": "Öğrenci karesel, karekök ve ters fonksiyonlar konusundaki 3. uygulamayı çözüyor.",
+      "stem": "*f*(*x*) = −*x*² + 4 parabolünün en büyük değeri kaçtır?",
+      "options": [
+        "0",
+        "4",
+        "−4",
+        "2"
+      ],
+      "answerIndex": 1,
+      "explanation": "Tepe (0, 4) → en büyük değer 4.",
+      "solutionSteps": [
+        "Tepe (0, 4) → en büyük değer 4."
+      ]
+    },
+    {
+      "id": "m10-fonksiyon-karesel-ve-ters-q4",
+      "kind": "example",
+      "story": "Öğrenci karesel, karekök ve ters fonksiyonlar konusundaki 4. uygulamayı çözüyor.",
+      "stem": "*f*(*x*) = *x* + 6 ise *f*⁻¹(*x*) nedir?",
+      "options": [
+        "*x* − 6",
+        "6 − *x*",
+        "*x*/6",
+        "−*x* − 6"
+      ],
+      "answerIndex": 0,
+      "explanation": "*f*⁻¹(*x*) = *x* − 6.",
+      "solutionSteps": [
+        "*f*⁻¹(*x*) = *x* − 6."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+{
+  "id": "g9-fizik-bilimi-fizik-bilimi-ile-ilgili-kariyer",
+  "title": "Fizik Bilimi İle İlgili Kariyer Keşfi",
+  "reviewed": false,
+  "exemptions": {
+    "graph": "Programda (FİZ.9.1.4) veri, grafik ya da simülasyon etkinliği yok; konu kurum ve meslek araştırmasına dayanır."
+  },
+  "slides": [
+    {
+      "type": "title",
+      "title": "Fizik Bilimi İle İlgili Kariyer Keşfi",
+      "subtitle": "Fizik bilgisiyle çalışan kurumlar ve meslekler",
+      "image": "g9-fizik-bilimi-kapak.jpg"
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: fiziğin alt dalları",
+      "recallFrom": [
+        "g9-fizik-bilimi-fizik-biliminin-alt-dallari"
+      ],
+      "steps": [
+        "Mekanik kuvvet ve hareketi, elektromanyetizma elektrik ve manyetizmayı inceler.",
+        "Termodinamik ısıyı, optik ışığı inceler.",
+        "Katı hâl fiziği katıların yapısını, atom fiziği elektronların düzenini, nükleer fizik çekirdeği inceler.",
+        "Yüksek enerji ve plazma fiziği temel parçacıkları ve plazma hâlini inceler."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Bugün yaşasalardı nerede çalışırlardı?",
+      "lead": "Üç bilim insanı bugün yaşasaydı hangi kurumda, hangi meslekte çalışabilirdi? Önce tahmin edin.",
+      "steps": [
+        "**Cezeri (12.–13. yüzyıl):** Su gücüyle çalışan otomatik makineler ve saatler tasarladı; 1206'da kitabında anlattı.",
+        "**Nikola Tesla (1856–1943):** Alternatif akımla çalışan motorlar ve elektrik iletim sistemleri üzerinde çalıştı.",
+        "**Marie Curie (1867–1934):** Radyoaktifliği inceledi; eşi Pierre Curie ile polonyum ve radyumu keşfetti, iki Nobel aldı.",
+        "**Tahmininiz:** Hangi kurum? Hangi meslek? Hangi alt dal? Gerekçenizi söyleyin."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Olası yanıtlar",
+      "steps": [
+        "**Cezeri:** Makine, mekatronik ya da robotik mühendisi olabilirdi; otomatik sistemler geliştiren bir kurumda çalışabilirdi.",
+        "**Tesla:** Elektrik-elektronik mühendisi olabilirdi; ASELSAN gibi elektronik ve haberleşme sistemleri geliştiren bir kurumda.",
+        "**Marie Curie:** Nükleer fizikçi ya da medikal fizikçi olabilirdi; TENMAK ya da CERN gibi araştırma kurumlarında.",
+        "**Ortak nokta:** Üçü de fizik bilgisini merak ettikleri bir soruna uyguladı; meslekler değişse de bu tutum değişmez."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Türkiye'deki kurumlar",
+      "steps": [
+        "**ASELSAN** (Askerî Elektronik Sanayii): Savunma alanında elektronik sistemler: radar, haberleşme, termal kamera.",
+        "**MTA** (Maden Tetkik ve Arama): Yer altındaki maden, enerji ve jeotermal kaynakları arar; yer bilimi haritaları hazırlar.",
+        "**TENMAK** (Türkiye Enerji, Nükleer ve Maden Araştırma Kurumu): Nükleer teknoloji, enerji ve maden (ör. bor) araştırmaları.",
+        "**TUA** (Türkiye Uzay Ajansı): Türkiye'nin uzay çalışmalarını planlar ve yürütür.",
+        "**TÜBİTAK** (Türkiye Bilimsel ve Teknolojik Araştırma Kurumu): Araştırmaları destekler, enstitülerinde araştırma yürütür."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Dünyadaki kurumlar",
+      "steps": [
+        "**CERN** (Avrupa Nükleer Araştırma Merkezi): Hızlandırıcılarla temel parçacıkları araştıran bir bilimsel araştırma merkezi.",
+        "**ESA** (Avrupa Uzay Ajansı): Avrupa ülkelerinin ortak uzay kurumu; uydular ve uzay bilimi görevleri geliştirir.",
+        "**NASA** (ABD Ulusal Havacılık ve Uzay Dairesi): Uzay keşfi, gezegen araştırmaları, uzay teleskopları ve havacılık.",
+        "**Bilimden teknolojiye:** Web, 1989'da CERN'de araştırmacıların bilgi paylaşması için önerildi."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Okuyalım: CERN'de kimler çalışır?",
+      "image": "g9-fizik-bilimi-dedektor.jpg",
+      "body": "CERN'deki hızlandırıcılarda parçacıklar ışık hızına çok yakın hızlara çıkarılıp çarpıştırılır. Amaç maddenin temel yapı taşlarını anlamaktır.\n\nParçacıkları yönlendiren güçlü mıknatıslar elektromanyetizma, bu mıknatısları çok düşük sıcaklıklara soğutan sistemler termodinamik bilgisi ister.\n\nÇarpışmaları algılayan dedektörleri fizikçiler, mühendisler, teknisyenler ve yazılımcılar birlikte tasarlar, kurar ve çalıştırır."
+    },
+    {
+      "type": "steps",
+      "title": "Merak ettiklerimiz: soru soralım",
+      "steps": [
+        "**İş:** Bu kurumda fizikçiler bir gün boyunca ne yapar?",
+        "**Alt dal:** Kurumun çalışmaları fiziğin hangi alt dallarından yararlanır?",
+        "**Meslek:** Bu kurumda hangi meslekten kişiler birlikte çalışır?",
+        "**Yol:** Bu mesleklere hangi lise dersleri ve üniversite bölümleri hazırlar?",
+        "**Etki:** Kurumun çalışmaları günlük hayatımıza nasıl yansıyor?",
+        "**Senin sorun:** Aklına gelen bir soruyu yaz; “neden” ve “nasıl” ile başlayan sorular daha çok şey öğretir."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Kurumdan mesleğe",
+      "formula": "Kurum → çalışma alanı → alt dal → meslek",
+      "notes": [
+        "TENMAK → nükleer teknoloji ve enerji → nükleer fizik → nükleer enerji mühendisi, fizikçi",
+        "MTA → maden ve jeotermal kaynak arama → elektromanyetizma, termodinamik → jeofizik mühendisi",
+        "ASELSAN → radar ve haberleşme → elektromanyetizma → elektrik-elektronik mühendisi",
+        "TUA, ESA, NASA → uydu ve roket → mekanik, termodinamik → uzay mühendisi",
+        "Bir meslek birçok alt daldan yararlanır; bir alt dal da birçok meslekte kullanılır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Fizikten yararlanan meslekler (1)",
+      "steps": [
+        "**Fizikçi:** Üniversitede ve araştırma kurumlarında doğa olaylarını araştırır, deney ve hesap yapar.",
+        "**Fizik mühendisi:** Fizik bilgisini yeni malzeme, sensör, lazer ve ölçüm cihazlarına uygular.",
+        "**Elektrik-elektronik mühendisi:** Devre, anten, radar ve haberleşme sistemleri tasarlar (elektromanyetizma).",
+        "**Nükleer enerji mühendisi:** Nükleer santral ve radyasyon teknolojileri üzerinde çalışır (nükleer fizik).",
+        "**Medikal fizikçi:** Hastanede radyasyonla tanı ve tedavi cihazlarının güvenli kullanılmasını sağlar.",
+        "**Jeofizik mühendisi:** Yer altını manyetik, elektrik ve sismik ölçümlerle inceler; maden ve su arar."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Fizikten yararlanan meslekler (2)",
+      "steps": [
+        "**Uzay mühendisi:** Roket, uydu ve uzay aracı tasarlar; mekanik ve termodinamikten yararlanır.",
+        "**Malzeme mühendisi:** Yarı iletken, mıknatıs ve ısıya dayanıklı yeni malzemeler geliştirir (katı hâl fiziği).",
+        "**Optisyen, optik mühendisi:** Mercek, gözlük camı, kamera ve lazer sistemleri üzerinde çalışır (optik).",
+        "**Meteorolog:** Sıcaklık, basınç ve rüzgâr ölçümleriyle hava durumunu tahmin eder (termodinamik).",
+        "**Metroloji uzmanı:** Ölçme araçlarının doğru ölçüp ölçmediğini sınar; ölçü birimlerinin doğruluğunu korur.",
+        "**Fizik öğretmeni:** Fiziği öğretir; öğrencilerin merakını ve araştırma becerisini geliştirir."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Bilgi doğru mu? Kaynağı sınayalım",
+      "steps": [
+        "**Yazar:** Yazarı ya da kurumu belli mi? Konuda uzman mı?",
+        "**Birinci el:** Bilgi kurumun kendi sitesinden ya da yayınından mı, başkasının aktarımından mı?",
+        "**Tarih:** Bilgi güncel mi? Kurumların projeleri ve sayıları zamanla değişir.",
+        "**Karşılaştırma:** Aynı bilgi başka güvenilir bir kaynakta da var mı?",
+        "**Amaç:** Bilgi öğretmek için mi, satış ya da beğeni toplamak için mi yazılmış?",
+        "**Not alma:** Bilginin yanına kaynağını yazın: site ya da yayın adı, sayfa, erişim tarihi."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Etkinlik: kurum araştırması",
+      "steps": [
+        "**Grup kurun:** Her grup farklı bir kurum seçer: ASELSAN, MTA, TENMAK, TUA, TÜBİTAK, CERN, ESA ya da NASA.",
+        "**Soru belirleyin:** Kurumla ilgili merak ettiğiniz üç dört soruyu yazın.",
+        "**Araştırın:** Güvenilir kaynaklardan yanıt arayın; her notun yanına kaynağını yazın.",
+        "**Sunun:** Bulgularınızı bilgi görseli, afiş ya da poster olarak sınıfa sunun.",
+        "**Öz değerlendirin:** Araştırma ve sunum sürecinizi değerlendirin; neyi geliştireceğinizi yazın.",
+        "**Beklenen sonuç:** Kurumdaki mesleklerin fizikten nasıl yararlandığına dair kendi cümlelerinizle bir çıkarım."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Kariyer yol haritası",
+      "image": "g9-fizik-bilimi-kariyer-yol-haritasi.png",
+      "body": ""
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: duyduğun bilgiyi sına",
+      "lead": "Sarp bir videoda “CERN gibi araştırma merkezlerinde yalnızca fizikçiler çalışır.” sözünü duyuyor. Videoda kaynak gösterilmemiş. Sarp bu bilgiyi nasıl değerlendirmeli?",
+      "steps": [
+        "Kaynak yok, söyleyenin uzmanlığı belli değil: bilgi doğrulanmadan kabul edilmez.",
+        "Birinci el kaynağa bakılır: kurumun kendi sitesindeki araştırma ve kariyer tanıtımları.",
+        "Hızlandırıcıları ve dedektörleri mühendisler, teknisyenler ve yazılımcılar da kurar ve çalıştırır.",
+        "Sonuç: Bilgi yanlış. Fizikle ilişkili kurumlarda birçok meslek birlikte çalışır; not, kaynağıyla yazılır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Etkinlik: HAVELSAN ve ROKETSAN broşürü",
+      "enrichment": true,
+      "steps": [
+        "**Kurumlar:** HAVELSAN yazılım, simülatör ve bilişim sistemleri; ROKETSAN roket ve füze sistemleri geliştirir.",
+        "**Fizik bağı:** Simülatör uçuşu fizik yasalarıyla hesaplar; roketin yolu mekanik, motoru termodinamikle açıklanır.",
+        "**Broşür:** Kurumların fizikle ilişkili çalışmalarını ve bu işlerdeki meslekleri anlatan bir broşür hazırlayın.",
+        "**Paylaşım:** Broşürü öğretmeninizle birlikte ilgili kurumla paylaşabilirsiniz.",
+        "**Koşullar tablosu:** Benzer bir kurumda çalışmak için gereken eğitim, beceri ve deneyimi tabloya yazıp panoda paylaşın.",
+        "**Kaynak:** Bilgileri resmî sitelerden alın; kaynağı ve tarihi yazın, koşullar zamanla değişebilir."
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "ASELSAN, MTA, TENMAK, TUA, TÜBİTAK, CERN, ESA ve NASA'da fizik bilgisiyle çalışılır.",
+        "Her kurumun çalışma alanı fiziğin bir ya da birkaç alt dalıyla ilişkilidir.",
+        "Fizikçilerin yanında mühendisler, teknisyenler, medikal fizikçiler ve öğretmenler de fizikten yararlanır.",
+        "Araştırma, merak edilen konuyu belirleyip açık sorular sormakla başlar.",
+        "Bilgi güvenilir ve güncel kaynaklardan toplanır, ikinci bir kaynakla karşılaştırılır, kaynağıyla not edilir.",
+        "Kariyer yolu merakla başlar; dersler, eğitim ve deneyimle mesleğe ulaşır."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "g9-fizik-bilimi-fizik-bilimi-ile-ilgili-kariyer-ornek-1",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "İlkim ileride Türkiye'nin uzay çalışmalarını planlayan ve yürüten kurumda çalışmak istiyor. Bu kurumu bulmak için kurumların genel çalışma alanlarını inceliyor.",
+      "stem": "İlkim'in çalışmak istediği kurum hangisidir?",
+      "options": [
+        "MTA",
+        "TUA",
+        "TENMAK",
+        "ESA"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Türkiye'nin uzay çalışmalarını planlayan ve yürüten kurum Türkiye Uzay Ajansı'dır (TUA).",
+        "MTA maden ve jeotermal kaynakları arar; TENMAK nükleer teknoloji ve enerji araştırmaları yapar.",
+        "ESA bir uzay ajansıdır ama Avrupa ülkelerinin ortak kurumudur."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g9-fizik-bilimi-fizik-bilimi-ile-ilgili-kariyer-ornek-2",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Talha üç mesleği yararlandıkları alt dallarla eşleştiriyor: (1) gözlük camı ve mercek hazırlayan optisyen, (2) yarı iletken çip geliştiren mühendis, (3) radar anteni tasarlayan elektronik mühendisi. Alt dallar a) katı hâl fiziği, b) elektromanyetizma, c) optik olarak verilmiştir.",
+      "stem": "Meslekler ile alt dalların doğru eşleştirilmesi hangisidir?",
+      "options": [
+        "1-c, 2-a, 3-b",
+        "1-c, 2-b, 3-a",
+        "1-a, 2-c, 3-b",
+        "1-b, 2-a, 3-c"
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "Mercek ve gözlük camı ışığın kırılmasıyla çalışır: optik (1-c).",
+        "Yarı iletken çipler katıların yapısına dayanır: katı hâl fiziği (2-a).",
+        "Radar ve anten elektromanyetik dalgalarla çalışır: elektromanyetizma (3-b)."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g9-fizik-bilimi-fizik-bilimi-ile-ilgili-kariyer-ornek-3",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Rana NASA'yı araştırırken “NASA uzay teleskoplarıyla gökadaları inceler.” bilgisini not ediyor. Öğretmeni, her bilginin yanına güvenilir ve başkalarının da bulabileceği biçimde kaynağının yazılmasını istemiştir.",
+      "stem": "Öğretmenin isteğine en uygun kaynak notu hangisidir?",
+      "options": [
+        "Kaynak: uzay konulu bir sosyal medya hesabındaki paylaşım ve tarihi",
+        "Kaynak: bir arkadaşımın uzay konulu ödevindeki bilgiler ve ödevin tarihi",
+        "Kaynak: internette arama yaparak bulduğum bir sayfa, erişim tarihi",
+        "Kaynak: NASA'nın resmî internet sitesi, sayfanın adı ve erişim tarihi"
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "Kaynak notu güvenilir olmalı ve bilgiyi başkasının da bulup denetleyebileceği kadar açık yazılmalıdır.",
+        "Kurumun resmî sitesi birinci elden kaynaktır; sayfa adı ve erişim tarihi bilginin yerini ve zamanını gösterir.",
+        "Sosyal medya paylaşımı ve arkadaşın ödevi ikinci elden bilgidir; adı yazılmamış bir sayfa ise yeniden bulunamaz."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g9-fizik-bilimi-fizik-bilimi-ile-ilgili-kariyer-ornek-4",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Kayra'nın grubu CERN, ASELSAN ve TENMAK hakkında araştırma yaptı. Grup, bu kurumlardaki meslekler hakkında üç çıkarım yazıyor.",
+      "statements": [
+        "Bir kurumda çalışan her kişi işinde fiziğin yalnızca tek bir alt dalından yararlanır.",
+        "Bir araştırma kurumunda fizikçiler, mühendisler ve teknisyenler birlikte çalışabilir.",
+        "Elektrik-elektronik mühendisi radar ve haberleşme sistemleri tasarlarken elektromanyetizmadan yararlanır."
+      ],
+      "stem": "Buna göre, I, II ve III ifadelerinden hangileri doğrudur?",
+      "options": [
+        "Yalnız II",
+        "I ve III",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "I. Yanlış: bir işte birden çok alt daldan yararlanılabilir; ör. CERN'de hem elektromanyetizma hem termodinamik gerekir.",
+        "II. Doğru: hızlandırıcı ve dedektörleri fizikçiler, mühendisler ve teknisyenler birlikte kurar ve çalıştırır.",
+        "III. Doğru: radar ve haberleşme sistemleri elektromanyetik dalgalarla çalışır.",
+        "Doğru olanlar: II ve III."
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "g9-fizik-bilimi-fizik-bilimi-ile-ilgili-kariyer-ornek-5",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Ilgaz ESA'nın yürüttüğü uzay görevlerinin listesini iki farklı internet sitesinde birbirinden farklı buluyor. Sitelerden biri on yıl önce, öteki geçen ay güncellenmiş.",
+      "stem": "Ilgaz'ın bu bilgileri değerlendirmesi için en uygun yol hangisidir?",
+      "options": [
+        "Bilgilerin tarihine bakıp ESA'nın resmî sitesiyle karşılaştırmak",
+        "Daha yeni güncellenen siteyi, başka kaynağa bakmadan doğru kabul etmek",
+        "İki listedeki görevleri birleştirip hepsinin hâlâ sürdüğünü kabul etmek",
+        "Hangi site daha çok ziyaret ediliyorsa onu doğru kabul etmek"
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "Kurumların görevleri zamanla değişir; eski bir liste güncel olmayabilir.",
+        "Bilginin tarihine bakılır ve kurumun resmî sitesindeki güncel bilgiyle karşılaştırılır.",
+        "Yeni tarih tek başına yetmez; bilgi kurumun kendi kaynağıyla doğrulanır. Ziyaret sayısı doğruluğu göstermez."
+      ],
+      "difficulty": 2
+    }
+  ]
+}

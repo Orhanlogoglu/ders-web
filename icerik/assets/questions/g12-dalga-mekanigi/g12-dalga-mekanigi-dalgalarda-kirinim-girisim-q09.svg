@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 630" width="900" height="630" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="630" fill="#FFFFFF"/>
+<defs><clipPath id="tank9"><rect x="20" y="20" width="860" height="520"/></clipPath></defs>
+<rect x="20.0" y="20.0" width="860.0" height="520.0" fill="#E6EEF8"/>
+<g clip-path="url(#tank9)"><circle cx="360" cy="280" r="250" fill="none" stroke="#151B26" stroke-width="3.5"/><circle cx="385" cy="280" r="200" fill="none" stroke="#151B26" stroke-width="3.5"/><circle cx="410" cy="280" r="150" fill="none" stroke="#151B26" stroke-width="3.5"/><circle cx="435" cy="280" r="100" fill="none" stroke="#151B26" stroke-width="3.5"/><circle cx="460" cy="280" r="50" fill="none" stroke="#151B26" stroke-width="3.5"/></g>
+<rect x="20.0" y="20.0" width="860.0" height="520.0" fill="none" stroke="#151B26" stroke-width="4"/>
+<circle cx="485.0" cy="280.0" r="11.0" fill="#151B26"/>
+<circle cx="60.0" cy="578.0" r="11.0" fill="#151B26"/>
+<text x="85.0" y="590.0" font-size="38" text-anchor="start" fill="#151B26">kaynak</text>
+<line x1="330.0" y1="578.0" x2="416.0" y2="578.0" stroke="#0066E6" stroke-width="7" stroke-linecap="round"/>
+<polygon points="440.0,578.0 416.0,590.0 416.0,566.0" fill="#0066E6"/>
+<text x="460.0" y="590.0" font-size="38" text-anchor="start" fill="#151B26">kaynağın hareket yönü</text>
+<circle cx="760.0" cy="280.0" r="9.0" fill="#CC1F3A" stroke="#FFFFFF" stroke-width="3"/>
+<text x="760.0" y="254.0" font-size="46" text-anchor="middle" fill="#151B26" font-weight="700" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round" paint-order="stroke">K</text>
+<circle cx="70.0" cy="280.0" r="9.0" fill="#CC1F3A" stroke="#FFFFFF" stroke-width="3"/>
+<text x="70.0" y="254.0" font-size="46" text-anchor="middle" fill="#151B26" font-weight="700" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round" paint-order="stroke">L</text>
+</svg>

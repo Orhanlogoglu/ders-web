@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 530" width="900" height="530" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="530" fill="#FFFFFF"/>
+<path d="M 170 240 L 230 240 L 230 380 L 520 380 L 520 240 L 780 240 L 780 450 L 170 450 Z" fill="#D3E6F7" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 170 120 L 170 450 L 780 450 L 780 120" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 230 120 L 230 380 L 520 380 L 520 120" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="173" y="218" width="54" height="22" rx="0" fill="#676B71" stroke="#151B26" stroke-width="2"/>
+<rect x="523" y="218" width="254" height="22" rx="0" fill="#676B71" stroke="#151B26" stroke-width="2"/>
+<line x1="200" y1="70" x2="200.0" y2="192.0" stroke="#CC1F3A" stroke-width="6" stroke-linecap="butt"/>
+<polygon points="200.0,214.0 187.9,192.0 212.1,192.0" fill="#CC1F3A"/>
+<text x="225" y="95" font-size="40" text-anchor="start" fill="#CC1F3A">40 N</text>
+<rect x="590" y="128" width="120" height="90" rx="0" fill="#D8D1C2" stroke="#151B26" stroke-width="3"/>
+<text x="650" y="187" font-size="44" text-anchor="middle" fill="#151B26" font-weight="700">?</text>
+<text x="200" y="505" font-size="38" text-anchor="middle" fill="#151B26"><tspan font-style="italic">r</tspan>₁ = 2 cm</text>
+<text x="650" y="505" font-size="38" text-anchor="middle" fill="#151B26"><tspan font-style="italic">r</tspan>₂ = 10 cm</text>
+</svg>

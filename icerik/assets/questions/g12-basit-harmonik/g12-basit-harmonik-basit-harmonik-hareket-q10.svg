@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="500" fill="#FFFFFF"/>
+<line x1="330.0" y1="60.0" x2="570.0" y2="60.0" stroke="#151B26" stroke-width="6" stroke-linecap="round"/>
+<line x1="340.0" y1="60.0" x2="318.0" y2="38.0" stroke="#151B26" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="374.0" y1="60.0" x2="352.0" y2="38.0" stroke="#151B26" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="408.0" y1="60.0" x2="386.0" y2="38.0" stroke="#151B26" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="442.0" y1="60.0" x2="420.0" y2="38.0" stroke="#151B26" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="476.0" y1="60.0" x2="454.0" y2="38.0" stroke="#151B26" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="510.0" y1="60.0" x2="488.0" y2="38.0" stroke="#151B26" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="544.0" y1="60.0" x2="522.0" y2="38.0" stroke="#151B26" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="450.0" y1="60.0" x2="450.0" y2="478.0" stroke="#4A5464" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="10 8"/>
+<line x1="450.0" y1="316.0" x2="499.4" y2="451.3" stroke="#4A5464" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 8"/>
+<circle cx="499.4" cy="451.3" r="14.0" fill="#FFFFFF" stroke="#4A5464" stroke-width="3" stroke-dasharray="6 5"/>
+<line x1="450.0" y1="60.0" x2="366.8" y2="451.3" stroke="#151B26" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="366.8" cy="451.3" r="14.0" fill="#676B71" stroke="#151B26" stroke-width="3"/>
+<circle cx="450.0" cy="316.0" r="7.0" fill="#151B26"/>
+<text x="470.0" y="306.0" font-size="38" text-anchor="start" fill="#151B26">Çivi</text>
+<line x1="636.0" y1="60.0" x2="664.0" y2="60.0" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="636.0" y1="316.0" x2="664.0" y2="316.0" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="650.0" y1="188.0" x2="650.0" y2="77.0" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<polygon points="650.0,61.0 658.0,77.0 642.0,77.0" fill="#4A5464" stroke="#4A5464" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="650.0" y1="188.0" x2="650.0" y2="299.0" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<polygon points="650.0,315.0 642.0,299.0 658.0,299.0" fill="#4A5464" stroke="#4A5464" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="462.0" y1="316.0" x2="664.0" y2="316.0" stroke="#4A5464" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 6"/>
+<text x="672.0" y="202.0" font-size="38" text-anchor="start" fill="#151B26">1,6 m</text>
+<text x="388.1" y="247.8" font-size="38" text-anchor="end" fill="#151B26">2,5 m</text>
+</svg>

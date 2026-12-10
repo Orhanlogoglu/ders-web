@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" width="900" height="460" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="460" fill="#FFFFFF"/>
+<text x="235.0" y="60" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">1. bağlantı</text>
+<line x1="90" y1="130" x2="380" y2="130" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="90" y1="400" x2="380" y2="400" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="90" y1="130" x2="90" y2="256" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="90" y1="274" x2="90" y2="400" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="380" y1="130" x2="380" y2="239" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="380" y1="291" x2="380" y2="400" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<rect x="54" y="247" width="72" height="36" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<line x1="56" y1="256" x2="124" y2="256" stroke="#151B26" stroke-width="4" stroke-linecap="butt"/>
+<line x1="73" y1="274" x2="107" y2="274" stroke="#151B26" stroke-width="10" stroke-linecap="butt"/>
+<text x="42" y="250" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">+</text>
+<rect x="211.0" y="104" width="48" height="52" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<polygon points="213.0,106 213.0,154 257.0,130" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<line x1="257.0" y1="106" x2="257.0" y2="154" stroke="#151B26" stroke-width="5" stroke-linecap="butt"/>
+<circle cx="380" cy="265" r="26" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<line x1="361.8" y1="246.8" x2="398.2" y2="283.2" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="361.8" y1="283.2" x2="398.2" y2="246.8" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<text x="140" y="277" font-size="36" text-anchor="start" fill="#151B26">Pil</text>
+<text x="342" y="277" font-size="36" text-anchor="end" fill="#151B26">Lamba</text>
+<text x="235.0" y="200" font-size="36" text-anchor="middle" fill="#151B26">Diyot</text>
+<text x="685.0" y="60" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">2. bağlantı</text>
+<line x1="540" y1="130" x2="830" y2="130" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="540" y1="400" x2="830" y2="400" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="540" y1="130" x2="540" y2="256" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="540" y1="274" x2="540" y2="400" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="830" y1="130" x2="830" y2="239" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="830" y1="291" x2="830" y2="400" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<rect x="504" y="247" width="72" height="36" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<line x1="506" y1="274" x2="574" y2="274" stroke="#151B26" stroke-width="4" stroke-linecap="butt"/>
+<line x1="523" y1="256" x2="557" y2="256" stroke="#151B26" stroke-width="10" stroke-linecap="butt"/>
+<text x="492" y="300" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">+</text>
+<rect x="661.0" y="104" width="48" height="52" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<polygon points="663.0,106 663.0,154 707.0,130" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<line x1="707.0" y1="106" x2="707.0" y2="154" stroke="#151B26" stroke-width="5" stroke-linecap="butt"/>
+<circle cx="830" cy="265" r="26" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<line x1="811.8" y1="246.8" x2="848.2" y2="283.2" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="811.8" y1="283.2" x2="848.2" y2="246.8" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<text x="590" y="277" font-size="36" text-anchor="start" fill="#151B26">Pil</text>
+<text x="792" y="277" font-size="36" text-anchor="end" fill="#151B26">Lamba</text>
+<text x="685.0" y="200" font-size="36" text-anchor="middle" fill="#151B26">Diyot</text>
+<line x1="450" y1="30" x2="450" y2="450" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+</svg>

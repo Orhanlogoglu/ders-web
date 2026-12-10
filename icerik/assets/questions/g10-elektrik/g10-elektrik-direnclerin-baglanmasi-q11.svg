@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="520" fill="#FFFFFF"/>
+<polyline points="200,210 800,210 800,480 200,480 200,210" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="580,210 580,480" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="580" cy="210" r="8" fill="#151B26"/>
+<circle cx="580" cy="480" r="8" fill="#151B26"/>
+<rect x="163.0" y="331.0" width="74" height="28" fill="#FFFFFF"/>
+<line x1="165.0" y1="337.0" x2="235.0" y2="337.0" stroke="#151B26" stroke-width="4" stroke-linecap="butt"/>
+<line x1="182.0" y1="353.0" x2="218.0" y2="353.0" stroke="#151B26" stroke-width="11" stroke-linecap="butt"/>
+<text x="251.0" y="329.0" font-size="34" text-anchor="middle" fill="#151B26" font-weight="700">+</text>
+<text x="150" y="360" font-size="38" text-anchor="end" fill="#151B26">Üreteç</text>
+<polyline points="290,210 290,90 450,90 450,210" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="290" cy="210" r="8" fill="#151B26"/>
+<circle cx="450" cy="210" r="8" fill="#151B26"/>
+<rect x="315.0" y="191.0" width="110" height="38" rx="0" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<text x="370" y="280" font-size="40" text-anchor="middle" fill="#151B26"><tspan font-style="italic">R</tspan>₁</text>
+<circle cx="370" cy="90" r="32" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<text x="370" y="102.24" font-size="34" text-anchor="middle" fill="#151B26" font-weight="700">V</text>
+<circle cx="580" cy="290" r="30" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<text x="580" y="301.52" font-size="32" text-anchor="middle" fill="#151B26" font-weight="700">A</text>
+<rect x="561.0" y="345.0" width="38" height="110" rx="0" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<text x="550" y="414" font-size="40" text-anchor="end" fill="#151B26">8 Ω</text>
+<rect x="781.0" y="290.0" width="38" height="110" rx="0" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<text x="770" y="359" font-size="40" text-anchor="end" fill="#151B26">24 Ω</text>
+</svg>

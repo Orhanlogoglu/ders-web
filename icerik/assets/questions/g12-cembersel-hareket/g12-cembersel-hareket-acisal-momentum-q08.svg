@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="260" fill="#FFFFFF"/>
+<text x="210.0" y="99.4" font-size="40" text-anchor="middle" fill="#151B26">Zaman (s)</text>
+<text x="460.0" y="99.4" font-size="40" text-anchor="middle" fill="#151B26">0</text>
+<text x="620.0" y="99.4" font-size="40" text-anchor="middle" fill="#151B26">2</text>
+<text x="780.0" y="99.4" font-size="40" text-anchor="middle" fill="#151B26">4</text>
+<text x="210.0" y="189.4" font-size="40" text-anchor="middle" fill="#151B26">Açısal hız (rad/s)</text>
+<text x="460.0" y="189.4" font-size="40" text-anchor="middle" fill="#151B26">0</text>
+<text x="620.0" y="189.4" font-size="40" text-anchor="middle" fill="#151B26">6</text>
+<text x="780.0" y="189.4" font-size="40" text-anchor="middle" fill="#151B26">12</text>
+<line x1="40.0" y1="130.0" x2="860.0" y2="130.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="380.0" y1="40.0" x2="380.0" y2="220.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="540.0" y1="40.0" x2="540.0" y2="220.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="700.0" y1="40.0" x2="700.0" y2="220.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<rect x="40.0" y="40.0" width="820.0" height="180.0" rx="0" fill="none" stroke="#151B26" stroke-width="3"/>
+</svg>

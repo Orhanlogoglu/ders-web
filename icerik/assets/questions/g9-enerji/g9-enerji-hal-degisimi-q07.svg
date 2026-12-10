@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 426" width="860" height="426" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="860" height="426" fill="#FFFFFF"/>
+<rect x="20.0" y="20.0" width="820.0" height="122.0" fill="#F2EFE8" stroke="none" stroke-width="0"/>
+<line x1="20.0" y1="142.0" x2="840.0" y2="142.0" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="20.0" y1="230.0" x2="840.0" y2="230.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="20.0" y1="318.0" x2="840.0" y2="318.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="400.0" y1="20.0" x2="400.0" y2="406.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="20.0" y="20.0" width="820.0" height="386.0" fill="none" stroke="#151B26" stroke-width="3"/>
+<text x="210.0" y="95.0" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">Sıvı</text>
+<text x="620.0" y="71.0" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">Donmaya başlama</text>
+<text x="620.0" y="119.0" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">sıcaklığı</text>
+<text x="210.0" y="200.0" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">Saf su</text>
+<text x="620.0" y="200.0" font-size="40" text-anchor="middle" fill="#151B26">0 °C</text>
+<text x="210.0" y="288.0" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">%5 tuzlu su</text>
+<text x="620.0" y="288.0" font-size="40" text-anchor="middle" fill="#151B26">−3 °C</text>
+<text x="210.0" y="376.0" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">%10 tuzlu su</text>
+<text x="620.0" y="376.0" font-size="40" text-anchor="middle" fill="#151B26">−6 °C</text>
+</svg>

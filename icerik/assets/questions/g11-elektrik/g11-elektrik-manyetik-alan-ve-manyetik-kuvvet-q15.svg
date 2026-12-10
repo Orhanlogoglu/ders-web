@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="1000" height="560" fill="#FFFFFF"/>
+<path d="M350,212 L130,212 L130,262" fill="none" stroke="#151B26" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="100.0" y1="262.0" x2="160.0" y2="262.0" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="115.0" y1="280.0" x2="145.0" y2="280.0" stroke="#151B26" stroke-width="8" stroke-linecap="round"/>
+<path d="M130,280 L130,480 L200,480" fill="none" stroke="#151B26" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="200.0" cy="480.0" r="8.0" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<line x1="206.0" y1="476.0" x2="262.0" y2="440.0" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<circle cx="272.0" cy="480.0" r="8.0" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<path d="M280,480 L420,480 L420,340" fill="none" stroke="#151B26" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="236.0" y="530.0" font-size="34" text-anchor="middle" fill="#151B26">anahtar</text>
+<text x="80.0" y="280.0" font-size="34" text-anchor="end" fill="#151B26">pil</text>
+<rect x="360.0" y="180.0" width="50.0" height="180.0" rx="0" fill="#676B71" stroke="#151B26" stroke-width="3"/>
+<line x1="346.0" y1="200.0" x2="424.0" y2="212.0" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<line x1="346.0" y1="220.0" x2="424.0" y2="232.0" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<line x1="346.0" y1="240.0" x2="424.0" y2="252.0" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<line x1="346.0" y1="260.0" x2="424.0" y2="272.0" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<line x1="346.0" y1="280.0" x2="424.0" y2="292.0" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<line x1="346.0" y1="300.0" x2="424.0" y2="312.0" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<line x1="346.0" y1="320.0" x2="424.0" y2="332.0" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<line x1="350.0" y1="212.0" x2="346.0" y2="200.0" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<line x1="424.0" y1="332.0" x2="420.0" y2="340.0" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<text x="300.0" y="380.0" font-size="34" text-anchor="end" fill="#151B26">bobin</text>
+<line x1="330.0" y1="150.0" x2="640.0" y2="150.0" stroke="#4A5464" stroke-width="12" stroke-linecap="round"/>
+<circle cx="640.0" cy="150.0" r="10.0" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<text x="520.0" y="200.0" font-size="34" text-anchor="middle" fill="#151B26">demir dil</text>
+<path d="M520,144 L520,130 L534,126 L506,118 L534,110 L506,102 L534,94 L506,86 L520,74 L520,64" fill="none" stroke="#4A5464" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="490.0" y1="64.0" x2="550.0" y2="64.0" stroke="#676B71" stroke-width="8" stroke-linecap="round"/>
+<text x="565.0" y="74.0" font-size="34" text-anchor="start" fill="#151B26">yay</text>
+<circle cx="345.0" cy="136.0" r="8.0" fill="#151B26" stroke="#151B26" stroke-width="1"/>
+<path d="M345,128 L345,40 L820,40 L820,110" fill="none" stroke="#151B26" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="320.0" y="100.0" font-size="34" text-anchor="end" fill="#151B26">kontak</text>
+<circle cx="820.0" cy="140.0" r="30.0" fill="#FFF4C8" stroke="#151B26" stroke-width="4"/>
+<line x1="799.0" y1="119.0" x2="841.0" y2="161.0" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="799.0" y1="161.0" x2="841.0" y2="119.0" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<text x="866.0" y="152.0" font-size="34" text-anchor="start" fill="#151B26">lamba</text>
+<path d="M820,170 L820,262" fill="none" stroke="#151B26" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="790.0" y1="262.0" x2="850.0" y2="262.0" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="805.0" y1="280.0" x2="835.0" y2="280.0" stroke="#151B26" stroke-width="8" stroke-linecap="round"/>
+<path d="M820,280 L820,400 L640,400 L640,160" fill="none" stroke="#151B26" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="866.0" y="280.0" font-size="34" text-anchor="start" fill="#151B26">pil</text>
+</svg>

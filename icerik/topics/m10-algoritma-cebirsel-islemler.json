@@ -1,0 +1,263 @@
+{
+  "id": "m10-algoritma-cebirsel-islemler",
+  "title": "Cebirsel ve Fonksiyonel İşlemlerde Algoritmalar",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Cebirsel ve Fonksiyonel İşlemlerde Algoritmalar",
+      "subtitle": "Sözde kod, döngüler ve fonksiyon değerlendirme akışı"
+    },
+    {
+      "type": "imageText",
+      "title": "Matematiksel formülden algoritmaya",
+      "image": "m10-matematik-algoritma-oklid-akisi.png",
+      "body": "Cebirsel ve fonksiyonel bir problemi bilgisayara çözdürmek için girdi, koşul, döngü ve çıktı adımlarını belirsizlik bırakmadan sıraya koyarız. Parçalı fonksiyonlar 'eğer-değilse', toplamlar ve üsler 'döngü' yapısıyla temsil edilir."
+    },
+    {
+      "type": "formula",
+      "title": "Algoritmik temel yapılar",
+      "formula": "Sıralı akış  |  Karar (EĞER … İSE … DEĞİLSE …)  |  Döngü (TEKRARLA)",
+      "notes": [
+        "İzleme tablosu (trace table), her adımda değişkenlerin aldığı değerleri izleyerek hatayı bulmayı sağlar.",
+        "Sonlanma koşulu eksik bir döngü sonsuz döngüye girer."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Çözümlü örnek: Öklid EBOB algoritması izleme",
+      "lead": "Girdi: *a* = 48, *b* = 18. '*b* ≠ 0 iken kalan = *a* mod *b*; *a* = *b*; *b* = kalan; sonunda *a* yazdır' algoritmasının çıktısını izleme tablosuyla bulunuz.",
+      "leadKind": "question",
+      "steps": [
+        "Başlangıç: *a* = 48, *b* = 18 (*b* ≠ 0).",
+        "1. tur: kalan = 48 mod 18 = 12 → *a* = 18, *b* = 12.",
+        "2. tur: kalan = 18 mod 12 = 6 → *a* = 12, *b* = 6.",
+        "3. tur: kalan = 12 mod 6 = 0 → *a* = 6, *b* = 0. Döngü biter, çıktı: 6 = EBOB(48, 18)."
+      ]
+    },
+    {
+      "type": "quickCheck",
+      "title": "Hızlı yoklama: parçalı fonksiyon sözde kodu",
+      "question": "EĞER *x* < 0 İSE *y* = −2*x* + 1 DEĞİLSE *y* = *x*² − 3 algoritmasına *x* = −4 girilirse çıktı *y* kaç olur?",
+      "options": [
+        "−7",
+        "9",
+        "13",
+        "19"
+      ],
+      "answerIndex": 1,
+      "explanation": "−4 < 0 doğru olduğundan ilk dal çalışır: *y* = −2·(−4) + 1 = 8 + 1 = 9."
+    },
+    {
+      "type": "comparison",
+      "title": "Cebirsel ifade ve algoritmik karşılığı",
+      "columns": [
+        "Matematiksel yapı",
+        "Algoritmik karşılık",
+        "Örnek"
+      ],
+      "rows": [
+        [
+          "Parçalı fonksiyon",
+          "EĞER / DEĞİLSE dallanması",
+          "|*x*| için *x* < 0 kontrolü"
+        ],
+        [
+          "Toplam / faktöriyel (*n*!)",
+          "Sayaçlı DÖNGÜ",
+          "1'den *n*'e kadar çarpım"
+        ],
+        [
+          "İkinci dereceden kök",
+          "Çoklu EĞER (Δ > 0, = 0, < 0)",
+          "Gerçek kök sayısını yazdırma"
+        ]
+      ]
+    },
+    {
+      "type": "claimCheck",
+      "title": "Yanılgı avı: atama ile eşitlik aynı mı?",
+      "prompt": "Sözde kodda sık yazılan '*T* ← *T* + *i*' satırını değerlendirelim.",
+      "items": [
+        {
+          "statement": "'*T* ← *T* + *i*' matematiksel denklem gibi yalnızca *i* = 0 iken doğrudur.",
+          "verdict": "false",
+          "explanation": "Algoritmada ← (atama) eşittir demek değildir; *T*'nin eski değerine *i* eklenip yeni *T* değeri olarak saklanır."
+        },
+        {
+          "statement": "Başlangıçta *T* = 0 atanmazsa döngü sonundaki toplam doğru hesaplanamaz.",
+          "verdict": "true",
+          "explanation": "Toplam biriktiricinin başlangıç değeri etkisiz eleman olan 0 (çarpım için 1) olmalıdır."
+        }
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "Grafik: *n* = 1..8 için 1 + 2 + … + *n* döngü birikimi",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Adım n",
+        "yLabel": "Toplam T(n)",
+        "series": [
+          {
+            "name": "T(n) = n(n+1)/2",
+            "points": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                3,
+                6
+              ],
+              [
+                4,
+                10
+              ],
+              [
+                5,
+                15
+              ],
+              [
+                6,
+                21
+              ],
+              [
+                7,
+                28
+              ],
+              [
+                8,
+                36
+              ]
+            ]
+          }
+        ],
+        "note": "Her adımda T ← T + n ataması üçgensel sayıları üretir."
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Parçalı fonksiyonlar karar (EĞER-DEĞİLSE), yinelemeli hesaplar döngüyle modellenir.",
+        "Toplam biriktirici 0'dan, çarpım biriktirici 1'den başlatılır.",
+        "İzleme tablosu her adımda değişken değişimini doğrulamanın en güvenli yoludur."
+      ]
+    },
+    {
+      "type": "title",
+      "title": "Yazılı Soruları",
+      "subtitle": "Açık uçlu pekiştirme ve değerlendirme soruları"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 1",
+      "difficulty": "standard",
+      "question": "Başlangıçta *S* = 0, *i* = 1 veriliyor. '*i* ≤ 5 iken *S* ← *S* + 2·*i*; *i* ← *i* + 1' döngüsü bittiğinde *S* kaç olur?",
+      "solution": [
+        "*i* = 1 → *S* = 2; *i* = 2 → *S* = 6; *i* = 3 → *S* = 12.",
+        "*i* = 4 → *S* = 20; *i* = 5 → *S* = 30.",
+        "*i* = 6 olunca koşul bozulur, döngü biter: *S* = 30."
+      ],
+      "answer": "30"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 2",
+      "difficulty": "medium",
+      "question": "*a**x*² + *b**x* + *c* = 0 (*a* ≠ 0) denkleminin gerçek kök sayısını bulan bir algoritmanın adımlarını sözde kod olarak yazınız.",
+      "solution": [
+        "1) Girdi al: *a*, *b*, *c* (*a* ≠ 0).",
+        "2) Hesapla: Δ ← *b*² − 4·*a*·*c*.",
+        "3) EĞER Δ > 0 İSE '2 farklı gerçek kök' yazdır; DEĞİLSE EĞER Δ = 0 İSE '1 çift katlı gerçek kök' yazdır; DEĞİLSE 'Gerçek kök yok' yazdır."
+      ],
+      "answer": "Δ hesabına göre üç dallı karar yapısı"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 3",
+      "difficulty": "hard",
+      "question": "*f*(*x*) = 2*x* − 1 fonksiyonu için başlangıçta *x* = 3 alınıp '*x* ← *f*(*x*)' işlemi art arda 3 kez uygulanıyor. Son *x* değerini bulunuz.",
+      "solution": [
+        "1. uygulama: *x* = 2(3) − 1 = 5.",
+        "2. uygulama: *x* = 2(5) − 1 = 9.",
+        "3. uygulama: *x* = 2(9) − 1 = 17."
+      ],
+      "answer": "17"
+    }
+  ],
+  "questions": [
+    {
+      "id": "m10-algoritma-cebirsel-islemler-q1",
+      "kind": "example",
+      "story": "Çarpım döngüsü izleniyor.",
+      "stem": "*P* = 1 başlangıcıyla *i* = 1'den 4'e kadar '*P* ← *P* · *i*' çalıştırılırsa *P* kaç olur?",
+      "options": [
+        "10",
+        "16",
+        "24",
+        "120"
+      ],
+      "answerIndex": 2,
+      "explanation": "1 · 2 · 3 · 4 = 24 = 4!.",
+      "solutionSteps": [
+        "1 · 2 · 3 · 4 = 24 = 4!."
+      ]
+    },
+    {
+      "id": "m10-algoritma-cebirsel-islemler-q2",
+      "kind": "example",
+      "story": "Parçalı fonksiyon algoritması çalıştırılıyor.",
+      "stem": "EĞER *x* ≥ 2 İSE *y* = 3*x* − 1 DEĞİLSE *y* = *x* + 5 algoritmasında *x* = 2 için *y* kaçtır?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "answerIndex": 0,
+      "explanation": "2 ≥ 2 doğru olduğundan *y* = 3(2) − 1 = 5.",
+      "solutionSteps": [
+        "2 ≥ 2 doğru olduğundan *y* = 3(2) − 1 = 5."
+      ]
+    },
+    {
+      "id": "m10-algoritma-cebirsel-islemler-q3",
+      "kind": "example",
+      "story": "Öklid algoritması uygulanıyor.",
+      "stem": "Öklid EBOB algoritmasında *a* = 35, *b* = 14 için ilk adımdaki kalan (35 mod 14) kaçtır?",
+      "options": [
+        "0",
+        "7",
+        "14",
+        "21"
+      ],
+      "answerIndex": 1,
+      "explanation": "35 = 2·14 + 7 olduğundan ilk kalan 7'dir.",
+      "solutionSteps": [
+        "35 = 2·14 + 7 olduğundan ilk kalan 7'dir."
+      ]
+    },
+    {
+      "id": "m10-algoritma-cebirsel-islemler-q4",
+      "kind": "example",
+      "story": "Tekrarlı fonksiyon uygulanıyor.",
+      "stem": "*x* = 2 iken '*x* ← *x*² − 1' adımı 2 kez uygulanırsa *x* kaç olur?",
+      "options": [
+        "3",
+        "8",
+        "9",
+        "15"
+      ],
+      "answerIndex": 1,
+      "explanation": "1. adım: 2² − 1 = 3; 2. adım: 3² − 1 = 8.",
+      "solutionSteps": [
+        "1. adım: 2² − 1 = 3; 2. adım: 3² − 1 = 8."
+      ]
+    }
+  ]
+}

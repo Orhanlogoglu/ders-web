@@ -1,0 +1,212 @@
+{
+  "id": "m9-eslik-tales-oklid-pisagor",
+  "title": "Tales, Öklid ve Pisagor Teoremleri",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Tales, Öklid ve Pisagor Teoremleri",
+      "subtitle": "Paralel kesenler ve dik üçgenin temel bağıntıları"
+    },
+    {
+      "type": "imageText",
+      "title": "Temel Orantı (Tales) Teoremi",
+      "image": "m9-eslik-ve-benzerlik-tales-teoremi.png",
+      "body": "Bir üçgende bir kenara paralel çizilen doğru diğer iki kenarı orantılı böler: DE ∥ BC ise ΔADE ~ ΔABC olur ve |AD|/|AB| = |AE|/|AC| = |DE|/|BC| bağıntısı yazılır."
+    },
+    {
+      "type": "imageText",
+      "title": "Dik üçgende Pisagor ve Öklid",
+      "image": "m9-eslik-ve-benzerlik-oklid-pisagor.png",
+      "body": "Dik üçgende dik kenarların kareleri toplamı hipotenüsün karesine eşittir (*b*² + *c*² = *a*²). Dik açıdan hipotenüse yükseklik (*h*) indirildiğinde oluşan benzer üçgenlerden Öklid bağıntıları (*h*² = *p*·*k*, *c*² = *p*·*a*, *b*² = *k*·*a*) elde edilir."
+    },
+    {
+      "type": "formula",
+      "title": "Üç büyük bağıntı bir arada",
+      "formula": "*b*² + *c*² = *a*²   |   *h*² = *p* · *k*   |   |AD| / |AB| = |DE| / |BC|",
+      "notes": [
+        "Özel dik üçgenler: 3-4-5, 5-12-13, 8-15-17, 7-24-25 ve bunların katları.",
+        "Öklid bağıntısı yalnızca dik açıdan hipotenüse dik inildiğinde (dikten dik!) geçerlidir."
+      ]
+    },
+    {
+      "type": "quickCheck",
+      "title": "Hızlı yoklama: Tales teoremi",
+      "question": "ABC üçgeninde DE ∥ BC, |AD| = 4 cm, |DB| = 6 cm ve |DE| = 6 cm ise |BC| kaç cm'dir?",
+      "options": [
+        "9 cm",
+        "12 cm",
+        "15 cm",
+        "10 cm"
+      ],
+      "answerIndex": 2,
+      "explanation": "|AB| = 4 + 6 = 10 cm. |AD|/|AB| = |DE|/|BC| → 4/10 = 6/|BC| → |BC| = 15 cm."
+    },
+    {
+      "type": "graph",
+      "title": "Grafik: 3-4-5 dik üçgen ailesinde hipotenüs",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Kat sayısı (k)",
+        "yLabel": "Hipotenüs (5k cm)",
+        "series": [
+          {
+            "name": "c = 5k",
+            "points": [
+              [
+                1,
+                5
+              ],
+              [
+                2,
+                10
+              ],
+              [
+                3,
+                15
+              ],
+              [
+                4,
+                20
+              ]
+            ]
+          }
+        ],
+        "note": "3-4-5 üçgeninin katları (6-8-10, 9-12-15, 12-16-20) Pisagor hesaplarını hızlandırır."
+      }
+    },
+    {
+      "type": "quickCheck",
+      "title": "Düşündüren soru: Öklid yüksekliği",
+      "question": "Bir dik üçgende hipotenüse indirilen yükseklik hipotenüsü 4 cm ve 9 cm iki parçaya ayırıyorsa bu yükseklik kaç cm'dir?",
+      "options": [
+        "5 cm",
+        "6 cm",
+        "6,5 cm",
+        "13 cm"
+      ],
+      "answerIndex": 1,
+      "explanation": "Öklid: *h*² = *p*·*k* = 4·9 = 36 → *h* = 6 cm."
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Tales: DE ∥ BC ise |AD|/|AB| = |AE|/|AC| = |DE|/|BC|.",
+        "Pisagor: Dik üçgende *b*² + *c*² = *a*².",
+        "Öklid (dikten dik): *h*² = *p*·*k*, *c*² = *p*·*a*, *b*² = *k*·*a*."
+      ]
+    },
+    {
+      "type": "title",
+      "title": "Yazılı Soruları",
+      "subtitle": "Açık uçlu pekiştirme ve değerlendirme soruları"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 1",
+      "difficulty": "standard",
+      "question": "ABC üçgeninde DE ∥ BC, |AD| = 6 cm, |DB| = 3 cm ve |BC| = 12 cm olduğuna göre |DE| uzunluğunu bulunuz.",
+      "image": "m9-eslik-ve-benzerlik-tales-teoremi.png",
+      "solution": [
+        "|AB| = 6 + 3 = 9 cm.",
+        "Tales: |AD|/|AB| = |DE|/|BC| → 6/9 = |DE|/12 → |DE| = 8 cm."
+      ],
+      "answer": "8 cm"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 2",
+      "difficulty": "medium",
+      "question": "ABC dik üçgeninde m(∠A) = 90° ve AH ⊥ BC'dir. |BH| = 3 cm, |HC| = 12 cm olduğuna göre |AH|, |AB| ve |AC| uzunluklarını bulunuz.",
+      "image": "m9-eslik-ve-benzerlik-oklid-pisagor.png",
+      "solution": [
+        "*h*² = 3·12 = 36 → |AH| = 6 cm.",
+        "|BC| = 3 + 12 = 15 cm.",
+        "|AB|² = 3·15 = 45 → |AB| = 3√5 cm; |AC|² = 12·15 = 180 → |AC| = 6√5 cm."
+      ],
+      "answer": "|AH| = 6 cm, |AB| = 3√5 cm, |AC| = 6√5 cm"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 3",
+      "difficulty": "hard",
+      "question": "13 m uzunluğundaki bir merdiven duvara yaslandığında tabanı duvardan 5 m uzaktadır. Merdivenin alt ucu duvardan 4 m daha uzağa (toplam 9 m) kaydırılırsa üst ucu duvardan yaklaşık kaç metre aşağı iner? (√88 ≈ 9,4 alınız.)",
+      "solution": [
+        "İlk yükseklik: 5-12-13 dik üçgeninden *h*₁ = 12 m.",
+        "Yeni taban 9 m → *h*₂ = √(13² − 9²) = √(169 − 81) = √88 ≈ 9,4 m.",
+        "Aşağı inme miktarı: 12 − 9,4 = 2,6 m."
+      ],
+      "answer": "Yaklaşık 2,6 m"
+    }
+  ],
+  "questions": [
+    {
+      "id": "m9-top-q1",
+      "kind": "example",
+      "story": "Bir dik üçgenin hipotenüsü hesaplanıyor.",
+      "stem": "Dik kenarları 9 cm ve 12 cm olan dik üçgenin hipotenüsü kaç cm'dir?",
+      "options": [
+        "14 cm",
+        "15 cm",
+        "16 cm",
+        "18 cm"
+      ],
+      "answerIndex": 1,
+      "explanation": "3-4-5 üçgeninin 3 katı: 9-12-15.",
+      "solutionSteps": [
+        "√(81 + 144) = √225 = 15 cm."
+      ]
+    },
+    {
+      "id": "m9-top-q2",
+      "kind": "example",
+      "story": "Öklid bağıntısı uygulanıyor.",
+      "stem": "Dik üçgende hipotenüse inen yükseklik 8 cm ve ayırdığı parçalardan biri 4 cm ise diğer parça kaç cm'dir?",
+      "options": [
+        "12 cm",
+        "16 cm",
+        "10 cm",
+        "20 cm"
+      ],
+      "answerIndex": 1,
+      "explanation": "8² = 4·*k* → 64 = 4*k* → *k* = 16 cm.",
+      "solutionSteps": [
+        "*h*² = *p*·*k* → 64 = 4*k* → *k* = 16 cm."
+      ]
+    },
+    {
+      "id": "m9-top-q3",
+      "kind": "example",
+      "story": "Tales teoremiyle kenar bulunuyor.",
+      "stem": "DE ∥ BC iken |AD| = |DB| ve |BC| = 14 cm ise orta taban |DE| kaç cm'dir?",
+      "options": [
+        "6 cm",
+        "7 cm",
+        "8 cm",
+        "10 cm"
+      ],
+      "answerIndex": 1,
+      "explanation": "|AD|/|AB| = 1/2 → |DE| = 14/2 = 7 cm.",
+      "solutionSteps": [
+        "Orta taban tabanın yarısıdır: 7 cm."
+      ]
+    },
+    {
+      "id": "m9-top-q4",
+      "kind": "example",
+      "story": "Özel dik üçgenler tanınıyor.",
+      "stem": "Aşağıdaki üçlülerden hangisi bir dik üçgen oluşturur?",
+      "options": [
+        "4, 5, 6",
+        "6, 7, 9",
+        "8, 15, 17",
+        "5, 10, 12"
+      ],
+      "answerIndex": 2,
+      "explanation": "8² + 15² = 64 + 225 = 289 = 17².",
+      "solutionSteps": [
+        "8² + 15² = 17²."
+      ]
+    }
+  ]
+}

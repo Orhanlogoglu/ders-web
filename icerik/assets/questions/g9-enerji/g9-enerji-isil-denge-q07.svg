@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 420" width="980" height="420" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="980" height="420" fill="#FFFFFF"/>
+<rect x="20.0" y="20.0" width="940.0" height="122.0" fill="#F2EFE8" stroke="none" stroke-width="0"/>
+<line x1="20.0" y1="142.0" x2="960.0" y2="142.0" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="20.0" y1="228.0" x2="960.0" y2="228.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="20.0" y1="314.0" x2="960.0" y2="314.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="200.0" y1="20.0" x2="200.0" y2="400.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="450.0" y1="20.0" x2="450.0" y2="400.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="700.0" y1="20.0" x2="700.0" y2="400.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="20.0" y="20.0" width="940.0" height="380.0" fill="none" stroke="#151B26" stroke-width="3"/>
+<text x="110.0" y="95.0" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">Deneme</text>
+<text x="325.0" y="71.0" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">60 °C'deki</text>
+<text x="325.0" y="119.0" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">su</text>
+<text x="575.0" y="71.0" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">20 °C'deki</text>
+<text x="575.0" y="119.0" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">su</text>
+<text x="830.0" y="71.0" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">Denge</text>
+<text x="830.0" y="119.0" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">sıcaklığı</text>
+<text x="110.0" y="199.0" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">1</text>
+<text x="325.0" y="199.0" font-size="40" text-anchor="middle" fill="#151B26">100 g</text>
+<text x="575.0" y="199.0" font-size="40" text-anchor="middle" fill="#151B26">100 g</text>
+<text x="830.0" y="199.0" font-size="40" text-anchor="middle" fill="#151B26">40 °C</text>
+<text x="110.0" y="285.0" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">2</text>
+<text x="325.0" y="285.0" font-size="40" text-anchor="middle" fill="#151B26">300 g</text>
+<text x="575.0" y="285.0" font-size="40" text-anchor="middle" fill="#151B26">100 g</text>
+<text x="830.0" y="285.0" font-size="40" text-anchor="middle" fill="#151B26">50 °C</text>
+<text x="110.0" y="371.0" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">3</text>
+<text x="325.0" y="371.0" font-size="40" text-anchor="middle" fill="#151B26">100 g</text>
+<text x="575.0" y="371.0" font-size="40" text-anchor="middle" fill="#151B26">300 g</text>
+<text x="830.0" y="371.0" font-size="40" text-anchor="middle" fill="#151B26">30 °C</text>
+</svg>

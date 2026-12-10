@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 580" width="900" height="580" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="580" fill="#FFFFFF"/>
+<line x1="98" y1="24" x2="98" y2="536" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="162" y1="24" x2="162" y2="536" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="226" y1="24" x2="226" y2="536" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="290" y1="24" x2="290" y2="536" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="354" y1="24" x2="354" y2="536" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="418" y1="24" x2="418" y2="536" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="482" y1="24" x2="482" y2="536" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="546" y1="24" x2="546" y2="536" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="610" y1="24" x2="610" y2="536" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="674" y1="24" x2="674" y2="536" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="738" y1="24" x2="738" y2="536" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="802" y1="24" x2="802" y2="536" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="98" y1="24" x2="802" y2="24" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="98" y1="88" x2="802" y2="88" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="98" y1="152" x2="802" y2="152" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="98" y1="216" x2="802" y2="216" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="98" y1="280" x2="802" y2="280" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="98" y1="344" x2="802" y2="344" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="98" y1="408" x2="802" y2="408" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="98" y1="472" x2="802" y2="472" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="98" y1="536" x2="802" y2="536" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="98" y1="280" x2="802" y2="280" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<path d="M534,49.6 L558,49.6 Q542,280 558,510.4 L534,510.4 Q550,280 534,49.6 Z" fill="#E4EEF4" stroke="#151B26" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="162" y1="280" x2="162" y2="110" stroke="#1B7A3A" stroke-width="6" stroke-linecap="butt"/>
+<polygon points="162.0,88.0 173.0,110.0 151.0,110.0" fill="#1B7A3A"/>
+<text x="176" y="82" font-size="36" text-anchor="start" fill="#1B7A3A" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round" paint-order="stroke">cisim</text>
+<circle cx="354" cy="280" r="7" fill="#151B26"/>
+<text x="354" y="328" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round" paint-order="stroke">F</text>
+<circle cx="738" cy="280" r="7" fill="#151B26"/>
+<text x="738" y="328" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round" paint-order="stroke">F</text>
+<circle cx="162" cy="280" r="7" fill="#151B26"/>
+<text x="162" y="328" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round" paint-order="stroke">2F</text>
+</svg>

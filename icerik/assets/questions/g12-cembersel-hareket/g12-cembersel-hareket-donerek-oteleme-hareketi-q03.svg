@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="900" height="480" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="480" fill="#FFFFFF"/>
+<text x="70.0" y="184.0" font-size="44" text-anchor="middle" fill="#151B26" font-weight="700">K</text>
+<line x1="170.0" y1="170.0" x2="730.0" y2="170.0" stroke="#151B26" stroke-width="8" stroke-linecap="round"/>
+<circle cx="450.0" cy="170.0" r="16.0" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<circle cx="450.0" cy="170.0" r="5" fill="#151B26"/>
+<rect x="346.0" y="146.0" width="48.0" height="48.0" rx="4" fill="#676B71" stroke="#151B26" stroke-width="3"/>
+<rect x="506.0" y="146.0" width="48.0" height="48.0" rx="4" fill="#676B71" stroke="#151B26" stroke-width="3"/>
+<line x1="725.0" y1="158.0" x2="725.0" y2="91.0" stroke="#CC1F3A" stroke-width="6" stroke-linecap="round"/>
+<polygon points="725.0,65.0 738.0,91.0 712.0,91.0" fill="#CC1F3A"/>
+<text x="755.0" y="110.0" font-size="40" text-anchor="start" fill="#CC1F3A"><tspan font-style="italic">F</tspan></text>
+<text x="70.0" y="404.0" font-size="44" text-anchor="middle" fill="#151B26" font-weight="700">L</text>
+<line x1="170.0" y1="390.0" x2="730.0" y2="390.0" stroke="#151B26" stroke-width="8" stroke-linecap="round"/>
+<circle cx="450.0" cy="390.0" r="16.0" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<circle cx="450.0" cy="390.0" r="5" fill="#151B26"/>
+<rect x="186.0" y="366.0" width="48.0" height="48.0" rx="4" fill="#676B71" stroke="#151B26" stroke-width="3"/>
+<rect x="666.0" y="366.0" width="48.0" height="48.0" rx="4" fill="#676B71" stroke="#151B26" stroke-width="3"/>
+<line x1="725.0" y1="378.0" x2="725.0" y2="311.0" stroke="#CC1F3A" stroke-width="6" stroke-linecap="round"/>
+<polygon points="725.0,285.0 738.0,311.0 712.0,311.0" fill="#CC1F3A"/>
+<text x="755.0" y="330.0" font-size="40" text-anchor="start" fill="#CC1F3A"><tspan font-style="italic">F</tspan></text>
+</svg>

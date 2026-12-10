@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="900" height="480" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="480" fill="#FFFFFF"/>
+<text x="280.0" y="78.0" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">Levha</text>
+<text x="670.0" y="55.6" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">Sayım</text>
+<text x="670.0" y="100.4" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">(1 dakikada)</text>
+<line x1="60.0" y1="108.0" x2="840.0" y2="108.0" stroke="#151B26" stroke-width="3" stroke-linecap="butt"/>
+<text x="280.0" y="166.0" font-size="40" text-anchor="middle" fill="#151B26">Levha yok</text>
+<text x="670.0" y="166.0" font-size="40" text-anchor="middle" fill="#151B26">900</text>
+<line x1="60.0" y1="196.0" x2="840.0" y2="196.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="280.0" y="254.0" font-size="40" text-anchor="middle" fill="#151B26">Kâğıt</text>
+<text x="670.0" y="254.0" font-size="40" text-anchor="middle" fill="#151B26">600</text>
+<line x1="60.0" y1="284.0" x2="840.0" y2="284.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="280.0" y="342.0" font-size="40" text-anchor="middle" fill="#151B26">Alüminyum (5 mm)</text>
+<text x="670.0" y="342.0" font-size="40" text-anchor="middle" fill="#151B26">200</text>
+<line x1="60.0" y1="372.0" x2="840.0" y2="372.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="280.0" y="430.0" font-size="40" text-anchor="middle" fill="#151B26">Kurşun (5 cm)</text>
+<text x="670.0" y="430.0" font-size="40" text-anchor="middle" fill="#151B26">20</text>
+<line x1="500.0" y1="20.0" x2="500.0" y2="460.0" stroke="#151B26" stroke-width="3" stroke-linecap="butt"/>
+<rect x="60.0" y="20.0" width="780.0" height="440.0" rx="0" fill="none" stroke="#151B26" stroke-width="3"/>
+</svg>

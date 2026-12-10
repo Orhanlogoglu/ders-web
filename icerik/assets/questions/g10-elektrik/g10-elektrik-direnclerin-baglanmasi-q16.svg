@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="900" height="480" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="480" fill="#FFFFFF"/>
+<polyline points="380,210 100,210 100,430 820,430 820,120 380,120 380,300 820,300" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="63" y="306" width="74" height="28" fill="#FFFFFF"/>
+<line x1="65" y1="312" x2="135" y2="312" stroke="#151B26" stroke-width="4" stroke-linecap="butt"/>
+<line x1="82" y1="328" x2="118" y2="328" stroke="#151B26" stroke-width="11" stroke-linecap="butt"/>
+<text x="152" y="302" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">+</text>
+<circle cx="240" cy="210" r="28" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<line x1="220.204" y1="190.204" x2="259.796" y2="229.796" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<line x1="220.204" y1="229.796" x2="259.796" y2="190.204" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<text x="240" y="168" font-size="40" text-anchor="middle" fill="#151B26">L₁</text>
+<circle cx="530" cy="120" r="28" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<line x1="510.204" y1="100.20400000000001" x2="549.796" y2="139.796" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<line x1="510.204" y1="139.796" x2="549.796" y2="100.20400000000001" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<text x="530" y="78" font-size="40" text-anchor="middle" fill="#151B26">L₂</text>
+<circle cx="690" cy="120" r="28" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<line x1="670.204" y1="100.20400000000001" x2="709.796" y2="139.796" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<line x1="670.204" y1="139.796" x2="709.796" y2="100.20400000000001" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<text x="690" y="78" font-size="40" text-anchor="middle" fill="#151B26">L₃</text>
+<circle cx="530" cy="300" r="28" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<line x1="510.204" y1="280.204" x2="549.796" y2="319.796" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<line x1="510.204" y1="319.796" x2="549.796" y2="280.204" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<text x="530" y="258" font-size="40" text-anchor="middle" fill="#151B26">L₄</text>
+<circle cx="690" cy="300" r="28" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<line x1="670.204" y1="280.204" x2="709.796" y2="319.796" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<line x1="670.204" y1="319.796" x2="709.796" y2="280.204" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<text x="690" y="258" font-size="40" text-anchor="middle" fill="#151B26">L₅</text>
+<circle cx="380" cy="210" r="8" fill="#151B26"/>
+<circle cx="820" cy="300" r="8" fill="#151B26"/>
+</svg>

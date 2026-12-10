@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="560" fill="#FFFFFF"/>
+<polygon points="610.0,270.0 646.2,436.4 654.7,429.0 663.1,421.1 671.2,412.7 679.1,403.7 686.7,394.2 694.0,384.0 700.8,373.3 707.1,362.0 712.8,350.1 717.8,337.7 722.1,324.8 725.5,311.5 728.0,297.8 729.5,284.0 730.0,270.0 729.5,256.0 728.0,242.2 725.5,228.5 722.1,215.2 717.8,202.3 712.8,189.9 707.1,178.0 700.8,166.7 694.0,156.0 686.7,145.8 679.1,136.3 671.2,127.3 663.1,118.9 654.7,111.0 646.2,103.6" fill="#C9D8EE" stroke="#4A5464" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="610.0,270.0 137.2,217.8 136.3,221.2 135.4,224.7 134.6,228.1 133.9,231.6 133.2,235.1 132.6,238.6 132.0,242.0 131.6,245.5 131.1,249.0 130.8,252.5 130.5,256.0 130.3,259.5 130.1,263.0 130.0,266.5 130.0,270.0 130.0,273.5 130.1,277.0 130.3,280.5 130.5,284.0 130.8,287.5 131.1,291.0 131.6,294.5 132.0,298.0 132.6,301.4 133.2,304.9 133.9,308.4 134.6,311.9 135.4,315.3 136.3,318.8 137.2,322.2" fill="#C9D8EE" stroke="#4A5464" stroke-width="2" stroke-linejoin="round"/>
+<ellipse cx="430" cy="270" rx="300" ry="240.0" fill="none" stroke="#151B26" stroke-width="5"/>
+<circle cx="610.0" cy="270.0" r="20.0" fill="#F2C14E" stroke="#151B26" stroke-width="3"/>
+<text x="540.0" y="218.0" font-size="38" text-anchor="middle" fill="#151B26">Güneş</text>
+<circle cx="646.2" cy="436.4" r="10" fill="#151B26"/>
+<text x="664.2" y="480.4" font-size="40" text-anchor="start" fill="#151B26" font-weight="700">K</text>
+<circle cx="646.2" cy="103.6" r="10" fill="#151B26"/>
+<text x="664.2" y="89.6" font-size="40" text-anchor="start" fill="#151B26" font-weight="700">L</text>
+<circle cx="137.2" cy="217.8" r="10" fill="#151B26"/>
+<text x="119.2" y="207.8" font-size="40" text-anchor="end" fill="#151B26" font-weight="700">M</text>
+<circle cx="137.2" cy="322.2" r="10" fill="#151B26"/>
+<text x="119.2" y="362.2" font-size="40" text-anchor="end" fill="#151B26" font-weight="700">N</text>
+<line x1="380.0" y1="510.0" x2="448.0" y2="510.0" stroke="#4A5464" stroke-width="5" stroke-linecap="round"/>
+<polygon points="470.0,510.0 448.0,521.0 448.0,499.0" fill="#4A5464"/>
+</svg>

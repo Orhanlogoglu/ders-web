@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" width="900" height="540" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="540" fill="#FFFFFF"/>
+<circle cx="450.0" cy="290.0" r="185.0" fill="none" stroke="#151B26" stroke-width="6"/>
+<line x1="120.0" y1="475.0" x2="780.0" y2="475.0" stroke="#151B26" stroke-width="6" stroke-linecap="round"/>
+<rect x="405.0" y="111.0" width="90.0" height="34.0" rx="6" fill="#E8E3D6" stroke="#151B26" stroke-width="4"/>
+<circle cx="425.0" cy="110.0" r="7.0" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<circle cx="475.0" cy="110.0" r="7.0" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<line x1="410.0" y1="65.0" x2="534.0" y2="65.0" stroke="#0066E6" stroke-width="6" stroke-linecap="round"/>
+<polygon points="560.0,65.0 534.0,78.0 534.0,52.0" fill="#0066E6"/>
+<text x="580.0" y="79.0" font-size="40" text-anchor="start" fill="#0066E6"><tspan font-style="italic">v</tspan> = 12 m/s</text>
+<circle cx="450.0" cy="290.0" r="8" fill="#151B26"/>
+<text x="428.0" y="338.0" font-size="40" text-anchor="middle" fill="#151B26">O</text>
+<line x1="450.0" y1="290.0" x2="450.0" y2="151.0" stroke="#4A5464" stroke-width="4" stroke-linecap="round" stroke-dasharray="12 10"/>
+<text x="472.0" y="240.0" font-size="40" text-anchor="start" fill="#151B26"><tspan font-style="italic">r</tspan> = 8 m</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" width="900" height="540" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="540" fill="#FFFFFF"/>
+<rect x="503" y="330" width="234" height="177" rx="0" fill="#D3E6F7" stroke="none" stroke-width="0"/>
+<line x1="503" y1="330" x2="737" y2="330" stroke="#4F7FAF" stroke-width="3" stroke-linecap="round"/>
+<path d="M 500 230 L 500 510 L 740 510 L 740 230" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="600" y="210" width="30" height="280" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<rect x="600" y="250" width="30" height="240" rx="0" fill="#D3E6F7" stroke="none" stroke-width="0"/>
+<line x1="600" y1="250" x2="630" y2="250" stroke="#4F7FAF" stroke-width="3" stroke-linecap="round"/>
+<line x1="600" y1="160" x2="600" y2="490" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="630" y1="160" x2="630" y2="490" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<rect x="200" y="125" width="390" height="26" rx="0" fill="#F2C9A0" stroke="#151B26" stroke-width="3"/>
+<line x1="600" y1="138" x2="758.0" y2="138.0" stroke="#0066E6" stroke-width="5" stroke-linecap="butt"/>
+<polygon points="780.0,138.0 758.0,150.1 758.0,125.9" fill="#0066E6"/>
+<circle cx="805" cy="128" r="6" fill="#4F8FCF" stroke="none" stroke-width="0"/>
+<circle cx="830" cy="150" r="6" fill="#4F8FCF" stroke="none" stroke-width="0"/>
+<circle cx="850" cy="122" r="6" fill="#4F8FCF" stroke="none" stroke-width="0"/>
+<text x="395" y="100" font-size="38" text-anchor="middle" fill="#4A5464">yatay pipet</text>
+<line x1="595" y1="200" x2="430" y2="200" stroke="#4A5464" stroke-width="2.5" stroke-linecap="round"/>
+<text x="415" y="213" font-size="38" text-anchor="end" fill="#4A5464">dik pipet</text>
+<text x="700" y="90" font-size="38" text-anchor="middle" fill="#0066E6">hava akımı</text>
+</svg>

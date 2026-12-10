@@ -1,0 +1,167 @@
+{
+  "id": "k10-karisimlar",
+  "title": "Karışımlar ve Derişim",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Karışımlar ve Derişim",
+      "subtitle": "Homojen-heterojen karışımlar ve kütlece yüzde derişim"
+    },
+    {
+      "type": "imageText",
+      "title": "Çözeltiler ve kütlece yüzde derişim",
+      "image": "kimya-genel-ph-ve-denge.png",
+      "body": "Her yerinde aynı özelliği gösteren homojen karışımlara çözelti denir. Çözeltinin derişimi, 100 g çözeltideki çözünen madde miktarını veren kütlece yüzde (%C) ile ifade edilir."
+    },
+    {
+      "type": "formula",
+      "title": "Kütlece yüzde derişim",
+      "formula": "%C = (*m*_{çözünen} / *m*_{çözelti}) · 100",
+      "notes": [
+        "*m*_{çözelti} = *m*_{çözünen} + *m*_{çözücü}.",
+        "Çözünme sürecinde \"benzer benzeri çözer\" ilkesi geçerlidir."
+      ]
+    },
+    {
+      "type": "quickCheck",
+      "title": "Hızlı yoklama: yüzde derişim",
+      "question": "20 g tuz ile 80 g su karıştırılarak hazırlanan çözelti kütlece yüzde kaçlıktır?",
+      "options": [
+        "%25",
+        "%20",
+        "%16",
+        "%80"
+      ],
+      "answerIndex": 1,
+      "explanation": "Toplam çözelti 100 g → (20/100)·100 = %20."
+    },
+    {
+      "type": "graph",
+      "title": "Grafik: 100 g çözeltide çözünen arttıkça %C artışı",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Çözünen (g)",
+        "yLabel": "Derişim (%)",
+        "series": [
+          {
+            "name": "%C",
+            "points": [
+              [
+                5,
+                5
+              ],
+              [
+                10,
+                10
+              ],
+              [
+                20,
+                20
+              ],
+              [
+                30,
+                30
+              ]
+            ]
+          }
+        ],
+        "note": "Çözünen miktarı arttıkça çözelti derişikleşir."
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Çözelti kütlesi = çözünen + çözücü.",
+        "Homojen karışımlar tek fazlı, heterojenler çok fazlıdır."
+      ]
+    },
+    {
+      "type": "title",
+      "title": "Yazılı Soruları",
+      "subtitle": "Açık uçlu pekiştirme ve değerlendirme soruları"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 1",
+      "difficulty": "medium",
+      "question": "Kütlece %15'lik 200 g şekerli su çözeltisinde kaç gram şeker ve kaç gram su vardır?",
+      "image": "kimya-genel-ph-ve-denge.png",
+      "solution": [
+        "Şeker: 200 · (15/100) = 30 g.",
+        "Su: 200 − 30 = 170 g."
+      ],
+      "answer": "30 g şeker, 170 g su"
+    }
+  ],
+  "questions": [
+    {
+      "id": "k10-karisimlar-q1",
+      "kind": "example",
+      "story": "Öğrenci karışımlar ve derişim konusundaki 1. soruyu çözüyor.",
+      "stem": "Tuzlu su ne tür karışımdır?",
+      "options": [
+        "Homojen (çözelti)",
+        "Süspansiyon",
+        "Emülsiyon",
+        "Aerosol"
+      ],
+      "answerIndex": 0,
+      "explanation": "Homojen karışım.",
+      "solutionSteps": [
+        "Homojen karışım."
+      ]
+    },
+    {
+      "id": "k10-karisimlar-q2",
+      "kind": "example",
+      "story": "Öğrenci karışımlar ve derişim konusundaki 2. soruyu çözüyor.",
+      "stem": "Zeytinyağı-su karışımı hangi heterojen türdür?",
+      "options": [
+        "Süspansiyon",
+        "Emülsiyon",
+        "Aerosol",
+        "Çözelti"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sıvı-sıvı heterojen → emülsiyon.",
+      "solutionSteps": [
+        "Sıvı-sıvı heterojen → emülsiyon."
+      ]
+    },
+    {
+      "id": "k10-karisimlar-q3",
+      "kind": "example",
+      "story": "Öğrenci karışımlar ve derişim konusundaki 3. soruyu çözüyor.",
+      "stem": "40 g şeker + 160 g su çözeltisi yüzde kaçlıktır?",
+      "options": [
+        "%20",
+        "%25",
+        "%40",
+        "%15"
+      ],
+      "answerIndex": 0,
+      "explanation": "40/200 = %20.",
+      "solutionSteps": [
+        "40/200 = %20."
+      ]
+    },
+    {
+      "id": "k10-karisimlar-q4",
+      "kind": "example",
+      "story": "Öğrenci karışımlar ve derişim konusundaki 4. soruyu çözüyor.",
+      "stem": "Damıtma (destilasyon) hangi özellik farkından yararlanır?",
+      "options": [
+        "Yoğunluk",
+        "Kaynama noktası",
+        "Tanecik boyutu",
+        "Mıknatıslanma"
+      ],
+      "answerIndex": 1,
+      "explanation": "Kaynama noktası farkı.",
+      "solutionSteps": [
+        "Kaynama noktası farkı."
+      ]
+    }
+  ]
+}

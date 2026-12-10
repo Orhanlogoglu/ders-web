@@ -1,0 +1,173 @@
+{
+  "id": "b11-populasyon-ekolojisi",
+  "title": "Popülasyon Büyüme Eğrileri",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Popülasyon Büyüme Eğrileri",
+      "subtitle": "J tipi ve S tipi büyüme, taşıma kapasitesi ve çevre direnci"
+    },
+    {
+      "type": "imageText",
+      "title": "S tipi büyüme ve taşıma kapasitesi",
+      "image": "biyoloji-genel-ekosistem-piramidi.png",
+      "body": "Kaynaklar sınırsızken popülasyon J tipi (üstel) büyür. Doğada ise besin ve alan sınırlı olduğundan çevre direnci devreye girer ve popülasyon taşıma kapasitesinde (K) dengelenir (S tipi büyüme)."
+    },
+    {
+      "type": "formula",
+      "title": "Popülasyon büyüme hızı",
+      "formula": "ΔN = (Doğum + İç göç) − (Ölüm + Dış göç)",
+      "notes": [
+        "Çevre direnci arttıkça büyüme hızı yavaşlar ve taşıma kapasitesinde sıfırlanır."
+      ]
+    },
+    {
+      "type": "quickCheck",
+      "title": "Hızlı yoklama: taşıma kapasitesi",
+      "question": "Bir çevrenin belirli bir türden besleyebileceği en fazla birey sayısına ne ad verilir?",
+      "options": [
+        "Çevre direnci",
+        "Taşıma kapasitesi",
+        "Biyokütle",
+        "Süksesyon"
+      ],
+      "answerIndex": 1,
+      "explanation": "Taşıma kapasitesi (K)."
+    },
+    {
+      "type": "graph",
+      "title": "Grafik: S tipi popülasyon büyüme eğrisi (K = 100)",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Zaman (yıl)",
+        "yLabel": "Birey sayısı (N)",
+        "series": [
+          {
+            "name": "N(t)",
+            "points": [
+              [
+                0,
+                10
+              ],
+              [
+                2,
+                25
+              ],
+              [
+                4,
+                65
+              ],
+              [
+                6,
+                92
+              ],
+              [
+                8,
+                100
+              ],
+              [
+                10,
+                100
+              ]
+            ]
+          }
+        ],
+        "note": "Popülasyon taşıma kapasitesi K = 100 düzeyinde dengeye ulaşır."
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Sınırsız kaynak → J tipi; sınırlı kaynak → S tipi büyüme.",
+        "Taşıma kapasitesinde doğum + iç göç = ölüm + dış göç."
+      ]
+    },
+    {
+      "type": "title",
+      "title": "Yazılı Soruları",
+      "subtitle": "Açık uçlu pekiştirme ve değerlendirme soruları"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 1",
+      "difficulty": "medium",
+      "question": "Bir popülasyonda çevre direncini artıran üç faktör yazınız.",
+      "image": "biyoloji-genel-ekosistem-piramidi.png",
+      "solution": [
+        "Besin kıtlığı, yaşam alanı daralması, salgın hastalıklar ve avcı sayısının artması."
+      ],
+      "answer": "Besin kıtlığı, alan daralması, hastalık/avcı artışı"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b11-populasyon-ekolojisi-q1",
+      "kind": "example",
+      "story": "Öğrenci popülasyon büyüme eğrileri konusundaki 1. soruyu çözüyor.",
+      "stem": "Doğada en sık görülen büyüme eğrisi hangisidir?",
+      "options": [
+        "J tipi",
+        "S tipi",
+        "Doğrusal",
+        "Sabit"
+      ],
+      "answerIndex": 1,
+      "explanation": "S tipi (taşıma kapasiteli).",
+      "solutionSteps": [
+        "S tipi (taşıma kapasiteli)."
+      ]
+    },
+    {
+      "id": "b11-populasyon-ekolojisi-q2",
+      "kind": "example",
+      "story": "Öğrenci popülasyon büyüme eğrileri konusundaki 2. soruyu çözüyor.",
+      "stem": "Doğum oranı ölüm oranından büyükse (göç yoksa) popülasyon ne olur?",
+      "options": [
+        "Küçülür",
+        "Büyür",
+        "Sabit kalır",
+        "Yok olur"
+      ],
+      "answerIndex": 1,
+      "explanation": "Büyür.",
+      "solutionSteps": [
+        "Büyür."
+      ]
+    },
+    {
+      "id": "b11-populasyon-ekolojisi-q3",
+      "kind": "example",
+      "story": "Öğrenci popülasyon büyüme eğrileri konusundaki 3. soruyu çözüyor.",
+      "stem": "Popülasyon yoğunluğu arttıkça çevre direnci nasıl değişir?",
+      "options": [
+        "Azalır",
+        "Artar",
+        "Değişmez",
+        "Sıfırlanır"
+      ],
+      "answerIndex": 1,
+      "explanation": "Artar.",
+      "solutionSteps": [
+        "Artar."
+      ]
+    },
+    {
+      "id": "b11-populasyon-ekolojisi-q4",
+      "kind": "example",
+      "story": "Öğrenci popülasyon büyüme eğrileri konusundaki 4. soruyu çözüyor.",
+      "stem": "Aynı tür bireylerin belirli bir alanda oluşturduğu topluluğa ne denir?",
+      "options": [
+        "Komünite",
+        "Popülasyon",
+        "Biyom",
+        "Habitat"
+      ],
+      "answerIndex": 1,
+      "explanation": "Popülasyon.",
+      "solutionSteps": [
+        "Popülasyon."
+      ]
+    }
+  ]
+}

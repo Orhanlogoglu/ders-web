@@ -1,0 +1,234 @@
+{
+  "id": "m9-geometri-ucgende-acilar",
+  "title": "Üçgende Açı Bağıntıları",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Üçgende Açı Bağıntıları",
+      "subtitle": "İç ve dış açı kuralları, ikizkenar ve eşkenar üçgenler"
+    },
+    {
+      "type": "imageText",
+      "title": "İç açılar neden 180°, dış açı neden iki iç açının toplamıdır?",
+      "image": "m9-geometrik-sekiller-ucgende-ic-dis-aci.png",
+      "body": "A köşesinden BC kenarına paralel bir doğru çizildiğinde iç ters açılar yardımıyla α, β ve θ bir doğru açı oluşturur (α + β + θ = 180°). C köşesindeki dış açı ise θ'nın bütünleri olduğundan *d* = α + β olur."
+    },
+    {
+      "type": "formula",
+      "title": "Üçgende açı bağıntıları",
+      "formula": "α + β + θ = 180°   |   Dış açı = Komşu olmayan 2 iç açı toplamı",
+      "notes": [
+        "Bir üçgenin dış açıları toplamı her zaman 360°'dir.",
+        "İkizkenar üçgende eşit kenarların karşısındaki taban açıları eşittir.",
+        "Eşkenar üçgende tüm iç açılar 60°, tüm dış açılar 120°'dir."
+      ]
+    },
+    {
+      "type": "quickCheck",
+      "title": "Hızlı yoklama: dış açı kuralı",
+      "question": "Bir ABC üçgeninde m(∠A) = 48° ve m(∠B) = 67° ise C köşesindeki dış açı kaç derecedir?",
+      "options": [
+        "65°",
+        "115°",
+        "132°",
+        "113°"
+      ],
+      "answerIndex": 1,
+      "explanation": "C dış açısı kendisine komşu olmayan A ve B iç açılarının toplamıdır: 48° + 67° = 115°."
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: ikizkenar üçgende açı bulma",
+      "lead": "ABC üçgeninde |AB| = |AC| ve B köşesindeki dış açı 115° ise tepe açısı m(∠A) kaç derecedir?",
+      "leadKind": "question",
+      "steps": [
+        "B iç açısı dış açının bütünleridir: m(∠B) = 180° − 115° = 65°.",
+        "|AB| = |AC| olduğundan taban açıları eşittir: m(∠C) = m(∠B) = 65°.",
+        "Tepe açısı: m(∠A) = 180° − (65° + 65°) = 50°."
+      ]
+    },
+    {
+      "type": "quickCheck",
+      "title": "Düşündüren soru: iki dış açı verilirse",
+      "question": "Bir üçgenin iki dış açısı 110° ve 135° olduğuna göre üçüncü iç açısı kaç derecedir?",
+      "options": [
+        "65°",
+        "115°",
+        "70°",
+        "55°"
+      ],
+      "answerIndex": 0,
+      "explanation": "Üçüncü dış açı 360° − (110° + 135°) = 115°'dir. Buna komşu olan iç açı 180° − 115° = 65°."
+    },
+    {
+      "type": "graph",
+      "title": "Grafik: ikizkenar üçgende tepe ve taban açısı",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Taban açısı (°)",
+        "yLabel": "Tepe açısı (°)",
+        "series": [
+          {
+            "name": "180° − 2α",
+            "points": [
+              [
+                10,
+                160
+              ],
+              [
+                30,
+                120
+              ],
+              [
+                50,
+                80
+              ],
+              [
+                60,
+                60
+              ],
+              [
+                80,
+                20
+              ]
+            ]
+          }
+        ],
+        "note": "Taban açısı büyüdükçe tepe açısı doğrusal olarak küçülür."
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "İç açılar toplamı 180°, dış açılar toplamı 360°'dir.",
+        "Bir dış açı, kendisine komşu olmayan iki iç açının toplamına eşittir.",
+        "İkizkenar üçgende eşit kenarların karşısındaki açılar eşittir."
+      ]
+    },
+    {
+      "type": "title",
+      "title": "Yazılı Soruları",
+      "subtitle": "Açık uçlu pekiştirme ve değerlendirme soruları"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 1",
+      "difficulty": "standard",
+      "question": "Bir üçgenin iç açıları 2, 3 ve 4 sayılarıyla orantılıdır.\na) Üçgenin en büyük iç açısını bulunuz.\nb) En küçük iç açının bütünleri olan dış açıyı hesaplayınız.",
+      "image": "m9-geometrik-sekiller-ucgende-ic-dis-aci.png",
+      "solution": [
+        "Açılar 2*k*, 3*k*, 4*k* olsun. Toplam: 9*k* = 180° → *k* = 20°.",
+        "a) İç açılar 40°, 60°, 80° → en büyük iç açı 80°.",
+        "b) En küçük iç açı 40° olduğundan dış açısı 180° − 40° = 140°."
+      ],
+      "answer": "a) 80°  |  b) 140°"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 2",
+      "difficulty": "medium",
+      "question": "ABC üçgeninde D noktası BC kenarı üzerindedir. |AB| = |AD| = |DC| ve m(∠C) = 32° olduğuna göre m(∠B) kaç derecedir?",
+      "solution": [
+        "ADC üçgeninde |AD| = |DC| olduğundan m(∠DAC) = m(∠C) = 32°.",
+        "ADB dış açısı (ADC üçgenine göre): m(∠ADB) = 32° + 32° = 64°.",
+        "ABD üçgeninde |AB| = |AD| olduğundan m(∠B) = m(∠ADB) = 64°."
+      ],
+      "answer": "64°"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 3",
+      "difficulty": "medium",
+      "question": "Bir üçgenin iç açılarından biri diğer ikisinin toplamına eşittir. Bu üçgenin türü nedir? Gerekçesiyle açıklayınız.",
+      "solution": [
+        "Açılar α, β ve θ = α + β olsun.",
+        "İç açılar toplamı: α + β + (α + β) = 180° → 2(α + β) = 180° → α + β = 90°.",
+        "Dolayısıyla θ = 90° olur; üçgen bir dik üçgendir."
+      ],
+      "answer": "Dik üçgendir (en büyük açısı 90°)"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 4",
+      "difficulty": "hard",
+      "question": "ABC üçgeninde B ve C iç açılarının açıortayları I noktasında kesişmektedir. m(∠A) = 76° olduğuna göre m(∠BIC) açısını formül ezberlemeden adım adım bulunuz.",
+      "solution": [
+        "m(∠B) = 2*x* ve m(∠C) = 2*y* diyelim.",
+        "ABC üçgeninde 2*x* + 2*y* + 76° = 180° → 2(*x* + *y*) = 104° → *x* + *y* = 52°.",
+        "BIC üçgeninde m(∠BIC) = 180° − (*x* + *y*) = 180° − 52° = 128°."
+      ],
+      "answer": "128°"
+    }
+  ],
+  "questions": [
+    {
+      "id": "m9-aci-q1",
+      "stem": "Bir ikizkenar üçgenin tepe açısı 40° ise taban açılarından biri kaç derecedir?",
+      "options": [
+        "40°",
+        "70°",
+        "80°",
+        "140°"
+      ],
+      "answerIndex": 1,
+      "explanation": "(180° − 40°) / 2 = 70°.",
+      "kind": "example",
+      "story": "Bir 9. sınıf öğrencisi üçgende açı bağıntıları konusundaki 1. alıştırmayı çözüyor.",
+      "solutionSteps": [
+        "(180° − 40°) / 2 = 70°."
+      ]
+    },
+    {
+      "id": "m9-aci-q2",
+      "stem": "İki iç açısı 55° ve 65° olan üçgenin üçüncü köşesindeki dış açısı kaç derecedir?",
+      "options": [
+        "60°",
+        "120°",
+        "115°",
+        "125°"
+      ],
+      "answerIndex": 1,
+      "explanation": "Dış açı = 55° + 65° = 120°.",
+      "kind": "example",
+      "story": "Bir 9. sınıf öğrencisi üçgende açı bağıntıları konusundaki 2. alıştırmayı çözüyor.",
+      "solutionSteps": [
+        "Dış açı = 55° + 65° = 120°."
+      ]
+    },
+    {
+      "id": "m9-aci-q3",
+      "stem": "Bir üçgenin dış açıları 3*k*, 4*k*, 5*k* ise en küçük iç açısı kaç derecedir?",
+      "options": [
+        "30°",
+        "45°",
+        "60°",
+        "90°"
+      ],
+      "answerIndex": 0,
+      "explanation": "12*k* = 360° → *k* = 30°. En büyük dış açı 150° olduğundan en küçük iç açı 180° − 150° = 30°.",
+      "kind": "example",
+      "story": "Bir 9. sınıf öğrencisi üçgende açı bağıntıları konusundaki 3. alıştırmayı çözüyor.",
+      "solutionSteps": [
+        "12*k* = 360° → *k* = 30°. En büyük dış açı 150° olduğundan en küçük iç açı 180° − 150° = 30°."
+      ]
+    },
+    {
+      "id": "m9-aci-q4",
+      "stem": "Eşkenar bir üçgenin bir dış açısı bir iç açısından kaç derece fazladır?",
+      "options": [
+        "30°",
+        "60°",
+        "90°",
+        "120°"
+      ],
+      "answerIndex": 1,
+      "explanation": "120° − 60° = 60°.",
+      "kind": "example",
+      "story": "Bir 9. sınıf öğrencisi üçgende açı bağıntıları konusundaki 4. alıştırmayı çözüyor.",
+      "solutionSteps": [
+        "120° − 60° = 60°."
+      ]
+    }
+  ]
+}

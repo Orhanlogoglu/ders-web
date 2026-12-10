@@ -1,0 +1,303 @@
+{
+  "id": "g9-enerji-ic-enerji-isi-ve-sicaklik",
+  "title": "İç Enerji, Isı ve Sıcaklık Arasındaki İlişki",
+  "reviewed": false,
+  "slides": [
+    {
+      "type": "title",
+      "title": "İç Enerji, Isı ve Sıcaklık Arasındaki İlişki",
+      "subtitle": "Taneciklerin hareketinden günlük dile",
+      "image": "g9-enerji-cay-buhari.jpg"
+    },
+    {
+      "type": "steps",
+      "title": "Tartışalım: elimize ne geçer?",
+      "lead": "Önce tahminlerinizi yazın; dersin sonunda yeniden bakacağız.",
+      "steps": [
+        "Sıcak çay bardağını tutunca elimiz ısınır. Çaydan elimize ne geçer?",
+        "Termometre neyi ölçer: ısıyı mı, sıcaklığı mı?",
+        "Bir küvet ılık suyun mu, bir fincan kaynar suyun mu enerjisi daha çok?",
+        "Buz eriyip su olurken ısı alır. Sıcaklığı neden değişmez?",
+        "Bu derste üç kavramı birbirinden ayıracağız: iç enerji, ısı ve sıcaklık."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Madde taneciklerden oluşur",
+      "steps": [
+        "**Tanecik:** Maddeyi oluşturan atom ya da moleküller. Gözle görülemeyecek kadar küçüktür.",
+        "**Sürekli hareket:** Tanecikler hiç durmaz; katıda titreşir, sıvıda kayar, gazda serbestçe uçar.",
+        "**Kinetik enerji:** Taneciklerin hareketinden gelen enerji. Hızlı tanecik daha çok kinetik enerjiye sahiptir.",
+        "**Potansiyel enerji:** Tanecikler arasındaki çekim kuvvetlerinden gelen enerji. Hâl değişince değişir."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Üç kavram",
+      "steps": [
+        "**Sıcaklık:** Taneciklerin ortalama kinetik enerjisinin göstergesi. Termometreyle ölçülür; birimi °C ya da K.",
+        "**İç enerji:** Maddedeki bütün taneciklerin kinetik ve potansiyel enerjilerinin toplamı. Isı ve iç enerjinin birimi kalori (cal); SI birimi joule (J), 1 cal = 4,2 J.",
+        "**Isı:** Sıcaklık farkı nedeniyle bir maddeden ötekine aktarılan enerji. Birimi kalori (cal).",
+        "**Isı bir aktarımdır:** Madde ısı içermez, iç enerjiye sahiptir. Isı, aktarılırken enerjiye verilen addır."
+      ]
+    },
+    {
+      "type": "animation",
+      "title": "Sıcaklık mı, iç enerji mi?",
+      "scene": "particleModel",
+      "beats": [
+        {
+          "phase": "setup",
+          "caption": "Çay 80 °C, küvetteki su 40 °C. Tanecikler hiç durmaz."
+        },
+        {
+          "phase": "speed",
+          "caption": "Çayın tanecikleri daha hızlı: sıcaklık, ortalama hızın göstergesi."
+        },
+        {
+          "phase": "count",
+          "caption": "Küvette çok daha fazla tanecik var: toplam enerji, yani iç enerji büyük."
+        },
+        {
+          "phase": "half",
+          "caption": "Yarısı ayrılınca sıcaklık aynı kalır; iç enerji yarıya iner."
+        },
+        {
+          "phase": "cool",
+          "caption": "Çay soğurken tanecikleri yavaşlar, iç enerjisi azalır."
+        }
+      ],
+      "start": {}
+    },
+    {
+      "type": "steps",
+      "title": "İç enerji neye bağlı?",
+      "steps": [
+        "**Madde miktarı:** Aynı sıcaklıkta 2 kat kütlede 2 kat tanecik, 2 kat iç enerji vardır.",
+        "**Sıcaklık:** Aynı maddenin sıcaklığı artınca tanecikler hızlanır, iç enerji artar.",
+        "**Hâl:** 0 °C'deki su, aynı kütledeki 0 °C'deki buzdan daha çok iç enerjiye sahiptir.",
+        "**Maddenin cinsi:** Tanecik yapısı farklı maddelerde, aynı sıcaklıkta da iç enerji farklıdır."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Sınıflama tablosu: üç kavramı ayıralım",
+      "image": "g9-enerji-kavram-tablosu.png",
+      "body": ""
+    },
+    {
+      "type": "steps",
+      "title": "Isının yönü",
+      "steps": [
+        "**Sıcaktan soğuğa:** Isı kendiliğinden yüksek sıcaklıktaki maddeden düşük sıcaklıktakine akar.",
+        "**Isı veren:** İç enerjisi azalır; çoğu zaman sıcaklığı düşer.",
+        "**Isı alan:** İç enerjisi artar; sıcaklığı yükselir ya da hâli değişir.",
+        "**“Soğuk” aktarılmaz:** Buzlu içecek elimizi soğutur, çünkü elimizden içeceğe ısı geçer.",
+        "**Sıcaklıklar eşitse:** Net ısı akışı olmaz (Isıl Denge konusu)."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "İç enerjideki değişim",
+      "formula": "Δ*E* = *Q*_{alınan} − *Q*_{verilen}",
+      "notes": [
+        "Δ*E*: iç enerjideki değişim (cal, kalori)",
+        "*Q*_{alınan}: maddenin aldığı ısı (cal)",
+        "*Q*_{verilen}: maddenin verdiği ısı (cal)",
+        "Bağıntı, madde yalnızca ısı alıp verdiğinde geçerlidir.",
+        "Δ*E* artıysa iç enerji artar: madde ısınır ya da hâl değiştirir; eksiyse azalır."
+      ]
+    },
+    {
+      "type": "animation",
+      "title": "Çorba soğuyor, süt ılınıyor",
+      "scene": "coolingRoom",
+      "beats": [
+        {
+          "phase": "setup",
+          "caption": "Oda 24 °C. Çorba 90 °C, buzdolabından yeni çıkan süt 4 °C; her kapta bir termometre var."
+        },
+        {
+          "phase": "heat",
+          "caption": "Isı sıcaktan soğuğa akar: çorba ısı verir (iç enerjisi azalır), süt ısı alır (iç enerjisi artar)."
+        },
+        {
+          "phase": "flow",
+          "caption": "Zaman hızlandırıldı (×360). Çorbanın tanecikleri yavaşlar, sütünkiler hızlanır; oklar küçülür."
+        },
+        {
+          "phase": "settle",
+          "caption": "İkisi de oda sıcaklığına yaklaşır. Sıcaklıklar eşitlenince net ısı akışı olmaz (ısıl denge)."
+        }
+      ],
+      "start": {}
+    },
+    {
+      "type": "steps",
+      "title": "Deney: boya hangi suda hızlı yayılır?",
+      "steps": [
+        "**Düzenek:** İki özdeş bardak; birinde soğuk, ötekinde sıcak su. İkisine aynı anda birer damla gıda boyası damlatılır.",
+        "**Değişkenler:** Bağımsız: suyun sıcaklığı. Bağımlı: boyanın yayılma hızı. Sabit: su ve boya miktarı.",
+        "**Tahmin:** Boya hangi bardakta daha çabuk yayılır? Neden?",
+        "**Beklenen sonuç:** Sıcak suda boya daha çabuk yayılır; sıcak suyun tanecikleri ortalamada daha hızlıdır.",
+        "**Genelleme:** Sıcaklık arttıkça taneciklerin ortalama kinetik enerjisi artar."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: ocaktaki süt",
+      "lead": "Zehra ocakta bir tencere sütü ısıtıyor. Süt ocaktan 8 kcal ısı alıyor; bu sırada yüzeyinden havaya 2 kcal ısı veriyor. Sütün iç enerjisi nasıl değişir?",
+      "steps": [
+        "Süt hem ısı alıyor hem ısı veriyor; ikisini birlikte düşünürüz.",
+        "Δ*E* = *Q*_{alınan} − *Q*_{verilen} = 8 kcal − 2 kcal",
+        "Δ*E* = 6 kcal; değişim artı: sütün iç enerjisi artar.",
+        "Sütün sıcaklığı yükselir: tanecikleri ortalamada hızlanır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: üç gözlem, bir genelleme",
+      "lead": "(1) Ocaktaki su ısı alıyor, sıcaklığı artıyor. (2) Bardaktaki buz ısı alıyor, eriyor; sıcaklığı 0 °C'de kalıyor. (3) Masadaki çay ısı veriyor, soğuyor. Hangi genellemeye ulaşırız?",
+      "steps": [
+        "1. gözlem: ısı alındı → iç enerji arttı, sıcaklık arttı.",
+        "2. gözlem: ısı alındı → iç enerji arttı, sıcaklık değişmedi; hâl değişti.",
+        "3. gözlem: ısı verildi → iç enerji azaldı, sıcaklık düştü.",
+        "Genelleme: Isı alan maddenin iç enerjisi artar, veren maddeninki azalır; sıcaklık her zaman değişmeyebilir."
+      ]
+    },
+    {
+      "type": "title",
+      "title": "Haberlerde ısı ve sıcaklık",
+      "subtitle": "Zenginleştirme etkinlikleri",
+      "enrichment": true
+    },
+    {
+      "type": "steps",
+      "title": "Araştırma: haberlerde ısı ve sıcaklık",
+      "enrichment": true,
+      "steps": [
+        "**Görev:** Ulusal yayın yapan üç farklı haber kaynağından ısı ve sıcaklık sözcüklerinin geçtiği cümleleri toplayın.",
+        "**İnceleme:** Sözcük bilimsel olarak doğru mu? “Isılar mevsim normallerinin üzerinde” gibi cümleleri işaretleyin.",
+        "**Düzeltme:** Yanlış cümleleri doğru kavramla yeniden yazın: “Sıcaklıklar mevsim normallerinin üzerinde.”",
+        "**Rapor:** Kaynakları, cümleleri, doğru ve yanlış kullanım sayılarını ve düzeltmeleri kısa bir raporda toplayın."
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Sıcaklık, taneciklerin ortalama kinetik enerjisinin göstergesidir; termometreyle ölçülür (°C, K).",
+        "İç enerji, taneciklerin toplam kinetik ve potansiyel enerjisidir; madde miktarına, sıcaklığa, hâle ve cinsine bağlıdır.",
+        "Isı, sıcaklık farkı nedeniyle aktarılan enerjidir (cal); madde ısı içermez.",
+        "Isı sıcaktan soğuğa akar; “soğuk” diye aktarılan bir şey yoktur.",
+        "Isı alan maddenin iç enerjisi artar: sıcaklığı yükselir ya da hâli değişir.",
+        "Δ*E* = *Q*_{alınan} − *Q*_{verilen}"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "g9-enerji-ic-enerji-isi-ve-sicaklik-ornek-1",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Ada kışın dışarıdan gelince üşüyen ellerini sıcak çay bardağına sarıyor. Birkaç dakika sonra elleri ısınıyor, çay ise biraz soğuyor.",
+      "stem": "Bu olay için hangisi doğrudur?",
+      "options": [
+        "Çaydan ellere sıcaklık aktarılmış, ellerin iç enerjisi değişmemiştir.",
+        "Ellerden çaya soğuk aktarılmış, çayın iç enerjisi azalmıştır.",
+        "Çaydan ellere ısı aktarılmış, çayın iç enerjisi azalmıştır.",
+        "Çaydan ellere ısı aktarılmış, çayın iç enerjisi artmıştır."
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Çay ellerden sıcaktır; ısı sıcaktan soğuğa, çaydan ellere aktarılır.",
+        "Aktarılan nicelik ısıdır; “sıcaklık” ya da “soğuk” aktarılmaz.",
+        "Isı veren çayın iç enerjisi azalır, ısı alan ellerin iç enerjisi artar."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g9-enerji-ic-enerji-isi-ve-sicaklik-ornek-2",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Gül, defterine ısı, sıcaklık ve iç enerji için bir sınıflama tablosu hazırlıyor. Tablonun her satırına bir kavram ve onunla ilgili bir bilgi yazıyor.",
+      "stem": "Gül'ün tablosundaki hangi satır doğrudur?",
+      "options": [
+        "Sıcaklık: birimi kaloridir.",
+        "Isı: termometreyle doğrudan ölçülür.",
+        "Isı: her cismin içinde bulunan enerjidir.",
+        "İç enerji: maddenin miktarına bağlıdır."
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "Sıcaklığın birimi °C ya da K'dir; kalori (cal) ısının ve iç enerjinin birimidir.",
+        "Termometre sıcaklığı ölçer; ısı, sıcaklık değişiminden hesaplanır.",
+        "Isı cisimde bulunmaz, yalnızca aktarılır.",
+        "İç enerji bütün taneciklerin enerjilerinin toplamıdır; madde miktarı arttıkça artar."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g9-enerji-ic-enerji-isi-ve-sicaklik-ornek-3",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Irmak ocakta bir cezve suyu ısıtıyor. Su ocaktan 400 cal ısı alıyor; bu sürede suyun iç enerjisi 320 cal artıyor.",
+      "stem": "Su bu sürede çevresine kaç cal ısı vermiştir?",
+      "options": [
+        "80",
+        "320",
+        "400",
+        "720"
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "Δ*E* = *Q*_{alınan} − *Q*_{verilen}",
+        "320 cal = 400 cal − *Q*_{verilen}",
+        "*Q*_{verilen} = 400 cal − 320 cal = 80 cal"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g9-enerji-ic-enerji-isi-ve-sicaklik-ornek-4",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Duru'nun elinde üç madde var: K 80 °C'de 1 kg su, L 40 °C'de 5 kg su, M 40 °C'de 1 kg demir blok. L'deki suyun iç enerjisi K'dekinden büyüktür. Duru önce K'yi ince metal bir kapla L'nin içine, sonra ayrı bir deneyde M'yi L'nin içine yerleştiriyor.",
+      "stem": "İki deneyde ilk anda ısı alışverişi için hangisi doğrudur?",
+      "options": [
+        "K'den L'ye ısı akar; L ile M arasında net ısı akışı olmaz.",
+        "L'den K'ye ısı akar, çünkü L'nin iç enerjisi büyüktür; L ile M arasında net ısı akışı olmaz.",
+        "K'den L'ye ısı akar; L'den M'ye de ısı akar, çünkü L'nin iç enerjisi büyüktür.",
+        "L'den K'ye ve L'den M'ye ısı akar, çünkü L'deki madde miktarı en büyüktür."
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "Isının yönünü iç enerji değil, sıcaklık farkı belirler.",
+        "K (80 °C), L'den (40 °C) sıcaktır: ısı K'den L'ye akar.",
+        "L ile M'nin sıcaklıkları eşittir (40 °C): net ısı akışı olmaz.",
+        "L'nin iç enerjisinin büyük olması ısının yönünü değiştirmez."
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "g9-enerji-ic-enerji-isi-ve-sicaklik-ornek-5",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Koray, kapaklı bir tencerede 80 °C'deki çorbayı ocağın en kısık ayarında bekletiyor. Çorba ocaktan her dakika 500 cal ısı alıyor ve çevresine her dakika 500 cal ısı veriyor.",
+      "stem": "Bu sürede çorba için hangisi doğrudur?",
+      "options": [
+        "Isı almadığı için sıcaklığı değişmez.",
+        "Isı alıp verdiği hâlde iç enerjisi ve sıcaklığı değişmez.",
+        "İç enerjisi her dakika 1000 cal artar.",
+        "İç enerjisi her dakika 500 cal artar, sıcaklığı değişmez."
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Çorba her dakika 500 cal ısı alıp 500 cal ısı veriyor.",
+        "Δ*E* = 500 cal − 500 cal = 0: iç enerji değişmez.",
+        "Hâl değişimi yok ve iç enerji sabit: sıcaklık da 80 °C'de kalır.",
+        "Sıcaklığın değişmemesi ısı alışverişi olmadığı anlamına gelmez."
+      ],
+      "difficulty": 2
+    }
+  ]
+}

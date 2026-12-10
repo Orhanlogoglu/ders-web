@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="400" fill="#FFFFFF"/>
+<text x="235.0" y="99.4" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">Silindir</text>
+<text x="575.0" y="76.4" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">Ortalama varış</text>
+<text x="575.0" y="122.4" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">süresi (s)</text>
+<text x="235.0" y="191.9" font-size="40" text-anchor="middle" fill="#151B26">K</text>
+<text x="575.0" y="191.9" font-size="40" text-anchor="middle" fill="#151B26">1,8</text>
+<text x="235.0" y="266.9" font-size="40" text-anchor="middle" fill="#151B26">L</text>
+<text x="575.0" y="266.9" font-size="40" text-anchor="middle" fill="#151B26">1,6</text>
+<text x="235.0" y="341.9" font-size="40" text-anchor="middle" fill="#151B26">M</text>
+<text x="575.0" y="341.9" font-size="40" text-anchor="middle" fill="#151B26">1,4</text>
+<line x1="110.0" y1="140.0" x2="790.0" y2="140.0" stroke="#151B26" stroke-width="3" stroke-linecap="butt"/>
+<line x1="110.0" y1="215.0" x2="790.0" y2="215.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="110.0" y1="290.0" x2="790.0" y2="290.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="360.0" y1="30.0" x2="360.0" y2="365.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<rect x="110.0" y="30.0" width="680.0" height="335.0" rx="0" fill="none" stroke="#151B26" stroke-width="3"/>
+</svg>

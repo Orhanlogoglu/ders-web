@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="520" fill="#FFFFFF"/>
+<circle cx="380" cy="270" r="190" fill="none" stroke="#676B71" stroke-width="3" stroke-dasharray="12 10"/>
+<line x1="380" y1="270" x2="570" y2="270" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<circle cx="380" cy="270" r="7" fill="#151B26" stroke="#151B26" stroke-width="3"/>
+<text x="360" y="315" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">O</text>
+<circle cx="570" cy="270" r="18" fill="#F3D9A4" stroke="#151B26" stroke-width="3"/>
+<text x="620" y="284" font-size="42" text-anchor="middle" fill="#151B26" font-weight="700">K</text>
+<polyline points="301.3,53.9 295.1,56.3 288.9,58.8 282.8,61.5 276.8,64.5 270.8,67.6 265,70.8 259.3,74.2 253.6,77.8 248.1,81.6 242.7,85.5 237.3,89.6 232.2,93.8 227.1,98.2 222.2,102.7 217.4,107.4 212.7,112.2 208.2,117.1 203.8,122.2 199.6,127.3 195.5,132.7 191.6,138.1 187.8,143.6 184.2,149.3 180.8,155 177.6,160.8 174.5,166.8 171.5,172.8" fill="none" stroke="#4A5464" stroke-width="4" stroke-linejoin="round"/>
+<line x1="171.5" y1="172.8" x2="172.3" y2="171" stroke="#4A5464" stroke-width="4" stroke-linecap="round"/>
+<polygon points="163.9,191.3 161.1,166.4 183.5,175.6" fill="#4A5464" stroke="#4A5464" stroke-width="1" stroke-linejoin="round"/>
+<text x="880" y="60" font-size="38" text-anchor="end" fill="#4A5464">Yukarıdan bakış</text>
+</svg>

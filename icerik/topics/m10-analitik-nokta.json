@@ -1,0 +1,264 @@
+{
+  "id": "m10-analitik-nokta",
+  "title": "Noktanın Analitik İncelenmesi",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Noktanın Analitik İncelenmesi",
+      "subtitle": "İki nokta arası uzaklık, orta nokta ve ağırlık merkezi"
+    },
+    {
+      "type": "imageText",
+      "title": "Koordinat düzleminde uzaklık ve orta nokta",
+      "image": "m10-matematik-nokta-uzaklik-bolme.png",
+      "body": "Dik koordinat düzleminde *A*(*x*₁, *y*₁) ve *B*(*x*₂, *y*₂) noktaları arasındaki uzaklık Pisagor teoremiyle bulunur. Orta nokta ise koordinatların aritmetik ortalamasıdır."
+    },
+    {
+      "type": "formula",
+      "title": "Uzaklık, orta nokta ve ağırlık merkezi",
+      "formula": "|AB| = √((*x*₂ − *x*₁)² + (*y*₂ − *y*₁)²)   |   *G* = ((*x*₁+*x*₂+*x*₃)/3, (*y*₁+*y*₂+*y*₃)/3)",
+      "notes": [
+        "Orta nokta: *M* = ((*x*₁ + *x*₂)/2, (*y*₁ + *y*₂)/2).",
+        "Orijine uzaklık: √(*x*² + *y*²)."
+      ]
+    },
+    {
+      "type": "quickCheck",
+      "title": "Hızlı yoklama: iki nokta arası uzaklık",
+      "question": "*A*(−1, 2) ve *B*(2, 6) noktaları arasındaki uzaklık kaç birimdir?",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "answerIndex": 1,
+      "explanation": "√((2 − (−1))² + (6 − 2)²) = √(9 + 16) = 5."
+    },
+    {
+      "type": "steps",
+      "title": "Çözümlü örnek: içten bölen nokta koordinatları",
+      "lead": "*A*(−2, 3) ve *B*(8, 13) noktalarını birleştiren doğru parçasını |*AC*| / |*CB*| = 2/3 oranında içten bölen *C* noktasını bulunuz.",
+      "leadKind": "question",
+      "steps": [
+        "Toplam 2 + 3 = 5 eş parça vardır; *A*'dan *B*'ye değişim: Δ*x* = 8 − (−2) = 10, Δ*y* = 13 − 3 = 10.",
+        "Her 1 parçada *x* artışı 10/5 = 2, *y* artışı 10/5 = 2 olur.",
+        "*C* noktası *A*'dan 2 parça ileridedir: *x* = −2 + 2·2 = 2, *y* = 3 + 2·2 = 7.",
+        "*C*(2, 7) bulunur."
+      ]
+    },
+    {
+      "type": "claimCheck",
+      "title": "Yanılgı avı: iki nokta uzaklığında işaret hatası",
+      "prompt": "*A*(−3, 4) ile *B*(1, 1) arasındaki uzaklığı hesaplayan öğrencinin çözümünü kontrol edelim.",
+      "items": [
+        {
+          "statement": "*x* koordinatları farkı 1 − 3 = −2 olduğu için |*AB*| = √((−2)² + (−3)²) = √13'tür.",
+          "verdict": "false",
+          "explanation": "1 − (−3) = 1 + 3 = 4'tür! Doğru uzaklık √(4² + (−3)²) = √25 = 5 birimdir."
+        },
+        {
+          "statement": "Orta nokta koordinatı uç noktaların aritmetik ortalamasıdır: ((*x*₁ + *x*₂)/2, (*y*₁ + *y*₂)/2).",
+          "verdict": "true",
+          "explanation": "İçten bölme oranı 1:1 olduğunda orta nokta formülü doğrudan çıkar."
+        }
+      ]
+    },
+    {
+      "type": "comparison",
+      "title": "Nokta analitiği temel formülleri",
+      "columns": [
+        "Kavram",
+        "Formül",
+        "Geometrik dayanak"
+      ],
+      "rows": [
+        [
+          "İki nokta uzaklığı",
+          "√((*x*₂ − *x*₁)² + (*y*₂ − *y*₁)²)",
+          "Pisagor teoremi"
+        ],
+        [
+          "Orta nokta",
+          "((*x*₁ + *x*₂)/2, (*y*₁ + *y*₂)/2)",
+          "1:1 bölme"
+        ],
+        [
+          "Üçgen ağırlık merkezi",
+          "((*x*₁+*x*₂+*x*₃)/3, (*y*₁+*y*₂+*y*₃)/3)",
+          "Kenarortay 2:1 oranı"
+        ]
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "Grafik: *A*(1, 1) ile *B*(5, 4) arasındaki doğru parçası",
+      "graph": {
+        "kind": "line",
+        "xLabel": "x",
+        "yLabel": "y",
+        "series": [
+          {
+            "name": "A(1, 2) → B(9, 6) doğru parçası",
+            "points": [
+              [
+                1,
+                2
+              ],
+              [
+                2,
+                2.5
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                4,
+                3.5
+              ],
+              [
+                5,
+                4
+              ],
+              [
+                6,
+                4.5
+              ],
+              [
+                7,
+                5
+              ],
+              [
+                8,
+                5.5
+              ],
+              [
+                9,
+                6
+              ]
+            ]
+          }
+        ],
+        "note": "Orta nokta M(5, 4); eşit aralıklı içten bölme noktaları doğru parçası üzerinde dizilir."
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Uzaklık Pisagor'dan gelir.",
+        "Orta nokta iki ucun ortalamasıdır.",
+        "Üçgenin ağırlık merkezi üç köşenin ortalamasıdır."
+      ]
+    },
+    {
+      "type": "title",
+      "title": "Yazılı Soruları",
+      "subtitle": "Açık uçlu pekiştirme ve değerlendirme soruları"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 1",
+      "difficulty": "standard",
+      "question": "*A*(2, −3) ve *B*(8, 5) noktalarının orta noktasını ve |AB| uzunluğunu bulunuz.",
+      "solution": [
+        "Orta nokta: ((2 + 8)/2, (−3 + 5)/2) = (5, 1).",
+        "|AB| = √((8 − 2)² + (5 − (−3))²) = √(36 + 64) = 10 birim."
+      ],
+      "answer": "Orta nokta (5, 1), |AB| = 10 birim",
+      "image": "m10-matematik-nokta-uzaklik-bolme.png"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 2",
+      "difficulty": "medium",
+      "question": "Köşeleri *A*(1, 2), *B*(5, 4), *C*(3, 9) olan üçgenin ağırlık merkezi G'nin koordinatlarını bulunuz.",
+      "solution": [
+        "*x* = (1 + 5 + 3)/3 = 3; *y* = (2 + 4 + 9)/3 = 5."
+      ],
+      "answer": "G(3, 5)"
+    },
+    {
+      "type": "writtenQuestion",
+      "difficulty": "hard",
+      "question": "Köşeleri *A*(1, 2), *B*(5, 2) ve *C*(3, 8) olan ABC üçgeninin ağırlık merkezi *G*'yi ve |*AG*| uzaklığını bulunuz.",
+      "solution": [
+        "*G* = ((1 + 5 + 3)/3, (2 + 2 + 8)/3) = (3, 4).",
+        "|*AG*| = √((3 − 1)² + (4 − 2)²) = √(4 + 4) = 2√2 birim."
+      ],
+      "answer": "*G*(3, 4) ve |*AG*| = 2√2",
+      "title": "Yazılı Soru 3"
+    }
+  ],
+  "questions": [
+    {
+      "id": "m10-analitik-nokta-q1",
+      "kind": "example",
+      "story": "Öğrenci noktanın analitik i̇ncelenmesi konusundaki 1. uygulamayı çözüyor.",
+      "stem": "*P*(6, −8) noktasının orijine uzaklığı kaç birimdir?",
+      "options": [
+        "10",
+        "14",
+        "8",
+        "12"
+      ],
+      "answerIndex": 0,
+      "explanation": "√(36 + 64) = 10.",
+      "solutionSteps": [
+        "√(36 + 64) = 10."
+      ]
+    },
+    {
+      "id": "m10-analitik-nokta-q2",
+      "kind": "example",
+      "story": "Öğrenci noktanın analitik i̇ncelenmesi konusundaki 2. uygulamayı çözüyor.",
+      "stem": "(−2, 4) ve (6, 8) noktalarının orta noktası hangisidir?",
+      "options": [
+        "(2, 6)",
+        "(4, 6)",
+        "(2, 2)",
+        "(4, 12)"
+      ],
+      "answerIndex": 0,
+      "explanation": "(4/2, 12/2) = (2, 6).",
+      "solutionSteps": [
+        "(4/2, 12/2) = (2, 6)."
+      ]
+    },
+    {
+      "id": "m10-analitik-nokta-q3",
+      "kind": "example",
+      "story": "Öğrenci noktanın analitik i̇ncelenmesi konusundaki 3. uygulamayı çözüyor.",
+      "stem": "Köşeleri (0, 0), (6, 0), (0, 9) olan üçgenin ağırlık merkezi nedir?",
+      "options": [
+        "(2, 3)",
+        "(3, 4,5)",
+        "(2, 4)",
+        "(3, 3)"
+      ],
+      "answerIndex": 0,
+      "explanation": "(6/3, 9/3) = (2, 3).",
+      "solutionSteps": [
+        "(6/3, 9/3) = (2, 3)."
+      ]
+    },
+    {
+      "id": "m10-analitik-nokta-q4",
+      "kind": "example",
+      "story": "Öğrenci noktanın analitik i̇ncelenmesi konusundaki 4. uygulamayı çözüyor.",
+      "stem": "(1, 2) ve (1, 9) arasındaki uzaklık kaçtır?",
+      "options": [
+        "7",
+        "8",
+        "11",
+        "√7"
+      ],
+      "answerIndex": 0,
+      "explanation": "|9 − 2| = 7.",
+      "solutionSteps": [
+        "|9 − 2| = 7."
+      ]
+    }
+  ]
+}

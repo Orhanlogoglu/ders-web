@@ -1,0 +1,273 @@
+{
+  "id": "g12-cembersel-hareket-kepler-kanunlari",
+  "title": "Kepler Kanunları",
+  "reviewed": false,
+  "slides": [
+    {
+      "type": "title",
+      "title": "Kepler Kanunları",
+      "subtitle": "Gezegenler nasıl dolanır?",
+      "image": "g12-cembersel-hareket-kepler.jpg"
+    },
+    {
+      "type": "imageText",
+      "title": "Gözlemlerden kanunlara",
+      "body": "İnsanlar binlerce yıl boyunca gezegenlerin gökyüzündeki yerlerini gözleyip kaydetti. Johannes Kepler, Tycho Brahe'nin uzun yıllar boyunca topladığı hassas gözlemleri, özellikle Mars'ın konumlarını inceledi.\n\nKepler ilk iki kanununu 1609'da, üçüncüsünü 1619'da yayımladı. Bu kanunlar gezegenlerin nasıl hareket ettiğini anlatır; nedenini Newton'ın kütle çekim yasası açıklar."
+    },
+    {
+      "type": "steps",
+      "title": "Yörüngeyi anlatan kavramlar",
+      "steps": [
+        "**Elips:** iki sabit noktaya (odaklara) uzaklıkları toplamı sabit olan noktaların oluşturduğu kapalı eğri.",
+        "**Odak:** elipsin içindeki iki özel noktadan her biri; Güneş bunlardan birindedir.",
+        "**Günberi:** gezegenin yörüngesinde Güneş'e en yakın olduğu nokta.",
+        "**Günöte:** gezegenin yörüngesinde Güneş'e en uzak olduğu nokta.",
+        "**Yarı büyük eksen:** elipsin en uzun çapının yarısı; gezegenin Güneş'e ortalama uzaklığı.",
+        "**Dolanma periyodu:** gezegenin Güneş'in çevresinde bir tur atma süresi."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Birinci kanun: yörüngeler",
+      "image": "g12-cembersel-hareket-elips-yorunge.png",
+      "body": "Gezegenler Güneş'in çevresinde elips biçimli yörüngelerde dolanır; Güneş elipsin odaklarından birindedir.\n\nŞekildeki elips abartılı basık çizildi. Dünya'nınki gibi çoğu gezegenin yörüngesi çembere çok yakındır."
+    },
+    {
+      "type": "imageText",
+      "title": "İkinci kanun: alanlar",
+      "image": "g12-cembersel-hareket-esit-alanlar.png",
+      "body": "Güneş ile gezegeni birleştiren doğru, eşit sürelerde eşit alanlar tarar.\n\nGezegen Güneş'e yakınken eşit alanı taramak için daha uzun bir yay alır: günberide en hızlı, günötede en yavaştır."
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: açısal momentumun korunumu",
+      "recallFrom": [
+        "g12-cembersel-hareket-acisal-momentum"
+      ],
+      "steps": [
+        "Noktasal cisim için *L* = *m*·*v*·*r* (hız yarıçapa dik); açısal momentum vektöreldir.",
+        "Tork kuvvetin döndürme etkisidir: *τ* = *F*·*d*; *d* kuvvet koludur.",
+        "Net tork sıfırsa Δ*L* = 0: açısal momentum korunur."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Alanlar kanunu ve açısal momentum",
+      "steps": [
+        "Güneş'in gezegene uyguladığı çekim kuvveti hep Güneş'e doğrudur.",
+        "Kuvvetin doğrultusu Güneş'ten geçtiği için Güneş'e göre torku sıfırdır.",
+        "Tork sıfır olduğundan gezegenin Güneş'e göre açısal momentumu korunur.",
+        "Günberi ve günötede *L* = *m*·*v*·*r* aynıdır: *r* küçükken *v* büyük olur.",
+        "Korunan açısal momentum, eşit sürelerde eşit alan taranması demektir."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Üçüncü kanun: periyotlar",
+      "formula": "*T*² / *r*³ = sabit",
+      "notes": [
+        "*T*: dolanma periyodu",
+        "*r*: yörüngenin yarı büyük ekseni (ortalama uzaklık), elips şeklindeki *r*",
+        "Sabit, merkezdeki yıldızın kütlesine bağlıdır; dolanan gezegenin kütlesine bağlı değildir.",
+        "Güneş'ten uzak gezegenin dolanma periyodu daha uzundur.",
+        "Aynı kural bir gezegenin çevresindeki uydular için de geçerlidir; sabit o gezegene göre değişir."
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "Periyodun karesi ve uzaklığın küpü",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Yarı büyük eksenin küpü (AB³)",
+        "yLabel": "Periyodun karesi (yıl²)",
+        "series": [
+          {
+            "name": "Gezegenler",
+            "points": [
+              [
+                0.058,
+                0.058
+              ],
+              [
+                0.3784,
+                0.3785
+              ],
+              [
+                1.0,
+                1.0
+              ],
+              [
+                3.5375,
+                3.5378
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false,
+        "xStep": 0.5,
+        "yStep": 0.5,
+        "note": "Merkür, Venüs, Dünya ve Mars. AB (astronomik birim): Dünya ile Güneş arasındaki ortalama uzaklık. Noktalar aynı doğru üzerindedir: *T*² / *r*³ dört gezegende de aynıdır."
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Etkinlik: iple elips çizin",
+      "steps": [
+        "**Malzeme:** mantar pano, iki raptiye, uçları bağlanmış bir ip halkası, kalem.",
+        "**Yöntem:** raptiyeleri batırın; ipi raptiyelerin çevresine geçirip kalemle gergin tutarak bir tur çizin.",
+        "**Değişken:** raptiyeler arasındaki uzaklık; ip aynı kalır.",
+        "**Gözlem:** raptiyeler yaklaştıkça elips çembere benzer, uzaklaştıkça basıklaşır.",
+        "**Sonuç:** raptiyeler odaklardır; Güneş bir raptiyenin yerindedir, öbür odak boştur."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Uluğ Bey ve Semerkant Gözlemevi",
+      "image": "g12-cembersel-hareket-ulugbey-gozlemevi.jpg",
+      "body": "Uluğ Bey (1394–1449), 15. yüzyılın ilk yarısında Semerkant'ta büyük bir gözlemevi kurdurdu. Gözlemevinde teleskop yoktu; gözlemler dev boyutlu ölçüm aletleriyle çıplak gözle yapıldı.\n\nBurada hazırlanan ve Uluğ Bey'in adıyla anılan zîc, yaklaşık bin yıldızın konumunu veren bir katalog ile gök cisimlerinin hareketlerine ait tablolar içerir.\n\nFotoğrafta, iki paralel ray boyunca yerin altına inen büyük ölçüm yayının kalıntısı görülüyor."
+    },
+    {
+      "type": "steps",
+      "title": "Ali Kuşçu ve Galileo Galilei",
+      "steps": [
+        "**Ali Kuşçu:** Semerkant Gözlemevi'nde Uluğ Bey ile çalıştı; zîcin tamamlanmasına katkıda bulundu.",
+        "**İstanbul'da:** Fatih Sultan Mehmet döneminde İstanbul'a geldi; gök bilimi ve matematik dersleri verdi.",
+        "**Gök bilimine bakışı:** gök bilimini Aristoteles fiziğinden bağımsız, matematik ve gözleme dayalı bir alan olarak ele aldı.",
+        "**Dünya'nın dönmesi:** bu düşüncenin gözlemle çürütülemeyeceğini tartıştı.",
+        "**Galileo Galilei:** 1609–1610'da teleskobunu gökyüzüne çevirdi; Ay'ın yüzeyindeki dağları ve çukurları gördü.",
+        "**Venüs'ün evreleri:** Venüs'ün Ay gibi evreler göstermesi, Güneş'in çevresinde dolandığını destekledi."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Galileo'nun Jüpiter gözlemleri",
+      "image": "g12-cembersel-hareket-sidereus-nuncius.jpg",
+      "body": "Galileo, 1610'da yayımladığı Sidereus Nuncius (Yıldız Habercisi) adlı kitabında, Jüpiter'in yanındaki dört küçük ışık noktasının yerlerinin geceden geceye değiştiğini çizdi.\n\nNoktalar Jüpiter'in çevresinde dolanıyordu. Bu gözlem, her gök cisminin Dünya'nın çevresinde dolanmadığını gösterdi ve Güneş merkezli modeli destekledi.\n\nFotoğraftaki sayfada Jüpiter daireyle, uyduları yıldız işaretiyle gösterilmiş; Latince metnin arasındaki çizimler farklı gecelerin gözlemleridir."
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: Halley kuyruklu yıldızı",
+      "lead": "Halley kuyruklu yıldızı Güneş'in çevresinde çok basık bir elips yörüngede yaklaşık 76 yılda bir dolanır. Neden Güneş'in yakınından hızla geçip yörüngesinin büyük bölümünü uzakta geçirir? Yörüngesinin büyüklüğü Dünya'nınkiyle nasıl karşılaştırılır?",
+      "steps": [
+        "Güneş elipsin bir odağındadır; günberide kuyruklu yıldız Güneş'e çok yakın, günötede çok uzaktır.",
+        "Eşit sürelerde eşit alan taranır: Güneş'e yakınken kısa sürede uzun bir yay alır, yani hızlıdır.",
+        "Uzakta aynı alanı taramak için kısa bir yay yeter: yavaş gider, bu bölgede uzun süre kalır.",
+        "İkisi de Güneş'in çevresinde dolanır; periyodu 76 yıl, Dünya'nınki 1 yıl olduğundan yarı büyük ekseni çok daha büyüktür."
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Birinci kanun: gezegenler elips yörüngelerde dolanır; Güneş odaklardan birindedir.",
+        "İkinci kanun: Güneş–gezegen doğrusu eşit sürelerde eşit alan tarar; gezegen günberide en hızlıdır.",
+        "Alanlar kanunu, Güneş'e göre açısal momentumun korunmasının sonucudur.",
+        "Üçüncü kanun: *T*² / *r*³ aynı yıldızın çevresindeki bütün gezegenler için aynıdır.",
+        "Uluğ Bey ve Ali Kuşçu Semerkant'ta hassas gözlemler ve tablolar hazırladı.",
+        "Galileo teleskopla Jüpiter'in uydularını ve Venüs'ün evrelerini gözledi."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "g12-cembersel-hareket-kepler-kanunlari-ornek-1",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Cemre, bir belgeselde bir gezegenin Güneş'e yaklaşırken hızlandığını, uzaklaşırken yavaşladığını izliyor.",
+      "stem": "Bu gözlemi doğrudan anlatan Kepler kanunu hangisidir?",
+      "options": [
+        "İkinci kanun (alanlar kanunu)",
+        "Birinci kanun (yörüngeler kanunu)",
+        "Üçüncü kanun (periyotlar kanunu)",
+        "Hiçbiri; gezegenlerin sürati sabittir"
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "Birinci kanun yörüngenin biçimini (elips) anlatır.",
+        "İkinci kanun eşit sürelerde eşit alan taranmasını anlatır: Güneş'e yakınken gezegen hızlı, uzakken yavaştır.",
+        "Üçüncü kanun farklı gezegenlerin periyotlarını karşılaştırır. Cevap: ikinci kanun"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g12-cembersel-hareket-kepler-kanunlari-ornek-2",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Berk, Jüpiter'in Güneş'e ortalama uzaklığının Satürn'ünkinden küçük olduğunu öğreniyor ve iki gezegenin dolanma periyotlarını karşılaştırmak istiyor.",
+      "stem": "Kepler'in üçüncü kanununa göre Satürn'ün dolanma periyodu için ne söylenebilir?",
+      "options": [
+        "Jüpiter'inkinden kısadır.",
+        "Jüpiter'inkine eşittir.",
+        "Jüpiter'inkinden uzundur.",
+        "Gezegenlerin kütlelerine bağlı olduğu için karşılaştırılamaz."
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Aynı yıldızın çevresinde *T*² / *r*³ sabittir.",
+        "Uzaklık büyükse periyodun karesi de büyük olmalıdır.",
+        "Satürn daha uzaktadır: periyodu Jüpiter'inkinden uzundur. (Satürn yaklaşık 29 yılda, Jüpiter yaklaşık 12 yılda dolanır.)"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g12-cembersel-hareket-kepler-kanunlari-ornek-3",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Şeyma, gök bilim tarihi üzerine bir sunum hazırlıyor. Sunumundaki bir bilim insanı, Semerkant Gözlemevi'nde Uluğ Bey ile çalışmış, daha sonra İstanbul'a gelerek gök bilimi ve matematik dersleri vermiştir.",
+      "stem": "Şeyma'nın sözünü ettiği bilim insanı kimdir?",
+      "options": [
+        "Galileo Galilei",
+        "Johannes Kepler",
+        "Ali Kuşçu",
+        "Tycho Brahe"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Semerkant Gözlemevi'ni Uluğ Bey kurdurdu.",
+        "Orada Uluğ Bey ile çalışıp sonra İstanbul'a gelen ve ders veren gök bilimci Ali Kuşçu'dur.",
+        "Galileo İtalya'da, Kepler ve Tycho Brahe Orta Avrupa'da ve Danimarka'da çalıştı."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g12-cembersel-hareket-kepler-kanunlari-ornek-4",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Doğa, Güneş'in çevresinde dolanan iki cismi karşılaştırıyor: K cisminin yörüngesi çembere çok yakın bir elips, L cisminin yörüngesi ise çok basık bir elipstir.",
+      "stem": "Hangi cismin günberideki sürati ile günötedeki sürati arasındaki fark daha büyüktür?",
+      "options": [
+        "K; yörüngesi çembere yakın olduğu için",
+        "L; Güneş'e en yakın ve en uzak uzaklıkları arasındaki fark büyük olduğu için",
+        "İkisinde de fark yoktur; gezegenler sabit süratle dolanır",
+        "İkisinde de aynıdır; fark yalnızca periyoda bağlıdır"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "İkinci kanuna (açısal momentumun korunumuna) göre Güneş'e yakınken sürat büyük, uzakken küçüktür.",
+        "Çembere yakın yörüngede uzaklık pek değişmez; sürat de pek değişmez.",
+        "Basık yörüngede günberi ve günöte uzaklıkları çok farklıdır; süratler de çok farklı olur. Cevap: L"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g12-cembersel-hareket-kepler-kanunlari-ornek-5",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Emine, Jüpiter'in uydularının yörünge yarıçaplarını ve dolanma periyotlarını inceliyor. Her uydu için *T*² / *r*³ oranının aynı çıktığını görüyor ve bu oranı Güneş'in çevresindeki gezegenler için bulunan oranla karşılaştırmak istiyor.",
+      "stem": "İki oran için aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Aynıdır; Kepler'in üçüncü kanununa göre oran evrenseldir.",
+        "Aynıdır; çünkü Jüpiter de Güneş'in çevresinde dolanır.",
+        "Farklıdır; oran dolanan cisimlerin kütlesine bağlıdır.",
+        "Farklıdır; oran merkezdeki cismin kütlesine bağlıdır."
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "*T*² / *r*³ oranı aynı merkezin çevresinde dolanan bütün cisimler için aynıdır.",
+        "Oran merkezdeki cismin kütlesine bağlıdır; dolanan cismin kütlesine bağlı değildir.",
+        "Jüpiter'in uydularında merkez Jüpiter, gezegenlerde Güneş'tir; kütleleri farklı olduğundan oranlar farklıdır."
+      ],
+      "difficulty": 3
+    }
+  ]
+}

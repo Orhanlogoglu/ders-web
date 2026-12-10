@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 424" width="900" height="424" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="424" fill="#FFFFFF"/>
+<text x="110.0" y="106.0" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">Tel</text>
+<text x="360.0" y="83.2" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">Oda sıcaklığında</text>
+<text x="360.0" y="128.8" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">direnç (Ω)</text>
+<text x="700.0" y="83.2" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">Sıvı azotta</text>
+<text x="700.0" y="128.8" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">direnç (Ω)</text>
+<line x1="30" y1="155.4" x2="870" y2="155.4" stroke="#151B26" stroke-width="3" stroke-linecap="butt"/>
+<text x="110.0" y="208.6" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">P</text>
+<text x="360.0" y="208.6" font-size="38" text-anchor="middle" fill="#151B26">10</text>
+<text x="700.0" y="208.6" font-size="38" text-anchor="middle" fill="#151B26">2</text>
+<line x1="30" y1="235.2" x2="870" y2="235.2" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="110.0" y="288.4" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">R</text>
+<text x="360.0" y="288.4" font-size="38" text-anchor="middle" fill="#151B26">5</text>
+<text x="700.0" y="288.4" font-size="38" text-anchor="middle" fill="#151B26">40</text>
+<line x1="30" y1="315.0" x2="870" y2="315.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="110.0" y="368.2" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">S</text>
+<text x="360.0" y="368.2" font-size="38" text-anchor="middle" fill="#151B26">8</text>
+<text x="700.0" y="368.2" font-size="38" text-anchor="middle" fill="#151B26">0</text>
+<line x1="190" y1="30" x2="190" y2="394.8" stroke="#151B26" stroke-width="3" stroke-linecap="butt"/>
+<line x1="530" y1="30" x2="530" y2="394.8" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<rect x="30" y="30" width="840" height="364.8" rx="0" fill="none" stroke="#151B26" stroke-width="3"/>
+</svg>

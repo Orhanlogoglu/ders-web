@@ -1,0 +1,250 @@
+{
+  "id": "m10-trig-sinus-kosinus-teoremleri",
+  "title": "Sinüs ve Kosinüs Teoremleri",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Sinüs ve Kosinüs Teoremleri",
+      "subtitle": "Dik olmayan üçgenlerde kenar, açı ve alan hesabı"
+    },
+    {
+      "type": "imageText",
+      "title": "Genel üçgende kosinüs ve sinüs teoremi",
+      "image": "m10-matematik-sinus-kosinus-teoremleri.png",
+      "body": "Dik olmayan üçgenlerde iki kenar ve aralarındaki açı biliniyorsa üçüncü kenar kosinüs teoremiyle, karşılıklı kenar-açı çiftleri biliniyorsa bilinmeyenler sinüs teoremiyle bulunur."
+    },
+    {
+      "type": "formula",
+      "title": "Kosinüs, Sinüs ve Alan Bağıntıları",
+      "formula": "*a*² = *b*² + *c*² − 2*bc*·cos A   |   *a*/sin A = *b*/sin B = 2*R*   |   Alan = ½·*b*·*c*·sin A",
+      "notes": [
+        "A = 90° alındığında cos 90° = 0 olur ve kosinüs teoremi Pisagor'a dönüşür.",
+        "Sinüs alan formülü yükseklik bilinmeden alan hesaplamayı sağlar."
+      ]
+    },
+    {
+      "type": "quickCheck",
+      "title": "Hızlı yoklama: sinüs alan formülü",
+      "question": "İki kenarı 6 cm ve 8 cm, aradaki açısı 30° olan üçgenin alanı kaç cm²'dir?",
+      "options": [
+        "12 cm²",
+        "24 cm²",
+        "48 cm²",
+        "16 cm²"
+      ],
+      "answerIndex": 0,
+      "explanation": "Alan = ½ · 6 · 8 · sin 30° = 24 · (1/2) = 12 cm²."
+    },
+    {
+      "type": "steps",
+      "title": "Çözümlü örnek: kosinüs teoremiyle kenar hesabı",
+      "lead": "ABC üçgeninde *b* = 5 cm, *c* = 8 cm ve aralarındaki açı *A* = 60° olduğuna göre *a* kenarını bulunuz.",
+      "leadKind": "question",
+      "steps": [
+        "Kosinüs teoremi: *a*² = *b*² + *c*² − 2·*b*·*c*·cos *A*.",
+        "Verilenleri yerine yazalım: *a*² = 5² + 8² − 2·5·8·cos 60°.",
+        "cos 60° = 1/2 olduğundan: *a*² = 25 + 64 − 40 = 49.",
+        "*a* = √49 = 7 cm bulunur."
+      ]
+    },
+    {
+      "type": "claimCheck",
+      "title": "Yanılgı avı: geniş açıda kosinüs işareti",
+      "prompt": "Kosinüs teoremini 120°'lik geniş açılı bir üçgende uygulayan öğrencilerin iddialarını sınayalım.",
+      "items": [
+        {
+          "statement": "cos 120° = +1/2 olduğu için −2*b**c*·cos 120° terimi negatiftir.",
+          "verdict": "false",
+          "explanation": "120° ikinci bölgededir ve cos 120° = −1/2'dir; dolayısıyla −2*b**c*·(−1/2) = +*b**c* olur ve kenar büyür."
+        },
+        {
+          "statement": "Açı 90° olduğunda kosinüs teoremi doğrudan Pisagor bağıntısına (*a*² = *b*² + *c*²) dönüşür.",
+          "verdict": "true",
+          "explanation": "cos 90° = 0 olduğundan −2*b**c*·cos 90° terimi sıfırlanır."
+        }
+      ]
+    },
+    {
+      "type": "comparison",
+      "title": "Ne zaman sinüs, ne zaman kosinüs teoremi?",
+      "columns": [
+        "Verilen bilgi",
+        "Uygun teorem",
+        "Örnek hedef"
+      ],
+      "rows": [
+        [
+          "İki kenar + aradaki açı (K-A-K)",
+          "Kosinüs teoremi",
+          "Üçüncü kenarı bulma"
+        ],
+        [
+          "Üç kenar uzunluğu (K-K-K)",
+          "Kosinüs teoremi",
+          "Herhangi bir açının kosinüsü"
+        ],
+        [
+          "İki açı + bir kenar (A-A-K)",
+          "Sinüs teoremi",
+          "Diğer kenarlar veya çevrel çember 2*R*"
+        ]
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "Grafik: kenarları 4 ve 5 olan üçgende alana açının etkisi",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Açı (°)",
+        "yLabel": "Alan (cm²)",
+        "series": [
+          {
+            "name": "10·sin A",
+            "points": [
+              [
+                30,
+                5
+              ],
+              [
+                60,
+                8.66
+              ],
+              [
+                90,
+                10
+              ],
+              [
+                120,
+                8.66
+              ],
+              [
+                150,
+                5
+              ]
+            ]
+          }
+        ],
+        "note": "En büyük alan iki kenar arasındaki açı 90° iken elde edilir."
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Kosinüs teoremi Pisagor'un genelleştirilmiş hâlidir.",
+        "Sinüs teoremi kenarların karşı açılarının sinüsleriyle orantılı olduğunu söyler.",
+        "Alan = ½·*b*·*c*·sin A."
+      ]
+    },
+    {
+      "type": "title",
+      "title": "Yazılı Soruları",
+      "subtitle": "Açık uçlu pekiştirme ve değerlendirme soruları"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 1",
+      "difficulty": "medium",
+      "question": "ABC üçgeninde *b* = 5 cm, *c* = 8 cm ve m(∠A) = 60° ise *a* kenarını bulunuz.",
+      "solution": [
+        "*a*² = 5² + 8² − 2·5·8·cos 60° = 25 + 64 − 80·(1/2) = 49.",
+        "*a* = 7 cm."
+      ],
+      "answer": "7 cm",
+      "image": "m10-matematik-sinus-kosinus-teoremleri.png"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 2",
+      "difficulty": "hard",
+      "question": "Kenarları 6 cm, 10 cm ve aradaki açısı 120° olan üçgenin alanını bulunuz.",
+      "solution": [
+        "sin 120° = sin 60° = √3/2.",
+        "Alan = ½ · 6 · 10 · (√3/2) = 15√3 cm²."
+      ],
+      "answer": "15√3 cm²"
+    },
+    {
+      "type": "writtenQuestion",
+      "difficulty": "standard",
+      "question": "ABC üçgeninde *a* = 6√2 cm, *A* = 45° ve *B* = 30° ise *b* kenarı kaç cm'dir?",
+      "solution": [
+        "Sinüs teoremi: *a* / sin *A* = *b* / sin *B*.",
+        "6√2 / (√2/2) = *b* / (1/2) ⇒ 12 = 2*b*.",
+        "*b* = 6 cm bulunur."
+      ],
+      "answer": "6 cm",
+      "title": "Yazılı Soru 3"
+    }
+  ],
+  "questions": [
+    {
+      "id": "m10-trig-sinus-kosinus-teoremleri-q1",
+      "kind": "example",
+      "story": "Öğrenci sinüs ve kosinüs teoremleri konusundaki 1. uygulamayı çözüyor.",
+      "stem": "Kosinüs teoremi A = 90° iken hangi teoreme dönüşür?",
+      "options": [
+        "Tales",
+        "Pisagor",
+        "Öklid",
+        "Bayes"
+      ],
+      "answerIndex": 1,
+      "explanation": "cos 90° = 0 → *a*² = *b*² + *c*².",
+      "solutionSteps": [
+        "cos 90° = 0 → *a*² = *b*² + *c*²."
+      ]
+    },
+    {
+      "id": "m10-trig-sinus-kosinus-teoremleri-q2",
+      "kind": "example",
+      "story": "Öğrenci sinüs ve kosinüs teoremleri konusundaki 2. uygulamayı çözüyor.",
+      "stem": "Kenarları 4 ve 10, aradaki açı 30° olan üçgenin alanı kaçtır?",
+      "options": [
+        "10",
+        "20",
+        "40",
+        "5"
+      ],
+      "answerIndex": 0,
+      "explanation": "½·4·10·(1/2) = 10.",
+      "solutionSteps": [
+        "½·4·10·(1/2) = 10."
+      ]
+    },
+    {
+      "id": "m10-trig-sinus-kosinus-teoremleri-q3",
+      "kind": "example",
+      "story": "Öğrenci sinüs ve kosinüs teoremleri konusundaki 3. uygulamayı çözüyor.",
+      "stem": "ABC üçgeninde *a* = 6, sin A = 1/2 ise çevrel çember yarıçapı *R* kaçtır?",
+      "options": [
+        "3",
+        "6",
+        "12",
+        "4"
+      ],
+      "answerIndex": 1,
+      "explanation": "2*R* = 6 / (1/2) = 12 → *R* = 6.",
+      "solutionSteps": [
+        "2*R* = 6 / (1/2) = 12 → *R* = 6."
+      ]
+    },
+    {
+      "id": "m10-trig-sinus-kosinus-teoremleri-q4",
+      "kind": "example",
+      "story": "Öğrenci sinüs ve kosinüs teoremleri konusundaki 4. uygulamayı çözüyor.",
+      "stem": "cos 120° değeri kaçtır?",
+      "options": [
+        "1/2",
+        "−1/2",
+        "√3/2",
+        "−√3/2"
+      ],
+      "answerIndex": 1,
+      "explanation": "cos 120° = −cos 60° = −1/2.",
+      "solutionSteps": [
+        "cos 120° = −cos 60° = −1/2."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="520" fill="#FFFFFF"/>
+<polyline points="150,140 770,140 770,440 150,440 150,140" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="310,140 310,440" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="310" cy="140" r="8" fill="#151B26"/>
+<circle cx="310" cy="440" r="8" fill="#151B26"/>
+<rect x="113.0" y="276.0" width="74" height="28" fill="#FFFFFF"/>
+<line x1="115.0" y1="282.0" x2="185.0" y2="282.0" stroke="#151B26" stroke-width="4" stroke-linecap="butt"/>
+<line x1="132.0" y1="298.0" x2="168.0" y2="298.0" stroke="#151B26" stroke-width="11" stroke-linecap="butt"/>
+<text x="201.0" y="274.0" font-size="30" text-anchor="middle" fill="#151B26" font-weight="700">+</text>
+<text x="194" y="345" font-size="38" text-anchor="start" fill="#151B26">3 V</text>
+<rect x="273.0" y="276.0" width="74" height="28" fill="#FFFFFF"/>
+<line x1="275.0" y1="282.0" x2="345.0" y2="282.0" stroke="#151B26" stroke-width="4" stroke-linecap="butt"/>
+<line x1="292.0" y1="298.0" x2="328.0" y2="298.0" stroke="#151B26" stroke-width="11" stroke-linecap="butt"/>
+<text x="361.0" y="274.0" font-size="30" text-anchor="middle" fill="#151B26" font-weight="700">+</text>
+<text x="354" y="345" font-size="38" text-anchor="start" fill="#151B26">3 V</text>
+<rect x="506.0" y="103.0" width="28" height="74" fill="#FFFFFF"/>
+<line x1="528.0" y1="105.0" x2="528.0" y2="175.0" stroke="#151B26" stroke-width="4" stroke-linecap="butt"/>
+<line x1="512.0" y1="122.0" x2="512.0" y2="158.0" stroke="#151B26" stroke-width="11" stroke-linecap="butt"/>
+<text x="544.0" y="101.0" font-size="34" text-anchor="middle" fill="#151B26" font-weight="700">+</text>
+<text x="520" y="220" font-size="40" text-anchor="middle" fill="#151B26">1,5 V</text>
+<rect x="751.0" y="235.0" width="38" height="110" rx="0" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<text x="735" y="304" font-size="40" text-anchor="end" fill="#151B26">15 Ω</text>
+</svg>

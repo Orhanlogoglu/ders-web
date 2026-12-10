@@ -1,0 +1,171 @@
+{
+  "id": "k12-redoks-piller",
+  "title": "Redoks ve Galvanik Piller",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Redoks ve Galvanik Piller",
+      "subtitle": "Yükseltgenme, indirgenme, anot-katot ve pil potansiyeli"
+    },
+    {
+      "type": "imageText",
+      "title": "Galvanik pil (kimyasal enerji → elektrik)",
+      "image": "kimya-genel-baglar-ve-tepkimeler.png",
+      "body": "Elektron verilen tepkimeye yükseltgenme (anot), elektron alınan tepkimeye indirgenme (katot) denir. Galvanik pillerde elektronlar dış devrede daima anottan katoda doğru akar."
+    },
+    {
+      "type": "formula",
+      "title": "Standart pil potansiyeli",
+      "formula": "*E*°_{pil} = *E*°_{yükseltgenme(anot)} + *E*°_{indirgenme(katot)}",
+      "notes": [
+        "*E*°_{pil} > 0 ise pil kendiliğinden (istemli) çalışır.",
+        "Tuz köprüsü iki yarı hücrede yük denkliğini sağlar."
+      ]
+    },
+    {
+      "type": "quickCheck",
+      "title": "Hızlı yoklama: anot ve katot",
+      "question": "Galvanik bir pilde elektronlar dış devrede hangi yönde hareket eder?",
+      "options": [
+        "Katottan anoda",
+        "Anottan katoda",
+        "Tuz köprüsünden",
+        "Hareket etmez"
+      ],
+      "answerIndex": 1,
+      "explanation": "Anotta yükseltgenme (elektron verme) olduğundan elektronlar anottan katoda gider."
+    },
+    {
+      "type": "graph",
+      "title": "Grafik: pil çalışırken gerilimin zamanla düşmesi",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Süre (saat)",
+        "yLabel": "Pil gerilimi (V)",
+        "series": [
+          {
+            "name": "E_pil",
+            "points": [
+              [
+                0,
+                1.1
+              ],
+              [
+                2,
+                1.05
+              ],
+              [
+                4,
+                0.95
+              ],
+              [
+                6,
+                0.7
+              ],
+              [
+                8,
+                0
+              ]
+            ]
+          }
+        ],
+        "note": "Tepkime dengeye ulaştığında pil potansiyeli 0 V olur (pil biter)."
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Anot: yükseltgenme; Katot: indirgenme.",
+        "Elektronlar dış devrede anottan katoda akar."
+      ]
+    },
+    {
+      "type": "title",
+      "title": "Yazılı Soruları",
+      "subtitle": "Açık uçlu pekiştirme ve değerlendirme soruları"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 1",
+      "difficulty": "medium",
+      "question": "Zn²⁺/Zn indirgenme potansiyeli −0,76 V, Cu²⁺/Cu indirgenme potansiyeli +0,34 V ise Daniell pilinin *E*°_{pil} değerini hesaplayınız.",
+      "image": "kimya-genel-baglar-ve-tepkimeler.png",
+      "solution": [
+        "Zn yükseltgenir (anot: +0,76 V), Cu indirgenir (katot: +0,34 V).",
+        "*E*°_{pil} = 0,76 + 0,34 = 1,10 V."
+      ],
+      "answer": "1,10 V"
+    }
+  ],
+  "questions": [
+    {
+      "id": "k12-redoks-piller-q1",
+      "kind": "example",
+      "story": "Öğrenci redoks ve galvanik piller konusundaki 1. soruyu çözüyor.",
+      "stem": "Yükseltgenme hangi elektrotta gerçekleşir?",
+      "options": [
+        "Anot",
+        "Katot",
+        "Tuz köprüsü",
+        "Çözelti"
+      ],
+      "answerIndex": 0,
+      "explanation": "Anotta.",
+      "solutionSteps": [
+        "Anotta."
+      ]
+    },
+    {
+      "id": "k12-redoks-piller-q2",
+      "kind": "example",
+      "story": "Öğrenci redoks ve galvanik piller konusundaki 2. soruyu çözüyor.",
+      "stem": "Elektron alan tanecik ne olur?",
+      "options": [
+        "Yükseltgenir",
+        "İndirgenir",
+        "Buharlaşır",
+        "Nötrleşir"
+      ],
+      "answerIndex": 1,
+      "explanation": "İndirgenir.",
+      "solutionSteps": [
+        "İndirgenir."
+      ]
+    },
+    {
+      "id": "k12-redoks-piller-q3",
+      "kind": "example",
+      "story": "Öğrenci redoks ve galvanik piller konusundaki 3. soruyu çözüyor.",
+      "stem": "Tuz köprüsünün görevi nedir?",
+      "options": [
+        "Elektron iletmek",
+        "Yük denkliğini sağlamak",
+        "Sıcaklığı artırmak",
+        "Pil voltajını ikiye katlamak"
+      ],
+      "answerIndex": 1,
+      "explanation": "İyon göçüyle yük denkliğini sağlar.",
+      "solutionSteps": [
+        "İyon göçüyle yük denkliğini sağlar."
+      ]
+    },
+    {
+      "id": "k12-redoks-piller-q4",
+      "kind": "example",
+      "story": "Öğrenci redoks ve galvanik piller konusundaki 4. soruyu çözüyor.",
+      "stem": "İstemli bir pilde *E*°_{pil} nasıldır?",
+      "options": [
+        "Negatif",
+        "Sıfır",
+        "Pozitif",
+        "Tanımsız"
+      ],
+      "answerIndex": 2,
+      "explanation": "*E*°_{pil} > 0.",
+      "solutionSteps": [
+        "*E*°_{pil} > 0."
+      ]
+    }
+  ]
+}

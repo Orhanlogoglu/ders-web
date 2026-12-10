@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 412" width="900" height="412" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="412" fill="#FFFFFF"/>
+<text x="280.0" y="88.0" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">Sapma açısı</text>
+<text x="640.0" y="88.0" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">Parçacık sayısı</text>
+<line x1="90.0" y1="118.0" x2="810.0" y2="118.0" stroke="#151B26" stroke-width="3" stroke-linecap="butt"/>
+<text x="280.0" y="176.0" font-size="40" text-anchor="middle" fill="#151B26">0°–10°</text>
+<text x="640.0" y="176.0" font-size="40" text-anchor="middle" fill="#151B26">9840</text>
+<line x1="90.0" y1="206.0" x2="810.0" y2="206.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="280.0" y="264.0" font-size="40" text-anchor="middle" fill="#151B26">10°–90°</text>
+<text x="640.0" y="264.0" font-size="40" text-anchor="middle" fill="#151B26">150</text>
+<line x1="90.0" y1="294.0" x2="810.0" y2="294.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="280.0" y="352.0" font-size="40" text-anchor="middle" fill="#151B26">90°–180°</text>
+<text x="640.0" y="352.0" font-size="40" text-anchor="middle" fill="#151B26">10</text>
+<line x1="470.0" y1="30.0" x2="470.0" y2="382.0" stroke="#151B26" stroke-width="3" stroke-linecap="butt"/>
+<rect x="90.0" y="30.0" width="720.0" height="352.0" rx="0" fill="none" stroke="#151B26" stroke-width="3"/>
+</svg>

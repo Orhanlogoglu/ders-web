@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 345" width="900" height="345" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="345" fill="#FFFFFF"/>
+<g transform="translate(0,-110)">
+<line x1="40" y1="300" x2="860" y2="300" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="110" y1="300" x2="110" y2="322" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<text x="110" y="362" font-size="42" text-anchor="middle" fill="#151B26" font-weight="700">A</text>
+<line x1="790" y1="300" x2="790" y2="322" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<text x="790" y="362" font-size="42" text-anchor="middle" fill="#151B26" font-weight="700">B</text>
+<rect x="45" y="214" width="150" height="72" rx="10" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<rect x="60" y="226" width="30" height="26" rx="3" fill="#FFFFFF" stroke="#4A5464" stroke-width="3"/>
+<rect x="98" y="226" width="30" height="26" rx="3" fill="#FFFFFF" stroke="#4A5464" stroke-width="3"/>
+<rect x="136" y="226" width="30" height="26" rx="3" fill="#FFFFFF" stroke="#4A5464" stroke-width="3"/>
+<rect x="172" y="226" width="16" height="40" rx="3" fill="#FFFFFF" stroke="#4A5464" stroke-width="3"/>
+<circle cx="80" cy="288" r="13" fill="#151B26" stroke="none" stroke-width="0"/>
+<circle cx="160" cy="288" r="13" fill="#151B26" stroke="none" stroke-width="0"/>
+<path d="M 722 286 L 722 256 L 750 256 L 770 230 L 830 230 L 850 256 L 858 256 L 858 286 Z" fill="#FFFFFF" stroke="#151B26" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="752" cy="288" r="13" fill="#151B26" stroke="none" stroke-width="0"/>
+<circle cx="830" cy="288" r="13" fill="#151B26" stroke="none" stroke-width="0"/>
+<line x1="120" y1="180" x2="244" y2="180" stroke="#0066E6" stroke-width="6" stroke-linecap="round"/>
+<polygon points="270,180 244,193 244,167" fill="#0066E6"/>
+<text x="195" y="158" font-size="40" text-anchor="middle" fill="#0066E6" font-weight="700">15 m/s</text>
+<line x1="790" y1="180" x2="666" y2="180" stroke="#0066E6" stroke-width="6" stroke-linecap="round"/>
+<polygon points="640,180 666,167 666,193" fill="#0066E6"/>
+<text x="715" y="158" font-size="40" text-anchor="middle" fill="#0066E6" font-weight="700">25 m/s</text>
+<line x1="110" y1="378" x2="110" y2="406" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="790" y1="378" x2="790" y2="406" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="126" y1="392" x2="774" y2="392" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<polygon points="110,392 126,384 126,400" fill="#4A5464"/>
+<polygon points="790,392 774,384 774,400" fill="#4A5464"/>
+<text x="450" y="438" font-size="40" text-anchor="middle" fill="#151B26">600 m</text>
+</g>
+</svg>

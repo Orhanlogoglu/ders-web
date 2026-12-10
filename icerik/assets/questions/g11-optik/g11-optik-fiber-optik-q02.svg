@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" width="900" height="460" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="460" fill="#FFFFFF"/>
+<circle cx="250" cy="230" r="190" fill="#D9D4C7" stroke="#151B26" stroke-width="3"/>
+<circle cx="250" cy="230" r="125" fill="#E4EEF4" stroke="#4A5464" stroke-width="3"/>
+<circle cx="250" cy="230" r="55" fill="#D3E6F7" stroke="#4F7FAF" stroke-width="3"/>
+<line x1="280" y1="210" x2="520" y2="120" stroke="#4A5464" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="280" cy="210" r="6" fill="#4A5464"/>
+<text x="535" y="133" font-size="38" text-anchor="start" fill="#151B26">çekirdek</text>
+<line x1="340" y1="270" x2="520" y2="250" stroke="#4A5464" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="340" cy="270" r="6" fill="#4A5464"/>
+<text x="535" y="263" font-size="38" text-anchor="start" fill="#151B26">kılıf</text>
+<line x1="400" y1="330" x2="520" y2="380" stroke="#4A5464" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="400" cy="330" r="6" fill="#4A5464"/>
+<text x="535" y="393" font-size="38" text-anchor="start" fill="#151B26">koruyucu kaplama</text>
+</svg>

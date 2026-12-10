@@ -1,0 +1,432 @@
+{
+  "id": "g9-akiskanlar-sivilarda-basinc",
+  "title": "Sıvılarda Basınç",
+  "reviewed": false,
+  "slides": [
+    {
+      "type": "title",
+      "title": "Sıvılarda Basınç",
+      "subtitle": "Derinlere indikçe artan basınç",
+      "image": "g10-enerji-ataturk-baraji.jpg"
+    },
+    {
+      "type": "imageText",
+      "title": "Derine dalmak neden zor?",
+      "image": "g9-akiskanlar-serbest-dalis.jpg",
+      "body": "Fotoğraftaki dalgıç Filipinler'de tüpsüz, tek nefesle bir ip boyunca derine iniyor. Serbest dalışta millî sporcularımız da rekorlar kırdı; öğretmeniniz onların görüntülerini gösterebilir.\n\nDerine indikçe kulaklarda ve göğüste artan bir sıkışma hissedilir; dalgıcın üstündeki su katmanı kalınlaşır.\n\nDüşünün: O sporcunun yerinde olsaydınız neler hissederdiniz? Sizce zorluk nereden geliyor?"
+    },
+    {
+      "type": "steps",
+      "title": "Dalışta sağlık ve güvenlik",
+      "steps": [
+        "**Teknik ve teçhizat:** Her derinliğe uygun eğitim, maske, palet ya da tüp gerekir.",
+        "**Kulaklar:** Derinde artan basınç kulak zarını iter; dalgıçlar basıncı dengelemeyi öğrenir.",
+        "**Vurgun:** Tüplü dalışta hızlı yüzeye çıkılınca kanda çözünmüş gazın kabarcık yapmasıyla oluşan rahatsızlık.",
+        "**Yavaş çıkış:** Yüzeye kurallara uygun süratte ve molalarla çıkılır.",
+        "**Yalnız dalmayın:** Su altı sporları eğitmen ve eşle yapılır; sağlık denetimi önemlidir."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: basınç",
+      "recallFrom": [
+        "g9-akiskanlar-basinc"
+      ],
+      "steps": [
+        "Basınç, birim yüzeye dik olarak etki eden kuvvettir: *P* = *F* / *A*.",
+        "Basıncın birimi pascaldır: 1 Pa = 1 N/m².",
+        "Alan sabitken basınç kuvvetle doğru, kuvvet sabitken yüzey alanıyla ters orantılıdır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Temel kavramlar",
+      "steps": [
+        "**Akışkan:** Akabilen madde; sıvılar ve gazlar akışkandır.",
+        "**Derinlik (*h*):** Bir noktanın sıvının serbest yüzeyinden düşey uzaklığı.",
+        "**Yoğunluk (*d*):** Birim hacmin kütlesi; 1 g/cm³ = 1000 kg/m³.",
+        "**Sıvı basıncı:** Sıvının ağırlığından doğan basınç; sıvı içinde her yönde etki eder.",
+        "**Durgun sıvı:** Akmayan sıvı; aynı derinlikteki noktalarda basınç aynıdır."
+      ]
+    },
+    {
+      "type": "animation",
+      "title": "Deney: Sıvı basıncı neye bağlı?",
+      "scene": "liquidPressureExperiment",
+      "beats": [
+        {
+          "phase": "setup",
+          "caption": "Ağzı lastik zarlı huni hortumla U borusuna bağlı; borudaki düzey farkı Δ*h* basıncı gösterir."
+        },
+        {
+          "phase": "depth",
+          "caption": "Huni 10, 20, 30 cm inerken basınç 1000, 2000, 3000 Pa oluyor: derinlikle doğru orantılı."
+        },
+        {
+          "phase": "direction",
+          "caption": "20 cm'de zarı yana ve yukarı çevirelim: Δ*h* değişmiyor, basınç 2000 Pa kalıyor."
+        },
+        {
+          "phase": "salt",
+          "caption": "Su yerine tuzlu su (1,2 g/cm³): 20 cm'de basınç 2400 Pa. Yoğunluk artınca basınç artıyor."
+        },
+        {
+          "phase": "result",
+          "caption": "Basınç derinlikle ve yoğunlukla doğru orantılı; zarın yönüne bağlı değil."
+        }
+      ],
+      "start": {}
+    },
+    {
+      "type": "formula",
+      "title": "Durgun sıvı basıncı",
+      "formula": "*P* = *h*·*d*·*g*",
+      "notes": [
+        "*P*: sıvı basıncı (Pa)",
+        "*h*: derinlik (m)",
+        "*d*: sıvının yoğunluğu (kg/m³)",
+        "*g*: yer çekimi ivmesi (10 N/kg)",
+        "Basınç kabın biçimine ve sıvının miktarına bağlı değildir.",
+        "Sıvı yüzeyindeki açık hava basıncı bir sonraki konuda eklenecek."
+      ]
+    },
+    {
+      "type": "animation",
+      "title": "Basınç ve derinlik",
+      "scene": "liquidDepthGraph",
+      "beats": [
+        {
+          "phase": "water",
+          "caption": "Su: 0,1; 0,2; 0,3; 0,4 m derinlikte basınç 1000, 2000, 3000, 4000 Pa. Noktalar bir doğru çizer."
+        },
+        {
+          "phase": "oil",
+          "caption": "Yağ (0,8 g/cm³): 800, 1600, 2400, 3200 Pa. Yoğunluğu büyük olan suyun doğrusu daha diktir."
+        },
+        {
+          "phase": "double",
+          "caption": "Derinlik 2 katına çıkınca (0,1 → 0,2 m) basınç da 2 katına çıkıyor: 1000 → 2000 Pa."
+        },
+        {
+          "phase": "origin",
+          "caption": "Yüzeyde *h* = 0 olduğundan sıvı basıncı 0: doğrular orijinden geçer."
+        }
+      ],
+      "start": {}
+    },
+    {
+      "type": "imageText",
+      "title": "Kabın biçimi önemli mi?",
+      "image": "g9-akiskanlar-bilesik-kaplar.png",
+      "body": "Tabanları birbirine bağlı kaplara su doldurulursa su her kolda aynı düzeye çıkar; kolun biçimi ve genişliği fark etmez.\n\nAynı derinlikteki K ve L noktalarında sıvı basıncı eşittir.\n\nÇaydanlığın emziği, su kuleleri ve şehir şebekesi bu ilkeyle çalışır."
+    },
+    {
+      "type": "animation",
+      "title": "Katı ve sıvı basıncı: ortak bağıntı",
+      "scene": "solidLiquidPressure",
+      "beats": [
+        {
+          "phase": "prism",
+          "caption": "Düzgün blokta *G* = *d*·*A*·*h*·*g*; tabana *P* = *G* / *A* = *h*·*d*·*g*. Yalnız düzgün cisim için."
+        },
+        {
+          "phase": "prismDouble",
+          "caption": "*h* 2 katına çıkınca *P* 2 katı olur; *A* 2 katına çıkınca *G* artar ama *P* değişmez."
+        },
+        {
+          "phase": "irregular",
+          "caption": "Dik kenarsız cisimde *P* = *F* / *A* yine geçerli; *h*·*d*·*g* değil. Aynı *h* ve *d* ile *P* farklı çıkar."
+        },
+        {
+          "phase": "liquid",
+          "caption": "Taban alanları eşit üç kapta aynı sıvı, aynı derinlik: tabandaki basınç *P* = *h*·*d*·*g* hep aynı."
+        },
+        {
+          "phase": "liquidForce",
+          "caption": "Tabana etki eden sıvı basınç kuvveti *F* = *P*·*A* üç kapta aynı; su miktarı (ağırlık) farklı."
+        },
+        {
+          "phase": "compare",
+          "caption": "Ortak çıkış *P* = *F* / *A*. *h*·*d*·*g* düzgün katıda ve sıvıda geçerli, bozuk katıda geçerli değil."
+        }
+      ],
+      "start": {}
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: gölde dalış",
+      "lead": "Bir dalgıç gölde önce 4 m, sonra 12 m derinliğe iniyor. Dalgıca etki eden sıvı basınçlarını bulalım.",
+      "steps": [
+        "Gölün suyu: *d* = 1 g/cm³ = 1000 kg/m³",
+        "12 m'de: *P* = 12 m · 1000 kg/m³ · 10 N/kg = 120 000 Pa",
+        "4 m'de: *P* = 4 m · 1000 kg/m³ · 10 N/kg = 40 000 Pa",
+        "Derinlik 3 katına çıktı → sıvı basıncı da 3 katına çıktı (120 000 / 40 000 = 3)."
+      ]
+    },
+    {
+      "type": "animation",
+      "title": "Sıvılar basıncı iletir",
+      "scene": "pressureTransmission",
+      "beats": [
+        {
+          "phase": "closed",
+          "caption": "Kapalı kapta su var; üstte bir piston, yüzeyinde beş küçük delik var. Delikler tıpalarla kapalı."
+        },
+        {
+          "phase": "push",
+          "caption": "Pistona 10 N uygulanınca basınç 20 000 Pa olur; sıvının her noktasına, her yöne aynı büyüklükte iletilir."
+        },
+        {
+          "phase": "jets",
+          "caption": "Tıpalar çıkınca su her delikten aynı uzunlukta fışkırır; kuvvet 20 N olunca hepsi birlikte uzar."
+        },
+        {
+          "phase": "twoPistons",
+          "caption": "Alanları farklı iki pistonda da basınç 20 000 Pa; büyük pistonda kuvvet 40 N. Küçük piston daha uzun yol alır."
+        }
+      ],
+      "start": {}
+    },
+    {
+      "type": "formula",
+      "title": "Hidrolik sistem",
+      "formula": "*F*₁ / *A*₁ = *F*₂ / *A*₂",
+      "notes": [
+        "*F*₁: küçük pistona uygulanan kuvvet (N)",
+        "*A*₁: küçük pistonun yüzey alanı (m²)",
+        "*F*₂: büyük pistonun uyguladığı kuvvet (N)",
+        "*A*₂: büyük pistonun yüzey alanı (m²)",
+        "Pistonlar aynı düzeyde; piston ağırlıkları ve sürtünme önemsenmiyor.",
+        "Kuvvetten kazanılır ama küçük piston daha uzun yol alır."
+      ]
+    },
+    {
+      "type": "animation",
+      "title": "Hidrolik kriko ve fren",
+      "scene": "hydraulicSystem",
+      "beats": [
+        {
+          "phase": "jack",
+          "caption": "Hidrolik kriko: küçük piston 10 cm², büyük piston 100 cm²; büyük pistonun üstünde bir araç var."
+        },
+        {
+          "phase": "force",
+          "caption": "Küçük pistona 100 N: basınç iki pistonda da 100 000 Pa. Büyük pistonda kuvvet 10 kat, 1000 N."
+        },
+        {
+          "phase": "distance",
+          "caption": "Küçük piston 10 cm iner, büyük piston yalnızca 1 cm çıkar: kuvvetten kazanılır, yoldan kaybedilir."
+        },
+        {
+          "phase": "brake",
+          "caption": "Araç freni: pedal ana silindirdeki sıvıyı iter; basınç tekerleklere iletilir, balata diski sıkıştırır."
+        },
+        {
+          "phase": "note",
+          "caption": "Hidrolikte kuvvet 10 kat artar, yol 10 kat azalır; iş (enerji) kazanılmaz."
+        }
+      ],
+      "start": {}
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: hidrolik kriko",
+      "lead": "Bir krikonun küçük pistonunun alanı 4 cm², büyük pistonununki 200 cm²'dir. Kamyonetin bir yanı kaldırılırken büyük pistona 6000 N yük biniyor. Küçük pistona en az kaç N kuvvet uygulanmalıdır?",
+      "steps": [
+        "Basınç iki pistonda aynı: *F*₁ / *A*₁ = *F*₂ / *A*₂",
+        "*F*₁ / 4 cm² = 6000 N / 200 cm²",
+        "Alanlar oranı: 200 cm² / 4 cm² = 50",
+        "*F*₁ = 6000 N / 50 = 120 N"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Sıvı basıncı nerede işe yarar?",
+      "steps": [
+        "**Baraj:** Gövde, basıncın büyük olduğu tabanda daha kalın yapılır.",
+        "**Su kulesi:** Yüksekteki depo, alçaktaki evlere suyu basınçla ulaştırır.",
+        "**Hidrolik fren:** Pedala uygulanan kuvvet, fren hidroliğiyle tekerleklere iletilir.",
+        "**İş makineleri:** Kepçe ve vinçlerin kolları hidrolik pistonlarla hareket eder.",
+        "**Su cenderesi:** Küçük pistona uygulanan kuvvetle büyük pistonda büyük bir sıkıştırma kuvveti elde edilir.",
+        "**Dalgıç saati:** Derinde artan basınca dayanacak biçimde sızdırmaz yapılır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Araştırma: sıvı basıncıyla çalışan sistemler",
+      "steps": [
+        "**Seçin:** Grupça merak ettiğiniz bir sistemi seçin (su cenderesi, kriko, fren, baraj…).",
+        "**Sorun:** Sistemle ilgili sorularınızı yazın: Basınç nerede oluşuyor, nereye iletiliyor?",
+        "**Toplayın:** Hangi kaynak ve araçları kullanacağınıza karar verin; bilgileri düzenli kaydedin.",
+        "**Denetleyin:** Bilgileri doğruluk, güvenilirlik, amaca uygunluk ve açıklık açısından kontrol edin.",
+        "**Sunun:** Sıvı basıncının rolünü anlatan metni şekil ya da tabloyla destekleyip afiş ya da slaytla sunun."
+      ]
+    },
+    {
+      "type": "title",
+      "title": "Şırıngalarla hidrolik sistem",
+      "subtitle": "Zenginleştirme etkinlikleri",
+      "enrichment": true
+    },
+    {
+      "type": "steps",
+      "title": "STEM: hidrolik kaldırma yarışması",
+      "enrichment": true,
+      "steps": [
+        "**Problem:** Eşit kuvvet uygulayarak en ağır yükü kaldıran hidrolik düzeneği tasarlayın.",
+        "**Malzeme:** Farklı çaplarda şırıngalar, serum hortumu, su, karton ya da tahta çubuklar.",
+        "**Yapım:** Şırıngaları hortumla bağlayın; içeride hava kabarcığı kalmasın, çünkü hava sıkışır.",
+        "**Test:** Küçük şırıngaya her grup aynı kuvveti uygulasın (ör. aynı kum torbası); kaldırılan yükü ölçün.",
+        "**Geliştirme:** Şırınga çaplarını değiştirin; kuvvet kazancı ile pistonun aldığı yolu karşılaştırın.",
+        "**Sunum:** Tasarımınızın çizimini ve ölçümlerinizi sınıfla paylaşın."
+      ]
+    },
+    {
+      "type": "simulation",
+      "title": "Simülasyon: hidrolik kaldırma",
+      "enrichment": true,
+      "simulation": "hydraulicLift"
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Durgun sıvı basıncı: *P* = *h*·*d*·*g*; derinlik ve yoğunlukla doğru orantılıdır.",
+        "Sıvı basıncı kabın biçimine ve sıvı miktarına bağlı değildir.",
+        "Aynı sıvıda aynı derinlikteki noktaların basıncı eşittir; bileşik kaplarda düzey aynıdır.",
+        "Kapalı kaptaki sıvı, uygulanan basıncı her noktaya iletir: *F*₁ / *A*₁ = *F*₂ / *A*₂.",
+        "Kriko, fren, su cenderesi ve iş makineleri bu ilkeyle çalışır.",
+        "Derin dalışta uygun teknik ve teçhizat şarttır; hızlı çıkış vurguna yol açabilir."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "g9-akiskanlar-sivilarda-basinc-ornek-1",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Poyraz, yüzme havuzunda önce 1 m, sonra 3 m derinliğe dalıyor. Derine indikçe kulaklarındaki baskının arttığını hissediyor.",
+      "stem": "Suyun 3 m derinlikte yaptığı sıvı basıncı, 1 m derinlikte yaptığının kaç katıdır?",
+      "options": [
+        "1/3",
+        "1",
+        "3",
+        "9"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "*P* = *h*·*d*·*g*: aynı sıvıda basınç derinlikle doğru orantılıdır.",
+        "Derinlik oranı: 3 m / 1 m = 3",
+        "Basınç da 3 katına çıkar."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g9-akiskanlar-sivilarda-basinc-ornek-2",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Melek, silindir biçimli bir şişeye 30 cm yüksekliğinde zeytinyağı dolduruyor. Zeytinyağının yoğunluğu 0,9 g/cm³'tür.",
+      "stem": "Zeytinyağının şişenin tabanına yaptığı sıvı basıncı kaç Pa'dır?",
+      "options": [
+        "2,7",
+        "2700",
+        "3000",
+        "270 000"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Birimleri çevir: *h* = 30 cm = 0,3 m; *d* = 0,9 g/cm³ = 900 kg/m³",
+        "*P* = *h*·*d*·*g* = 0,3 m · 900 kg/m³ · 10 N/kg",
+        "*P* = 2700 Pa"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g9-akiskanlar-sivilarda-basinc-ornek-3",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Tarık, bir kaba önce su, sonra suyla karışmayan başka bir sıvı koyuyor; ikinci sıvı suyun üstünde kalıyor. Bir basınç algılayıcısını yüzeyden dibe doğru indirerek sıvı basıncını ölçüyor ve grafiği çiziyor.",
+      "stem": "Üstteki sıvının yoğunluğu kaç g/cm³'tür?",
+      "options": [
+        "0,8",
+        "0,92",
+        "1",
+        "8"
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "Üstteki sıvı ilk 0,2 m'dir; orada basınç 0'dan 1600 Pa'ya çıkıyor.",
+        "*d* = *P* / (*h*·*g*) = 1600 Pa / (0,2 m · 10 N/kg) = 800 kg/m³",
+        "800 kg/m³ = 0,8 g/cm³"
+      ],
+      "difficulty": 3,
+      "graph": {
+        "kind": "line",
+        "xLabel": "Derinlik (m)",
+        "yLabel": "Sıvı basıncı (Pa)",
+        "series": [
+          {
+            "name": "Ölçüm",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                0.2,
+                1600
+              ],
+              [
+                0.5,
+                4600
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false,
+        "xStep": 0.1,
+        "yStep": 1000
+      }
+    },
+    {
+      "id": "g9-akiskanlar-sivilarda-basinc-ornek-4",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Ferhat'ın berber dükkânındaki hidrolik koltuğun küçük pistonunun alanı 5 cm², büyük pistonununki 150 cm²'dir. Koltuk ve üstündeki müşterinin toplam ağırlığı 1200 N'dur.",
+      "stem": "Koltuğu kaldırmak için küçük pistona en az kaç N kuvvet uygulanmalıdır?",
+      "options": [
+        "8",
+        "40",
+        "1200",
+        "36 000"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Basınç iki pistonda aynı: *F*₁ / *A*₁ = *F*₂ / *A*₂",
+        "*F*₁ = 1200 N · 5 cm² / 150 cm²",
+        "*F*₁ = 1200 N / 30 = 40 N"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g9-akiskanlar-sivilarda-basinc-ornek-5",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Oya'nın çaydanlığında emziğin ağzı, gövdenin üst kenarından daha alçaktadır. Oya çaydanlığı musluğun altında gövdenin üst kenarına kadar doldurmaya çalışıyor.",
+      "stem": "Çaydanlıktaki su düzeyi için aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Gövdenin üst kenarına kadar su doldurulabilir.",
+        "Emzik dar olduğu için emzikteki su gövdedekinden daha yükseğe çıkar.",
+        "Gövdede daha çok su olduğu için gövdedeki düzey emziktekinden yüksek kalır.",
+        "Su, emziğin ağzı hizasını geçemez; fazlası emzikten taşar."
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "Gövde ve emzik tabanda birbirine bağlı kaplardır.",
+        "Durgun suda bağlı kollardaki düzey, biçimden ve genişlikten bağımsız olarak aynıdır.",
+        "Düzey emziğin ağzına ulaşınca fazla su emzikten taşar."
+      ],
+      "difficulty": 2
+    }
+  ]
+}

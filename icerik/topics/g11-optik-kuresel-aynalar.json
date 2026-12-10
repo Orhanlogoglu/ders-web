@@ -1,0 +1,349 @@
+{
+  "id": "g11-optik-kuresel-aynalar",
+  "title": "Küresel Aynalar",
+  "reviewed": false,
+  "slides": [
+    {
+      "type": "title",
+      "title": "Küresel Aynalar",
+      "subtitle": "Çukur ve tümsek aynalarda yansıma ve görüntü",
+      "image": "g11-optik-trafik-aynasi.jpg"
+    },
+    {
+      "type": "imageText",
+      "title": "Eğri yansıtıcı yüzeyler",
+      "image": "g11-optik-canak-anten.jpg",
+      "body": "Çanak anten, araba farının yansıtıcısı, makyaj aynası, kör virajdaki trafik aynası ve ısıtıcının parlak yüzeyi eğri yansıtıcılardır. Hangisi ışığı ya da sinyali bir noktada toplar, hangisi geniş bir alanı gösterir?\n\nMakyaj aynası ve trafik aynası küreseldir. Çanak anten ve far yansıtıcısı tam küresel değil, paraboliktir; çanak anten ışık yerine radyo dalgalarını toplar.\n\nIsıtıcının yansıtıcısı gibi bazı yüzeyler silindiriktir: küresel ayna paralel ışığı yaklaşık bir noktada, silindirik ayna bir çizgi üzerinde toplar. Benzerlik ve farkları not edin."
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: düzlem aynada yansıma",
+      "recallFrom": [
+        "g11-optik-duzlem-aynalar"
+      ],
+      "steps": [
+        "Normal, ışının yüzeye çarptığı noktada yüzeye dik çizilen doğrudur; açılar normalle ölçülür.",
+        "Gelme açısı yansıma açısına eşittir: *i* = *r*.",
+        "Normal boyunca (yüzeye dik) gelen ışın kendi üstüne geri döner.",
+        "Sanal görüntüde ışınların kendisi değil uzantıları kesişir; perdeye düşürülemez."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Çukur ve tümsek ayna",
+      "image": "g11-optik-kuresel-ayna-kavramlar.png",
+      "body": ""
+    },
+    {
+      "type": "steps",
+      "title": "Küresel aynanın elemanları",
+      "steps": [
+        "**Çukur ayna:** Kürenin iç yüzeyi yansıtıcıdır.",
+        "**Tümsek ayna:** Kürenin dış yüzeyi yansıtıcıdır.",
+        "**Merkez (M):** Aynanın parçası olduğu kürenin merkezi.",
+        "**Tepe noktası (T):** Aynanın ortasındaki nokta.",
+        "**Asal eksen:** M ve T'den geçen doğru.",
+        "**Odak noktası (F):** Asal eksene paralel ışınların ya da uzantılarının toplandığı nokta."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Odak uzaklığı",
+      "formula": "*f* = *R* / 2",
+      "notes": [
+        "*f*: odak uzaklığı, F ile T arası (cm)",
+        "*R*: eğrilik yarıçapı, M ile T arası (cm)",
+        "Çukur aynada F ve M aynanın önünde, tümsek aynada arkasındadır.",
+        "Yansıma yasası aynanın her noktasında geçerlidir; o noktadaki normal, noktayı M'ye bağlayan doğrudur."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Çukur aynada özel ışınlar",
+      "image": "g11-optik-cukur-ozel-isinlar.png",
+      "body": ""
+    },
+    {
+      "type": "imageText",
+      "title": "Tümsek aynada özel ışınlar",
+      "image": "g11-optik-tumsek-ozel-isinlar.png",
+      "body": ""
+    },
+    {
+      "type": "steps",
+      "title": "Deney: çukur aynada görüntü nerede oluşur?",
+      "lead": "Gruplar görevleri adil paylaşarak deneyi kendileri tasarlar; örnek bir düzenek:",
+      "steps": [
+        "**Düzenek:** Optik ray üzerinde mum (ya da ışıklı ok), çukur ayna ve küçük beyaz perde.",
+        "**Odak bulma:** Uzaktaki pencerenin net görüntüsü perdeye düşürülür; ayna–perde arası yaklaşık *f*'dir.",
+        "**Değişkenler:** Bağımsız: cismin aynaya uzaklığı. Bağımlı: görüntünün yeri, boyu, düz ya da ters oluşu.",
+        "**Ölçüm:** Her konumda perde, görüntü netleşene kadar kaydırılır; uzaklıklar ve boylar tabloya yazılır.",
+        "**Beklenen sonuç:** F'nin dışında gerçek, ters görüntü perdeye düşer; F ile T arasında perdede görüntü yok.",
+        "**Güvenlik:** Mumu sabitleyin; aynayla güneş ışığını bir noktaya toplamayın."
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "Görüntü uzaklığı–cisim uzaklığı",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Cisim uzaklığı (cm)",
+        "yLabel": "Görüntü uzaklığı (cm)",
+        "series": [
+          {
+            "name": "*f* = 10 cm",
+            "points": [
+              [
+                12,
+                60
+              ],
+              [
+                15,
+                30
+              ],
+              [
+                20,
+                20
+              ],
+              [
+                30,
+                15
+              ],
+              [
+                40,
+                13.33
+              ],
+              [
+                60,
+                12
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false,
+        "note": "Örnek veri (gerçek ölçüm değildir). Cisim 20 cm'de (M'de) iken iki uzaklık eşittir. Cisim F'ye yaklaştıkça görüntü hızla uzaklaşır; cisim uzaklaştıkça görüntü F'ye yaklaşır.",
+        "xStep": 10,
+        "yStep": 10
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Cismin yerine göre görüntü (çukur ayna)",
+      "steps": [
+        "M'nin dışında: görüntü F ile M arasında; gerçek, ters, küçük",
+        "M'de: görüntü M'de; gerçek, ters, cisimle aynı boyda",
+        "F ile M arasında: görüntü M'nin dışında; gerçek, ters, büyük",
+        "F'de: yansıyan ışınlar paralel gider; görüntü oluşmaz",
+        "F ile T arasında: görüntü aynanın arkasında; sanal, düz, büyük",
+        "Tümsek aynada her konumda: görüntü aynanın arkasında F ile T arasında; sanal, düz, küçük"
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Görüntüyü çizerek bulalım",
+      "image": "g11-optik-cukur-ayna-goruntu.png",
+      "body": ""
+    },
+    {
+      "type": "formula",
+      "title": "Ayna denklemi ve büyütme",
+      "formula": "1/*f* = 1/*d*ₒ + 1/*d*ᵢ",
+      "notes": [
+        "*f*: odak uzaklığı (cm); tümsek aynada eksi alınır",
+        "*d*ₒ: cismin aynaya uzaklığı (cm)",
+        "*d*ᵢ: görüntünün aynaya uzaklığı (cm); eksi çıkarsa görüntü sanaldır",
+        "*h*ᵢ / *h*ₒ = *d*ᵢ / *d*ₒ",
+        "Büyütmede uzaklıkların büyüklükleri kullanılır; *h*ₒ cismin, *h*ᵢ görüntünün boyudur."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: çukur aynada mum",
+      "lead": "Odak uzaklığı 15 cm olan çukur aynanın 20 cm önüne 3 cm boyunda bir mum konuyor. Görüntü nerede oluşur, boyu kaç cm'dir?",
+      "steps": [
+        "1/*d*ᵢ = 1/*f* − 1/*d*ₒ = 1/15 − 1/20 = 4/60 − 3/60 = 1/60",
+        "*d*ᵢ = 60 cm: görüntü aynanın önünde, gerçek; perdeye düşer.",
+        "*h*ᵢ = *h*ₒ · *d*ᵢ / *d*ₒ = 3 cm · 60 / 20 = 9 cm",
+        "Mum F ile M arasında (15 cm < 20 cm < 30 cm): görüntü ters ve büyük; tabloyla uyumlu."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: tümsek güvenlik aynası",
+      "lead": "Odak uzaklığının büyüklüğü 30 cm olan küçük bir tümsek aynanın 60 cm önünde oyuncak bir araba var. Görüntü nerede oluşur, boyu arabanın boyunun kaçta kaçıdır?",
+      "steps": [
+        "Tümsek aynada *f* eksi alınır: *f* = −30 cm",
+        "1/*d*ᵢ = 1/*f* − 1/*d*ₒ = −1/30 − 1/60 = −3/60 = −1/20",
+        "*d*ᵢ = −20 cm: görüntü aynanın 20 cm arkasında, sanal.",
+        "Büyütme: 20 / 60 = 1/3; görüntü düz ve cismin üçte biri boyunda.",
+        "Küçük ama düz görüntü, tümsek aynanın geniş bir alanı göstermesini sağlar."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Çukur ve tümsek ayna: benzer ve farklı yönler",
+      "lead": "Sınıflandırma tablosu hazırlayın.",
+      "steps": [
+        "**Benzer:** İkisinde de yansıma yasası her noktada geçerlidir; özel ışınlar aynı mantıkla çizilir.",
+        "**Odak:** Çukur aynada gerçektir; tümsek aynada sanaldır (ışınların uzantıları toplanır).",
+        "**Görüntü:** Çukur ayna gerçek ya da sanal görüntü verir; tümsek ayna hep sanal, düz, küçük görüntü verir.",
+        "**Görüş alanı:** Tümsek ayna geniş alanı gösterir; kör viraj ve mağaza güvenlik aynalarında kullanılır.",
+        "**Toplama:** Çukur ayna paralel ışığı F'de toplar; F'deki kaynağın ışığını paralel demet yapar.",
+        "**Büyütme:** F ile T arasındaki cismin büyük, düz görüntüsü için çukur ayna; makyaj ve diş hekimi aynası."
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Küresel aynalar çukur ve tümsek olmak üzere ikiye ayrılır; *f* = *R* / 2.",
+        "Paralel, F'den (F'ye doğru), M'den (M'ye doğru) ve T'ye gelen ışınların yolu yansıma yasasıyla bulunur.",
+        "Çukur aynada görüntünün türü cismin yerine göre değişir; cisim F'de iken görüntü oluşmaz.",
+        "Tümsek ayna her zaman sanal, düz ve küçük görüntü verir.",
+        "1/*f* = 1/*d*ₒ + 1/*d*ᵢ ve *h*ᵢ / *h*ₒ = *d*ᵢ / *d*ₒ ile görüntünün yeri ve boyu hesaplanır."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "g11-optik-kuresel-aynalar-ornek-1",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Diş hekimi Zerrin Hanım, dişleri büyük ve düz görmek için küçük, saplı bir ayna kullanıyor.",
+      "stem": "Bu ayna hangi tür aynadır ve diş aynaya göre nerededir?",
+      "options": [
+        "Tümsek ayna; diş F ile T arasında",
+        "Çukur ayna; diş M'nin dışında",
+        "Çukur ayna; diş F ile T arasında",
+        "Düzlem ayna; diş aynaya çok yakın"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Tümsek ayna her zaman küçük görüntü verir; düzlem ayna cisimle aynı boyda görüntü verir.",
+        "Çukur aynada büyük ve düz (sanal) görüntü, cisim F ile T arasındayken oluşur.",
+        "M'nin dışındaki cismin görüntüsü ters ve küçüktür."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g11-optik-kuresel-aynalar-ornek-2",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Kıvanç odak uzaklığı 20 cm olan çukur aynanın 30 cm önüne bir mum koyuyor. Perdeyi kaydırarak net görüntüyü arıyor.",
+      "stem": "Perde aynadan kaç cm uzaktayken net görüntü oluşur?",
+      "options": [
+        "10",
+        "12",
+        "50",
+        "60"
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "Ayna denklemi: 1/*d*ᵢ = 1/*f* − 1/*d*ₒ = 1/20 − 1/30 = 3/60 − 2/60 = 1/60",
+        "*d*ᵢ = 60 cm",
+        "Mum F ile M arasında (20 cm < 30 cm < 40 cm); görüntü M'nin dışında, gerçek ve ters."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g11-optik-kuresel-aynalar-ornek-3",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Gül bir mağazadaki tümsek güvenlik aynasının 3 m önünde duruyor. Aynanın odak uzaklığının büyüklüğü 1 m, Gül'ün boyu 1,6 m.",
+      "stem": "Gül aynada kendi görüntüsünü kaç metre boyunda görür?",
+      "options": [
+        "0,4",
+        "0,8",
+        "1,6",
+        "6,4"
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "Tümsek aynada *f* = −1 m",
+        "1/*d*ᵢ = −1/1 − 1/3 = −4/3 → *d*ᵢ = −0,75 m (sanal)",
+        "Büyütme: 0,75 / 3 = 0,25",
+        "*h*ᵢ = 1,6 m · 0,25 = 0,4 m"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g11-optik-kuresel-aynalar-ornek-4",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Murat bir çukur aynayla yaptığı deneyde, cismin aynaya uzaklığına karşı görüntünün aynaya uzaklığını grafiğe geçiriyor.",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Cisim uzaklığı (cm)",
+        "yLabel": "Görüntü uzaklığı (cm)",
+        "series": [
+          {
+            "name": "Ölçüm",
+            "points": [
+              [
+                10,
+                40
+              ],
+              [
+                12,
+                24
+              ],
+              [
+                16,
+                16
+              ],
+              [
+                24,
+                12
+              ],
+              [
+                40,
+                10
+              ],
+              [
+                56,
+                9.33
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false,
+        "xStep": 8,
+        "yStep": 8
+      },
+      "stem": "Murat cismi aynadan 12 cm uzağa koyarsa görüntünün boyu cismin boyunun kaç katı olur?",
+      "options": [
+        "0,5",
+        "1,5",
+        "2",
+        "3"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Grafikten cisim 12 cm'deyken görüntü 24 cm'dedir.",
+        "*h*ᵢ / *h*ₒ = *d*ᵢ / *d*ₒ = 24 / 12 = 2",
+        "Denetim: grafikte uzaklıklar 16 cm'de eşit, demek ki M 16 cm'de ve *f* = 8 cm; 1/8 − 1/12 = 1/24."
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "g11-optik-kuresel-aynalar-ornek-5",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Barkın kör virajdaki tümsek trafik aynası ile el fenerindeki çukur yansıtıcıyı karşılaştırıyor.",
+      "stem": "İki ayna için aşağıdakilerden hangisi ortaktır?",
+      "options": [
+        "İkisi de paralel ışınları gerçek bir odakta toplar.",
+        "İkisinde de aynanın her noktasında gelme açısı yansıma açısına eşittir.",
+        "İkisi de her zaman sanal ve küçük görüntü verir.",
+        "İkisinin de odak noktası aynanın önündedir."
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Tümsek aynada odak sanaldır ve aynanın arkasındadır; çukur aynada gerçektir ve önündedir.",
+        "Çukur ayna gerçek görüntü de verebilir.",
+        "Yansıma yasası her iki aynada da her noktada geçerlidir."
+      ],
+      "difficulty": 2
+    }
+  ]
+}

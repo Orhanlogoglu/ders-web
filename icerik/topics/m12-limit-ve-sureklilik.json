@@ -1,0 +1,247 @@
+{
+  "id": "m12-limit-ve-sureklilik",
+  "title": "Limit ve Süreklilik",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Limit ve Süreklilik",
+      "subtitle": "Sağdan-soldan limit, 0/0 belirsizliği ve süreklilik"
+    },
+    {
+      "type": "imageText",
+      "title": "Limit ve süreklilik ilişkisi",
+      "image": "m12-matematik-limit-sag-sol-sureklilik.png",
+      "body": "Bir *x*₀ noktasında sağdan ve soldan limitler eşitse fonksiyonun o noktada limiti vardır. Limit değeri ayrıca fonksiyonun o noktadaki değerine *f*(*x*₀) eşitse fonksiyon o noktada süreklidir."
+    },
+    {
+      "type": "formula",
+      "title": "Süreklilik koşulu",
+      "formula": "lim(*x*→*x*₀⁻) *f*(*x*) = lim(*x*→*x*₀⁺) *f*(*x*) = *f*(*x*₀)",
+      "notes": [
+        "0/0 belirsizliğinde pay ve payda çarpanlarına ayrılıp sadeleştirilir.",
+        "Polinom fonksiyonlar tüm ℝ'de süreklidir."
+      ]
+    },
+    {
+      "type": "quickCheck",
+      "title": "Hızlı yoklama: 0/0 belirsizliği",
+      "question": "lim(*x*→3) (*x*² − 9)/(*x* − 3) kaçtır?",
+      "options": [
+        "0",
+        "3",
+        "6",
+        "9"
+      ],
+      "answerIndex": 2,
+      "explanation": "(*x* − 3)(*x* + 3)/(*x* − 3) = *x* + 3 → 3 + 3 = 6."
+    },
+    {
+      "type": "steps",
+      "title": "Çözümlü örnek: 0/0 belirsizliğini giderme",
+      "lead": "lim(*x* → 3) (*x*² − 9) / (*x* − 3) limitini hesaplayınız ve *f*(3) tanımsız olmasına rağmen limitin neden var olduğunu açıklayınız.",
+      "leadKind": "question",
+      "steps": [
+        "Doğrudan *x* = 3 yazılırsa 0/0 belirsizliği oluşur.",
+        "Payı iki kare farkıyla ayıralım: (*x* − 3)(*x* + 3) / (*x* − 3).",
+        "Limit *x* → 3 iken *x* ≠ 3 olduğundan (*x* − 3) çarpanları sadeleşir: *x* + 3.",
+        "lim(*x* → 3) (*x* + 3) = 6 bulunur. Limit yalnızca 3'ün çevresindeki davranışa bakar."
+      ]
+    },
+    {
+      "type": "claimCheck",
+      "title": "Yanılgı avı: limit varsa fonksiyon sürekli midir?",
+      "prompt": "Limit ve süreklilik ilişkisiyle ilgili iki yaygın yanılgıyı sınayalım.",
+      "items": [
+        {
+          "statement": "Bir noktada fonksiyonun limiti varsa fonksiyon o noktada kesinlikle süreklidir.",
+          "verdict": "false",
+          "explanation": "Limitin var olması yetmez; fonksiyonun o noktada tanımlı olması VE *f*(*a*) = lim(*x* → *a*) *f*(*x*) eşitliğinin sağlanması gerekir (içi boş delik süreksizdir)."
+        },
+        {
+          "statement": "Bir noktada sağdan limit ile soldan limit birbirinden farklıysa o noktada limit yoktur.",
+          "verdict": "true",
+          "explanation": "Limitin varlığı için sağdan ve soldan limitlerin eşit ve sonlu olması zorunludur."
+        }
+      ]
+    },
+    {
+      "type": "comparison",
+      "title": "Limit varlığı vs Süreklilik koşulları",
+      "columns": [
+        "Koşul",
+        "Limit varlığı",
+        "Süreklilik"
+      ],
+      "rows": [
+        [
+          "Sağ limit = Sol limit = *L*",
+          "Gerekli ve yeterli",
+          "Gerekli"
+        ],
+        [
+          "*f*(*a*) tanımlı olmalı",
+          "Gerekmez",
+          "Gerekli"
+        ],
+        [
+          "*f*(*a*) = *L* eşitliği",
+          "Gerekmez",
+          "Gerekli"
+        ]
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "Grafik: *f*(*x*) = (*x*² − 4)/(*x* − 2) fonksiyonunun *x* = 2 limiti",
+      "graph": {
+        "kind": "line",
+        "xLabel": "x",
+        "yLabel": "f(x)",
+        "series": [
+          {
+            "name": "x + 2",
+            "points": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                3,
+                5
+              ]
+            ]
+          }
+        ],
+        "note": "x = 2'de tanımsız olsa da limit değeri 4'tür."
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Limit için sağdan ve soldan yaklaşım eşit olmalıdır.",
+        "Süreklilik için limit = fonksiyon değeri olmalıdır."
+      ]
+    },
+    {
+      "type": "title",
+      "title": "Yazılı Soruları",
+      "subtitle": "Açık uçlu pekiştirme ve değerlendirme soruları"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 1",
+      "difficulty": "medium",
+      "question": "lim(*x*→2) (*x*² − 5*x* + 6)/(*x* − 2) limitini hesaplayınız.",
+      "solution": [
+        "Pay: (*x* − 2)(*x* − 3). Sadeleştirme sonrası *x* − 3 kalır.",
+        "*x* = 2 yazılınca 2 − 3 = −1."
+      ],
+      "answer": "−1",
+      "image": "m12-matematik-limit-sag-sol-sureklilik.png"
+    },
+    {
+      "type": "writtenQuestion",
+      "difficulty": "standard",
+      "question": "lim(*x* → 2) (*x*² − 5*x* + 6) / (*x* − 2) limitinin değerini bulunuz.",
+      "solution": [
+        "*x* = 2 yazılırsa 0/0 belirsizliği çıkar.",
+        "Pay: (*x* − 2)(*x* − 3); (*x* − 2) sadeleşir → *x* − 3.",
+        "*x* → 2 için 2 − 3 = −1."
+      ],
+      "answer": "−1",
+      "title": "Yazılı Soru 2"
+    },
+    {
+      "type": "writtenQuestion",
+      "difficulty": "hard",
+      "question": "*x* < 2 için *a**x* + 1, *x* ≥ 2 için *x*² − 3 biçiminde tanımlı parçalı *f*(*x*) fonksiyonunun *x* = 2 noktasında sürekli olması için *a* kaç olmalıdır?",
+      "solution": [
+        "Süreklilik için sol limit = sağ limit = *f*(2) olmalıdır.",
+        "Sol limit: lim(*x* → 2⁻) (*a**x* + 1) = 2*a* + 1.",
+        "Sağ limit ve değer: *f*(2) = 2² − 3 = 1.",
+        "2*a* + 1 = 1 ⇒ 2*a* = 0 ⇒ *a* = 0."
+      ],
+      "answer": "*a* = 0",
+      "title": "Yazılı Soru 3"
+    }
+  ],
+  "questions": [
+    {
+      "id": "m12-limit-ve-sureklilik-q1",
+      "kind": "example",
+      "story": "Öğrenci limit ve süreklilik konusundaki 1. uygulamayı çözüyor.",
+      "stem": "lim(*x*→4) (2*x* + 1) kaçtır?",
+      "options": [
+        "7",
+        "9",
+        "8",
+        "5"
+      ],
+      "answerIndex": 1,
+      "explanation": "2·4 + 1 = 9.",
+      "solutionSteps": [
+        "2·4 + 1 = 9."
+      ]
+    },
+    {
+      "id": "m12-limit-ve-sureklilik-q2",
+      "kind": "example",
+      "story": "Öğrenci limit ve süreklilik konusundaki 2. uygulamayı çözüyor.",
+      "stem": "lim(*x*→1) (*x*² − 1)/(*x* − 1) kaçtır?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "Tanımsız"
+      ],
+      "answerIndex": 2,
+      "explanation": "*x* + 1 → 2.",
+      "solutionSteps": [
+        "*x* + 1 → 2."
+      ]
+    },
+    {
+      "id": "m12-limit-ve-sureklilik-q3",
+      "kind": "example",
+      "story": "Öğrenci limit ve süreklilik konusundaki 3. uygulamayı çözüyor.",
+      "stem": "Sağdan limit 5, soldan limit 3 ise o noktada limit nedir?",
+      "options": [
+        "4",
+        "5",
+        "3",
+        "Yoktur"
+      ],
+      "answerIndex": 3,
+      "explanation": "Sağ ve sol limit eşit değilse limit yoktur.",
+      "solutionSteps": [
+        "Sağ ve sol limit eşit değilse limit yoktur."
+      ]
+    },
+    {
+      "id": "m12-limit-ve-sureklilik-q4",
+      "kind": "example",
+      "story": "Öğrenci limit ve süreklilik konusundaki 4. uygulamayı çözüyor.",
+      "stem": "Polinom fonksiyonlar hangi kümede süreklidir?",
+      "options": [
+        "Yalnızca x > 0",
+        "Tüm ℝ",
+        "Tam sayılar",
+        "Hiçbir yerde"
+      ],
+      "answerIndex": 1,
+      "explanation": "Tüm gerçek sayılarda süreklidir.",
+      "solutionSteps": [
+        "Tüm gerçek sayılarda süreklidir."
+      ]
+    }
+  ]
+}
