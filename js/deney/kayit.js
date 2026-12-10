@@ -21,6 +21,7 @@ export const DENEYLER = {
   twoSourceInterference: () => import("./deneyler/twoSourceInterference.js"),
   doubleSlit: () => import("./deneyler/doubleSlit.js"),
   singleSlit: () => import("./deneyler/singleSlit.js"),
+  photoelectric: () => import("./deneyler/photoelectric.js"),
 };
 
 export const deneyVarMi = (kimlik) => Object.hasOwn(DENEYLER, kimlik);
