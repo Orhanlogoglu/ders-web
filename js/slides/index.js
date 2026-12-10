@@ -14,6 +14,7 @@ const resim = (ad, alt = "", doldur = false) => ad
   ? `<figure class="gorsel-kap ${doldur ? "doldur" : ""}"><img class="gorsel" src="${gorsel(ad)}" alt="${kac(alt)}" loading="lazy"><figcaption class="kaynak" data-kaynak="${kac(ad)}"></figcaption></figure>` : "";
 
 const ZORLUK = { easy: ["Kolay", "std"], standard: ["Standart", "std"], medium: ["Orta", "orta"], hard: ["Zor", "zor"] };
+const YARGI = { true: ["Doğru", "checkmark.circle.fill", "yargi-dogru"], false: ["Yanlış", "xmark.circle.fill", "yargi-yanlis"], depends: ["Duruma bağlı", "questionmark.circle.fill", "yargi-duruma"] };
 const ipucu = (etiket, islem) => `<button class="dugme ipucu" data-islem="${islem}">${etiket}${ok("sag", 3)}</button>`;
 
 // ── İçerik metnini kartlara ayırma (FizikKit/Format/SlideParts.swift) ──
@@ -96,10 +97,26 @@ const cizicilar = {
 
   graph: (s) => ({ html: `${baslik(s)}<div class="sk grafik-kart">${grafikHtml(s.graph)}</div>` }),
 
-  comparison: (s) => ({ html: `${baslik(s)}${s.subtitle ? `<p class="alt-satir">${satirIci(s.subtitle)}</p>` : ""}
-    <div class="tablo-kap"><table><thead><tr>${s.columns.map((c) => `<th>${satirIci(c)}</th>`).join("")}</tr></thead>
-    <tbody>${s.rows.map((r) => `<tr>${r.map((h) => `<td>${satirIci(h)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>
-    ${s.note ? `<div class="sk ton soz">${simge("lightbulb.fill")}<span>${satirIci(s.note)}</span></div>` : ""}` }),
+  // Karşılaştırma: iPad'deki gibi satır satır açılır; gizli satırlar yer tutar ve soluk sıra numarası gösterir (ComparisonSlideView).
+  comparison: (s) => ({
+    html: `${baslik(s)}${s.subtitle ? `<p class="alt-satir">${satirIci(s.subtitle)}</p>` : ""}
+    <div class="tablo-kap"><table class="adimli"><thead><tr>${s.columns.map((c) => `<th>${satirIci(c)}</th>`).join("")}</tr></thead>
+    <tbody>${s.rows.map((r, i) => `<tr class="satir ${i ? "gizli" : "simdiki"}">${r.slice(0, s.columns.length).map((h, c) => `<td${c ? "" : ` data-no="${i + 1}"`}>${satirIci(h)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>
+    ${s.note ? `<div class="sk ton soz ${s.rows.length > 1 ? "belirsiz" : ""}">${simge("lightbulb.fill")}<span>${satirIci(s.note)}</span></div>` : ""}
+    <div class="adim-denetim" ${s.rows.length < 2 ? "hidden" : ""}>${ipucu("Sonraki satır", "sonraki-adim")}</div>`,
+    baglan(kok) {
+      const satirlar = [...kok.querySelectorAll("tbody tr.satir")], not = kok.querySelector(".soz"), dugme = kok.querySelector('[data-islem="sonraki-adim"]');
+      let n = 1;
+      const goster = () => {
+        satirlar.forEach((r, i) => { r.classList.toggle("gizli", i >= n); r.classList.toggle("simdiki", i === n - 1 && n < satirlar.length + 1 && satirlar.length > 1); });
+        not?.classList.toggle("belirsiz", n < satirlar.length);
+        dugme?.closest(".adim-denetim")?.toggleAttribute("hidden", n >= satirlar.length);
+      };
+      const ileri = () => { if (n >= satirlar.length) return false; n++; goster(); return true; };
+      dugme?.addEventListener("click", ileri);
+      return { ileri, geri() { if (n <= 1) return false; n--; goster(); return true; }, hepsiniAc() { n = satirlar.length; goster(); } };
+    },
+  }),
 
   steps: (s) => {
     const tur = s.leadKind ?? (s.lead?.includes("?") ? "question" : "note");
@@ -132,6 +149,7 @@ const cizicilar = {
         // İleri oku önce adımları açar, hepsi açılınca sonraki slayta geçer; geri oku adımları sondan kapatır (iPad gibi).
         return {
           ileri: ac,
+          hepsiniAc() { while (ac()); },
           geri() {
             const acik = [...kok.querySelectorAll(".adim:not(.gizli)")];
             if (acik.length <= 1) return false;
@@ -149,36 +167,53 @@ const cizicilar = {
       <div class="secenekler">${s.options.map((o, i) => `<button class="secenek sk" data-i="${i}"><b>${"ABCDE"[i]}</b><span>${satirIci(o)}</span>${simge("checkmark.circle.fill", "tik")}${simge("xmark.circle.fill", "capraz")}</button>`).join("")}</div>
       <div class="geri-bildirim sk ton" hidden></div>`,
     baglan(kok) {
-      kok.querySelectorAll(".secenek").forEach((b) => b.addEventListener("click", () => {
-        const i = +b.dataset.i, dogru = i === s.answerIndex;
+      let acildi = false;
+      const ac = (b, i) => {
+        const dogru = i === s.answerIndex;
+        acildi = true;
         kok.querySelectorAll(".secenek").forEach((x) => { x.disabled = true; });
-        b.classList.add(dogru ? "dogru" : "yanlis");
+        if (b) b.classList.add(dogru ? "dogru" : "yanlis");
         kok.querySelector(`.secenek[data-i="${s.answerIndex}"]`).classList.add("dogru");
         const gb = kok.querySelector(".geri-bildirim");
         gb.hidden = false;
-        gb.innerHTML = `${simge("checkmark.seal.fill")}<span><strong>${dogru ? "Doğru." : "Yanlış."}</strong> ${satirIci(s.explanation ?? "")}</span>`;
-      }));
+        gb.innerHTML = `${simge("checkmark.seal.fill")}<span><strong>${b ? (dogru ? "Doğru." : "Yanlış.") : `Doğru yanıt ${"ABCDE"[s.answerIndex]}.`}</strong> ${satirIci(s.explanation ?? "")}</span>`;
+      };
+      kok.querySelectorAll(".secenek").forEach((b) => b.addEventListener("click", () => { if (!acildi) ac(b, +b.dataset.i); }));
+      // İleri oku (ya da sınıfın tahmininden sonra) doğru yanıtı ve gerekçeyi açar.
+      return { ileri() { if (acildi) return false; ac(null, s.answerIndex); return true; }, geri() { return false; }, hepsiniAc() { if (!acildi) ac(null, s.answerIndex); } };
     },
   }),
 
+  // İddia ve gerekçe: iddialar baştan görünür; yargı ve gerekçe dokunarak ya da ileri okuyla sırayla açılır (ClaimCheckSlideView).
   claimCheck: (s) => ({
     html: `${baslik(s)}${s.prompt ? `<p class="alt-satir">${satirIci(s.prompt)}</p>` : ""}
-      <div class="onermeler">${s.items.map((it, i) => `<div class="onerme sk" data-i="${i}"><p>${satirIci(it.statement)}</p>
-        <div class="ikili"><button class="dugme" data-karar="true">Doğru</button><button class="dugme" data-karar="false">Yanlış</button></div>
-        <div class="geri-bildirim" hidden></div></div>`).join("")}</div>`,
+      <div class="onermeler ${s.items.length > 1 ? "cift" : ""}">${s.items.map((it, i) => {
+        const [ad, simgeAdi, sinif] = YARGI[it.verdict] ?? YARGI.depends;
+        return `<button class="onerme sk" data-i="${i}" type="button"><div class="onerme-ust">${s.items.length > 1 ? rakam(i + 1) : ""}<p>${satirIci(it.statement)}</p></div>
+          <div class="yargi ${sinif} gizli-yargi"><div class="yargi-baslik">${simge(simgeAdi)}<span>${ad}</span></div><p>${satirIci(it.explanation ?? "")}</p></div>
+          <div class="yargi-ipucu">${simge("hand.tap")}<span>Doğru mu, yanlış mı? · Dokun ya da ilerle</span></div></button>`;
+      }).join("")}</div>
+      <div class="adim-denetim">${ipucu("Yanıtı aç", "sonraki-adim")}</div>`,
     baglan(kok) {
-      kok.querySelectorAll(".onerme").forEach((k) => {
-        const it = s.items[+k.dataset.i];
-        k.querySelectorAll("[data-karar]").forEach((b) => b.addEventListener("click", () => {
-          const dogru = (b.dataset.karar === "true") === (it.verdict === "true");
-          k.querySelectorAll("[data-karar]").forEach((x) => { x.disabled = true; });
-          b.classList.add(dogru ? "dogru" : "yanlis");
-          k.classList.add(dogru ? "sonuc-dogru" : "sonuc-yanlis");
-          const gb = k.querySelector(".geri-bildirim");
-          gb.hidden = false;
-          gb.innerHTML = `<strong>${dogru ? "Doğru cevap." : "Yanlış cevap."}</strong> Önerme ${it.verdict === "true" ? "doğru" : "yanlış"}. ${satirIci(it.explanation ?? "")}`;
-        }));
-      });
+      const kartlar = [...kok.querySelectorAll(".onerme")], dugme = kok.querySelector('[data-islem="sonraki-adim"]');
+      const dokunulan = new Set();
+      let n = 0;
+      const goster = () => {
+        kartlar.forEach((k, i) => {
+          const acik = i < n || dokunulan.has(i);
+          k.classList.toggle("acik", acik);
+          k.classList.toggle("simdiki", n > 0 && i === n - 1);
+          k.querySelector(".yargi").classList.toggle("gizli-yargi", !acik);
+          k.querySelector(".yargi-ipucu").hidden = acik;
+          k.classList.remove("yargi-dogru", "yargi-yanlis", "yargi-duruma");
+          if (acik) k.classList.add(k.querySelector(".yargi").dataset.sinif);
+        });
+        dugme?.closest(".adim-denetim")?.toggleAttribute("hidden", n >= kartlar.length);
+      };
+      kartlar.forEach((k, i) => { k.querySelector(".yargi").dataset.sinif = "yargi-" + (k.querySelector(".yargi").className.match(/yargi-(\w+)/)?.[1] ?? "duruma"); k.addEventListener("click", () => { dokunulan.add(i); goster(); }); });
+      dugme?.addEventListener("click", () => { if (n < kartlar.length) { n++; goster(); } });
+      goster();
+      return { ileri() { if (n >= kartlar.length) return false; n++; goster(); return true; }, geri() { if (n <= 0) return false; n--; goster(); return true; }, hepsiniAc() { n = kartlar.length; goster(); } };
     },
   }),
 
@@ -197,8 +232,10 @@ const cizicilar = {
         dugme.hidden = true;
       });
       const yanit = kok.querySelector(".yanit");
+      const adimlar_ = () => [...kok.querySelectorAll(".cozum .adim")];
       return {
         ileri() { if (dugme.hidden) return false; dugme.click(); return true; },
+        hepsiniAc() { adimlar_().forEach((x) => x.classList.remove("gizli")); yanit.classList.remove("gizli"); dugme.hidden = true; },
         geri() {
           if (!yanit.classList.contains("gizli")) { yanit.classList.add("gizli"); dugme.hidden = false; dugme.textContent = "Cevabı göster"; return true; }
           const acik = [...kok.querySelectorAll(".cozum .adim:not(.gizli)")];

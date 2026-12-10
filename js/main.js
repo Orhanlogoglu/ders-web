@@ -13,7 +13,8 @@ import { UNITE_SIMGELERI } from "./simgeler/unite.js";
 
 const uygulama = document.getElementById("app");
 let _dizin;
-let kanca = null; // açık slaydın ileri/geri/temizle kancaları (animasyon adımları)
+let kanca = null;
+let sonSlayt = { konu: null, i: -1 }; // bir önceki gösterilen slayt (geri dönüşte adımları açmak için) // açık slaydın ileri/geri/temizle kancaları (animasyon adımları)
 
 function ciz(html, renk, sinif = "") {
   uygulama.style.setProperty("--ders", renk ?? "var(--vurgu)");
@@ -192,6 +193,9 @@ async function konuSayfasi(konuId, indeks) {
       <button class="ok-dugme birincil" data-git="${i + 1}" aria-label="Sonraki slayt" ${i === n - 1 ? "disabled" : ""}>${ok("sag")}</button></footer></div></div>`, d.renk, "sunum-sayfasi");
   kanca?.temizle?.();
   kanca = baglan?.(uygulama.querySelector(".slayt")) ?? null;
+  // Önceki slayta dönülünce adımlı slayt iPad'deki gibi tamamen açık gelir.
+  if (sonSlayt.konu === konuId && sonSlayt.i === i + 1) kanca?.hepsiniAc?.();
+  sonSlayt = { konu: konuId, i };
   kaynaklariYaz(uygulama);
   uygulama.querySelectorAll("[data-alan-simgesi]").forEach((e) => { e.innerHTML = simge(simgeAdi); });
   uygulama.querySelectorAll("[data-hatirla]").forEach(async (e) => {

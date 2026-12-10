@@ -434,3 +434,26 @@ dialog.geribildirim::backdrop { background: #0006; }
 .belge-onizleme { width: 100%; height: min(75vh, 900px); border: var(--cizgi) solid var(--kenar); border-radius: var(--yaricap, 14px); background: #fff; }
 .belge-kaynak { margin: 0; font-size: var(--f-ikincil); color: var(--yazi2); }
 @media (max-width: 700px) { .belge-onizleme { display: none; } }
+
+/* adım adım açılan karşılaştırma ve iddia-gerekçe */
+table.adimli td { position: relative; transition: opacity .25s; }
+table.adimli tr.gizli td { color: transparent; }
+table.adimli tr.gizli td:first-child::before { content: attr(data-no); position: absolute; left: var(--s); color: var(--yazi2); opacity: .65; visibility: visible; }
+table.adimli tr.gizli td * { visibility: hidden; }
+table.adimli tr.simdiki { background: color-mix(in srgb, var(--vurgu) 7%, transparent); }
+table.adimli tr.simdiki td:first-child { box-shadow: inset 4px 0 0 var(--vurgu); }
+.soz.belirsiz { visibility: hidden; }
+.onermeler.cift { grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); }
+.onerme { text-align: left; cursor: pointer; font: inherit; color: inherit; align-items: stretch; gap: var(--s); }
+.onerme-ust { display: flex; gap: var(--s); align-items: flex-start; }
+.onerme.simdiki { border-color: var(--vurgu); }
+.yargi { display: grid; gap: 6px; border-top: var(--cizgi) solid var(--kenar); padding-top: var(--s); }
+.yargi.gizli-yargi { display: none; }
+.yargi-baslik { display: flex; gap: 8px; align-items: center; font-weight: 700; font-size: var(--f-ikincil); }
+.yargi p { font-size: var(--f-ikincil); font-weight: 400; line-height: 1.35; margin: 0; }
+.yargi.yargi-dogru .yargi-baslik { color: var(--dogru); } .yargi.yargi-yanlis .yargi-baslik { color: var(--kuvvet); } .yargi.yargi-duruma .yargi-baslik { color: var(--uyari); }
+.onerme.yargi-dogru { border-color: var(--dogru); background: color-mix(in srgb, var(--dogru) 8%, var(--yuzey)); }
+.onerme.yargi-yanlis { border-color: var(--kuvvet); background: color-mix(in srgb, var(--kuvvet) 8%, var(--yuzey)); }
+.onerme.yargi-duruma { border-color: var(--uyari); background: color-mix(in srgb, var(--uyari) 8%, var(--yuzey)); }
+.yargi-ipucu { display: flex; gap: 8px; align-items: center; justify-content: center; border: calc(1.5 * var(--u)) dashed var(--kenar); border-radius: 12px; padding: 8px var(--s); color: var(--yazi2); font-size: var(--f-ikincil); font-weight: 500; }
+.yargi-ipucu[hidden] { display: none; }
