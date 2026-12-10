@@ -1,6 +1,7 @@
 import { DERSLER, ders, dersOfSinif, siniflar, dizin, konu, mufredat, konuKonumu, kaynakSatiri, gorsel, bankaUnitesi } from "./content.js";
 import { belgeHtml } from "./belgeler.js";
 import { sorulariSec, listeHtml, soruHtml, soruBaglan } from "./sorular.js";
+import { etkinlikDizini, etkinlikYukle, etkinlikHtml, etkinlikBaglan, listeHtml as etkinlikListesi } from "./etkinlik.js";
 import { slaytCiz } from "./slides/index.js";
 import { satirIci, kac } from "./richtext.js";
 import { ac as geriBildirimAc } from "./geribildirim.js";
@@ -252,7 +253,7 @@ async function bankaHazirla(uniteId) {
       return { ad, baslik: t.title };
     }).filter((k) => var_[k.ad]);
     const karma = var_.karma ? [{ ad: "karma", baslik: "Ünite karması" }] : [];
-    banka = { unite: uniteId, b, konum, konular: [...konular, ...karma], secim: { dosyalar: new Set(), zorluk: new Set(), tur: new Set() }, sorular: [] };
+    banka = { unite: uniteId, b, konum, konular: [...konular, ...karma], secim: { dosyalar: new Set(), zorluk: new Set(), tur: new Set(), kalip: new Set(), kaynak: new Set(), durum: new Set(), ara: "", disi: false }, sorular: [] };
   }
   banka.sorular = await sorulariSec(b, banka.konular.map((k) => k.ad), banka.secim);
   return banka;
@@ -264,19 +265,39 @@ async function bankaSayfasi(uniteId) {
   const geri = `#/ders/${d.id}/${k.konum.sinif.id}/${uniteId}`;
   const goster = () => {
     uygulama.querySelector(".banka-icerik").innerHTML = listeHtml({ unite: uniteId, konular: k.konular, secim: k.secim, sorular: k.sorular, bankaUnitesi: k.b });
+    const yenile = async () => { k.sorular = await sorulariSec(k.b, k.konular.map((x) => x.ad), k.secim); goster(); };
     uygulama.querySelectorAll(".secim").forEach((bt) => bt.addEventListener("click", async () => {
-      const grup = { dosya: k.secim.dosyalar, zorluk: k.secim.zorluk, tur: k.secim.tur }[bt.dataset.grup];
+      if (bt.dataset.grup === "disi") { k.secim.disi = !k.secim.disi; return yenile(); }
+      const grup = { dosya: k.secim.dosyalar, zorluk: k.secim.zorluk, tur: k.secim.tur, kalip: k.secim.kalip, kaynak: k.secim.kaynak, durum: k.secim.durum }[bt.dataset.grup];
       const v = bt.dataset.grup === "zorluk" ? +bt.dataset.deger : bt.dataset.deger;
       grup.has(v) ? grup.delete(v) : grup.add(v);
-      k.sorular = await sorulariSec(k.b, k.konular.map((x) => x.ad), k.secim);
-      goster();
+      yenile();
     }));
+    const ara = uygulama.querySelector(".suzgec-ara");
+    ara?.addEventListener("change", () => { k.secim.ara = ara.value.trim(); yenile(); });
+    ara?.addEventListener("keydown", (e) => { if (e.key === "Enter") { k.secim.ara = ara.value.trim(); yenile(); } });
+    uygulama.querySelector('[data-islem="temizle"]')?.addEventListener("click", () => {
+      Object.assign(k.secim, { ara: "", disi: false });
+      for (const g of [k.secim.dosyalar, k.secim.zorluk, k.secim.tur, k.secim.kalip, k.secim.kaynak, k.secim.durum]) g.clear();
+      yenile();
+    });
   };
   ciz(`<main class="ekran sinif-ekrani banka-ekrani" style="--alan:${alanRengi(k.konum.unite.field)}">
     <header class="ust">${daireDugme("chevron.left", "Ünite", `href="${geri}"`)}
       <div class="ust-metin"><h1 class="orta">Soru bankası</h1><p class="program">${kac(k.konum.sinif.title)} · ${satirIci(k.konum.unite.title)}</p></div></header>
+    ${etkinlikListesi(uniteId, (await etkinlikDizini())[uniteId])}
     <div class="banka-icerik"></div></main>`, d.renk, "acik-zemin");
   goster();
+}
+async function etkinlikSayfasi(id) {
+  const e = await etkinlikYukle(id);
+  const konum = await uniteBilgisi(e.unitId);
+  const d = konum ? dersOfSinif(konum.sinif.id) : null;
+  ciz(`<main class="ekran sinif-ekrani etkinlik-ekrani" style="--alan:${alanRengi(konum?.unite.field)}">
+    <header class="ust">${daireDugme("chevron.left", "Soru bankası", `href="#/sorular/${e.unitId}"`)}
+      <div class="ust-metin"><h1 class="orta">Köprü kurma</h1><p class="program">${konum ? `${kac(konum.sinif.title)} · ${satirIci(konum.unite.title)}` : ""}</p></div></header>
+    <div class="etk-icerik">${etkinlikHtml(e)}</div></main>`, d?.renk, "acik-zemin");
+  etkinlikBaglan(uygulama.querySelector(".etk-icerik"), e);
 }
 async function soruSayfasi(uniteId, indeks) {
   const k = await bankaHazirla(uniteId);
@@ -324,6 +345,7 @@ async function yonlendir() {
     else if (tur === "belgeler") await belgeSayfasi(a, b)
     else if (tur === "sorular") await bankaSayfasi(a);
     else if (tur === "soru") await soruSayfasi(a, +(b ?? 0) || 0);
+    else if (tur === "etkinlik") await etkinlikSayfasi(a);
     else await anaSayfa();
   } catch (e) {
     console.error(e);

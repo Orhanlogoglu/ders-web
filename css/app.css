@@ -565,3 +565,48 @@ table.adimli tr.simdiki td:first-child { box-shadow: inset 4px 0 0 var(--vurgu);
 .soru-ikili .secenek b { width: calc(48 * var(--u)); height: calc(48 * var(--u)); }
 .soru-sag .adim-denetim .dugme { width: 100%; justify-content: center; min-height: max(44px, calc(56 * var(--u))); }
 @media (max-width: 760px) { .soru-gorseller.cift { grid-template-columns: minmax(0, 1fr); } }
+
+/* soru bankası süzgeçleri (ek) */
+.suzgec-ara { flex: 1 1 220px; min-width: 180px; padding: calc(8 * var(--u0, 1px)) calc(14 * var(--u0, 1px)); border-radius: 999px; border: 1px solid var(--cizgi, #d6d3c8); font: inherit; background: #fff; }
+.banka-suzgec .kapsullar { flex-wrap: wrap; }
+
+/* köprü kurma etkinlikleri */
+.etkinlik-bolum { margin: calc(8 * var(--u0, 1px)) 0 calc(20 * var(--u0, 1px)); }
+.etkinlik-bolum h2 { margin: 0 0 4px; }
+.etkinlik-not { margin: 0 0 12px; color: var(--ikincil, #6b6b66); }
+.etkinlik-kartlar { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; }
+.etkinlik-karti { display: flex; flex-direction: column; gap: 4px; padding: 14px 18px; text-decoration: none; color: inherit; }
+.etkinlik-karti small { color: var(--ikincil, #6b6b66); }
+.etkinlik-ekrani .etk-icerik { display: grid; gap: 16px; max-width: 980px; margin: 0 auto 120px; padding: 0 12px; }
+.etk-kapak, .etk-asama { padding: 18px 22px; }
+.etk-ust { display: flex; justify-content: space-between; color: var(--ikincil, #6b6b66); font-size: .85em; }
+.etk-kapak h2 { margin: 6px 0 10px; }
+.etk-asama h3 { display: flex; align-items: center; gap: 10px; margin: 0 0 8px; }
+.etk-metin p { margin: 0 0 8px; line-height: 1.5; }
+.etk-tablo-kap { overflow-x: auto; margin: 10px 0; }
+.etk-tablo { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+.etk-tablo th, .etk-tablo td { border: 1px solid var(--cizgi, #d6d3c8); padding: 6px 10px; text-align: center; white-space: nowrap; }
+.etk-tablo th { background: rgba(0,0,0,.04); font-weight: 600; }
+.etk-tablo .hucre { width: 5.5em; }
+.hucre { padding: 6px 8px; border: 1px solid var(--cizgi, #bdb9aa); border-radius: 8px; font: inherit; text-align: center; background: #fff; }
+.hucre.dogru { border-color: #2e8b57; background: #e8f6ee; }
+.hucre.yanlis { border-color: #c62839; background: #fdecee; }
+.birim { margin-left: 6px; color: var(--ikincil, #6b6b66); font-size: .9em; }
+.etk-denetim { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 10px; }
+.etk-sonuc.dogru { color: #2e8b57; } .etk-sonuc.yanlis { color: #c62839; }
+.etk-ipucu { margin: 0 0 8px; color: var(--ikincil, #6b6b66); font-size: .92em; }
+.etk-grafikler { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; }
+.etk-grafik { margin: 0; } .etk-grafik figcaption { font-weight: 600; margin-bottom: 4px; }
+.etk-svg { width: 100%; height: auto; background: #fff; border: 1px solid var(--cizgi, #d6d3c8); border-radius: 12px; cursor: crosshair; touch-action: manipulation; }
+.g-izgara { stroke: #e4e1d8; stroke-width: 1; } .g-eksen { stroke: #222; stroke-width: 1.6; }
+.g-tik { font-size: 16px; fill: #444; } .g-etiket { font-size: 17px; fill: #222; }
+.g-nokta { fill: #0066E6; stroke: #fff; stroke-width: 2; } .g-nokta.dogru { fill: #2e8b57; } .g-nokta.yanlis { fill: #c62839; }
+.g-cevap-nokta { fill: none; stroke: #2e8b57; stroke-width: 2.5; } .g-cevap-cizgi { stroke: #2e8b57; stroke-width: 2.5; stroke-dasharray: 7 5; }
+.etk-sayilar { display: grid; gap: 10px; }
+.etk-sayi { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; } .etk-sayi > span:first-child { min-width: 14em; }
+.etk-yorumlar { display: grid; gap: 14px; } .etk-yorum textarea { width: 100%; margin-top: 6px; padding: 10px 12px; border: 1px solid var(--cizgi, #bdb9aa); border-radius: 10px; font: inherit; resize: vertical; }
+.etk-ornek { margin-top: 8px; padding: 10px 14px; border-left: 4px solid #2e8b57; background: #e8f6ee; border-radius: 8px; }
+.etk-ornek.gizli { display: none; }
+.etk-olcut { display: flex; justify-content: space-between; align-items: flex-start; gap: 14px; padding: 8px 0; border-top: 1px solid var(--cizgi, #e4e1d8); }
+.etk-olcut p { margin: 4px 0 0; color: var(--ikincil, #555); } .etk-olcut select { padding: 6px 10px; border-radius: 8px; font: inherit; }
+.etk-toplam { margin: 12px 0 0; font-size: 1.1em; }

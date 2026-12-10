@@ -1,0 +1,226 @@
+{
+ "id": "g11-elektrik-coulomb-modeli",
+ "unitId": "g11-elektrik",
+ "baslik": "Coulomb kuvveti: deney verisinden matematiksel modele",
+ "kazanim": "FİZ.11.2.1–2",
+ "sure": 18,
+ "senaryo": "Bir öğrenci, hava ortamında yalıtkan ayaklar üzerinde duran *q*_{1} = +2 μC ve *q*_{2} = +4 μC yüklü iki küçük küre arasındaki itme kuvvetini, merkezler arası uzaklığı değiştirerek ölçüyor.\n\nÖlçümler aşağıdaki tabloda. Önce tabloyu tamamlayacak, sonra iki grafik çizip verinin hangi matematiksel modele uyduğunu bulacaksınız.",
+ "asamalar": [
+  {
+   "baslik": "Tabloyu tamamlayın",
+   "tur": "tablo",
+   "istem": "1/*d*² ve *F*·*d*² sütunlarını hesaplayıp yazın. *F*·*d*² sütunundaki değerlerde ne dikkatinizi çekiyor?",
+   "sutunlar": [
+    "Ölçüm",
+    "*d* (m)",
+    "1/*d*² (m⁻²)",
+    "*F* (N)",
+    "*F*·*d*² (N·m²)"
+   ],
+   "satirlar": [
+    [
+     1,
+     "0,10",
+     {
+      "cevap": 100,
+      "tol": 0.02
+     },
+     "7,20",
+     {
+      "cevap": 0.072,
+      "tol": 0.02
+     }
+    ],
+    [
+     2,
+     "0,20",
+     {
+      "cevap": 25
+     },
+     "1,80",
+     {
+      "cevap": 0.072
+     }
+    ],
+    [
+     3,
+     "0,30",
+     {
+      "cevap": 11.11
+     },
+     "0,80",
+     {
+      "cevap": 0.072
+     }
+    ],
+    [
+     4,
+     "0,40",
+     {
+      "cevap": 6.25
+     },
+     "0,45",
+     {
+      "cevap": 0.072
+     }
+    ],
+    [
+     5,
+     "0,60",
+     {
+      "cevap": 2.78
+     },
+     "0,20",
+     {
+      "cevap": 0.072
+     }
+    ]
+   ]
+  },
+  {
+   "baslik": "İki grafik çizin",
+   "tur": "grafik",
+   "istem": "(a) *F*–*d* grafiğini, (b) *F*–(1/*d*²) grafiğini noktaları işaretleyerek çizin. İkisinin biçimini karşılaştırın: hangisi doğru çıkıyor?",
+   "grafikler": [
+    {
+     "baslik": "(a) Kuvvet–uzaklık",
+     "x": {
+      "min": 0,
+      "max": 0.6,
+      "adim": 0.1,
+      "etiket": "*d* (m)"
+     },
+     "y": {
+      "min": 0,
+      "max": 8,
+      "adim": 2,
+      "etiket": "*F* (N)"
+     },
+     "noktalar": [
+      [
+       0.1,
+       7.2
+      ],
+      [
+       0.2,
+       1.8
+      ],
+      [
+       0.3,
+       0.8
+      ],
+      [
+       0.4,
+       0.45
+      ],
+      [
+       0.6,
+       0.2
+      ]
+     ],
+     "cizgi": "egri"
+    },
+    {
+     "baslik": "(b) Kuvvet–1/uzaklık²",
+     "x": {
+      "min": 0,
+      "max": 100,
+      "adim": 25,
+      "etiket": "1/*d*² (m⁻²)"
+     },
+     "y": {
+      "min": 0,
+      "max": 8,
+      "adim": 2,
+      "etiket": "*F* (N)"
+     },
+     "noktalar": [
+      [
+       100,
+       7.2
+      ],
+      [
+       25,
+       1.8
+      ],
+      [
+       11.11,
+       0.8
+      ],
+      [
+       6.25,
+       0.45
+      ],
+      [
+       2.78,
+       0.2
+      ]
+     ],
+     "cizgi": "dogru"
+    }
+   ]
+  },
+  {
+   "baslik": "Matematiksel modeli çıkarın",
+   "tur": "sayi",
+   "istem": "(b) grafiğindeki doğrunun eğiminden Coulomb sabitini bulun, sonra *d* = 0,20 m için elektriksel alanı hesaplayın. *E* = *F*/*q*_{2}.",
+   "parcalar": [
+    {
+     "etiket": "Doğrunun eğimi",
+     "cevap": 0.072,
+     "tol": 0.03,
+     "birim": "N·m²"
+    },
+    {
+     "etiket": "Coulomb sabiti *k* = eğim / (*q*_{1}·*q*_{2})",
+     "cevap": 9,
+     "tol": 0.03,
+     "birim": "×10⁹ N·m²/C²"
+    },
+    {
+     "etiket": "*d* = 0,20 m'de elektriksel alan *E*",
+     "cevap": 4.5,
+     "tol": 0.03,
+     "birim": "×10⁵ N/C"
+    }
+   ]
+  },
+  {
+   "baslik": "Yorumlayın ve tahmin edin",
+   "tur": "yorum",
+   "istem": "Aşağıdaki iki soruyu kendi cümlelerinizle yanıtlayın, sonra örnek yanıtlarla karşılaştırın.",
+   "parcalar": [
+    {
+     "etiket": "(a) Uzaklık 0,20 m'den 0,10 m'ye indirilince kuvvet kaç katına çıkıyor? Tablodan doğrulayın ve nedenini açıklayın.",
+     "ornek": "Kuvvet 1,80 N'den 7,20 N'ye, yani 4 katına çıkıyor. Kuvvet uzaklığın karesiyle ters orantılı (*F* ∝ 1/*d*²): uzaklık yarıya inince kuvvet 2² = 4 kat artar."
+    },
+    {
+     "etiket": "(b) Düzenek yağ gibi dielektrik katsayısı havadan büyük bir yalıtkan sıvıya konursa *F*–(1/*d*²) doğrusunun eğimi nasıl değişir?",
+     "ornek": "Yalıtkan ortamda iki yük arasındaki kuvvet havaya göre küçülür (ortam sabiti küçülür), bu yüzden doğrunun eğimi azalır."
+    }
+   ]
+  }
+ ],
+ "rubrik": [
+  {
+   "olcut": "Tablo",
+   "beklenen": "1/*d*²: 100; 25; 11,11; 6,25; 2,78. Her satırda *F*·*d*² = 0,072 N·m² (sabit).",
+   "puan": 2
+  },
+  {
+   "olcut": "Grafikler",
+   "beklenen": "*F*–*d* azalan bir eğri, *F*–(1/*d*²) orijinden geçen doğru.",
+   "puan": 3
+  },
+  {
+   "olcut": "Model ve alan",
+   "beklenen": "Eğim = 7,20/100 = 0,072 N·m²; *k* = 0,072/(2·10⁻⁶·4·10⁻⁶) = 9·10⁹ N·m²/C²; *E* = 1,80/(4·10⁻⁶) = 4,5·10⁵ N/C.",
+   "puan": 3
+  },
+  {
+   "olcut": "Yorum",
+   "beklenen": "(a) 4 kat, *F* ∝ 1/*d*². (b) Eğim azalır, çünkü ortamda kuvvet küçülür.",
+   "puan": 2
+  }
+ ]
+}

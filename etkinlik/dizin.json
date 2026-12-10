@@ -1,0 +1,16 @@
+{
+ "g11-elektrik": [
+  {
+   "id": "g11-elektrik-coulomb-modeli",
+   "baslik": "Coulomb kuvveti: deney verisinden matematiksel modele",
+   "kazanim": "FİZ.11.2.1–2",
+   "sure": 18
+  },
+  {
+   "id": "g11-elektrik-trafo-verim",
+   "baslik": "Transformatör verimi ve enerji iletiminde güç kaybı",
+   "kazanim": "FİZ.11.2.11–13",
+   "sure": 20
+  }
+ ]
+}

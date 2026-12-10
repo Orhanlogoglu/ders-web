@@ -1,0 +1,192 @@
+{
+ "id": "g11-elektrik-trafo-verim",
+ "unitId": "g11-elektrik",
+ "baslik": "Transformatör verimi ve enerji iletiminde güç kaybı",
+ "kazanim": "FİZ.11.2.11–13",
+ "sure": 20,
+ "senaryo": "Bir okul laboratuvarında *N*_{1} = 400 ve *N*_{2} = 200 sarımlı gerçek bir alçaltıcı transformatörün birincil sargısına sabit *V*_{1} = 100 V (50 Hz) uygulanıyor ve üç farklı yük için ölçüm yapılıyor.\n\nSonra aynı bilgiyle, 100 MW'lık bir güneş santralinden enerji taşıyan iletim hattı için dört gerilim seçeneğini karşılaştıracaksınız.",
+ "asamalar": [
+  {
+   "baslik": "Laboratuvar transformatörünün verimi",
+   "tur": "tablo",
+   "istem": "Güçleri ve verimi hesaplayın: *P* = *V*·*I*, ısı kaybı *P*_{kayıp} = *P*_{1} − *P*_{2}, verim η = *P*_{2}/*P*_{1} · 100.",
+   "sutunlar": [
+    "Deney",
+    "*V*_{1} (V)",
+    "*I*_{1} (A)",
+    "*V*_{2} (V)",
+    "*I*_{2} (A)",
+    "*P*_{1} (W)",
+    "*P*_{2} (W)",
+    "*P*_{kayıp} (W)",
+    "η (%)"
+   ],
+   "satirlar": [
+    [
+     1,
+     100,
+     "2,0",
+     50,
+     "3,2",
+     {
+      "cevap": 200
+     },
+     {
+      "cevap": 160
+     },
+     {
+      "cevap": 40
+     },
+     {
+      "cevap": 80
+     }
+    ],
+    [
+     2,
+     100,
+     "4,0",
+     50,
+     "6,8",
+     {
+      "cevap": 400
+     },
+     {
+      "cevap": 340
+     },
+     {
+      "cevap": 60
+     },
+     {
+      "cevap": 85
+     }
+    ],
+    [
+     3,
+     100,
+     "5,0",
+     50,
+     "9,0",
+     {
+      "cevap": 500
+     },
+     {
+      "cevap": 450
+     },
+     {
+      "cevap": 50
+     },
+     {
+      "cevap": 90
+     }
+    ]
+   ]
+  },
+  {
+   "baslik": "100 MW'lık iletim hattı",
+   "tur": "tablo",
+   "istem": "Hat direnci *R* = 20 Ω. Hat akımı *I* = *P*/*V*, kayıp güç *P*_{kayıp} = *I*²·*R*, iletim verimi = (100 − kayıp)/100 · 100. Gerilimi 2 katına çıkarınca kayıp kaç kat azalıyor?",
+   "sutunlar": [
+    "Seçenek",
+    "*V* (kV)",
+    "*I* (A)",
+    "*P*_{kayıp} (MW)",
+    "Verim (%)"
+   ],
+   "satirlar": [
+    [
+     "I",
+     50,
+     {
+      "cevap": 2000
+     },
+     {
+      "cevap": 80
+     },
+     {
+      "cevap": 20
+     }
+    ],
+    [
+     "II",
+     100,
+     {
+      "cevap": 1000
+     },
+     {
+      "cevap": 20
+     },
+     {
+      "cevap": 80
+     }
+    ],
+    [
+     "III",
+     200,
+     {
+      "cevap": 500
+     },
+     {
+      "cevap": 5
+     },
+     {
+      "cevap": 95
+     }
+    ],
+    [
+     "IV",
+     250,
+     {
+      "cevap": 400
+     },
+     {
+      "cevap": 3.2
+     },
+     {
+      "cevap": 96.8
+     }
+    ]
+   ]
+  },
+  {
+   "baslik": "Mühendislik kararı",
+   "tur": "yorum",
+   "istem": "Yanıtlarınızı yazın, sonra örnek yanıtlarla karşılaştırın.",
+   "parcalar": [
+    {
+     "etiket": "(a) Gerilim yükseldikçe verim artıyorsa neden gerilim sınırsız yükseltilmez?",
+     "ornek": "Çok yüksek gerilimde yalıtım, yüksek direkler ve izolatörler pahalı olur; havada elektrik boşalması (korona kaybı) artar ve güvenlik riski büyür."
+    },
+    {
+     "etiket": "(b) Şehirlerde neden tekrar alçaltıcı transformatör kullanılır?",
+     "ornek": "Evlerde ve iş yerlerinde güvenle kullanılabilecek değer yaklaşık 220 V olduğundan yüksek gerilim alçaltıcı transformatörlerle düşürülür."
+    },
+    {
+     "etiket": "(c) Şebeke neden doğru akım (DC) değil alternatif akım (AC) temellidir? Gerçek transformatörde çekirdek neden lamine (ince yalıtılmış levhalardan) yapılır?",
+     "ornek": "Transformatör yalnızca değişen manyetik akı ile çalışır; bu AC'de vardır, DC'de yoktur. Lamine çekirdek girdap (Foucault) akımlarını sınırlayarak ısı kaybını azaltır."
+    }
+   ]
+  }
+ ],
+ "rubrik": [
+  {
+   "olcut": "Laboratuvar tablosu",
+   "beklenen": "Verimler %80, %85, %90; en yüksek verim Deney 3'te, en büyük ısı kaybı Deney 2'de (60 W).",
+   "puan": 3
+  },
+  {
+   "olcut": "İletim tablosu",
+   "beklenen": "2000/1000/500/400 A; kayıp 80/20/5/3,2 MW; verim %20/80/95/96,8. Gerilim 2 katına çıkınca kayıp 4 kat, 5 katına çıkınca 25 kat azalır (*P*_{kayıp} ∝ 1/*V*²).",
+   "puan": 3
+  },
+  {
+   "olcut": "Mühendislik yorumu",
+   "beklenen": "Yalıtım, direk ve korona kaybı maliyeti; evde güvenli gerilim için alçaltıcı trafo.",
+   "puan": 2
+  },
+  {
+   "olcut": "AC ve lamine çekirdek",
+   "beklenen": "Trafo değişen akı ister (AC); lamine çekirdek girdap akımlarını sınırlar.",
+   "puan": 2
+  }
+ ]
+}
