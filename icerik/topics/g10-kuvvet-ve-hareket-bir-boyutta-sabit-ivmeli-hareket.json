@@ -7,7 +7,7 @@
       "type": "title",
       "title": "Bir Boyutta Sabit İvmeli Hareket",
       "subtitle": "Hız eşit zamanlarda eşit miktarda değişir",
-      "image": "g10-kuvvet-ve-hareket-start.jpg"
+      "image": "g10-kuvvet-ve-hareket-ivme-kapak.png"
     },
     {
       "type": "imageText",
@@ -42,6 +42,73 @@
       "title": "Dört durumda hız ve ivmenin yönü",
       "image": "g10-kuvvet-ve-hareket-ivme-yonleri.png",
       "body": "Bir aracın hızlanıp yavaşlamasını ivmenin tek başına artı ya da eksi olması belirlemez. Hız ve ivme aynı yöndeyse araç hızlanır, zıt yöndeyse yavaşlar."
+    },
+    {
+      "type": "graph",
+      "title": "Hız–zaman grafiğinde dört durum",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Zaman (s)",
+        "yLabel": "Hız (m/s)",
+        "xStep": 1,
+        "yStep": 2,
+        "series": [
+          {
+            "name": "Sağa hızlanır (v > 0, a > 0)",
+            "points": [
+              [
+                0,
+                2
+              ],
+              [
+                4,
+                10
+              ]
+            ]
+          },
+          {
+            "name": "Sağa yavaşlar (v > 0, a < 0)",
+            "points": [
+              [
+                0,
+                10
+              ],
+              [
+                4,
+                2
+              ]
+            ]
+          },
+          {
+            "name": "Sola hızlanır (v < 0, a < 0)",
+            "points": [
+              [
+                0,
+                -2
+              ],
+              [
+                4,
+                -10
+              ]
+            ]
+          },
+          {
+            "name": "Sola yavaşlar (v < 0, a > 0)",
+            "points": [
+              [
+                0,
+                -10
+              ],
+              [
+                4,
+                -2
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false,
+        "note": "Doğrunun eğimi ivmeyi verir. Doğru x eksenine yaklaşıyorsa hız büyüklüğü azalır (yavaşlar), uzaklaşıyorsa artar (hızlanır)."
+      }
     },
     {
       "type": "animation",

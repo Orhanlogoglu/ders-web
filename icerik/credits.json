@@ -2326,6 +2326,11 @@
       "file": "m9-veriden-olasiliga-ornek-uzay-olasilik.png",
       "title": "Olasılık ölçeği ve hilesiz zar örnek uzayı",
       "license": "own"
+    },
+    {
+      "file": "g10-kuvvet-ve-hareket-ivme-kapak.png",
+      "title": "Sabit ivmeli hareket: her saniye hız aynı miktarda artan araç",
+      "license": "own"
     }
   ]
 }
