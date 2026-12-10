@@ -33,6 +33,16 @@ export const dersOfSinif = (sinifId) => DERSLER.find((d) => d.onek === sinifId[0
 export const mufredat = () => getir("curriculum.json");
 export const dizin = () => fetch(new URL("../dizin.json", import.meta.url)).then((r) => r.json());
 export const konu = (id) => getir(`topics/${id}.json`);
+/** Soru bankası dosyası: konu kimliği ya da "karma" (ünite karma testi). */
+export const soruDosyasi = (bankaUnitesi, ad) => getir(`questions/${bankaUnitesi}/${ad}.json`);
+/** Ekranda görünen banka soruları: doğrulanmış, zenginleştirme ve program dışı olmayanlar (QuestionBankBrowse.isVisible). */
+export const gorunur = (q) => q.verified && !q.enrichment && !q.beyondProgram;
+/** Müfredat ünitesinin banka klasörü; 12. sınıf fen lisesi üniteleri Anadolu bankasını kullanır (bankUnitId). */
+export function bankaUnitesi(uniteId, mevcut) {
+  if (mevcut[uniteId]) return uniteId;
+  if (uniteId.startsWith("g12-fen-")) { const o = "g12-" + uniteId.slice(8); if (mevcut[o]) return o; }
+  return null;
+}
 export const gorsel = (ad) => new URL(`assets/${ad}`, ICERIK).href;
 
 export async function siniflar(dersId) {

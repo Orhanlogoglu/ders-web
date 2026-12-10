@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 450" width="660" height="450" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="660" height="450" fill="#FFFFFF"/>
+<text x="200.0" y="75.5" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" >Sığ bölgenin</text><text x="200.0" y="121.1" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" >derinliği (mm)</text>
+<text x="500.0" y="75.5" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" >Kırılma</text><text x="500.0" y="121.1" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" >açısı (°)</text>
+<text x="200.0" y="188.3" font-size="38" text-anchor="middle" fill="#151B26" >8</text>
+<text x="500.0" y="188.3" font-size="38" text-anchor="middle" fill="#151B26" >35</text>
+<text x="200.0" y="258.3" font-size="38" text-anchor="middle" fill="#151B26" >6</text>
+<text x="500.0" y="258.3" font-size="38" text-anchor="middle" fill="#151B26" >30</text>
+<text x="200.0" y="328.3" font-size="38" text-anchor="middle" fill="#151B26" >4</text>
+<text x="500.0" y="328.3" font-size="38" text-anchor="middle" fill="#151B26" >24</text>
+<text x="200.0" y="398.3" font-size="38" text-anchor="middle" fill="#151B26" >2</text>
+<text x="500.0" y="398.3" font-size="38" text-anchor="middle" fill="#151B26" >17</text>
+<line x1="30" y1="140" x2="630" y2="140" stroke="#151B26" stroke-width="3"/>
+<line x1="30" y1="210" x2="630" y2="210" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="30" y1="280" x2="630" y2="280" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="30" y1="350" x2="630" y2="350" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="370" y1="30" x2="370" y2="420" stroke="#4A5464" stroke-width="1.5"/>
+<rect x="30" y="30" width="600" height="390" fill="none" stroke="#151B26" stroke-width="3"/>
+</svg>

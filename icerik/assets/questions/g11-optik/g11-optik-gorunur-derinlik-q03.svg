@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="900" height="480" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="480" fill="#FFFFFF"/>
+<line x1="40" y1="440" x2="860" y2="440" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<rect x="128" y="260" width="22" height="180" rx="0" fill="#C9C3B6" stroke="#151B26" stroke-width="3"/>
+<rect x="560" y="260" width="22" height="180" rx="0" fill="#C9C3B6" stroke="#151B26" stroke-width="3"/>
+<rect x="128" y="418" width="454" height="22" rx="0" fill="#C9C3B6" stroke="#151B26" stroke-width="3"/>
+<rect x="170" y="404" width="70" height="14" rx="5" fill="#D9A441" stroke="#151B26" stroke-width="2.5"/>
+<text x="205" y="385" font-size="36" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round" paint-order="stroke">para</text>
+<line x1="805" y1="149.8" x2="240" y2="404" stroke="#4A5464" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="10 8"/>
+<g transform="rotate(-24.2 845 131.8)"><path d="M879,131.8 Q845,95.8 811,131.8 Q845,167.8 879,131.8 Z" fill="#FFFFFF" stroke="#151B26" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="837" cy="131.8" r="9.0" fill="#151B26" stroke="#151B26" stroke-width="1"/></g>
+<text x="835" y="206.8" font-size="36" text-anchor="middle" fill="#151B26">göz</text>
+<text x="355" y="235" font-size="36" text-anchor="middle" fill="#151B26">opak bardak</text>
+</svg>

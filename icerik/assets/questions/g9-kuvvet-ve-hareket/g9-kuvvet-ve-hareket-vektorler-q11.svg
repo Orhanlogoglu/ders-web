@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="800" height="480" fill="#FFFFFF"/>
+<line x1="20.0" y1="20.0" x2="780.0" y2="20.0" stroke="#151B26" stroke-width="3"/>
+<line x1="20.0" y1="130.0" x2="780.0" y2="130.0" stroke="#151B26" stroke-width="3"/>
+<line x1="20.0" y1="194.0" x2="780.0" y2="194.0" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="20.0" y1="258.0" x2="780.0" y2="258.0" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="20.0" y1="322.0" x2="780.0" y2="322.0" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="20.0" y1="386.0" x2="780.0" y2="386.0" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="20.0" y1="450.0" x2="780.0" y2="450.0" stroke="#151B26" stroke-width="3"/>
+<line x1="20.0" y1="20.0" x2="20.0" y2="450.0" stroke="#151B26" stroke-width="3"/>
+<line x1="400.0" y1="20.0" x2="400.0" y2="450.0" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="780.0" y1="20.0" x2="780.0" y2="450.0" stroke="#151B26" stroke-width="3"/>
+<text x="210.0" y="66.8" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke" font-weight="700">Kuvvetler</text>
+<text x="210.0" y="110.5" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke" font-weight="700">arasındaki açı</text>
+<text x="590.0" y="66.8" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke" font-weight="700">Ölçülen</text>
+<text x="590.0" y="110.5" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke" font-weight="700">bileşke kuvvet</text>
+<text x="210.0" y="175.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">0°</text>
+<text x="590.0" y="175.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">10,0 N</text>
+<text x="210.0" y="239.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">60°</text>
+<text x="590.0" y="239.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">8,7 N</text>
+<text x="210.0" y="303.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">90°</text>
+<text x="590.0" y="303.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">7,1 N</text>
+<text x="210.0" y="367.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">120°</text>
+<text x="590.0" y="367.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">5,0 N</text>
+<text x="210.0" y="431.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">180°</text>
+<text x="590.0" y="431.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">0 N</text>
+</svg>

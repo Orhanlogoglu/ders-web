@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 574" width="900" height="574" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="574" fill="#FFFFFF"/>
+<rect x="20" y="20" width="860" height="122" rx="14" fill="#F4F5F7" stroke="#4A5464" stroke-width="2"/>
+<circle cx="70" cy="81" r="32" fill="#151B26" stroke="#151B26" stroke-width="2"/>
+<text x="70" y="95" font-size="38" text-anchor="middle" fill="#FFFFFF" font-weight="700">K</text>
+<text x="125" y="72" font-size="36" text-anchor="start" fill="#151B26">Yarı geçirgen aynadan yönlü, paralel ve</text>
+<text x="125" y="118" font-size="36" text-anchor="start" fill="#151B26">eş fazlı LASER ışını çıkar.</text>
+<rect x="20" y="158" width="860" height="122" rx="14" fill="#F4F5F7" stroke="#4A5464" stroke-width="2"/>
+<circle cx="70" cy="219" r="32" fill="#151B26" stroke="#151B26" stroke-width="2"/>
+<text x="70" y="233" font-size="38" text-anchor="middle" fill="#FFFFFF" font-weight="700">L</text>
+<text x="125" y="210" font-size="36" text-anchor="start" fill="#151B26">Dışarıdan enerji verilerek (pompalama)</text>
+<text x="125" y="256" font-size="36" text-anchor="start" fill="#151B26">atomların çoğu üst seviyeye çıkarılır.</text>
+<rect x="20" y="296" width="860" height="122" rx="14" fill="#F4F5F7" stroke="#4A5464" stroke-width="2"/>
+<circle cx="70" cy="357" r="32" fill="#151B26" stroke="#151B26" stroke-width="2"/>
+<text x="70" y="371" font-size="38" text-anchor="middle" fill="#FFFFFF" font-weight="700">M</text>
+<text x="125" y="348" font-size="36" text-anchor="start" fill="#151B26">Aynalar arasında ileri geri giden fotonlar</text>
+<text x="125" y="394" font-size="36" text-anchor="start" fill="#151B26">uyarılmış ışımayla sayıca artar.</text>
+<rect x="20" y="434" width="860" height="122" rx="14" fill="#F4F5F7" stroke="#4A5464" stroke-width="2"/>
+<circle cx="70" cy="495" r="32" fill="#151B26" stroke="#151B26" stroke-width="2"/>
+<text x="70" y="509" font-size="38" text-anchor="middle" fill="#FFFFFF" font-weight="700">N</text>
+<text x="125" y="486" font-size="36" text-anchor="start" fill="#151B26">Bazı atomlar kendiliğinden ışıma yaparak</text>
+<text x="125" y="532" font-size="36" text-anchor="start" fill="#151B26">ilk fotonları salar.</text>
+</svg>

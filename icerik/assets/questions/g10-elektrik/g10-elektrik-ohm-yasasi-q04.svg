@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="500" fill="#FFFFFF"/>
+<polyline points="230,250 800,250 800,440 230,440 230,250" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="193.0" y="331.0" width="74" height="28" fill="#FFFFFF"/>
+<line x1="195.0" y1="337.0" x2="265.0" y2="337.0" stroke="#151B26" stroke-width="4" stroke-linecap="butt"/>
+<line x1="212.0" y1="353.0" x2="248.0" y2="353.0" stroke="#151B26" stroke-width="11" stroke-linecap="butt"/>
+<text x="281.0" y="329.0" font-size="34" text-anchor="middle" fill="#151B26" font-weight="700">+</text>
+<text x="180" y="360" font-size="38" text-anchor="end" fill="#151B26">Üreteç</text>
+<circle cx="370" cy="250" r="34" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<text x="370" y="262.96" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">X</text>
+<polyline points="500,250 500,110 700,110 700,250" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="500" cy="250" r="8" fill="#151B26"/>
+<circle cx="700" cy="250" r="8" fill="#151B26"/>
+<rect x="545.0" y="231.0" width="110" height="38" rx="0" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<text x="600" y="326" font-size="40" text-anchor="middle" fill="#151B26"><tspan font-style="italic">R</tspan></text>
+<circle cx="600" cy="110" r="34" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<text x="600" y="122.96" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">Y</text>
+</svg>

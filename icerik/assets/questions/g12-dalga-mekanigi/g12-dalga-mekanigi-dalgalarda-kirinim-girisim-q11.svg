@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="470" fill="#FFFFFF"/>
+<rect x="20.0" y="25.0" width="860.0" height="115.0" fill="#F1EEE6"/>
+<text x="115.0" y="96.2" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">Deneme</text>
+<text x="290.0" y="96.2" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700"><tspan font-style="italic">f</tspan> (Hz)</text>
+<text x="450.0" y="96.2" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700"><tspan font-style="italic">w</tspan> (cm)</text>
+<text x="705.0" y="73.4" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">Aralıktan sonra</text>
+<text x="705.0" y="119.0" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">yayılma</text>
+<text x="115.0" y="188.7" font-size="38" text-anchor="middle" fill="#151B26">1</text>
+<text x="290.0" y="188.7" font-size="38" text-anchor="middle" fill="#151B26">10</text>
+<text x="450.0" y="188.7" font-size="38" text-anchor="middle" fill="#151B26">2</text>
+<text x="705.0" y="188.7" font-size="38" text-anchor="middle" fill="#151B26">Çok</text>
+<text x="115.0" y="258.7" font-size="38" text-anchor="middle" fill="#151B26">2</text>
+<text x="290.0" y="258.7" font-size="38" text-anchor="middle" fill="#151B26">10</text>
+<text x="450.0" y="258.7" font-size="38" text-anchor="middle" fill="#151B26">6</text>
+<text x="705.0" y="258.7" font-size="38" text-anchor="middle" fill="#151B26">Az</text>
+<line x1="20.0" y1="210.0" x2="880.0" y2="210.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="115.0" y="328.7" font-size="38" text-anchor="middle" fill="#151B26">3</text>
+<text x="290.0" y="328.7" font-size="38" text-anchor="middle" fill="#151B26">20</text>
+<text x="450.0" y="328.7" font-size="38" text-anchor="middle" fill="#151B26">2</text>
+<text x="705.0" y="328.7" font-size="38" text-anchor="middle" fill="#151B26">Orta</text>
+<line x1="20.0" y1="280.0" x2="880.0" y2="280.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="115.0" y="398.7" font-size="38" text-anchor="middle" fill="#151B26">4</text>
+<text x="290.0" y="398.7" font-size="38" text-anchor="middle" fill="#151B26">20</text>
+<text x="450.0" y="398.7" font-size="38" text-anchor="middle" fill="#151B26">6</text>
+<text x="705.0" y="398.7" font-size="38" text-anchor="middle" fill="#151B26">?</text>
+<line x1="20.0" y1="350.0" x2="880.0" y2="350.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="20.0" y1="140.0" x2="880.0" y2="140.0" stroke="#151B26" stroke-width="3" stroke-linecap="butt"/>
+<line x1="210.0" y1="25.0" x2="210.0" y2="420.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="370.0" y1="25.0" x2="370.0" y2="420.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="530.0" y1="25.0" x2="530.0" y2="420.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<rect x="20.0" y="25.0" width="860.0" height="395.0" fill="none" stroke="#151B26" stroke-width="3"/>
+</svg>

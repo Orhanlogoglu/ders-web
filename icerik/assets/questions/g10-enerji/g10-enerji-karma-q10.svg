@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="520" fill="#FFFFFF"/>
+<line x1="150" y1="50" x2="350" y2="50" stroke="#151B26" stroke-width="8" stroke-linecap="round"/>
+<line x1="250" y1="50" x2="37.9" y2="302.8" stroke="#4A5464" stroke-width="3" stroke-dasharray="10 8"/>
+<circle cx="37.9" cy="302.8" r="18" fill="#FFFFFF" stroke="#4A5464" stroke-width="3" stroke-dasharray="6 5"/>
+<line x1="250" y1="50" x2="250" y2="380" stroke="#151B26" stroke-width="3"/>
+<circle cx="250" cy="380" r="18" fill="#676B71" stroke="#151B26" stroke-width="3"/>
+<path d="M 37.9 302.8 A 330 330 0 0 0 250 380" fill="none" stroke="#4A5464" stroke-width="2" stroke-dasharray="4 6"/>
+<polyline points="205,350 205,420 295,420 295,350" fill="none" stroke="#A65A00" stroke-width="6"/>
+<text x="250" y="470" font-size="36" text-anchor="middle" fill="#151B26" >Işık kapısı</text>
+<line x1="57.9" y1="302.8" x2="400" y2="302.8" stroke="#4A5464" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="270" y1="380" x2="400" y2="380" stroke="#4A5464" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="385" y1="341.39733311463135" x2="385.0" y2="318.8" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/><polygon points="385,302.7946662292627 393.8,318.8 376.2,318.8" fill="#4A5464"/><line x1="385" y1="341.39733311463135" x2="385.0" y2="364.0" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/><polygon points="385,380 376.2,364.0 393.8,364.0" fill="#4A5464"/><text x="369" y="355.4" font-size="40" text-anchor="end" fill="#151B26" ><tspan font-style="italic">h</tspan></text>
+<text x="570.0" y="85.5" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" >Yükseklik</text><text x="570.0" y="131.1" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" ><tspan font-style="italic">h</tspan> (cm)</text>
+<text x="770.0" y="85.5" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" >Hız</text><text x="770.0" y="131.1" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" ><tspan font-style="italic">v</tspan> (m/s)</text>
+<text x="570.0" y="201.3" font-size="38" text-anchor="middle" fill="#151B26" >5</text>
+<text x="770.0" y="201.3" font-size="38" text-anchor="middle" fill="#151B26" >1</text>
+<text x="570.0" y="277.3" font-size="38" text-anchor="middle" fill="#151B26" >20</text>
+<text x="770.0" y="277.3" font-size="38" text-anchor="middle" fill="#151B26" >2</text>
+<text x="570.0" y="353.3" font-size="38" text-anchor="middle" fill="#151B26" >45</text>
+<text x="770.0" y="353.3" font-size="38" text-anchor="middle" fill="#151B26" >3</text>
+<text x="570.0" y="429.3" font-size="38" text-anchor="middle" fill="#151B26" >125</text>
+<text x="770.0" y="429.3" font-size="38" text-anchor="middle" fill="#A65A00" font-weight="700" >?</text>
+<line x1="470" y1="150" x2="870" y2="150" stroke="#151B26" stroke-width="3"/>
+<line x1="470" y1="226" x2="870" y2="226" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="470" y1="302" x2="870" y2="302" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="470" y1="378" x2="870" y2="378" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="670" y1="40" x2="670" y2="454" stroke="#4A5464" stroke-width="1.5"/>
+<rect x="470" y="40" width="400" height="414" fill="none" stroke="#151B26" stroke-width="3"/>
+</svg>

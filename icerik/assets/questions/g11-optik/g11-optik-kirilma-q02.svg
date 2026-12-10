@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="500" fill="#FFFFFF"/>
+<rect x="0" y="240" width="900" height="260" rx="0" fill="#E4EEF4" stroke="none" stroke-width="0"/>
+<line x1="0" y1="240" x2="900" y2="240" stroke="#4A6A80" stroke-width="3" stroke-linecap="butt"/>
+<line x1="450" y1="20" x2="450" y2="460" stroke="#4A5464" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="10 8"/>
+<line x1="226.4" y1="71.5" x2="450" y2="240" stroke="#CC1F3A" stroke-width="4" stroke-linecap="round"/>
+<polygon points="346.2,161.8 324.2,157.7 336.2,141.7" fill="#CC1F3A"/>
+<line x1="450" y1="240" x2="580" y2="465.2" stroke="#CC1F3A" stroke-width="4" stroke-linecap="round"/>
+<polygon points="520.0,361.2 501.3,348.9 518.7,338.9" fill="#CC1F3A"/>
+<path d="M382.1,188.8 A85,85 0 0 1 450.0,155.0" fill="none" stroke="#4A5464" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="394.2" y="141.4" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round" paint-order="stroke">53°</text>
+<path d="M500.0,326.6 A100,100 0 0 1 450.0,340.0" fill="none" stroke="#4A5464" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="497.9" y="432" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round" paint-order="stroke">30°</text>
+<text x="60" y="70" font-size="40" text-anchor="start" fill="#151B26">hava</text>
+<text x="60" y="450" font-size="40" text-anchor="start" fill="#151B26">plastik</text>
+</svg>

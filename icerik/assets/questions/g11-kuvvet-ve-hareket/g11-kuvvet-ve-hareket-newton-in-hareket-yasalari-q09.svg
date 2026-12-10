@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 230" width="900" height="230" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="230" fill="#FFFFFF"/>
+<text x="210" y="83.3" font-size="38" text-anchor="middle" fill="#151B26">Kütle (kg)</text>
+<text x="480" y="83.3" font-size="38" text-anchor="middle" fill="#151B26">1</text>
+<text x="640" y="83.3" font-size="38" text-anchor="middle" fill="#151B26">2</text>
+<text x="800" y="83.3" font-size="38" text-anchor="middle" fill="#151B26">3</text>
+<text x="210" y="173.3" font-size="38" text-anchor="middle" fill="#151B26">İvme (m/s²)</text>
+<text x="480" y="173.3" font-size="38" text-anchor="middle" fill="#151B26">6</text>
+<text x="640" y="173.3" font-size="38" text-anchor="middle" fill="#151B26">3</text>
+<text x="800" y="173.3" font-size="38" text-anchor="middle" fill="#151B26">2</text>
+<line x1="20" y1="115" x2="880" y2="115" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="400" y1="25" x2="400" y2="205" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="560" y1="25" x2="560" y2="205" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="720" y1="25" x2="720" y2="205" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<rect x="20" y="25" width="860" height="180" rx="0" fill="none" stroke="#151B26" stroke-width="3"/>
+</svg>

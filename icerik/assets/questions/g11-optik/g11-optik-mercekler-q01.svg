@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="440" fill="#FFFFFF"/>
+<line x1="30" y1="230" x2="870" y2="230" stroke="#4A5464" stroke-width="2.5" stroke-linecap="butt"/>
+<path d="M450,60 Q482,230 450,400 Q418,230 450,60 Z" fill="#E4EEF4" stroke="#151B26" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="280" cy="230" r="7" fill="#151B26"/>
+<text x="280" y="280" font-size="40" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round" paint-order="stroke">F</text>
+<circle cx="620" cy="230" r="7" fill="#151B26"/>
+<text x="620" y="280" font-size="40" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round" paint-order="stroke">F</text>
+<circle cx="110" cy="230" r="7" fill="#151B26"/>
+<text x="110" y="280" font-size="40" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round" paint-order="stroke">2F</text>
+<circle cx="790" cy="230" r="7" fill="#151B26"/>
+<text x="790" y="280" font-size="40" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round" paint-order="stroke">2F</text>
+<line x1="50" y1="130" x2="450" y2="130" stroke="#CC1F3A" stroke-width="4" stroke-linecap="round"/>
+<polygon points="260.0,130.0 240.0,140.0 240.0,120.0" fill="#CC1F3A"/>
+<text x="60" y="108" font-size="36" text-anchor="start" fill="#151B26">ışın</text>
+</svg>

@@ -1,4 +1,5 @@
-import { DERSLER, ders, dersOfSinif, siniflar, dizin, konu, mufredat, konuKonumu, kaynakSatiri, gorsel } from "./content.js";
+import { DERSLER, ders, dersOfSinif, siniflar, dizin, konu, mufredat, konuKonumu, kaynakSatiri, gorsel, bankaUnitesi } from "./content.js";
+import { sorulariSec, listeHtml, soruHtml, soruBaglan } from "./sorular.js";
 import { slaytCiz } from "./slides/index.js";
 import { satirIci, kac } from "./richtext.js";
 import { ac as geriBildirimAc } from "./geribildirim.js";
@@ -78,6 +79,14 @@ function sinifKartlari(d, liste) {
 }
 
 // ── Sınıf: üniteler (solda) ve seçili ünitenin konuları (sağda) ──
+/** Ünitenin soru bankası kartı (yoksa boş). */
+function bankaKarti(unite) {
+  const b = bankaUnitesi(unite.id, _dizin.banka ?? {});
+  if (!b) return "";
+  const n = Object.values(_dizin.banka[b]).reduce((a, c) => a + c, 0);
+  return `<a class="kart konu-satiri banka-karti" href="#/sorular/${unite.id}">${simge("questionmark.circle.fill", "banka-simge")}<b class="konu-ad">Soru bankası</b><small class="sayi">${n} soru</small></a>`;
+}
+
 function sinifSayfasi(d, sinif, uniteId) {
   const var_ = _dizin.konular;
   const secili = sinif.units.find((u) => u.id === uniteId) ?? sinif.units[0];
@@ -101,7 +110,7 @@ function sinifSayfasi(d, sinif, uniteId) {
       <nav class="unite-listesi" aria-label="Üniteler">${satirlar}</nav>
       <section class="unite-ayrinti" style="--alan:${alanRengi(secili.field)}">
         <h2 class="slayt-baslik-metin">${satirIci(secili.title)}</h2>
-        <div class="konu-listesi">${konular || '<p class="alt">Bu ünitede henüz web sürümünde konu yok.</p>'}</div></section>
+        <div class="konu-listesi">${konular || '<p class="alt">Bu ünitede henüz web sürümünde konu yok.</p>'}${bankaKarti(secili)}</div></section>
     </div></main>`;
 }
 
@@ -191,8 +200,87 @@ function kaynaklariYaz(kok) {
 }
 
 document.addEventListener("keydown", (e) => {
-  if (location.hash.startsWith("#/konu/") && !/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) konuSayfasi.klavye?.(e);
+  if (/^#\/(konu|soru)\//.test(location.hash) && !/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) konuSayfasi.klavye?.(e);
 });
+
+// ── Soru bankası ────────────────────────────────────────────────
+let banka = null; // { unite, secim, sorular } — liste ve soru ekranı aynı süzgeci paylaşır
+async function uniteBilgisi(uniteId) {
+  const m = await mufredat();
+  for (const sinif of m.grades) for (const unite of sinif.units) if (unite.id === uniteId) return { sinif, unite };
+  return null;
+}
+async function bankaHazirla(uniteId) {
+  _dizin ??= await dizin();
+  const konum = await uniteBilgisi(uniteId);
+  const b = konum && bankaUnitesi(uniteId, _dizin.banka ?? {});
+  if (!b) return null;
+  if (banka?.unite !== uniteId) {
+    const var_ = _dizin.banka[b];
+    const konular = konum.unite.topics.map((t) => {
+      const ad = konum.unite.id !== b && t.id.startsWith(konum.unite.id) ? b + t.id.slice(konum.unite.id.length) : t.id;
+      return { ad, baslik: t.title };
+    }).filter((k) => var_[k.ad]);
+    const karma = var_.karma ? [{ ad: "karma", baslik: "Ünite karması" }] : [];
+    banka = { unite: uniteId, b, konum, konular: [...konular, ...karma], secim: { dosyalar: new Set(), zorluk: new Set(), tur: new Set() }, sorular: [] };
+  }
+  banka.sorular = await sorulariSec(b, banka.konular.map((k) => k.ad), banka.secim);
+  return banka;
+}
+async function bankaSayfasi(uniteId) {
+  const k = await bankaHazirla(uniteId);
+  if (!k) return ciz(`<main class="ekran"><header class="ust">${daireDugme("chevron.left", "Geri", 'href="#/"')}<div class="ust-metin"><h1>Soru bankası yok</h1><p>Bu ünite için soru bankası henüz web sürümünde yok.</p></div></header></main>`, null, "acik-zemin");
+  const d = dersOfSinif(k.konum.sinif.id);
+  const geri = `#/ders/${d.id}/${k.konum.sinif.id}/${uniteId}`;
+  const goster = () => {
+    uygulama.querySelector(".banka-icerik").innerHTML = listeHtml({ unite: uniteId, konular: k.konular, secim: k.secim, sorular: k.sorular, bankaUnitesi: k.b });
+    uygulama.querySelectorAll(".secim").forEach((bt) => bt.addEventListener("click", async () => {
+      const grup = { dosya: k.secim.dosyalar, zorluk: k.secim.zorluk, tur: k.secim.tur }[bt.dataset.grup];
+      const v = bt.dataset.grup === "zorluk" ? +bt.dataset.deger : bt.dataset.deger;
+      grup.has(v) ? grup.delete(v) : grup.add(v);
+      k.sorular = await sorulariSec(k.b, k.konular.map((x) => x.ad), k.secim);
+      goster();
+    }));
+  };
+  ciz(`<main class="ekran sinif-ekrani banka-ekrani" style="--alan:${alanRengi(k.konum.unite.field)}">
+    <header class="ust">${daireDugme("chevron.left", "Ünite", `href="${geri}"`)}
+      <div class="ust-metin"><h1 class="orta">Soru bankası</h1><p class="program">${kac(k.konum.sinif.title)} · ${satirIci(k.konum.unite.title)}</p></div></header>
+    <div class="banka-icerik"></div></main>`, d.renk, "acik-zemin");
+  goster();
+}
+async function soruSayfasi(uniteId, indeks) {
+  const k = await bankaHazirla(uniteId);
+  if (!k || !k.sorular.length) return location.replace(`#/sorular/${uniteId}`);
+  const n = k.sorular.length, i = Math.max(0, Math.min(n - 1, indeks));
+  const { q, dosya } = k.sorular[i];
+  const d = dersOfSinif(k.konum.sinif.id), alan = k.konum.unite.field;
+  const geri = `#/sorular/${uniteId}`;
+  const konuAdi = k.konular.find((x) => x.ad === dosya)?.baslik ?? "";
+  ciz(`<div class="sunum-zemin"><div class="sunum" style="--alan:${alanRengi(alan)}">
+    <header class="sunum-ust">${daireDugme("xmark", "Soru listesi", `href="${geri}"`)}
+      <span class="sunum-simge">${simge("questionmark.circle.fill")}</span><span class="sunum-baslik">${satirIci(konuAdi)}</span>
+      <span class="sunum-ek"><button class="kapsul" data-islem="geri-bildirim">${simge("pencil")}<span>Geri bildirim</span></button></span></header>
+    <div class="sahne"><article class="slayt tur-bankaSorusu">${soruHtml(q, k.b)}</article></div>
+    <footer class="sunum-alt">
+      <button class="ok-dugme" data-git="${i - 1}" aria-label="Önceki soru" ${i === 0 ? "disabled" : ""}>${ok("sol")}</button>
+      <div class="ilerleme" role="status"><span class="sayac"><span class="gercek">Soru ${i + 1} / ${n}</span></span></div>
+      <button class="ok-dugme birincil" data-git="${i + 1}" aria-label="Sonraki soru" ${i === n - 1 ? "disabled" : ""}>${ok("sag")}</button></footer></div></div>`, d.renk, "sunum-sayfasi");
+  kanca?.temizle?.();
+  kanca = soruBaglan(uygulama.querySelector(".slayt"), q);
+  uygulama.querySelector('[data-islem="geri-bildirim"]').addEventListener("click", () => geriBildirimAc({
+    ders: d.ad, sinif: k.konum.sinif.title, konu: `Soru bankası: ${konuAdi}`, slayt: i + 1, toplam: n,
+    baslik: q.id, adres: location.href,
+  }));
+  const git = (j) => {
+    if (j > i && kanca?.ileri?.()) return;
+    if (j < i && kanca?.geri?.()) return;
+    if (j >= 0 && j < n) location.hash = `#/soru/${uniteId}/${j}`; };
+  uygulama.querySelectorAll("[data-git]").forEach((b) => b.addEventListener("click", () => git(+b.dataset.git)));
+  konuSayfasi.klavye = (e) => {
+    if (e.key === "ArrowRight" || e.key === "PageDown") git(i + 1);
+    if (e.key === "ArrowLeft" || e.key === "PageUp") git(i - 1);
+  };
+}
 
 // ── Yönlendirme ─────────────────────────────────────────────────
 async function yonlendir() {
@@ -201,6 +289,8 @@ async function yonlendir() {
   try {
     if (tur === "ders") await dersSayfasi(a, b, c);
     else if (tur === "konu") await konuSayfasi(a, +(b ?? 0) || 0);
+    else if (tur === "sorular") await bankaSayfasi(a);
+    else if (tur === "soru") await soruSayfasi(a, +(b ?? 0) || 0);
     else await anaSayfa();
   } catch (e) {
     console.error(e);

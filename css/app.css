@@ -393,3 +393,31 @@ dialog.geribildirim::backdrop { background: #0006; }
 
 .sim-okumalar div b { white-space:nowrap; }
 .denetim[hidden] { display:none; }
+
+/* soru bankası */
+.banka-ekrani .banka-icerik { display: grid; gap: var(--m); margin-top: var(--m); }
+.banka-suzgec { display: grid; gap: var(--s); }
+.suzgec-satir { display: flex; gap: var(--s); align-items: baseline; flex-wrap: wrap; }
+.suzgec-satir > b { flex: none; min-width: 4.5em; font-size: var(--f-ikincil); color: var(--yazi2); }
+.kapsullar { display: flex; flex-wrap: wrap; gap: var(--xs, 8px); }
+.kapsul.secim { cursor: pointer; }
+.kapsul.secim.secili { background: var(--alan, var(--vurgu)); color: #fff; border-color: transparent; }
+.banka-sayi { margin: 0; color: var(--yazi2); font-size: var(--f-ikincil); }
+.soru-listesi { display: grid; gap: var(--s); }
+.soru-satiri { display: flex; align-items: center; gap: var(--s); text-decoration: none; color: inherit; }
+.soru-ozet { flex: 1; min-width: 0; line-height: 1.3; }
+.soru-etiket { display: flex; align-items: center; gap: var(--s); flex: none; color: var(--yazi2); }
+.banka-karti .banka-simge { color: var(--alan, var(--vurgu)); font-size: var(--f-govde); }
+.tur-bankaSorusu .soru-ust { display: flex; gap: var(--s); align-items: center; }
+.tur-bankaSorusu .soru-tur { color: var(--yazi2); font-size: var(--f-ikincil); }
+.soru-hikaye { padding: var(--kart-ic); line-height: 1.4; }
+.soru-hikaye p { margin: 0; } .soru-hikaye p + p { margin-top: var(--s); }
+.onculler { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.onculler li { display: flex; gap: var(--s); } .onculler b { flex: none; min-width: 2.2em; }
+.soru-kok { margin: 0; font-weight: 600; line-height: 1.35; }
+.soru-sekil { margin: 0; text-align: center; } .soru-sekil img { max-width: 100%; max-height: 42vh; background: #fff; border-radius: var(--yaricap, 14px); }
+.secenek.dogru { border-color: var(--dogru); background: color-mix(in srgb, var(--dogru) 12%, var(--yuzey)); }
+.secenek.yanlis { border-color: var(--kuvvet); background: color-mix(in srgb, var(--kuvvet) 12%, var(--yuzey)); }
+.secenek:disabled { opacity: 1; cursor: default; }
+.soru-geri { margin: 0; line-height: 1.35; }
+.soru-geri.gizli { display: none; }

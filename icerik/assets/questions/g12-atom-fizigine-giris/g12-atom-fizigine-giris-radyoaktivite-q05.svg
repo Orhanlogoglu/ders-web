@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 250" width="1100" height="250" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="1100" height="250" fill="#FFFFFF"/>
+<rect x="20.0" y="50.0" width="190.0" height="150.0" rx="14" fill="#E8EEF5" stroke="#151B26" stroke-width="3"/>
+<text x="116.0" y="117.8" font-size="44" text-anchor="end" fill="#151B26">238</text>
+<text x="116.0" y="163.2" font-size="44" text-anchor="end" fill="#151B26">92</text>
+<text x="120.0" y="150.0" font-size="62" text-anchor="start" fill="#151B26" font-weight="700">U</text>
+<line x1="218.0" y1="125.0" x2="276.0" y2="125.0" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<polygon points="292.0,125.0 272.0,135.0 272.0,115.0" fill="#151B26" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="255.0" y="105.0" font-size="44" text-anchor="middle" fill="#151B26" font-weight="700">1</text>
+<rect x="300.0" y="50.0" width="190.0" height="150.0" rx="14" fill="#E8EEF5" stroke="#151B26" stroke-width="3"/>
+<text x="396.0" y="117.8" font-size="44" text-anchor="end" fill="#151B26">234</text>
+<text x="396.0" y="163.2" font-size="44" text-anchor="end" fill="#151B26">90</text>
+<text x="400.0" y="150.0" font-size="62" text-anchor="start" fill="#151B26" font-weight="700">Th</text>
+<line x1="498.0" y1="125.0" x2="556.0" y2="125.0" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<polygon points="572.0,125.0 552.0,135.0 552.0,115.0" fill="#151B26" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="535.0" y="105.0" font-size="44" text-anchor="middle" fill="#151B26" font-weight="700">2</text>
+<rect x="580.0" y="50.0" width="190.0" height="150.0" rx="14" fill="#E8EEF5" stroke="#151B26" stroke-width="3"/>
+<text x="676.0" y="117.8" font-size="44" text-anchor="end" fill="#151B26">234</text>
+<text x="676.0" y="163.2" font-size="44" text-anchor="end" fill="#151B26">91</text>
+<text x="680.0" y="150.0" font-size="62" text-anchor="start" fill="#151B26" font-weight="700">Pa</text>
+<line x1="778.0" y1="125.0" x2="836.0" y2="125.0" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<polygon points="852.0,125.0 832.0,135.0 832.0,115.0" fill="#151B26" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="815.0" y="105.0" font-size="44" text-anchor="middle" fill="#151B26" font-weight="700">3</text>
+<rect x="860.0" y="50.0" width="190.0" height="150.0" rx="14" fill="#E8EEF5" stroke="#151B26" stroke-width="3"/>
+<text x="956.0" y="117.8" font-size="44" text-anchor="end" fill="#151B26">234</text>
+<text x="956.0" y="163.2" font-size="44" text-anchor="end" fill="#151B26">92</text>
+<text x="960.0" y="150.0" font-size="62" text-anchor="start" fill="#151B26" font-weight="700">U</text>
+</svg>

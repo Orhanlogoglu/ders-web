@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="900" height="480" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="480" fill="#FFFFFF"/>
+<circle cx="330.0" cy="280.0" r="150.0" fill="#E8E3D6" stroke="#151B26" stroke-width="5"/>
+<circle cx="330.0" cy="280.0" r="14.0" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<circle cx="330.0" cy="280.0" r="5" fill="#151B26"/>
+<line x1="330.0" y1="130.0" x2="620.0" y2="130.0" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="600.0" y1="130.0" x2="764.0" y2="130.0" stroke="#CC1F3A" stroke-width="7" stroke-linecap="round"/>
+<polygon points="790.0,130.0 764.0,143.0 764.0,117.0" fill="#CC1F3A"/>
+<text x="700.0" y="100.0" font-size="40" text-anchor="middle" fill="#CC1F3A"><tspan font-style="italic">F</tspan> = 10 N</text>
+<line x1="314.0" y1="280.0" x2="180.0" y2="280.0" stroke="#4A5464" stroke-width="4" stroke-linecap="round" stroke-dasharray="12 8"/>
+<text x="292.0" y="256.0" font-size="40" text-anchor="middle" fill="#151B26"><tspan font-style="italic">r</tspan> = 0,2 m</text>
+</svg>

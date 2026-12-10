@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="500" fill="#FFFFFF"/>
+<text x="250.0" y="84.4" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">Su tesisatı</text>
+<text x="650.0" y="84.4" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">Elektrik devresi</text>
+<text x="250.0" y="156.4" font-size="40" text-anchor="middle" fill="#151B26">Pompa</text>
+<text x="650.0" y="156.4" font-size="40" text-anchor="middle" fill="#151B26">Üreteç</text>
+<text x="250.0" y="228.4" font-size="40" text-anchor="middle" fill="#151B26">Basınç farkı</text>
+<text x="650.0" y="228.4" font-size="40" text-anchor="middle" fill="#151B26">Elektrik akımı</text>
+<text x="250.0" y="300.4" font-size="40" text-anchor="middle" fill="#151B26">Vana</text>
+<text x="650.0" y="300.4" font-size="40" text-anchor="middle" fill="#151B26">Anahtar</text>
+<text x="250.0" y="372.4" font-size="40" text-anchor="middle" fill="#151B26">Dar boru</text>
+<text x="650.0" y="372.4" font-size="40" text-anchor="middle" fill="#151B26">Direnç</text>
+<text x="250.0" y="444.4" font-size="40" text-anchor="middle" fill="#151B26">Su çarkı</text>
+<text x="650.0" y="444.4" font-size="40" text-anchor="middle" fill="#151B26">Lamba</text>
+<line x1="50" y1="106" x2="850" y2="106" stroke="#151B26" stroke-width="3" stroke-linecap="butt"/>
+<line x1="50" y1="178" x2="850" y2="178" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="50" y1="250" x2="850" y2="250" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="50" y1="322" x2="850" y2="322" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="50" y1="394" x2="850" y2="394" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="450" y1="34" x2="450" y2="466" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<rect x="50" y="34" width="800" height="432" rx="0" fill="none" stroke="#151B26" stroke-width="3"/>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 364" width="840" height="364" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="840" height="364" fill="#FFFFFF"/>
+<text x="195.0" y="85.3" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" >Saat</text>
+<text x="435.0" y="85.3" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" >9</text>
+<text x="585.0" y="85.3" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" >12</text>
+<text x="735.0" y="85.3" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" >15</text>
+<text x="195.0" y="159.5" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" >Güneşli günde</text><text x="195.0" y="205.1" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" >güç (W)</text>
+<text x="435.0" y="182.3" font-size="38" text-anchor="middle" fill="#151B26" >40</text>
+<text x="585.0" y="182.3" font-size="38" text-anchor="middle" fill="#151B26" >80</text>
+<text x="735.0" y="182.3" font-size="38" text-anchor="middle" fill="#151B26" >50</text>
+<text x="195.0" y="269.5" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" >Bulutlu günde</text><text x="195.0" y="315.1" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" >güç (W)</text>
+<text x="435.0" y="292.3" font-size="38" text-anchor="middle" fill="#151B26" >15</text>
+<text x="585.0" y="292.3" font-size="38" text-anchor="middle" fill="#151B26" >25</text>
+<text x="735.0" y="292.3" font-size="38" text-anchor="middle" fill="#151B26" >10</text>
+<line x1="30" y1="114" x2="810" y2="114" stroke="#151B26" stroke-width="3"/>
+<line x1="30" y1="224" x2="810" y2="224" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="360" y1="30" x2="360" y2="334" stroke="#151B26" stroke-width="3"/>
+<line x1="510" y1="30" x2="510" y2="334" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="660" y1="30" x2="660" y2="334" stroke="#4A5464" stroke-width="1.5"/>
+<rect x="30" y="30" width="780" height="304" fill="none" stroke="#151B26" stroke-width="3"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="500" fill="#FFFFFF"/>
+<polygon points="300,50 300,450 700,450" fill="#E4EEF4" stroke="#4A6A80" stroke-width="3.5" stroke-linejoin="round"/>
+<polyline points="326,450 326,424 300,424" fill="none" stroke="#4A5464" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="60" y1="200" x2="300" y2="200" stroke="#CC1F3A" stroke-width="4" stroke-linecap="round"/>
+<polygon points="190.0,200.0 170.0,210.0 170.0,190.0" fill="#CC1F3A"/>
+<path d="M342.4,92.4 A60,60 0 0 1 300.0,110.0" fill="none" stroke="#4A5464" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="336.4" y="150.4" font-size="36" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round" paint-order="stroke">45°</text>
+<path d="M625.0,450.0 A75,75 0 0 1 647.0,397.0" fill="none" stroke="#4A5464" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="593.8" y="418.6" font-size="36" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round" paint-order="stroke">45°</text>
+<text x="70" y="178" font-size="36" text-anchor="start" fill="#151B26">ışın</text>
+</svg>

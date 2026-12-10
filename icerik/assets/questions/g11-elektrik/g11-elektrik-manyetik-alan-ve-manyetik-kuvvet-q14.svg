@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="520" fill="#FFFFFF"/>
+<rect x="40.0" y="90.0" width="120.0" height="340.0" rx="0" fill="#F3C9CF" stroke="#151B26" stroke-width="4"/>
+<rect x="740.0" y="90.0" width="120.0" height="340.0" rx="0" fill="#C9DAF3" stroke="#151B26" stroke-width="4"/>
+<text x="100.0" y="275.0" font-size="48" text-anchor="middle" fill="#151B26" font-weight="bold">N</text>
+<text x="800.0" y="275.0" font-size="48" text-anchor="middle" fill="#151B26" font-weight="bold">S</text>
+<line x1="190.0" y1="120.0" x2="694.0" y2="120.0" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<polygon points="710.0,120.0 690.0,110.0 690.0,130.0" fill="#4A5464" stroke="none" stroke-width="0"/>
+<line x1="190.0" y1="400.0" x2="694.0" y2="400.0" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<polygon points="710.0,400.0 690.0,390.0 690.0,410.0" fill="#4A5464" stroke="none" stroke-width="0"/>
+<text x="450.0" y="100.0" font-size="40" text-anchor="middle" fill="#4A5464"><tspan font-weight="bold">B</tspan></text>
+<path d="M320,170 L320,350 L580,350 L580,170 Z" fill="none" stroke="#151B26" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="320.0,278.0 334.0,250.0 306.0,250.0" fill="#CC1F3A" stroke="none" stroke-width="0"/>
+<polygon points="462.0,350.0 434.0,336.0 434.0,364.0" fill="#CC1F3A" stroke="none" stroke-width="0"/>
+<polygon points="580.0,242.0 566.0,270.0 594.0,270.0" fill="#CC1F3A" stroke="none" stroke-width="0"/>
+<polygon points="438.0,170.0 466.0,184.0 466.0,156.0" fill="#CC1F3A" stroke="none" stroke-width="0"/>
+<text x="296.0" y="165.0" font-size="40" text-anchor="end" fill="#151B26">K</text>
+<text x="296.0" y="385.0" font-size="40" text-anchor="end" fill="#151B26">L</text>
+<text x="604.0" y="385.0" font-size="40" text-anchor="start" fill="#151B26">M</text>
+<text x="604.0" y="165.0" font-size="40" text-anchor="start" fill="#151B26">P</text>
+<text x="450.0" y="270.0" font-size="34" text-anchor="middle" fill="#CC1F3A">akım</text>
+</svg>

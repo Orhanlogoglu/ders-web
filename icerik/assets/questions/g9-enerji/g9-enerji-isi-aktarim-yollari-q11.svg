@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 930 461" width="930" height="461" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="930" height="461" fill="#FFFFFF"/>
+<rect x="20.0" y="20.0" width="890.0" height="117.0" fill="#F2EFE8" stroke="none" stroke-width="0"/>
+<line x1="20.0" y1="137.0" x2="910.0" y2="137.0" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="20.0" y1="213.0" x2="910.0" y2="213.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="20.0" y1="289.0" x2="910.0" y2="289.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="20.0" y1="365.0" x2="910.0" y2="365.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="200.0" y1="20.0" x2="200.0" y2="441.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="410.0" y1="20.0" x2="410.0" y2="441.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="630.0" y1="20.0" x2="630.0" y2="441.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="20.0" y="20.0" width="890.0" height="421.0" fill="none" stroke="#151B26" stroke-width="3"/>
+<text x="110.0" y="91.8" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">Termos</text>
+<text x="305.0" y="69.0" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">Cidarlar</text>
+<text x="305.0" y="114.6" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">arası</text>
+<text x="520.0" y="69.0" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">Gümüş</text>
+<text x="520.0" y="114.6" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">kaplama</text>
+<text x="770.0" y="69.0" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">3 saat sonra</text>
+<text x="770.0" y="114.6" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">sıcaklık</text>
+<text x="110.0" y="188.3" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">K</text>
+<text x="305.0" y="188.3" font-size="38" text-anchor="middle" fill="#151B26">boşluk</text>
+<text x="520.0" y="188.3" font-size="38" text-anchor="middle" fill="#151B26">var</text>
+<text x="770.0" y="188.3" font-size="38" text-anchor="middle" fill="#151B26">70 °C</text>
+<text x="110.0" y="264.3" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">L</text>
+<text x="305.0" y="264.3" font-size="38" text-anchor="middle" fill="#151B26">boşluk</text>
+<text x="520.0" y="264.3" font-size="38" text-anchor="middle" fill="#151B26">yok</text>
+<text x="770.0" y="264.3" font-size="38" text-anchor="middle" fill="#151B26">62 °C</text>
+<text x="110.0" y="340.3" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">M</text>
+<text x="305.0" y="340.3" font-size="38" text-anchor="middle" fill="#151B26">hava</text>
+<text x="520.0" y="340.3" font-size="38" text-anchor="middle" fill="#151B26">var</text>
+<text x="770.0" y="340.3" font-size="38" text-anchor="middle" fill="#151B26">50 °C</text>
+<text x="110.0" y="416.3" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">N</text>
+<text x="305.0" y="416.3" font-size="38" text-anchor="middle" fill="#151B26">hava</text>
+<text x="520.0" y="416.3" font-size="38" text-anchor="middle" fill="#151B26">yok</text>
+<text x="770.0" y="416.3" font-size="38" text-anchor="middle" fill="#151B26">45 °C</text>
+</svg>

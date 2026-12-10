@@ -732,5 +732,173 @@
 "slayt": 13,
 "soru": 4
 }
+},
+"banka": {
+"g10-dalgalar": {
+"g10-dalgalar-dalgalarin-siniflandirilmasi": 13,
+"g10-dalgalar-dalgalarin-temel-kavramlari": 16,
+"g10-dalgalar-dalgalarin-yayilma-suratini": 15,
+"g10-dalgalar-periyodik-hareketler": 14,
+"g10-dalgalar-rezonans-ve-deprem": 12,
+"g10-dalgalar-su-dalgalarinda-yansima": 12,
+"karma": 10
+},
+"g10-elektrik": {
+"g10-elektrik-basit-elektrik-devreleri": 12,
+"g10-elektrik-direnclerin-baglanmasi": 16,
+"g10-elektrik-elektrik-akimi": 12,
+"g10-elektrik-elektrik-akiminin": 12,
+"g10-elektrik-ohm-yasasi": 14,
+"g10-elektrik-topraklamanin-onemi": 12,
+"g10-elektrik-ureteclerin-baglanmasi": 12,
+"karma": 10
+},
+"g10-enerji": {
+"g10-enerji-enerji-bicimleri": 12,
+"g10-enerji-enerji-kaynaklari": 12,
+"g10-enerji-is-enerji-ve-guc": 19,
+"g10-enerji-mekanik-enerji": 17,
+"karma": 10
+},
+"g10-kuvvet-ve-hareket": {
+"g10-kuvvet-ve-hareket-bir-boyutta-sabit-ivmeli-hareket": 16,
+"g10-kuvvet-ve-hareket-sabit-hizli-hareket": 16,
+"karma": 10
+},
+"g11-elektrik": {
+"g11-elektrik-elektriksel-kuvvet": 23,
+"g11-elektrik-induksiyon-akimi": 19,
+"g11-elektrik-manyetik-alan-ve-manyetik-kuvvet": 24,
+"g11-elektrik-transformatorler": 19,
+"karma": 10
+},
+"g11-kuvvet-ve-hareket": {
+"g11-kuvvet-ve-hareket-duzgun-cembersel-hareket": 19,
+"g11-kuvvet-ve-hareket-iki-boyutta-sabit-ivmeli-hareket": 19,
+"g11-kuvvet-ve-hareket-limit-hiz": 12,
+"g11-kuvvet-ve-hareket-newton-in-hareket-yasalari": 26,
+"g11-kuvvet-ve-hareket-serbest-dusme": 15,
+"g11-kuvvet-ve-hareket-surtunme-kuvveti": 16,
+"karma": 10
+},
+"g11-optik": {
+"g11-optik-duzlem-aynalar": 14,
+"g11-optik-fiber-optik": 12,
+"g11-optik-gorunur-derinlik": 13,
+"g11-optik-isik-siddeti-isik-akisi": 17,
+"g11-optik-kirilma": 15,
+"g11-optik-kuresel-aynalar": 16,
+"g11-optik-mercekler": 16,
+"g11-optik-prizmalar": 12,
+"karma": 10
+},
+"g12-atom-fizigine-giris": {
+"g12-atom-fizigine-giris-atom-kavraminin-tarihsel": 13,
+"g12-atom-fizigine-giris-buyuk-patlama-ve-evrenin-olusumu": 14,
+"g12-atom-fizigine-giris-radyoaktivite": 16,
+"karma": 10
+},
+"g12-basit-harmonik": {
+"g12-basit-harmonik-basit-harmonik-hareket": 24,
+"karma": 10
+},
+"g12-cembersel-hareket": {
+"g12-cembersel-hareket-acisal-momentum": 19,
+"g12-cembersel-hareket-donerek-oteleme-hareketi": 14,
+"g12-cembersel-hareket-duzgun-cembersel-hareket": 14,
+"g12-cembersel-hareket-kepler-kanunlari": 15,
+"g12-cembersel-hareket-kutle-cekim-kuvveti": 16,
+"karma": 10
+},
+"g12-dalga-mekanigi": {
+"g12-dalga-mekanigi-dalgalarda-kirinim-girisim": 27,
+"g12-dalga-mekanigi-elektromanyetik-dalgalar": 15,
+"karma": 10
+},
+"g12-modern-fizigin": {
+"g12-modern-fizigin-goruntuleme-teknolojileri": 16,
+"g12-modern-fizigin-laser-isinlari": 13,
+"g12-modern-fizigin-nanoteknoloji": 12,
+"g12-modern-fizigin-super-iletkenler": 13,
+"g12-modern-fizigin-yari-iletken-teknolojisi": 12,
+"karma": 10
+},
+"g12-modern-fizik": {
+"g12-modern-fizik-compton-sacilmasi-ve-de-broglie": 13,
+"g12-modern-fizik-fotoelektrik-olayi": 19,
+"g12-modern-fizik-kuantum-fizigine-giris": 12,
+"g12-modern-fizik-ozel-gorelilik": 13,
+"karma": 10
+},
+"g9-akiskanlar": {
+"g9-akiskanlar-acik-hava-basinci": 13,
+"g9-akiskanlar-basinc": 15,
+"g9-akiskanlar-bernoulli-ilkesi": 13,
+"g9-akiskanlar-kaldirma-kuvveti": 24,
+"g9-akiskanlar-sivilarda-basinc": 18,
+"karma": 10
+},
+"g9-enerji": {
+"g9-enerji-hal-degisimi": 14,
+"g9-enerji-ic-enerji-isi-ve-sicaklik": 12,
+"g9-enerji-isi-aktarim-yollari": 13,
+"g9-enerji-isi-iletim-hizi": 16,
+"g9-enerji-isi-oz-isi-isi-sigasi": 16,
+"g9-enerji-isil-denge": 20,
+"karma": 10
+},
+"g9-fizik-bilimi": {
+"g9-fizik-bilimi-fizik-bilimi-ile-ilgili-kariyer": 12,
+"g9-fizik-bilimi-fizik-bilimi": 13,
+"g9-fizik-bilimi-fizik-bilimine-yon-verenler": 12,
+"g9-fizik-bilimi-fizik-biliminin-alt-dallari": 12,
+"karma": 10
+},
+"g9-kuvvet-ve-hareket": {
+"g9-kuvvet-ve-hareket-dogadaki-temel-kuvvetler": 12,
+"g9-kuvvet-ve-hareket-hareket-ve-hareket-turleri": 23,
+"g9-kuvvet-ve-hareket-skaler-ve-vektorel-nicelikler": 12,
+"g9-kuvvet-ve-hareket-temel-ve-turetilmis-nicelikler": 13,
+"g9-kuvvet-ve-hareket-vektorler": 26,
+"karma": 10
+},
+"m9-algoritma-ve-bilisim": {
+"karma": 10,
+"m9-algoritma-algoritmik-dusunme": 20,
+"m9-algoritma-mantik-baglaclari": 20
+},
+"m9-eslik-ve-benzerlik": {
+"karma": 10,
+"m9-eslik-geometrik-donusumler": 20,
+"m9-eslik-tales-oklid-pisagor": 20,
+"m9-eslik-ucgenlerde-eslik-ve-benzerlik": 20
+},
+"m9-geometrik-sekiller": {
+"karma": 10,
+"m9-geometri-ucgen-esitsizligi": 20,
+"m9-geometri-ucgende-acilar": 20
+},
+"m9-istatistiksel-arastirma": {
+"karma": 10,
+"m9-istatistik-dagilim-ve-standart-sapma": 20,
+"m9-istatistik-veri-toplama-ve-temsil": 20
+},
+"m9-nicelikler-ve-degisimler": {
+"karma": 10,
+"m9-nicelikler-dogrusal-denklem-ve-esitsizlikler": 20,
+"m9-nicelikler-dogrusal-fonksiyonlar": 20,
+"m9-nicelikler-mutlak-deger-fonksiyonu": 20
+},
+"m9-sayilar": {
+"karma": 10,
+"m9-sayilar-gercek-sayilar-ve-araliklar": 20,
+"m9-sayilar-ozdeslikler": 20,
+"m9-sayilar-uslu-ve-koklu-ifadeler": 20
+},
+"m9-veriden-olasiliga": {
+"karma": 10,
+"m9-olasilik-deneysel-ve-teorik": 20,
+"m9-olasilik-ornek-uzay": 20
+}
 }
 }

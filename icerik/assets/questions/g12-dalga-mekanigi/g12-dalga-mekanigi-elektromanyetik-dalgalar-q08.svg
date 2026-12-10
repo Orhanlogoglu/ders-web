@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="440" fill="#FFFFFF"/>
+<rect x="25.0" y="30.0" width="850.0" height="120.0" fill="#F1EEE6"/>
+<text x="265.0" y="104.4" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">Termometrenin yeri</text>
+<text x="690.0" y="80.4" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">Sıcaklık</text>
+<text x="690.0" y="128.4" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">artışı (°C)</text>
+<text x="265.0" y="200.4" font-size="40" text-anchor="middle" fill="#151B26">Mor bölge</text>
+<text x="690.0" y="200.4" font-size="40" text-anchor="middle" fill="#151B26">1,0</text>
+<text x="265.0" y="272.4" font-size="40" text-anchor="middle" fill="#151B26">Kırmızı bölge</text>
+<text x="690.0" y="272.4" font-size="40" text-anchor="middle" fill="#151B26">2,5</text>
+<line x1="25.0" y1="222.0" x2="875.0" y2="222.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="265.0" y="344.4" font-size="40" text-anchor="middle" fill="#151B26">Kırmızının ötesi</text>
+<text x="690.0" y="344.4" font-size="40" text-anchor="middle" fill="#151B26">3,0</text>
+<line x1="25.0" y1="294.0" x2="875.0" y2="294.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="265.0" y="416.4" font-size="40" text-anchor="middle" fill="#151B26">Gölge</text>
+<text x="690.0" y="416.4" font-size="40" text-anchor="middle" fill="#151B26">0,0</text>
+<line x1="25.0" y1="366.0" x2="875.0" y2="366.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="25.0" y1="150.0" x2="875.0" y2="150.0" stroke="#151B26" stroke-width="3" stroke-linecap="butt"/>
+<line x1="505.0" y1="30.0" x2="505.0" y2="438.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<rect x="25.0" y="30.0" width="850.0" height="408.0" fill="none" stroke="#151B26" stroke-width="3"/>
+</svg>

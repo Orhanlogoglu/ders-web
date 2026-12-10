@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 450" width="900" height="450" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="450" fill="#FFFFFF"/>
+<text x="170.0" y="99.4" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">Düzenek</text>
+<text x="420.0" y="76.4" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">Bir kütle</text>
+<text x="420.0" y="122.4" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">(g)</text>
+<text x="700.0" y="76.4" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">Eksene</text>
+<text x="700.0" y="122.4" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">uzaklık (cm)</text>
+<text x="170.0" y="189.4" font-size="40" text-anchor="middle" fill="#151B26">K</text>
+<text x="420.0" y="189.4" font-size="40" text-anchor="middle" fill="#151B26">100</text>
+<text x="700.0" y="189.4" font-size="40" text-anchor="middle" fill="#151B26">10</text>
+<text x="170.0" y="259.4" font-size="40" text-anchor="middle" fill="#151B26">L</text>
+<text x="420.0" y="259.4" font-size="40" text-anchor="middle" fill="#151B26">100</text>
+<text x="700.0" y="259.4" font-size="40" text-anchor="middle" fill="#151B26">20</text>
+<text x="170.0" y="329.4" font-size="40" text-anchor="middle" fill="#151B26">M</text>
+<text x="420.0" y="329.4" font-size="40" text-anchor="middle" fill="#151B26">200</text>
+<text x="700.0" y="329.4" font-size="40" text-anchor="middle" fill="#151B26">10</text>
+<text x="170.0" y="399.4" font-size="40" text-anchor="middle" fill="#151B26">N</text>
+<text x="420.0" y="399.4" font-size="40" text-anchor="middle" fill="#151B26">300</text>
+<text x="700.0" y="399.4" font-size="40" text-anchor="middle" fill="#151B26">20</text>
+<line x1="60.0" y1="140.0" x2="840.0" y2="140.0" stroke="#151B26" stroke-width="3" stroke-linecap="butt"/>
+<line x1="60.0" y1="210.0" x2="840.0" y2="210.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="60.0" y1="280.0" x2="840.0" y2="280.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="60.0" y1="350.0" x2="840.0" y2="350.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="280.0" y1="30.0" x2="280.0" y2="420.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="560.0" y1="30.0" x2="560.0" y2="420.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<rect x="60.0" y="30.0" width="780.0" height="390.0" rx="0" fill="none" stroke="#151B26" stroke-width="3"/>
+</svg>

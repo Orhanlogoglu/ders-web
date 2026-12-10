@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="500" fill="#FFFFFF"/>
+<line x1="250" y1="70" x2="650" y2="70" stroke="#151B26" stroke-width="8" stroke-linecap="round"/>
+<line x1="20" y1="480" x2="880" y2="480" stroke="#151B26" stroke-width="3"/>
+<path d="M 257.2 299.8 A 300 300 0 0 0 642.8 299.8" fill="none" stroke="#4A5464" stroke-width="3" stroke-dasharray="10 8"/>
+<line x1="450" y1="70" x2="257.2" y2="299.8" stroke="#4A5464" stroke-width="4" stroke-dasharray="10 8"/>
+<rect x="225.2" y="293.8" width="64" height="14" rx="4" fill="#4A5464"/>
+<text x="217.2" y="313.8" font-size="42" text-anchor="end" fill="#151B26" font-weight="700" >K</text>
+<line x1="450" y1="70" x2="450.0" y2="370.0" stroke="#151B26" stroke-width="4"/>
+<rect x="418.0" y="364.0" width="64" height="14" rx="4" fill="#151B26"/>
+<text x="450" y="440" font-size="42" text-anchor="middle" fill="#151B26" font-weight="700" >L</text>
+<line x1="450" y1="70" x2="642.8" y2="299.8" stroke="#4A5464" stroke-width="4" stroke-dasharray="10 8"/>
+<rect x="610.8" y="293.8" width="64" height="14" rx="4" fill="#4A5464"/>
+<text x="682.8" y="313.8" font-size="42" text-anchor="start" fill="#151B26" font-weight="700" >M</text>
+<circle cx="450" cy="70" r="8" fill="#151B26"/>
+</svg>

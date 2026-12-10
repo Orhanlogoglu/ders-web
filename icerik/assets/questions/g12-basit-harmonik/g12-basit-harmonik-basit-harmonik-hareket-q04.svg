@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 370" width="860" height="370" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="860" height="370" fill="#FFFFFF"/>
+<text x="205.0" y="85.3" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">Top</text>
+<text x="455.0" y="85.3" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">K</text>
+<text x="605.0" y="85.3" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">L</text>
+<text x="755.0" y="85.3" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">M</text>
+<text x="205.0" y="169.3" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">Kütle (g)</text>
+<text x="455.0" y="169.3" font-size="38" text-anchor="middle" fill="#151B26">50</text>
+<text x="605.0" y="169.3" font-size="38" text-anchor="middle" fill="#151B26">100</text>
+<text x="755.0" y="169.3" font-size="38" text-anchor="middle" fill="#151B26">200</text>
+<text x="205.0" y="246.5" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">10 salınımın</text>
+<text x="205.0" y="292.1" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">süresi (s)</text>
+<text x="455.0" y="269.3" font-size="38" text-anchor="middle" fill="#151B26">14,0</text>
+<text x="605.0" y="269.3" font-size="38" text-anchor="middle" fill="#151B26">14,0</text>
+<text x="755.0" y="269.3" font-size="38" text-anchor="middle" fill="#151B26">14,0</text>
+<line x1="30.0" y1="114.0" x2="830.0" y2="114.0" stroke="#151B26" stroke-width="3" stroke-linecap="butt"/>
+<line x1="30.0" y1="198.0" x2="830.0" y2="198.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="380.0" y1="30.0" x2="380.0" y2="340.0" stroke="#151B26" stroke-width="3" stroke-linecap="butt"/>
+<line x1="530.0" y1="30.0" x2="530.0" y2="340.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="680.0" y1="30.0" x2="680.0" y2="340.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<rect x="30.0" y="30.0" width="800.0" height="310.0" rx="0" fill="none" stroke="#151B26" stroke-width="3"/>
+</svg>

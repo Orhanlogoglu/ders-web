@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1010 520" width="1010" height="520" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="1010" height="520" fill="#FFFFFF"/>
+<line x1="20" y1="470" x2="990" y2="470" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<rect x="790" y="355" width="195" height="115" fill="#DCD7CB" stroke="#151B26" stroke-width="3"/>
+<path d="M170,470 L300,470 C380,470 390,150 470,150 C550,150 560,440 640,440 C720,440 730,355 790,355 L985,355" fill="none" stroke="#151B26" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="120" y1="150" x2="470" y2="150" stroke="#676B71" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 8"/>
+<line x1="120" y1="310.0" x2="120.0" y2="161.2" stroke="#676B71" stroke-width="3" stroke-linecap="butt"/>
+<polygon points="120.0,150.0 126.1,162.6 113.9,162.6" fill="#676B71"/>
+<line x1="120" y1="310.0" x2="120.0" y2="458.8" stroke="#676B71" stroke-width="3" stroke-linecap="butt"/>
+<polygon points="120.0,470.0 113.9,457.4 126.1,457.4" fill="#676B71"/>
+<text x="135" y="322" font-size="40" text-anchor="start" fill="#151B26">20 m</text>
+<line x1="812" y1="412.5" x2="812.0" y2="366.2" stroke="#676B71" stroke-width="3" stroke-linecap="butt"/>
+<polygon points="812.0,355.0 818.1,367.6 805.9,367.6" fill="#676B71"/>
+<line x1="812" y1="412.5" x2="812.0" y2="458.8" stroke="#676B71" stroke-width="3" stroke-linecap="butt"/>
+<polygon points="812.0,470.0 805.9,457.4 818.1,457.4" fill="#676B71"/>
+<text x="830" y="428" font-size="40" text-anchor="start" fill="#151B26">7,2 m</text>
+<text x="880" y="250" font-size="40" text-anchor="middle" fill="#151B26">Bitiş</text>
+<line x1="830" y1="327" x2="935.6" y2="327.0" stroke="#0066E6" stroke-width="5" stroke-linecap="butt"/>
+<polygon points="950.0,327.0 933.8,334.8 933.8,319.2" fill="#0066E6"/>
+<text x="880" y="305" font-size="40" text-anchor="middle" fill="#0066E6">en az 9 m/s</text>
+<rect x="180" y="438" width="52" height="26" rx="6" fill="#4A5464"/>
+<circle cx="192" cy="465" r="6" fill="#151B26"/>
+<circle cx="220" cy="465" r="6" fill="#151B26"/>
+<line x1="236" y1="451" x2="283.2" y2="451.0" stroke="#0066E6" stroke-width="5" stroke-linecap="butt"/>
+<polygon points="296.0,451.0 281.6,458.0 281.6,444.0" fill="#0066E6"/>
+<text x="175" y="420" font-size="40" text-anchor="start" fill="#0066E6"><tspan font-style="italic">v</tspan>₀ = ?</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" width="1000" height="520" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="1000" height="520" fill="#FFFFFF"/>
+<text x="600.0" y="52.0" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">Kaynaklara göre pay</text>
+<text x="384.0" y="136.0" font-size="40" text-anchor="end" fill="#151B26">Radon</text>
+<rect x="400.0" y="102.0" width="480.0" height="50.0" rx="0" fill="#676B71" stroke="#676B71" stroke-width="1"/>
+<text x="894.0" y="142.0" font-size="40" text-anchor="start" fill="#151B26" font-weight="700">%40</text>
+<text x="384.0" y="218.0" font-size="40" text-anchor="end" fill="#151B26">Tıbbi görüntüleme</text>
+<rect x="400.0" y="184.0" width="240.0" height="50.0" rx="0" fill="#676B71" stroke="#676B71" stroke-width="1"/>
+<text x="654.0" y="224.0" font-size="40" text-anchor="start" fill="#151B26" font-weight="700">%20</text>
+<text x="384.0" y="300.0" font-size="40" text-anchor="end" fill="#151B26">Kozmik ışınlar</text>
+<rect x="400.0" y="266.0" width="180.0" height="50.0" rx="0" fill="#676B71" stroke="#676B71" stroke-width="1"/>
+<text x="594.0" y="306.0" font-size="40" text-anchor="start" fill="#151B26" font-weight="700">%15</text>
+<text x="384.0" y="382.0" font-size="40" text-anchor="end" fill="#151B26">Toprak ve yapılar</text>
+<rect x="400.0" y="348.0" width="180.0" height="50.0" rx="0" fill="#676B71" stroke="#676B71" stroke-width="1"/>
+<text x="594.0" y="388.0" font-size="40" text-anchor="start" fill="#151B26" font-weight="700">%15</text>
+<text x="384.0" y="464.0" font-size="40" text-anchor="end" fill="#151B26">Besinler</text>
+<rect x="400.0" y="430.0" width="120.0" height="50.0" rx="0" fill="#676B71" stroke="#676B71" stroke-width="1"/>
+<text x="534.0" y="470.0" font-size="40" text-anchor="start" fill="#151B26" font-weight="700">%10</text>
+<line x1="400.0" y1="90.0" x2="400.0" y2="500.0" stroke="#151B26" stroke-width="3" stroke-linecap="butt"/>
+</svg>

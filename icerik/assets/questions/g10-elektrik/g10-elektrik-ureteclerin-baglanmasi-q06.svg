@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="520" fill="#FFFFFF"/>
+<polyline points="170,120 760,120 760,430 170,430 170,120" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="330,120 330,430" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="330" cy="120" r="8" fill="#151B26"/>
+<circle cx="330" cy="430" r="8" fill="#151B26"/>
+<polyline points="490,120 490,430" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="490" cy="120" r="8" fill="#151B26"/>
+<circle cx="490" cy="430" r="8" fill="#151B26"/>
+<rect x="133.0" y="261.0" width="74" height="28" fill="#FFFFFF"/>
+<line x1="135.0" y1="267.0" x2="205.0" y2="267.0" stroke="#151B26" stroke-width="4" stroke-linecap="butt"/>
+<line x1="152.0" y1="283.0" x2="188.0" y2="283.0" stroke="#151B26" stroke-width="11" stroke-linecap="butt"/>
+<text x="221.0" y="259.0" font-size="30" text-anchor="middle" fill="#151B26" font-weight="700">+</text>
+<text x="214" y="330" font-size="38" text-anchor="start" fill="#151B26">1,5 V</text>
+<rect x="293.0" y="261.0" width="74" height="28" fill="#FFFFFF"/>
+<line x1="295.0" y1="267.0" x2="365.0" y2="267.0" stroke="#151B26" stroke-width="4" stroke-linecap="butt"/>
+<line x1="312.0" y1="283.0" x2="348.0" y2="283.0" stroke="#151B26" stroke-width="11" stroke-linecap="butt"/>
+<text x="381.0" y="259.0" font-size="30" text-anchor="middle" fill="#151B26" font-weight="700">+</text>
+<text x="374" y="330" font-size="38" text-anchor="start" fill="#151B26">1,5 V</text>
+<rect x="453.0" y="261.0" width="74" height="28" fill="#FFFFFF"/>
+<line x1="455.0" y1="267.0" x2="525.0" y2="267.0" stroke="#151B26" stroke-width="4" stroke-linecap="butt"/>
+<line x1="472.0" y1="283.0" x2="508.0" y2="283.0" stroke="#151B26" stroke-width="11" stroke-linecap="butt"/>
+<text x="541.0" y="259.0" font-size="30" text-anchor="middle" fill="#151B26" font-weight="700">+</text>
+<text x="534" y="330" font-size="38" text-anchor="start" fill="#151B26">1,5 V</text>
+<rect x="741.0" y="220.0" width="38" height="110" rx="0" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<text x="725" y="289" font-size="40" text-anchor="end" fill="#151B26"><tspan font-style="italic">R</tspan></text>
+</svg>
