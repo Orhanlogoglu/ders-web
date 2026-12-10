@@ -18,6 +18,7 @@ export const DENEYLER = {
   hydraulicLift: () => import("./deneyler/hydraulicLift.js"),
   travelingWave: () => import("./deneyler/travelingWave.js"),
   rippleDiffraction: () => import("./deneyler/rippleDiffraction.js"),
+  twoSourceInterference: () => import("./deneyler/twoSourceInterference.js"),
 };
 
 export const deneyVarMi = (kimlik) => Object.hasOwn(DENEYLER, kimlik);
