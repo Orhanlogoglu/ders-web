@@ -1,0 +1,9 @@
+// Deney modu olan simülasyonların kaydı (Swift ExperimentRegistry). Yeni deney: deneyler/<kimlik>.js yazılır ve buraya bir satır eklenir.
+// Anahtar simülasyon kimliğidir (slayttaki "simulation"); değer deney modülünü tembel yükler.
+export const DENEYLER = {
+  simplePendulum: () => import("./deneyler/simplePendulum.js"),
+  springPendulum: () => import("./deneyler/springPendulum.js"),
+};
+
+export const deneyVarMi = (kimlik) => Object.hasOwn(DENEYLER, kimlik);
+export const deneyYukle = (kimlik) => DENEYLER[kimlik]();

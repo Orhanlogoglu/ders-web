@@ -15,7 +15,10 @@
 //   ayarSurumu (herhangi bir ayar değişince artar; "tur"u yeniden başlatmak için izleyin), yerel ({} ; sahneye özel durum), ata(id, değer).
 //   ayarlar: tür "dugme" ({id, ad, tur:"dugme"}): basılınca durum.deger[id] artar (anlık eylem; ör. "Ölçüm al").
 // Slayttaki `start` nesnesi, aynı kimlikli ayarların başlangıç değeridir.
+// Deney modu: modülde `export const deneyId = "<kimlik>"` varsa ya da simülasyon kimliği deney/kayit.js'te kayıtlıysa üstte "Serbest | Deney" anahtarı çıkar;
+//   Deney'de serbest kontroller yerine deney kabuğu (js/deney/arayuz.js) görünür; kabuk tembel yüklenir.
 import { satirIci, kac } from "../richtext.js";
+import { deneyVarMi } from "../deney/kayit.js";
 
 export const SIM_W = 640, SIM_H = 420;
 const HIZLAR = [0.25, 0.5, 1, 2];
@@ -23,15 +26,16 @@ const azHareketMi = () => matchMedia("(prefers-reduced-motion: reduce)").matches
 const say = (v, ond = 2) => String(+Number(v).toFixed(ond)).replace(".", ",").replace("-", "−");
 
 export function simulasyonHtml() {
-  return `<div class="sim"><div class="sim-sahne"><canvas class="sim-tuval" width="${SIM_W}" height="${SIM_H}"></canvas></div>
-    <div class="sim-yan"><div class="sim-formuller"></div><div class="sim-denetimler"></div><div class="sim-okumalar"></div><div class="sim-zaman"></div></div></div>`;
+  return `<div class="sim-kap"><div class="sim-mod" role="group" aria-label="Mod" hidden><button class="secili" data-mod="serbest" aria-pressed="true">Serbest</button><button data-mod="deney" aria-pressed="false">Deney</button></div>
+    <div class="sim"><div class="sim-sahne"><canvas class="sim-tuval" width="${SIM_W}" height="${SIM_H}"></canvas></div>
+    <div class="sim-yan"><div class="sim-formuller"></div><div class="sim-denetimler"></div><div class="sim-okumalar"></div><div class="sim-zaman"></div></div><div class="sim-deney" hidden></div></div></div>`;
 }
 
 export function simulasyonBaglan(kok, s) {
   const tuval = kok.querySelector(".sim-tuval"), ctx = tuval.getContext("2d");
   const dpr = Math.min(window.devicePixelRatio || 1, 2);
   tuval.width = SIM_W * dpr; tuval.height = SIM_H * dpr;
-  let modul = null, ham = null, calisiyor = true, hiz = 1, t = 0, son = performance.now(), surum = 0, hata = false;
+  let modul = null, deney = null, deneyde = false, ham = null, calisiyor = true, hiz = 1, t = 0, son = performance.now(), surum = 0, hata = false;
   const deger = {}, yerel = {};
   const az = azHareketMi();
   const durum = { deger, yerel, azHareket: az, get t() { return t; }, get hiz() { return hiz; }, get calisiyor() { return calisiyor; }, set calisiyor(v) { calisiyor = !!v; const b = kok.querySelector('[data-z="oynat"]'); if (b) b.textContent = calisiyor ? "Duraklat" : "Oynat"; }, // modül durum.calisiyor = false ile oynatmayı durdurabilir (Swift'te "kaydırıcı oynatmayı durdurur")
@@ -73,11 +77,31 @@ export function simulasyonBaglan(kok, s) {
     if (m.zamanli) zamanKur();
     if (m.baslangicDuraklat) durum.calisiyor = false; // Swift'te duraklı açılan simülasyonlar
     if (m.isaretci) isaretciKur(m);
+    modKur(m.deneyId ?? s.simulation);
     yenile(); son = performance.now(); ham = requestAnimationFrame(dongu);
   }).catch((e) => {
     console.error(e);
     kok.querySelector(".sim-sahne").innerHTML = `<div class="yer-tutucu-kutu"><strong>Bu simülasyon henüz web sürümünde yok</strong><span>iPad uygulamasında görülebilir (${kac(s.simulation)}).</span></div>`;
   });
+
+  // Serbest | Deney anahtarı (deney/kayit.js'te kayıtlı simülasyonlarda); deney kabuğu ilk açılışta tembel yüklenir.
+  function modKur(deneyKimligi) {
+    if (!deneyVarMi(deneyKimligi)) return;
+    const mod = kok.querySelector(".sim-mod"), kap = kok.querySelector(".sim-deney"), sim = kok.querySelector(".sim");
+    mod.hidden = false;
+    mod.addEventListener("click", async (e) => {
+      const b = e.target.closest("button[data-mod]"); if (!b) return;
+      deneyde = b.dataset.mod === "deney";
+      mod.querySelectorAll("button").forEach((x) => { x.classList.toggle("secili", x === b); x.setAttribute("aria-pressed", String(x === b)); });
+      sim.classList.toggle("deney-modu", deneyde); kap.hidden = !deneyde;
+      if (deneyde && !deney) {
+        deney = {}; // yükleme sürerken ikinci tıklama tekrar yüklemesin
+        try { deney = await (await import("../deney/arayuz.js")).deneyAc(kap, deneyKimligi); }
+        catch (err) { console.error(err); deney = null; kap.innerHTML = `<div class="yer-tutucu-kutu"><strong>Deney modu yüklenemedi</strong></div>`; }
+      }
+      if (!deneyde) son = performance.now();
+    });
+  }
 
   function zamanKur() {
     const z = kok.querySelector(".sim-zaman");
@@ -104,6 +128,7 @@ export function simulasyonBaglan(kok, s) {
   function dongu(simdi) {
     if (!kok.isConnected) return;
     const dt = Math.min((simdi - son) / 1000, 0.1); son = simdi;
+    if (deneyde) { ham = requestAnimationFrame(dongu); return; } // Deney modunda serbest sahne durur
     if (modul.zamanli && calisiyor && !az) t += dt * hiz;
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     ctx.clearRect(0, 0, SIM_W, SIM_H);
@@ -111,7 +136,7 @@ export function simulasyonBaglan(kok, s) {
     if (modul.okumalar && modul.zamanli && calisiyor) yenile?.();
     ham = requestAnimationFrame(dongu);
   }
-  return { temizle() { cancelAnimationFrame(ham); } };
+  return { temizle() { cancelAnimationFrame(ham); deney?.temizle?.(); } };
 }
 
 function denetimHtml(a) {
