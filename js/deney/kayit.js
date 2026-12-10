@@ -8,6 +8,7 @@ export const DENEYLER = {
   newtonsSecondLaw: () => import("./deneyler/newtonsSecondLaw.js"),
   constantVelocityMotion: () => import("./deneyler/constantVelocityMotion.js"),
   constantAccelerationMotion: () => import("./deneyler/constantAccelerationMotion.js"),
+  energyConservation: () => import("./deneyler/energyConservation.js"),
 };
 
 export const deneyVarMi = (kimlik) => Object.hasOwn(DENEYLER, kimlik);
