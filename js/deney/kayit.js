@@ -3,6 +3,7 @@
 export const DENEYLER = {
   simplePendulum: () => import("./deneyler/simplePendulum.js"),
   springPendulum: () => import("./deneyler/springPendulum.js"),
+  freeFall: () => import("./deneyler/freeFall.js"),
 };
 
 export const deneyVarMi = (kimlik) => Object.hasOwn(DENEYLER, kimlik);
