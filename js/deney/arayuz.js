@@ -318,10 +318,16 @@ function grafikSvg({ genislik: W, nokta, uyum, xEtiket, yEtiket }) {
   const gx = (v) => sol + ((v - xe.alan[0]) / (xe.alan[1] - xe.alan[0])) * (W - sol - sag);
   const gy = (v) => H - alt - ((v - ye.alan[0]) / (ye.alan[1] - ye.alan[0])) * (H - alt - ust);
   const f = (v) => +v.toFixed(2);
+  // Tik etiketleri: adım küçükse (örn. 0,0025) ondalık sayısı adıma göre artar; "0 0 0" görünmez.
+  const hane = (isaret) => {
+    const adim = isaret.length > 1 ? Math.abs(isaret[1] - isaret[0]) : 0;
+    return adim > 0 ? Math.min(6, Math.max(2, Math.ceil(-Math.log10(adim) + 1e-9))) : 2;
+  };
+  const xHane = hane(xe.isaretler), yHane = hane(ye.isaretler);
   const dikey = xe.isaretler.map((v) => `<line class="dn-izgara" x1="${f(gx(v))}" x2="${f(gx(v))}" y1="${f(ust)}" y2="${f(H - alt)}"/>`).join("");
   const yatay = ye.isaretler.map((v) => `<line class="dn-izgara" x1="${f(sol)}" x2="${f(W - sag)}" y1="${f(gy(v))}" y2="${f(gy(v))}"/>`).join("");
-  const xEt = xe.isaretler.map((v) => `<text class="dn-et" x="${f(gx(v))}" y="${f(H - alt + yazi * 1.3)}" text-anchor="middle">${sayiTR(v, 2)}</text>`).join("");
-  const yEt = ye.isaretler.map((v) => `<text class="dn-et" x="${f(sol - 8)}" y="${f(gy(v) + yazi * 0.35)}" text-anchor="end">${sayiTR(v, 2)}</text>`).join("");
+  const xEt = xe.isaretler.map((v) => `<text class="dn-et" x="${f(gx(v))}" y="${f(H - alt + yazi * 1.3)}" text-anchor="middle">${sayiTR(v, xHane)}</text>`).join("");
+  const yEt = ye.isaretler.map((v) => `<text class="dn-et" x="${f(sol - 8)}" y="${f(gy(v) + yazi * 0.35)}" text-anchor="end">${sayiTR(v, yHane)}</text>`).join("");
   // Eksenler: gövde + dolu üçgen uç (ArrowGeometry: uç uzunluğu 4,5, yarı genişliği 2,6 × kalınlık).
   const kal = 2.5, uzun = 4.5 * kal, yarim = 2.6 * kal;
   const xEksen = gy(ye.alan[0]), yEksen = gx(xe.alan[0]), xSon = W - 4, ySon = ust - 14;
