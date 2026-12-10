@@ -49,6 +49,7 @@ const ICERIK = {
   flame: L("M12 21.5c-4 0-6.5-2.8-6.5-6.2 0-3 2-4.8 3.2-6.8.8 1.4 1.3 2 2 2.3 0-3.5 1-6.5 3.5-8.3.2 3.2 3 5 4.3 8.5 1.2 3.2-.5 10.5-6.5 10.5z"),
   flask: L("M9.5 3h5M10 3v6.5L4.5 19a2 2 0 0 0 1.7 3h11.6a2 2 0 0 0 1.7-3L14 9.5V3") + L("M7.5 15h9"),
   // Arayüz
+  "doc.richtext": `<path d="M6.5 3h7.2L18 7.3V20a1 1 0 01-1 1H6.5a1 1 0 01-1-1V4a1 1 0 011-1z"/><path d="M13.5 3v4.5H18"/><path d="M8.5 12.5h7M8.5 15.5h7M8.5 18h4"/>`,
   "chevron.left": `<path d="M15 4.5L7.5 12l7.5 7.5" stroke-width="2.6"/>`,
   "chevron.down": `<path d="M4.5 9L12 16.5 19.5 9" stroke-width="2.6"/>`,
   xmark: `<path d="M5 5l14 14M19 5L5 19" stroke-width="2.6"/>`,

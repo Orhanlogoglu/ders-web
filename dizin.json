@@ -862,6 +862,21 @@
 "g9-kuvvet-ve-hareket-vektorler": 26,
 "karma": 10
 },
+"m10-analitik": {
+"karma": 10,
+"m10-analitik-dogru": 20,
+"m10-analitik-nokta": 20
+},
+"m10-olasilik": {
+"karma": 10,
+"m10-olasilik-kosullu-ve-bayes": 20
+},
+"m10-sayma-algoritma": {
+"karma": 10,
+"m10-algoritma-cebirsel-islemler": 20,
+"m10-sayma-kombinasyon-binom": 20,
+"m10-sayma-permutasyon": 20
+},
 "m9-algoritma-ve-bilisim": {
 "karma": 10,
 "m9-algoritma-algoritmik-dusunme": 20,

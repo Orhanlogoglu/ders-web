@@ -423,3 +423,14 @@ dialog.geribildirim::backdrop { background: #0006; }
 .soru-geri.gizli { display: none; }
 
 .geribildirim-yuzer { position: fixed; right: var(--kenar-boy, 24px); bottom: var(--s, 16px); z-index: 20; box-shadow: 0 6px 18px rgba(0,0,0,.14); background: var(--yuzey, #fff); cursor: pointer; }
+
+/* müfredat belgesi */
+.belge-ekrani { display: grid; gap: var(--m); align-content: start; }
+.belge-suzgec { display: grid; gap: var(--s); }
+.kapsul.secim { text-decoration: none; }
+.belge-baslik { margin: 0; color: var(--yazi2); line-height: 1.35; }
+.belge-dugmeler { display: flex; gap: var(--s); flex-wrap: wrap; }
+.belge-dugmeler .dugme { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; }
+.belge-onizleme { width: 100%; height: min(75vh, 900px); border: var(--cizgi) solid var(--kenar); border-radius: var(--yaricap, 14px); background: #fff; }
+.belge-kaynak { margin: 0; font-size: var(--f-ikincil); color: var(--yazi2); }
+@media (max-width: 700px) { .belge-onizleme { display: none; } }

@@ -1,4 +1,5 @@
 import { DERSLER, ders, dersOfSinif, siniflar, dizin, konu, mufredat, konuKonumu, kaynakSatiri, gorsel, bankaUnitesi } from "./content.js";
+import { belgeHtml } from "./belgeler.js";
 import { sorulariSec, listeHtml, soruHtml, soruBaglan } from "./sorular.js";
 import { slaytCiz } from "./slides/index.js";
 import { satirIci, kac } from "./richtext.js";
@@ -64,7 +65,7 @@ async function anaSayfa() {
       <i class="ders-serit"></i></a>`;
   }).join("");
   ciz(`<main class="ekran giris">
-    <header class="ust">${uygulamaIsareti()}<div class="ust-metin"><h1>Dersler</h1><p>Bir ders seçin</p></div></header>
+    <header class="ust">${uygulamaIsareti()}<div class="ust-metin"><h1>Dersler</h1><p>Bir ders seçin</p></div>${daireDugme("doc.richtext", "Müfredat belgesi", 'href="#/belgeler"')}</header>
     <div class="kart-dizisi">${kartlar}</div></main>`, null, "acik-zemin");
 }
 
@@ -124,6 +125,15 @@ function sinifSayfasi(d, sinif, uniteId) {
         <h2 class="slayt-baslik-metin">${satirIci(secili.title)}</h2>
         <div class="konu-listesi">${konular || '<p class="alt">Bu ünitede henüz web sürümünde konu yok.</p>'}${bankaKarti(secili)}</div></section>
     </div></main>`;
+}
+
+async function belgeSayfasi(dersId, belgeId) {
+  const id = ders(dersId) ? dersId : (sonDers() ?? "fizik");
+  const d = ders(id);
+  ciz(`<main class="ekran belge-ekrani">
+    <header class="ust">${daireDugme("chevron.left", "Geri", `href="${ders(dersId) ? `#/ders/${d.id}` : "#/"}"`)}
+      <div class="ust-metin"><h1 class="orta">Müfredat belgesi</h1><p class="program">MEB öğretim programları</p></div></header>
+    ${belgeHtml(DERSLER, id, belgeId)}</main>`, d.renk, "acik-zemin");
 }
 
 async function dersSayfasi(dersId, sinifId, uniteId) {
@@ -301,6 +311,7 @@ async function yonlendir() {
   try {
     if (tur === "ders") await dersSayfasi(a, b, c);
     else if (tur === "konu") await konuSayfasi(a, +(b ?? 0) || 0);
+    else if (tur === "belgeler") await belgeSayfasi(a, b)
     else if (tur === "sorular") await bankaSayfasi(a);
     else if (tur === "soru") await soruSayfasi(a, +(b ?? 0) || 0);
     else await anaSayfa();
