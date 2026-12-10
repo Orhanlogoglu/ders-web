@@ -766,9 +766,9 @@
 "karma": 10
 },
 "g11-elektrik": {
-"g11-elektrik-elektriksel-kuvvet": 45,
+"g11-elektrik-elektriksel-kuvvet": 49,
 "g11-elektrik-induksiyon-akimi": 19,
-"g11-elektrik-manyetik-alan-ve-manyetik-kuvvet": 24,
+"g11-elektrik-manyetik-alan-ve-manyetik-kuvvet": 41,
 "g11-elektrik-transformatorler": 19,
 "karma": 10
 },

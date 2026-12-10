@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 372" width="560" height="372" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="560" height="372" fill="#FFFFFF"/>
+<line x1="70" y1="100" x2="180" y2="100" stroke="#DCD7CB" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 8"/>
+<circle cx="70" cy="100" r="30" fill="#FFFFFF" stroke="#151B26" stroke-width="5"/>
+<circle cx="70" cy="100" r="8" fill="#151B26" stroke="#151B26" stroke-width="1"/>
+<text x="70" y="54" font-size="40" text-anchor="middle" fill="#151B26"><tspan font-style="italic">I</tspan></text>
+<circle cx="180" cy="100" r="9" fill="#151B26" stroke="#151B26" stroke-width="1"/>
+<text x="180" y="70" font-size="40" text-anchor="middle" fill="#151B26" font-weight="bold">P</text>
+<line x1="70" y1="170" x2="180" y2="170" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="70" y1="158" x2="70" y2="182" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<line x1="180" y1="158" x2="180" y2="182" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<text x="125" y="158" font-size="40" text-anchor="middle" fill="#4A5464"><tspan font-style="italic">d</tspan></text>
+<line x1="70" y1="270" x2="510" y2="270" stroke="#DCD7CB" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 8"/>
+<circle cx="70" cy="270" r="30" fill="#FFFFFF" stroke="#151B26" stroke-width="5"/>
+<circle cx="70" cy="270" r="8" fill="#151B26" stroke="#151B26" stroke-width="1"/>
+<text x="70" y="224" font-size="40" text-anchor="middle" fill="#151B26">2<tspan font-style="italic">I</tspan></text>
+<circle cx="510" cy="270" r="9" fill="#151B26" stroke="#151B26" stroke-width="1"/>
+<text x="510" y="240" font-size="40" text-anchor="middle" fill="#151B26" font-weight="bold">R</text>
+<line x1="70" y1="340" x2="510" y2="340" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="70" y1="328" x2="70" y2="352" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<line x1="510" y1="328" x2="510" y2="352" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<text x="290" y="328" font-size="40" text-anchor="middle" fill="#4A5464">4<tspan font-style="italic">d</tspan></text>
+</svg>

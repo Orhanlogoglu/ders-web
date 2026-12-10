@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 556" width="830" height="556" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="830" height="556" fill="#FFFFFF"/>
+<rect x="70" y="16" width="140" height="14" fill="#EFEBE2" stroke="#4A5464" stroke-width="3"/>
+<line x1="80" y1="16" x2="66" y2="0" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="110" y1="16" x2="96" y2="0" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="140" y1="16" x2="126" y2="0" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="170" y1="16" x2="156" y2="0" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="200" y1="16" x2="186" y2="0" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<polyline points="140,50 154,55.0 126,65.0 154,75.0 126,85.0 154,95.0 126,105.0 140,120" fill="none" stroke="#151B26" stroke-width="3" stroke-linejoin="round"/>
+<line x1="140" y1="120" x2="140" y2="140" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<rect x="108" y="140" width="64" height="50" fill="#EFEBE2" stroke="#151B26" stroke-width="3"/>
+<rect x="108" y="190" width="64" height="50" fill="#C9CDD3" stroke="#151B26" stroke-width="3"/>
+<text x="140" y="178" font-size="36" text-anchor="middle" fill="#151B26" font-weight="bold">N</text>
+<text x="140" y="228" font-size="36" text-anchor="middle" fill="#151B26" font-weight="bold">S</text>
+<rect x="108" y="290" width="64" height="50" fill="#EFEBE2" stroke="#151B26" stroke-width="3"/>
+<rect x="108" y="340" width="64" height="50" fill="#C9CDD3" stroke="#151B26" stroke-width="3"/>
+<text x="140" y="328" font-size="36" text-anchor="middle" fill="#151B26" font-weight="bold">N</text>
+<text x="140" y="378" font-size="36" text-anchor="middle" fill="#151B26" font-weight="bold">S</text>
+<rect x="80" y="390" width="120" height="80" fill="#EFEBE2" stroke="#4A5464" stroke-width="3"/>
+<text x="78" y="279" font-size="36" text-anchor="middle" fill="#151B26"></text>
+<line x1="210" y1="240" x2="210" y2="290" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="198" y1="240" x2="222" y2="240" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<line x1="198" y1="290" x2="222" y2="290" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<text x="230" y="279" font-size="40" text-anchor="start" fill="#4A5464"><tspan font-style="italic">d</tspan></text>
+<text x="78" y="202" font-size="40" text-anchor="end" fill="#151B26" font-weight="bold">K</text>
+<text x="78" y="352" font-size="40" text-anchor="end" fill="#151B26" font-weight="bold">L</text>
+<text x="140" y="520" font-size="40" text-anchor="middle" fill="#151B26">Şekil I</text>
+<rect x="330" y="16" width="140" height="14" fill="#EFEBE2" stroke="#4A5464" stroke-width="3"/>
+<line x1="340" y1="16" x2="326" y2="0" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="370" y1="16" x2="356" y2="0" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="400" y1="16" x2="386" y2="0" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="430" y1="16" x2="416" y2="0" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="460" y1="16" x2="446" y2="0" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<polyline points="400,50 414,55.0 386,65.0 414,75.0 386,85.0 414,95.0 386,105.0 400,120" fill="none" stroke="#151B26" stroke-width="3" stroke-linejoin="round"/>
+<line x1="400" y1="120" x2="400" y2="140" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<rect x="368" y="140" width="64" height="50" fill="#EFEBE2" stroke="#151B26" stroke-width="3"/>
+<rect x="368" y="190" width="64" height="50" fill="#C9CDD3" stroke="#151B26" stroke-width="3"/>
+<text x="400" y="178" font-size="36" text-anchor="middle" fill="#151B26" font-weight="bold">N</text>
+<text x="400" y="228" font-size="36" text-anchor="middle" fill="#151B26" font-weight="bold">S</text>
+<rect x="368" y="290" width="64" height="50" fill="#EFEBE2" stroke="#151B26" stroke-width="3"/>
+<rect x="368" y="340" width="64" height="50" fill="#C9CDD3" stroke="#151B26" stroke-width="3"/>
+<text x="400" y="328" font-size="36" text-anchor="middle" fill="#151B26" font-weight="bold">S</text>
+<text x="400" y="378" font-size="36" text-anchor="middle" fill="#151B26" font-weight="bold">N</text>
+<rect x="340" y="390" width="120" height="80" fill="#EFEBE2" stroke="#4A5464" stroke-width="3"/>
+<text x="338" y="279" font-size="36" text-anchor="middle" fill="#151B26"></text>
+<line x1="470" y1="240" x2="470" y2="290" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="458" y1="240" x2="482" y2="240" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<line x1="458" y1="290" x2="482" y2="290" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<text x="490" y="279" font-size="40" text-anchor="start" fill="#4A5464"><tspan font-style="italic">d</tspan></text>
+<text x="338" y="202" font-size="40" text-anchor="end" fill="#151B26" font-weight="bold">K</text>
+<text x="338" y="352" font-size="40" text-anchor="end" fill="#151B26" font-weight="bold">L</text>
+<text x="400" y="520" font-size="40" text-anchor="middle" fill="#151B26">Şekil II</text>
+<rect x="590" y="16" width="140" height="14" fill="#EFEBE2" stroke="#4A5464" stroke-width="3"/>
+<line x1="600" y1="16" x2="586" y2="0" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="630" y1="16" x2="616" y2="0" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="660" y1="16" x2="646" y2="0" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="690" y1="16" x2="676" y2="0" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="720" y1="16" x2="706" y2="0" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<polyline points="660,50 674,55.0 646,65.0 674,75.0 646,85.0 674,95.0 646,105.0 660,120" fill="none" stroke="#151B26" stroke-width="3" stroke-linejoin="round"/>
+<line x1="660" y1="120" x2="660" y2="140" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<rect x="628" y="140" width="64" height="50" fill="#EFEBE2" stroke="#151B26" stroke-width="3"/>
+<rect x="628" y="190" width="64" height="50" fill="#C9CDD3" stroke="#151B26" stroke-width="3"/>
+<text x="660" y="178" font-size="36" text-anchor="middle" fill="#151B26" font-weight="bold">N</text>
+<text x="660" y="228" font-size="36" text-anchor="middle" fill="#151B26" font-weight="bold">S</text>
+<rect x="628" y="340" width="64" height="50" fill="#EFEBE2" stroke="#151B26" stroke-width="3"/>
+<rect x="628" y="390" width="64" height="50" fill="#C9CDD3" stroke="#151B26" stroke-width="3"/>
+<text x="660" y="378" font-size="36" text-anchor="middle" fill="#151B26" font-weight="bold">N</text>
+<text x="660" y="428" font-size="36" text-anchor="middle" fill="#151B26" font-weight="bold">S</text>
+<rect x="600" y="440" width="120" height="30" fill="#EFEBE2" stroke="#4A5464" stroke-width="3"/>
+<text x="598" y="304" font-size="36" text-anchor="middle" fill="#151B26"></text>
+<line x1="730" y1="240" x2="730" y2="340" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="718" y1="240" x2="742" y2="240" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<line x1="718" y1="340" x2="742" y2="340" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<text x="750" y="304" font-size="40" text-anchor="start" fill="#4A5464">2<tspan font-style="italic">d</tspan></text>
+<text x="598" y="202" font-size="40" text-anchor="end" fill="#151B26" font-weight="bold">K</text>
+<text x="598" y="402" font-size="40" text-anchor="end" fill="#151B26" font-weight="bold">L</text>
+<text x="660" y="520" font-size="40" text-anchor="middle" fill="#151B26">Şekil III</text>
+</svg>

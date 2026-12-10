@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 404 456" width="404" height="456" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="404" height="456" fill="#FFFFFF"/>
+<line x1="80" y1="40" x2="80" y2="340" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="230" y1="40" x2="230" y2="340" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="380" y1="40" x2="380" y2="340" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="80" y1="40" x2="380" y2="40" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="80" y1="190" x2="380" y2="190" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="80" y1="340" x2="380" y2="340" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<circle cx="80" cy="190" r="46" fill="#F8DDE2" stroke="#CC1F3A" stroke-width="5"/>
+<text x="80" y="202.6" font-size="36" text-anchor="middle" fill="#151B26">+3<tspan font-style="italic">q</tspan></text>
+<circle cx="230" cy="340" r="46" fill="#DCE7FA" stroke="#0066E6" stroke-width="5"/>
+<text x="230" y="352.6" font-size="36" text-anchor="middle" fill="#151B26">−4<tspan font-style="italic">q</tspan></text>
+<circle cx="230" cy="190" r="9" fill="#151B26" stroke="#151B26" stroke-width="1"/>
+<text x="262" y="172" font-size="40" text-anchor="start" fill="#151B26" font-weight="bold">P</text>
+<line x1="80" y1="430" x2="230" y2="430" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="80" y1="418" x2="80" y2="442" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<line x1="230" y1="418" x2="230" y2="442" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<text x="155" y="418" font-size="40" text-anchor="middle" fill="#4A5464"><tspan font-style="italic">d</tspan></text>
+</svg>
