@@ -473,7 +473,9 @@ table.adimli tr.simdiki td:first-child { box-shadow: inset 4px 0 0 var(--vurgu);
 .dn-ayarlar { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: var(--xs) var(--m); transition: opacity .2s; }
 .dn-ayarlar.dn-pasif { opacity: .5; }
 .dn-denetim { margin: 0; }
-.dn-denetim label { align-items: baseline; }
+.dn-denetim label { align-items: baseline; flex-wrap: wrap; }
+.dn-denetim label span { flex: 0 0 auto; max-width: 100%; word-break: normal; overflow-wrap: normal; hyphens: none; }
+.dn-denetim label output { flex: 1 1 auto; min-width: 0; text-align: right; word-break: normal; overflow-wrap: normal; hyphens: none; }
 .dn-denetim input[type=range] { min-height: max(32px, calc(40 * var(--u))); }
 .dn-dugmeler { display: flex; flex-direction: column; gap: var(--xs); }
 .dn-satir { display: flex; flex-wrap: wrap; align-items: center; gap: var(--xs); }
