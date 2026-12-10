@@ -11,6 +11,7 @@ export const DENEYLER = {
   energyConservation: () => import("./deneyler/energyConservation.js"),
   uniformCircularMotion: () => import("./deneyler/uniformCircularMotion.js"),
   heatAndTemperature: () => import("./deneyler/heatAndTemperature.js"),
+  phaseChange: () => import("./deneyler/phaseChange.js"),
 };
 
 export const deneyVarMi = (kimlik) => Object.hasOwn(DENEYLER, kimlik);
