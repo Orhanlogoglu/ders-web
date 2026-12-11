@@ -92,16 +92,46 @@
       }
     },
     {
-      "type": "imageText",
-      "title": "Deney: demir tozlarıyla alan çizgileri",
-      "image": "g11-elektrik-kapak.jpg",
-      "body": "Mıknatısın üstüne ince bir karton konur, kartona demir tozu serpilip hafifçe vurulur; tozlar alan çizgileri boyunca dizilir. Mıknatıs sayısı ve karşılıklı gelen kutuplar değiştirilir.\n\nVeri: Mıknatısın kutuplarına ve ortasına asılabilen ataş sayısı kaydedilir; tozların sık ve seyrek olduğu yerlerle karşılaştırılır.\n\nKartonun farklı yerlerine küçük pusulalar konarak alanın yönü de kaydedilir."
-    },
-    {
-      "type": "imageText",
-      "title": "Mıknatısların alan çizgileri",
-      "image": "g11-elektrik-miknatis-etkilesim.png",
-      "body": ""
+      "type": "steps",
+      "title": "Mıknatısın manyetik alan çizgileri",
+      "steps": [
+        "Pusula iğneleri alana teğet durur: N ucu mıknatısın N kutbundan uzaklaşır, S kutbuna yönelir.",
+        "Demir tozları alan çizgileri boyunca dizilir; kutuplarda sıktır, çünkü alan orada büyüktür.",
+        "Çizgiler dışarıda N'den çıkıp S'ye girer, içeride S'den N'ye geçer: kapalı eğrilerdir, kesişmez.",
+        "Zıt kutuplar karşı karşıya: çizgiler N'den S'ye geçip birleşir; mıknatıslar birbirini çeker.",
+        "Aynı kutuplar karşı karşıya: çizgiler birbirinden uzaklaşır, aradan geçmez; mıknatıslar iter.",
+        "Mıknatıs ikiye bölününce her parçanın N ve S kutbu olur: tek kutuplu mıknatıs elde edilemez."
+      ],
+      "webScene": {
+        "scene": "magnetFieldLines",
+        "beats": [
+          {
+            "phase": "compass",
+            "caption": "Pusula iğneleri alana teğet durur: N ucu mıknatısın N kutbundan uzaklaşır, S kutbuna yönelir."
+          },
+          {
+            "phase": "filings",
+            "caption": "Demir tozları alan çizgileri boyunca dizilir; kutuplarda sıktır, çünkü alan orada büyüktür."
+          },
+          {
+            "phase": "lines",
+            "caption": "Çizgiler dışarıda N'den çıkıp S'ye girer, içeride S'den N'ye geçer: kapalı eğrilerdir, kesişmez."
+          },
+          {
+            "phase": "attract",
+            "caption": "Zıt kutuplar karşı karşıya: çizgiler N'den S'ye geçip birleşir; mıknatıslar birbirini çeker."
+          },
+          {
+            "phase": "repel",
+            "caption": "Aynı kutuplar karşı karşıya: çizgiler birbirinden uzaklaşır, aradan geçmez; mıknatıslar iter."
+          },
+          {
+            "phase": "split",
+            "caption": "Mıknatıs ikiye bölününce her parçanın N ve S kutbu olur: tek kutuplu mıknatıs elde edilemez."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
@@ -383,22 +413,62 @@
       }
     },
     {
-      "type": "imageText",
+      "type": "steps",
       "title": "Manyetik alanda akım geçen tel",
-      "image": "g11-elektrik-manyetik-kuvvet.png",
-      "body": "Manyetik alandaki akım geçen tele kuvvet etki eder. Bu kuvvet, teldeki hareketli yüklere etki eden kuvvetlerden kaynaklanır.\n\nSağ el kuralı: Başparmak akımın, dört parmak alanın yönünü gösterirse avuç içi kuvvetin yönüne bakar. Tel alana paralelse kuvvet sıfırdır.\n\nDeney: Akım, alandaki tel boyu ve alan ayrı ayrı değiştirilip tele etki eden kuvvet ölçülür; önce tahmin edin."
+      "steps": [
+        "Alan sayfaya girer (⊗), akım sağa: sağ el kuralıyla kuvvet yukarı. Başparmak akım, parmaklar alan.",
+        "Akım ters çevrilince kuvvetin yönü de ters döner: aşağı.",
+        "Akım ilk yönüne dönüp alan ters çevrilince (⊙) kuvvet yine aşağı olur: alan yönü de belirler.",
+        "Tel alana paralel oldukça kuvvet azalır, paralelken sıfırdır: F = B·I·ℓ·sin α.",
+        "Kuvvet akımla, tel boyuyla ve alanla doğru orantılıdır: her biri 2 katına çıkınca F de 2 katına çıkar.",
+        "Örnek: B = 0,1 T, I = 2 A, ℓ = 0,05 m için F = 0,1 · 2 · 0,05 = 0,01 N."
+      ],
+      "webScene": {
+        "scene": "wireForce",
+        "beats": [
+          {
+            "phase": "rule",
+            "caption": "Alan sayfaya girer (⊗), akım sağa: sağ el kuralıyla kuvvet yukarı. Başparmak akım, parmaklar alan."
+          },
+          {
+            "phase": "reverseI",
+            "caption": "Akım ters çevrilince kuvvetin yönü de ters döner: aşağı."
+          },
+          {
+            "phase": "reverseB",
+            "caption": "Akım ilk yönüne dönüp alan ters çevrilince (⊙) kuvvet yine aşağı olur: alan yönü de belirler."
+          },
+          {
+            "phase": "parallel",
+            "caption": "Tel alana paralel oldukça kuvvet azalır, paralelken sıfırdır: F = B·I·ℓ·sin α."
+          },
+          {
+            "phase": "ratios",
+            "caption": "Kuvvet akımla, tel boyuyla ve alanla doğru orantılıdır: her biri 2 katına çıkınca F de 2 katına çıkar."
+          },
+          {
+            "phase": "example",
+            "caption": "Örnek: B = 0,1 T, I = 2 A, ℓ = 0,05 m için F = 0,1 · 2 · 0,05 = 0,01 N."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
-      "title": "Ölçümler: tele etki eden kuvvet",
-      "lead": "Alana dik tele etki eden kuvvet ölçüldü; her satırda tek değişken değişti. Örnek veri (gerçek ölçüm değildir).",
+      "title": "Deney: akımlı tele etki eden kuvvet neye bağlı?",
+      "lead": "Önce tahmin edin: akımı, tel boyunu ve alanı ayrı ayrı iki katına çıkarınca kuvvet nasıl değişir? Tel alana paralel olunca ne olur? Sonra ölçün.",
       "steps": [
-        "*B* = 0,1 T, ℓ = 0,05 m sabit: *I* = 1 A → 0,005 N; *I* = 2 A → 0,01 N; *I* = 3 A → 0,015 N",
-        "*B* = 0,1 T, *I* = 2 A sabit: ℓ = 0,02 m → 0,004 N; ℓ = 0,04 m → 0,008 N; ℓ = 0,06 m → 0,012 N",
-        "*I* = 2 A, ℓ = 0,05 m sabit: *B* = 0,1 T → 0,01 N; *B* = 0,2 T → 0,02 N",
-        "Tel alana paralel tutulunca kuvvet sıfır oldu.",
-        "Kuvvet akımla, alandaki tel boyuyla ve alanın büyüklüğüyle doğru orantılıdır."
-      ]
+        "**Düzenek:** Düzgün manyetik alanda akım taşıyan düz bir tel; alanın yönü ve akımın yönü seçilir.",
+        "**Bağımsız değişkenler:** Akım *I*, alandaki tel boyu ℓ, alan *B* ve tel ile alan arasındaki açı ayrı ayrı değiştirilir.",
+        "**Bağımlı değişken:** Tele etki eden kuvvet *F*.",
+        "**Kayıt:** Ölçümler tabloya yazılır; *F*–*I*, *F*–ℓ, *F*–*B* ve *F*–α grafikleri çizilir.",
+        "**Sonuç:** Tel alana diken olduğunda kuvvet *F* = *B*·*I*·ℓ; paralel olduğunda sıfırdır."
+      ],
+      "webSim": {
+        "simulation": "wireForceLab",
+        "start": {}
+      }
     },
     {
       "type": "formula",
@@ -423,6 +493,61 @@
         "Sağ el: başparmak sola (akım), dört parmak sayfanın içine (alan); avuç içi aşağı bakar.",
         "Kuvvet 0,3 N büyüklüğünde ve aşağı doğrudur."
       ]
+    },
+    {
+      "type": "steps",
+      "title": "Hareketli yüklü parçacık: Lorentz kuvveti",
+      "steps": [
+        "Hız alana dik: kuvvet hıza ve alana dik, merkezcil. Artı yük alan ⊗ iken saat yönünün tersine çember çizer.",
+        "Hız alana paralelse kuvvet sıfır, yük doğru gider; hız eğikse yörünge sarmaldır (yandan görünüş).",
+        "Eksi yük aynı alanda ters yönde (saat yönünde) döner.",
+        "r = mv/(qB): hız 2 katına çıkınca r 2 katı, alan 2 katına çıkınca r yarı; T = 2πm/(qB) hıza bağlı değil.",
+        "Kuvvet her an hıza dik: iş yapmaz, sürat ve kinetik enerji sabit kalır."
+      ],
+      "webScene": {
+        "scene": "movingCharge",
+        "beats": [
+          {
+            "phase": "circle",
+            "caption": "Hız alana dik: kuvvet hıza ve alana dik, merkezcil. Artı yük alan ⊗ iken saat yönünün tersine çember çizer."
+          },
+          {
+            "phase": "axial",
+            "caption": "Hız alana paralelse kuvvet sıfır, yük doğru gider; hız eğikse yörünge sarmaldır (yandan görünüş)."
+          },
+          {
+            "phase": "negative",
+            "caption": "Eksi yük aynı alanda ters yönde (saat yönünde) döner."
+          },
+          {
+            "phase": "scale",
+            "caption": "r = mv/(qB): hız 2 katına çıkınca r 2 katı, alan 2 katına çıkınca r yarı; T = 2πm/(qB) hıza bağlı değil."
+          },
+          {
+            "phase": "work",
+            "caption": "Kuvvet her an hıza dik: iş yapmaz, sürat ve kinetik enerji sabit kalır."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Deney: yüklü parçacığın yörüngesi neye bağlı?",
+      "beyondProgram": true,
+      "lead": "Önce tahmin edin: hızı ya da alanı iki katına çıkarınca yörünge yarıçapı ve dolanma süresi nasıl değişir? Sonra ölçün.",
+      "steps": [
+        "**Düzenek:** Düzgün manyetik alana dik hızla giren bir proton (ya da daha ağır bir iyon).",
+        "**Bağımsız değişkenler:** Hız *v*, alan *B*, yük işareti ve kütle ayrı ayrı değiştirilir.",
+        "**Bağımlı değişkenler:** Yörüngenin yarıçapı *r* ve dolanma süresi *T*.",
+        "**Kayıt:** Ölçümler tabloya yazılır; *r*–*v*, *r*–1/*B*, *r*–*m* ve *T*–*v* grafikleri çizilir.",
+        "**Sonuç:** *r* = *m*·*v* / (*q*·*B*); *T* hızdan bağımsızdır."
+      ],
+      "webSim": {
+        "simulation": "movingChargeLab",
+        "start": {}
+      }
     },
     {
       "type": "imageText",
