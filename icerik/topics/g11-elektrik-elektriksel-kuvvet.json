@@ -70,6 +70,48 @@
     },
     {
       "type": "steps",
+      "title": "Yükleme yolları",
+      "steps": [
+        "Cam çubuk ipeğe sürtülür: elektronlar camdan ipeğe geçer. Toplam yük hep 0.",
+        "Ayrılınca cam (+), ipek (−) yüklüdür; zıt cinsli oldukları için birbirini çeker.",
+        "(−) yüklü A küresi nötr B'ye dokunur: elektronlar A'dan B'ye geçer, yük eşit paylaşılır.",
+        "(−) çubuk dokunmadan yaklaşır: yakın yüzde (+), uzak yüzde (−) yük toplanır; toplam 0.",
+        "Küre topraklanır: uzak yüzdeki elektronlar toprağa gider, küre (+) kalır.",
+        "Bağlantı kesilip çubuk uzaklaşınca küre (+) yüklü kalır; yük yüzeyde dağılır."
+      ],
+      "webScene": {
+        "scene": "chargingMethods",
+        "beats": [
+          {
+            "phase": "rub",
+            "caption": "Cam çubuk ipeğe sürtülür: elektronlar camdan ipeğe geçer. Toplam yük hep 0."
+          },
+          {
+            "phase": "rubResult",
+            "caption": "Ayrılınca cam (+), ipek (−) yüklüdür; zıt cinsli oldukları için birbirini çeker."
+          },
+          {
+            "phase": "contact",
+            "caption": "(−) yüklü A küresi nötr B'ye dokunur: elektronlar A'dan B'ye geçer, yük eşit paylaşılır."
+          },
+          {
+            "phase": "induction",
+            "caption": "(−) çubuk dokunmadan yaklaşır: yakın yüzde (+), uzak yüzde (−) yük toplanır; toplam 0."
+          },
+          {
+            "phase": "ground",
+            "caption": "Küre topraklanır: uzak yüzdeki elektronlar toprağa gider, küre (+) kalır."
+          },
+          {
+            "phase": "cutAway",
+            "caption": "Bağlantı kesilip çubuk uzaklaşınca küre (+) yüklü kalır; yük yüzeyde dağılır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
       "title": "Yükleme yollarının sonucu",
       "steps": [
         "**Sürtünme:** Nötr iki cisim zıt cins yüklenir; bir cismin verdiği elektron kadarını öteki alır.",
@@ -104,6 +146,48 @@
         "**Yaprak açısı:** Yük miktarıyla artar; açı yükün işaretini değil miktarını gösterir.",
         "**Yükleme:** Dokunmayla çubukla aynı cins, etkiyle (topraklamayla) zıt cins yüklenir."
       ]
+    },
+    {
+      "type": "steps",
+      "title": "Elektroskop: yaprak açısı",
+      "steps": [
+        "Nötr elektroskop: yapraklar kapalı.",
+        "(−) çubuk dokunmadan yaklaşır: topuzda (+), yapraklarda (−) yük birikir; yapraklar açılır.",
+        "Çubuk uzaklaşınca yükler dağılır, yapraklar kapanır; elektroskop yine nötr.",
+        "Çubuk topuza dokunur: elektronlar geçer. Çubuk çekilince yapraklar açık kalır; elektroskop (−).",
+        "(+) çubuk yaklaşır: yapraklardaki elektronlar topuza çekilir, yapraklar kapanır.",
+        "(−) çubuk yaklaşır: elektronlar yapraklara itilir, yapraklar daha çok açılır."
+      ],
+      "webScene": {
+        "scene": "electroscopeLeaves",
+        "beats": [
+          {
+            "phase": "neutral",
+            "caption": "Nötr elektroskop: yapraklar kapalı."
+          },
+          {
+            "phase": "approach",
+            "caption": "(−) çubuk dokunmadan yaklaşır: topuzda (+), yapraklarda (−) yük birikir; yapraklar açılır."
+          },
+          {
+            "phase": "away",
+            "caption": "Çubuk uzaklaşınca yükler dağılır, yapraklar kapanır; elektroskop yine nötr."
+          },
+          {
+            "phase": "touch",
+            "caption": "Çubuk topuza dokunur: elektronlar geçer. Çubuk çekilince yapraklar açık kalır; elektroskop (−)."
+          },
+          {
+            "phase": "opposite",
+            "caption": "(+) çubuk yaklaşır: yapraklardaki elektronlar topuza çekilir, yapraklar kapanır."
+          },
+          {
+            "phase": "same",
+            "caption": "(−) çubuk yaklaşır: elektronlar yapraklara itilir, yapraklar daha çok açılır."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",

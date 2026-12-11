@@ -58,7 +58,7 @@ export function animasyonBaglan(kok, s, bilgi = {}) {
   };
 
   Promise.all([import(`../sahneler/${s.scene}.js`), fazlarOnbellek]).then(([m, fz]) => {
-    modul = m; fazlar = fz[s.scene]?.phases ?? [];
+    modul = m; fazlar = m.fazlar ?? fz[s.scene]?.phases ?? []; // yalnız-web sahne evrelerini kendi modülünde tanımlar (`export const fazlar`)
     goster(); ham = requestAnimationFrame(ciz);
   }).catch((e) => {
     console.error(e);

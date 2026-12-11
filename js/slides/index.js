@@ -262,5 +262,8 @@ const cizicilar = {
 };
 
 export function slaytCiz(s, bilgi = {}) {
+  // Yalnızca web'de olan animasyon: iPad'de de geçerli bir slayt (ör. steps) üzerine `webScene: {scene, beats, start}` eklenir;
+  // web bunu animasyon oynatıcısıyla gösterir, iPad alan adını yok sayıp yazılı slaydı gösterir.
+  if (s.webScene) s = { ...s, type: "animation", scene: s.webScene.scene, beats: s.webScene.beats, start: s.webScene.start ?? {} };
   return (cizicilar[s.type] ?? ((x) => ({ html: `${baslik(x)}<div class="sk"><p class="not">${simge("exclamationmark.triangle")} Bu slayt türü (${kac(x.type)}) web sürümünde desteklenmiyor.</p></div>` })))(s, bilgi);
 }
