@@ -338,6 +338,48 @@
     },
     {
       "type": "steps",
+      "title": "Komütatör: alternatif akımdan doğru akıma",
+      "steps": [
+        "İki kayma halkasıyla dış devrede gerilim iki yönlü: alternatif akım, ibre her yarım turda yön değiştirir.",
+        "Kayma halkaları yerine komütatör (yarım halka) takılır; fırçalar sabit, komütatör çerçeveyle birlikte döner.",
+        "Nötr konumda yarıklar fırçaları değiştirir: çerçevede akım ters döner, dış devre de ters bağlanır.",
+        "Dış devrede akım hep aynı yönde: doğru akım (titreşimli); gerilim sıfıra iner ama işaret değiştirmez.",
+        "90° kaydırılmış iki çerçeve ve dört bölmeli komütatör: dalgalanma azalır, çıkış daha düzgün.",
+        "Motorda komütatör pilin akımını her yarım turda ters verir, tork hep aynı yönde; yoksa çerçeve takılır."
+      ],
+      "webScene": {
+        "scene": "commutatorRectify",
+        "beats": [
+          {
+            "phase": "rings",
+            "caption": "İki kayma halkasıyla dış devrede gerilim iki yönlü: alternatif akım, ibre her yarım turda yön değiştirir."
+          },
+          {
+            "phase": "commutator",
+            "caption": "Kayma halkaları yerine komütatör (yarım halka) takılır; fırçalar sabit, komütatör çerçeveyle birlikte döner."
+          },
+          {
+            "phase": "switch",
+            "caption": "Nötr konumda yarıklar fırçaları değiştirir: çerçevede akım ters döner, dış devre de ters bağlanır."
+          },
+          {
+            "phase": "direct",
+            "caption": "Dış devrede akım hep aynı yönde: doğru akım (titreşimli); gerilim sıfıra iner ama işaret değiştirmez."
+          },
+          {
+            "phase": "smooth",
+            "caption": "90° kaydırılmış iki çerçeve ve dört bölmeli komütatör: dalgalanma azalır, çıkış daha düzgün."
+          },
+          {
+            "phase": "motor",
+            "caption": "Motorda komütatör pilin akımını her yarım turda ters verir, tork hep aynı yönde; yoksa çerçeve takılır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
       "title": "Jeneratör: akı değişimiyle elektrik",
       "enrichment": true,
       "steps": [
