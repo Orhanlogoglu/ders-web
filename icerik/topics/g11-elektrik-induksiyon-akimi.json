@@ -296,6 +296,48 @@
     },
     {
       "type": "steps",
+      "title": "Elektrik motoru ve jeneratör (dinamo): fark nedir?",
+      "steps": [
+        "Aynı yapı: mıknatıs kutupları ve dönebilen tel çerçeve. Ne dönüyor, ne üretiliyor?",
+        "Motor: pil akım verir, karşılıklı kenarlara zıt kuvvet etkir, çerçeve döner. Komütatör akımı çevirir.",
+        "Jeneratör: pil yok. Dışarıdan döndürülen çerçevede akı değişir, indüksiyon akımı ampulü yakar.",
+        "Motorda akım dışarıdan verilir, dönme sonuçtur; jeneratörde dönme dışarıdan verilir, akım sonuçtur.",
+        "Dinamo: tekerlekle dönen makara mıknatısı döndürür; hızlı pedalda lamba parlak, durunca söner.",
+        "Akım verirsen döner (motor), döndürürsen akım üretir (jeneratör, dinamo). Frenlemede enerji pile döner."
+      ],
+      "webScene": {
+        "scene": "motorVsGenerator",
+        "beats": [
+          {
+            "phase": "structure",
+            "caption": "Aynı yapı: mıknatıs kutupları ve dönebilen tel çerçeve. Ne dönüyor, ne üretiliyor?"
+          },
+          {
+            "phase": "motor",
+            "caption": "Motor: pil akım verir, karşılıklı kenarlara zıt kuvvet etkir, çerçeve döner. Komütatör akımı çevirir."
+          },
+          {
+            "phase": "generator",
+            "caption": "Jeneratör: pil yok. Dışarıdan döndürülen çerçevede akı değişir, indüksiyon akımı ampulü yakar."
+          },
+          {
+            "phase": "compare",
+            "caption": "Motorda akım dışarıdan verilir, dönme sonuçtur; jeneratörde dönme dışarıdan verilir, akım sonuçtur."
+          },
+          {
+            "phase": "dynamo",
+            "caption": "Dinamo: tekerlekle dönen makara mıknatısı döndürür; hızlı pedalda lamba parlak, durunca söner."
+          },
+          {
+            "phase": "summary",
+            "caption": "Akım verirsen döner (motor), döndürürsen akım üretir (jeneratör, dinamo). Frenlemede enerji pile döner."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
       "title": "Jeneratör: akı değişimiyle elektrik",
       "enrichment": true,
       "steps": [
