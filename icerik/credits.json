@@ -2333,16 +2333,6 @@
       "license": "own"
     },
     {
-      "file": "g11-elektrik-elektroskop-yukleme.png",
-      "title": "Elektroskopta yük ve cins tayini",
-      "license": "own"
-    },
-    {
-      "file": "g11-elektrik-etki-ile-yukleme.png",
-      "title": "Etki ile yükleme ve topraklama",
-      "license": "own"
-    },
-    {
       "file": "g11-elektrik-iletken-kure-alan.png",
       "title": "Yüklü iletken kürenin elektriksel alanı",
       "license": "own"
@@ -2365,16 +2355,6 @@
     {
       "file": "g11-elektrik-paralel-levhalar.png",
       "title": "Paralel levhalar arasında düzgün elektriksel alan",
-      "license": "own"
-    },
-    {
-      "file": "g11-elektrik-surtunme-dokunma.png",
-      "title": "Sürtünme ve dokunma ile yükleme",
-      "license": "own"
-    },
-    {
-      "file": "g11-elektrik-yuk-ve-cisim.png",
-      "title": "Nötr, pozitif ve negatif yüklü cisim",
       "license": "own"
     }
   ]

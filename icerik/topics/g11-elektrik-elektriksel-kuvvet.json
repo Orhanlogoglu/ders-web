@@ -46,27 +46,9 @@
     },
     {
       "type": "imageText",
-      "title": "Nötr ve yüklü cisim",
-      "image": "g11-elektrik-yuk-ve-cisim.png",
-      "body": ""
-    },
-    {
-      "type": "imageText",
       "title": "İletken ve yalıtkan madde",
       "image": "g11-elektrik-iletken-yalitkan.png",
       "body": "**İletken:** Yükler cisim içinde serbestçe hareket eder ve yüzeye yayılır. Örnek: metaller, grafit, tuzlu su.\n\n**Yalıtkan:** Yükler bulundukları yerde kalır. Örnek: cam, plastik, kauçuk, kuru ahşap.\n\nYalıtkan sürtünmeyle yüklenip yükünü tutar; iletkeni yüklerken yalıtkan sapla tutarız."
-    },
-    {
-      "type": "imageText",
-      "title": "Yükleme yolları: sürtünme ve dokunma",
-      "image": "g11-elektrik-surtunme-dokunma.png",
-      "body": ""
-    },
-    {
-      "type": "imageText",
-      "title": "Yükleme yolu: etki",
-      "image": "g11-elektrik-etki-ile-yukleme.png",
-      "body": ""
     },
     {
       "type": "steps",
@@ -129,12 +111,6 @@
         "**Etkide:** Topraklama, iletkenin fazla elektronunu toprağa göndererek iletkeni zıt cins yükler.",
         "**Ayrıntı:** Günlük hayattaki önemi 10. sınıftaki Topraklamanın Önemi konusunda işlenir."
       ]
-    },
-    {
-      "type": "imageText",
-      "title": "Elektroskop",
-      "image": "g11-elektrik-elektroskop-yukleme.png",
-      "body": ""
     },
     {
       "type": "steps",
