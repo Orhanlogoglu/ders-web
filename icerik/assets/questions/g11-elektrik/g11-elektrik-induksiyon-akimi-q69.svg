@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-5 -10 905 304" width="905" height="304" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="-5" y="-10" width="905" height="304" fill="#FFFFFF"/>
+<line x1="40" y1="60" x2="380" y2="60" stroke="#151B26" stroke-width="6" stroke-linecap="butt"/>
+<line x1="40" y1="230" x2="380" y2="230" stroke="#151B26" stroke-width="6" stroke-linecap="butt"/>
+<line x1="40" y1="60" x2="40" y2="100" stroke="#151B26" stroke-width="6" stroke-linecap="butt"/>
+<line x1="40" y1="190" x2="40" y2="230" stroke="#151B26" stroke-width="6" stroke-linecap="butt"/>
+<rect x="20" y="100" width="40" height="90" rx="0" fill="#FFFFFF" stroke="#151B26" stroke-width="5"/>
+<text x="74" y="158" font-size="36" text-anchor="start" fill="#151B26"><tspan font-style="italic">R</tspan></text><line x1="260" y1="60" x2="260" y2="230" stroke="#151B26" stroke-width="12" stroke-linecap="round"/>
+<line x1="274" y1="145" x2="322" y2="145" stroke="#0066E6" stroke-width="6" stroke-linecap="round"/>
+<polygon points="344,145 322,156 322,134" fill="#0066E6"/>
+<text x="309" y="129" font-size="36" text-anchor="middle" fill="#0066E6"><tspan font-style="italic">v</tspan></text><circle cx="130" cy="115" r="15" fill="#FFFFFF" stroke="#4A5464" stroke-width="3.5"/>
+<line x1="121" y1="106" x2="139" y2="124" stroke="#4A5464" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="121" y1="124" x2="139" y2="106" stroke="#4A5464" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="130" cy="175" r="15" fill="#FFFFFF" stroke="#4A5464" stroke-width="3.5"/>
+<line x1="121" y1="166" x2="139" y2="184" stroke="#4A5464" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="121" y1="184" x2="139" y2="166" stroke="#4A5464" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="200" cy="115" r="15" fill="#FFFFFF" stroke="#4A5464" stroke-width="3.5"/>
+<line x1="191" y1="106" x2="209" y2="124" stroke="#4A5464" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="191" y1="124" x2="209" y2="106" stroke="#4A5464" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="200" cy="175" r="15" fill="#FFFFFF" stroke="#4A5464" stroke-width="3.5"/>
+<line x1="191" y1="166" x2="209" y2="184" stroke="#4A5464" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="191" y1="184" x2="209" y2="166" stroke="#4A5464" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="272" y1="185" x2="350" y2="185" stroke="#CC1F3A" stroke-width="6" stroke-linecap="round"/>
+<polygon points="372,185 350,196 350,174" fill="#CC1F3A"/>
+<text x="386" y="197" font-size="36" text-anchor="start" fill="#CC1F3A"><tspan font-style="italic">F</tspan></text><line x1="520" y1="260" x2="520" y2="54" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<polygon points="520,28 511,50 529,50" fill="#151B26"/>
+<line x1="512" y1="260" x2="830" y2="260" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<polygon points="852,260 834,251 834,269" fill="#151B26"/>
+<text x="540" y="32" font-size="36" text-anchor="start" fill="#151B26"><tspan font-style="italic">v</tspan></text><text x="864" y="272" font-size="36" text-anchor="start" fill="#151B26"><tspan font-style="italic">t</tspan></text><path d="M520,260 L526,245.5 L532,232.3 L538,220.2 L544,209.2 L550,199.1 L556,189.9 L562,181.5 L568,173.9 L574,166.9 L580,160.5 L586,154.6 L592,149.3 L598,144.5 L604,140 L610,136 L616,132.3 L622,128.9 L628,125.8 L634,123 L640,120.4 L646,118 L652,115.9 L658,113.9 L664,112.1 L670,110.5 L676,109 L682,107.7 L688,106.4 L694,105.3 L700,104.2 L706,103.3 L712,102.4 L718,101.6 L724,100.9 L730,100.3 L736,99.7 L742,99.1 L748,98.6 L754,98.1 L760,97.7 L766,97.3 L772,97 L778,96.7 L784,96.4 L790,96.1 L796,95.9 L802,95.7 L808,95.5 L814,95.3 L820,95.1" fill="none" stroke="#151B26" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="520" y1="93.3" x2="820" y2="93.3" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
+<text x="812" y="79.3" font-size="34" text-anchor="end" fill="#4A5464">limit hız</text>
+</svg>

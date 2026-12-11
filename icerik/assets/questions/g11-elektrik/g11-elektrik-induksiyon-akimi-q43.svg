@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-103 -26 663 490" width="663" height="490" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="-103" y="-26" width="663" height="490" fill="#FFFFFF"/>
+<rect x="60" y="60" width="240" height="300" rx="0" fill="none" stroke="#151B26" stroke-width="8"/>
+<rect x="120" y="120" width="120" height="180" rx="0" fill="none" stroke="#4A5464" stroke-width="5" stroke-dasharray="12 9"/>
+<circle cx="150" cy="150" r="13" fill="#FFFFFF" stroke="#4A5464" stroke-width="3.5"/>
+<line x1="142.2" y1="142.2" x2="157.8" y2="157.8" stroke="#4A5464" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="142.2" y1="157.8" x2="157.8" y2="142.2" stroke="#4A5464" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="210" cy="150" r="13" fill="#FFFFFF" stroke="#4A5464" stroke-width="3.5"/>
+<line x1="202.2" y1="142.2" x2="217.8" y2="157.8" stroke="#4A5464" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="202.2" y1="157.8" x2="217.8" y2="142.2" stroke="#4A5464" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="150" cy="210" r="13" fill="#FFFFFF" stroke="#4A5464" stroke-width="3.5"/>
+<line x1="142.2" y1="202.2" x2="157.8" y2="217.8" stroke="#4A5464" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="142.2" y1="217.8" x2="157.8" y2="202.2" stroke="#4A5464" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="210" cy="210" r="13" fill="#FFFFFF" stroke="#4A5464" stroke-width="3.5"/>
+<line x1="202.2" y1="202.2" x2="217.8" y2="217.8" stroke="#4A5464" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="202.2" y1="217.8" x2="217.8" y2="202.2" stroke="#4A5464" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="150" cy="270" r="13" fill="#FFFFFF" stroke="#4A5464" stroke-width="3.5"/>
+<line x1="142.2" y1="262.2" x2="157.8" y2="277.8" stroke="#4A5464" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="142.2" y1="277.8" x2="157.8" y2="262.2" stroke="#4A5464" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="210" cy="270" r="13" fill="#FFFFFF" stroke="#4A5464" stroke-width="3.5"/>
+<line x1="202.2" y1="262.2" x2="217.8" y2="277.8" stroke="#4A5464" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="202.2" y1="277.8" x2="217.8" y2="262.2" stroke="#4A5464" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="60" y1="34" x2="300" y2="34" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="60" y1="22" x2="60" y2="46" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<line x1="300" y1="22" x2="300" y2="46" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<text x="180" y="22" font-size="36" text-anchor="middle" fill="#4A5464">40 cm</text><line x1="312" y1="60" x2="350" y2="60" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="312" y1="360" x2="350" y2="360" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="344" y1="60" x2="344" y2="360" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="332" y1="60" x2="356" y2="60" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<line x1="332" y1="360" x2="356" y2="360" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<text x="358" y="224" font-size="36" text-anchor="start" fill="#4A5464">50 cm</text><line x1="120" y1="400" x2="240" y2="400" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="120" y1="388" x2="120" y2="412" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<line x1="240" y1="388" x2="240" y2="412" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<text x="180" y="442" font-size="36" text-anchor="middle" fill="#4A5464">20 cm</text><line x1="108" y1="120" x2="40" y2="120" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="108" y1="300" x2="40" y2="300" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="30" y1="120" x2="30" y2="300" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="18" y1="120" x2="42" y2="120" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<line x1="18" y1="300" x2="42" y2="300" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<text x="16" y="224" font-size="36" text-anchor="end" fill="#4A5464">30 cm</text><text x="400" y="24" font-size="36" text-anchor="start" fill="#4A5464"><tspan font-style="italic">B</tspan> = 0,3 T</text>
+</svg>

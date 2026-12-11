@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 74 606 374" width="606" height="374" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="-2" y="74" width="606" height="374" fill="#FFFFFF"/>
+<line x1="20" y1="210" x2="560" y2="210" stroke="#4A5464" stroke-width="5" stroke-linecap="butt" stroke-dasharray="12 9"/>
+<circle cx="60" cy="250" r="14" fill="#FFFFFF" stroke="#4A5464" stroke-width="3.5"/>
+<circle cx="60" cy="250" r="3.9" fill="#4A5464"/>
+<circle cx="150" cy="250" r="14" fill="#FFFFFF" stroke="#4A5464" stroke-width="3.5"/>
+<circle cx="150" cy="250" r="3.9" fill="#4A5464"/>
+<circle cx="510" cy="250" r="14" fill="#FFFFFF" stroke="#4A5464" stroke-width="3.5"/>
+<circle cx="510" cy="250" r="3.9" fill="#4A5464"/>
+<circle cx="60" cy="330" r="14" fill="#FFFFFF" stroke="#4A5464" stroke-width="3.5"/>
+<circle cx="60" cy="330" r="3.9" fill="#4A5464"/>
+<circle cx="150" cy="330" r="14" fill="#FFFFFF" stroke="#4A5464" stroke-width="3.5"/>
+<circle cx="150" cy="330" r="3.9" fill="#4A5464"/>
+<circle cx="240" cy="330" r="14" fill="#FFFFFF" stroke="#4A5464" stroke-width="3.5"/>
+<circle cx="240" cy="330" r="3.9" fill="#4A5464"/>
+<circle cx="330" cy="330" r="14" fill="#FFFFFF" stroke="#4A5464" stroke-width="3.5"/>
+<circle cx="330" cy="330" r="3.9" fill="#4A5464"/>
+<circle cx="420" cy="330" r="14" fill="#FFFFFF" stroke="#4A5464" stroke-width="3.5"/>
+<circle cx="420" cy="330" r="3.9" fill="#4A5464"/>
+<circle cx="510" cy="330" r="14" fill="#FFFFFF" stroke="#4A5464" stroke-width="3.5"/>
+<circle cx="510" cy="330" r="3.9" fill="#4A5464"/>
+<circle cx="60" cy="410" r="14" fill="#FFFFFF" stroke="#4A5464" stroke-width="3.5"/>
+<circle cx="60" cy="410" r="3.9" fill="#4A5464"/>
+<circle cx="150" cy="410" r="14" fill="#FFFFFF" stroke="#4A5464" stroke-width="3.5"/>
+<circle cx="150" cy="410" r="3.9" fill="#4A5464"/>
+<circle cx="240" cy="410" r="14" fill="#FFFFFF" stroke="#4A5464" stroke-width="3.5"/>
+<circle cx="240" cy="410" r="3.9" fill="#4A5464"/>
+<circle cx="330" cy="410" r="14" fill="#FFFFFF" stroke="#4A5464" stroke-width="3.5"/>
+<circle cx="330" cy="410" r="3.9" fill="#4A5464"/>
+<circle cx="420" cy="410" r="14" fill="#FFFFFF" stroke="#4A5464" stroke-width="3.5"/>
+<circle cx="420" cy="410" r="3.9" fill="#4A5464"/>
+<circle cx="510" cy="410" r="14" fill="#FFFFFF" stroke="#4A5464" stroke-width="3.5"/>
+<circle cx="510" cy="410" r="3.9" fill="#4A5464"/>
+<circle cx="340" cy="236" r="13" fill="#FFFFFF" stroke="#4A5464" stroke-width="3.5"/>
+<circle cx="340" cy="236" r="3.6" fill="#4A5464"/>
+<rect x="270" y="100" width="140" height="160" rx="0" fill="none" stroke="#151B26" stroke-width="8"/>
+<line x1="450" y1="130" x2="450" y2="193" stroke="#0066E6" stroke-width="6" stroke-linecap="round"/>
+<polygon points="450,215 439,193 461,193" fill="#0066E6"/>
+<text x="472" y="180" font-size="36" text-anchor="start" fill="#0066E6"><tspan font-style="italic">v</tspan></text><text x="560" y="320" font-size="36" text-anchor="start" fill="#4A5464"><tspan font-style="italic">B</tspan></text>
+</svg>

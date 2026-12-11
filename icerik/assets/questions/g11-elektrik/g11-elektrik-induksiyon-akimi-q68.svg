@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="51 -80 689 384" width="689" height="384" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="51" y="-80" width="689" height="384" fill="#FFFFFF"/>
+<line x1="304.5" y1="240" x2="304.5" y2="0" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
+<line x1="479.1" y1="240" x2="479.1" y2="0" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
+<line x1="566.4" y1="240" x2="566.4" y2="0" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
+<line x1="130" y1="34.3" x2="610" y2="34.3" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
+<line x1="130" y1="205.7" x2="610" y2="205.7" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
+<text x="304.5" y="282" font-size="32" text-anchor="middle" fill="#151B26">2</text><text x="479.1" y="282" font-size="32" text-anchor="middle" fill="#151B26">4</text><text x="566.4" y="282" font-size="32" text-anchor="middle" fill="#151B26">5</text><text x="116" y="45.5" font-size="32" text-anchor="end" fill="#151B26">2</text><text x="116" y="216.9" font-size="32" text-anchor="end" fill="#151B26">−3</text><line x1="130" y1="240" x2="130" y2="-6" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<polygon points="130,-36 121,-14 139,-14" fill="#151B26"/>
+<line x1="122" y1="102.9" x2="620" y2="102.9" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<polygon points="646,102.9 624,93.9 624,111.9" fill="#151B26"/>
+<text x="150" y="-32" font-size="36" text-anchor="start" fill="#151B26"><tspan font-style="italic">I</tspan> (A)</text><text x="658" y="114.9" font-size="36" text-anchor="start" fill="#151B26"><tspan font-style="italic">t</tspan> (s)</text><path d="M130,34.3 L304.5,34.3 L304.5,102.9 L479.1,102.9 L479.1,205.7 L566.4,205.7" fill="none" stroke="#151B26" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

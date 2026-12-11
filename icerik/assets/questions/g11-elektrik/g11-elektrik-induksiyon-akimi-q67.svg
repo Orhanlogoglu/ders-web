@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16 -24 573 476" width="573" height="476" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="16" y="-24" width="573" height="476" fill="#FFFFFF"/>
+<line x1="200" y1="30" x2="200" y2="430" stroke="#4A5464" stroke-width="6" stroke-linecap="butt"/>
+<line x1="320" y1="30" x2="320" y2="430" stroke="#4A5464" stroke-width="6" stroke-linecap="butt"/>
+<rect x="230" y="190" width="60" height="55" rx="0" fill="#DCE7FA" stroke="#676B71" stroke-width="4"/>
+<rect x="230" y="245" width="60" height="55" rx="0" fill="#F8DDE2" stroke="#676B71" stroke-width="4"/>
+<text x="260" y="230.8" font-size="38" text-anchor="middle" fill="#151B26" font-weight="bold">S</text><text x="260" y="285.8" font-size="38" text-anchor="middle" fill="#151B26" font-weight="bold">N</text><line x1="380" y1="200" x2="380" y2="278" stroke="#0066E6" stroke-width="6" stroke-linecap="round"/>
+<polygon points="380,300 369,278 391,278" fill="#0066E6"/>
+<text x="400" y="258" font-size="34" text-anchor="start" fill="#0066E6"><tspan font-style="italic">v</tspan> = 0,5 m/s</text><text x="170" y="250" font-size="34" text-anchor="end" fill="#151B26"><tspan font-style="italic">m</tspan> = 20 g</text><text x="260" y="24" font-size="34" text-anchor="middle" fill="#4A5464">bakır boru</text>
+</svg>

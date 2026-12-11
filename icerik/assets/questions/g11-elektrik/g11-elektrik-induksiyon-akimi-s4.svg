@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="45 27 753 408" width="753" height="408" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="45" y="27" width="753" height="408" fill="#FFFFFF"/>
+<line x1="70" y1="60" x2="708" y2="60" stroke="#8A93A3" stroke-width="5" stroke-linecap="round"/>
+<polygon points="730,60 708,71 708,49" fill="#8A93A3"/>
+<line x1="70" y1="160" x2="708" y2="160" stroke="#8A93A3" stroke-width="5" stroke-linecap="round"/>
+<polygon points="730,160 708,171 708,149" fill="#8A93A3"/>
+<line x1="70" y1="240" x2="708" y2="240" stroke="#8A93A3" stroke-width="5" stroke-linecap="round"/>
+<polygon points="730,240 708,251 708,229" fill="#8A93A3"/>
+<line x1="70" y1="340" x2="708" y2="340" stroke="#8A93A3" stroke-width="5" stroke-linecap="round"/>
+<polygon points="730,340 708,351 708,329" fill="#8A93A3"/>
+<text x="752" y="172" font-size="40" text-anchor="start" fill="#4A5464"><tspan font-style="italic">B</tspan></text><line x1="400" y1="120" x2="400" y2="280" stroke="#151B26" stroke-width="9" stroke-linecap="butt"/>
+<line x1="320" y1="200" x2="480" y2="200" stroke="#151B26" stroke-width="7" stroke-linecap="butt" stroke-dasharray="14 9"/>
+<circle cx="400" cy="200" r="9" fill="#151B26"/>
+<path d="M400,100 L403.8,100.1 L407.7,100.3 L411.5,100.7 L415.3,101.2 L419.1,101.8 L422.8,102.6 L426.6,103.6 L430.2,104.7 L433.9,105.9 L437.5,107.3 L441,108.8 L444.5,110.4 L447.9,112.2 L451.2,114.1 L454.5,116.1 L457.6,118.3 L460.7,120.6 L463.7,122.9 L466.7,125.5 L469.5,128.1 L472.2,130.8 L474.8,133.6 L477.3,136.5 L479.7,139.5 L481.9,142.6 L484.1,145.8 L486.1,149.1 L488,152.4 L489.7,155.8 L491.4,159.3 L492.8,162.9 L494.2,166.5 L495.4,170.1 L496.5,173.8 L497.4,177.5 L498.2,181.3 L498.9,185 L499.4,188.9 L499.7,192.7 L499.9,196.5" fill="none" stroke="#0066E6" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="500.3,200.5 487,175.6 508.9,173.6" fill="#0066E6"/>
+<text x="520" y="126" font-size="36" text-anchor="start" fill="#0066E6">90°</text><line x1="262" y1="120" x2="392" y2="120" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="262" y1="280" x2="392" y2="280" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="270" y1="120" x2="270" y2="280" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="258" y1="120" x2="282" y2="120" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<line x1="258" y1="280" x2="282" y2="280" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<text x="256" y="214" font-size="36" text-anchor="end" fill="#4A5464">20 cm</text><text x="70" y="408" font-size="36" text-anchor="start" fill="#4A5464"><tspan font-style="italic">B</tspan> = 0,5 T</text><text x="430" y="408" font-size="36" text-anchor="start" fill="#4A5464"><tspan font-style="italic">N</tspan> = 50</text>
+</svg>

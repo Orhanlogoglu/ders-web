@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="15 26 757 296" width="757" height="296" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="15" y="26" width="757" height="296" fill="#FFFFFF"/>
+<rect x="40" y="100" width="520" height="100" rx="0" fill="#FFFFFF" stroke="#4A5464" stroke-width="5"/>
+<rect x="80" y="130" width="55" height="40" rx="0" fill="#F8DDE2" stroke="#676B71" stroke-width="4"/>
+<rect x="135" y="130" width="55" height="40" rx="0" fill="#DCE7FA" stroke="#676B71" stroke-width="4"/>
+<text x="107.5" y="161.9" font-size="34" text-anchor="middle" fill="#151B26" font-weight="bold">N</text><text x="162.5" y="161.9" font-size="34" text-anchor="middle" fill="#151B26" font-weight="bold">S</text><line x1="120" y1="76" x2="78" y2="76" stroke="#0066E6" stroke-width="5" stroke-linecap="round"/>
+<polygon points="60,76 78,67 78,85" fill="#0066E6"/>
+<line x1="150" y1="76" x2="192" y2="76" stroke="#0066E6" stroke-width="5" stroke-linecap="round"/>
+<polygon points="210,76 192,85 192,67" fill="#0066E6"/>
+<ellipse cx="330" cy="150" rx="10" ry="62" fill="none" stroke="#151B26" stroke-width="4"/>
+<ellipse cx="348" cy="150" rx="10" ry="62" fill="none" stroke="#151B26" stroke-width="4"/>
+<ellipse cx="366" cy="150" rx="10" ry="62" fill="none" stroke="#151B26" stroke-width="4"/>
+<ellipse cx="384" cy="150" rx="10" ry="62" fill="none" stroke="#151B26" stroke-width="4"/>
+<ellipse cx="402" cy="150" rx="10" ry="62" fill="none" stroke="#151B26" stroke-width="4"/>
+<ellipse cx="420" cy="150" rx="10" ry="62" fill="none" stroke="#151B26" stroke-width="4"/>
+<line x1="330" y1="88" x2="330" y2="50" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<line x1="330" y1="50" x2="630" y2="50" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<line x1="630" y1="50" x2="630" y2="128" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<line x1="420" y1="212" x2="420" y2="250" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<line x1="420" y1="250" x2="630" y2="250" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<line x1="630" y1="250" x2="630" y2="170" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<polygon points="610,128 650,128 630,170" fill="#FFFFFF" stroke="#151B26" stroke-width="5" stroke-linejoin="round"/>
+<line x1="608" y1="170" x2="652" y2="170" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="660" y1="134" x2="678" y2="116" stroke="#4A5464" stroke-width="4" stroke-linecap="round"/>
+<polygon points="684,110 668,114 680,126" fill="#4A5464"/>
+<line x1="670" y1="156" x2="688" y2="138" stroke="#4A5464" stroke-width="4" stroke-linecap="round"/>
+<polygon points="694,132 678,136 690,148" fill="#4A5464"/>
+<text x="690" y="190" font-size="34" text-anchor="start" fill="#4A5464">LED</text><text x="375" y="300" font-size="34" text-anchor="middle" fill="#4A5464">bobin</text><text x="135" y="236" font-size="34" text-anchor="middle" fill="#4A5464">mıknatıs</text>
+</svg>
