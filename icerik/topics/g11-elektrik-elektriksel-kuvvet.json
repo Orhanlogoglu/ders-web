@@ -612,6 +612,43 @@
     },
     {
       "type": "steps",
+      "title": "Faraday kafesi: içte alan yok",
+      "steps": [
+        "İki özdeş algılayıcı (elektroskop): biri açıkta, biri iletken tel örgü kafesin içinde.",
+        "Levhalar arasında düzgün alan var: yapraklar açılır.",
+        "Alan kafese ulaşınca yüzeyde yükler ayrışır: alana bakan yüz (+), karşı yüz (−).",
+        "Yüzeydeki yükler dıştaki alanı içeride sıfırlar: çizgiler kafes yüzeyinde biter, içte alan yok.",
+        "Araba, uçak, mikrodalga fırın, kablo örgüsü: kafes içindekileri korur."
+      ],
+      "webScene": {
+        "scene": "faradayCage",
+        "beats": [
+          {
+            "phase": "setup",
+            "caption": "İki özdeş algılayıcı (elektroskop): biri açıkta, biri iletken tel örgü kafesin içinde."
+          },
+          {
+            "phase": "field",
+            "caption": "Levhalar arasında düzgün alan var: yapraklar açılır."
+          },
+          {
+            "phase": "rearrange",
+            "caption": "Alan kafese ulaşınca yüzeyde yükler ayrışır: alana bakan yüz (+), karşı yüz (−)."
+          },
+          {
+            "phase": "inside",
+            "caption": "Yüzeydeki yükler dıştaki alanı içeride sıfırlar: çizgiler kafes yüzeyinde biter, içte alan yok."
+          },
+          {
+            "phase": "daily",
+            "caption": "Araba, uçak, mikrodalga fırın, kablo örgüsü: kafes içindekileri korur."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
       "title": "Araştırma: Faraday kafesi",
       "steps": [
         "**Kaynak seçimi:** Gruplar kullanacakları kaynakları belirler: genel ağ, kütüphane, dergi.",
@@ -646,6 +683,44 @@
       "image": "g11-elektrik-osiloskop-iz.png",
       "beyondProgram": true,
       "body": "Levhalara gerilim verilmezse nokta ekranın ortasında kalır. Sabit gerilimde nokta yukarı ya da aşağı kayar.\n\nGerilim zamanla değişirse nokta hem soldan sağa süpürülür hem de gerilimle yukarı aşağı gider. Hızlı hareket eden nokta kesintisiz bir iz bırakır.\n\nAlternatif gerilim ekranda dalga biçiminde görünür: yükseklik gerilimi, tekrar süresi periyodu gösterir."
+    },
+    {
+      "type": "steps",
+      "title": "Osiloskop: demet, sapma ve iz",
+      "steps": [
+        "Levhalarda gerilim yok: elektron demeti düz gider, ekranın ortasında nokta.",
+        "Üst levha (+): (−) elektronlar yukarı sapar. Gerilim 2 katına çıkınca sapma 2 katı.",
+        "Gerilim sinüs gibi değişir: levhalar işaret değiştirir, nokta aşağı yukarı gidip gelir.",
+        "Yatay süpürme noktayı soldan sağa götürür: nokta ve gerilim birleşir, dalga biçimi çizilir.",
+        "Okuma: tepe 3 kare × 2 V/kare = 6 V; periyot 4 kare × 5 ms/kare = 20 ms."
+      ],
+      "webScene": {
+        "scene": "oscilloscope",
+        "beats": [
+          {
+            "phase": "noVoltage",
+            "caption": "Levhalarda gerilim yok: elektron demeti düz gider, ekranın ortasında nokta."
+          },
+          {
+            "phase": "dcVoltage",
+            "caption": "Üst levha (+): (−) elektronlar yukarı sapar. Gerilim 2 katına çıkınca sapma 2 katı."
+          },
+          {
+            "phase": "acVoltage",
+            "caption": "Gerilim sinüs gibi değişir: levhalar işaret değiştirir, nokta aşağı yukarı gidip gelir."
+          },
+          {
+            "phase": "sweep",
+            "caption": "Yatay süpürme noktayı soldan sağa götürür: nokta ve gerilim birleşir, dalga biçimi çizilir."
+          },
+          {
+            "phase": "reading",
+            "caption": "Okuma: tepe 3 kare × 2 V/kare = 6 V; periyot 4 kare × 5 ms/kare = 20 ms."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
     },
     {
       "type": "summary",
