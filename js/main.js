@@ -272,11 +272,7 @@ async function bankaSayfasi(uniteId) {
     if (k.gorunum === "sayfa") {
       const r = kitapHtml(k.sorular, { sayfa: k.sayfa, adet: k.adet, bankaUnitesi: k.b, baslik: `${k.konum.unite.title} · Soru bankası`, cevaplar: k.cevaplar, secilen: k.secilen, unite: uniteId });
       k.sayfa = r.p;
-      const alt = `<nav class="kitap-alt-gezinme" aria-label="Sayfa gezinmesi">
-        <button class="kapsul" data-islem="sayfa-onceki" ${r.p === 0 ? "disabled" : ""}>‹ Önceki sayfa</button>
-        <span class="kitap-sayfa-no">Sayfa <b>${r.p + 1}</b> / ${r.toplamSayfa}</span>
-        <button class="kapsul" data-islem="sayfa-sonraki" ${r.p >= r.toplamSayfa - 1 ? "disabled" : ""}>Sonraki sayfa ›</button></nav>`;
-      kitap = { alt, html: r.html, araclar: `<div class="kitap-araclar" role="toolbar" aria-label="Sayfa araçları">
+      kitap = { html: r.html, araclar: `<div class="kitap-araclar" role="toolbar" aria-label="Sayfa araçları">
         <button class="daire-dugme kucuk" data-islem="sayfa-onceki" aria-label="Önceki sayfa" ${r.p === 0 ? "disabled" : ""}>‹</button>
         <span class="kitap-sayfa-no">Sayfa <b>${r.p + 1}</b> / ${r.toplamSayfa}</span>
         <button class="daire-dugme kucuk" data-islem="sayfa-sonraki" aria-label="Sonraki sayfa" ${r.p >= r.toplamSayfa - 1 ? "disabled" : ""}>›</button>
