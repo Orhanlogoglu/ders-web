@@ -723,3 +723,7 @@ table.adimli tr.simdiki td:first-child { box-shadow: inset 4px 0 0 var(--vurgu);
 .cozum-adimlar li { margin-bottom: 8px; }
 .cozum-alt { text-align: right; }
 @media print { body.yazdirma .kitap-cozum { display: none !important; } }
+
+/* sayfa görünümü: araç çubuğu ve alt gezinme kaydırırken ekranda sabit kalır */
+.kitap-araclar { position: sticky; top: var(--ust-yuk, 44px); z-index: 2; background: var(--zemin, #f4f2ea); padding: var(--xs) 0; border-bottom: 1px solid var(--kenar); }
+.kitap-alt-gezinme { position: sticky; bottom: 0; z-index: 2; background: var(--zemin, #f4f2ea); border-top: 1px solid var(--kenar); padding: var(--xs) 0; margin-top: auto; }

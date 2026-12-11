@@ -291,6 +291,7 @@ async function bankaSayfasi(uniteId) {
     kap.querySelector(".banka-panel").scrollTop = eski.panel;
     if (k.kaydirmaSakla !== false) kap.querySelector(".banka-sonuc").scrollTop = eski.sonuc;
     k.kaydirmaSakla = true;
+    { const sonuc = kap.querySelector(".banka-sonuc"), ust = kap.querySelector(".sonuc-ust"); if (sonuc && ust) sonuc.style.setProperty("--ust-yuk", `${ust.offsetHeight}px`); }
     kap.querySelectorAll('[data-islem="gorunum"]').forEach((bt) => bt.addEventListener("click", () => { k.gorunum = bt.dataset.deger; k.kaydirmaSakla = false; goster(); }));
     const sayfaGit = (d) => { k.sayfa = Math.max(0, k.sayfa + d); k.kaydirmaSakla = false; goster(); };
     kap.querySelectorAll('[data-islem="sayfa-onceki"]').forEach((b) => b.addEventListener("click", () => sayfaGit(-1)));
