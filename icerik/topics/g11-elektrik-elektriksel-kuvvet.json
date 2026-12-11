@@ -35,6 +35,78 @@
     },
     {
       "type": "steps",
+      "title": "Hatırlayalım: yük ve yüklenme",
+      "steps": [
+        "**Elektrik yükü:** Maddenin elektriksel özelliği; proton (+), elektron (−). Katılarda yalnızca elektronlar aktarılır.",
+        "**Nötr cisim:** Pozitif ve negatif yük sayıları eşittir; net yük sıfırdır.",
+        "**Pozitif yüklü cisim:** Elektron vermiştir; elektron eksiği vardır.",
+        "**Negatif yüklü cisim:** Elektron almıştır; elektron fazlası vardır.",
+        "**Yük korunumu:** Yük yoktan var olmaz, yok olmaz; yalnızca aktarılır. Toplam yük değişmez."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Nötr ve yüklü cisim",
+      "image": "g11-elektrik-yuk-ve-cisim.png",
+      "body": ""
+    },
+    {
+      "type": "imageText",
+      "title": "İletken ve yalıtkan madde",
+      "image": "g11-elektrik-iletken-yalitkan.png",
+      "body": "**İletken:** Yükler cisim içinde serbestçe hareket eder ve yüzeye yayılır. Örnek: metaller, grafit, tuzlu su.\n\n**Yalıtkan:** Yükler bulundukları yerde kalır. Örnek: cam, plastik, kauçuk, kuru ahşap.\n\nYalıtkan sürtünmeyle yüklenip yükünü tutar; iletkeni yüklerken yalıtkan sapla tutarız."
+    },
+    {
+      "type": "imageText",
+      "title": "Yükleme yolları: sürtünme ve dokunma",
+      "image": "g11-elektrik-surtunme-dokunma.png",
+      "body": ""
+    },
+    {
+      "type": "imageText",
+      "title": "Yükleme yolu: etki",
+      "image": "g11-elektrik-etki-ile-yukleme.png",
+      "body": ""
+    },
+    {
+      "type": "steps",
+      "title": "Yükleme yollarının sonucu",
+      "steps": [
+        "**Sürtünme:** Nötr iki cisim zıt cins yüklenir; bir cismin verdiği elektron kadarını öteki alır.",
+        "**Dokunma:** Cisimler aynı cins yüklenir; yük paylaşılır. Özdeş iletken kürelerde eşit paylaşılır.",
+        "**Etki:** Yüklü cisim dokunmadan yaklaştırılır; topraklanan iletken, yaklaştırılan cismin zıt cinsiyle yüklenir.",
+        "**Korunum:** Her yolda, toprak da katılırsa toplam yük yüklemeden önceki değerinde kalır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Topraklama",
+      "steps": [
+        "**Topraklama:** İletkeni iletken telle yer küresine bağlamaktır; yer çok büyük olduğundan yük alıp verebilir.",
+        "**Yük akışı:** Cisim (+) ise topraktan elektron gelir, (−) ise elektronlar toprağa gider; cisim nötrlenir.",
+        "**Etkide:** Topraklama, iletkenin fazla elektronunu toprağa göndererek iletkeni zıt cins yükler.",
+        "**Ayrıntı:** Günlük hayattaki önemi 10. sınıftaki Topraklamanın Önemi konusunda işlenir."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Elektroskop",
+      "image": "g11-elektrik-elektroskop-yukleme.png",
+      "body": ""
+    },
+    {
+      "type": "steps",
+      "title": "Elektroskopla yük ve cins tayini",
+      "steps": [
+        "**Yapısı:** İletken topuz ve çubuğun ucunda iki ince yaprak; çubuk kutuya yalıtılarak yerleştirilir.",
+        "**Yük var mı?:** Topuza dokunmadan yaklaştırılan cisim nötr elektroskobun yapraklarını açıyorsa cisim yüklüdür.",
+        "**Cins tayini:** Yüklü elektroskoba aynı cins yük yaklaşırsa yapraklar daha çok açılır, zıt cins yaklaşırsa kapanır.",
+        "**Yaprak açısı:** Yük miktarıyla artar; açı yükün işaretini değil miktarını gösterir.",
+        "**Yükleme:** Dokunmayla çubukla aynı cins, etkiyle (topraklamayla) zıt cins yüklenir."
+      ]
+    },
+    {
+      "type": "steps",
       "title": "Temel kavramlar",
       "steps": [
         "**Elektrik yükü** (*q*): Maddenin elektriksel etkileşime yol açan özelliği. Birimi coulomb (C).",
@@ -58,7 +130,7 @@
     },
     {
       "type": "imageText",
-      "title": "Elektroskopla gözlem",
+      "title": "Elektroskopla gözlem: kuvvet ve uzaklık",
       "image": "g11-elektrik-elektroskop.png",
       "body": "Yüklü bir çubuk elektroskobun topuzuna dokundurulmadan yaklaştırılır. Topuz çubuğa zıt, yapraklar çubukla aynı cins yükle yüklenir; aynı cins yüklü yapraklar birbirini iter ve açılır.\n\nÇubuk yaklaştıkça yapraklar daha çok açılır, uzaklaştıkça kapanır: elektriksel kuvvet uzaklık azaldıkça büyür.\n\nGözlem, kuvvetin uzaklıkla değiştiğini gösterir. Nasıl değiştiğini bulmak için sayısal veri gerekir."
     },
@@ -346,6 +418,20 @@
     },
     {
       "type": "imageText",
+      "title": "İletken küre ve elektriksel alan",
+      "image": "g11-elektrik-iletken-kure-alan.png",
+      "beyondProgram": true,
+      "body": "Yüklü iletken kürede yük yalnızca dış yüzeyde toplanır; aynı cins yükler birbirini iterek birbirinden olabildiğince uzağa yerleşir.\n\nKürenin içinde elektriksel alan sıfırdır (*E* = 0). Dışarıda alan çizgileri yüzeye diktir; alan, yük kürenin merkezinde noktasal olsaydı oluşacak alanla aynıdır.\n\nİçindeki alanın sıfır olması Faraday kafesinin dayanağıdır."
+    },
+    {
+      "type": "imageText",
+      "title": "Paralel levhalar arasında düzgün alan",
+      "image": "g11-elektrik-paralel-levhalar.png",
+      "beyondProgram": true,
+      "body": "Zıt yüklü iki paralel iletken levhanın arasında alan çizgileri paralel ve eşit aralıklıdır: alan düzgündür. Yön, + levhadan − levhayadır.\n\nKenarlardan uzakta alanın büyüklüğü her noktada aynıdır; kenarlarda çizgiler dışarı taşar. Levhalardaki yük artarsa alan büyür.\n\nBu alanda yüklü parçacığa her yerde aynı kuvvet etki eder: pozitife çizgi yönünde, negatife zıt yönde."
+    },
+    {
+      "type": "imageText",
       "title": "Faraday kafesi",
       "image": "g11-elektrik-faraday-kafesi.jpg",
       "body": "İletken bir kafes ya da kutu yüklendiğinde yükler dış yüzeyde toplanır. Dışarıda elektriksel alan olsa da kapalı iletkenin içinde alan oluşmaz.\n\nBu düzenek, onu inceleyen bilim insanı Michael Faraday'in adıyla Faraday kafesi olarak anılır. İçerideki insanları ve cihazları dışarıdaki elektriksel etkilerden korur."
@@ -373,13 +459,39 @@
       ]
     },
     {
+      "type": "imageText",
+      "title": "Osiloskop: elektron demeti",
+      "image": "g11-elektrik-osiloskop-yapi.png",
+      "beyondProgram": true,
+      "body": "Osiloskop, değişen elektrik gerilimlerini ekranda görmemizi sağlar. Havası boşaltılmış tüpte elektron tabancası ince bir elektron demeti gönderir.\n\nDemet, zıt yüklü paralel levhaların arasından geçer. Elektronlar negatif olduğundan + levhaya doğru sapar.\n\nDemet ekrana çarpar ve ışıyan bir nokta, yani iz bırakır."
+    },
+    {
+      "type": "steps",
+      "title": "Osiloskop ekranında iz",
+      "beyondProgram": true,
+      "steps": [
+        "**Sapma yönü:** Elektron negatiftir; alana zıt yönde kuvvet görür ve + levhaya doğru sapar.",
+        "**Sapma miktarı:** Levhalar arasındaki alan büyüdükçe nokta ekranda daha çok kayar.",
+        "**Dikey eksen:** İncelenen gerilim yukarı-aşağı saptıran levhalara verilir; nokta gerilimle yukarı ya da aşağı gider.",
+        "**Yatay eksen:** Başka bir levha çifti noktayı soldan sağa düzgün süpürür; yatay eksen zamandır.",
+        "**Not:** Burada anlatılan, tüplü osiloskoptur. Yeni cihazlarda ekran sayısaldır; görülen yine gerilim–zaman grafiğidir."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Dalga biçimini izlemek",
+      "image": "g11-elektrik-osiloskop-iz.png",
+      "beyondProgram": true,
+      "body": "Levhalara gerilim verilmezse nokta ekranın ortasında kalır. Sabit gerilimde nokta yukarı ya da aşağı kayar.\n\nGerilim zamanla değişirse nokta hem soldan sağa süpürülür hem de gerilimle yukarı aşağı gider. Hızlı hareket eden nokta kesintisiz bir iz bırakır.\n\nAlternatif gerilim ekranda dalga biçiminde görünür: yükseklik gerilimi, tekrar süresi periyodu gösterir."
+    },
+    {
       "type": "summary",
       "title": "Özet",
       "bullets": [
-        "Aynı cins yükler birbirini iter, zıt cins yükler çeker; kuvvetler eşit büyüklükte ve zıt yönlüdür.",
-        "Coulomb yasası *F* = *k*·*q*₁·*q*₂ / *d*²: kuvvet yüklerle doğru, uzaklığın karesiyle ters orantılıdır.",
-        "Elektriksel alan, yükün başka yüklere kuvvet uyguladığı bölgedir; yönü pozitif deneme yüküne etki eden kuvvetin yönüdür.",
-        "*E* = *k*·*q* / *d*²: alan, alanı oluşturan yükle doğru, uzaklığın karesiyle ters orantılıdır.",
+        "Cisimler elektron alıp vererek yüklenir; sürtünme, dokunma ve etkiyle yüklenirken toplam yük korunur.",
+        "Elektroskopta yaprak açısı yük miktarını gösterir; aynı cins yaklaşınca yapraklar daha çok açılır.",
+        "Aynı cins yükler birbirini iter, zıt cins yükler çeker. Coulomb yasası: *F* = *k*·*q*₁·*q*₂ / *d*².",
+        "Elektriksel alan, yükün başka yüklere kuvvet uyguladığı bölgedir; *E* = *k*·*q* / *d*². Yön, pozitif deneme yüküne etki eden kuvvetin yönüdür.",
         "Alan çizgileri + yükten çıkar, − yüke girer; sık oldukları yerde alan büyüktür.",
         "Kapalı iletkenin içinde elektriksel alan oluşmaz (Faraday kafesi); uçak gövdesi ve MR odası bu ilkeden yararlanır."
       ]
