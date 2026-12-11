@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="440" fill="#FFFFFF"/>
+<text x="150" y="40" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700"><tspan font-style="italic">N</tspan><tspan>₁ = 200</tspan></text>
+<text x="450" y="40" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700"><tspan font-style="italic">N</tspan><tspan>₂ = 400</tspan></text>
+<text x="750" y="40" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700"><tspan font-style="italic">V</tspan><tspan>₁ = 10 V</tspan></text>
+<rect x="10" y="64" width="880" height="370" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<rect x="10" y="64" width="880" height="74" fill="#E6E2D8" stroke="#151B26" stroke-width="3"/>
+<line x1="10" y1="212" x2="890" y2="212" stroke="#151B26" stroke-width="2" stroke-linecap="round"/>
+<line x1="10" y1="286" x2="890" y2="286" stroke="#151B26" stroke-width="2" stroke-linecap="round"/>
+<line x1="10" y1="360" x2="890" y2="360" stroke="#151B26" stroke-width="2" stroke-linecap="round"/>
+<line x1="660" y1="64" x2="660" y2="434" stroke="#151B26" stroke-width="2" stroke-linecap="round"/>
+<text x="34" y="113" font-size="34" text-anchor="start" fill="#151B26" font-weight="700"><tspan>Çekirdek durumu</tspan></text>
+<text x="775.0" y="113" font-size="34" text-anchor="middle" fill="#151B26" font-weight="700"><tspan font-style="italic">V</tspan><tspan>₂ (V)</tspan></text>
+<text x="34" y="187" font-size="34" text-anchor="start" fill="#151B26"><tspan>Kapalı demir halka</tspan></text>
+<text x="775.0" y="187" font-size="34" text-anchor="middle" fill="#151B26"><tspan>19</tspan></text>
+<text x="34" y="261" font-size="34" text-anchor="start" fill="#151B26"><tspan>Hava aralıklı demir halka</tspan></text>
+<text x="775.0" y="261" font-size="34" text-anchor="middle" fill="#151B26"><tspan>12</tspan></text>
+<text x="34" y="335" font-size="34" text-anchor="start" fill="#151B26"><tspan>Plastik çubuk</tspan></text>
+<text x="775.0" y="335" font-size="34" text-anchor="middle" fill="#151B26"><tspan>3</tspan></text>
+<text x="34" y="409" font-size="34" text-anchor="start" fill="#151B26"><tspan>Çekirdek yok</tspan></text>
+<text x="775.0" y="409" font-size="34" text-anchor="middle" fill="#151B26"><tspan>3</tspan></text>
+</svg>

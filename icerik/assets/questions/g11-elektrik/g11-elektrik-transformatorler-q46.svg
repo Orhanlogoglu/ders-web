@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="900" height="340" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="340" fill="#FFFFFF"/>
+<circle cx="170" cy="165" r="30" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<path d="M153.5,165 C161.6,143.4 166.4,143.4 170,165 S178.4,186.6 186.5,165" fill="none" stroke="#151B26" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="130" y="178" font-size="34" text-anchor="end" fill="#151B26"><tspan>11 kV</tspan></text>
+<line x1="314" y1="115" x2="314" y2="215" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="326" y1="115" x2="326" y2="215" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<path d="M280,145 A10,10 0 0 0 280,165 A10,10 0 0 0 280,185" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M360,125 A10,10 0 0 1 360,145 A10,10 0 0 1 360,165 A10,10 0 0 1 360,185 A10,10 0 0 1 360,205" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="514" y1="115" x2="514" y2="215" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="526" y1="115" x2="526" y2="215" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<path d="M480,125 A10,10 0 0 0 480,145 A10,10 0 0 0 480,165 A10,10 0 0 0 480,185 A10,10 0 0 0 480,205" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M560,145 A10,10 0 0 1 560,165 A10,10 0 0 1 560,185" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="694" y1="115" x2="694" y2="215" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="706" y1="115" x2="706" y2="215" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<path d="M660,125 A10,10 0 0 0 660,145 A10,10 0 0 0 660,165 A10,10 0 0 0 660,185 A10,10 0 0 0 660,205" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M740,155 A10,10 0 0 1 740,175" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M170,135 L170,80 L280,80 L280,145" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M170,195 L170,260 L280,260 L280,185" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M360,125 L360,80 L480,80 L480,125" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M360,205 L360,260 L480,260 L480,205" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M560,145 L560,80 L660,80 L660,125" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M560,185 L560,260 L660,260 L660,205" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M740,155 L740,80 L830,80 L830,139" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="830" cy="165" r="26" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<line x1="811.618" y1="146.618" x2="848.382" y2="183.382" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<line x1="811.618" y1="183.382" x2="848.382" y2="146.618" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<path d="M830,191 L830,260 L740,260 L740,175" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="320" y="306" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700"><tspan>A</tspan></text>
+<text x="520" y="306" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700"><tspan>B</tspan></text>
+<text x="700" y="306" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700"><tspan>C</tspan></text>
+<text x="420.0" y="64" font-size="32" text-anchor="middle" fill="#4A5464"><tspan>380 kV</tspan></text>
+<text x="610.0" y="64" font-size="32" text-anchor="middle" fill="#4A5464"><tspan>33 kV</tspan></text>
+<text x="830" y="306" font-size="32" text-anchor="middle" fill="#4A5464"><tspan>220 V</tspan></text>
+</svg>

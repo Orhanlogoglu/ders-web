@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="900" height="480" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="480" fill="#FFFFFF"/>
+<line x1="374" y1="90" x2="374" y2="350" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="386" y1="90" x2="386" y2="350" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<path d="M320,150 A14,14 0 0 0 320,178 A14,14 0 0 0 320,206 A14,14 0 0 0 320,234 A14,14 0 0 0 320,262 A14,14 0 0 0 320,290" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M440,160 A20,20 0 0 1 440,200 A20,20 0 0 1 440,240 A20,20 0 0 1 440,280" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="190" cy="220" r="34" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<path d="M171.3,220 C180.5,195.5 185.9,195.5 190,220 S199.5,244.5 208.7,220" fill="none" stroke="#151B26" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="146" y="233" font-size="34" text-anchor="end" fill="#151B26"><tspan>60 V</tspan></text>
+<path d="M190,186 L190,40 L320,40 L320,150" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M190,254 L190,400 L320,400 L320,290" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="300" y="400" font-size="1" text-anchor="middle" fill="#151B26"></text>
+<text x="320" y="400" font-size="1" text-anchor="middle" fill="#151B26"></text>
+<line x1="440" y1="160" x2="520" y2="160" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<circle cx="520" cy="160" r="7" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<text x="544" y="172" font-size="36" text-anchor="start" fill="#151B26" font-weight="700"><tspan>a</tspan></text>
+<line x1="440" y1="200" x2="520" y2="200" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<circle cx="520" cy="200" r="7" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<text x="544" y="212" font-size="36" text-anchor="start" fill="#151B26" font-weight="700"><tspan>b</tspan></text>
+<line x1="440" y1="280" x2="520" y2="280" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<circle cx="520" cy="280" r="7" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<text x="544" y="292" font-size="36" text-anchor="start" fill="#151B26" font-weight="700"><tspan>c</tspan></text>
+<text x="580" y="190.0" font-size="28" text-anchor="start" fill="#4A5464"><tspan>50 sarım</tspan></text>
+<text x="580" y="250.0" font-size="28" text-anchor="start" fill="#4A5464"><tspan>100 sarım</tspan></text>
+<text x="320" y="438" font-size="32" text-anchor="middle" fill="#151B26"><tspan font-style="italic">N</tspan><tspan>₁ = 500</tspan></text>
+<circle cx="755" cy="120" r="7" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<line x1="755" y1="127" x2="755" y2="170" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<circle cx="755" cy="200" r="30" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<line x1="733.79" y1="178.79" x2="776.21" y2="221.21" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<line x1="733.79" y1="221.21" x2="776.21" y2="178.79" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<line x1="755" y1="230" x2="755" y2="290" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<circle cx="755" cy="297" r="7" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<text x="755" y="340" font-size="34" text-anchor="middle" fill="#151B26" font-weight="700"><tspan>L₁</tspan></text>
+<text x="755" y="378" font-size="32" text-anchor="middle" fill="#4A5464"><tspan>6 V</tspan></text>
+<circle cx="855" cy="120" r="7" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<line x1="855" y1="127" x2="855" y2="170" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<circle cx="855" cy="200" r="30" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<line x1="833.79" y1="178.79" x2="876.21" y2="221.21" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<line x1="833.79" y1="221.21" x2="876.21" y2="178.79" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<line x1="855" y1="230" x2="855" y2="290" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<circle cx="855" cy="297" r="7" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<text x="855" y="340" font-size="34" text-anchor="middle" fill="#151B26" font-weight="700"><tspan>L₂</tspan></text>
+<text x="855" y="378" font-size="32" text-anchor="middle" fill="#4A5464"><tspan>12 V</tspan></text>
+</svg>

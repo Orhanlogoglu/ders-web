@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 680" width="900" height="680" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="680" fill="#FFFFFF"/>
+<text x="10" y="30" font-size="34" text-anchor="start" fill="#4A5464" font-weight="700"><tspan>Şekil I</tspan></text>
+<line x1="324" y1="60" x2="324" y2="250" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="336" y1="60" x2="336" y2="250" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<path d="M278,128 A8,8 0 0 0 278,144 A8,8 0 0 0 278,160 A8,8 0 0 0 278,176 A8,8 0 0 0 278,192" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M382,74 A8,8 0 0 1 382,90 A8,8 0 0 1 382,106" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M382,142 A8,8 0 0 1 382,158 A8,8 0 0 1 382,174 A8,8 0 0 1 382,190 A8,8 0 0 1 382,206 A8,8 0 0 1 382,222 A8,8 0 0 1 382,238" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="130" cy="160" r="30" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<path d="M113.5,160 C121.6,138.4 126.4,138.4 130,160 S138.4,181.6 146.5,160" fill="none" stroke="#151B26" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="90" y="173" font-size="34" text-anchor="end" fill="#151B26"><tspan>40 V</tspan></text>
+<path d="M130,130 L130,40 L278,40 L278,128" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M130,190 L130,280 L278,280 L278,192" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M382,74 L382,40 L720,40 L720,74" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="720" cy="100" r="26" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<text x="720" y="112.24" font-size="34" text-anchor="middle" fill="#151B26" font-weight="700"><tspan>V</tspan></text>
+<line x1="382" y1="106" x2="382" y2="142" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<path d="M720,126 L720,280 L382,280 L382,238" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="278" y="320" font-size="32" text-anchor="middle" fill="#151B26"><tspan font-style="italic">N</tspan><tspan>₁ = 200</tspan></text>
+<text x="472" y="102" font-size="32" text-anchor="start" fill="#151B26"><tspan font-style="italic">N</tspan><tspan>₂ = 100</tspan></text>
+<text x="472" y="202" font-size="32" text-anchor="start" fill="#151B26"><tspan font-style="italic">N</tspan><tspan>₃ = 300</tspan></text>
+<line x1="10" y1="326" x2="890" y2="326" stroke="#DCD7CB" stroke-width="2" stroke-linecap="round"/>
+<text x="10" y="360" font-size="34" text-anchor="start" fill="#4A5464" font-weight="700"><tspan>Şekil II</tspan></text>
+<line x1="324" y1="390" x2="324" y2="580" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="336" y1="390" x2="336" y2="580" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<path d="M278,458 A8,8 0 0 0 278,474 A8,8 0 0 0 278,490 A8,8 0 0 0 278,506 A8,8 0 0 0 278,522" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M382,404 A8,8 0 0 1 382,420 A8,8 0 0 1 382,436" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M382,472 A8,8 0 0 1 382,488 A8,8 0 0 1 382,504 A8,8 0 0 1 382,520 A8,8 0 0 1 382,536 A8,8 0 0 1 382,552 A8,8 0 0 1 382,568" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="130" cy="490" r="30" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<path d="M113.5,490 C121.6,468.4 126.4,468.4 130,490 S138.4,511.6 146.5,490" fill="none" stroke="#151B26" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="90" y="503" font-size="34" text-anchor="end" fill="#151B26"><tspan>40 V</tspan></text>
+<path d="M130,460 L130,370 L278,370 L278,458" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M130,520 L130,610 L278,610 L278,522" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M382,404 L382,370 L720,370 L720,404" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="720" cy="430" r="26" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<text x="720" y="442.24" font-size="34" text-anchor="middle" fill="#151B26" font-weight="700"><tspan>V</tspan></text>
+<path d="M382,436 L436,436 L436,568 L382,568" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M720,456 L720,472" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M382,472 L424,472 A12,12 0 0 1 448,472 L720,472" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="278" y="650" font-size="32" text-anchor="middle" fill="#151B26"><tspan font-style="italic">N</tspan><tspan>₁ = 200</tspan></text>
+<text x="472" y="432" font-size="32" text-anchor="start" fill="#151B26"><tspan font-style="italic">N</tspan><tspan>₂ = 100</tspan></text>
+<text x="472" y="554" font-size="32" text-anchor="start" fill="#151B26"><tspan font-style="italic">N</tspan><tspan>₃ = 300</tspan></text>
+</svg>

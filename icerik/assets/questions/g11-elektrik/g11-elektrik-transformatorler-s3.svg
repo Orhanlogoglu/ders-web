@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="440" fill="#FFFFFF"/>
+<line x1="414" y1="100" x2="414" y2="330" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="426" y1="100" x2="426" y2="330" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<path d="M358,138 A18,18 0 0 0 358,174 A18,18 0 0 0 358,210 A18,18 0 0 0 358,246 A18,18 0 0 0 358,282" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M482,122 A18,18 0 0 1 482,158" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M482,254 A18,18 0 0 1 482,290 A18,18 0 0 1 482,326" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="200" cy="210" r="34" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<path d="M181.3,210 C190.5,185.5 195.9,185.5 200,210 S209.5,234.5 218.7,210" fill="none" stroke="#151B26" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="156" y="223" font-size="38" text-anchor="end" fill="#151B26"><tspan>200 V</tspan></text>
+<path d="M200,176 L200,40 L358,40 L358,138" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M200,244 L200,380 L358,380 L358,282" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M482,122 L482,60 L770,60 L770,85" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="752.0" y="85.0" width="36" height="80" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<text x="800.0" y="138" font-size="38" text-anchor="start" fill="#151B26"><tspan>5 Ω</tspan></text>
+<path d="M770,165 L770,190 L482,190 L482,158" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M482,254 L482,232 L770,232 L770,255" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="752.0" y="255.0" width="36" height="80" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<text x="800.0" y="308" font-size="38" text-anchor="start" fill="#151B26"><tspan>20 Ω</tspan></text>
+<path d="M770,335 L770,365 L482,365 L482,326" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="328" y="416" font-size="36" text-anchor="end" fill="#151B26"><tspan>N₁ = 800</tspan></text>
+<text x="516" y="152" font-size="36" text-anchor="start" fill="#151B26"><tspan>N₂ = 200</tspan></text>
+<text x="516" y="302" font-size="36" text-anchor="start" fill="#151B26"><tspan>N₃ = 400</tspan></text>
+</svg>

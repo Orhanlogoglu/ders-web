@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="420" fill="#FFFFFF"/>
+<circle cx="270" cy="210" r="128" fill="#D9DCE1" stroke="#676B71" stroke-width="4"/>
+<circle cx="270" cy="210" r="82" fill="#FFFFFF" stroke="#676B71" stroke-width="4"/>
+<line x1="310.0" y1="140.71796769724492" x2="335.0" y2="97.41669750802298" stroke="#A65A00" stroke-width="6" stroke-linecap="round"/>
+<line x1="323.5304485087087" y1="150.54841396180848" x2="356.9869788266516" y2="113.39117268793875" stroke="#A65A00" stroke-width="6" stroke-linecap="round"/>
+<line x1="334.7213595499958" y1="162.97717981660213" x2="375.1722092687432" y2="133.58791720197848" stroke="#A65A00" stroke-width="6" stroke-linecap="round"/>
+<line x1="343.08363661140805" y1="177.46106855393597" x2="388.7609094935381" y2="157.12423640014597" stroke="#A65A00" stroke-width="6" stroke-linecap="round"/>
+<line x1="348.25180805870446" y1="193.36706473457926" x2="397.1591880953947" y2="182.9714801936913" stroke="#A65A00" stroke-width="6" stroke-linecap="round"/>
+<line x1="350.0" y1="210.0" x2="400.0" y2="210.0" stroke="#A65A00" stroke-width="6" stroke-linecap="round"/>
+<line x1="348.25180805870446" y1="226.63293526542074" x2="397.1591880953947" y2="237.0285198063087" stroke="#A65A00" stroke-width="6" stroke-linecap="round"/>
+<line x1="343.08363661140805" y1="242.53893144606403" x2="388.7609094935381" y2="262.87576359985405" stroke="#A65A00" stroke-width="6" stroke-linecap="round"/>
+<line x1="334.7213595499958" y1="257.02282018339787" x2="375.1722092687432" y2="286.4120827980215" stroke="#A65A00" stroke-width="6" stroke-linecap="round"/>
+<line x1="323.5304485087087" y1="269.4515860381915" x2="356.9869788266516" y2="306.60882731206124" stroke="#A65A00" stroke-width="6" stroke-linecap="round"/>
+<line x1="310.0" y1="279.28203230275506" x2="335.0" y2="322.583302491977" stroke="#A65A00" stroke-width="6" stroke-linecap="round"/>
+<text x="270" y="40" font-size="32" text-anchor="middle" fill="#4A5464"><tspan>ölçülen tel</tspan></text>
+<line x1="270" y1="52" x2="270" y2="186" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<circle cx="270" cy="210" r="24" fill="#FFFFFF" stroke="#151B26" stroke-width="5"/>
+<circle cx="270" cy="210" r="7" fill="#151B26"/>
+<path d="M322.5,119.06733260263395 L342.5,119.06733260263395 L640,119.06733260263395 L640,176" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="640" cy="210" r="34" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<text x="640" y="223.68" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700"><tspan>A</tspan></text>
+<path d="M322.5,300.93266739736606 L342.5,300.93266739736606 L640,300.93266739736606 L640,244" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="694" y="223" font-size="36" text-anchor="start" fill="#151B26"><tspan>0,06 A</tspan></text>
+<text x="520" y="344.93266739736606" font-size="36" text-anchor="middle" fill="#151B26"><tspan font-style="italic">N</tspan><tspan>₂ = 500</tspan></text>
+</svg>

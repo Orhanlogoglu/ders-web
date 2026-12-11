@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 274" width="900" height="274" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="274" fill="#FFFFFF"/>
+<line x1="424" y1="52" x2="424" y2="184" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="436" y1="52" x2="436" y2="184" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<path d="M368,90 A14,14 0 0 0 368,118 A14,14 0 0 0 368,146" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M492,62 A14,14 0 0 1 492,90 A14,14 0 0 1 492,118 A14,14 0 0 1 492,146 A14,14 0 0 1 492,174" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="190" cy="118" r="34" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<path d="M171.3,118 C180.5,93.5 185.9,93.5 190,118 S199.5,142.5 208.7,118" fill="none" stroke="#151B26" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="146" y="131" font-size="38" text-anchor="end" fill="#151B26"><tspan font-style="italic">V</tspan></text>
+<path d="M190,84 L190,18 L368,18 L368,90" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M190,152 L190,218 L368,218 L368,146" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M492,62 L492,18 L690,18 L690,76" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="672.0" y="76.0" width="36" height="84" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<text x="720.0" y="131" font-size="38" text-anchor="start" fill="#151B26"><tspan font-style="italic">R</tspan></text>
+<path d="M690,160 L690,218 L492,218 L492,174" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="416" y="262" font-size="36" text-anchor="end" fill="#151B26"><tspan font-style="italic">N</tspan></text>
+<text x="444" y="262" font-size="36" text-anchor="start" fill="#151B26"><tspan>2</tspan><tspan font-style="italic">N</tspan></text>
+<text x="750" y="262" font-size="36" text-anchor="middle" fill="#151B26"><tspan>verim %80</tspan></text>
+</svg>

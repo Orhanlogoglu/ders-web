@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 664" width="900" height="664" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="664" fill="#FFFFFF"/>
+<text x="10" y="30" font-size="34" text-anchor="start" fill="#4A5464" font-weight="700"><tspan>Şekil I</tspan></text>
+<line x1="464" y1="94" x2="464" y2="198" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="476" y1="94" x2="476" y2="198" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<path d="M408,132 A14,14 0 0 0 408,160" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M532,104 A14,14 0 0 1 532,132 A14,14 0 0 1 532,160 A14,14 0 0 1 532,188" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="230" cy="146" r="34" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<path d="M211.3,146 C220.5,121.5 225.9,121.5 230,146 S239.5,170.5 248.7,146" fill="none" stroke="#151B26" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M182,120 A52,52 0 0 0 182,172" fill="none" stroke="#0066E6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="190,180 174,164 200,162" fill="#0066E6" stroke="#0066E6" stroke-width="2" stroke-linejoin="round"/>
+<text x="154" y="159" font-size="38" text-anchor="end" fill="#0066E6"><tspan font-style="italic">f</tspan></text>
+<path d="M230,112 L230,50 L408,50 L408,132" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M230,180 L230,242 L408,242 L408,160" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M532,104 L532,50 L730,50 L730,112" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="730" cy="146" r="34" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<line x1="705.962" y1="121.962" x2="754.038" y2="170.038" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<line x1="705.962" y1="170.038" x2="754.038" y2="121.962" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<path d="M730,180 L730,242 L532,242 L532,188" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="778" y="159" font-size="34" text-anchor="start" fill="#151B26"><tspan>lamba</tspan></text>
+<text x="230" y="286" font-size="32" text-anchor="middle" fill="#4A5464"><tspan>jeneratör</tspan></text>
+<line x1="10" y1="312" x2="890" y2="312" stroke="#DCD7CB" stroke-width="2" stroke-linecap="round"/>
+<text x="10" y="372" font-size="34" text-anchor="start" fill="#4A5464" font-weight="700"><tspan>Şekil II</tspan></text>
+<line x1="464" y1="436" x2="464" y2="540" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="476" y1="436" x2="476" y2="540" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<path d="M408,474 A14,14 0 0 0 408,502" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M532,446 A14,14 0 0 1 532,474 A14,14 0 0 1 532,502 A14,14 0 0 1 532,530" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="230" cy="488" r="34" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<path d="M211.3,488 C220.5,463.5 225.9,463.5 230,488 S239.5,512.5 248.7,488" fill="none" stroke="#151B26" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M182,462 A52,52 0 0 0 182,514" fill="none" stroke="#0066E6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="190,522 174,506 200,504" fill="#0066E6" stroke="#0066E6" stroke-width="2" stroke-linejoin="round"/>
+<text x="154" y="501" font-size="38" text-anchor="end" fill="#0066E6"><tspan>2</tspan><tspan font-style="italic">f</tspan></text>
+<path d="M230,454 L230,392 L408,392 L408,474" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M230,522 L230,584 L408,584 L408,502" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M532,446 L532,392 L730,392 L730,454" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="730" cy="488" r="34" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<line x1="705.962" y1="463.962" x2="754.038" y2="512.038" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<line x1="705.962" y1="512.038" x2="754.038" y2="463.962" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<path d="M730,522 L730,584 L532,584 L532,530" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="778" y="501" font-size="34" text-anchor="start" fill="#151B26"><tspan>lamba</tspan></text>
+<text x="230" y="628" font-size="32" text-anchor="middle" fill="#4A5464"><tspan>jeneratör</tspan></text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="900" height="480" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="480" fill="#FFFFFF"/>
+<line x1="374" y1="70" x2="374" y2="430" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="386" y1="70" x2="386" y2="430" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<path d="M320,214 A12,12 0 0 0 320,238 A12,12 0 0 0 320,262 A12,12 0 0 0 320,286" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M440,108 A12,12 0 0 1 440,132" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M440,238 A12,12 0 0 1 440,262 A12,12 0 0 1 440,286 A12,12 0 0 1 440,310 A12,12 0 0 1 440,334 A12,12 0 0 1 440,358 A12,12 0 0 1 440,382" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="150" cy="250" r="34" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<path d="M131.3,250 C140.5,225.5 145.9,225.5 150,250 S159.5,274.5 168.7,250" fill="none" stroke="#151B26" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="106" y="263" font-size="36" text-anchor="end" fill="#151B26"><tspan>60 V</tspan></text>
+<path d="M150,216 L150,40 L320,40 L320,214" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M150,284 L150,440 L320,440 L320,286" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M440,108 L440,60 L720,60 L720,70" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="720" cy="110" r="30" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<text x="720" y="122.24" font-size="34" text-anchor="middle" fill="#151B26" font-weight="700"><tspan>V</tspan></text>
+<path d="M720,140 L720,170 L440,170 L440,132" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M440,238 L440,215 L720,215 L720,296" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="720" cy="330" r="34" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<line x1="695.962" y1="305.962" x2="744.038" y2="354.038" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<line x1="695.962" y1="354.038" x2="744.038" y2="305.962" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<path d="M720,364 L720,420 L440,420 L440,382" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="314" y="440" font-size="1" text-anchor="middle" fill="#151B26"></text>
+<text x="306" y="150" font-size="34" text-anchor="end" fill="#151B26" font-weight="700"><tspan>L</tspan></text>
+<text x="306" y="184" font-size="26" text-anchor="end" fill="#4A5464"><tspan>300 sarım</tspan></text>
+<text x="474" y="112" font-size="34" text-anchor="start" fill="#151B26" font-weight="700"><tspan>K</tspan></text>
+<text x="474" y="150" font-size="30" text-anchor="start" fill="#4A5464"><tspan>100 sarım</tspan></text>
+<text x="474" y="318" font-size="34" text-anchor="start" fill="#151B26" font-weight="700"><tspan>M</tspan></text>
+<text x="474" y="356" font-size="30" text-anchor="start" fill="#4A5464"><tspan>600 sarım</tspan></text>
+</svg>

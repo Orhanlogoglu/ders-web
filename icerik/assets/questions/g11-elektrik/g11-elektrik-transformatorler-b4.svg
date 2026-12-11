@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="560" fill="#FFFFFF"/>
+<text x="10" y="30" font-size="34" text-anchor="start" fill="#4A5464" font-weight="700"><tspan>Şekil I</tspan></text>
+<circle cx="190" cy="140" r="32" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<path d="M172.4,140 C181.0,117.0 186.2,117.0 190,140 S199.0,163.0 207.6,140" fill="none" stroke="#151B26" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="148" y="153" font-size="36" text-anchor="end" fill="#151B26"><tspan>400 V</tspan></text>
+<path d="M190,108 L190,50 L430,50" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="430" y="33" width="120" height="34" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<path d="M550,50 L850,50 L850,110" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="490" y="112" font-size="34" text-anchor="middle" fill="#151B26"><tspan>0,5 Ω</tspan></text>
+<circle cx="850" cy="140" r="30" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<line x1="828.79" y1="118.79" x2="871.21" y2="161.21" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<line x1="828.79" y1="161.21" x2="871.21" y2="118.79" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<path d="M850,170 L850,230 L190,230 L190,172" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="806" y="152" font-size="32" text-anchor="end" fill="#151B26"><tspan>kasaba</tspan></text>
+<text x="10" y="305" font-size="34" text-anchor="start" fill="#4A5464" font-weight="700"><tspan>Şekil II</tspan></text>
+<circle cx="190" cy="415" r="32" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<path d="M172.4,415 C181.0,392.0 186.2,392.0 190,415 S199.0,438.0 207.6,415" fill="none" stroke="#151B26" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="148" y="428" font-size="36" text-anchor="end" fill="#151B26"><tspan>400 V</tspan></text>
+<line x1="294" y1="315" x2="294" y2="515" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="306" y1="315" x2="306" y2="515" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<path d="M264,406 A9,9 0 0 0 264,424" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M336,325 A9,9 0 0 1 336,343 A9,9 0 0 1 336,361 A9,9 0 0 1 336,379 A9,9 0 0 1 336,397 A9,9 0 0 1 336,415 A9,9 0 0 1 336,433 A9,9 0 0 1 336,451 A9,9 0 0 1 336,469 A9,9 0 0 1 336,487 A9,9 0 0 1 336,505" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M190,383 L190,325 L264,325 L264,406" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M190,447 L190,505 L264,505 L264,424" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="604" y1="315" x2="604" y2="515" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="616" y1="315" x2="616" y2="515" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<path d="M574,325 A9,9 0 0 0 574,343 A9,9 0 0 0 574,361 A9,9 0 0 0 574,379 A9,9 0 0 0 574,397 A9,9 0 0 0 574,415 A9,9 0 0 0 574,433 A9,9 0 0 0 574,451 A9,9 0 0 0 574,469 A9,9 0 0 0 574,487 A9,9 0 0 0 574,505" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M646,406 A9,9 0 0 1 646,424" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M336,325 L336,325 L400,325" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="400" y="308" width="110" height="34" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<path d="M510,325 L574,325 L574,325" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="455" y="387" font-size="34" text-anchor="middle" fill="#151B26"><tspan>0,5 Ω</tspan></text>
+<path d="M336,505 L336,505 L574,505 L574,505" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M646,406 L646,325 L850,325 L850,385" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="850" cy="415" r="30" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<line x1="828.79" y1="393.79" x2="871.21" y2="436.21" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<line x1="828.79" y1="436.21" x2="871.21" y2="393.79" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<path d="M850,445 L850,505 L646,505 L646,424" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="754.0" y="427" font-size="30" text-anchor="middle" fill="#151B26"><tspan>kasaba</tspan></text>
+<text x="300" y="545" font-size="32" text-anchor="middle" fill="#151B26"><tspan font-style="italic">N</tspan><tspan>₂/</tspan><tspan font-style="italic">N</tspan><tspan>₁ = 10</tspan></text>
+<line x1="10" y1="268" x2="890" y2="268" stroke="#DCD7CB" stroke-width="2" stroke-linecap="round"/>
+</svg>
