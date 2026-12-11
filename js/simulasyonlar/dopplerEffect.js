@@ -50,7 +50,7 @@ const kaynakX = (p, t) => yayimX(p, t, t);
 /** t anındaki cepheler (yeniden eskiye): { te, cx, yaricap, yas }. Her periyotta (1/f) bir cephe, ilk yayım te = k/f. */
 function cepheler(p, t) {
   const T = 1 / p.f, sonuc = [];
-  for (let k = Math.floor(t * p.f + 1e-9); ; k--) {
+  for (let k = Math.floor(t * p.f + 1e-9), n = 0; n++ < 400; k--) {   // üst sınır: t geçersizse (NaN) sonsuz döngü olmasın
     const te = k * T, yas = t - te;
     if (yas > MAKS_YAS) break;
     sonuc.push({ te, cx: yayimX(p, te, t), yaricap: V * yas, yas });

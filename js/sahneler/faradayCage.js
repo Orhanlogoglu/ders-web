@@ -1,8 +1,11 @@
 // `faradayCage` sahnesi (11. sınıf Elektrik, Elektriksel Kuvvet; FİZ.11.2.3): Faraday kafesi, içte alan yok.
-// Solda (−), sağda (+) yüklü levha; aralarında düzgün alan (sağdan sola, +'dan −'ye). Ortada iki özdeş algılayıcı (elektroskop):
-// biri açıkta, biri iletken tel örgü kafesin içinde. Alan kafese ulaşınca iletken yüzeyde yükler ayrışır (alana bakan sol yüz (+),
-// sağ yüz (−)); bu yük dağılımı içerideki alanı sıfırlar: çizgiler kafes yüzeyinde sonlanır/başlar, içeride çizgi ve tepki yok.
-// Son evre: günlük kullanım (araba, mikrodalga fırın, kablo örgüsü). Hesap yok. Yalnızca web: Swift karşılığı yok.
+// Üstte (+), altta (−) yüklü levha; aralarında düzgün DÜŞEY alan (yukarıdan aşağı, +'dan −'ye). Ortada iki özdeş algılayıcı
+// (elektroskop): biri açıkta, biri iletken tel örgü kafesin içinde; çubukları alana paraleldir, bu yüzden alan yükleri
+// çubuk boyunca ayırır: elektronlar alana zıt yönde, (+) üst levhaya doğru kayar → topuz (−), yapraklar (+); yapraklar
+// birbirini iter, açılır. Alan kafese ulaşınca iletken yüzeyde elektronlar üst yüze toplanır (üst yüz (−), alt yüz (+));
+// bu yük dağılımı içerideki alanı sıfırlar: çizgiler üst yüzdeki (−) yüklerde biter, alt yüzdeki (+) yüklerden yeniden
+// başlar, kafesin içinde çizgi ve tepki yok. Son evre: günlük kullanım (araba, mikrodalga fırın, kablo örgüsü).
+// Hesap yok. Yalnızca web: Swift karşılığı yok.
 import { RENK, yumusat, pencere, karistir, alfaRenk, yazi, yuvarlakDikdortgen, etiket, kesikli } from "../anim/cizim.js";
 
 export const fazlar = [
@@ -17,14 +20,15 @@ export const fazlar = [
 export const ACI_ENCOK = 40; // algılayıcı yaprağının en büyük açısı (derece)
 const ONCE = (ad) => fazlar.findIndex((f) => f.name === ad);
 
-/** Alanın sağdaki levhadan sola ilerleyen ucu (0…1: sağ levha…sol levha); field evresinde p'ye bağlı. */
+/** Alanın üst levhadan aşağı ilerleyen ucu (0…1: üst (+) levha…alt (−) levha); field evresinde p'ye bağlı. */
 export const alanOnu = (ad, p) => {
   const i = ONCE(ad);
   if (i < 0 || i < ONCE("field")) return 0;
   return i > ONCE("field") ? 1 : yumusat(pencere(p, 0.05, 0.85));
 };
-/** Algılayıcıların alan ucuna göre konumu (0 = sağ levha, 1 = sol levha): açıktaki sağda, kafesteki solda. */
-export const ONU_ACIK = 0.30, ONU_KAFES = 0.706;
+/** Algılayıcıların alan ucuna göre konumu (0 = üst levha, 1 = alt levha): ikisi de aynı yükseklikte; kafesin üst yüzü
+ *  (y = 122) biraz önce, açıktaki algılayıcının topuzu (y ≈ 143) biraz sonra karşılanır. */
+export const ONU_ACIK = 0.36, ONU_KAFES = 0.29;
 
 /** Yük ayrışmasının ilerlemesi (0…1): rearrange'den önce 0, rearrange'de yumuşakça artar, sonra 1. */
 export function yukAyrismasi(ad, p) {
@@ -36,8 +40,8 @@ export function yukAyrismasi(ad, p) {
 export const icAlanOrani = (ad, p) => 1 - yukAyrismasi(ad, p);
 
 /** Algılayıcı tepkisi (0…1; yaprak açılma oranı). bolge: "acik" (açıkta) | "kafes" (kafesin içinde).
- *  field: alan ucu ulaşınca ikisi de açılır (kafes henüz yük ayrıştırmadı); rearrange: kafesteki, alan iptal oldukça kapanır;
- *  inside, daily: açıktaki açık (alan var), kafesteki kapalı (içte alan yok). */
+ *  field: alan ucu ulaşınca ikisi de açılır (kafes yüzeyi henüz yük ayrıştırmadı: içeride alan var); rearrange: kafesteki,
+ *  alan iptal oldukça kapanır; inside, daily: açıktaki açık (alan var), kafesteki kapalı (içte alan yok). */
 export function algilayiciTepkisi(bolge, ad, p = 1) {
   const i = ONCE(ad);
   if (i < ONCE("field")) return 0;
@@ -47,6 +51,10 @@ export function algilayiciTepkisi(bolge, ad, p = 1) {
   return acik * icAlanOrani(ad, p);
 }
 export const yaprakAcisi = (tepki) => ACI_ENCOK * tepki;
+/** Algılayıcıdaki yük ayrışması (tepkiyle birlikte kurulur): topuz (−), yapraklar (+), toplam 0. Birim: gösterilen yük oranı (0…1). */
+export function elektroskopYuku(tepki) { const g = pencere(tepki, 0, 0.35); return { topuz: -g, yapraklar: +g, toplam: -g + g }; }
+/** Kafes yüzeyindeki yükler: ayrisma 0…1; üst yüz (−) ve alt yüz (+) görünürlüğü. */
+export function kafesYuku(ayrisma) { const g = pencere(ayrisma, 0, 0.35); return { ustYuz: -g, altYuz: +g }; }
 
 /** Evre adı ve evre ilerlemesi → tüm model değerleri. */
 export function durumAd(ad, p) {
@@ -57,15 +65,16 @@ export const durum = (kare) => durumAd(kare.faz, kare.oynayanIlerleme ?? 1);
 
 // ---------- Düzen ----------
 const TAM = Math.PI * 2;
-const SOL_X = 34, SAG_X = 551; // levha yükleri (sol (−), sağ (+))
-const SATIRLAR = Array.from({ length: 13 }, (_, k) => 50 + 25 * k); // alan çizgisi y değerleri: 50…350
-const CY = 200; // nesnelerin orta çizgisi
-const KAFES = { cx: 190, y0: 137.5, y1: 262.5, yari: 62.5 }; // 10 × 10 göz (12,5 px)
-const ACIK_X = 395;
+const UST_Y = 22, ALT_Y = 328, KALIN = 16; // levhalar: üst y 22…38 (+), alt y 328…344 (−)
+const ALAN_Y0 = UST_Y + KALIN, ALAN_Y1 = ALT_Y;
+const KOLONLAR = Array.from({ length: 22 }, (_, k) => 40 + 25 * k); // alan çizgisi / levha yükü x değerleri: 40…565
+const CY = 188; // iki algılayıcının da orta çizgisi (aynı yükseklik, aynı boyut)
+const KAFES = { cx: 190, y0: 122, y1: 247, yari: 62.5 }; // 10 × 10 göz (12,5 px)
+const ACIK_X = 402.5;
 const GOZ = 12.5;
 const KAHVE = "#A65A00", GRI = "#6B7482", KOYU = "#2A313B";
 const MOR = RENK.elektrik, KIRMIZI = RENK.kuvvet, MAVI = RENK.vurgu;
-const OK_X = [480, 330, 190, 80]; // ok başı konumları
+const OK_Y = [66, 100, 280, 312]; // ok başı konumları
 
 const kat = (ctx, a, f) => { if (!(a > 0)) return; ctx.save(); ctx.globalAlpha *= Math.min(a, 1); f(); ctx.restore(); };
 
@@ -74,51 +83,51 @@ function yuk(ctx, x, y, isaret, r = 8, alfa = 1) {
   ctx.save(); ctx.globalAlpha *= alfa;
   const c = isaret > 0 ? KIRMIZI : MAVI;
   ctx.beginPath(); ctx.arc(x, y, r, 0, TAM); ctx.fillStyle = "#FFFFFF"; ctx.fill(); ctx.fillStyle = alfaRenk(c, 0.14); ctx.fill();
-  ctx.strokeStyle = c; ctx.lineWidth = 2.2; ctx.stroke();
+  ctx.strokeStyle = c; ctx.lineWidth = r > 6 ? 2.2 : 1.8; ctx.stroke();
   ctx.beginPath(); ctx.moveTo(x - r * 0.5, y); ctx.lineTo(x + r * 0.5, y);
   if (isaret > 0) { ctx.moveTo(x, y - r * 0.5); ctx.lineTo(x, y + r * 0.5); }
   ctx.lineCap = "round"; ctx.stroke(); ctx.restore();
 }
 
-// ----- alan çizgileri -----
-function okBasi(ctx, x, y, alfa) { // sola bakan ok başı
+// ----- alan çizgileri (yukarıdan aşağı) -----
+function okBasi(ctx, x, y, alfa) { // aşağı bakan ok başı
   kat(ctx, alfa, () => {
-    ctx.beginPath(); ctx.moveTo(x - 8, y); ctx.lineTo(x + 7, y - 6.5); ctx.lineTo(x + 7, y + 6.5); ctx.closePath(); ctx.fillStyle = MOR; ctx.fill();
+    ctx.beginPath(); ctx.moveTo(x, y + 8); ctx.lineTo(x - 6.5, y - 7); ctx.lineTo(x + 6.5, y - 7); ctx.closePath(); ctx.fillStyle = MOR; ctx.fill();
   });
 }
-function parca(ctx, xa, xb, y, onX, alfa) { // xa > xb (sağdan sola) çizgi parçası; onX'e kadar görünür
-  const a = xa, b = Math.max(xb, onX);
-  if (!(a > b) || !(alfa > 0)) return;
-  kat(ctx, alfa, () => { ctx.beginPath(); ctx.moveTo(a, y); ctx.lineTo(b, y); ctx.stroke(); });
+function parca(ctx, ya, yb, x, onY, alfa) { // ya < yb (yukarıdan aşağı) çizgi parçası; onY'ye kadar görünür
+  const a = ya, b = Math.min(yb, onY);
+  if (!(b > a) || !(alfa > 0)) return;
+  kat(ctx, alfa, () => { ctx.beginPath(); ctx.moveTo(x, a); ctx.lineTo(x, b); ctx.stroke(); });
 }
-const kafesSatiri = (y) => y > KAFES.y0 && y < KAFES.y1;
+const kafesKolonu = (x) => x > KAFES.cx - KAFES.yari && x < KAFES.cx + KAFES.yari;
 
 function cizAlan(ctx, d) {
   if (d.onu <= 0) return;
-  const bas = SAG_X - 9, son = SOL_X + 9, onX = karistir(bas, son, d.onu);
+  const bas = ALAN_Y0 + 9, son = ALAN_Y1 - 9, onY = karistir(bas, son, d.onu);
   ctx.strokeStyle = MOR; ctx.lineWidth = 2.5; ctx.lineCap = "round";
-  const sag = KAFES.cx + KAFES.yari, sol = KAFES.cx - KAFES.yari;
-  for (const y of SATIRLAR) {
-    if (!kafesSatiri(y)) { parca(ctx, bas, son, y, onX, 1); }
+  const ust = KAFES.y0, alt = KAFES.y1;
+  for (const x of KOLONLAR) {
+    if (!kafesKolonu(x)) parca(ctx, bas, son, x, onY, 1);
     else {
-      parca(ctx, bas, sag, y, onX, 1); // kafesin sağ yüzünde sonlanır
-      parca(ctx, sag, sol, y, onX, d.icAlan); // içeriden geçen alan: ayrışma ilerledikçe söner
-      parca(ctx, sol, son, y, onX, 1); // kafesin sol yüzünden başlar
+      parca(ctx, bas, ust, x, onY, 1); // kafesin üst yüzünde sonlanır
+      parca(ctx, ust, alt, x, onY, d.icAlan); // içeriden geçen alan: ayrışma ilerledikçe söner
+      parca(ctx, alt, son, x, onY, 1); // kafesin alt yüzünden başlar
     }
-    for (const x of OK_X) {
-      if (x < onX + 6) continue;
-      if (kafesSatiri(y) && x > sol && x < sag) continue;
+    for (const y of OK_Y) {
+      if (y > onY - 6) continue;
       okBasi(ctx, x, y, 1);
     }
+    if (kafesKolonu(x) && onY > (ust + alt) / 2 + 6) okBasi(ctx, x, (ust + alt) / 2 - 20, d.icAlan); // içteki çizgide ok başı (söner)
   }
 }
 
 // ----- levhalar -----
 function cizLevhalar(ctx, a) {
   kat(ctx, a, () => {
-    for (const [x0, c, isaret, yx] of [[8, MAVI, -1, SOL_X], [565, KIRMIZI, +1, SAG_X]]) {
-      yuvarlakDikdortgen(ctx, x0, 36, 12, 328, 4); ctx.fillStyle = alfaRenk(c, 0.22); ctx.fill(); ctx.strokeStyle = c; ctx.lineWidth = 2.5; ctx.stroke();
-      for (const y of SATIRLAR) yuk(ctx, yx, y, isaret, 8);
+    for (const [y0, c, isaret] of [[UST_Y, KIRMIZI, +1], [ALT_Y, MAVI, -1]]) {
+      yuvarlakDikdortgen(ctx, 8, y0, 569, KALIN, 4); ctx.fillStyle = alfaRenk(c, 0.22); ctx.fill(); ctx.strokeStyle = c; ctx.lineWidth = 2.5; ctx.stroke();
+      for (const x of KOLONLAR) yuk(ctx, x, y0 + KALIN / 2, isaret, 7);
     }
   });
 }
@@ -134,6 +143,12 @@ function algilayici(ctx, cx, cy, tepki) {
   const th = yaprakAcisi(tepki) * Math.PI / 180, sn = Math.sin(th), cs = Math.cos(th), L = 28;
   ctx.strokeStyle = KAHVE; ctx.lineWidth = 4.5;
   for (const y of [-1, 1]) { ctx.beginPath(); ctx.moveTo(cx, cy + 8); ctx.lineTo(cx + y * L * sn, cy + 8 + L * cs); ctx.stroke(); }
+  // yük ayrışması: topuzda (−), yapraklarda (+); toplam 0
+  const q = elektroskopYuku(tepki);
+  if (q.yapraklar > 0) {
+    for (const x of [-1, 1]) yuk(ctx, cx + x * 11, cy - 44, -1, 6, -q.topuz);
+    for (const y of [-1, 1]) yuk(ctx, cx + y * (0.62 * L * sn + 10), cy + 8 + 0.62 * L * cs, +1, 6, q.yapraklar);
+  }
 }
 
 // ----- kafes -----
@@ -150,12 +165,11 @@ function cizKafes(ctx, a, ayrisma) {
 }
 function cizKafesYukleri(ctx, ayrisma) {
   if (!(ayrisma > 0)) return;
-  const { cx, yari } = KAFES, x0 = cx - yari, x1 = cx + yari;
-  const sat = SATIRLAR.filter(kafesSatiri);
+  const { cx, y0, y1 } = KAFES;
   const g = pencere(ayrisma, 0, 0.35);
-  for (const y of sat) {
-    yuk(ctx, x0 + 14 * (1 - ayrisma), y, +1, 8, g); // sol yüz (+): alana bakan (−) levhaya yakın taraf
-    yuk(ctx, karistir(x0, x1, ayrisma), y, -1, 8, g); // elektronlar sola → sağa kayar, sağ yüzde (−)
+  for (const x of KOLONLAR.filter(kafesKolonu)) {
+    yuk(ctx, x, y1 - 14 * (1 - ayrisma), +1, 8, g); // alt yüz (+): geride kalan, yüzeye yerleşir
+    yuk(ctx, x, karistir(y1, y0, ayrisma), -1, 8, g); // elektronlar alana zıt yönde, (+) üst levhaya doğru kayar → üst yüz (−)
   }
 }
 
@@ -227,27 +241,28 @@ export function ciz(ctx, w, h, kare) {
 
   // adlar
   const adA = i === 0 ? pencere(p, 0.4, 0.8) : 1;
-  etiket(ctx, "açıkta", ACIK_X, 292, { opaklik: adA, sinirW: w });
-  etiket(ctx, "kafeste", KAFES.cx, 292, { opaklik: adA, sinirW: w });
+  etiket(ctx, "açıkta", ACIK_X, 290, { opaklik: adA, sinirW: w });
+  etiket(ctx, "kafeste", KAFES.cx, 290, { opaklik: adA, sinirW: w });
   // alan durumu etiketleri
-  if (ad === "field") etiket(ctx, "alan var", ACIK_X, 110, { renk: MOR, opaklik: pencere(p, 0.5, 0.75), sinirW: w });
+  if (ad === "field") etiket(ctx, "alan var", ACIK_X, 82, { renk: MOR, opaklik: pencere(p, 0.5, 0.75), sinirW: w });
   if (ad === "inside" || ad === "daily") {
     const a = ad === "inside" ? pencere(p, 0.05, 0.3) : 1;
-    etiket(ctx, "alan var", ACIK_X, 110, { renk: MOR, opaklik: a, sinirW: w });
-    etiket(ctx, "içte alan yok", KAFES.cx, 110, { renk: RENK.dogru, opaklik: a, sinirW: w });
+    etiket(ctx, "alan var", ACIK_X, 82, { renk: MOR, opaklik: a, sinirW: w });
+    etiket(ctx, "içte alan yok", KAFES.cx, 82, { renk: RENK.dogru, opaklik: a, sinirW: w });
   }
   if (ad === "rearrange") {
-    etiket(ctx, "(+)", KAFES.cx - KAFES.yari - 30, 118, { renk: KIRMIZI, opaklik: pencere(p, 0.4, 0.7), sinirW: w });
-    etiket(ctx, "(−)", KAFES.cx + KAFES.yari + 30, 118, { renk: MAVI, opaklik: pencere(p, 0.4, 0.7), sinirW: w });
+    const a = pencere(p, 0.4, 0.7);
+    etiket(ctx, "(−)", KAFES.cx - KAFES.yari - 32, KAFES.y0 - 4, { renk: MAVI, opaklik: a, sinirW: w });
+    etiket(ctx, "(+)", KAFES.cx - KAFES.yari - 32, KAFES.y1 + 4, { renk: KIRMIZI, opaklik: a, sinirW: w });
   }
   // günlük kullanım örtüsü
   if (ad === "daily") cizGunluk(ctx, yumusat(pencere(p, 0, 0.3)), w);
 
   // evrenin tek mesajı
-  const mesaj = { setup: "iki özdeş algılayıcı: açıkta ve kafeste", field: "alan var: yapraklar açılır",
-    rearrange: "kafes yüzeyinde yükler ayrışır", inside: "dıştaki alan içeride sıfırlanır", daily: "araba, uçak: içindekiler güvende" }[ad];
-  etiket(ctx, mesaj, w / 2, ad === "daily" ? 330 : 364, { opaklik: pencere(p, ad === "setup" ? 0.5 : 0.1, ad === "setup" ? 0.8 : 0.3), sinirW: w });
+  const mesaj = { setup: "iki özdeş algılayıcı: açıkta ve kafeste", field: "alan yükleri ayırır: topuz (−), yapraklar (+)",
+    rearrange: "kafeste üst yüz (−), alt yüz (+)", inside: "dıştaki alan içeride sıfırlanır", daily: "araba, uçak: içindekiler güvende" }[ad];
+  etiket(ctx, mesaj, w / 2, ad === "daily" ? 330 : 370, { opaklik: pencere(p, ad === "setup" ? 0.5 : 0.1, ad === "setup" ? 0.8 : 0.3), sinirW: w });
   ctx.restore();
 }
 
-export const model = { alanOnu, yukAyrismasi, icAlanOrani, algilayiciTepkisi, yaprakAcisi, durumAd };
+export const model = { alanOnu, yukAyrismasi, icAlanOrani, algilayiciTepkisi, yaprakAcisi, durumAd, elektroskopYuku, kafesYuku };

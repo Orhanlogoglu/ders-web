@@ -559,11 +559,6 @@
       "license": "own"
     },
     {
-      "file": "g11-elektrik-elektroskop.png",
-      "title": "Elektroskoba yaklaştırılan yüklü çubuk",
-      "license": "own"
-    },
-    {
       "file": "g11-elektrik-iletim-hatti.jpg",
       "title": "Yüksek gerilim iletim hattı",
       "author": "Stefan Andrej Shambora (St_A_Sh)",
@@ -2322,11 +2317,6 @@
     {
       "file": "g11-elektrik-iletken-kure-alan.png",
       "title": "Yüklü iletken kürenin elektriksel alanı",
-      "license": "own"
-    },
-    {
-      "file": "g11-elektrik-iletken-yalitkan.png",
-      "title": "İletken ve yalıtkanda yük dağılımı",
       "license": "own"
     },
     {

@@ -2,6 +2,9 @@
   "id": "g11-elektrik-elektriksel-kuvvet",
   "title": "Elektriksel Kuvvet ve Elektriksel Alan",
   "reviewed": false,
+  "exemptions": {
+    "graph": "Ölçüm tablosu ve grafikler (F–d, F–1/d², E–d, E–1/d² vb.) web sürümündeki iki simülasyonun Deney modunda öğrenci tarafından çizilir; iPad'deki yazılı slaytlarda ayrı grafik yoktur."
+  },
   "slides": [
     {
       "type": "title",
@@ -36,28 +39,22 @@
       ]
     },
     {
-      "type": "imageText",
-      "title": "İletken ve yalıtkan madde",
-      "image": "g11-elektrik-iletken-yalitkan.png",
-      "body": "**İletken:** Yükler cisim içinde serbestçe hareket eder ve yüzeye yayılır. Örnek: metaller, grafit, tuzlu su.\n\n**Yalıtkan:** Yükler bulundukları yerde kalır. Örnek: cam, plastik, kauçuk, kuru ahşap.\n\nYalıtkan sürtünmeyle yüklenip yükünü tutar; iletkeni yüklerken yalıtkan sapla tutarız."
-    },
-    {
       "type": "steps",
       "title": "Yükleme yolları",
       "steps": [
-        "Cam çubuk ipeğe sürtülür: elektronlar camdan ipeğe geçer. Toplam yük hep 0.",
+        "Yalıtkan cam çubuk (cam, plastik, kauçuk) ipeğe sürtülür: elektronlar geçer; yalıtkanda yük yerinde kalır.",
         "Ayrılınca cam (+), ipek (−) yüklüdür; zıt cinsli oldukları için birbirini çeker.",
-        "(−) yüklü A küresi nötr B'ye dokunur: elektronlar A'dan B'ye geçer, yük eşit paylaşılır.",
-        "(−) çubuk dokunmadan yaklaşır: yakın yüzde (+), uzak yüzde (−) yük toplanır; toplam 0.",
+        "İletken (metal, grafit, tuzlu su) A küresi nötr B'ye dokunur: yük serbestçe geçer ve eşit paylaşılır.",
+        "(−) çubuk dokunmadan yaklaşır: iletken kürede yakın yüzde (+), uzak yüzde (−) yük toplanır; toplam 0.",
         "Küre topraklanır: uzak yüzdeki elektronlar toprağa gider, küre (+) kalır.",
-        "Bağlantı kesilip çubuk uzaklaşınca küre (+) yüklü kalır; yük yüzeyde dağılır."
+        "Bağlantı kesilip çubuk uzaklaşınca küre (+) yüklü kalır; iletkende yük yüzeye yayılır."
       ],
       "webScene": {
         "scene": "chargingMethods",
         "beats": [
           {
             "phase": "rub",
-            "caption": "Cam çubuk ipeğe sürtülür: elektronlar camdan ipeğe geçer. Toplam yük hep 0."
+            "caption": "Yalıtkan cam çubuk (cam, plastik, kauçuk) ipeğe sürtülür: elektronlar geçer; yalıtkanda yük yerinde kalır."
           },
           {
             "phase": "rubResult",
@@ -65,11 +62,11 @@
           },
           {
             "phase": "contact",
-            "caption": "(−) yüklü A küresi nötr B'ye dokunur: elektronlar A'dan B'ye geçer, yük eşit paylaşılır."
+            "caption": "İletken (metal, grafit, tuzlu su) A küresi nötr B'ye dokunur: yük serbestçe geçer ve eşit paylaşılır."
           },
           {
             "phase": "induction",
-            "caption": "(−) çubuk dokunmadan yaklaşır: yakın yüzde (+), uzak yüzde (−) yük toplanır; toplam 0."
+            "caption": "(−) çubuk dokunmadan yaklaşır: iletken kürede yakın yüzde (+), uzak yüzde (−) yük toplanır; toplam 0."
           },
           {
             "phase": "ground",
@@ -77,7 +74,7 @@
           },
           {
             "phase": "cutAway",
-            "caption": "Bağlantı kesilip çubuk uzaklaşınca küre (+) yüklü kalır; yük yüzeyde dağılır."
+            "caption": "Bağlantı kesilip çubuk uzaklaşınca küre (+) yüklü kalır; iletkende yük yüzeye yayılır."
           }
         ],
         "start": {}
@@ -119,8 +116,8 @@
       "title": "Elektroskop: yaprak açısı",
       "steps": [
         "Nötr elektroskop: yapraklar kapalı.",
-        "(−) çubuk dokunmadan yaklaşır: topuzda (+), yapraklarda (−) yük birikir; yapraklar açılır.",
-        "Çubuk uzaklaşınca yükler dağılır, yapraklar kapanır; elektroskop yine nötr.",
+        "(−) çubuk yaklaştıkça yapraklar daha çok açılır: topuz (+), yapraklar (−) yüklenir; kuvvet uzaklık azalınca büyür.",
+        "Çubuk uzaklaştıkça yapraklar kapanır: elektriksel kuvvet uzaklık arttıkça azalır; elektroskop yine nötr.",
         "Çubuk topuza dokunur: elektronlar geçer. Çubuk çekilince yapraklar açık kalır; elektroskop (−).",
         "(+) çubuk yaklaşır: yapraklardaki elektronlar topuza çekilir, yapraklar kapanır.",
         "(−) çubuk yaklaşır: elektronlar yapraklara itilir, yapraklar daha çok açılır."
@@ -134,11 +131,11 @@
           },
           {
             "phase": "approach",
-            "caption": "(−) çubuk dokunmadan yaklaşır: topuzda (+), yapraklarda (−) yük birikir; yapraklar açılır."
+            "caption": "(−) çubuk yaklaştıkça yapraklar daha çok açılır: topuz (+), yapraklar (−) yüklenir; kuvvet uzaklık azalınca büyür."
           },
           {
             "phase": "away",
-            "caption": "Çubuk uzaklaşınca yükler dağılır, yapraklar kapanır; elektroskop yine nötr."
+            "caption": "Çubuk uzaklaştıkça yapraklar kapanır: elektriksel kuvvet uzaklık arttıkça azalır; elektroskop yine nötr."
           },
           {
             "phase": "touch",
@@ -169,15 +166,9 @@
       ]
     },
     {
-      "type": "imageText",
-      "title": "Elektroskopla gözlem: kuvvet ve uzaklık",
-      "image": "g11-elektrik-elektroskop.png",
-      "body": "Yüklü bir çubuk elektroskobun topuzuna dokundurulmadan yaklaştırılır. Topuz çubuğa zıt, yapraklar çubukla aynı cins yükle yüklenir; aynı cins yüklü yapraklar birbirini iter ve açılır.\n\nÇubuk yaklaştıkça yapraklar daha çok açılır, uzaklaştıkça kapanır: elektriksel kuvvet uzaklık azaldıkça büyür.\n\nGözlem, kuvvetin uzaklıkla değiştiğini gösterir. Nasıl değiştiğini bulmak için sayısal veri gerekir."
-    },
-    {
       "type": "steps",
       "title": "Hipotez kuralım",
-      "lead": "Gruplar hâlinde tartışın; tahminlerinizi gerekçesiyle yazın, sonra verilerle sınayın.",
+      "lead": "Elektroskop kuvvetin uzaklıkla değiştiğini gösterdi; nasıl değiştiğini bulmak için sayısal veri gerekir. Gruplar hâlinde tartışın; tahminlerinizi gerekçesiyle yazın, sonra verilerle sınayın.",
       "steps": [
         "Yüklerden birinin büyüklüğü artarsa aralarındaki kuvvet nasıl değişir?",
         "İki yükün de büyüklüğü artarsa ne olur?",
@@ -195,82 +186,10 @@
         "**Bağımlı değişken:** Yüklerin birbirine uyguladığı kuvvetin büyüklüğü.",
         "**Kayıt:** Ölçümler tabloya yazılır; kuvvet–yük ve kuvvet–uzaklık grafikleri çizilir.",
         "**Hipotezi sınama:** Grafikler tahminlerinizi destekliyor mu, yanlışlıyor mu?"
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Ölçümler: elektriksel kuvvet",
-      "lead": "Hazır örnek veri (gerçek ölçüm değildir). Öteki yük (*q*₂) hep aynı.",
-      "steps": [
-        "*d* = 3 cm sabit: *q*₁ = 1 μC → 8 N; *q*₁ = 2 μC → 16 N; *q*₁ = 3 μC → 24 N",
-        "*q*₁ = 1 μC sabit: *d* = 1 cm → 72 N; *d* = 2 cm → 18 N; *d* = 3 cm → 8 N",
-        "Yük 2 katına çıkınca kuvvet 2 katına, 3 katına çıkınca 3 katına çıkar: kuvvet yükle doğru orantılıdır.",
-        "Uzaklık 2 katına çıkınca kuvvet 4'te 1'ine, 3 katına çıkınca 9'da 1'ine iner.",
-        "Kuvvet uzaklığın karesiyle ters orantılıdır."
-      ]
-    },
-    {
-      "type": "graph",
-      "title": "Kuvvet uzaklığın karesiyle ters orantılı",
-      "graph": {
-        "kind": "line",
-        "xLabel": "Uzaklık (cm)",
-        "yLabel": "Kuvvet (N)",
-        "series": [
-          {
-            "name": "*F*",
-            "points": [
-              [
-                1,
-                72
-              ],
-              [
-                1.5,
-                32
-              ],
-              [
-                2,
-                18
-              ],
-              [
-                2.5,
-                11.52
-              ],
-              [
-                3,
-                8
-              ],
-              [
-                3.5,
-                5.88
-              ],
-              [
-                4,
-                4.5
-              ],
-              [
-                4.5,
-                3.56
-              ],
-              [
-                5,
-                2.88
-              ],
-              [
-                5.5,
-                2.38
-              ],
-              [
-                6,
-                2
-              ]
-            ]
-          }
-        ],
-        "shadeArea": false,
-        "xStep": 1,
-        "yStep": 12,
-        "note": "Örnek veri (gerçek ölçüm değildir). Uzaklık 2 cm'den 4 cm'ye çıkınca kuvvet 18 N'dan 4,5 N'a iner: 4'te 1'i."
+      ],
+      "webSim": {
+        "simulation": "coulombLab",
+        "start": {}
       }
     },
     {
@@ -347,122 +266,17 @@
     },
     {
       "type": "steps",
-      "title": "Hipotez: alan neye bağlı?",
+      "title": "Hipotez ve deney: alan neye bağlı?",
       "lead": "Bir yükün çevresindeki bir noktada alanın neye bağlı olduğunu tahmin edin; tahminlerinizi gerekçesiyle yazın.",
       "steps": [
         "Alanı oluşturan yük 2 katına çıkarsa bir noktadaki alan nasıl değişir?",
         "Nokta yükten uzaklaştırılırsa alan nasıl değişir? Kuvvetteki gibi uzaklığın karesine mi bağlı?",
         "Noktaya konan deneme yükü büyütülürse alan değişir mi? Deneme yüküne etki eden kuvvet değişir mi?",
         "Elektroskoba yaklaşan yüklü çubuk yaprakları neden daha çok açar? Alan kavramıyla açıklamayı deneyin."
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Ölçümler: elektriksel alan",
-      "lead": "Simülasyonda ölçülmüş gibi hazırlanan örnek veri (gerçek ölçüm değildir). Alan, noktaya konan küçük bir deneme yüküne etki eden kuvvetten bulundu.",
-      "steps": [
-        "*q* yükü: *d* = 1 m → 36 N/C; *d* = 2 m → 9 N/C; *d* = 3 m → 4 N/C",
-        "2*q* yükü: *d* = 1 m → 72 N/C; *d* = 2 m → 18 N/C; *d* = 3 m → 8 N/C",
-        "*q* yükünden 1 m uzaktaki noktada deneme yükü (*q*₀) 2 katına çıkınca kuvvet 2 katına çıktı; alan yine 36 N/C.",
-        "Alan yükle doğru, uzaklığın karesiyle ters orantılıdır; deneme yüküne bağlı değildir.",
-        "Elektroskopta: Çubuk yaklaştıkça topuzdaki alan büyür; yükler daha çok ayrışır, yapraklar daha çok açılır."
-      ]
-    },
-    {
-      "type": "graph",
-      "title": "Elektriksel alan, yük ve uzaklık",
-      "graph": {
-        "kind": "line",
-        "xLabel": "Uzaklık (m)",
-        "yLabel": "Elektriksel alan (N/C)",
-        "series": [
-          {
-            "name": "*q*",
-            "points": [
-              [
-                1,
-                36
-              ],
-              [
-                1.25,
-                23.04
-              ],
-              [
-                1.5,
-                16
-              ],
-              [
-                1.75,
-                11.76
-              ],
-              [
-                2,
-                9
-              ],
-              [
-                2.25,
-                7.11
-              ],
-              [
-                2.5,
-                5.76
-              ],
-              [
-                2.75,
-                4.76
-              ],
-              [
-                3,
-                4
-              ]
-            ]
-          },
-          {
-            "name": "2*q*",
-            "points": [
-              [
-                1,
-                72
-              ],
-              [
-                1.25,
-                46.08
-              ],
-              [
-                1.5,
-                32
-              ],
-              [
-                1.75,
-                23.51
-              ],
-              [
-                2,
-                18
-              ],
-              [
-                2.25,
-                14.22
-              ],
-              [
-                2.5,
-                11.52
-              ],
-              [
-                2.75,
-                9.52
-              ],
-              [
-                3,
-                8
-              ]
-            ]
-          }
-        ],
-        "shadeArea": false,
-        "xStep": 0.5,
-        "yStep": 12,
-        "note": "Ölçümlerdeki yükler için örnek değerler. Uzaklık 1 m'den 2 m'ye çıkınca alan 36 N/C'dan 9 N/C'a iner; yük 2 katına çıkınca her noktada alan 2 katıdır."
+      ],
+      "webSim": {
+        "simulation": "electricFieldLab",
+        "start": {}
       }
     },
     {
@@ -556,11 +370,54 @@
     },
     {
       "type": "steps",
+      "title": "Levhalar arasında yüklü parçacık",
+      "steps": [
+        "Zıt yüklü levhalar arasında düzgün alan; parçacık çok hafif, yerçekimi ihmal. Kuvvet: **F** = *q* **E**.",
+        "Alana dik giren (+) parçacık: *v*ₓ sabit, *v*ᵧ artar; kuvvet sabit, yörünge parabol.",
+        "(−) parçacıkta kuvvet alana zıt: yörünge (+) levhaya doğru bükülür, yine parabol.",
+        "Alan yönünde giren (+) parçacık hızlanır: doğrusal, ivmesi sabit hareket.",
+        "Alana zıt giren (+) parçacık yavaşlar, durur, geri döner; hep aynı doğru üzerinde.",
+        "Alana dik giriş: parabol; alana paralel giriş: doğru. Ortak neden: kuvvet sabit."
+      ],
+      "webScene": {
+        "scene": "plateParticleMotion",
+        "beats": [
+          {
+            "phase": "setup",
+            "caption": "Zıt yüklü levhalar arasında düzgün alan; parçacık çok hafif, yerçekimi ihmal. Kuvvet: **F** = *q* **E**."
+          },
+          {
+            "phase": "horizontal",
+            "caption": "Alana dik giren (+) parçacık: *v*ₓ sabit, *v*ᵧ artar; kuvvet sabit, yörünge parabol."
+          },
+          {
+            "phase": "horizontalNegative",
+            "caption": "(−) parçacıkta kuvvet alana zıt: yörünge (+) levhaya doğru bükülür, yine parabol."
+          },
+          {
+            "phase": "verticalAlong",
+            "caption": "Alan yönünde giren (+) parçacık hızlanır: doğrusal, ivmesi sabit hareket."
+          },
+          {
+            "phase": "verticalAgainst",
+            "caption": "Alana zıt giren (+) parçacık yavaşlar, durur, geri döner; hep aynı doğru üzerinde."
+          },
+          {
+            "phase": "summary",
+            "caption": "Alana dik giriş: parabol; alana paralel giriş: doğru. Ortak neden: kuvvet sabit."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
       "title": "Faraday kafesi: içte alan yok",
       "steps": [
-        "Faraday kafesi: iletken tel örgü kutu. İki özdeş elektroskop: biri açıkta, biri kafesin içinde.",
-        "Levhalar arasında düzgün alan var: yapraklar açılır.",
-        "Yükler kafesin dış yüzeyinde toplanır: alana bakan yüz (+), karşı yüz (−).",
+        "Faraday kafesi: tel örgü kutu. İki özdeş elektroskop; üst levha (+), alt levha (−).",
+        "Alan elektronları (+) üst levhaya doğru kaydırır: topuz (−), yapraklar (+); yapraklar birbirini iter.",
+        "Kafeste elektronlar üst yüze toplanır: üst yüz (−), alt yüz (+); içteki yapraklar kapanır.",
         "Yüzeydeki yükler dıştaki alanı içeride sıfırlar: kapalı iletkenin içinde alan oluşmaz.",
         "Michael Faraday'in adıyla anılır; araba, uçak, fırın ve kablo örgüsünde içindekini korur."
       ],
@@ -569,15 +426,15 @@
         "beats": [
           {
             "phase": "setup",
-            "caption": "Faraday kafesi: iletken tel örgü kutu. İki özdeş elektroskop: biri açıkta, biri kafesin içinde."
+            "caption": "Faraday kafesi: tel örgü kutu. İki özdeş elektroskop; üst levha (+), alt levha (−)."
           },
           {
             "phase": "field",
-            "caption": "Levhalar arasında düzgün alan var: yapraklar açılır."
+            "caption": "Alan elektronları (+) üst levhaya doğru kaydırır: topuz (−), yapraklar (+); yapraklar birbirini iter."
           },
           {
             "phase": "rearrange",
-            "caption": "Yükler kafesin dış yüzeyinde toplanır: alana bakan yüz (+), karşı yüz (−)."
+            "caption": "Kafeste elektronlar üst yüze toplanır: üst yüz (−), alt yüz (+); içteki yapraklar kapanır."
           },
           {
             "phase": "inside",
