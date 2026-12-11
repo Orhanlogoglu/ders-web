@@ -17,15 +17,40 @@
     },
     {
       "type": "steps",
-      "title": "Kaybı nasıl azaltırız?",
-      "lead": "Tellerde ısıya dönüşen enerji, telin direnci ve telden geçen akım büyüdükçe artar. Akım büyüdükçe kayıp çok hızlı artar.",
+      "title": "Santralden eve: kaybı nasıl azaltırız?",
       "steps": [
-        "Kalın teller direnci azaltır; ama teller çok ağır ve pahalı olur.",
-        "Gümüş gibi daha iyi iletken metaller çok pahalıdır.",
-        "En verimli yol: aynı enerjiyi daha küçük akımla taşımak.",
-        "Bunun için elektrik yüksek gerilimle gönderilir: gerilim yükseldikçe aynı enerji için gereken akım küçülür.",
-        "Gerilimi santralde yükselten, şehirde düşüren makine: transformatör."
-      ]
+        "Santral ile şehir yüzlerce km uzakta; aynı enerjiyi aynı tellerle iki yoldan gönderebiliriz.",
+        "A yolu: düşük gerilimde aynı enerji için büyük akım gerekir; teller çok ısınır, enerji ısı olarak kaybolur.",
+        "B yolu: yükseltici transformatör gerilimi büyütür, akım küçülür; teller soğuk kalır, kayıp az.",
+        "Şehirde alçaltıcı transformatörler gerilimi adım adım düşürür: trafo merkezi, mahalle trafosu, ev (220 V).",
+        "Akım küçülünce kayıp çok azalır. Kalın tel ya da gümüş pahalıdır; en iyi yol daha küçük akımla taşımak."
+      ],
+      "webScene": {
+        "scene": "powerGridLoss",
+        "beats": [
+          {
+            "phase": "distance",
+            "caption": "Santral ile şehir yüzlerce km uzakta; aynı enerjiyi aynı tellerle iki yoldan gönderebiliriz."
+          },
+          {
+            "phase": "lowVoltage",
+            "caption": "A yolu: düşük gerilimde aynı enerji için büyük akım gerekir; teller çok ısınır, enerji ısı olarak kaybolur."
+          },
+          {
+            "phase": "highVoltage",
+            "caption": "B yolu: yükseltici transformatör gerilimi büyütür, akım küçülür; teller soğuk kalır, kayıp az."
+          },
+          {
+            "phase": "stepDown",
+            "caption": "Şehirde alçaltıcı transformatörler gerilimi adım adım düşürür: trafo merkezi, mahalle trafosu, ev (220 V)."
+          },
+          {
+            "phase": "compare",
+            "caption": "Akım küçülünce kayıp çok azalır. Kalın tel ya da gümüş pahalıdır; en iyi yol daha küçük akımla taşımak."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
@@ -43,43 +68,62 @@
     },
     {
       "type": "steps",
-      "title": "Transformatörün yapısı",
+      "title": "Transformatör nasıl çalışır?",
       "steps": [
-        "**Demir çekirdek:** İnce, yalıtılmış demir levhalardan katmanlı yapılır; manyetik alanı bir bobinden ötekine taşır.",
-        "**Birincil bobin:** Alternatif gerilim kaynağına bağlanan bobin. Sarım sayısı *N*₁, gerilimi *V*₁, akımı *I*₁.",
-        "**İkincil bobin:** Lambaya ya da cihaza bağlanan bobin. Sarım sayısı *N*₂, gerilimi *V*₂, akımı *I*₂.",
-        "**Bağlantı:** İki bobin arasında elektriksel bağlantı yoktur; enerji değişen manyetik akıyla aktarılır.",
-        "**Alternatif akım:** Birincildeki değişken akım çekirdekte değişen akı oluşturur; ikincilde indüksiyon gerilimi doğar."
-      ]
-    },
-    {
-      "type": "imageText",
-      "title": "Transformatörün şeması",
-      "image": "g11-elektrik-transformator.png",
-      "body": "Birincil bobine alternatif gerilim uygulanır; çekirdekteki manyetik akı sürekli değişir.\n\nAynı değişen akı ikincil bobinden de geçer ve ikincil bobinde indüksiyon gerilimi oluşur.\n\nPilin verdiği doğru akımla akı değişmez; transformatör çalışmaz."
+        "Demir çekirdek (ince yalıtılmış levhalar), birincil ve ikincil bobin. Aralarında elektriksel bağlantı yok.",
+        "Birincile alternatif gerilim: akım yön değiştirir, çekirdekteki akı da yön ve büyüklük değiştirir.",
+        "Değişen akı ikincilden de geçer: ikincilde indüksiyon gerilimi ve akımı doğar, lamba yanar.",
+        "Pil (doğru akım): akı sabit, ikincilde gerilim yok, lamba söner. Transformatör çalışmaz.",
+        "Yükseltici: ikincil sarım çok, ikincil gerilim büyük, ikincil akım küçük.",
+        "Alçaltıcı: ikincil sarım az, gerilim küçük, akım büyük. Enerji korunur: gerilim ↑ akım ↓."
+      ],
+      "webScene": {
+        "scene": "transformerWorking",
+        "beats": [
+          {
+            "phase": "structure",
+            "caption": "Demir çekirdek (ince yalıtılmış levhalar), birincil ve ikincil bobin. Aralarında elektriksel bağlantı yok."
+          },
+          {
+            "phase": "ac",
+            "caption": "Birincile alternatif gerilim: akım yön değiştirir, çekirdekteki akı da yön ve büyüklük değiştirir."
+          },
+          {
+            "phase": "induced",
+            "caption": "Değişen akı ikincilden de geçer: ikincilde indüksiyon gerilimi ve akımı doğar, lamba yanar."
+          },
+          {
+            "phase": "dc",
+            "caption": "Pil (doğru akım): akı sabit, ikincilde gerilim yok, lamba söner. Transformatör çalışmaz."
+          },
+          {
+            "phase": "stepUp",
+            "caption": "Yükseltici: ikincil sarım çok, ikincil gerilim büyük, ikincil akım küçük."
+          },
+          {
+            "phase": "stepDown",
+            "caption": "Alçaltıcı: ikincil sarım az, gerilim küçük, akım büyük. Enerji korunur: gerilim ↑ akım ↓."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
-      "title": "Deney: transformatörün nitelikleri",
+      "title": "Simülasyon: transformatörün nitelikleri",
+      "lead": "Önce tahmin edin: ikincil sarım artarsa, birincil sarım artarsa ya da yük değişirse *V*₂ ve akımlar nasıl değişir? Sonra ölçün.",
       "steps": [
-        "**Düzenek:** Sökülebilir demir çekirdek, farklı sarım sayılı bobinler, düşük gerilimli alternatif kaynak, voltmetreler.",
-        "**1. deney:** Birincil bobin ve kaynak gerilimi sabit; ikincil bobin değiştirilir, *V*₂ ölçülür.",
-        "**2. deney:** İkincil bobin sabit; birincil bobin değiştirilir, *V*₂ ölçülür.",
-        "**3. deney:** İkincil bobine lamba bağlanır; iki bobindeki akımlar ampermetrelerle karşılaştırılır.",
-        "**Güvenlik:** Yalnızca düşük gerilimli kaynak kullanılır; düzenek şebekeye doğrudan bağlanmaz.",
-        "**Kayıt:** Sarım sayıları ve ölçülen gerilimler tabloya yazılır, grafiğe geçirilir."
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Ölçümler",
-      "lead": "Kaynak gerilimi *V*₁ = 6 V. Örnek veri (ideal transformatör); gerçek ölçümlerde *V*₂ biraz küçük, *I*₁ biraz büyük çıkar.",
-      "steps": [
-        "*N*₁ = 200 sabit: *N*₂ = 100 → *V*₂ = 3 V; *N*₂ = 400 → *V*₂ = 12 V; *N*₂ = 600 → *V*₂ = 18 V",
-        "*N*₂ = 200 sabit: *N*₁ = 100 → *V*₂ = 12 V; *N*₁ = 400 → *V*₂ = 3 V",
-        "*N*₁ = 200, *N*₂ = 400, ikincile 12 V'luk lamba bağlı: *I*₁ = 0,4 A, *I*₂ = 0,2 A",
-        "*N*₁ = 200, *N*₂ = 100, ikincile 3 V'luk lamba bağlı: *I*₁ = 0,2 A, *I*₂ = 0,4 A"
-      ]
+        "**Düzenek:** Demir çekirdekli transformatör, düşük gerilimli alternatif kaynak, iki voltmetre ve iki ampermetre, ikincile bağlı lamba (yük).",
+        "**1. deney:** Birincil bobin ve kaynak gerilimi sabit; ikincil sarım sayısı değiştirilir, *V*₂ ölçülür.",
+        "**2. deney:** İkincil bobin sabit; birincil sarım sayısı değiştirilir, *V*₂ ölçülür.",
+        "**3. deney:** İkincil bobine bağlı yük değiştirilir; iki bobindeki akımlar karşılaştırılır.",
+        "**Kayıt:** Sarım sayıları, gerilimler ve akımlar tabloya yazılır; grafikler çizilir.",
+        "**Güvenlik:** Gerçek deneyde yalnızca düşük gerilimli kaynak kullanılır; düzenek şebekeye doğrudan bağlanmaz."
+      ],
+      "webSim": {
+        "simulation": "transformerLab",
+        "start": {}
+      }
     },
     {
       "type": "steps",
@@ -94,14 +138,45 @@
     },
     {
       "type": "steps",
-      "title": "Kullanım alanları",
+      "title": "Transformatörün kullanım alanları",
       "steps": [
-        "**Elektrik iletimi:** Santralde gerilim yükseltilir, şehirde trafo merkezlerinde adım adım alçaltılır.",
-        "**Şarj aletleri ve adaptörler:** Şebeke gerilimini cihazın kullandığı düşük gerilime indirir.",
-        "**Kaynak makinesi:** Gerilimi düşürür; ikincil bobinden çok büyük akım geçer ve metal erir.",
-        "**Mikrodalga fırın:** Mikrodalga üreten parçası için gerilimi birkaç bin volta yükseltir.",
-        "**İndüksiyonlu şarj:** Şarj tabanındaki bobin, telefondaki bobinde değişen akıyla gerilim oluşturur."
-      ]
+        "Elektrik iletimi: santralde gerilim yükseltilir, şehirde adım adım alçaltılır (ayrıntısı önceki animasyonda).",
+        "Şarj aleti ve adaptör: alçaltıcı transformatör 220 V'u düşük gerilime indirir; çıkışta doğrultucu da vardır.",
+        "Kaynak makinesi: gerilim düşer, ikincil bobinden çok büyük akım geçer; metal erir, kıvılcım çıkar.",
+        "Mikrodalga fırın: yükseltici transformatör gerilimi birkaç bin volta çıkarır, akım küçülür.",
+        "İndüksiyonlu şarj: tabandaki bobinin değişen akısı telefondaki bobinde gerilim doğurur; ilke aynıdır.",
+        "Yükseltici: gerilim artar, akım azalır. Alçaltıcı: gerilim azalır, akım artar. Doğru akımda çalışmaz."
+      ],
+      "webScene": {
+        "scene": "transformerUses",
+        "beats": [
+          {
+            "phase": "transmission",
+            "caption": "Elektrik iletimi: santralde gerilim yükseltilir, şehirde adım adım alçaltılır (ayrıntısı önceki animasyonda)."
+          },
+          {
+            "phase": "charger",
+            "caption": "Şarj aleti ve adaptör: alçaltıcı transformatör 220 V'u düşük gerilime indirir; çıkışta doğrultucu da vardır."
+          },
+          {
+            "phase": "welder",
+            "caption": "Kaynak makinesi: gerilim düşer, ikincil bobinden çok büyük akım geçer; metal erir, kıvılcım çıkar."
+          },
+          {
+            "phase": "microwave",
+            "caption": "Mikrodalga fırın: yükseltici transformatör gerilimi birkaç bin volta çıkarır, akım küçülür."
+          },
+          {
+            "phase": "inductionCharge",
+            "caption": "İndüksiyonlu şarj: tabandaki bobinin değişen akısı telefondaki bobinde gerilim doğurur; ilke aynıdır."
+          },
+          {
+            "phase": "summary",
+            "caption": "Yükseltici: gerilim artar, akım azalır. Alçaltıcı: gerilim azalır, akım artar. Doğru akımda çalışmaz."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
@@ -125,46 +200,6 @@
         "Alçaltıcı: ikincil sarım az, ikincil gerilim küçük, ikincil akım büyük.",
         "İdeal transformatörde enerji korunur: gerilimi yükselten transformatör akımı küçültür."
       ]
-    },
-    {
-      "type": "graph",
-      "title": "İkincil gerilim ve ikincil sarım sayısı",
-      "graph": {
-        "kind": "line",
-        "xLabel": "İkincil sarım sayısı",
-        "yLabel": "İkincil gerilim (V)",
-        "series": [
-          {
-            "name": "*V*₂",
-            "points": [
-              [
-                0,
-                0
-              ],
-              [
-                100,
-                3
-              ],
-              [
-                200,
-                6
-              ],
-              [
-                400,
-                12
-              ],
-              [
-                600,
-                18
-              ]
-            ]
-          }
-        ],
-        "shadeArea": false,
-        "xStep": 100,
-        "yStep": 3,
-        "note": "Örnek veri (*V*₁ = 6 V, *N*₁ = 200). Noktalar başlangıç noktasından geçen bir doğru üzerindedir: ikincil sarım sayısı 2 katına çıkınca ikincil gerilim de 2 katına çıkar."
-      }
     },
     {
       "type": "steps",
@@ -362,5 +397,8 @@
       ],
       "difficulty": 1
     }
-  ]
+  ],
+  "exemptions": {
+    "graph": "Ölçüm tablosu ve grafikler (V₂–N₂, V₂–N₁, V₂–V₁, V₂–N₂/N₁, I₁–I₂ vb.) web sürümündeki simülasyonun Deney modunda öğrenci tarafından çizilir; iPad'deki yazılı slaytlarda ayrı grafik yoktur."
+  }
 }
