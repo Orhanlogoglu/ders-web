@@ -21,27 +21,18 @@
     },
     {
       "type": "steps",
-      "title": "Hatırlayalım: elektromanyetik kuvvet ve etki-tepki",
-      "recallFrom": [
-        "g9-kuvvet-ve-hareket-dogadaki-temel-kuvvetler",
-        "g11-kuvvet-ve-hareket-newton-in-hareket-yasalari"
-      ],
-      "steps": [
-        "Elektromanyetik kuvvet, elektrik yüklü parçacıklar arasındaki çekme ya da itmedir; menzili sonsuzdur.",
-        "Kütle çekim yalnızca çeker; elektromanyetik kuvvet çekebilir de itebilir de.",
-        "Kütle çekim kütleye, elektromanyetik kuvvet elektrik yüküne bağlıdır.",
-        "3. yasa (etki-tepki): A, B'ye kuvvet uygularsa B de A'ya eşit büyüklükte, zıt yönde kuvvet uygular."
-      ]
-    },
-    {
-      "type": "steps",
       "title": "Hatırlayalım: yük ve yüklenme",
       "steps": [
         "**Elektrik yükü:** Maddenin elektriksel özelliği; proton (+), elektron (−). Katılarda yalnızca elektronlar aktarılır.",
         "**Nötr cisim:** Pozitif ve negatif yük sayıları eşittir; net yük sıfırdır.",
         "**Pozitif yüklü cisim:** Elektron vermiştir; elektron eksiği vardır.",
         "**Negatif yüklü cisim:** Elektron almıştır; elektron fazlası vardır.",
-        "**Yük korunumu:** Yük yoktan var olmaz, yok olmaz; yalnızca aktarılır. Toplam yük değişmez."
+        "**Yük korunumu:** Yük yoktan var olmaz, yok olmaz; yalnızca aktarılır. Toplam yük değişmez.",
+        "**Elektromanyetik kuvvet:** Yüklü parçacıklar arasındaki çekme ya da itmedir; menzili sonsuzdur. Kütle çekim yalnızca çeker, bu kuvvet çekebilir de itebilir de."
+      ],
+      "recallFrom": [
+        "g9-kuvvet-ve-hareket-dogadaki-temel-kuvvetler",
+        "g11-kuvvet-ve-hareket-newton-in-hareket-yasalari"
       ]
     },
     {
@@ -169,13 +160,19 @@
       "type": "steps",
       "title": "Temel kavramlar",
       "steps": [
-        "**Elektrik yükü** (*q*): Maddenin elektriksel etkileşime yol açan özelliği. Birimi coulomb (C).",
+        "**Yükün büyüklüğü** (*q*): Yükün miktarını gösterir; birimi coulomb (C), işareti + ya da −.",
         "**Noktasal yük:** Boyutları, aradaki uzaklığın yanında çok küçük kalan yüklü cisim.",
         "**Aynı cins yükler:** Birbirini iter (+ ile + ya da − ile −).",
         "**Zıt cins yükler:** Birbirini çeker (+ ile −).",
         "**Elektriksel kuvvet:** Yüklerin birbirine dokunmadan uyguladığı itme ya da çekme kuvveti.",
         "**Etki–tepki:** İki yük birbirine eşit büyüklükte, zıt yönde kuvvet uygular."
       ]
+    },
+    {
+      "type": "imageText",
+      "title": "Elektroskopla gözlem: kuvvet ve uzaklık",
+      "image": "g11-elektrik-elektroskop.png",
+      "body": "Yüklü bir çubuk elektroskobun topuzuna dokundurulmadan yaklaştırılır. Topuz çubuğa zıt, yapraklar çubukla aynı cins yükle yüklenir; aynı cins yüklü yapraklar birbirini iter ve açılır.\n\nÇubuk yaklaştıkça yapraklar daha çok açılır, uzaklaştıkça kapanır: elektriksel kuvvet uzaklık azaldıkça büyür.\n\nGözlem, kuvvetin uzaklıkla değiştiğini gösterir. Nasıl değiştiğini bulmak için sayısal veri gerekir."
     },
     {
       "type": "steps",
@@ -187,12 +184,6 @@
         "Yükler birbirinden uzaklaştırılırsa kuvvet nasıl değişir?",
         "Uzaklık iki katına çıkarsa kuvvet yarıya mı iner, yoksa daha çok mu azalır?"
       ]
-    },
-    {
-      "type": "imageText",
-      "title": "Elektroskopla gözlem: kuvvet ve uzaklık",
-      "image": "g11-elektrik-elektroskop.png",
-      "body": "Yüklü bir çubuk elektroskobun topuzuna dokundurulmadan yaklaştırılır. Topuz çubuğa zıt, yapraklar çubukla aynı cins yükle yüklenir; aynı cins yüklü yapraklar birbirini iter ve açılır.\n\nÇubuk yaklaştıkça yapraklar daha çok açılır, uzaklaştıkça kapanır: elektriksel kuvvet uzaklık azaldıkça büyür.\n\nGözlem, kuvvetin uzaklıkla değiştiğini gösterir. Nasıl değiştiğini bulmak için sayısal veri gerekir."
     },
     {
       "type": "steps",
@@ -296,17 +287,6 @@
     },
     {
       "type": "steps",
-      "title": "Örnek 1: kuvvet kaç katına çıkar?",
-      "lead": "Aralarında *d* uzaklığı olan iki noktasal yük birbirine *F* büyüklüğünde kuvvet uyguluyor. Yüklerden biri 3 katına, aradaki uzaklık da 3 katına çıkarılıyor. Yeni kuvvet kaç *F* olur?",
-      "steps": [
-        "Kuvvet yüklerin çarpımıyla doğru orantılıdır: yüklerden biri 3 katına çıkınca kuvvet 3 katına çıkar.",
-        "Kuvvet uzaklığın karesiyle ters orantılıdır: uzaklık 3 katına çıkınca kuvvet 3² = 9'da 1'ine iner.",
-        "İkisi birlikte: yeni kuvvet = *F*·3 / 9 = *F*/3",
-        "Uzaklığın etkisi daha güçlüdür; kuvvet azalır."
-      ]
-    },
-    {
-      "type": "steps",
       "title": "Coulomb kuvveti: uzaklık ve yükün etkisi",
       "steps": [
         "İki (+) yük birbirini iter; kuvvetler eşit ve zıt yönlü, uzaklık *d*, kuvvet *F*.",
@@ -341,6 +321,17 @@
         ],
         "start": {}
       }
+    },
+    {
+      "type": "steps",
+      "title": "Örnek 1: kuvvet kaç katına çıkar?",
+      "lead": "Aralarında *d* uzaklığı olan iki noktasal yük birbirine *F* büyüklüğünde kuvvet uyguluyor. Yüklerden biri 3 katına, aradaki uzaklık da 3 katına çıkarılıyor. Yeni kuvvet kaç *F* olur?",
+      "steps": [
+        "Kuvvet yüklerin çarpımıyla doğru orantılıdır: yüklerden biri 3 katına çıkınca kuvvet 3 katına çıkar.",
+        "Kuvvet uzaklığın karesiyle ters orantılıdır: uzaklık 3 katına çıkınca kuvvet 3² = 9'da 1'ine iner.",
+        "İkisi birlikte: yeni kuvvet = *F*·3 / 9 = *F*/3",
+        "Uzaklığın etkisi daha güçlüdür; kuvvet azalır."
+      ]
     },
     {
       "type": "steps",
@@ -487,22 +478,6 @@
       ]
     },
     {
-      "type": "imageText",
-      "title": "Alan çizgileriyle elektriksel alan",
-      "image": "g11-elektrik-alan-cizgileri.png",
-      "body": ""
-    },
-    {
-      "type": "steps",
-      "title": "Alan çizgilerini okumak",
-      "steps": [
-        "**Yön:** Çizgi üzerindeki ok, o noktada alanın yönünü gösterir; çizgiler + yükten çıkar, − yüke girer.",
-        "**Sıklık:** Çizgilerin sık olduğu yerde alan büyük, seyrek olduğu yerde küçüktür.",
-        "**Kesişmez:** Bir noktada alanın tek bir yönü olduğundan alan çizgileri kesişmez.",
-        "**Kuvvet:** Pozitif yük çizgi yönünde, negatif yük çizgiye zıt yönde kuvvet görür."
-      ]
-    },
-    {
       "type": "steps",
       "title": "Elektriksel alan ve test yükü",
       "steps": [
@@ -546,6 +521,16 @@
     },
     {
       "type": "steps",
+      "title": "Alan çizgilerini okumak",
+      "steps": [
+        "**Yön:** Çizgi üzerindeki ok, o noktada alanın yönünü gösterir; çizgiler + yükten çıkar, − yüke girer.",
+        "**Sıklık:** Çizgilerin sık olduğu yerde alan büyük, seyrek olduğu yerde küçüktür.",
+        "**Kesişmez:** Bir noktada alanın tek bir yönü olduğundan alan çizgileri kesişmez.",
+        "**Kuvvet:** Pozitif yük çizgi yönünde, negatif yük çizgiye zıt yönde kuvvet görür."
+      ]
+    },
+    {
+      "type": "steps",
       "title": "Örnek 2: negatif yükün alanı",
       "lead": "Negatif bir noktasal yükten 4 m uzaklıktaki K noktasında elektriksel alan 2 N/C'dur. Yükten 2 m uzaklıktaki L noktasında alanın büyüklüğü ve yönü nedir?",
       "steps": [
@@ -574,17 +559,6 @@
       "title": "Faraday kafesi",
       "image": "g11-elektrik-faraday-kafesi.jpg",
       "body": "İletken bir kafes ya da kutu yüklendiğinde yükler dış yüzeyde toplanır. Dışarıda elektriksel alan olsa da kapalı iletkenin içinde alan oluşmaz.\n\nBu düzenek, onu inceleyen bilim insanı Michael Faraday'in adıyla Faraday kafesi olarak anılır. İçerideki insanları ve cihazları dışarıdaki elektriksel etkilerden korur."
-    },
-    {
-      "type": "steps",
-      "title": "Faraday kafesi nerede işe yarar?",
-      "steps": [
-        "**Uçak ve otomobil:** Yıldırım çarparsa yük metal gövdenin dışından akar; içerideki yolcular etkilenmez.",
-        "**Asansör:** Metal kabinde cep telefonu çoğu zaman baz istasyonuyla bağlantısını kaybeder.",
-        "**MR odası:** Duvarlar metalle kaplanır; dışarıdaki radyo dalgaları görüntüyü bozmaz.",
-        "**Mikrodalga fırın:** Kapaktaki metal ızgara mikrodalgaları içeride tutar.",
-        "**Kablolar:** Anten ve veri kablolarındaki metal örgü sinyali dış etkilerden korur."
-      ]
     },
     {
       "type": "steps",
@@ -625,6 +599,17 @@
     },
     {
       "type": "steps",
+      "title": "Faraday kafesi nerede işe yarar?",
+      "steps": [
+        "**Uçak ve otomobil:** Yıldırım çarparsa yük metal gövdenin dışından akar; içerideki yolcular etkilenmez.",
+        "**Asansör:** Metal kabinde cep telefonu çoğu zaman baz istasyonuyla bağlantısını kaybeder.",
+        "**MR odası:** Duvarlar metalle kaplanır; dışarıdaki radyo dalgaları görüntüyü bozmaz.",
+        "**Mikrodalga fırın:** Kapaktaki metal ızgara mikrodalgaları içeride tutar.",
+        "**Kablolar:** Anten ve veri kablolarındaki metal örgü sinyali dış etkilerden korur."
+      ]
+    },
+    {
+      "type": "steps",
       "title": "Araştırma: Faraday kafesi",
       "steps": [
         "**Kaynak seçimi:** Gruplar kullanacakları kaynakları belirler: genel ağ, kütüphane, dergi.",
@@ -640,25 +625,6 @@
       "image": "g11-elektrik-osiloskop-yapi.png",
       "beyondProgram": true,
       "body": "Osiloskop, değişen elektrik gerilimlerini ekranda görmemizi sağlar. Havası boşaltılmış tüpte elektron tabancası ince bir elektron demeti gönderir.\n\nDemet, zıt yüklü paralel levhaların arasından geçer. Elektronlar negatif olduğundan + levhaya doğru sapar.\n\nDemet ekrana çarpar ve ışıyan bir nokta, yani iz bırakır."
-    },
-    {
-      "type": "steps",
-      "title": "Osiloskop ekranında iz",
-      "beyondProgram": true,
-      "steps": [
-        "**Sapma yönü:** Elektron negatiftir; alana zıt yönde kuvvet görür ve + levhaya doğru sapar.",
-        "**Sapma miktarı:** Levhalar arasındaki alan büyüdükçe nokta ekranda daha çok kayar.",
-        "**Dikey eksen:** İncelenen gerilim yukarı-aşağı saptıran levhalara verilir; nokta gerilimle yukarı ya da aşağı gider.",
-        "**Yatay eksen:** Başka bir levha çifti noktayı soldan sağa düzgün süpürür; yatay eksen zamandır.",
-        "**Not:** Burada anlatılan, tüplü osiloskoptur. Yeni cihazlarda ekran sayısaldır; görülen yine gerilim–zaman grafiğidir."
-      ]
-    },
-    {
-      "type": "imageText",
-      "title": "Dalga biçimini izlemek",
-      "image": "g11-elektrik-osiloskop-iz.png",
-      "beyondProgram": true,
-      "body": "Levhalara gerilim verilmezse nokta ekranın ortasında kalır. Sabit gerilimde nokta yukarı ya da aşağı kayar.\n\nGerilim zamanla değişirse nokta hem soldan sağa süpürülür hem de gerilimle yukarı aşağı gider. Hızlı hareket eden nokta kesintisiz bir iz bırakır.\n\nAlternatif gerilim ekranda dalga biçiminde görünür: yükseklik gerilimi, tekrar süresi periyodu gösterir."
     },
     {
       "type": "steps",

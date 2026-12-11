@@ -549,11 +549,6 @@
       "license": "own"
     },
     {
-      "file": "g11-elektrik-alan-cizgileri.png",
-      "title": "Noktasal yüklerin elektriksel alan çizgileri",
-      "license": "own"
-    },
-    {
       "file": "g11-elektrik-doner-cerceve.png",
       "title": "Manyetik alanda dönen çerçevede akı ve gerilim",
       "license": "own"
@@ -2340,11 +2335,6 @@
     {
       "file": "g11-elektrik-iletken-yalitkan.png",
       "title": "İletken ve yalıtkanda yük dağılımı",
-      "license": "own"
-    },
-    {
-      "file": "g11-elektrik-osiloskop-iz.png",
-      "title": "Osiloskop ekranında iz",
       "license": "own"
     },
     {
