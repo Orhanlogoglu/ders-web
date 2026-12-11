@@ -2,6 +2,9 @@
   "id": "g11-elektrik-manyetik-alan-ve-manyetik-kuvvet",
   "title": "Manyetik Alan ve Manyetik Kuvvet",
   "reviewed": false,
+  "exemptions": {
+    "graph": "Ölçüm tablosu ve grafikler (B–I, B–d, B–1/d, B–N, B–ℓ, moment–açı vb.) web sürümündeki simülasyonların Deney modunda öğrenci tarafından çizilir; iPad'deki yazılı slaytlarda ayrı grafik yoktur."
+  },
   "slides": [
     {
       "type": "title",
@@ -43,8 +46,50 @@
         "**Alan çizgileri:** Dışarıda N'den çıkar, S'ye girer, kesişmez; sık oldukları yerde (kutupların yakını) alan büyüktür.",
         "**Pusula:** İğnesi küçük bir mıknatıstır; N ucu bulunduğu yerdeki alanın yönünü gösterir.",
         "**Dünya:** Dev bir çubuk mıknatıs gibidir; coğrafi kuzeye yakın ucu S kutbudur, pusulanın N ucunu çeker.",
-        "**Alan büyüklüğü:** Kutuplar yakınında ekvatordakinin yaklaşık iki katıdır; manyetik ve coğrafi kutuplar tam çakışmaz."
+        "**Alan büyüklüğü:** Dünya'nın alanı kutuplar yakınında ekvatordakinin yaklaşık iki katıdır."
       ]
+    },
+    {
+      "type": "steps",
+      "title": "Coğrafi kutup ve manyetik kutup",
+      "steps": [
+        "Coğrafi kutup: Dünya'nın dönme ekseninin yüzeyi deldiği nokta. Dünya döner, kutuplar yerinde kalır.",
+        "Mıknatıs ekseni dönme ekseninden yaklaşık 11° eğik: manyetik kutuplar coğrafi kutuplardan ayrıdır.",
+        "Manyetik kutuplar, alan çizgilerinin yüzeye dik girip çıktığı yerlerdir; kuzeyde mıknatısın S kutbu vardır.",
+        "Pusulanın N ucu (kırmızı) alan çizgisini izleyip kuzeydeki manyetik kutbu gösterir.",
+        "Sapma açısı: pusula yönü ile coğrafi kuzey arasındaki açı; yere ve yıla göre değişir.",
+        "Manyetik kutup yıldan yıla yavaşça kayar; coğrafi kutup yerinde kalır (kayma abartılı çizildi)."
+      ],
+      "webScene": {
+        "scene": "earthMagnetPoles",
+        "beats": [
+          {
+            "phase": "axis",
+            "caption": "Coğrafi kutup: Dünya'nın dönme ekseninin yüzeyi deldiği nokta. Dünya döner, kutuplar yerinde kalır."
+          },
+          {
+            "phase": "magnet",
+            "caption": "Mıknatıs ekseni dönme ekseninden yaklaşık 11° eğik: manyetik kutuplar coğrafi kutuplardan ayrıdır."
+          },
+          {
+            "phase": "lines",
+            "caption": "Manyetik kutuplar, alan çizgilerinin yüzeye dik girip çıktığı yerlerdir; kuzeyde mıknatısın S kutbu vardır."
+          },
+          {
+            "phase": "compass",
+            "caption": "Pusulanın N ucu (kırmızı) alan çizgisini izleyip kuzeydeki manyetik kutbu gösterir."
+          },
+          {
+            "phase": "declination",
+            "caption": "Sapma açısı: pusula yönü ile coğrafi kuzey arasındaki açı; yere ve yıla göre değişir."
+          },
+          {
+            "phase": "drift",
+            "caption": "Manyetik kutup yıldan yıla yavaşça kayar; coğrafi kutup yerinde kalır (kayma abartılı çizildi)."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "imageText",
@@ -71,138 +116,62 @@
       ]
     },
     {
-      "type": "imageText",
-      "title": "Ørsted'in gözlemi ve düz tel deneyi",
-      "image": "g11-elektrik-orsted.png",
-      "body": "1820'de Hans Christian Ørsted, akım geçen bir telin yanındaki pusula iğnesinin saptığını gözledi. Akımın yönü değiştirilince iğne ters yöne sapar.\n\nAkım yokken iğneler kuzeyi gösterir; güçlü akımda telin çevresinde çember boyunca dizilir.\n\nDeney: Düşey tel, pusulalı bir kartondan geçirilir; akım ve tele uzaklık ayrı ayrı değiştirilir. Tahmin: alan bunlara nasıl bağlı?"
-    },
-    {
-      "type": "graph",
-      "title": "Ölçümler: düz telin manyetik alanı",
-      "graph": {
-        "kind": "line",
-        "xLabel": "Telden uzaklık (cm)",
-        "yLabel": "Manyetik alan (μT)",
-        "series": [
+      "type": "steps",
+      "title": "Ørsted'in gözlemi: düz telin manyetik alanı",
+      "steps": [
+        "Üstten görünüş: akım yokken pusula iğneleri kuzeyi (yukarı) gösterir.",
+        "1820, Ørsted: akım geçince iğneler sapar; güçlü akımda telin çevresinde çember boyunca dizilir.",
+        "Akım ters çevrilince iğneler ve alan çizgilerinin okları ters yöne döner.",
+        "Sağ el kuralı: başparmak akım yönünde, kıvrılan parmaklar alan yönünü gösterir.",
+        "Aynı akımda tele uzaklık 2 katına çıkınca alan yarıya iner (uzaklıkla ters orantı).",
+        "Aynı uzaklıkta akım 2 katına çıkınca alan da 2 katına çıkar (akımla doğru orantı)."
+      ],
+      "webScene": {
+        "scene": "straightWireField",
+        "beats": [
           {
-            "name": "*I* = 10 A",
-            "points": [
-              [
-                1,
-                200
-              ],
-              [
-                1.25,
-                160
-              ],
-              [
-                1.5,
-                133.33
-              ],
-              [
-                2,
-                100
-              ],
-              [
-                2.5,
-                80
-              ],
-              [
-                3,
-                66.67
-              ],
-              [
-                4,
-                50
-              ],
-              [
-                5,
-                40
-              ],
-              [
-                6,
-                33.33
-              ],
-              [
-                7,
-                28.57
-              ],
-              [
-                8,
-                25
-              ],
-              [
-                9,
-                22.22
-              ],
-              [
-                10,
-                20
-              ]
-            ]
+            "phase": "noCurrent",
+            "caption": "Üstten görünüş: akım yokken pusula iğneleri kuzeyi (yukarı) gösterir."
           },
           {
-            "name": "*I* = 20 A",
-            "points": [
-              [
-                1,
-                400
-              ],
-              [
-                1.25,
-                320
-              ],
-              [
-                1.5,
-                266.67
-              ],
-              [
-                2,
-                200
-              ],
-              [
-                2.5,
-                160
-              ],
-              [
-                3,
-                133.33
-              ],
-              [
-                4,
-                100
-              ],
-              [
-                5,
-                80
-              ],
-              [
-                6,
-                66.67
-              ],
-              [
-                7,
-                57.14
-              ],
-              [
-                8,
-                50
-              ],
-              [
-                9,
-                44.44
-              ],
-              [
-                10,
-                40
-              ]
-            ]
+            "phase": "currentOn",
+            "caption": "1820, Ørsted: akım geçince iğneler sapar; güçlü akımda telin çevresinde çember boyunca dizilir."
+          },
+          {
+            "phase": "reverse",
+            "caption": "Akım ters çevrilince iğneler ve alan çizgilerinin okları ters yöne döner."
+          },
+          {
+            "phase": "rightHand",
+            "caption": "Sağ el kuralı: başparmak akım yönünde, kıvrılan parmaklar alan yönünü gösterir."
+          },
+          {
+            "phase": "distance",
+            "caption": "Aynı akımda tele uzaklık 2 katına çıkınca alan yarıya iner (uzaklıkla ters orantı)."
+          },
+          {
+            "phase": "strength",
+            "caption": "Aynı uzaklıkta akım 2 katına çıkınca alan da 2 katına çıkar (akımla doğru orantı)."
           }
         ],
-        "shadeArea": false,
-        "xStep": 1,
-        "yStep": 50,
-        "note": "Örnek veri (ideal düz tel; Dünya'nın manyetik alanı önemsenmedi). Uzaklık 2 katına çıkınca alan yarıya iner; akım 2 katına çıkınca alan 2 katına çıkar."
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Deney: düz telin manyetik alanı neye bağlı?",
+      "lead": "Önce tahmin edin: alan akıma ve tele uzaklığa nasıl bağlı? Sonra ölçün.",
+      "steps": [
+        "**Düzenek:** Düşey bir telin yanına manyetik alan ölçer (algılayıcı) konur; pusulalı karton telin çevresini gösterir.",
+        "**Bağımsız değişken 1:** Telden geçen akım değiştirilir; tele uzaklık sabit tutulur.",
+        "**Bağımsız değişken 2:** Algılayıcının tele uzaklığı değiştirilir; akım sabit tutulur.",
+        "**Bağımlı değişken:** Ölçülen manyetik alan (μT).",
+        "**Kayıt:** Ölçümler tabloya yazılır; *B*–*I*, *B*–*d* ve *B*–1/*d* grafikleri çizilir.",
+        "**Hipotezi sınama:** Hangi grafik doğru verdi? Alan akımla ve uzaklıkla nasıl orantılı?"
+      ],
+      "webSim": {
+        "simulation": "straightWireLab",
+        "start": {}
       }
     },
     {
@@ -219,22 +188,132 @@
       ]
     },
     {
-      "type": "imageText",
-      "title": "Akım makarası",
-      "image": "g11-elektrik-akim-makarasi.png",
-      "body": "Tel sarmal biçimde sarılınca akım makarası (bobin) olur. Makaranın içinde alan çizgileri birbirine paralel ve sıktır; dışarıda çubuk mıknatısınkine benzer.\n\nSağ el kuralı: Dört parmak sarımlardaki akım yönünde kıvrılırsa başparmak makaranın N kutbunu gösterir.\n\nDeney: Akım, sarım sayısı ve makaranın boyu ayrı ayrı değiştirilir. Önce tahmin edin: merkezdeki alan nasıl değişir?"
+      "type": "steps",
+      "title": "Çembersel telin manyetik alanı",
+      "steps": [
+        "Akım geçen çembersel tel (önden görünüş): akım saat yönünün tersine, merkezde alan okuyucuya (⊙).",
+        "Kesit: üstteki telde ⊙, alttakinde ⊗; ortada iki telin alanı aynı yönde toplanır, çizgiler halkadan geçer.",
+        "Sağ el kuralı: dört parmak akım yönünde kıvrılır, başparmak merkezdeki alanı gösterir.",
+        "Yarıçap yarıya inince çizgiler sıklaşır; merkezdeki alan 2 katına çıkar (yarıçapla ters orantı).",
+        "Aynı yarıçapta 3 sarım: her sarım aynı yönde katkı verir; merkezdeki alan 3 katına çıkar."
+      ],
+      "webScene": {
+        "scene": "loopField",
+        "beats": [
+          {
+            "phase": "loop",
+            "caption": "Akım geçen çembersel tel (önden görünüş): akım saat yönünün tersine, merkezde alan okuyucuya (⊙)."
+          },
+          {
+            "phase": "section",
+            "caption": "Kesit: üstteki telde ⊙, alttakinde ⊗; ortada iki telin alanı aynı yönde toplanır, çizgiler halkadan geçer."
+          },
+          {
+            "phase": "rightHand",
+            "caption": "Sağ el kuralı: dört parmak akım yönünde kıvrılır, başparmak merkezdeki alanı gösterir."
+          },
+          {
+            "phase": "radius",
+            "caption": "Yarıçap yarıya inince çizgiler sıklaşır; merkezdeki alan 2 katına çıkar (yarıçapla ters orantı)."
+          },
+          {
+            "phase": "turns",
+            "caption": "Aynı yarıçapta 3 sarım: her sarım aynı yönde katkı verir; merkezdeki alan 3 katına çıkar."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
     },
     {
       "type": "steps",
-      "title": "Ölçümler: akım makarası",
-      "lead": "Merkezdeki alan bir manyetik alan ölçerle ölçüldü; her satırda tek değişken değişti. Örnek veri (gerçek ölçüm değildir).",
+      "title": "Deney: çembersel telin merkezindeki alan neye bağlı?",
+      "lead": "Önce tahmin edin: merkezdeki alan akıma, sarım sayısına ve yarıçapa nasıl bağlı? Sonra ölçün.",
       "steps": [
-        "*I* = 2 A, ℓ = 25 cm sabit: *N* = 100 → 1,0 mT; *N* = 200 → 2,0 mT; *N* = 300 → 3,0 mT",
-        "*N* = 100, ℓ = 25 cm sabit: *I* = 1 A → 0,5 mT; *I* = 2 A → 1,0 mT; *I* = 4 A → 2,0 mT",
-        "*N* = 100, *I* = 2 A sabit: ℓ = 25 cm → 1,0 mT; ℓ = 50 cm → 0,5 mT",
-        "Sarım sayısı ya da akım 2 katına çıkınca merkezdeki alan 2 katına çıkar.",
-        "Aynı sarımlar 2 kat uzunluğa yayılınca alan yarıya iner."
-      ]
+        "**Düzenek:** Düzgün çembersel bir tel; manyetik alan ölçer çemberin merkezine konur.",
+        "**Bağımsız değişkenler:** Akım, çember sayısı (sarım) ve yarıçap tek tek değiştirilir; diğerleri sabit tutulur.",
+        "**Bağımlı değişken:** Merkezdeki manyetik alan (μT).",
+        "**Kayıt:** Ölçümler tabloya yazılır; *B*–*I*, *B*–*N*, *B*–*r* ve *B*–1/*r* grafikleri çizilir.",
+        "**Hipotezi sınama:** Yarıçap yarıya inince alan ne olur? Düz telle benzerlik ve fark nedir?"
+      ],
+      "webSim": {
+        "simulation": "loopLab",
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "formula",
+      "title": "Çembersel telin merkezindeki alan",
+      "formula": "*B* = 2π·*k*·*N*·*I* / *r*",
+      "notes": [
+        "*B*: çemberin merkezindeki manyetik alan (T)",
+        "*N*: çember (sarım) sayısı",
+        "*I*: telden geçen akım (A)",
+        "*r*: çemberin yarıçapı (m)",
+        "*k*: manyetik alan katsayısı (10⁻⁷ N/A²)",
+        "Alan akımla ve sarım sayısıyla doğru, yarıçapla ters orantılıdır.",
+        "Sağ el kuralı: Dört parmak akım yönünde kıvrılırsa başparmak merkezdeki alanın yönünü gösterir."
+      ],
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Akım makarası ve manyetik alanı",
+      "steps": [
+        "Akım makarası (bobin): tel sarmal sarılır; üst sıra ⊙ akım dışarı, alt sıra ⊗ akım içeri.",
+        "Makaranın içinde alan çizgileri birbirine paralel ve sıktır: düzgün alan.",
+        "Dışarıda çubuk mıknatıs gibi: alan çizgileri N'den çıkar, S'ye girer.",
+        "Sağ el kuralı: dört parmak akım yönünde kıvrılırsa başparmak N kutbunu gösterir.",
+        "Akım ters çevrilince alan ve kutuplar yer değiştirir: N ile S değişir.",
+        "Demir çekirdek girince çizgiler çok sıklaşır, alan çok büyür: elektromıknatıs."
+      ],
+      "webScene": {
+        "scene": "solenoidField",
+        "beats": [
+          {
+            "phase": "coil",
+            "caption": "Akım makarası (bobin): tel sarmal sarılır; üst sıra ⊙ akım dışarı, alt sıra ⊗ akım içeri."
+          },
+          {
+            "phase": "inside",
+            "caption": "Makaranın içinde alan çizgileri birbirine paralel ve sıktır: düzgün alan."
+          },
+          {
+            "phase": "outside",
+            "caption": "Dışarıda çubuk mıknatıs gibi: alan çizgileri N'den çıkar, S'ye girer."
+          },
+          {
+            "phase": "rightHand",
+            "caption": "Sağ el kuralı: dört parmak akım yönünde kıvrılırsa başparmak N kutbunu gösterir."
+          },
+          {
+            "phase": "reverse",
+            "caption": "Akım ters çevrilince alan ve kutuplar yer değiştirir: N ile S değişir."
+          },
+          {
+            "phase": "core",
+            "caption": "Demir çekirdek girince çizgiler çok sıklaşır, alan çok büyür: elektromıknatıs."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Deney: akım makarasının merkezindeki alan neye bağlı?",
+      "lead": "Önce tahmin edin: merkezdeki alan akıma, sarım sayısına ve makaranın boyuna nasıl bağlı? Sonra ölçün.",
+      "steps": [
+        "**Düzenek:** Akım makarasının merkez eksenine manyetik alan ölçer konur.",
+        "**Bağımsız değişkenler:** Akım, sarım sayısı ve makaranın boyu tek tek değiştirilir; diğerleri sabit tutulur.",
+        "**Bağımlı değişken:** Merkezdeki manyetik alan (mT).",
+        "**Kayıt:** Ölçümler tabloya yazılır; *B*–*N*, *B*–*I*, *B*–ℓ ve *B*–1/ℓ grafikleri çizilir.",
+        "**Hipotezi sınama:** Sarımlar 2 kat uzunluğa yayılınca alan ne olur?"
+      ],
+      "webSim": {
+        "simulation": "solenoidLab",
+        "start": {}
+      }
     },
     {
       "type": "formula",
@@ -265,13 +344,43 @@
       "title": "Elektromıknatıs ve kullanım alanları",
       "lead": "Araştırma: Gruplar güvenilir kaynaklardan elektromıknatısların kullanım alanlarını araştırır, bilgileri tartışarak doğrular ve sunar.",
       "steps": [
-        "**Elektromıknatıs:** Genellikle demir çekirdekli akım makarası; akım geçince mıknatıslanır, akım kesilince etkisi kaybolur.",
-        "**Hurda vinci:** Demir hurdayı kaldırır, akım kesilince bırakır.",
-        "**Elektrikli zil ve röle:** Elektromıknatıs bir demir parçayı çekerek zilin tokmağını vurdurur ya da bir anahtarı kapatır.",
-        "**MR cihazı:** Çok güçlü alanı demir çekirdeksiz, süperiletken bobinlerle üretir.",
-        "**Hoparlör:** Değişen akım, mıknatısın karşısındaki bobini titreştirir; ses oluşur.",
-        "**Manyetik raylı tren:** Elektromıknatıslar treni raydan yukarı kaldırır ve ilerletir."
-      ]
+        "Demir çekirdekli makara: akım açılınca çivi ve ataşları çeker, akım kesilince bırakırlar.",
+        "Hurda vinci: akım açıkken demir hurdayı kaldırır; akım kesilince hurda kasaya düşer.",
+        "Elektrikli zil ve röle: elektromıknatıs demiri çeker; tokmak çana vurur, röle anahtarı kapatır.",
+        "Hoparlör: değişen akım, mıknatısın önündeki bobini titreştirir; koni ses dalgası yayar.",
+        "Manyetik raylı tren: tren ve raydaki elektromıknatıslar treni kaldırır ve ilerletir.",
+        "MR cihazı: çok güçlü alanı demir çekirdeksiz, süperiletken bobinlerle üretir. Araştırma: başka örnekler bulun."
+      ],
+      "webScene": {
+        "scene": "electromagnetUses",
+        "beats": [
+          {
+            "phase": "core",
+            "caption": "Demir çekirdekli makara: akım açılınca çivi ve ataşları çeker, akım kesilince bırakırlar."
+          },
+          {
+            "phase": "crane",
+            "caption": "Hurda vinci: akım açıkken demir hurdayı kaldırır; akım kesilince hurda kasaya düşer."
+          },
+          {
+            "phase": "bell",
+            "caption": "Elektrikli zil ve röle: elektromıknatıs demiri çeker; tokmak çana vurur, röle anahtarı kapatır."
+          },
+          {
+            "phase": "speaker",
+            "caption": "Hoparlör: değişen akım, mıknatısın önündeki bobini titreştirir; koni ses dalgası yayar."
+          },
+          {
+            "phase": "maglev",
+            "caption": "Manyetik raylı tren: tren ve raydaki elektromıknatıslar treni kaldırır ve ilerletir."
+          },
+          {
+            "phase": "summary",
+            "caption": "MR cihazı: çok güçlü alanı demir çekirdeksiz, süperiletken bobinlerle üretir. Araştırma: başka örnekler bulun."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "imageText",
@@ -323,6 +432,23 @@
     },
     {
       "type": "steps",
+      "title": "Deney: çerçeveye etki eden döndürme momenti",
+      "lead": "Önce tahmin edin: döndürme momenti çerçevenin konumuna, akıma ve alana nasıl bağlı? Sonra ölçün.",
+      "steps": [
+        "**Düzenek:** Düzgün manyetik alanda, dönebilen dikdörtgen bir tel çerçeve; çerçeveden akım geçer.",
+        "**Kuvvetler:** Karşılıklı kenarlara eşit büyüklükte, zıt yönde kuvvet etki eder; çerçeve döner.",
+        "**Bağımsız değişkenler:** Çerçevenin alana göre konumu, akım, alan ve sarım sayısı tek tek değiştirilir.",
+        "**Bağımlı değişken:** Çerçeveyi döndüren moment (N·m).",
+        "**Hipotezi sınama:** Hangi konumda moment en büyük, hangisinde sıfır?"
+      ],
+      "webSim": {
+        "simulation": "torqueLab",
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
       "title": "Deney: basit bir elektrik motoru",
       "steps": [
         "**Malzeme:** Pil, iki çengelli iğne, yalıtkan kaplı bakır tel ve küçük bir mıknatıs.",
@@ -336,14 +462,40 @@
     {
       "type": "steps",
       "title": "Maddelerin manyetik özellikleri",
-      "enrichment": true,
       "steps": [
-        "**Ferromanyetik maddeler** (demir, nikel, kobalt): Mıknatısa güçlü çekilir; kendileri de mıknatıslanabilir.",
-        "**Paramanyetik maddeler** (alüminyum, platin): Mıknatısa çok zayıf çekilir; günlük hayatta fark edilmez.",
-        "**Diyamanyetik maddeler** (bizmut, bakır, su): Mıknatıstan çok zayıf itilir.",
-        "**Kullanım:** Transformatör çekirdeği ve elektromıknatıs çekirdeği ferromanyetik maddeden yapılır.",
-        "**Araştırma:** Evdeki metal eşyaları bir mıknatısla deneyin. Çekilmeyen metaller neden çekilmez?"
-      ]
+        "Dış alan yok: ferromanyetikte iğneler bölgelerde hizalı; paramanyetikte rastgele; diyamanyetikte iğne yok.",
+        "Dış alan açılır (mor oklar): ferro güçlü çekilir, para çok zayıf çekilir, dia alana zıt küçük momentle itilir.",
+        "Alan kalkınca ferromanyetik kısmen hizalı kalır (kalıcı mıknatıs); diğerleri eski hâline döner.",
+        "Demir, nikel, kobalt güçlü çekilir; alüminyum, platin zayıf çekilir; bizmut, bakır, su itilir.",
+        "Güçlü çekilir, zayıf çekilir, zayıf itilir. Elektromıknatıs ve transformatör çekirdeği ferromanyetiktir."
+      ],
+      "webScene": {
+        "scene": "magneticMaterials",
+        "beats": [
+          {
+            "phase": "noField",
+            "caption": "Dış alan yok: ferromanyetikte iğneler bölgelerde hizalı; paramanyetikte rastgele; diyamanyetikte iğne yok."
+          },
+          {
+            "phase": "fieldOn",
+            "caption": "Dış alan açılır (mor oklar): ferro güçlü çekilir, para çok zayıf çekilir, dia alana zıt küçük momentle itilir."
+          },
+          {
+            "phase": "fieldOff",
+            "caption": "Alan kalkınca ferromanyetik kısmen hizalı kalır (kalıcı mıknatıs); diğerleri eski hâline döner."
+          },
+          {
+            "phase": "examples",
+            "caption": "Demir, nikel, kobalt güçlü çekilir; alüminyum, platin zayıf çekilir; bizmut, bakır, su itilir."
+          },
+          {
+            "phase": "summary",
+            "caption": "Güçlü çekilir, zayıf çekilir, zayıf itilir. Elektromıknatıs ve transformatör çekirdeği ferromanyetiktir."
+          }
+        ],
+        "start": {}
+      },
+      "enrichment": true
     },
     {
       "type": "steps",

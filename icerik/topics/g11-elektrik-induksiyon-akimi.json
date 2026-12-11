@@ -42,6 +42,65 @@
     },
     {
       "type": "steps",
+      "title": "Mıknatıs ve bobin: akım yönü",
+      "steps": [
+        "Mıknatıs duruyor: bobinden geçen akı sabit, galvanometrenin ibresi sıfırda.",
+        "N kutbu yaklaşır: akı artar, ibre sapar. Bobinin ucu N olur ve mıknatısı iter.",
+        "Mıknatıs bobinde durunca akı değişmez; ibre sıfıra döner, akım olmaz.",
+        "N kutbu uzaklaşır: akı azalır, ibre ters yöne sapar. Bobinin ucu S olur ve mıknatısı çeker.",
+        "Mıknatıs hızlı yaklaşınca akı daha hızlı değişir: ibre aynı yöne, daha çok sapar.",
+        "Mıknatıs ters çevrilip S kutbu yaklaşınca akım yönü ters olur; bobinin ucu S olur."
+      ],
+      "webScene": {
+        "scene": "magnetCoilInduction",
+        "beats": [
+          {
+            "phase": "still",
+            "caption": "Mıknatıs duruyor: bobinden geçen akı sabit, galvanometrenin ibresi sıfırda."
+          },
+          {
+            "phase": "approach",
+            "caption": "N kutbu yaklaşır: akı artar, ibre sapar. Bobinin ucu N olur ve mıknatısı iter."
+          },
+          {
+            "phase": "inside",
+            "caption": "Mıknatıs bobinde durunca akı değişmez; ibre sıfıra döner, akım olmaz."
+          },
+          {
+            "phase": "retreat",
+            "caption": "N kutbu uzaklaşır: akı azalır, ibre ters yöne sapar. Bobinin ucu S olur ve mıknatısı çeker."
+          },
+          {
+            "phase": "fast",
+            "caption": "Mıknatıs hızlı yaklaşınca akı daha hızlı değişir: ibre aynı yöne, daha çok sapar."
+          },
+          {
+            "phase": "flip",
+            "caption": "Mıknatıs ters çevrilip S kutbu yaklaşınca akım yönü ters olur; bobinin ucu S olur."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Simülasyon: mıknatıs ve bobinde akı değişimi",
+      "lead": "Önce tahmin edin: mıknatıs hızlanınca, yön değiştirince ya da durunca ibre nasıl sapar? Sonra ölçün.",
+      "steps": [
+        "**Düzenek:** Çubuk mıknatıs, bobin ve galvanometre; devrede pil yoktur.",
+        "**Bağımsız değişkenler:** Mıknatısın hızı, mıknatısın gücü ve bobinin sarım sayısı ayrı ayrı değiştirilir.",
+        "**Bağımlı değişkenler:** Bobinden geçen akı, indüksiyon gerilimi ve galvanometrenin sapması.",
+        "**Kayıt:** Ölçümler tabloya yazılır; akı–zaman ve gerilim–zaman grafikleri çizilir.",
+        "**Hipotezi sınama:** Gerilim akının kendisiyle mi, değişim hızıyla mı orantılı?"
+      ],
+      "webSim": {
+        "simulation": "magnetCoilLab",
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
       "title": "Manyetik akı",
       "steps": [
         "**Manyetik akı** (*Φ*): Bir yüzeyden geçen manyetik alan çizgilerinin miktarı.",
@@ -67,6 +126,44 @@
       "title": "Manyetik akıya etki eden etmenler",
       "image": "g11-elektrik-manyetik-aki.png",
       "body": ""
+    },
+    {
+      "type": "steps",
+      "title": "Çerçeve alana girerken ve çıkarken",
+      "steps": [
+        "Çerçeve alanın dışında: akı yok, akım yok, kuvvet yok.",
+        "Girerken akı artar: akım saat yönünün tersi. Alandaki kenara kuvvet, harekete zıt yönde etkir.",
+        "Tamamen alanda akı sabit: akım ve kuvvet yok; çerçeve düzgün hareket eder.",
+        "Çıkarken akı azalır: akım saat yönünde. Kuvvet yine harekete zıt: çerçeveyi alana geri çeker.",
+        "Giriş ve çıkışta akım zıt yönlüdür, kuvvet her zaman hareketi engeller (Lenz)."
+      ],
+      "webScene": {
+        "scene": "loopFieldEntryExit",
+        "beats": [
+          {
+            "phase": "outside",
+            "caption": "Çerçeve alanın dışında: akı yok, akım yok, kuvvet yok."
+          },
+          {
+            "phase": "entering",
+            "caption": "Girerken akı artar: akım saat yönünün tersi. Alandaki kenara kuvvet, harekete zıt yönde etkir."
+          },
+          {
+            "phase": "inside",
+            "caption": "Tamamen alanda akı sabit: akım ve kuvvet yok; çerçeve düzgün hareket eder."
+          },
+          {
+            "phase": "leaving",
+            "caption": "Çıkarken akı azalır: akım saat yönünde. Kuvvet yine harekete zıt: çerçeveyi alana geri çeker."
+          },
+          {
+            "phase": "summary",
+            "caption": "Giriş ve çıkışta akım zıt yönlüdür, kuvvet her zaman hareketi engeller (Lenz)."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
     },
     {
       "type": "formula",
@@ -182,676 +279,19 @@
       ]
     },
     {
-      "type": "graph",
-      "title": "Alternatif gerilim: hızlı dönüşün etkisi",
-      "graph": {
-        "kind": "line",
-        "xLabel": "Zaman (s)",
-        "yLabel": "Gerilim (V)",
-        "series": [
-          {
-            "name": "Yavaş dönüş",
-            "points": [
-              [
-                0,
-                0
-              ],
-              [
-                0.025,
-                0.313
-              ],
-              [
-                0.05,
-                0.618
-              ],
-              [
-                0.075,
-                0.908
-              ],
-              [
-                0.1,
-                1.176
-              ],
-              [
-                0.125,
-                1.414
-              ],
-              [
-                0.15,
-                1.618
-              ],
-              [
-                0.175,
-                1.782
-              ],
-              [
-                0.2,
-                1.902
-              ],
-              [
-                0.225,
-                1.975
-              ],
-              [
-                0.25,
-                2
-              ],
-              [
-                0.275,
-                1.975
-              ],
-              [
-                0.3,
-                1.902
-              ],
-              [
-                0.325,
-                1.782
-              ],
-              [
-                0.35,
-                1.618
-              ],
-              [
-                0.375,
-                1.414
-              ],
-              [
-                0.4,
-                1.176
-              ],
-              [
-                0.425,
-                0.908
-              ],
-              [
-                0.45,
-                0.618
-              ],
-              [
-                0.475,
-                0.313
-              ],
-              [
-                0.5,
-                0
-              ],
-              [
-                0.525,
-                -0.313
-              ],
-              [
-                0.55,
-                -0.618
-              ],
-              [
-                0.575,
-                -0.908
-              ],
-              [
-                0.6,
-                -1.176
-              ],
-              [
-                0.625,
-                -1.414
-              ],
-              [
-                0.65,
-                -1.618
-              ],
-              [
-                0.675,
-                -1.782
-              ],
-              [
-                0.7,
-                -1.902
-              ],
-              [
-                0.725,
-                -1.975
-              ],
-              [
-                0.75,
-                -2
-              ],
-              [
-                0.775,
-                -1.975
-              ],
-              [
-                0.8,
-                -1.902
-              ],
-              [
-                0.825,
-                -1.782
-              ],
-              [
-                0.85,
-                -1.618
-              ],
-              [
-                0.875,
-                -1.414
-              ],
-              [
-                0.9,
-                -1.176
-              ],
-              [
-                0.925,
-                -0.908
-              ],
-              [
-                0.95,
-                -0.618
-              ],
-              [
-                0.975,
-                -0.313
-              ],
-              [
-                1,
-                0
-              ],
-              [
-                1.025,
-                0.313
-              ],
-              [
-                1.05,
-                0.618
-              ],
-              [
-                1.075,
-                0.908
-              ],
-              [
-                1.1,
-                1.176
-              ],
-              [
-                1.125,
-                1.414
-              ],
-              [
-                1.15,
-                1.618
-              ],
-              [
-                1.175,
-                1.782
-              ],
-              [
-                1.2,
-                1.902
-              ],
-              [
-                1.225,
-                1.975
-              ],
-              [
-                1.25,
-                2
-              ],
-              [
-                1.275,
-                1.975
-              ],
-              [
-                1.3,
-                1.902
-              ],
-              [
-                1.325,
-                1.782
-              ],
-              [
-                1.35,
-                1.618
-              ],
-              [
-                1.375,
-                1.414
-              ],
-              [
-                1.4,
-                1.176
-              ],
-              [
-                1.425,
-                0.908
-              ],
-              [
-                1.45,
-                0.618
-              ],
-              [
-                1.475,
-                0.313
-              ],
-              [
-                1.5,
-                0
-              ],
-              [
-                1.525,
-                -0.313
-              ],
-              [
-                1.55,
-                -0.618
-              ],
-              [
-                1.575,
-                -0.908
-              ],
-              [
-                1.6,
-                -1.176
-              ],
-              [
-                1.625,
-                -1.414
-              ],
-              [
-                1.65,
-                -1.618
-              ],
-              [
-                1.675,
-                -1.782
-              ],
-              [
-                1.7,
-                -1.902
-              ],
-              [
-                1.725,
-                -1.975
-              ],
-              [
-                1.75,
-                -2
-              ],
-              [
-                1.775,
-                -1.975
-              ],
-              [
-                1.8,
-                -1.902
-              ],
-              [
-                1.825,
-                -1.782
-              ],
-              [
-                1.85,
-                -1.618
-              ],
-              [
-                1.875,
-                -1.414
-              ],
-              [
-                1.9,
-                -1.176
-              ],
-              [
-                1.925,
-                -0.908
-              ],
-              [
-                1.95,
-                -0.618
-              ],
-              [
-                1.975,
-                -0.313
-              ],
-              [
-                2,
-                0
-              ]
-            ]
-          },
-          {
-            "name": "2 kat hızlı",
-            "points": [
-              [
-                0,
-                0
-              ],
-              [
-                0.025,
-                1.236
-              ],
-              [
-                0.05,
-                2.351
-              ],
-              [
-                0.075,
-                3.236
-              ],
-              [
-                0.1,
-                3.804
-              ],
-              [
-                0.125,
-                4
-              ],
-              [
-                0.15,
-                3.804
-              ],
-              [
-                0.175,
-                3.236
-              ],
-              [
-                0.2,
-                2.351
-              ],
-              [
-                0.225,
-                1.236
-              ],
-              [
-                0.25,
-                0
-              ],
-              [
-                0.275,
-                -1.236
-              ],
-              [
-                0.3,
-                -2.351
-              ],
-              [
-                0.325,
-                -3.236
-              ],
-              [
-                0.35,
-                -3.804
-              ],
-              [
-                0.375,
-                -4
-              ],
-              [
-                0.4,
-                -3.804
-              ],
-              [
-                0.425,
-                -3.236
-              ],
-              [
-                0.45,
-                -2.351
-              ],
-              [
-                0.475,
-                -1.236
-              ],
-              [
-                0.5,
-                0
-              ],
-              [
-                0.525,
-                1.236
-              ],
-              [
-                0.55,
-                2.351
-              ],
-              [
-                0.575,
-                3.236
-              ],
-              [
-                0.6,
-                3.804
-              ],
-              [
-                0.625,
-                4
-              ],
-              [
-                0.65,
-                3.804
-              ],
-              [
-                0.675,
-                3.236
-              ],
-              [
-                0.7,
-                2.351
-              ],
-              [
-                0.725,
-                1.236
-              ],
-              [
-                0.75,
-                0
-              ],
-              [
-                0.775,
-                -1.236
-              ],
-              [
-                0.8,
-                -2.351
-              ],
-              [
-                0.825,
-                -3.236
-              ],
-              [
-                0.85,
-                -3.804
-              ],
-              [
-                0.875,
-                -4
-              ],
-              [
-                0.9,
-                -3.804
-              ],
-              [
-                0.925,
-                -3.236
-              ],
-              [
-                0.95,
-                -2.351
-              ],
-              [
-                0.975,
-                -1.236
-              ],
-              [
-                1,
-                0
-              ],
-              [
-                1.025,
-                1.236
-              ],
-              [
-                1.05,
-                2.351
-              ],
-              [
-                1.075,
-                3.236
-              ],
-              [
-                1.1,
-                3.804
-              ],
-              [
-                1.125,
-                4
-              ],
-              [
-                1.15,
-                3.804
-              ],
-              [
-                1.175,
-                3.236
-              ],
-              [
-                1.2,
-                2.351
-              ],
-              [
-                1.225,
-                1.236
-              ],
-              [
-                1.25,
-                0
-              ],
-              [
-                1.275,
-                -1.236
-              ],
-              [
-                1.3,
-                -2.351
-              ],
-              [
-                1.325,
-                -3.236
-              ],
-              [
-                1.35,
-                -3.804
-              ],
-              [
-                1.375,
-                -4
-              ],
-              [
-                1.4,
-                -3.804
-              ],
-              [
-                1.425,
-                -3.236
-              ],
-              [
-                1.45,
-                -2.351
-              ],
-              [
-                1.475,
-                -1.236
-              ],
-              [
-                1.5,
-                0
-              ],
-              [
-                1.525,
-                1.236
-              ],
-              [
-                1.55,
-                2.351
-              ],
-              [
-                1.575,
-                3.236
-              ],
-              [
-                1.6,
-                3.804
-              ],
-              [
-                1.625,
-                4
-              ],
-              [
-                1.65,
-                3.804
-              ],
-              [
-                1.675,
-                3.236
-              ],
-              [
-                1.7,
-                2.351
-              ],
-              [
-                1.725,
-                1.236
-              ],
-              [
-                1.75,
-                0
-              ],
-              [
-                1.775,
-                -1.236
-              ],
-              [
-                1.8,
-                -2.351
-              ],
-              [
-                1.825,
-                -3.236
-              ],
-              [
-                1.85,
-                -3.804
-              ],
-              [
-                1.875,
-                -4
-              ],
-              [
-                1.9,
-                -3.804
-              ],
-              [
-                1.925,
-                -3.236
-              ],
-              [
-                1.95,
-                -2.351
-              ],
-              [
-                1.975,
-                -1.236
-              ],
-              [
-                2,
-                0
-              ]
-            ]
-          }
-        ],
-        "shadeArea": false,
-        "xStep": 0.25,
-        "yStep": 1,
-        "note": "Örnek veri. Çerçeve 2 kat hızlı dönünce gerilimin en büyük değeri 2 katına, yön değiştirme sıklığı da 2 katına çıkar."
+      "type": "steps",
+      "title": "Simülasyon: manyetik alanda dönen bobin",
+      "lead": "Önce tahmin edin: dönme hızı, alan, sarım sayısı ve yüzey alanı artarsa gerilim nasıl değişir? Sonra ölçün.",
+      "steps": [
+        "**Düzenek:** Düzgün manyetik alanda, alana dik bir eksen etrafında sabit hızla dönen çok sarımlı bobin.",
+        "**Bağımsız değişkenler:** Dönme hızı, manyetik alan, sarım sayısı ve yüzey alanı ayrı ayrı değiştirilir.",
+        "**Bağımlı değişkenler:** Bobinden geçen akı, indüksiyon gerilimi ve bunların zamanla değişimi.",
+        "**Kayıt:** Ölçümler tabloya yazılır; akı–zaman, gerilim–zaman ve en büyük gerilim–dönme hızı grafikleri çizilir.",
+        "**Hipotezi sınama:** Gerilim ne zaman sıfır, ne zaman en büyük? En büyük gerilim neye bağlı?"
+      ],
+      "webSim": {
+        "simulation": "rotatingCoilLab",
+        "start": {}
       }
     },
     {
@@ -1167,5 +607,8 @@
       ],
       "difficulty": 1
     }
-  ]
+  ],
+  "exemptions": {
+    "graph": "Akı–zaman ve gerilim–zaman ölçüm tablosu ve grafikleri web sürümündeki iki simülasyonun Deney modunda öğrenci tarafından çizilir; iPad'deki yazılı slaytlarda ayrı grafik yoktur."
+  }
 }

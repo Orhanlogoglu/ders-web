@@ -206,6 +206,30 @@
     },
     {
       "type": "steps",
+      "title": "Coulomb sabiti (*k*): nereden geliyor?",
+      "steps": [
+        "**Orantıdan eşitliğe:** Deneyler *F* ∝ *q*₁·*q*₂ / *d*² olduğunu gösterir. Orantıyı eşitliğe çevirmek için bir katsayı gerekir: *F* = *k*·*q*₁·*q*₂ / *d*².",
+        "**Coulomb'un ölçümü (1785):** Charles-Augustin de Coulomb burulma terazisiyle yüklü küçük kürelerin itme kuvvetini ölçtü ve kuvvetin uzaklığın karesiyle ters orantılı olduğunu buldu.",
+        "**Katsayı birime bağlı:** *k*'nin sayısal değeri yük ve uzunluk birimlerini nasıl seçtiğimize bağlıdır; SI'da yük birimi coulomb (C) olduğundan *k* belirli bir değer alır.",
+        "**Kaça eşit:** *k* ≈ 9·10⁹ N·m²/C² (daha duyarlı: 8,99·10⁹ N·m²/C²). Birimi *k* = *F*·*d*² / (*q*₁·*q*₂) bağıntısından gelir.",
+        "**Anlamı:** Birer coulomb'luk iki yük 1 m arayla durursa birbirini yaklaşık 9·10⁹ N'luk kuvvetle iter; bu çok büyüktür.",
+        "**Sonuç:** Günlük hayatta 1 C'luk yük görülmez; sürtünmeyle ancak μC ve nC düzeyinde yük oluşur. Bu yüzden *k* büyük, yükler küçüktür."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Coulomb sabiti ve boşluğun elektriksel geçirgenliği",
+      "beyondProgram": true,
+      "steps": [
+        "**Başka yazılış:** *k* = 1 / (4π·ε₀). ε₀ boşluğun elektriksel geçirgenliğidir: ε₀ ≈ 8,85·10⁻¹² C²/(N·m²).",
+        "**Neden 4π?** Yükten çıkan alan çizgileri küre biçiminde yayılır; kürenin yüzeyi 4π*d*² olduğundan başka formüller 4π ile daha sade yazılır.",
+        "**Ortam etkisi:** Yükler boşluk yerine bir maddenin içindeyse kuvvet azalır; suda kuvvet havadakinin yaklaşık 80'de biridir. Hava için değer boşluktakine çok yakındır.",
+        "**Işık hızıyla bağ:** SI'da *k* ≈ *c*² · 10⁻⁷ N/A². Elektrik ve manyetizma birbirine bağlıdır; ışık hızı *c* ≈ 3·10⁸ m/s'dir.",
+        "**Karıştırmayın:** Manyetik alanda kullanılan katsayı da *k* ile gösterilir; o ayrı bir sabittir (10⁻⁷ N/A²). Bu konuda *k* her zaman Coulomb sabitidir."
+      ]
+    },
+    {
+      "type": "steps",
       "title": "Coulomb kuvveti: uzaklık ve yükün etkisi",
       "steps": [
         "İki (+) yük birbirini iter; kuvvetler eşit ve zıt yönlü, uzaklık *d*, kuvvet *F*.",

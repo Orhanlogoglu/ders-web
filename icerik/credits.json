@@ -544,11 +544,6 @@
       "changes": "küçültüldü"
     },
     {
-      "file": "g11-elektrik-akim-makarasi.png",
-      "title": "Akım makarasının manyetik alanı",
-      "license": "own"
-    },
-    {
       "file": "g11-elektrik-doner-cerceve.png",
       "title": "Manyetik alanda dönen çerçevede akı ve gerilim",
       "license": "own"
@@ -603,11 +598,6 @@
     {
       "file": "g11-elektrik-miknatis-etkilesim.png",
       "title": "Mıknatısların etkileşimi ve alan çizgileri",
-      "license": "own"
-    },
-    {
-      "file": "g11-elektrik-orsted.png",
-      "title": "Ørsted deneyi: akım geçen telin çevresinde pusulalar",
       "license": "own"
     },
     {
