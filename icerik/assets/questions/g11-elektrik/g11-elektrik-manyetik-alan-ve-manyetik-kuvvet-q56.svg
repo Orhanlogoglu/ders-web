@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 -30 860 540" width="860" height="540" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="20" y="-30" width="860" height="540" fill="#FFFFFF"/>
+<ellipse cx="110" cy="90" rx="10" ry="36" fill="none" stroke="#151B26" stroke-width="5"/>
+<ellipse cx="150" cy="90" rx="10" ry="36" fill="none" stroke="#151B26" stroke-width="5"/>
+<ellipse cx="190" cy="90" rx="10" ry="36" fill="none" stroke="#151B26" stroke-width="5"/>
+<ellipse cx="230" cy="90" rx="10" ry="36" fill="none" stroke="#151B26" stroke-width="5"/>
+<line x1="110" y1="126" x2="110" y2="250" stroke="#151B26" stroke-width="5" stroke-linecap="butt"/>
+<line x1="230" y1="126" x2="230" y2="250" stroke="#151B26" stroke-width="5" stroke-linecap="butt"/>
+<line x1="110" y1="250" x2="148" y2="250" stroke="#151B26" stroke-width="5" stroke-linecap="butt"/>
+<line x1="192" y1="250" x2="230" y2="250" stroke="#151B26" stroke-width="5" stroke-linecap="butt"/>
+<line x1="160" y1="225" x2="160" y2="275" stroke="#151B26" stroke-width="5" stroke-linecap="butt"/>
+<line x1="180" y1="236" x2="180" y2="264" stroke="#151B26" stroke-width="10" stroke-linecap="butt"/>
+<line x1="110" y1="18" x2="230" y2="18" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="110" y1="6" x2="110" y2="30" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<line x1="230" y1="6" x2="230" y2="30" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<text x="170" y="6" font-size="40" text-anchor="middle" fill="#4A5464">ℓ</text><text x="170" y="320" font-size="36" text-anchor="middle" fill="#151B26">pil: <tspan font-style="italic">ε</tspan></text><text x="170" y="368" font-size="36" text-anchor="middle" fill="#151B26"><tspan font-style="italic">N</tspan> sarım</text><text x="170" y="416" font-size="36" text-anchor="middle" fill="#151B26">tel direnci <tspan font-style="italic">R</tspan></text><text x="170" y="476" font-size="40" text-anchor="middle" fill="#151B26" font-weight="bold">Devre I</text><ellipse cx="530" cy="90" rx="7" ry="36" fill="none" stroke="#151B26" stroke-width="5"/>
+<ellipse cx="547.1" cy="90" rx="7" ry="36" fill="none" stroke="#151B26" stroke-width="5"/>
+<ellipse cx="564.3" cy="90" rx="7" ry="36" fill="none" stroke="#151B26" stroke-width="5"/>
+<ellipse cx="581.4" cy="90" rx="7" ry="36" fill="none" stroke="#151B26" stroke-width="5"/>
+<ellipse cx="598.6" cy="90" rx="7" ry="36" fill="none" stroke="#151B26" stroke-width="5"/>
+<ellipse cx="615.7" cy="90" rx="7" ry="36" fill="none" stroke="#151B26" stroke-width="5"/>
+<ellipse cx="632.9" cy="90" rx="7" ry="36" fill="none" stroke="#151B26" stroke-width="5"/>
+<ellipse cx="650" cy="90" rx="7" ry="36" fill="none" stroke="#151B26" stroke-width="5"/>
+<line x1="530" y1="126" x2="530" y2="250" stroke="#151B26" stroke-width="5" stroke-linecap="butt"/>
+<line x1="650" y1="126" x2="650" y2="250" stroke="#151B26" stroke-width="5" stroke-linecap="butt"/>
+<line x1="530" y1="250" x2="550" y2="250" stroke="#151B26" stroke-width="5" stroke-linecap="butt"/>
+<line x1="630" y1="250" x2="650" y2="250" stroke="#151B26" stroke-width="5" stroke-linecap="butt"/>
+<line x1="562" y1="225" x2="562" y2="275" stroke="#151B26" stroke-width="5" stroke-linecap="butt"/>
+<line x1="582" y1="236" x2="582" y2="264" stroke="#151B26" stroke-width="10" stroke-linecap="butt"/>
+<line x1="598" y1="225" x2="598" y2="275" stroke="#151B26" stroke-width="5" stroke-linecap="butt"/>
+<line x1="618" y1="236" x2="618" y2="264" stroke="#151B26" stroke-width="10" stroke-linecap="butt"/>
+<line x1="530" y1="18" x2="650" y2="18" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="530" y1="6" x2="530" y2="30" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<line x1="650" y1="6" x2="650" y2="30" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<text x="590" y="6" font-size="40" text-anchor="middle" fill="#4A5464">ℓ</text><text x="590" y="320" font-size="36" text-anchor="middle" fill="#151B26">iki özdeş pil: <tspan font-style="italic">ε</tspan> + <tspan font-style="italic">ε</tspan></text><text x="590" y="368" font-size="36" text-anchor="middle" fill="#151B26">2<tspan font-style="italic">N</tspan> sarım</text><text x="590" y="416" font-size="36" text-anchor="middle" fill="#151B26">tel direnci 2<tspan font-style="italic">R</tspan></text><text x="590" y="476" font-size="40" text-anchor="middle" fill="#151B26" font-weight="bold">Devre II</text>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="100 0 320 380" width="320" height="380" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="100" y="0" width="320" height="380" fill="#FFFFFF"/>
+<circle cx="260" cy="200" r="120" fill="none" stroke="#151B26" stroke-width="7"/>
+<polygon points="275,80 245,64 245,96" fill="#151B26"/>
+<text x="290" y="58" font-size="40" text-anchor="start" fill="#151B26"><tspan font-style="italic">I</tspan></text><circle cx="260" cy="200" r="9" fill="#151B26"/>
+<text x="284" y="194" font-size="40" text-anchor="start" fill="#151B26" font-weight="bold">K</text>
+</svg>
