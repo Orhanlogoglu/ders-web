@@ -544,11 +544,6 @@
       "changes": "küçültüldü"
     },
     {
-      "file": "g11-elektrik-doner-cerceve.png",
-      "title": "Manyetik alanda dönen çerçevede akı ve gerilim",
-      "license": "own"
-    },
-    {
       "file": "g11-elektrik-elektrik-motoru.png",
       "title": "Elektrik motorunun çalışma ilkesi",
       "license": "own"
@@ -578,22 +573,9 @@
       "changes": "kırpıldı ve küçültüldü"
     },
     {
-      "file": "g11-elektrik-manyetik-aki.png",
-      "title": "Manyetik akıya etki eden etmenler",
-      "license": "own"
-    },
-    {
       "file": "g11-elektrik-manyetik-kuvvet.png",
       "title": "Manyetik alanda akım geçen tele etki eden kuvvet",
       "license": "own"
-    },
-    {
-      "file": "g11-elektrik-metal-dedektoru.jpg",
-      "title": "Metal dedektörünün arama bobini",
-      "author": "Santeri Viinamäki",
-      "source": "https://commons.wikimedia.org/wiki/File:Metal_detecting_20180805.jpg",
-      "license": "CC-BY-SA-4.0",
-      "changes": "kırpıldı ve küçültüldü"
     },
     {
       "file": "g11-elektrik-miknatis-etkilesim.png",

@@ -19,6 +19,7 @@ export const DENEYLER = {
   coulombLab: () => import("./deneyler/coulombLab.js"),
   torqueLab: () => import("./deneyler/torqueLab.js"),
   magnetCoilLab: () => import("./deneyler/magnetCoilLab.js"),
+  fluxLab: () => import("./deneyler/fluxLab.js"),
   rotatingCoilLab: () => import("./deneyler/rotatingCoilLab.js"),
   transformerLab: () => import("./deneyler/transformerLab.js"),
   straightWireLab: () => import("./deneyler/straightWireLab.js"),
