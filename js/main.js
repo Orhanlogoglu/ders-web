@@ -1,7 +1,7 @@
 import { DERSLER, ders, dersOfSinif, siniflar, dizin, konu, mufredat, konuKonumu, kaynakSatiri, gorsel, bankaUnitesi } from "./content.js";
 import { belgeHtml } from "./belgeler.js";
 import { sorulariSec, listeHtml, soruHtml, soruBaglan, kitapHtml } from "./sorular.js";
-import { soruSonucuYaz } from "./state.js";
+import { soruSonucuYaz, soruSonuclariniSil } from "./state.js";
 import { etkinlikDizini, etkinlikYukle, etkinlikHtml, etkinlikBaglan, listeHtml as etkinlikListesi } from "./etkinlik.js";
 import { slaytCiz } from "./slides/index.js";
 import { satirIci, kac } from "./richtext.js";
@@ -322,6 +322,16 @@ async function bankaSayfasi(uniteId) {
       soruSonucuYaz(id, i === s.q.answerIndex);
       goster();
     }));
+    // Sonuçları sıfırla: iki adım (ilk tıklama onay ister, 4 sn içinde ikinci tıklama siler); tarayıcı penceresi açılmaz.
+    const sifirla = kap.querySelector('[data-islem="sifirla"]');
+    sifirla?.addEventListener("click", () => {
+      if (!k.sifirlaHazir) {
+        k.sifirlaHazir = true; sifirla.textContent = "Silmek için tekrar tıklayın"; sifirla.classList.add("secili");
+        setTimeout(() => { if (k.sifirlaHazir && sifirla.isConnected) { k.sifirlaHazir = false; sifirla.textContent = "Sonuçlarımı sıfırla"; sifirla.classList.remove("secili"); } }, 4000);
+        return;
+      }
+      k.sifirlaHazir = false; soruSonuclariniSil(); k.secilen = {}; k.cevaplar = false; yenile();
+    });
     kap.querySelector('[data-islem="panel"]')?.addEventListener("click", () => { k.panelAcik = !k.panelAcik; kap.querySelector(".banka-govde").classList.toggle("panel-acik", k.panelAcik); });
     const yenile = async () => { k.kaydirmaSakla = false; k.sayfa = 0; k.sorular = await sorulariSec(k.b, k.konular.map((x) => x.ad), k.secim); goster(); };
     uygulama.querySelectorAll(".secim").forEach((bt) => bt.addEventListener("click", async () => {

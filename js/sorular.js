@@ -65,7 +65,8 @@ export function listeHtml({ unite, konular, secim, sorular, etkinlikler = "", pa
       ${grup("Kaynak", `<div class="kapsullar">${Object.entries(KAYNAK).map(([k, ad]) => dugme("kaynak", k, ad, secim.kaynak.has(k))).join("")}</div>`)}
       ${grup("Durum", `<div class="kapsullar">${Object.entries(DURUM).map(([k, ad]) => dugme("durum", k, ad, secim.durum.has(k))).join("")}</div>`)}
       <div class="p-alt"><button class="kapsul secim ${secim.disi ? "secili" : ""}" data-grup="disi" data-deger="1" aria-pressed="${!!secim.disi}">Program dışı da göster</button>
-        <button class="kapsul" data-islem="temizle">Temizle</button></div></aside>`;
+        <button class="kapsul" data-islem="temizle">Temizle</button>
+        <button class="kapsul" data-islem="sifirla" title="Bu tarayıcıdaki doğru/yanlış kayıtlarını siler">Sonuçlarımı sıfırla</button></div></aside>`;
   let dogru = 0, yanlis = 0;
   for (const s of sorular) { const r = soruSonucu(s.q.id); if (r === true) dogru++; else if (r === false) yanlis++; }
   const kartlar = sorular.map((s, i) => {
