@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="30 10 560 240" width="560" height="240" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="30" y="10" width="560" height="240" fill="#FFFFFF"/>
+<circle cx="120" cy="100" r="64" fill="#F8DDE2" stroke="#CC1F3A" stroke-width="5"/>
+<text x="120" y="111.9" font-size="34" text-anchor="middle" fill="#151B26">+4 μC</text><circle cx="520" cy="100" r="9" fill="#151B26"/>
+<text x="520" y="74" font-size="40" text-anchor="middle" fill="#151B26" font-weight="bold">K</text><line x1="120" y1="200" x2="520" y2="200" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="120" y1="188" x2="120" y2="212" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<line x1="520" y1="188" x2="520" y2="212" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<text x="320" y="188" font-size="40" text-anchor="middle" fill="#4A5464">20 cm</text>
+</svg>

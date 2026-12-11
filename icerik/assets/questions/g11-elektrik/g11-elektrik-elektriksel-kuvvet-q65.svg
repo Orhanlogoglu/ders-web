@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="40 40 600 420" width="600" height="420" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="40" y="40" width="600" height="420" fill="#FFFFFF"/>
+<path d="M 90 250 C 90 120 240 80 360 130 L 560 215 L 380 280 C 280 350 90 350 90 250 Z" fill="#EFEBE2" stroke="#676B71" stroke-width="5"/>
+<text x="220" y="230" font-size="40" text-anchor="middle" fill="#151B26">iletken</text><text x="560" y="196" font-size="40" text-anchor="start" fill="#151B26" font-weight="bold">S</text><text x="60" y="266" font-size="40" text-anchor="end" fill="#151B26" font-weight="bold">R</text><circle cx="90" cy="250" r="9" fill="#151B26"/>
+</svg>
