@@ -564,14 +564,6 @@
       "license": "own"
     },
     {
-      "file": "g11-elektrik-faraday-kafesi.jpg",
-      "title": "Bilim müzesinde Faraday kafesi (Bengaluru)",
-      "author": "Amanjosan2008",
-      "source": "https://commons.wikimedia.org/wiki/File:Faraday_Cage.JPG",
-      "license": "CC-BY-SA-4.0",
-      "changes": "küçültüldü"
-    },
-    {
       "file": "g11-elektrik-iletim-hatti.jpg",
       "title": "Yüksek gerilim iletim hattı",
       "author": "Stefan Andrej Shambora (St_A_Sh)",
@@ -2335,11 +2327,6 @@
     {
       "file": "g11-elektrik-iletken-yalitkan.png",
       "title": "İletken ve yalıtkanda yük dağılımı",
-      "license": "own"
-    },
-    {
-      "file": "g11-elektrik-osiloskop-yapi.png",
-      "title": "Osiloskop tüpünde elektron demetinin sapması",
       "license": "own"
     },
     {

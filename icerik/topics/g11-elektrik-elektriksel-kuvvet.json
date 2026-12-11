@@ -555,27 +555,21 @@
       "body": "Zıt yüklü iki paralel iletken levhanın arasında alan çizgileri paralel ve eşit aralıklıdır: alan düzgündür. Yön, + levhadan − levhayadır.\n\nKenarlardan uzakta alanın büyüklüğü her noktada aynıdır; kenarlarda çizgiler dışarı taşar. Levhalardaki yük artarsa alan büyür.\n\nBu alanda yüklü parçacığa her yerde aynı kuvvet etki eder: pozitife çizgi yönünde, negatife zıt yönde."
     },
     {
-      "type": "imageText",
-      "title": "Faraday kafesi",
-      "image": "g11-elektrik-faraday-kafesi.jpg",
-      "body": "İletken bir kafes ya da kutu yüklendiğinde yükler dış yüzeyde toplanır. Dışarıda elektriksel alan olsa da kapalı iletkenin içinde alan oluşmaz.\n\nBu düzenek, onu inceleyen bilim insanı Michael Faraday'in adıyla Faraday kafesi olarak anılır. İçerideki insanları ve cihazları dışarıdaki elektriksel etkilerden korur."
-    },
-    {
       "type": "steps",
       "title": "Faraday kafesi: içte alan yok",
       "steps": [
-        "İki özdeş algılayıcı (elektroskop): biri açıkta, biri iletken tel örgü kafesin içinde.",
+        "Faraday kafesi: iletken tel örgü kutu. İki özdeş elektroskop: biri açıkta, biri kafesin içinde.",
         "Levhalar arasında düzgün alan var: yapraklar açılır.",
-        "Alan kafese ulaşınca yüzeyde yükler ayrışır: alana bakan yüz (+), karşı yüz (−).",
-        "Yüzeydeki yükler dıştaki alanı içeride sıfırlar: çizgiler kafes yüzeyinde biter, içte alan yok.",
-        "Araba, uçak, mikrodalga fırın, kablo örgüsü: kafes içindekileri korur."
+        "Yükler kafesin dış yüzeyinde toplanır: alana bakan yüz (+), karşı yüz (−).",
+        "Yüzeydeki yükler dıştaki alanı içeride sıfırlar: kapalı iletkenin içinde alan oluşmaz.",
+        "Michael Faraday'in adıyla anılır; araba, uçak, fırın ve kablo örgüsünde içindekini korur."
       ],
       "webScene": {
         "scene": "faradayCage",
         "beats": [
           {
             "phase": "setup",
-            "caption": "İki özdeş algılayıcı (elektroskop): biri açıkta, biri iletken tel örgü kafesin içinde."
+            "caption": "Faraday kafesi: iletken tel örgü kutu. İki özdeş elektroskop: biri açıkta, biri kafesin içinde."
           },
           {
             "phase": "field",
@@ -583,15 +577,15 @@
           },
           {
             "phase": "rearrange",
-            "caption": "Alan kafese ulaşınca yüzeyde yükler ayrışır: alana bakan yüz (+), karşı yüz (−)."
+            "caption": "Yükler kafesin dış yüzeyinde toplanır: alana bakan yüz (+), karşı yüz (−)."
           },
           {
             "phase": "inside",
-            "caption": "Yüzeydeki yükler dıştaki alanı içeride sıfırlar: çizgiler kafes yüzeyinde biter, içte alan yok."
+            "caption": "Yüzeydeki yükler dıştaki alanı içeride sıfırlar: kapalı iletkenin içinde alan oluşmaz."
           },
           {
             "phase": "daily",
-            "caption": "Araba, uçak, mikrodalga fırın, kablo örgüsü: kafes içindekileri korur."
+            "caption": "Michael Faraday'in adıyla anılır; araba, uçak, fırın ve kablo örgüsünde içindekini korur."
           }
         ],
         "start": {}
@@ -620,18 +614,11 @@
       ]
     },
     {
-      "type": "imageText",
-      "title": "Osiloskop: elektron demeti",
-      "image": "g11-elektrik-osiloskop-yapi.png",
-      "beyondProgram": true,
-      "body": "Osiloskop, değişen elektrik gerilimlerini ekranda görmemizi sağlar. Havası boşaltılmış tüpte elektron tabancası ince bir elektron demeti gönderir.\n\nDemet, zıt yüklü paralel levhaların arasından geçer. Elektronlar negatif olduğundan + levhaya doğru sapar.\n\nDemet ekrana çarpar ve ışıyan bir nokta, yani iz bırakır."
-    },
-    {
       "type": "steps",
       "title": "Osiloskop: demet, sapma ve iz",
       "steps": [
-        "Levhalarda gerilim yok: elektron demeti düz gider, ekranın ortasında nokta.",
-        "Üst levha (+): (−) elektronlar yukarı sapar. Gerilim 2 katına çıkınca sapma 2 katı.",
+        "Havası boşaltılmış tüpte elektron tabancası demet gönderir; gerilim yoksa ekranda ortada nokta.",
+        "Levhalar arasında (−) elektronlar (+) levhaya sapar; gerilim 2 katına çıkınca sapma 2 katı.",
         "Gerilim sinüs gibi değişir: levhalar işaret değiştirir, nokta aşağı yukarı gidip gelir.",
         "Yatay süpürme noktayı soldan sağa götürür: nokta ve gerilim birleşir, dalga biçimi çizilir.",
         "Okuma: tepe 3 kare × 2 V/kare = 6 V; periyot 4 kare × 5 ms/kare = 20 ms."
@@ -641,11 +628,11 @@
         "beats": [
           {
             "phase": "noVoltage",
-            "caption": "Levhalarda gerilim yok: elektron demeti düz gider, ekranın ortasında nokta."
+            "caption": "Havası boşaltılmış tüpte elektron tabancası demet gönderir; gerilim yoksa ekranda ortada nokta."
           },
           {
             "phase": "dcVoltage",
-            "caption": "Üst levha (+): (−) elektronlar yukarı sapar. Gerilim 2 katına çıkınca sapma 2 katı."
+            "caption": "Levhalar arasında (−) elektronlar (+) levhaya sapar; gerilim 2 katına çıkınca sapma 2 katı."
           },
           {
             "phase": "acVoltage",
