@@ -272,7 +272,11 @@ async function bankaSayfasi(uniteId) {
     if (k.gorunum === "sayfa") {
       const r = kitapHtml(k.sorular, { sayfa: k.sayfa, adet: k.adet, bankaUnitesi: k.b, baslik: `${k.konum.unite.title} · Soru bankası`, cevaplar: k.cevaplar, secilen: k.secilen, unite: uniteId });
       k.sayfa = r.p;
-      kitap = { html: r.html, araclar: `<div class="kitap-araclar" role="toolbar" aria-label="Sayfa araçları">
+      const alt = `<nav class="kitap-alt-gezinme" aria-label="Sayfa gezinmesi">
+        <button class="kapsul" data-islem="sayfa-onceki" ${r.p === 0 ? "disabled" : ""}>‹ Önceki sayfa</button>
+        <span class="kitap-sayfa-no">Sayfa <b>${r.p + 1}</b> / ${r.toplamSayfa}</span>
+        <button class="kapsul" data-islem="sayfa-sonraki" ${r.p >= r.toplamSayfa - 1 ? "disabled" : ""}>Sonraki sayfa ›</button></nav>`;
+      kitap = { alt, html: r.html, araclar: `<div class="kitap-araclar" role="toolbar" aria-label="Sayfa araçları">
         <button class="daire-dugme kucuk" data-islem="sayfa-onceki" aria-label="Önceki sayfa" ${r.p === 0 ? "disabled" : ""}>‹</button>
         <span class="kitap-sayfa-no">Sayfa <b>${r.p + 1}</b> / ${r.toplamSayfa}</span>
         <button class="daire-dugme kucuk" data-islem="sayfa-sonraki" aria-label="Sonraki sayfa" ${r.p >= r.toplamSayfa - 1 ? "disabled" : ""}>›</button>
@@ -289,8 +293,8 @@ async function bankaSayfasi(uniteId) {
     k.kaydirmaSakla = true;
     kap.querySelectorAll('[data-islem="gorunum"]').forEach((bt) => bt.addEventListener("click", () => { k.gorunum = bt.dataset.deger; k.kaydirmaSakla = false; goster(); }));
     const sayfaGit = (d) => { k.sayfa = Math.max(0, k.sayfa + d); k.kaydirmaSakla = false; goster(); };
-    kap.querySelector('[data-islem="sayfa-onceki"]')?.addEventListener("click", () => sayfaGit(-1));
-    kap.querySelector('[data-islem="sayfa-sonraki"]')?.addEventListener("click", () => sayfaGit(1));
+    kap.querySelectorAll('[data-islem="sayfa-onceki"]').forEach((b) => b.addEventListener("click", () => sayfaGit(-1)));
+    kap.querySelectorAll('[data-islem="sayfa-sonraki"]').forEach((b) => b.addEventListener("click", () => sayfaGit(1)));
     kap.querySelector('[data-islem="yakin-azalt"]')?.addEventListener("click", () => { k.yakin = Math.max(0.6, +(k.yakin - 0.1).toFixed(2)); goster(); });
     kap.querySelector('[data-islem="yakin-art"]')?.addEventListener("click", () => { k.yakin = Math.min(2, +(k.yakin + 0.1).toFixed(2)); goster(); });
     kap.querySelector('select[data-islem="adet"]')?.addEventListener("change", (ev) => { const ilk = k.sayfa * k.adet; k.adet = +ev.target.value; k.sayfa = Math.floor(ilk / k.adet); goster(); });
@@ -312,6 +316,17 @@ async function bankaSayfasi(uniteId) {
       if (k.cevaplar) for (const s of k.sorular) { const i = k.secilen[s.q.id]; if (i !== undefined) soruSonucuYaz(s.q.id, i === s.q.answerIndex); }
       goster();
     });
+    // Çözümü göster: sorunun yanındaki düğme çözümü açılır pencerede gösterir (sonuç kaydı etkilenmez).
+    kap.querySelectorAll(".kitap-cozum").forEach((bt) => bt.addEventListener("click", () => {
+      const sq = k.sorular.find((x) => x.q.id === bt.dataset.soru); if (!sq) return;
+      const q = sq.q, no = k.sorular.indexOf(sq) + 1;
+      const d = document.createElement("dialog"); d.className = "cozum-penceresi";
+      d.innerHTML = `<form method="dialog"><h3>Soru ${no} · Çözüm</h3><p class="cozum-cevap">Doğru cevap: <b>${"ABCDE"[q.answerIndex]}) ${satirIci(q.options[q.answerIndex])}</b></p>
+        <ol class="cozum-adimlar">${(q.solutionSteps ?? []).map((a) => `<li>${satirIci(a)}</li>`).join("")}</ol><div class="cozum-alt"><button class="dugme" value="kapat" autofocus>Kapat</button></div></form>`;
+      d.addEventListener("close", () => d.remove());
+      d.addEventListener("click", (ev) => { if (ev.target === d) d.close(); });
+      document.body.append(d); d.showModal();
+    }));
     // Şık işaretlenince hemen doğru/yanlış gösterilir (çözüm açılmaz); sonuç "Doğrularım/Yanlışlarım" için kaydedilir.
     kap.querySelectorAll(".kitap-secenek").forEach((bt) => bt.addEventListener("click", () => {
       const id = bt.dataset.soru, i = +bt.dataset.i;
