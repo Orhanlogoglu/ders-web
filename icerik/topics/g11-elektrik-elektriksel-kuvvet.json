@@ -331,6 +331,43 @@
     },
     {
       "type": "steps",
+      "title": "Coulomb kuvveti: uzaklık ve yükün etkisi",
+      "steps": [
+        "İki (+) yük birbirini iter; kuvvetler eşit ve zıt yönlü, uzaklık *d*, kuvvet *F*.",
+        "Uzaklık yarıya iner: kuvvet 4 katına çıkar (×4).",
+        "Uzaklık *d*'ye döner, bir yük 2 katına çıkar: kuvvet ×2.",
+        "İki yük de 2 katı: kuvvet ×4.",
+        "*d*, 2*d*, 3*d*, 4*d* için kuvvet *F*, *F*/4, *F*/9, *F*/16: uzaklığın karesiyle ters orantı."
+      ],
+      "webScene": {
+        "scene": "coulombForce",
+        "beats": [
+          {
+            "phase": "setup",
+            "caption": "İki (+) yük birbirini iter; kuvvetler eşit ve zıt yönlü, uzaklık *d*, kuvvet *F*."
+          },
+          {
+            "phase": "halfDistance",
+            "caption": "Uzaklık yarıya iner: kuvvet 4 katına çıkar (×4)."
+          },
+          {
+            "phase": "doubleCharge",
+            "caption": "Uzaklık *d*'ye döner, bir yük 2 katına çıkar: kuvvet ×2."
+          },
+          {
+            "phase": "bothDouble",
+            "caption": "İki yük de 2 katı: kuvvet ×4."
+          },
+          {
+            "phase": "graph",
+            "caption": "*d*, 2*d*, 3*d*, 4*d* için kuvvet *F*, *F*/4, *F*/9, *F*/16: uzaklığın karesiyle ters orantı."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
       "title": "Elektriksel alan",
       "steps": [
         "**Elektriksel alan:** Yüklü bir cismin çevresinde, başka yüklere kuvvet uyguladığı bölge.",
@@ -488,6 +525,48 @@
         "**Kesişmez:** Bir noktada alanın tek bir yönü olduğundan alan çizgileri kesişmez.",
         "**Kuvvet:** Pozitif yük çizgi yönünde, negatif yük çizgiye zıt yönde kuvvet görür."
       ]
+    },
+    {
+      "type": "steps",
+      "title": "Elektriksel alan ve test yükü",
+      "steps": [
+        "+*Q* kaynak yükün çevresinde alan oluşur: başka yüklere kuvvet uygulanan bölge.",
+        "Küçük (+) test yükü *q*: kuvvet *F* ve alan *E* = *F*/*q* aynı yönde. *q* 2 katına çıkınca *F* 2 katı, *E* aynı.",
+        "Uzaklık 2*r* olunca alan 1/4'üne, 3*r* olunca 1/9'una iner.",
+        "Alan çizgileri +*Q*'dan dışarı çıkar; yakında sık (alan büyük), uzakta seyrek.",
+        "Kaynak −*Q* olunca çizgiler içe girer; (+) test yükü kaynağa doğru çekilir.",
+        "+*Q* ve −*Q*: çizgiler +'dan −'ye eğilir; ortada iki alan aynı yönde toplanır."
+      ],
+      "webScene": {
+        "scene": "fieldTestCharge",
+        "beats": [
+          {
+            "phase": "setup",
+            "caption": "+*Q* kaynak yükün çevresinde alan oluşur: başka yüklere kuvvet uygulanan bölge."
+          },
+          {
+            "phase": "testCharge",
+            "caption": "Küçük (+) test yükü *q*: kuvvet *F* ve alan *E* = *F*/*q* aynı yönde. *q* 2 katına çıkınca *F* 2 katı, *E* aynı."
+          },
+          {
+            "phase": "distance",
+            "caption": "Uzaklık 2*r* olunca alan 1/4'üne, 3*r* olunca 1/9'una iner."
+          },
+          {
+            "phase": "fieldLines",
+            "caption": "Alan çizgileri +*Q*'dan dışarı çıkar; yakında sık (alan büyük), uzakta seyrek."
+          },
+          {
+            "phase": "negative",
+            "caption": "Kaynak −*Q* olunca çizgiler içe girer; (+) test yükü kaynağa doğru çekilir."
+          },
+          {
+            "phase": "dipole",
+            "caption": "+*Q* ve −*Q*: çizgiler +'dan −'ye eğilir; ortada iki alan aynı yönde toplanır."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
