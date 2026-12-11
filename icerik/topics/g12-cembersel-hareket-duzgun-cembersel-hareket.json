@@ -286,10 +286,41 @@
       }
     },
     {
-      "type": "imageText",
-      "title": "Serbest cisim diyagramları: hangi kuvvet merkeze doğru?",
-      "image": "g12-cembersel-hareket-serbest-cisim.png",
-      "body": ""
+      "type": "steps",
+      "title": "Yatay düzlemde düzgün çembersel hareket",
+      "steps": [
+        "Üstten görünüş: hız teğet, ip merkeze çeker. İpteki gerilme merkezcil kuvvettir: *F*ᵢₚ = *F*ₘ.",
+        "Yandan görünüş: *N* ile *m*·*g* dengelenir; yatay tek kuvvet gerilmedir: *F*ᵢₚ = *m*·*v*² / *r*.",
+        "İp koparsa merkezcil kuvvet kalmaz: cisim kopma anındaki hızla, teğet doğrultuda düz gider.",
+        "*v* iki katına çıkarsa *F*ₘ dört katına, *r* yarıya inerse iki katına çıkar (kütle ve diğer nicelik aynı).",
+        "*ω* sabitken *v* = *ω*·*r*, *v* ⟂ *r*; *T* = 2π / *ω* ve *F*ₘ = *m*·*ω*²·*r*."
+      ],
+      "webScene": {
+        "scene": "horizontalCircle",
+        "beats": [
+          {
+            "phase": "topview",
+            "caption": "Üstten görünüş: hız teğet, ip merkeze çeker. İpteki gerilme merkezcil kuvvettir: *F*ᵢₚ = *F*ₘ."
+          },
+          {
+            "phase": "sideview",
+            "caption": "Yandan görünüş: *N* ile *m*·*g* dengelenir; yatay tek kuvvet gerilmedir: *F*ᵢₚ = *m*·*v*² / *r*."
+          },
+          {
+            "phase": "snap",
+            "caption": "İp koparsa merkezcil kuvvet kalmaz: cisim kopma anındaki hızla, teğet doğrultuda düz gider."
+          },
+          {
+            "phase": "ratios",
+            "caption": "*v* iki katına çıkarsa *F*ₘ dört katına, *r* yarıya inerse iki katına çıkar (kütle ve diğer nicelik aynı)."
+          },
+          {
+            "phase": "omega",
+            "caption": "*ω* sabitken *v* = *ω*·*r*, *v* ⟂ *r*; *T* = 2π / *ω* ve *F*ₘ = *m*·*ω*²·*r*."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
@@ -301,6 +332,132 @@
         "Aynı süratte ip en altta en çok, en üstte en az gerilir.",
         "En üstte ipin gevşememesi için *F*ᵢₚ ≥ 0 olmalıdır: *v* ≥ √(*g*·*r*)."
       ]
+    },
+    {
+      "type": "steps",
+      "title": "Düşey düzlemde çembersel hareket",
+      "steps": [
+        "En üstte gerilme ve ağırlık ikisi de merkeze (aşağı) doğrudur: *F*ᵢₚ + *m*·*g* = *m*·*v*² / *r*.",
+        "En altta gerilme merkeze (yukarı), ağırlık dışa doğrudur: *F*ᵢₚ − *m*·*g* = *m*·*v*² / *r*.",
+        "Yan noktada gerilme merkezcil kuvvettir; ağırlık teğet olduğundan merkezcile katkı vermez.",
+        "Aynı süratte ip en altta en çok, en üstte en az gerilir; fark 2·*m*·*g*.",
+        "En üstte ip gevşemesin: *F*ᵢₚ ≥ 0, sınırda *m*·*g* = *m*·*v*² / *r* ⇒ *v* ≥ √(*g*·*r*).",
+        "*v* küçükse ip gevşer, cisim düşer; *v* yeterliyse ip gergin kalır, cisim çembersel yolda döner."
+      ],
+      "webScene": {
+        "scene": "verticalCircle",
+        "beats": [
+          {
+            "phase": "top",
+            "caption": "En üstte gerilme ve ağırlık ikisi de merkeze (aşağı) doğrudur: *F*ᵢₚ + *m*·*g* = *m*·*v*² / *r*."
+          },
+          {
+            "phase": "bottom",
+            "caption": "En altta gerilme merkeze (yukarı), ağırlık dışa doğrudur: *F*ᵢₚ − *m*·*g* = *m*·*v*² / *r*."
+          },
+          {
+            "phase": "side",
+            "caption": "Yan noktada gerilme merkezcil kuvvettir; ağırlık teğet olduğundan merkezcile katkı vermez."
+          },
+          {
+            "phase": "compare",
+            "caption": "Aynı süratte ip en altta en çok, en üstte en az gerilir; fark 2·*m*·*g*."
+          },
+          {
+            "phase": "minspeed",
+            "caption": "En üstte ip gevşemesin: *F*ᵢₚ ≥ 0, sınırda *m*·*g* = *m*·*v*² / *r* ⇒ *v* ≥ √(*g*·*r*)."
+          },
+          {
+            "phase": "slack",
+            "caption": "*v* küçükse ip gevşer, cisim düşer; *v* yeterliyse ip gergin kalır, cisim çembersel yolda döner."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Silindir içinde çembersel hareket",
+      "steps": [
+        "Üstten görünüş: duvar cismi merkeze iter. Normal kuvvet merkezcil kuvvettir: *N* = *F*ₘ = *m*·*v*² / *r*.",
+        "Yandan: *m*·*g* aşağı, duvar boyunca statik sürtünme yukarı (*f* = *m*·*g*); *N* yatay, merkeze.",
+        "*ω* artınca *N* = *m*·*ω*²·*r* artar; *μ*·*N* ≥ *m*·*g* olduğunda cisim düşmez: *ω* ≥ √(*g* / (*μ*·*r*)).",
+        "*ω* küçükse *μ*·*N* < *m*·*g*: sürtünme ağırlığı dengeleyemez, cisim duvarda aşağı kayar.",
+        "Kütle sadeleşir: aynı *ω* sınırında hafif ve ağır cisim duvarda kalır.",
+        "Ölüm kuyusunda motosiklet duvarda kalır: lastik–duvar sürtünmesi ağırlığı dengeler, *N* merkezcildir."
+      ],
+      "webScene": {
+        "scene": "cylinderCircular",
+        "beats": [
+          {
+            "phase": "topview",
+            "caption": "Üstten görünüş: duvar cismi merkeze iter. Normal kuvvet merkezcil kuvvettir: *N* = *F*ₘ = *m*·*v*² / *r*."
+          },
+          {
+            "phase": "sideview",
+            "caption": "Yandan: *m*·*g* aşağı, duvar boyunca statik sürtünme yukarı (*f* = *m*·*g*); *N* yatay, merkeze."
+          },
+          {
+            "phase": "faster",
+            "caption": "*ω* artınca *N* = *m*·*ω*²·*r* artar; *μ*·*N* ≥ *m*·*g* olduğunda cisim düşmez: *ω* ≥ √(*g* / (*μ*·*r*))."
+          },
+          {
+            "phase": "slip",
+            "caption": "*ω* küçükse *μ*·*N* < *m*·*g*: sürtünme ağırlığı dengeleyemez, cisim duvarda aşağı kayar."
+          },
+          {
+            "phase": "mass",
+            "caption": "Kütle sadeleşir: aynı *ω* sınırında hafif ve ağır cisim duvarda kalır."
+          },
+          {
+            "phase": "wallOfDeath",
+            "caption": "Ölüm kuyusunda motosiklet duvarda kalır: lastik–duvar sürtünmesi ağırlığı dengeler, *N* merkezcildir."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Konik sarkaç",
+      "steps": [
+        "Yandan ve üstten görünüş: cisim yatay çemberde döner, ip koni çizer; ip düşeyle *θ* açısı yapar.",
+        "Kuvvetler: *m*·*g* aşağı, gerilme *F*ᵢₚ ip boyunca (eğik); başka kuvvet yok.",
+        "*F*ᵢₚ·cos *θ* = *m*·*g* (düşey denge); *F*ᵢₚ·sin *θ* = *F*ₘ yatay, merkeze.",
+        "*ω* artınca *θ* büyür: *ω*² = *g* / (*L*·cos *θ*); çember büyür, cisim yükselir.",
+        "Periyot *T* = 2π·√(*L*·cos *θ* / *g*): *m* ile 2*m* aynı *θ*'da aynı *T* ile döner.",
+        "Masada ipli cisimde gerilme yatay, *F*ᵢₚ = *F*ₘ; konik sarkaçta gerilme eğik, yalnız yatay bileşeni *F*ₘ."
+      ],
+      "webScene": {
+        "scene": "conicalPendulum",
+        "beats": [
+          {
+            "phase": "views",
+            "caption": "Yandan ve üstten görünüş: cisim yatay çemberde döner, ip koni çizer; ip düşeyle *θ* açısı yapar."
+          },
+          {
+            "phase": "forces",
+            "caption": "Kuvvetler: *m*·*g* aşağı, gerilme *F*ᵢₚ ip boyunca (eğik); başka kuvvet yok."
+          },
+          {
+            "phase": "components",
+            "caption": "*F*ᵢₚ·cos *θ* = *m*·*g* (düşey denge); *F*ᵢₚ·sin *θ* = *F*ₘ yatay, merkeze."
+          },
+          {
+            "phase": "faster",
+            "caption": "*ω* artınca *θ* büyür: *ω*² = *g* / (*L*·cos *θ*); çember büyür, cisim yükselir."
+          },
+          {
+            "phase": "mass",
+            "caption": "Periyot *T* = 2π·√(*L*·cos *θ* / *g*): *m* ile 2*m* aynı *θ*'da aynı *T* ile döner."
+          },
+          {
+            "phase": "compare",
+            "caption": "Masada ipli cisimde gerilme yatay, *F*ᵢₚ = *F*ₘ; konik sarkaçta gerilme eğik, yalnız yatay bileşeni *F*ₘ."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
@@ -316,6 +473,49 @@
     },
     {
       "type": "steps",
+      "title": "Lunapark treni: düzgün olmayan çembersel hareket",
+      "steps": [
+        "Rampadan bırakılan vagon alçalırken hızlanır: altta en hızlı, loopun tepesinde en yavaş (enerji korunumu).",
+        "En altta *N* merkeze, *m*·*g* dışa: *N* − *m*·*g* = *m*·*v*² / *r*. *N* en büyüktür; yolcu en ağır hisseder.",
+        "En üstte *N* ve *m*·*g* ikisi de merkeze (aşağı) doğrudur: *N* + *m*·*g* = *m*·*v*² / *r*.",
+        "Düşmeden geçmek için *N* ≥ 0: sınırda *N* = 0, vagon \"ağırlıksız\"; *v* ≥ √(*g*·*r*).",
+        "Sürtünmesiz: *m*·*g*·*h* = ½·*m*·*v*² + *m*·*g*·2*r* ve *v*² = *g*·*r* ⇒ *h* = 2,5·*r* (en az).",
+        "Sürat değiştiği için teğetsel ivme de var: net kuvvet yalnızca alt ve üst noktada merkeze doğrudur."
+      ],
+      "webScene": {
+        "scene": "loopCoaster",
+        "beats": [
+          {
+            "phase": "ramp",
+            "caption": "Rampadan bırakılan vagon alçalırken hızlanır: altta en hızlı, loopun tepesinde en yavaş (enerji korunumu)."
+          },
+          {
+            "phase": "bottom",
+            "caption": "En altta *N* merkeze, *m*·*g* dışa: *N* − *m*·*g* = *m*·*v*² / *r*. *N* en büyüktür; yolcu en ağır hisseder."
+          },
+          {
+            "phase": "top",
+            "caption": "En üstte *N* ve *m*·*g* ikisi de merkeze (aşağı) doğrudur: *N* + *m*·*g* = *m*·*v*² / *r*."
+          },
+          {
+            "phase": "minspeed",
+            "caption": "Düşmeden geçmek için *N* ≥ 0: sınırda *N* = 0, vagon \"ağırlıksız\"; *v* ≥ √(*g*·*r*)."
+          },
+          {
+            "phase": "height",
+            "caption": "Sürtünmesiz: *m*·*g*·*h* = ½·*m*·*v*² + *m*·*g*·2*r* ve *v*² = *g*·*r* ⇒ *h* = 2,5·*r* (en az)."
+          },
+          {
+            "phase": "tangential",
+            "caption": "Sürat değiştiği için teğetsel ivme de var: net kuvvet yalnızca alt ve üst noktada merkeze doğrudur."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
       "title": "Hatırlayalım: statik sürtünme",
       "recallFrom": [
         "g11-kuvvet-ve-hareket-surtunme-kuvveti"
@@ -327,10 +527,168 @@
       ]
     },
     {
-      "type": "imageText",
-      "title": "Viraj ve eğimli yolda kuvvetler",
-      "image": "g12-cembersel-hareket-viraj.png",
-      "body": ""
+      "type": "steps",
+      "title": "Yatay tabla üzerindeki cisim",
+      "steps": [
+        "Üstten görünüş: tabla yavaş döner, cisim tablayla birlikte; hız teğet, ivme merkeze: *a*ₘ = *ω*²·*r*.",
+        "Yandan: *N* = *m*·*g*; kayma eğilimi dışa, statik sürtünme merkeze: *f* = *F*ₘ.",
+        "*ω* artınca gereken *f* = *m*·*ω*²·*r* büyür; en çok *μ*ₛ·*m*·*g* olabilir.",
+        "Sınır aşılınca sürtünme yetmez: cisim teğet doğrultuda gider, tablaya göre dışa kayar.",
+        "Aynı *ω*'da merkezden uzak cisim önce kayar; *ω*ₘₐₓ = √(*μ*ₛ·*g* / *r*).",
+        "Kütle sadeleşir: *m* ile 2*m* aynı *ω*'da kayar; *ω*ₘₐₓ kütleye bağlı değildir."
+      ],
+      "webScene": {
+        "scene": "flatTurntable",
+        "beats": [
+          {
+            "phase": "spin",
+            "caption": "Üstten görünüş: tabla yavaş döner, cisim tablayla birlikte; hız teğet, ivme merkeze: *a*ₘ = *ω*²·*r*."
+          },
+          {
+            "phase": "fbd",
+            "caption": "Yandan: *N* = *m*·*g*; kayma eğilimi dışa, statik sürtünme merkeze: *f* = *F*ₘ."
+          },
+          {
+            "phase": "faster",
+            "caption": "*ω* artınca gereken *f* = *m*·*ω*²·*r* büyür; en çok *μ*ₛ·*m*·*g* olabilir."
+          },
+          {
+            "phase": "slip",
+            "caption": "Sınır aşılınca sürtünme yetmez: cisim teğet doğrultuda gider, tablaya göre dışa kayar."
+          },
+          {
+            "phase": "radius",
+            "caption": "Aynı *ω*'da merkezden uzak cisim önce kayar; *ω*ₘₐₓ = √(*μ*ₛ·*g* / *r*)."
+          },
+          {
+            "phase": "mass",
+            "caption": "Kütle sadeleşir: *m* ile 2*m* aynı *ω*'da kayar; *ω*ₘₐₓ kütleye bağlı değildir."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Düz virajda sürtünme ve en büyük sürat",
+      "steps": [
+        "Üstten görünüş: hız teğet, ivme merkeze. Araç sabit süratle döner ama hızı sürekli yön değiştirir.",
+        "Arkadan görünüş: *N* = *m*·*g*; lastiklere etkiyen statik sürtünme merkeze doğrudur: *f* = *F*ₘ.",
+        "Sürat artınca gereken *F*ₘ ∝ *v*² büyür; *μ*ₛ·*m*·*g* sınırı aşılınca araç kayar, dışa savrulur.",
+        "Islak yolda *μ*ₛ küçülür: aynı süratte kuru yolda dönen araç ıslakta kayar; *v*ₘₐₓ düşer.",
+        "*v*ₘₐₓ = √(*μ*ₛ·*g*·*r*): kütle sadeleşir, kamyon ve otomobil için sınır aynıdır."
+      ],
+      "webScene": {
+        "scene": "flatCurve",
+        "beats": [
+          {
+            "phase": "topview",
+            "caption": "Üstten görünüş: hız teğet, ivme merkeze. Araç sabit süratle döner ama hızı sürekli yön değiştirir."
+          },
+          {
+            "phase": "rear",
+            "caption": "Arkadan görünüş: *N* = *m*·*g*; lastiklere etkiyen statik sürtünme merkeze doğrudur: *f* = *F*ₘ."
+          },
+          {
+            "phase": "speed",
+            "caption": "Sürat artınca gereken *F*ₘ ∝ *v*² büyür; *μ*ₛ·*m*·*g* sınırı aşılınca araç kayar, dışa savrulur."
+          },
+          {
+            "phase": "wet",
+            "caption": "Islak yolda *μ*ₛ küçülür: aynı süratte kuru yolda dönen araç ıslakta kayar; *v*ₘₐₓ düşer."
+          },
+          {
+            "phase": "vmax",
+            "caption": "*v*ₘₐₓ = √(*μ*ₛ·*g*·*r*): kütle sadeleşir, kamyon ve otomobil için sınır aynıdır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Eğimli viraj: ideal hız ve sürtünme",
+      "steps": [
+        "Arkadan görünüş: yol dışa doğru yükseltilmiş (açı *θ*). *m*·*g* aşağı, *N* yola dik; merkeze doğru eğik.",
+        "*N*·cos *θ* = *m*·*g*; *N*·sin *θ* yatay, merkeze: *F*ₘ. Buradan tan *θ* = *v*² / (*g*·*r*).",
+        "İdeal hız *v*ᵢ: araç sürtünme olmadan, buzlu yolda bile bu hızla dönebilir.",
+        "*v* > *v*ᵢ: dışa kayma eğilimi; sürtünme eğim boyunca aşağı, yatay bileşeni merkeze doğru yardım eder.",
+        "*v* < *v*ᵢ: içe kayma eğilimi; sürtünme eğim boyunca yukarı yönelir.",
+        "Özet: tan *θ* = *v*² / (*g*·*r*); *N*'nin yatay bileşeni merkezcil kuvvettir; sürtünme yardım eder."
+      ],
+      "webScene": {
+        "scene": "bankedCurve",
+        "beats": [
+          {
+            "phase": "rear",
+            "caption": "Arkadan görünüş: yol dışa doğru yükseltilmiş (açı *θ*). *m*·*g* aşağı, *N* yola dik; merkeze doğru eğik."
+          },
+          {
+            "phase": "components",
+            "caption": "*N*·cos *θ* = *m*·*g*; *N*·sin *θ* yatay, merkeze: *F*ₘ. Buradan tan *θ* = *v*² / (*g*·*r*)."
+          },
+          {
+            "phase": "ideal",
+            "caption": "İdeal hız *v*ᵢ: araç sürtünme olmadan, buzlu yolda bile bu hızla dönebilir."
+          },
+          {
+            "phase": "fast",
+            "caption": "*v* > *v*ᵢ: dışa kayma eğilimi; sürtünme eğim boyunca aşağı, yatay bileşeni merkeze doğru yardım eder."
+          },
+          {
+            "phase": "slow",
+            "caption": "*v* < *v*ᵢ: içe kayma eğilimi; sürtünme eğim boyunca yukarı yönelir."
+          },
+          {
+            "phase": "summary",
+            "caption": "Özet: tan *θ* = *v*² / (*g*·*r*); *N*'nin yatay bileşeni merkezcil kuvvettir; sürtünme yardım eder."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Eğimli (çanak) tabla üzerinde cisim",
+      "steps": [
+        "Yan kesit: düşey eksen etrafında dönen çanakta cisim sabit yükseklikte döner; *m*·*g* ve yüzeye dik *N* etkir.",
+        "*N*·cos *θ* = *m*·*g*; *N*·sin *θ* = *m*·*ω*²·*r* merkeze: tan *θ* = *ω*²·*r* / *g*.",
+        "İdeal açısal hız *ω*ᵢ: cisim yüzeyde sabit kalır, sürtünme gerekmez.",
+        "*ω* > *ω*ᵢ: yukarı kayma eğilimi; sürtünme yüzey boyunca aşağı yönelir.",
+        "*ω* < *ω*ᵢ: aşağı kayma eğilimi; sürtünme yüzey boyunca yukarı yönelir.",
+        "Eğimli virajla aynı mantık: yatay bileşen merkezcil kuvvettir, sürtünme sınırı genişletir."
+      ],
+      "webScene": {
+        "scene": "tiltedTurntable",
+        "beats": [
+          {
+            "phase": "section",
+            "caption": "Yan kesit: düşey eksen etrafında dönen çanakta cisim sabit yükseklikte döner; *m*·*g* ve yüzeye dik *N* etkir."
+          },
+          {
+            "phase": "components",
+            "caption": "*N*·cos *θ* = *m*·*g*; *N*·sin *θ* = *m*·*ω*²·*r* merkeze: tan *θ* = *ω*²·*r* / *g*."
+          },
+          {
+            "phase": "ideal",
+            "caption": "İdeal açısal hız *ω*ᵢ: cisim yüzeyde sabit kalır, sürtünme gerekmez."
+          },
+          {
+            "phase": "fast",
+            "caption": "*ω* > *ω*ᵢ: yukarı kayma eğilimi; sürtünme yüzey boyunca aşağı yönelir."
+          },
+          {
+            "phase": "slow",
+            "caption": "*ω* < *ω*ᵢ: aşağı kayma eğilimi; sürtünme yüzey boyunca yukarı yönelir."
+          },
+          {
+            "phase": "summary",
+            "caption": "Eğimli virajla aynı mantık: yatay bileşen merkezcil kuvvettir, sürtünme sınırı genişletir."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
     },
     {
       "type": "formula",
