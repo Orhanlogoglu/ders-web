@@ -724,3 +724,8 @@ table.adimli tr.simdiki td:first-child { box-shadow: inset 4px 0 0 var(--vurgu);
 
 /* sayfa görünümü: araç çubuğu ve alt gezinme kaydırırken ekranda sabit kalır */
 .kitap-araclar { position: sticky; top: var(--ust-yuk, 44px); z-index: 2; background: var(--zemin, #f4f2ea); padding: var(--xs) 0; border-bottom: 1px solid var(--kenar); }
+
+/* terim kartları: sütun sayısı --kol (4 → 2+2, 5 → 3+2, 6 → 3+3); son sıra ortalanır */
+.adimlar.terimler { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--s); }
+.adimlar.terimler > .adim { flex: 0 0 calc((100% - (var(--kol, 2) - 1) * var(--s)) / var(--kol, 2)); box-sizing: border-box; }
+@media (max-width: 720px) { .adimlar.terimler > .adim { flex-basis: 100%; } }

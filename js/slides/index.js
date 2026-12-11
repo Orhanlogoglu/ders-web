@@ -143,8 +143,7 @@ const cizicilar = {
     const hatirla = s.recallFrom?.length ? `<p class="hatirla" data-hatirla="${kac(s.recallFrom.join(","))}">${simge("arrow.uturn.backward")}<span>Hatırlayalım</span></p>` : "";
     const soru = s.lead ? `<div class="sk ton lead-kart ${tur}">${etiket ? `<div class="lead-etiket">${simge(simgeAdi)}<span>${etiket}</span></div>` : ""}<p>${satirIci(s.lead)}</p></div>` : "";
     return {
-      html: `${baslik(s)}${hatirla}<div class="adimlar-duzeni ${s.lead ? "yan" : ""} ${boy(s.steps.join("").length + (s.lead?.length ?? 0), s.lead ? 170 : 330, s.lead ? 330 : 600)}">${soru}<ol class="adimlar ${kartlar ? "terimler" : ""} ${sutun}">${liste}</ol></div>
-        <div class="adim-denetim" ${s.steps.length < 2 ? "hidden" : ""}>${ipucu("Sonraki adım", "sonraki-adim")}</div>`,
+      html: `${baslik(s)}${hatirla}<div class="adimlar-duzeni ${s.lead ? "yan" : ""} ${boy(s.steps.join("").length + (s.lead?.length ?? 0), s.lead ? 170 : 330, s.lead ? 330 : 600)}">${soru}<ol class="adimlar ${kartlar ? "terimler" : ""} ${sutun}" ${kartlar ? `style="--kol:${kolonSayisi(s.steps.length)}"` : ""}>${liste}</ol></div>`,
       baglan(kok) {
         const dugme = kok.querySelector('[data-islem="sonraki-adim"]');
         const ac = () => {
@@ -155,6 +154,7 @@ const cizicilar = {
           return true;
         };
         dugme?.addEventListener("click", ac);
+        kok.querySelector(".adimlar")?.addEventListener("click", ac); // ekrandaki düğme yok: karta dokunmak da sıradaki adımı açar
         // İleri oku önce adımları açar, hepsi açılınca sonraki slayta geçer; geri oku adımları sondan kapatır (iPad gibi).
         return {
           ileri: ac,
@@ -260,6 +260,9 @@ const cizicilar = {
   animation: (s, bilgi) => ({ html: `${baslik(s)}${animasyonHtml(s)}`, baglan: (kok) => animasyonBaglan(kok, s, bilgi) }),
   simulation: (s) => ({ html: `${baslik(s)}${simulasyonHtml(s)}`, baglan: (kok) => simulasyonBaglan(kok, s) }),
 };
+
+// Kart ızgarası: 4 → 2+2, 5 → 3+2, 6 → 3+3 (üst sıra dolu, alt sıra ortalı); 7–8 → 4 sütun.
+const kolonSayisi = (n) => (n <= 3 ? Math.max(1, n) : n === 4 ? 2 : n <= 6 ? 3 : n <= 8 ? 4 : n === 9 ? 3 : 4);
 
 export function slaytCiz(s, bilgi = {}) {
   // Yalnızca web'de olan animasyon: iPad'de de geçerli bir slayt (ör. steps) üzerine `webScene: {scene, beats, start}` eklenir;
