@@ -3,7 +3,11 @@
 // Ok uzunluğu kuvvetle orantılıdır (başlangıç kuvveti = birim *F*): uzaklık yarıya inince ×4, bir yük 2 katına çıkınca ×2,
 // iki yük de 2 katına çıkınca ×4; son evrede *F*–*d* grafiği yükler uzaklaşırken eş zamanlı çizilir.
 // Yalnızca web: Swift karşılığı yok. Hesap yok, oran var (F, F/4, F/9, F/16).
-import { RENK, yumusat, pencere, karistir, alfaRenk, yazi, yaziGenisligi, zenginYazi, ok, yuvarlakDikdortgen, kesikli } from "../anim/cizim.js";
+// Görünüş (Enerji ünitesi stili): yükler 3B laboratuvarda gölgeli küre (elektrik3d.js; işaret 2B üstte); oklar, uzaklık
+//   göstergesi, etiketler ve F–d grafiği 2B. 3B burada yalnızca yüklerin cismidir; WebGL yoksa aynı çizim 2B.
+import { yumusat, pencere, karistir, alfaRenk, yazi as yaziHam, yaziGenisligi, zenginYazi as zenginHam, ok, yuvarlakDikdortgen, kesikli, RENK } from "../anim/cizim.js";
+import { etema, yukKure } from "../anim/elektrik3d.js";
+export { ekSahneKur } from "../anim/elektrik3d.js";
 
 export const fazlar = [
   { name: "setup", duration: 2.5 },
@@ -43,20 +47,28 @@ export function durumAd(ad, p) {
 export const durum = (kare) => durumAd(kare.faz, kare.oynayanIlerleme ?? 1);
 
 // ---------- Çizim ----------
-const KIRMIZI = RENK.kuvvet, GRI = "#6B7482", TAM = Math.PI * 2;
+const KIRMIZI = etema.kuvvet, YUK = etema.kuzey, GRI = "#6B7482", TAM = Math.PI * 2;
+const yazi = (ctx, m, x, y, s = {}) => yaziHam(ctx, m, x, y, { renk: etema.yazi, ...s });
+const zenginYazi = (ctx, m, x, y, s = {}) => zenginHam(ctx, m, x, y, { renk: etema.yazi, ...s });
+let boyutlu = false; // bu karede yükler 3B küre olarak çizildi mi
 const YY = 105; // yüklerin düşey konumu
 const GX0 = 70, GY0 = 350, GYUK = 150; // grafik: eksen başı x, taban y, F = 1 yüksekliği
 const gx = (d) => GX0 + S0 * d, gy = (f) => GY0 - GYUK * f;
 
 function yuk(ctx, x, y, r) {
-  ctx.beginPath(); ctx.arc(x, y, r, 0, TAM); ctx.fillStyle = "#FFFFFF"; ctx.fill(); ctx.fillStyle = alfaRenk(KIRMIZI, 0.14); ctx.fill();
-  ctx.strokeStyle = KIRMIZI; ctx.lineWidth = 2.4; ctx.stroke();
+  if (boyutlu) { // 3B kürenin üstüne beyaz artı
+    ctx.beginPath(); ctx.moveTo(x - r * 0.5, y); ctx.lineTo(x + r * 0.5, y); ctx.moveTo(x, y - r * 0.5); ctx.lineTo(x, y + r * 0.5);
+    ctx.strokeStyle = "#FFFFFF"; ctx.lineWidth = 3; ctx.lineCap = "round"; ctx.stroke();
+    return;
+  }
+  ctx.beginPath(); ctx.arc(x, y, r, 0, TAM); ctx.fillStyle = "#FFFFFF"; ctx.fill(); ctx.fillStyle = alfaRenk(YUK, 0.14); ctx.fill();
+  ctx.strokeStyle = YUK; ctx.lineWidth = 2.4; ctx.stroke();
   ctx.beginPath(); ctx.moveTo(x - r * 0.5, y); ctx.lineTo(x + r * 0.5, y); ctx.moveTo(x, y - r * 0.5); ctx.lineTo(x, y + r * 0.5);
   ctx.lineCap = "round"; ctx.stroke();
 }
 const duz = (m) => m.replace(/\*/g, "");
 /** *eğik* destekli sahne etiketi (merkez x, y). */
-function zEtiket(ctx, m, x, y, { boyut = 20, renk = RENK.ink, opaklik = 1, sinirW = null } = {}) {
+function zEtiket(ctx, m, x, y, { boyut = 20, renk = etema.yazi, opaklik = 1, sinirW = null } = {}) {
   if (!(opaklik > 0)) return;
   ctx.save(); ctx.globalAlpha *= yumusat(opaklik);
   const g = yaziGenisligi(ctx, duz(m), boyut, true) + 16, yy = Math.round(boyut * 1.2) + 6;
@@ -70,12 +82,16 @@ const katsayi = (n) => (n === 1 ? "*F*" : `${n}*F*`);
 const qYazi = (q) => (q > 1.5 ? "2*q*" : "*q*");
 const yakinTam = (v, tol = 0.02) => (Math.abs(v - Math.round(v)) < tol ? Math.round(v) : null);
 
-function cizYukler(ctx, w, s, etiketOrani) {
+function yukKonumlari(s) {
   const S = S0 * s.d;
   const merkezX0 = 292.5 - S / 2;
-  const ax = karistir(merkezX0, GX0, s.kayma), bx = ax + S;
+  const ax = karistir(merkezX0, GX0, s.kayma);
+  return { ax, bx: ax + S, ra: yukYaricapi(s.q1), rb: yukYaricapi(s.q2) };
+}
+function cizYukler(ctx, w, s, etiketOrani) {
+  const { ax, bx, ra, rb } = yukKonumlari(s);
   const oran = kuvvetOrani(s.q1, s.q2, s.d);
-  const ra = yukYaricapi(s.q1), rb = yukYaricapi(s.q2), L = okUzunlugu(oran);
+  const L = okUzunlugu(oran);
   ok(ctx, ax - ra, YY, ax - ra - L, YY, { renk: KIRMIZI });
   ok(ctx, bx + rb, YY, bx + rb + L, YY, { renk: KIRMIZI });
   yuk(ctx, ax, YY, ra); yuk(ctx, bx, YY, rb);
@@ -87,11 +103,15 @@ function cizYukler(ctx, w, s, etiketOrani) {
   return { ax, bx, oran, L, yb };
 }
 
-export function ciz(ctx, w, h, kare) {
+export function ciz(ctx, w, h, kare, baslangic, ortam, alan, lab) {
   const il = (ad) => kare.ilerleme(ad);
   const faz = kare.faz, p = kare.oynayanIlerleme ?? 1;
   const s = durumAd(faz, p);
   ctx.save();
+  const bg = ctx.createLinearGradient(w / 2, 0, w / 2, h); bg.addColorStop(0, etema.ust); bg.addColorStop(1, etema.alt);
+  ctx.fillStyle = bg; ctx.fillRect(0, 0, w, h);
+  const yk = yukKonumlari(s);
+  boyutlu = !!lab?.ciz(ctx, g => { yukKure(g, yk.ax, YY, yk.ra, +1); yukKure(g, yk.bx, YY, yk.rb, +1); });
   const g = cizYukler(ctx, w, s);
   const dEt = faz === "graph" ? yakinTam(s.d) : null;
   const dMetin = faz === "setup" ? "*d*" : faz === "halfDistance" ? (p > 0.8 ? "*d*/2" : p < 0.25 ? "*d*" : "") : faz === "graph" ? (dEt ? (dEt === 1 ? "*d*" : `${dEt}*d*`) : "") : (faz === "doubleCharge" && p < 0.35 ? "" : "*d*");
@@ -110,7 +130,7 @@ export function ciz(ctx, w, h, kare) {
     const satirlar = [["halfDistance", "uzaklık yarıya iner → kuvvet ×4"], ["doubleCharge", "bir yük 2 katı → kuvvet ×2"], ["bothDouble", "iki yük de 2 katı → kuvvet ×4"]];
     satirlar.forEach(([ad, m], i) => {
       const a2 = faz === ad ? pencere(p, 0.9, 1) : il(ad) >= 1 && kare.basladi(ad) && faz !== ad ? 1 : 0;
-      if (a2 > 0) { ctx.save(); ctx.globalAlpha *= a2; yazi(ctx, m, w / 2, 278 + 36 * i, { hiza: "center", taban: "middle", renk: RENK.ikincilYazi }); ctx.restore(); }
+      if (a2 > 0) { ctx.save(); ctx.globalAlpha *= a2; yazi(ctx, m, w / 2, 278 + 36 * i, { hiza: "center", taban: "middle", renk: etema.ikincil }); ctx.restore(); }
     });
   } else cizGrafik(ctx, w, s, p, g);
   ctx.restore();
@@ -121,15 +141,15 @@ function cizGrafik(ctx, w, s, p, g) {
   if (!(a > 0)) return;
   ctx.save(); ctx.globalAlpha *= a;
   // eksenler
-  ctx.strokeStyle = RENK.ikincil; ctx.lineWidth = 2.5; ctx.lineCap = "round";
+  ctx.strokeStyle = etema.ikincil; ctx.lineWidth = 2.5; ctx.lineCap = "round";
   ctx.beginPath(); ctx.moveTo(GX0, gy(1) - 14); ctx.lineTo(GX0, GY0); ctx.lineTo(w - 24, GY0); ctx.stroke();
-  zenginYazi(ctx, "*d*", w - 20, GY0 + 24, { hiza: "right", renk: RENK.ikincilYazi, taban: "middle" });
+  zenginYazi(ctx, "*d*", w - 20, GY0 + 24, { hiza: "right", renk: etema.ikincil, taban: "middle" });
   for (let n = 1; n <= 4; n++) {
     ctx.beginPath(); ctx.moveTo(gx(n), GY0); ctx.lineTo(gx(n), GY0 + 6); ctx.stroke();
-    if (n < 4) zenginYazi(ctx, n === 1 ? "*d*" : `${n}*d*`, gx(n), GY0 + 24, { hiza: "center", renk: RENK.ikincilYazi, taban: "middle" });
+    if (n < 4) zenginYazi(ctx, n === 1 ? "*d*" : `${n}*d*`, gx(n), GY0 + 24, { hiza: "center", renk: etema.ikincil, taban: "middle" });
   }
-  zenginYazi(ctx, "4*d*", gx(4), GY0 + 24, { hiza: "center", renk: RENK.ikincilYazi, taban: "middle" });
-  zenginYazi(ctx, "*F*", GX0 - 22, gy(1) - 4, { hiza: "center", renk: RENK.ikincilYazi, taban: "middle" });
+  zenginYazi(ctx, "4*d*", gx(4), GY0 + 24, { hiza: "center", renk: etema.ikincil, taban: "middle" });
+  zenginYazi(ctx, "*F*", GX0 - 22, gy(1) - 4, { hiza: "center", renk: etema.ikincil, taban: "middle" });
   // eğri: 1 → şimdiki d
   ctx.beginPath();
   for (let d = 1; d < s.d; d += 0.03) { const x = gx(d), y = gy(1 / (d * d)); if (d === 1) ctx.moveTo(x, y); else ctx.lineTo(x, y); }

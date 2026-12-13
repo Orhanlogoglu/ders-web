@@ -3,7 +3,12 @@
 // Elektron (−) olduğundan (+) levhaya doğru sapar; sapma gerilimle orantılıdır (2 katı gerilim → 2 katı sapma). Yatay süpürme noktayı
 // soldan sağa götürür; gerilim zamanla değişince ekranda dalga biçimi (iz) çizilir. Okuma: kare sayısı × ölçek.
 // Yalnızca web: Swift karşılığı yok. Sayılar konu soruları (q90) ile uyumlu: 2 V/kare, tepe 3 kare = 6 V; 5 ms/kare, periyot 4 kare = 20 ms.
-import { RENK, yumusat, pencere, karistir, alfaRenk, yazi, yaziGenisligi, zenginYazi, ok, yuvarlakDikdortgen, etiket, kesikli } from "../anim/cizim.js";
+// Görünüş (Enerji ünitesi stili): katot ışın tüpü (cam boyun ve huni), elektron tabancası, saptırma levhaları, yandan ekran ve
+//   önden ekran çerçevesi 3B laboratuvarda (elektrik3d.js); demet, levha yükleri, ekran ızgarası, iz, grafikler ve yazılar 2B
+//   üstte. WebGL yoksa aynı çizim 2B.
+import { RENK, yumusat, pencere, karistir, alfaRenk, yazi as yaziHam, yaziGenisligi, zenginYazi, ok, yuvarlakDikdortgen, etiket as etiketHam, kesikli } from "../anim/cizim.js";
+import { etema, R3, R3E, katmanli, yuvarlakKutu } from "../anim/elektrik3d.js";
+export { ekSahneKur } from "../anim/elektrik3d.js";
 
 export const fazlar = [
   { name: "noVoltage", duration: 3 },
@@ -60,10 +65,17 @@ const GUN_X1 = 70, PL_X0 = 96, PL_X1 = 166, EKR_X = 335, GAP = 26; // levha aral
 const PL_L = PL_X1 - PL_X0, UZ_L = EKR_X - PL_X1;
 const GX0 = 359, GY0 = 119, GW = 8 * KARE_PX, GH = 6 * KARE_PX; // ızgara (önden görünüş)
 const GCX = GX0 + GW / 2;
-const MAVI = RENK.vurgu, KIRMIZI = RENK.kuvvet, MOR = RENK.elektrik, GRI = "#6B7482", KOYU = "#2A313B";
+const MAVI = etema.guney, KIRMIZI = etema.kuzey, MOR = etema.alan, GRI = "#6B7482", KOYU = "#2A313B";
+const DEMET = etema.hiz;
+const yazi = (ctx, m, x, y, s = {}) => yaziHam(ctx, m, x, y, { renk: etema.yazi, ...s });
+const etiket = (ctx, m, x, y, s = {}) => etiketHam(ctx, m, x, y, { renk: etema.yazi, ...s });
+let K = null; // katmanli() geçişi (taslak kipi): cisim geçişinde 3B cisimler kaydedilir
+/** Cisim: cisim geçişinde 3B kaydı; üst geçişte 3B çizilemediyse 2B yedeği. */
+const cisim = (f3, f2) => { if (!K.ust) K.govde(f3); else if (!K.boyutlu) f2(); };
+const P2 = Math.PI / 2;
 const EKR_ARKA = "#0F2A20", EKR_IZGARA = "#2F5B46", EKR_TEMEL = "#4F8A6C", IZ = "#7CFFB2", AMBER = "#FFD166", MAVIS = "#7FD1FF";
 
-function zEtiket(ctx, m, x, y, { renk = RENK.ink, opaklik = 1, sinirW = null } = {}) {
+function zEtiket(ctx, m, x, y, { renk = etema.yazi, opaklik = 1, sinirW = null } = {}) {
   if (!(opaklik > 0)) return;
   ctx.save(); ctx.globalAlpha *= yumusat(opaklik);
   const g = yaziGenisligi(ctx, m.replace(/\*/g, ""), 20, true) + 16;
@@ -93,6 +105,21 @@ export function demetSapmasi(x, Dpx) {
   return a * PL_L * PL_L + 2 * a * PL_L * (x - PL_X1);
 }
 
+/** 3B tüp: cam boyun ve huni (yarı saydam), elektron tabancası (katot, anot), yandan ekran. */
+function tup3(g, a) {
+  const cam = 0xc4dbe4, D = .62; // derinlik/yarıçap oranı
+  g.nesne("cam", (8 + 190) / 2, CY, 0, 40, 182, 40 * D, cam, .4 * a, 1).rotation.z = P2;
+  const huni = g.tanimla("osHuni", T => new T.CylinderGeometry(1, .4, 1, 56, 1, true));
+  const m = g.nesne(huni, (190 + EKR_X) / 2, CY, 0, 100, EKR_X - 190, 100 * D, cam, .4 * a, 1);
+  m.rotation.z = -P2;
+  g.nesne("silindir", 8, CY, 0, 40, 3, 40 * D, cam, .35 * a, 1).rotation.z = P2;
+  // tabanca: gövde, ısıtılan katot, delikli anot
+  yuvarlakKutu(g, 35, CY, 50, 44, 6, 30, 0xb9c3cc, { a, parlak: .7 });
+  const k = g.sil(26, CY, 16, 7, 4, 0xf2b400, a, .6); k.rotation.x = P2; k.material.emissive.set(0xff9a1a).multiplyScalar(.45);
+  for (const dy of [-12, 12]) g.kutu(64, CY + dy, 0, 8, 12, 26, R3.koyu, a, .5);
+  // yandan ekran (fosfor kaplı cam)
+  g.nesne("silindir", EKR_X, CY, 0, 100, 8, 100 * D, R3E.ekran, a, .5).rotation.z = P2;
+}
 function tup(ctx) {
   ctx.beginPath(); ctx.moveTo(8, CY - 40); ctx.lineTo(190, CY - 40); ctx.lineTo(EKR_X, CY - 100); ctx.lineTo(EKR_X, CY + 100); ctx.lineTo(190, CY + 40); ctx.lineTo(8, CY + 40); ctx.closePath();
   ctx.fillStyle = "#F4F6F8"; ctx.fill(); ctx.strokeStyle = GRI; ctx.lineWidth = 2.5; ctx.lineJoin = "round"; ctx.stroke();
@@ -107,7 +134,9 @@ function levhalar(ctx, V) {
   const a = Math.min(Math.abs(V) / V_TEPE, 1) * 0.9, ust = V >= 0 ? +1 : -1;
   for (const [y0, ustMu] of [[CY - GAP - 7, true], [CY + GAP, false]]) {
     const isaret = ustMu ? ust : -ust, c = isaret > 0 ? KIRMIZI : MAVI, ya = Math.abs(V) < 0.15 ? 0 : 1;
-    yuvarlakDikdortgen(ctx, PL_X0, y0, PL_L, 7, 2); ctx.fillStyle = ya ? alfaRenk(c, 0.25) : "#DDE2E8"; ctx.fill(); ctx.strokeStyle = ya ? c : GRI; ctx.lineWidth = 2.5; ctx.stroke();
+    cisim((g, al) => g.kutu((PL_X0 + PL_X1) / 2, y0 + 3.5, 0, PL_L, 7, 40, ya ? (isaret > 0 ? R3E.levhaArti : R3E.levhaEksi) : R3.celik, al, .8), () => {
+      yuvarlakDikdortgen(ctx, PL_X0, y0, PL_L, 7, 2); ctx.fillStyle = ya ? alfaRenk(c, 0.25) : "#DDE2E8"; ctx.fill(); ctx.strokeStyle = ya ? c : GRI; ctx.lineWidth = 2.5; ctx.stroke();
+    });
     if (ya) for (const x of [PL_X0 + 14, (PL_X0 + PL_X1) / 2, PL_X1 - 14]) yuk(ctx, x, ustMu ? y0 - 12 : y0 + 19, isaret, 8, 0.35 + 0.65 * a);
   }
 }
@@ -119,15 +148,17 @@ function demet(ctx, Dpx, uzunluk, ortam) {
   const son = [bitis, CY - demetSapmasi(bitis, Dpx)]; yol.push(son);
   const cizYol = () => { ctx.beginPath(); yol.forEach(([x, y], i) => (i ? ctx.lineTo(x, y) : ctx.moveTo(x, y))); };
   ctx.lineCap = "round"; ctx.lineJoin = "round";
-  cizYol(); ctx.strokeStyle = alfaRenk(MAVI, 0.22); ctx.lineWidth = 9; ctx.stroke();
-  cizYol(); ctx.strokeStyle = MAVI; ctx.lineWidth = 3; ctx.stroke();
+  cizYol(); ctx.strokeStyle = alfaRenk(DEMET, 0.22); ctx.lineWidth = 9; ctx.stroke();
+  cizYol(); ctx.strokeStyle = DEMET; ctx.lineWidth = 3; ctx.stroke();
   // beyaz çekirdek: elektron akışı
   const t = ortam ?? 0, aralik = 34, kay = (t * 60) % aralik;
-  for (let x = GUN_X1 + kay; x < bitis - 3; x += aralik) { ctx.beginPath(); ctx.arc(x, CY - demetSapmasi(x, Dpx), 3.4, 0, TAM); ctx.fillStyle = "#FFFFFF"; ctx.fill(); ctx.strokeStyle = MAVI; ctx.lineWidth = 1.5; ctx.stroke(); }
+  for (let x = GUN_X1 + kay; x < bitis - 3; x += aralik) { ctx.beginPath(); ctx.arc(x, CY - demetSapmasi(x, Dpx), 3.4, 0, TAM); ctx.fillStyle = "#FFFFFF"; ctx.fill(); ctx.strokeStyle = DEMET; ctx.lineWidth = 1.5; ctx.stroke(); }
 }
 
 function ekran(ctx) {
-  yuvarlakDikdortgen(ctx, GX0 - 6, GY0 - 6, GW + 12, GH + 12, 12); ctx.fillStyle = "#2A313B"; ctx.fill();
+  // çerçeve: 3B koyu gövde (ön yüzü z = 0), 2B'de koyu kenar
+  cisim((g, a) => yuvarlakKutu(g, GCX, GY0 + GH / 2, GW + 14, GH + 14, 10, 22, 0x3b4553, { a, z: -11, parlak: .5 }),
+    () => { yuvarlakDikdortgen(ctx, GX0 - 6, GY0 - 6, GW + 12, GH + 12, 12); ctx.fillStyle = "#2A313B"; ctx.fill(); });
   ctx.fillStyle = EKR_ARKA; ctx.fillRect(GX0, GY0, GW, GH);
   ctx.strokeStyle = EKR_IZGARA; ctx.lineWidth = 1; ctx.beginPath();
   for (let k = 0; k <= 8; k++) { ctx.moveTo(GX0 + k * KARE_PX, GY0); ctx.lineTo(GX0 + k * KARE_PX, GY0 + GH); }
@@ -167,7 +198,7 @@ function iz(ctx, tSon) {
 function gerilimGrafigi(ctx, ad, p, V) {
   const x0 = 14, y0 = 52, w = 150, h = 56, ym = y0 + h / 2;
   yuvarlakDikdortgen(ctx, x0, y0, w, h, 6); ctx.fillStyle = "#FFFFFF"; ctx.fill(); ctx.strokeStyle = alfaRenk("#7F95AA", 0.7); ctx.lineWidth = 1.5; ctx.stroke();
-  ctx.strokeStyle = "#B9B2A3"; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(x0, ym); ctx.lineTo(x0 + w, ym); ctx.stroke();
+  ctx.strokeStyle = etema.kalin; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(x0, ym); ctx.lineTo(x0 + w, ym); ctx.stroke();
   const yV = (v) => ym - (v / V_TEPE) * (h / 2 - 6);
   ctx.strokeStyle = MOR; ctx.lineWidth = 2.5; ctx.lineCap = "round";
   if (ad === "noVoltage" || ad === "dcVoltage") {
@@ -186,7 +217,7 @@ function gerilimGrafigi(ctx, ad, p, V) {
 function supurmeSimgesi(ctx, a, t) {
   kat(ctx, a, () => {
     const x0 = 14, y0 = 288, w = 150, h = 48;
-    yazi(ctx, "yatay süpürme", x0, 268, { renk: RENK.ikincilYazi, taban: "middle" });
+    yazi(ctx, "yatay süpürme", x0, 268, { renk: etema.ikincil, taban: "middle" });
     yuvarlakDikdortgen(ctx, x0, y0, w, h, 6); ctx.fillStyle = "#FFFFFF"; ctx.fill(); ctx.strokeStyle = alfaRenk("#7F95AA", 0.7); ctx.lineWidth = 1.5; ctx.stroke();
     ctx.strokeStyle = "#E08A00"; ctx.lineWidth = 2.5; ctx.lineJoin = "round"; ctx.beginPath(); ctx.moveTo(x0 + 8, y0 + h - 8); ctx.lineTo(x0 + w - 24, y0 + 8); ctx.lineTo(x0 + w - 24, y0 + h - 8); ctx.lineTo(x0 + w - 8, y0 + h - 8); ctx.stroke();
     const f = t / SUPURME_SURESI; // süpürme sırasında işaretçi
@@ -195,7 +226,13 @@ function supurmeSimgesi(ctx, a, t) {
   });
 }
 
-export function ciz(ctx, w, h, kare, baslangic, ortam) {
+export function ciz(ctx, w, h, kare, baslangic, ortam, alan, lab) {
+  const bg = ctx.createLinearGradient(w / 2, 0, w / 2, h); bg.addColorStop(0, etema.ust); bg.addColorStop(1, etema.alt);
+  ctx.fillStyle = bg; ctx.fillRect(0, 0, w, h);
+  katmanli(ctx, lab, (k, c) => { K = k; cizHepsi(c, w, h, kare, ortam); }, { taslak: true });
+}
+
+function cizHepsi(ctx, w, h, kare, ortam) {
   const ad = kare.faz, p = kare.oynayanIlerleme ?? 1, i = kare.indeks;
   const d = durum(kare);
   const giris = i === 0 ? p : 1;
@@ -205,7 +242,7 @@ export function ciz(ctx, w, h, kare, baslangic, ortam) {
 
   // ----- tüp, levhalar, demet -----
   kat(ctx, tupA, () => {
-    tup(ctx); levhalar(ctx, d.V);
+    cisim((g, a) => tup3(g, a), () => tup(ctx)); levhalar(ctx, d.V);
     const uz = i === 0 ? yumusat(pencere(p, 0.2, 0.65)) : 1;
     demet(ctx, Dpx, uz, ortam);
     // yandan ekrandaki nokta ve önden ekrana çizgi

@@ -3,7 +3,11 @@
 // Fizik: kaynak yük Q (noktasal), ondan d uzaktaki P noktası: E = k·Q / d²; P'ye konan küçük artı deneme yükü q₀'a F = q₀·E.
 //   E, q₀'a bağlı değildir. k = 9·10⁹ N·m²/C². Birimler: Q nC, d m, q₀ nC → E = 9·Q/d² (N/C), F = q₀·E (nN).
 //   [9·10⁹ · 10⁻⁹ = 9; q₀(nC)·E(N/C) = nN]. Kaynak (+) ise alan dışarı, (−) ise içeri; deneme yükü hep (+).
-import { RENK, yazi, zenginYazi, ok, alfaRenk, nicelikTR, sayiTR, yuvarlakDikdortgen } from "../anim/cizim.js";
+// Görünüş (Enerji ünitesi stili): tahta cetvel, yalıtkan saplı kaynak yük ve deneme yükü 3B laboratuvarda (elektrik3d.js;
+//   işaretler 2B); alan çizgileri, oklar, ölçü çizgisi, ölçer ve yazılar 2B. lab yoksa (WebGL yok) aynı çizim 2B.
+import { yazi, zenginYazi, ok, alfaRenk, nicelikTR, sayiTR, yuvarlakDikdortgen } from "../anim/cizim.js";
+import { etema, R3E, yukKure, yalitkanSap } from "../anim/elektrik3d.js";
+export { ekSahneKur } from "../anim/elektrik3d.js";
 
 // ---- Model (saf işlevler) ----
 export const K_ONEMLI = 9;                  // N·m²/C² yerine: Q nC, d m ile E = 9·Q/d² (N/C)
@@ -61,7 +65,8 @@ export function aciklama(deger) {
 }
 
 // ---- Çizim (ortak: Deney sahnesi de kullanır) ----
-const MAVI = "#2A6FD6", KIRMIZI = "#D43A30", MOR = "#7A3FB5";
+const MAVI = etema.guney, KIRMIZI = etema.kuzey, MOR = etema.alan;
+const CETVEL_D = 46;          // 3B cetvelin derinliği (ön yüzü z = 0'da, 2B çizgilerle hizalı)
 const YAZI = 20;
 const M_PX = 100;            // cetvelde 1 m
 const X0 = 70;               // cetvelde 0 m = kaynak yükün merkezi; cetvel 0–5 m
@@ -71,21 +76,29 @@ const OK_CARPAN = 2.6, OK_EN_COK = 110;   // ok uzunluğu = değer·2,6 px, en �
 const YE = CY - 46, YF = CY + 46;         // alan oku ve kuvvet oku yükseklikleri
 
 /**
- * Düzeneği çizer. girdi: { Q, d, q0, s, E, F, p, ana, anaRenk, alt, vurgu }
+ * Düzeneği çizer. girdi: { Q, d, q0, s, E, F, p, ana, anaRenk, alt, vurgu, lab } (lab: 3B laboratuvar; yoksa 2B)
  *  s: kaynak işareti (+1/−1); p: kuvvet okunun ilerlemesi 0–1 (alan oku hep tam); ana/alt: ölçer metinleri.
  */
 export function cizSahne(ctx, w, h, g) {
   const { Q, d, q0, s, E, F } = g, p = g.p ?? 1;
   const xP = X0 + d * M_PX;
-  const ink = RENK.yazi, soft = RENK.ikincil;
+  const ink = etema.yazi, soft = etema.ikincil;
   const cK = s > 0 ? KIRMIZI : MAVI;
   ctx.save();
+  const fon = ctx.createLinearGradient(0, 0, 0, h); fon.addColorStop(0, etema.ust); fon.addColorStop(1, etema.alt);
+  ctx.fillStyle = fon; ctx.fillRect(0, 0, w, h);
   ctx.lineCap = "round"; ctx.lineJoin = "round"; ctx.setLineDash([]);
 
-  // Cetvel (0–5 m)
+  // Cetvel (0–5 m); 3B: tahta cetvel ve üstüne yalıtkan saplarla oturan yükler
   const cy0 = 292, ch = 44;
-  yuvarlakDikdortgen(ctx, X0 - 14, cy0, 5 * M_PX + 28, ch, 6);
-  ctx.fillStyle = "#F3EBCF"; ctx.fill(); ctx.strokeStyle = "#B9AE86"; ctx.lineWidth = 1.5; ctx.stroke();
+  const boyutlu = !!g.lab?.ciz(ctx, l3 => {
+    l3.kutu(X0 + 2.5 * M_PX, cy0 + ch / 2, -CETVEL_D / 2, 5 * M_PX + 28, ch, CETVEL_D, R3E.tahta, 1, .25);
+    for (const [x, r, sg] of [[X0, R, s], [xP, R0, 1]]) { yalitkanSap(l3, x, CY + r - 3, cy0 + 2, { r: 4, taban: 13, renk: 0xcfd7dd }); yukKure(l3, x, CY, r, sg); }
+  });
+  if (!boyutlu) {
+    yuvarlakDikdortgen(ctx, X0 - 14, cy0, 5 * M_PX + 28, ch, 6);
+    ctx.fillStyle = "#F3EBCF"; ctx.fill(); ctx.strokeStyle = "#B9AE86"; ctx.lineWidth = 1.5; ctx.stroke();
+  }
   ctx.strokeStyle = "#5B5233"; ctx.lineWidth = 1.5;
   ctx.beginPath();
   for (let i = 0; i <= 10; i++) {
@@ -112,12 +125,14 @@ export function cizSahne(ctx, w, h, g) {
     ctx.closePath(); ctx.fill();
   }
 
-  // Yüklerden cetvele kesikli çizgiler ve uzaklık ölçü çizgisi
-  ctx.strokeStyle = alfaRenk(soft, 0.55); ctx.lineWidth = 1.5; ctx.setLineDash([5, 5]);
-  ctx.beginPath();
-  ctx.moveTo(X0, CY + R); ctx.lineTo(X0, cy0);
-  ctx.moveTo(xP, CY + R0); ctx.lineTo(xP, cy0);
-  ctx.stroke(); ctx.setLineDash([]);
+  // Yüklerden cetvele kesikli çizgiler (3B'de yalıtkan saplar aynı işi görür) ve uzaklık ölçü çizgisi
+  if (!boyutlu) {
+    ctx.strokeStyle = alfaRenk(soft, 0.55); ctx.lineWidth = 1.5; ctx.setLineDash([5, 5]);
+    ctx.beginPath();
+    ctx.moveTo(X0, CY + R); ctx.lineTo(X0, cy0);
+    ctx.moveTo(xP, CY + R0); ctx.lineTo(xP, cy0);
+    ctx.stroke(); ctx.setLineDash([]);
+  }
   const yd = 262, xm = (X0 + xP) / 2;
   ok(ctx, xm, yd, X0, yd, { renk: ink, kalinlik: 2.5, hale: false });
   ok(ctx, xm, yd, xP, yd, { renk: ink, kalinlik: 2.5, hale: false });
@@ -129,19 +144,26 @@ export function cizSahne(ctx, w, h, g) {
   const uE = Math.min(E * OK_CARPAN, en), uF = Math.min(F * OK_CARPAN, en) * p;
   const kirpildi = E * OK_CARPAN > en || F * OK_CARPAN > en;
   ctx.strokeStyle = alfaRenk(soft, 0.55); ctx.lineWidth = 1.5; ctx.setLineDash([4, 4]);
-  ctx.beginPath(); ctx.moveTo(xP, YE); ctx.lineTo(xP, YF); ctx.stroke(); ctx.setLineDash([]);
+  ctx.beginPath();
+  if (boyutlu) { ctx.moveTo(xP, YE); ctx.lineTo(xP, CY - R0 - 2); ctx.moveTo(xP, CY + R0 + 2); ctx.lineTo(xP, YF); } // 3B küreyi kesmesin
+  else { ctx.moveTo(xP, YE); ctx.lineTo(xP, YF); }
+  ctx.stroke(); ctx.setLineDash([]);
   ok(ctx, xP, YE, xP + yon * uE, YE, { renk: MOR, kalinlik: 5 });
   if (uE > 10) zenginYazi(ctx, "*E*", xP + yon * (uE + 10), YE, { boyut: YAZI, kalin: true, renk: MOR, hiza: yon > 0 ? "left" : "right", taban: "middle" });
-  ok(ctx, xP, YF, xP + yon * uF, YF, { renk: RENK.kuvvet, kalinlik: 5 });
-  if (uF > 10) zenginYazi(ctx, "*F*", xP + yon * (uF + 10), YF, { boyut: YAZI, kalin: true, renk: RENK.kuvvet, hiza: yon > 0 ? "left" : "right", taban: "middle" });
+  ok(ctx, xP, YF, xP + yon * uF, YF, { renk: etema.kuvvet, kalinlik: 5 });
+  if (uF > 10) zenginYazi(ctx, "*F*", xP + yon * (uF + 10), YF, { boyut: YAZI, kalin: true, renk: etema.kuvvet, hiza: yon > 0 ? "left" : "right", taban: "middle" });
 
   // Yükler: kaynak (işaretli) ve artı deneme yükü P'de
-  ctx.beginPath(); ctx.arc(X0, CY, R, 0, Math.PI * 2);
-  ctx.fillStyle = alfaRenk(cK, 0.2); ctx.fill(); ctx.strokeStyle = cK; ctx.lineWidth = 4; ctx.stroke();
-  yazi(ctx, s > 0 ? "+" : "−", X0, CY + 1, { boyut: 36, kalin: true, renk: cK, hiza: "center", taban: "middle" });
-  ctx.beginPath(); ctx.arc(xP, CY, R0, 0, Math.PI * 2);
-  ctx.fillStyle = alfaRenk(KIRMIZI, 0.2); ctx.fill(); ctx.strokeStyle = KIRMIZI; ctx.lineWidth = 3; ctx.stroke();
-  yazi(ctx, "+", xP, CY + 1, { boyut: 24, kalin: true, renk: KIRMIZI, hiza: "center", taban: "middle" });
+  if (!boyutlu) {
+    ctx.beginPath(); ctx.arc(X0, CY, R, 0, Math.PI * 2);
+    ctx.fillStyle = alfaRenk(cK, 0.2); ctx.fill(); ctx.strokeStyle = cK; ctx.lineWidth = 4; ctx.stroke();
+  }
+  yazi(ctx, s > 0 ? "+" : "−", X0, CY + 1, { boyut: 36, kalin: true, renk: boyutlu ? "#FFFFFF" : cK, hiza: "center", taban: "middle" });
+  if (!boyutlu) {
+    ctx.beginPath(); ctx.arc(xP, CY, R0, 0, Math.PI * 2);
+    ctx.fillStyle = alfaRenk(KIRMIZI, 0.2); ctx.fill(); ctx.strokeStyle = KIRMIZI; ctx.lineWidth = 3; ctx.stroke();
+  }
+  yazi(ctx, "+", xP, CY + 1, { boyut: 24, kalin: true, renk: boyutlu ? "#FFFFFF" : KIRMIZI, hiza: "center", taban: "middle" });
   yazi(ctx, "P", xP - R0 - 6, CY + 2, { boyut: YAZI, kalin: true, renk: ink, hiza: "right", taban: "middle" });
 
   // Yük etiketleri ve ölçer
@@ -149,7 +171,7 @@ export function cizSahne(ctx, w, h, g) {
   zenginYazi(ctx, `*q*₀ = +${nicelikTR(q0, "nC", 0)}`, w - 12, 22, { boyut: YAZI, kalin: true, renk: KIRMIZI, hiza: "right", taban: "middle" });
   const gx = 170, gy = 4, gw = 300, gh = 70;
   yuvarlakDikdortgen(ctx, gx, gy, gw, gh, 12);
-  ctx.fillStyle = RENK.yuzey; ctx.fill(); ctx.strokeStyle = g.vurgu ? RENK.vurgu : RENK.cizgi; ctx.lineWidth = g.vurgu ? 3 : 1.5; ctx.stroke();
+  ctx.fillStyle = "#FFFFFF"; ctx.fill(); ctx.strokeStyle = g.vurgu ? etema.soguk : etema.kalin; ctx.lineWidth = g.vurgu ? 3 : 1.5; ctx.stroke();
   zenginYazi(ctx, g.ana, gx + gw / 2, gy + 22, { boyut: 28, kalin: true, renk: g.anaRenk, hiza: "center", taban: "middle" });
   zenginYazi(ctx, g.alt, gx + gw / 2, gy + gh - 6, { boyut: YAZI, renk: soft, hiza: "center", taban: "bottom" });
 
@@ -164,6 +186,6 @@ export function ciz(ctx, w, h, durum) {
   cizSahne(ctx, w, h, {
     ...s, p: 1,
     ana: "*E* = " + nicelikTR(s.E, "N/C", 2), anaRenk: MOR,
-    alt: "*F* = *q*₀·*E* = " + nicelikTR(s.F, "nN", 2),
+    alt: "*F* = *q*₀·*E* = " + nicelikTR(s.F, "nN", 2), lab: durum.lab,
   });
 }

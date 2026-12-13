@@ -5,6 +5,7 @@
 import { nicelikTR } from "../../anim/cizim.js";
 import { ayarSik } from "../oturum.js";
 import { kuvvet, cizSahne } from "../../simulasyonlar/coulombLab.js";
+export { ekSahneKur } from "../../anim/elektrik3d.js";      // görünüş: düzenek 3B (Enerji deneyleri gibi)
 
 const NS = " ";
 const BASLAMA = 0.2, YUKSELME_SONU = 1.2, OTURMA = 1.5;
@@ -78,7 +79,7 @@ export function durum(ayar, zaman) {
   return { zaman: t, oturdu: t >= OTURMA - 1e-9, pay, F: k.F * pay };
 }
 
-export function sahne(ctx, w, h, { ayar, zaman = null, okuma = null }) {
+export function sahne(ctx, w, h, { ayar, zaman = null, okuma = null, lab = null }) {
   const k = kurulum(ayar);
   const basladi = zaman !== null;
   const d = durum(ayar, zaman ?? 0);
@@ -88,5 +89,5 @@ export function sahne(ctx, w, h, { ayar, zaman = null, okuma = null }) {
   else if (!d.oturdu) gosterge = nicelikTR(d.F, "N", 2);
   else if (okunan != null && Number.isFinite(okunan)) { gosterge = nicelikTR(okunan, "N", 2); vurgu = true; }
   else gosterge = "…";
-  cizSahne(ctx, w, h, { q1: k.q1, q2: k.q2, d: k.d, s1: 1, s2: 1, F: k.F, p: basladi ? d.pay : 0, gosterge, tur: basladi ? "itme" : null, vurgu });
+  cizSahne(ctx, w, h, { q1: k.q1, q2: k.q2, d: k.d, s1: 1, s2: 1, F: k.F, p: basladi ? d.pay : 0, gosterge, tur: basladi ? "itme" : null, vurgu, lab });
 }

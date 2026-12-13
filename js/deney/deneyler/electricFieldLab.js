@@ -6,6 +6,7 @@
 import { nicelikTR } from "../../anim/cizim.js";
 import { ayarSik } from "../oturum.js";
 import { alan, kuvvet, cizSahne } from "../../simulasyonlar/electricFieldLab.js";
+export { ekSahneKur } from "../../anim/elektrik3d.js";      // görünüş: düzenek 3B (Enerji deneyleri gibi)
 
 const NS = " ";
 const BASLAMA = 0.2, YUKSELME_SONU = 1.2, OTURMA = 1.5;
@@ -93,7 +94,7 @@ export function durum(ayar, zaman) {
   return { zaman: t, oturdu: t >= OTURMA - 1e-9, pay, F: k.F * pay };
 }
 
-export function sahne(ctx, w, h, { ayar, zaman = null, okuma = null }) {
+export function sahne(ctx, w, h, { ayar, zaman = null, okuma = null, lab = null }) {
   const k = kurulum(ayar);
   const basladi = zaman !== null;
   const d = durum(ayar, zaman ?? 0);
@@ -105,6 +106,6 @@ export function sahne(ctx, w, h, { ayar, zaman = null, okuma = null }) {
   else gosterge = "…";
   cizSahne(ctx, w, h, {
     Q: k.Q, d: k.d, q0: k.q0, s: 1, E: k.E, F: k.F, p: basladi ? d.pay : 0, vurgu,
-    ana: "*F* = " + gosterge, anaRenk: basladi ? "#CC1F3A" : "#151B26", alt: "kuvvet ölçer",
+    ana: "*F* = " + gosterge, anaRenk: basladi ? "#C2313F" : "#34455B", alt: "kuvvet ölçer", lab,
   });
 }

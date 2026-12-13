@@ -6,7 +6,12 @@
 // bu yük dağılımı içerideki alanı sıfırlar: çizgiler üst yüzdeki (−) yüklerde biter, alt yüzdeki (+) yüklerden yeniden
 // başlar, kafesin içinde çizgi ve tepki yok. Son evre: günlük kullanım (araba, mikrodalga fırın, kablo örgüsü).
 // Hesap yok. Yalnızca web: Swift karşılığı yok.
-import { RENK, yumusat, pencere, karistir, alfaRenk, yazi, yuvarlakDikdortgen, etiket, kesikli } from "../anim/cizim.js";
+// Görünüş (Enerji ünitesi stili): yüklü levhalar, tel örgü kafes ve iki algılayıcı (cam kap, metal çubuk, topuz, yapraklar)
+//   3B laboratuvarda (elektrik3d.js); alan çizgileri 3B cisimlerin arkasında 2B (kafesin gözlerinden görünür); yükler, etiketler
+//   ve günlük kullanım kartları 2B üstte. WebGL yoksa aynı çizim 2B.
+import { RENK, yumusat, pencere, karistir, alfaRenk, yazi as yaziHam, yuvarlakDikdortgen, etiket as etiketHam, kesikli } from "../anim/cizim.js";
+import { etema, R3, R3E, katmanli, kafes, fanus, metalKure, yaprak } from "../anim/elektrik3d.js";
+export { ekSahneKur } from "../anim/elektrik3d.js";
 
 export const fazlar = [
   { name: "setup", duration: 2.5 },
@@ -73,13 +78,17 @@ const KAFES = { cx: 190, y0: 122, y1: 247, yari: 62.5 }; // 10 × 10 göz (12,5 
 const ACIK_X = 402.5;
 const GOZ = 12.5;
 const KAHVE = "#A65A00", GRI = "#6B7482", KOYU = "#2A313B";
-const MOR = RENK.elektrik, KIRMIZI = RENK.kuvvet, MAVI = RENK.vurgu;
+const MOR = etema.alan, KIRMIZI = etema.kuzey, MAVI = etema.guney;
+const LEVHA_D = 64; // 3B levha derinliği (ön yüzü z = 0'da, 2B yüklerle hizalı)
+let K = null; // katmanli() geçişi (taslak + alt kipi): alt = alan çizgileri, cisimler 3B, üst = yükler ve yazılar
+const yazi = (ctx, m, x, y, s = {}) => yaziHam(ctx, m, x, y, { renk: etema.yazi, ...s });
+const etiket = (ctx, m, x, y, s = {}) => K.ust && etiketHam(ctx, m, x, y, { renk: etema.yazi, ...s });
 const OK_Y = [66, 100, 280, 312]; // ok başı konumları
 
 const kat = (ctx, a, f) => { if (!(a > 0)) return; ctx.save(); ctx.globalAlpha *= Math.min(a, 1); f(); ctx.restore(); };
 
 function yuk(ctx, x, y, isaret, r = 8, alfa = 1) {
-  if (!(alfa > 0)) return;
+  if (!(alfa > 0) || !K.ust) return;
   ctx.save(); ctx.globalAlpha *= alfa;
   const c = isaret > 0 ? KIRMIZI : MAVI;
   ctx.beginPath(); ctx.arc(x, y, r, 0, TAM); ctx.fillStyle = "#FFFFFF"; ctx.fill(); ctx.fillStyle = alfaRenk(c, 0.14); ctx.fill();
@@ -103,7 +112,7 @@ function parca(ctx, ya, yb, x, onY, alfa) { // ya < yb (yukarıdan aşağı) çi
 const kafesKolonu = (x) => x > KAFES.cx - KAFES.yari && x < KAFES.cx + KAFES.yari;
 
 function cizAlan(ctx, d) {
-  if (d.onu <= 0) return;
+  if (d.onu <= 0 || !K.alt) return;
   const bas = ALAN_Y0 + 9, son = ALAN_Y1 - 9, onY = karistir(bas, son, d.onu);
   ctx.strokeStyle = MOR; ctx.lineWidth = 2.5; ctx.lineCap = "round";
   const ust = KAFES.y0, alt = KAFES.y1;
@@ -126,7 +135,9 @@ function cizAlan(ctx, d) {
 function cizLevhalar(ctx, a) {
   kat(ctx, a, () => {
     for (const [y0, c, isaret] of [[UST_Y, KIRMIZI, +1], [ALT_Y, MAVI, -1]]) {
-      yuvarlakDikdortgen(ctx, 8, y0, 569, KALIN, 4); ctx.fillStyle = alfaRenk(c, 0.22); ctx.fill(); ctx.strokeStyle = c; ctx.lineWidth = 2.5; ctx.stroke();
+      if (K.alt) continue;
+      if (!K.ust) K.govde((g, a) => g.kutu(8 + 569 / 2, y0 + KALIN / 2, -LEVHA_D / 2, 569, KALIN, LEVHA_D, isaret > 0 ? R3E.levhaArti : R3E.levhaEksi, a, .8));
+      else if (!K.boyutlu) { yuvarlakDikdortgen(ctx, 8, y0, 569, KALIN, 4); ctx.fillStyle = alfaRenk(c, 0.22); ctx.fill(); ctx.strokeStyle = c; ctx.lineWidth = 2.5; ctx.stroke(); }
       for (const x of KOLONLAR) yuk(ctx, x, y0 + KALIN / 2, isaret, 7);
     }
   });
@@ -134,15 +145,23 @@ function cizLevhalar(ctx, a) {
 
 // ----- algılayıcı (elektroskop) -----
 function algilayici(ctx, cx, cy, tepki) {
-  // kasa
-  yuvarlakDikdortgen(ctx, cx - 26, cy - 10, 52, 54, 8); ctx.fillStyle = "rgba(255,255,255,0.93)"; ctx.fill(); ctx.strokeStyle = GRI; ctx.lineWidth = 2.5; ctx.stroke();
-  // çubuk, topuz, yapraklar
-  ctx.strokeStyle = KOYU; ctx.lineWidth = 3.5; ctx.lineCap = "round";
-  ctx.beginPath(); ctx.moveTo(cx, cy - 24); ctx.lineTo(cx, cy + 8); ctx.stroke();
-  ctx.beginPath(); ctx.arc(cx, cy - 31, 7, 0, TAM); ctx.fillStyle = "#C9CED6"; ctx.fill(); ctx.stroke();
   const th = yaprakAcisi(tepki) * Math.PI / 180, sn = Math.sin(th), cs = Math.cos(th), L = 28;
-  ctx.strokeStyle = KAHVE; ctx.lineWidth = 4.5;
-  for (const y of [-1, 1]) { ctx.beginPath(); ctx.moveTo(cx, cy + 8); ctx.lineTo(cx + y * L * sn, cy + 8 + L * cs); ctx.stroke(); }
+  if (!K.ust) K.govde((g, a) => {
+    fanus(g, cx - 26, cy - 10, 52, 54, { a, tikac: { w: 20, h: 9 } });
+    g.sil(cx, cy - 8, 0, 1.8, 32, R3.celik, a, .9);
+    for (const y of [-1, 1]) yaprak(g, cx, cy + 8, L, th, y, { a, kal: 1.8, gen: 10 });
+    metalKure(g, cx, cy - 31, 7, { a, renk: 0xc8d6dd });
+  });
+  else if (!K.boyutlu) {
+    // kasa
+    yuvarlakDikdortgen(ctx, cx - 26, cy - 10, 52, 54, 8); ctx.fillStyle = "rgba(255,255,255,0.93)"; ctx.fill(); ctx.strokeStyle = GRI; ctx.lineWidth = 2.5; ctx.stroke();
+    // çubuk, topuz, yapraklar
+    ctx.strokeStyle = KOYU; ctx.lineWidth = 3.5; ctx.lineCap = "round";
+    ctx.beginPath(); ctx.moveTo(cx, cy - 24); ctx.lineTo(cx, cy + 8); ctx.stroke();
+    ctx.beginPath(); ctx.arc(cx, cy - 31, 7, 0, TAM); ctx.fillStyle = "#C9CED6"; ctx.fill(); ctx.stroke();
+    ctx.strokeStyle = KAHVE; ctx.lineWidth = 4.5;
+    for (const y of [-1, 1]) { ctx.beginPath(); ctx.moveTo(cx, cy + 8); ctx.lineTo(cx + y * L * sn, cy + 8 + L * cs); ctx.stroke(); }
+  }
   // yük ayrışması: topuzda (−), yapraklarda (+); toplam 0
   const q = elektroskopYuku(tepki);
   if (q.yapraklar > 0) {
@@ -153,8 +172,11 @@ function algilayici(ctx, cx, cy, tepki) {
 
 // ----- kafes -----
 function cizKafes(ctx, a, ayrisma) {
+  if (K.alt) return;
   kat(ctx, a, () => {
     const { cx, y0, y1, yari } = KAFES, x0 = cx - yari, x1 = cx + yari;
+    if (!K.ust) { K.govde((g, al) => kafes(g, x0, y0, x1, y1, GOZ, { a: al, derinlik: 44 })); return; }
+    if (K.boyutlu) return;
     ctx.fillStyle = "rgba(60,75,95,0.05)"; ctx.fillRect(x0, y0, 2 * yari, y1 - y0);
     ctx.strokeStyle = "#5B6573"; ctx.lineWidth = 1.5; ctx.lineCap = "butt";
     ctx.beginPath();
@@ -215,6 +237,7 @@ function kablo(ctx, cx, cy) {
   halka(12, "#D08A2C", KAHVE, 2.5); // iç iletken
 }
 function cizGunluk(ctx, a, w) {
+  if (!K.ust) return;
   kat(ctx, a, () => {
     ctx.fillStyle = "#FFFFFF"; ctx.fillRect(0, 0, w, 395);
     const kartlar = [{ cx: 100, ad: "Araba", f: araba }, { cx: 292.5, ad: "Mikrodalga", f: mikrodalga }, { cx: 485, ad: "Kablo", f: kablo }];
@@ -226,7 +249,13 @@ function cizGunluk(ctx, a, w) {
   });
 }
 
-export function ciz(ctx, w, h, kare) {
+export function ciz(ctx, w, h, kare, baslangic, ortam, alan, lab) {
+  const bg = ctx.createLinearGradient(w / 2, 0, w / 2, h); bg.addColorStop(0, etema.ust); bg.addColorStop(1, etema.alt);
+  ctx.fillStyle = bg; ctx.fillRect(0, 0, w, h);
+  katmanli(ctx, lab, (k, c) => { K = k; cizHepsi(c, w, h, kare); }, { taslak: true, alt: true });
+}
+
+function cizHepsi(ctx, w, h, kare) {
   const ad = kare.faz, p = kare.oynayanIlerleme ?? 1, d = durum(kare), i = kare.indeks;
   ctx.save();
   const girdi = i === 0 ? yumusat(pencere(p, 0, 0.5)) : 1; // setup: sahne belirir
@@ -248,7 +277,7 @@ export function ciz(ctx, w, h, kare) {
   if (ad === "inside" || ad === "daily") {
     const a = ad === "inside" ? pencere(p, 0.05, 0.3) : 1;
     etiket(ctx, "alan var", ACIK_X, 82, { renk: MOR, opaklik: a, sinirW: w });
-    etiket(ctx, "içte alan yok", KAFES.cx, 82, { renk: RENK.dogru, opaklik: a, sinirW: w });
+    etiket(ctx, "içte alan yok", KAFES.cx, 82, { renk: etema.yesil, opaklik: a, sinirW: w });
   }
   if (ad === "rearrange") {
     const a = pencere(p, 0.4, 0.7);

@@ -259,3 +259,118 @@ export const metalKure = (g, x, y, r, { renk = R3.celik, a = 1, z = 0 } = {}) =>
 
 /** Metal levha (kondansatör levhası, elektroskop yaprağı): w×h ekranda, derinlik z yönünde. */
 export const levha = (g, x, y, w, h, { derinlik = 40, renk = R3.celik, a = 1, z = 0 } = {}) => gorunur(a) && g.kutu(x, y, z, w, h, derinlik, renk, a, .85);
+
+// ---------- Elektrostatik (Elektriksel Kuvvet) cisimleri ----------
+// Yükler (+/−), alan çizgileri, oklar ve yazılar sahnelerde 2B üst katmanda kalır; aşağıdakiler yalnızca cisimlerdir.
+/** Elektrostatik 3B renkleri: ipek kumaş, ebonit, yalıtkan sap, tahta cetvel, altın yaprak, yüklü küre ve levha tonları. */
+export const R3E = {
+  ipek: 0xe4e8f1, ebonit: 0x3d4452, yalitkan: 0x5d5468, tahta: 0xead7a8, altin: 0xd9a441, taban: 0x6b5a4a,
+  arti: 0xe8877a, eksi: 0x78a5dc, levhaArti: 0xdcaaa2, levhaEksi: 0xa7bfd9, ekran: 0x173d2e,
+};
+
+/** Çubuk (cam, ebonit, plastik): (x0,y0)–(x1,y1) ekseninde, uçları yarım küre. cam: true → saydam cam. */
+export function cubuk(g, x0, y0, x1, y1, { r = 14, renk = null, a = 1, z = 0, cam = false, parlak = cam ? 1 : .55 } = {}) {
+  if (!gorunur(a)) return;
+  const c = renk ?? (cam ? 0xd5ebee : R3E.ebonit), aa = cam ? a * .7 : a;
+  const o = Math.round(Math.hypot(x1 - x0, y1 - y0) / r * 20) / 20;   // tek parça kapsül: saydamken ek yeri görünmez
+  const geo = g.tanimla(`kapsul${o}`, T => new T.CapsuleGeometry(1, Math.max(o, .01), 10, 32));
+  const m = g.nesne(geo, (x0 + x1) / 2, (y0 + y1) / 2, z, r, r, r, c, aa, parlak);
+  m.rotation.z = Math.atan2(x0 - x1, y0 - y1);
+  if (cam) m.renderOrder = 4;
+  return m;
+}
+
+/** Kumaş (ipek, yün): yumuşak, parlamayan yassı yastık; ekranda w×h, köşe r. */
+export function kumas(g, x, y, w, h, { r = 14, d = 22, renk = R3E.ipek, a = 1, z = 0 } = {}) {
+  if (!gorunur(a)) return;
+  yuvarlakKutu(g, x, y, w, h, r, d, renk, { a, z, parlak: .02 });
+}
+
+/** Yalıtkan sap: yUst'ten yAlt'a düşey ince çubuk ve altta yuvarlak taban (küreyi taşıyan ayak). */
+export function yalitkanSap(g, x, yUst, yAlt, { r = 5, taban = 24, a = 1, z = 0, renk = R3E.yalitkan } = {}) {
+  if (!gorunur(a)) return;
+  g.sil(x, (yUst + yAlt) / 2, z, r, yAlt - yUst, renk, a, .5);
+  if (taban > 0) g.sil(x, yAlt - 4, z, taban, 8, R3E.taban, a, .3);
+}
+
+/** Toprak bağlantısı simgesi: y'den başlayan, aşağı doğru kısalan üç metal çubuk (y, y+9, y+18). */
+export function toprak(g, x, y, { a = 1, z = 0 } = {}) {
+  if (!gorunur(a)) return;
+  for (const [dy, h] of [[0, 22], [9, 14], [18, 6]]) g.kutu(x, y + dy, z, 2 * h, 4, 10, R3.koyu, a, .5);
+}
+
+/** Yüklü noktasal cisim: işarete göre renkli gölgeli küre (işaret +/− üstte 2B çizilir). */
+export const yukKure = (g, x, y, r, isaret, { a = 1, z = 0 } = {}) =>
+  gorunur(a) && g.top(x, y, z, r, isaret > 0 ? R3E.arti : R3E.eksi, a, .6);
+
+/** Elektroskop yaprağı: (x, y) menteşe; düşeyle `aci` (rad) yapar, yon +1 sağa, −1 sola açılır. İnce altın levha. */
+export function yaprak(g, x, y, L, aci, yon, { kal = 2.4, gen = 18, a = 1, z = 0, renk = R3E.altin } = {}) {
+  if (!gorunur(a)) return;
+  const s = Math.sin(aci), c = Math.cos(aci);
+  donukKutu(g, x + yon * s * L / 2, y + c * L / 2, kal, L, gen, -yon * aci, renk, { a, z, parlak: .85 });
+}
+
+/** Cam fanus (elektroskop kabı): (x0,y0) sol üst, w×h; üstte yalıtkan tıkaç, altta taban. Saydam, içi görünür. */
+export function fanus(g, x0, y0, w, h, { a = 1, tikac = { w: 68, h: 22 } } = {}) {
+  if (!gorunur(a)) return;
+  const x = x0 + w / 2, r = w / 2;
+  const cam = g.nesne("cam", x, y0 + h / 2, 0, r, h, r * .55, 0x8ac5de, .2 * a, 1);
+  cam.renderOrder = 4;
+  for (const f of [-.82, .74]) g.kutu(x + f * r, y0 + h / 2, Math.sqrt(1 - f * f) * r * .55, r * .05, h - 8, .8, 0xffffff, a * .5).renderOrder = 6;
+  g.sil(x, y0 + 1, 0, r, 3, 0xcfe4ec, .35 * a, 1).renderOrder = 5;
+  const rt = r + Math.min(8, r * .12);
+  g.nesne("silindir", x, y0 + h - 3, 0, rt, 6, rt * .55, R3E.taban, a, .3);
+  if (tikac) g.kutu(x, y0 - tikac.h / 2 + 8, 0, tikac.w, tikac.h, tikac.w * .5, 0x707688, a, .3);
+}
+
+/** Tel örgü kafes (Faraday kafesi): ön yüz z=0'da (2B yüklerle hizalı), x0…x1 × y0…y1, göz aralığı `goz`; arkada çerçeve ve derinlik kenarları. */
+export function kafes(g, x0, y0, x1, y1, goz, { derinlik = 70, a = 1, renk = 0x7d8796, tel = .9, cerceve = 2.6 } = {}) {
+  if (!gorunur(a)) return;
+  const zA = -derinlik;
+  const kenar = [[x0, y0], [x1, y0], [x1, y1], [x0, y1], [x0, y0]];
+  for (let k = 1; k * goz < x1 - x0 - .5; k++) g.boru(x0 + k * goz, y0, x0 + k * goz, y1, 0, tel, renk, a, .7);
+  for (let k = 1; k * goz < y1 - y0 - .5; k++) g.boru(x0, y0 + k * goz, x1, y0 + k * goz, 0, tel, renk, a, .7);
+  kablo(g, kenar, { r: cerceve, renk: R3.koyu, a, parlak: .6 });
+  kablo(g, kenar, { r: cerceve * .7, renk: R3.koyu, a: a * .55, z: zA, parlak: .6 });
+  for (const [x, y] of kenar.slice(0, 4)) {
+    const m = g.sil(x, y, zA / 2, cerceve * .7, derinlik, R3.koyu, a * .55, .6);
+    m.rotation.x = P2;
+  }
+}
+
+/** İki geçişli çizim: önce cisimler (3B laboratuvarda; lab yoksa ya da 3B çizim başarısızsa 2B yedekleriyle), sonra üst katman
+ *  (yükler, alan çizgileri, oklar, yazılar). `sahne(k, c)` her geçişte baştan çağrılır; c çizilecek bağlamdır:
+ *    k.govde(f3, f2): cisim. f3(g, alfa) 3B çizer (alfa: o anki c.globalAlpha), f2() 2B yedeği çizer.
+ *    k.ust: true ise üst katman geçişidir (yalnızca bu geçişte 2B üst katman çizilmeli). k.boyutlu: cisimler 3B çizildi mi.
+ *  alt: true → en önce bir "alt" geçişi (k.alt true) yapılır: 3B cisimlerin ARKASINDA kalacak 2B çizimler (alan çizgileri, iz).
+ *  taslak: true → cisim geçişi 1×1'lik bir taslak tuvale çizilir (sahne her şeyi koşulsuz çizebilir; yalnızca k.govde
+ *    kayıtları kullanılır). Bu kipte 2B yedek (f2) çağrılmaz: sahne, k.boyutlu false iken cisimleri üst geçişte 2B çizer.
+ *  Dönüş: 3B çizildi mi. */
+let taslakBaglam = null;
+function taslakAl() {
+  if (!taslakBaglam) {
+    const t = typeof OffscreenCanvas !== "undefined" ? new OffscreenCanvas(1, 1) : Object.assign(document.createElement("canvas"), { width: 1, height: 1 });
+    taslakBaglam = t.getContext("2d");
+  }
+  return taslakBaglam;
+}
+export function katmanli(ctx, lab, sahne, { taslak = false, alt = false } = {}) {
+  const liste = [], c1 = taslak ? taslakAl() : ctx;
+  const yedek = (_f3, f2) => { if (!taslak) f2?.(); };
+  const k = { alt: false, ust: false, boyutlu: !!lab, govde: () => {} };
+  if (alt) { k.alt = true; ctx.save(); sahne(k, ctx); ctx.restore(); k.alt = false; }
+  k.govde = lab ? (f3) => { liste.push([f3, c1.globalAlpha]); } : yedek;
+  c1.save(); if (taslak) { c1.setTransform(1, 0, 0, 1, 0, 0); c1.globalAlpha = ctx.globalAlpha; }
+  sahne(k, c1); c1.restore();
+  let boyutlu = false;
+  if (lab) {
+    boyutlu = !!lab.ciz(ctx, g => { for (const [f, a] of liste) f(g, a); });
+    if (!boyutlu) {
+      k.boyutlu = false; k.govde = yedek;
+      if (!taslak) { ctx.save(); sahne(k, ctx); ctx.restore(); }
+    }
+  }
+  k.ust = true; k.govde = () => {};
+  ctx.save(); sahne(k, ctx); ctx.restore();
+  return boyutlu;
+}

@@ -5,7 +5,11 @@
 //      elektronlar toprağa gider; bağlantı kesilip çubuk uzaklaşınca küre (+) yüklü kalır ve yük yüzeye yayılır.
 // Yalnızca web: Swift karşılığı yok. Şekil dili: FizikDers/Content/assets/g11-elektrik-surtunme-dokunma.png ve
 // ...-etki-ile-yukleme.png (artı kırmızı, eksi mavi, sade daire dolgu). Her bölümde toplam yük sayacı vardır.
-import { RENK, yumusat, pencere, karistir, alfaRenk, yazi, yaziGenisligi, etiket, ok, yuvarlakDikdortgen } from "../anim/cizim.js";
+// Görünüş (Enerji ünitesi stili): cam çubuk, ipek kumaş, yalıtkan saplı metal küreler, ebonit çubuk, iletken küre ve toprak
+//   bağlantısı 3B laboratuvarda (elektrik3d.js); yükler, oklar, sayaçlar ve yazılar 2B üstte. WebGL yoksa aynı çizim 2B.
+import { yumusat, pencere, karistir, alfaRenk, yazi as yaziHam, yaziGenisligi, etiket as etiketHam, ok, yuvarlakDikdortgen } from "../anim/cizim.js";
+import { etema, R3, R3E, katmanli, cubuk, kumas, metalKure, yalitkanSap, kablo, toprak } from "../anim/elektrik3d.js";
+export { ekSahneKur } from "../anim/elektrik3d.js";
 
 export const fazlar = [
   { name: "rub", duration: 4.5 },
@@ -50,12 +54,15 @@ export function etkiSayac(ind, gnd) {
 }
 
 // ---------- Çizim ----------
-const MAVI = RENK.vurgu, KIRMIZI = RENK.kuvvet, GRI = "#6B7482", GRI_ACIK = "#F4F6F8";
+const MAVI = etema.guney, KIRMIZI = etema.kuzey, GRI = "#6B7482", GRI_ACIK = "#F4F6F8", KUVVET = etema.kuvvet;
 const TAM = Math.PI * 2;
+const yazi = (ctx, m, x, y, s = {}) => yaziHam(ctx, m, x, y, { renk: etema.yazi, ...s });
+const etiket = (ctx, m, x, y, s = {}) => etiketHam(ctx, m, x, y, { renk: etema.yazi, ...s });
+let K = null; // katmanli() geçişi: K.govde(3B, 2B) cisimler, K.ust üst katman
 const isaretli = (n) => (n > 0 ? `+${n}` : n < 0 ? `−${-n}` : "0");
 
 function yuk(ctx, x, y, isaret, alfa = 1, r = 9) {
-  if (!(alfa > 0)) return;
+  if (!(alfa > 0) || !K.ust) return;
   ctx.save(); ctx.globalAlpha *= alfa;
   const c = isaret > 0 ? KIRMIZI : MAVI;
   ctx.beginPath(); ctx.arc(x, y, r, 0, TAM); ctx.fillStyle = "#FFFFFF"; ctx.fill(); ctx.fillStyle = alfaRenk(c, 0.14); ctx.fill();
@@ -66,8 +73,8 @@ function yuk(ctx, x, y, isaret, alfa = 1, r = 9) {
   ctx.restore();
 }
 const kat = (ctx, a, f) => { if (!(a > 0)) return; ctx.save(); ctx.globalAlpha *= Math.min(a, 1); f(); ctx.restore(); };
-const baslik = (ctx, m) => { const g = yaziGenisligi(ctx, m, 20, true) + 16; etiket(ctx, m, 8 + g / 2, 24, { boyut: 20 }); };
-const sayacYaz = (ctx, w, m) => etiket(ctx, m, w / 2, 368, { sinirW: w });
+const baslik = (ctx, m) => { if (!K.ust) return; const g = yaziGenisligi(ctx, m, 20, true) + 16; etiket(ctx, m, 8 + g / 2, 24, { boyut: 20 }); };
+const sayacYaz = (ctx, w, m) => K.ust && etiket(ctx, m, w / 2, 368, { sinirW: w });
 const lerp2 = (a, b, t) => [karistir(a[0], b[0], t), karistir(a[1], b[1], t)];
 function bezier(p0, p1, p2, t) { const u = 1 - t; return [u * u * p0[0] + 2 * u * t * p1[0] + t * t * p2[0], u * u * p0[1] + 2 * u * t * p1[1] + t * t * p2[1]]; }
 /** Çoklu doğru parçası boyunca t (0…1) konumu (uzunlukla orantılı). */
@@ -78,8 +85,9 @@ function yol(noktalar, t) {
   for (let i = 0; i < uz.length; i++) { if (k <= uz[i] || i === uz.length - 1) return lerp2(noktalar[i], noktalar[i + 1], uz[i] ? Math.min(k / uz[i], 1) : 1); k -= uz[i]; }
   return noktalar[noktalar.length - 1];
 }
-function kure(ctx, x, y, r) {
-  ctx.beginPath(); ctx.arc(x, y, r, 0, TAM); ctx.fillStyle = GRI_ACIK; ctx.fill(); ctx.strokeStyle = GRI; ctx.lineWidth = 3; ctx.stroke();
+function kure(ctx, x, y, r, sap = 0) {
+  K.govde((g, a) => { metalKure(g, x, y, r, { a, renk: 0xc8d6dd }); if (sap) yalitkanSap(g, x, y + r - 4, y + r + sap, { a }); },
+    () => { ctx.beginPath(); ctx.arc(x, y, r, 0, TAM); ctx.fillStyle = GRI_ACIK; ctx.fill(); ctx.strokeStyle = GRI; ctx.lineWidth = 3; ctx.stroke(); });
 }
 
 // ----- Bölüm 1: sürtünme -----
@@ -88,12 +96,18 @@ function bolum1(ctx, w, rub, res) {
   const x0 = 150, W = 340, ySilk = 250, YUK = 100, YAS = 194, slot = (i) => x0 + W * (i + 0.5) / 4;
   const rodY = res > 0 ? karistir(YAS, YUK, yumusat(pencere(res, 0, 0.55))) : karistir(YUK, YAS, yumusat(pencere(rub, 0, 0.15)));
   const t = pencere(rub, 0.15, 1), dx = rub >= 1 ? 0 : 26 * Math.sin(TAM * 3 * t);
-  // ipek (sabit)
-  yuvarlakDikdortgen(ctx, x0, ySilk - 28, W, 56, 14); ctx.fillStyle = "#E8EEF6"; ctx.fill(); ctx.strokeStyle = GRI; ctx.lineWidth = 3; ctx.stroke();
-  // cam çubuk (sürtünürken yatay gidip gelir)
-  yuvarlakDikdortgen(ctx, x0 + dx, rodY - 28, W, 56, 14); ctx.fillStyle = GRI_ACIK; ctx.fill(); ctx.strokeStyle = GRI; ctx.lineWidth = 3; ctx.stroke();
-  yazi(ctx, "cam çubuk", 12, rodY, { renk: RENK.ikincilYazi, taban: "middle" });
-  yazi(ctx, "ipek kumaş", 12, ySilk, { renk: RENK.ikincilYazi, taban: "middle" });
+  // ipek (sabit) ve cam çubuk (sürtünürken yatay gidip gelir)
+  K.govde((g, a) => {
+    kumas(g, x0 + W / 2, ySilk, W, 56, { a });
+    cubuk(g, x0 + dx + 28, rodY, x0 + dx + W - 28, rodY, { r: 26, cam: true, a });
+  }, () => {
+    yuvarlakDikdortgen(ctx, x0, ySilk - 28, W, 56, 14); ctx.fillStyle = "#E8EEF6"; ctx.fill(); ctx.strokeStyle = GRI; ctx.lineWidth = 3; ctx.stroke();
+    yuvarlakDikdortgen(ctx, x0 + dx, rodY - 28, W, 56, 14); ctx.fillStyle = GRI_ACIK; ctx.fill(); ctx.strokeStyle = GRI; ctx.lineWidth = 3; ctx.stroke();
+  });
+  if (K.ust) {
+    yazi(ctx, "cam çubuk", 12, rodY, { renk: etema.ikincil, taban: "middle" });
+    yazi(ctx, "ipek kumaş", 12, ySilk, { renk: etema.ikincil, taban: "middle" });
+  }
   const gelen = [];
   for (let k = 0; k < N_SURTUNME; k++) {
     const u = yumusat(ucus(rub, surtunmeBas(k), SURTUNME_SURE));
@@ -104,10 +118,10 @@ function bolum1(ctx, w, rub, res) {
   for (const g of gelen) yuk(ctx, g[0], g[1], -1);
   // ayrılınca çekim okları
   const g = yumusat(pencere(res, 0.5, 1));
-  if (g > 0) {
+  if (g > 0 && K.ust) {
     const alt = rodY + 28;
-    ok(ctx, 450, alt + 6, 450, alt + 6 + 34 * g, { renk: RENK.kuvvet });
-    ok(ctx, 450, ySilk - 28 - 6, 450, ySilk - 28 - 6 - 34 * g, { renk: RENK.kuvvet });
+    ok(ctx, 450, alt + 6, 450, alt + 6 + 34 * g, { renk: KUVVET });
+    ok(ctx, 450, ySilk - 28 - 6, 450, ySilk - 28 - 6 - 34 * g, { renk: KUVVET });
     etiket(ctx, "çekim", 535, (alt + ySilk - 28) / 2, { opaklik: g, sinirW: w });
   }
   const s = surtunmeSayac(rub);
@@ -120,20 +134,22 @@ function bolum2(ctx, w, p) {
   const R = 62, cy = 185, A0 = 165, B0 = 420, AT = 231, BT = 355;
   const yak = yumusat(pencere(p, 0, 0.22)) * (1 - yumusat(pencere(p, 0.72, 1)));
   const ax = karistir(A0, AT, yak), bx = karistir(B0, BT, yak);
-  kure(ctx, ax, cy, R); kure(ctx, bx, cy, R);
-  yazi(ctx, "A", ax, cy - R - 14, { kalin: true, hiza: "center", renk: RENK.yazi });
-  yazi(ctx, "B", bx, cy - R - 14, { kalin: true, hiza: "center", renk: RENK.yazi });
+  kure(ctx, ax, cy, R, 86); kure(ctx, bx, cy, R, 86);
+  if (K.ust) {
+    yazi(ctx, "A", ax, cy - R - 14, { kalin: true, hiza: "center" });
+    yazi(ctx, "B", bx, cy - R - 14, { kalin: true, hiza: "center" });
+  }
   const slotA = (i) => [ax + 34 * Math.cos(i * Math.PI / 3), cy + 34 * Math.sin(i * Math.PI / 3)];
   const slotB = (j) => [bx + 30 * Math.cos(Math.PI / 3 + j * TAM / 3), cy + 30 * Math.sin(Math.PI / 3 + j * TAM / 3)];
   const temas = [(ax + bx) / 2, cy];
   const sayac = dokunmaSayac(p);
-  kat(ctx, 1 - yumusat(pencere(p, 0.3, 0.7)), () => yazi(ctx, "nötr", bx, cy, { hiza: "center", taban: "middle", renk: RENK.ikincilYazi }));
+  if (K.ust) kat(ctx, 1 - yumusat(pencere(p, 0.3, 0.7)), () => yazi(ctx, "nötr", bx, cy, { hiza: "center", taban: "middle", renk: etema.ikincil }));
   for (let i = 0; i < N_DOKUNMA; i++) {
     if (i % 2 === 0) { const c = slotA(i); yuk(ctx, c[0], c[1], -1); continue; }
     const j = (i - 1) / 2, u = yumusat(ucus(p, dokunmaBas(j), DOKUNMA_SURE));
     const c = bezier(slotA(i), temas, slotB(j), u); yuk(ctx, c[0], c[1], -1);
   }
-  kat(ctx, yumusat(pencere(p, 0.28, 0.4)) * (1 - yumusat(pencere(p, 0.7, 0.8))), () =>
+  if (K.ust) kat(ctx, yumusat(pencere(p, 0.28, 0.4)) * (1 - yumusat(pencere(p, 0.7, 0.8))), () =>
     yazi(ctx, "elektronlar A'dan B'ye geçer", w / 2, 300, { hiza: "center", renk: MAVI, kalin: true }));
   sayacYaz(ctx, w, `A ${isaretli(sayac.A)} · B ${isaretli(sayac.B)} · toplam ${isaretli(sayac.toplam)}`);
 }
@@ -152,21 +168,28 @@ function bolum3(ctx, w, ind, gnd, cut) {
   // çubuk: yaklaşır (induction), cutAway'de uzaklaşır
   const rodX = karistir(ROD_UZAK, ROD_YAKIN, yumusat(pencere(ind, 0, 0.55))) - (cut > 0 ? (ROD_YAKIN + 100) * yumusat(pencere(cut, 0.15, 0.6)) : 0);
   const rx = rodX - 20;
-  yuvarlakDikdortgen(ctx, rx, E_CY - 85, 40, 170, 10); ctx.fillStyle = alfaRenk(MAVI, 0.13); ctx.fill(); ctx.strokeStyle = MAVI; ctx.lineWidth = 3; ctx.stroke();
+  K.govde((g, a) => cubuk(g, rodX, E_CY - 65, rodX, E_CY + 65, { r: 20, renk: R3E.ebonit, a }), () => {
+    yuvarlakDikdortgen(ctx, rx, E_CY - 85, 40, 170, 10); ctx.fillStyle = alfaRenk(MAVI, 0.13); ctx.fill(); ctx.strokeStyle = MAVI; ctx.lineWidth = 3; ctx.stroke();
+  });
   for (let j = 0; j < 3; j++) yuk(ctx, rodX, E_CY - 52 + j * 52, -1);
-  yazi(ctx, "çubuk", rodX, E_CY + 108, { hiza: "center", renk: RENK.ikincilYazi });
+  if (K.ust) yazi(ctx, "çubuk", rodX, E_CY + 108, { hiza: "center", renk: etema.ikincil });
   kure(ctx, E_CX, E_CY, E_R);
   // toprak bağlantısı
   const telUc = ZEMIN_Y, telBas = E_CY + E_R;
-  const tel = (a, b) => { ctx.beginPath(); ctx.moveTo(E_CX, a); ctx.lineTo(E_CX, b); ctx.strokeStyle = RENK.ink; ctx.lineWidth = 3.5; ctx.lineCap = "round"; ctx.stroke(); };
+  const parcalar = [];
   const gTel = yumusat(pencere(gnd, 0, 0.2));
-  if (cut > 0) { const aralik = 20 * yumusat(pencere(cut, 0, 0.2)); tel(telBas, telBas + 16); tel(telBas + 16 + aralik, telUc); }
-  else if (gTel > 0) tel(telBas, karistir(telBas, telUc, gTel));
-  if (gnd > 0 || cut > 0) {
-    ctx.strokeStyle = RENK.ink; ctx.lineWidth = 3.5; ctx.lineCap = "round";
-    for (const [dy, h] of [[0, 22], [9, 14], [18, 6]]) { ctx.beginPath(); ctx.moveTo(E_CX - h, telUc + dy); ctx.lineTo(E_CX + h, telUc + dy); ctx.stroke(); }
-    yazi(ctx, "toprak", E_CX + 34, telUc + 9, { renk: RENK.ikincilYazi, taban: "middle" });
-  }
+  if (cut > 0) { const aralik = 20 * yumusat(pencere(cut, 0, 0.2)); parcalar.push([telBas - 6, telBas + 16], [telBas + 16 + aralik, telUc]); }
+  else if (gTel > 0) parcalar.push([telBas - 6, karistir(telBas, telUc, gTel)]);
+  const topr = gnd > 0 || cut > 0;
+  K.govde((g, a) => {
+    for (const [u, v] of parcalar) if (v - u > 1) kablo(g, [[E_CX, u], [E_CX, v]], { r: 2.6, renk: R3.bakir, parlak: .7, a });
+    if (topr) toprak(g, E_CX, telUc, { a });
+  }, () => {
+    ctx.strokeStyle = etema.yazi; ctx.lineWidth = 3.5; ctx.lineCap = "round";
+    for (const [u, v] of parcalar) { ctx.beginPath(); ctx.moveTo(E_CX, Math.max(u, telBas)); ctx.lineTo(E_CX, v); ctx.stroke(); }
+    if (topr) for (const [dy, h] of [[0, 22], [9, 14], [18, 6]]) { ctx.beginPath(); ctx.moveTo(E_CX - h, telUc + dy); ctx.lineTo(E_CX + h, telUc + dy); ctx.stroke(); }
+  });
+  if (topr && K.ust) yazi(ctx, "toprak", E_CX + 34, telUc + 9, { renk: etema.ikincil, taban: "middle" });
   // sabit iyonlar (soluk): nötr atom çiftleri; kalın olanlar net yüktür
   for (let j = 0; j < 3; j++) {
     for (const c of [solIyon(j), sagIyon(j)]) yuk(ctx, c[0], c[1], +1, 0.2);
@@ -196,7 +219,13 @@ function bolum3(ctx, w, ind, gnd, cut) {
   sayacYaz(ctx, w, m);
 }
 
-export function ciz(ctx, w, h, kare) {
+export function ciz(ctx, w, h, kare, baslangic, ortam, alan, lab) {
+  const bg = ctx.createLinearGradient(w / 2, 0, w / 2, h); bg.addColorStop(0, etema.ust); bg.addColorStop(1, etema.alt);
+  ctx.fillStyle = bg; ctx.fillRect(0, 0, w, h);
+  katmanli(ctx, lab, (k) => { K = k; cizBolumler(ctx, w, kare); });
+}
+
+function cizBolumler(ctx, w, kare) {
   const il = (ad) => kare.ilerleme(ad);
   // Bölümün ilk evresi oynarken önceki bölümün son hâli solar; yeni bölüm ilk %20'den sonra başlar.
   const ilk = (ad) => (kare.faz === ad ? pencere(il(ad), 0.2, 1) : il(ad));

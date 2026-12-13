@@ -3,7 +3,11 @@
 // *E* = *F*/*q*, bu yüzden test yükü 2 katına çıkınca *F* 2 katına çıkar, *E* değişmez. Uzaklık 2 katına çıkınca *E* 1/4, 3 katına
 // çıkınca 1/9 olur. Sonra alan çizgileri (+Q, −Q, dipol); çizgiler gerçek alan vektörünü izleyen RK2 çizgi izleyiciyle çizilir.
 // Yalnızca web: Swift karşılığı yok. Hesap yok, oran var.
-import { RENK, yumusat, pencere, karistir, alfaRenk, yazi, yaziGenisligi, zenginYazi, ok, yuvarlakDikdortgen, kesikli } from "../anim/cizim.js";
+// Görünüş (Enerji ünitesi stili): kaynak ve test yükleri 3B laboratuvarda gölgeli küre (elektrik3d.js; işaret 2B üstte);
+//   alan çizgileri, oklar, cetvel, etiketler 2B. 3B burada yalnızca yüklerin cismidir; WebGL yoksa aynı çizim 2B.
+import { RENK, yumusat, pencere, karistir, alfaRenk, yaziGenisligi, zenginYazi as zenginHam, ok, kesikli, yuvarlakDikdortgen } from "../anim/cizim.js";
+import { etema, katmanli, yukKure } from "../anim/elektrik3d.js";
+export { ekSahneKur } from "../anim/elektrik3d.js";
 
 export const fazlar = [
   { name: "setup", duration: 2 },
@@ -74,12 +78,22 @@ export function durumAd(ad, p) {
 }
 
 // ---------- Çizim ----------
-const KIRMIZI = RENK.kuvvet, MAVI = RENK.vurgu, MOR = RENK.elektrik, GRI = "#6B7482", TAM = Math.PI * 2;
+const KIRMIZI = etema.kuvvet, MAVI = etema.guney, MOR = etema.alan, GRI = "#6B7482", TAM = Math.PI * 2;
+const YUK_ARTI = etema.kuzey;
+const zenginYazi = (ctx, m, x, y, s = {}) => zenginHam(ctx, m, x, y, { renk: etema.yazi, ...s });
+let K = null; // katmanli() geçişi (taslak kipi): cisim geçişinde yalnızca yük küreleri kaydedilir
 
 function yuk(ctx, x, y, isaret, r, alfa = 1) {
   if (!(alfa > 0)) return;
   ctx.save(); ctx.globalAlpha *= alfa;
-  const c = isaret > 0 ? KIRMIZI : MAVI;
+  if (!K.ust) { K.govde((g, a) => yukKure(g, x, y, r, isaret, { a })); ctx.restore(); return; }
+  if (K.boyutlu) { // 3B kürenin üstüne beyaz işaret
+    ctx.beginPath(); ctx.moveTo(x - r * 0.5, y); ctx.lineTo(x + r * 0.5, y);
+    if (isaret > 0) { ctx.moveTo(x, y - r * 0.5); ctx.lineTo(x, y + r * 0.5); }
+    ctx.strokeStyle = "#FFFFFF"; ctx.lineWidth = r > 10 ? 3.2 : 2.6; ctx.lineCap = "round"; ctx.stroke(); ctx.restore();
+    return;
+  }
+  const c = isaret > 0 ? YUK_ARTI : MAVI;
   ctx.beginPath(); ctx.arc(x, y, r, 0, TAM); ctx.fillStyle = "#FFFFFF"; ctx.fill(); ctx.fillStyle = alfaRenk(c, 0.14); ctx.fill();
   ctx.strokeStyle = c; ctx.lineWidth = 2.4; ctx.stroke();
   ctx.beginPath(); ctx.moveTo(x - r * 0.5, y); ctx.lineTo(x + r * 0.5, y);
@@ -87,7 +101,7 @@ function yuk(ctx, x, y, isaret, r, alfa = 1) {
   ctx.lineCap = "round"; ctx.stroke(); ctx.restore();
 }
 const duz = (m) => m.replace(/\*/g, "");
-function zEtiket(ctx, m, x, y, { boyut = 20, renk = RENK.ink, opaklik = 1, sinirW = null } = {}) {
+function zEtiket(ctx, m, x, y, { boyut = 20, renk = etema.yazi, opaklik = 1, sinirW = null } = {}) {
   if (!(opaklik > 0)) return;
   ctx.save(); ctx.globalAlpha *= yumusat(opaklik);
   const g = yaziGenisligi(ctx, duz(m), boyut, true) + 16, yy = Math.round(boyut * 1.2) + 6;
@@ -137,7 +151,13 @@ function cizCizgiler(ctx, cizgi, goster, basYon, basAlfa, yukler) {
   }
 }
 
-export function ciz(ctx, w, h, kare) {
+export function ciz(ctx, w, h, kare, baslangic, ortam, alan, lab) {
+  const bg = ctx.createLinearGradient(w / 2, 0, w / 2, h); bg.addColorStop(0, etema.ust); bg.addColorStop(1, etema.alt);
+  ctx.fillStyle = bg; ctx.fillRect(0, 0, w, h);
+  katmanli(ctx, lab, (k, c) => { K = k; cizHepsi(c, w, h, kare); }, { taslak: true });
+}
+
+function cizHepsi(ctx, w, h, kare) {
   const il = (ad) => kare.ilerleme(ad), faz = kare.faz, p = kare.oynayanIlerleme ?? 1;
   const bas = (ad) => kare.basladi(ad);
   const idx = (ad) => kare.fazlar.findIndex((f) => f.name === ad);
