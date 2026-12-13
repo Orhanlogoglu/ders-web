@@ -1,6 +1,6 @@
 // Soru bankası (iPad: QuestionBankView / QuestionModeView): ünite seç → konu ve zorluk süz → soru sunumu.
 // Ekranda yalnızca doğrulanmış, zenginleştirme ve program dışı olmayan sorular görünür (content.js gorunur).
-import { soruDosyasi, gorunur, gorsel, altEtiketi } from "./content.js";
+import { soruDosyasi, gorunur, gorsel, altEtiketi, ekSorular } from "./content.js";
 import { satirIci, kac, paragraflar } from "./richtext.js";
 import { grafikHtml } from "./graph.js";
 import { soruSonucu, soruSonucuYaz } from "./state.js";
@@ -11,16 +11,24 @@ export const KALIP = { oncullu: "Öncüllü", sekilli: "Şekilli", grafikli: "Gr
 export const KAYNAK = { ozgun: "Özgün", osym: "ÖSYM tarzı" };
 export const DURUM = { yeni: "Çözmediklerim", yanlis: "Yanlışlarım", dogru: "Doğrularım" };
 const kaliplari = (q) => [q.statements?.length && "oncullu", q.figure && "sekilli", q.graph && "grafikli", (q.tags ?? []).some((t) => /^(seri|grup):/.test(t)) && "seri"].filter(Boolean);
+// Biçim: çoktan seçmeli (varsayılan), doğru-yanlış, açık uçlu (ikisi web'e özel: web/sorular-ek).
+export const BICIM = { coktan: "Çoktan seçmeli", dogruYanlis: "Doğru-yanlış", acikUclu: "Açık uçlu" };
+export const bicim = (q) => q.bicim ?? "coktan";
+/** İşaretin (çoktan seçmelide şık, doğru-yanlışta 0=Doğru 1=Yanlış) doğru olup olmadığı. */
+export const dogruMu = (q, i) => (bicim(q) === "dogruYanlis" ? (i === 0) === q.dogru : i === q.answerIndex);
+/** Cevap anahtarındaki harf. */
+export const anahtarHarf = (q) => (bicim(q) === "dogruYanlis" ? (q.dogru ? "D" : "Y") : bicim(q) === "acikUclu" ? "AU" : "ABCDE"[q.answerIndex]);
 const ROMEN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII"];
 
 /** Seçime uyan sorular: dosyalar verilen sırada (konular, sonra karma), her dosyada dosyadaki sırada. */
 export async function sorulariSec(bankaUnitesi, dosyalar, secim) {
-  const gelen = await Promise.all(dosyalar.map(async (ad) => ({ ad, d: await soruDosyasi(bankaUnitesi, ad) })));
+  const gelen = await Promise.all(dosyalar.map(async (ad) => ({ ad, d: await soruDosyasi(bankaUnitesi, ad), ek: await ekSorular(ad) })));
   const tum = [], sayilar = {}, altSayilar = {};
-  for (const { ad, d } of gelen) {
-    for (const q of d.questions) {
+  for (const { ad, d, ek } of gelen) {
+    for (const q of [...d.questions, ...ek]) {
       if (!(secim.disi ? q.verified && !q.enrichment : gorunur(q))) continue;
       if (secim.zorluk.size && !secim.zorluk.has(q.difficulty)) continue;
+      if (secim.bicim?.size && !secim.bicim.has(bicim(q))) continue;
       const alt = altEtiketi(q);
       if (secim.tur.size && !secim.tur.has(q.questionType)) continue;
       if (secim.kalip.size && !kaliplari(q).some((k) => secim.kalip.has(k))) continue;
@@ -30,7 +38,7 @@ export async function sorulariSec(bankaUnitesi, dosyalar, secim) {
         if (!secim.durum.has(dd)) continue;
       }
       if (secim.ara) {
-        const m = [q.story, q.stem, ...(q.statements ?? []), ...(q.options ?? [])].join(" ").toLocaleLowerCase("tr");
+        const m = [q.story, q.stem, q.ifade, ...(q.statements ?? []), ...(q.options ?? [])].join(" ").toLocaleLowerCase("tr");
         if (!secim.ara.toLocaleLowerCase("tr").split(/\s+/).every((k) => m.includes(k))) continue;
       }
       sayilar[ad] = (sayilar[ad] ?? 0) + 1;
@@ -46,7 +54,7 @@ export async function sorulariSec(bankaUnitesi, dosyalar, secim) {
 }
 
 const ozet = (q) => {
-  const m = (q.story || q.stem || "").replace(/<\/?u>|[*]|_\{|\}/g, "");
+  const m = (q.story || q.stem || q.ifade || "").replace(/<\/?u>|[*]|_\{|\}/g, "");
   return m.length > 150 ? m.slice(0, 148) + "…" : m;
 };
 const rozet = (q) => (ZORLUK[q.difficulty] ? `<span class="zorluk-rozeti ${ZORLUK[q.difficulty][1]}">${ZORLUK[q.difficulty][0]}</span>` : "");
@@ -64,6 +72,7 @@ export function listeHtml({ altlar = [], unite, konular, secim, sorular, etkinli
       <input type="search" class="suzgec-ara" placeholder="Sorularda ara…" value="${kac(secim.ara ?? "")}" aria-label="Sorularda ara">
       ${grup("Konu", `<div class="p-konular">${konular.map(konuOge).join("")}</div>`)}
       ${altlar.length ? grup("Alt başlık", `<div class="kapsullar">${dugme("alt", "", "Tümü", !secim.alt?.size)}${altlar.map((a) => dugme("alt", a.alt, a.ad, secim.alt?.has(a.alt), sorular.altSayilar?.[a.alt] ?? 0)).join("")}</div>`) : ""}
+      ${grup("Biçim", `<div class="kapsullar">${Object.entries(BICIM).map(([k, ad]) => dugme("bicim", k, ad, secim.bicim?.has(k))).join("")}</div>`)}
       ${grup("Zorluk", `<div class="kapsullar">${[1, 2, 3].map((z) => dugme("zorluk", z, ZORLUK[z][0], secim.zorluk.has(z))).join("")}</div>`)}
       ${grup("Tür", `<div class="kapsullar">${Object.entries(TUR).map(([k, ad]) => dugme("tur", k, ad, secim.tur.has(k))).join("")}</div>`)}
       ${grup("Kalıp", `<div class="kapsullar">${Object.entries(KALIP).map(([k, ad]) => dugme("kalip", k, ad, secim.kalip.has(k))).join("")}</div>`)}
@@ -78,7 +87,7 @@ export function listeHtml({ altlar = [], unite, konular, secim, sorular, etkinli
     const r = soruSonucu(s.q.id);
     const etiket = kaliplari(s.q).map((k) => `<span class="sk-kalip">${SEKIL_ADI[k]}</span>`).join("");
     return `<a class="kart soru-karti ${r === true ? "cozuldu" : r === false ? "yanlisti" : ""}" href="#/soru/${unite}/${i}">
-      <div class="sk-ust"><span class="rakam-rozeti dolu">${i + 1}</span>${rozet(s.q)}${TUR[s.q.questionType] ? `<small>${TUR[s.q.questionType]}</small>` : ""}<span class="sk-durum" aria-label="${r === true ? "Doğru çözüldü" : r === false ? "Yanlış cevaplandı" : ""}">${r === true ? "✓" : r === false ? "✗" : ""}</span></div>
+      <div class="sk-ust"><span class="rakam-rozeti dolu">${i + 1}</span>${rozet(s.q)}${bicim(s.q) !== "coktan" ? `<small>${BICIM[bicim(s.q)]}</small>` : TUR[s.q.questionType] ? `<small>${TUR[s.q.questionType]}</small>` : ""}<span class="sk-durum" aria-label="${r === true ? "Doğru çözüldü" : r === false ? "Yanlış cevaplandı" : ""}">${r === true ? "✓" : r === false ? "✗" : ""}</span></div>
       <p class="sk-ozet">${satirIci(ozet(s.q))}</p>${etiket ? `<div class="sk-alt">${etiket}</div>` : ""}</a>`;
   }).join("");
   return `<div class="banka-govde ${panelAcik ? "panel-acik" : ""}">${panel}
@@ -97,6 +106,9 @@ const kitapSoru = (s, no, bankaUnitesi, cevaplar, secilen) => {
   const sekil = q.figure ? `<figure class="soru-sekil"><img src="${gorsel(`questions/${bankaUnitesi}/${q.figure.file}`)}" alt="${kac(q.figure.alt ?? "")}" loading="lazy"></figure>` : "";
   let grafik = ""; if (q.graph) { try { grafik = `<div class="sk grafik-kart">${grafikHtml(q.graph)}</div>`; } catch { grafik = ""; } }
   const sec = secilen[q.id];
+  if (bicim(q) !== "coktan") return `<article class="kitap-soru kitap-ek" data-id="${kac(q.id)}"><a class="kitap-no" href="#/soru/${s.unite}/${no}" title="Tek soru">${no + 1}.</a>
+    <div class="kitap-metin">${q.story ? `<div class="soru-hikaye">${paragraflar(q.story)}</div>` : ""}${bicim(q) === "dogruYanlis" ? `<p class="soru-kok dy-ifade">${satirIci(q.ifade)}</p>` : `<p class="soru-kok">${satirIci(q.stem)}</p>`}${sekil}${grafik}
+    ${ekKontrolHtml(q, secilen, cevaplar)}</div></article>`;
   return `<article class="kitap-soru" data-id="${kac(q.id)}"><a class="kitap-no" href="#/soru/${s.unite}/${no}" title="Tek soru ve çözüm">${no + 1}.</a>
     <div class="kitap-metin">${q.story ? `<div class="soru-hikaye">${paragraflar(q.story)}</div>` : ""}${oncul}<p class="soru-kok">${satirIci(q.stem)}</p>${sekil}${grafik}
     <div class="kitap-sec">${q.options.map((o, i) => `<button class="kitap-secenek ${sec === i && !cevaplar && sec === q.answerIndex ? "" : ""} ${cevaplar || sec !== undefined ? (i === q.answerIndex ? "dogru" : sec === i ? "yanlis" : "") : ""}" ${sec !== undefined || cevaplar ? "disabled" : ""} data-soru="${kac(q.id)}" data-i="${i}"><b>${"ABCDE"[i]})</b><span>${satirIci(o)}</span></button>`).join("")}</div>${(q.solutionSteps ?? []).length ? `<button class="kitap-cozum" data-soru="${kac(q.id)}">Çözümü göster</button>` : ""}</div></article>`;
@@ -104,14 +116,68 @@ const kitapSoru = (s, no, bankaUnitesi, cevaplar, secilen) => {
 export function kitapHtml(sorular, { sayfa, adet, bankaUnitesi, baslik, cevaplar, secilen, unite }) {
   const toplamSayfa = Math.max(1, Math.ceil(sorular.length / adet)), p = Math.min(Math.max(0, sayfa), toplamSayfa - 1);
   const dilim = sorular.slice(p * adet, p * adet + adet);
-  const anahtar = cevaplar && dilim.length ? `<div class="kitap-anahtar"><b>Cevap anahtarı:</b> ${dilim.map((s, i) => `${p * adet + i + 1}-${"ABCDE"[s.q.answerIndex]}`).join(" · ")}</div>` : "";
+  const anahtar = cevaplar && dilim.length ? `<div class="kitap-anahtar"><b>Cevap anahtarı:</b> ${dilim.map((s, i) => `${p * adet + i + 1}-${anahtarHarf(s.q)}`).join(" · ")}</div>` : "";
   return { p, toplamSayfa, html: `<div class="kitap-sayfa"><header class="kitap-ust"><span>${satirIci(baslik)}</span><span>${dilim.length ? `${p * adet + 1}–${p * adet + dilim.length}` : ""}</span></header>
     <div class="kitap-sutunlar">${dilim.map((s, i) => kitapSoru({ ...s, unite }, p * adet + i, bankaUnitesi, cevaplar, secilen)).join("") || '<p class="bos">Seçime uyan soru yok.</p>'}</div>${anahtar}
     <footer class="kitap-alt">${p + 1}</footer></div>` };
 }
 
+/** Doğru-yanlış düğmeleri ya da açık uçlu yanıt kutusu + örnek yanıt + öz puanlama (durum `secilen` içinde tutulur). */
+export function ekKontrolHtml(q, secilen, cevaplar) {
+  if (bicim(q) === "dogruYanlis") {
+    const sec = secilen[q.id], acik = cevaplar || sec !== undefined, dogruIdx = q.dogru ? 0 : 1;
+    return `<div class="kitap-sec dy">${[["D", "Doğru"], ["Y", "Yanlış"]].map(([h, ad], i) => `<button class="kitap-secenek dy-dugme ${acik ? (i === dogruIdx ? "dogru" : sec === i ? "yanlis" : "") : ""}" ${acik ? "disabled" : ""} data-soru="${kac(q.id)}" data-i="${i}"><b>(${h})</b><span>${ad}</span></button>`).join("")}</div>
+      <p class="dy-gerekce ${acik ? "" : "gizli"}" role="status"><strong>${q.dogru ? "Doğru." : "Yanlış."}</strong> ${satirIci(q.gerekce ?? "")}</p>`;
+  }
+  const goster = cevaplar || secilen[`g:${q.id}`];
+  const toplam = (q.puanlama ?? []).reduce((t, x) => t + x.puan, 0);
+  const aldi = (q.puanlama ?? []).reduce((t, x, i) => t + (+secilen[`p:${q.id}:${i}`] || 0), 0);
+  return `<textarea class="acik-yanit" rows="5" data-soru="${kac(q.id)}" placeholder="Yanıtınızı kendi cümlelerinizle yazın…" aria-label="Yanıtınız">${kac(secilen[`y:${q.id}`] ?? "")}</textarea>
+    <div class="acik-denetim"><button class="dugme acik-goster" data-soru="${kac(q.id)}">${goster ? "Örnek yanıtı gizle" : "Örnek yanıtı göster"}</button></div>
+    <div class="acik-ornek ${goster ? "" : "gizli"}"><h4>Örnek yanıt</h4><div>${paragraflar(q.ornekYanit ?? "")}</div>
+      <h4>Öz değerlendirme <small>(${toplam} puan)</small></h4><p class="etk-ipucu">Yanıtınızı ölçütlerle karşılaştırın, her ölçüt için aldığınız puanı seçin.</p>
+      ${(q.puanlama ?? []).map((x, i) => `<label class="acik-olcut"><span>${satirIci(x.olcut)}</span><select data-soru="${kac(q.id)}" data-i="${i}" aria-label="${kac(x.olcut)} puanı">${Array.from({ length: x.puan + 1 }, (_, p) => `<option value="${p}" ${+secilen[`p:${q.id}:${i}`] === p ? "selected" : ""}>${p} / ${x.puan}</option>`).join("")}</select></label>`).join("")}
+      <p class="acik-toplam" role="status">Toplam: <b>${aldi}</b> / ${toplam}</p></div>`;
+}
+
+/** Açık uçlu etkileşimi (yazdıkça kaydeder; örnek yanıt ve puan yerinde güncellenir); doğru-yanlış için `dyKendi` ile tıklamayı da bağlar. */
+export function ekBaglan(kok, sorular, secilen, { dyKendi = false } = {}) {
+  const bul = (id) => sorular.find((q) => q.id === id);
+  kok.querySelectorAll(".acik-yanit").forEach((t) => t.addEventListener("input", () => { secilen[`y:${t.dataset.soru}`] = t.value; }));
+  kok.querySelectorAll(".acik-goster").forEach((b) => b.addEventListener("click", () => {
+    const id = b.dataset.soru, ac = !secilen[`g:${id}`];
+    secilen[`g:${id}`] = ac;
+    b.textContent = ac ? "Örnek yanıtı gizle" : "Örnek yanıtı göster";
+    b.closest(".kitap-metin, .soru-kart-buyuk, .soru-sag")?.querySelector(".acik-ornek")?.classList.toggle("gizli", !ac);
+  }));
+  kok.querySelectorAll(".acik-olcut select").forEach((s) => s.addEventListener("change", () => {
+    const id = s.dataset.soru, q = bul(id); if (!q) return;
+    secilen[`p:${id}:${s.dataset.i}`] = +s.value;
+    const toplam = q.puanlama.reduce((t, x) => t + x.puan, 0), aldi = q.puanlama.reduce((t, x, i) => t + (+secilen[`p:${id}:${i}`] || 0), 0);
+    s.closest(".acik-ornek").querySelector(".acik-toplam b").textContent = aldi;
+    soruSonucuYaz(id, aldi * 2 >= toplam); // yarıdan fazla puan = "doğru" sayılır (Doğrularım/Yanlışlarım)
+  }));
+  if (dyKendi) kok.querySelectorAll(".dy-dugme").forEach((b) => b.addEventListener("click", () => {
+    const id = b.dataset.soru, q = bul(id), i = +b.dataset.i; if (!q || secilen[id] !== undefined) return;
+    secilen[id] = i; soruSonucuYaz(id, dogruMu(q, i));
+    const di = q.dogru ? 0 : 1;
+    kok.querySelectorAll(`.dy-dugme[data-soru="${id}"]`).forEach((x, j) => { x.disabled = true; x.classList.toggle("dogru", j === di); x.classList.toggle("yanlis", j === i && i !== di); });
+    kok.querySelector(".dy-gerekce")?.classList.remove("gizli");
+  }));
+}
+
 /** Tek soru: öykü, öncüller, kök, görsel/grafik, seçenekler; işaretleyince doğru/yanlış, çözüm adım adım. */
+const _ekDurum = {}; // tek soru ekranında doğru-yanlış/açık uçlu durumu (sayfa gezinince korunur)
 export function soruHtml(q, bankaUnitesi) {
+  if (bicim(q) !== "coktan") {
+    const sekil = q.figure ? `<figure class="soru-sekil"><img src="${gorsel(`questions/${bankaUnitesi}/${q.figure.file}`)}" alt="${kac(q.figure.alt ?? "")}" loading="lazy"></figure>` : "";
+    let grafik = ""; if (q.graph) { try { grafik = `<div class="sk grafik-kart">${grafikHtml(q.graph)}</div>`; } catch { grafik = ""; } }
+    const gorseller = sekil || grafik ? `<div class="soru-gorseller ${sekil && grafik ? "cift" : ""}">${sekil}${grafik}</div>` : "";
+    return `<div class="soru-ikili"><section class="soru-kart-buyuk"><div class="soru-ust">${rozet(q)}<span class="soru-tur">${BICIM[bicim(q)]}</span></div>
+      ${q.story ? `<div class="soru-hikaye">${paragraflar(q.story)}</div>` : ""}
+      <p class="soru-kok">${satirIci(bicim(q) === "dogruYanlis" ? q.ifade : q.stem)}</p>${gorseller}</section>
+      <div class="soru-sag kitap-metin">${ekKontrolHtml(q, _ekDurum, false)}</div></div>`;
+  }
   const oncul = q.statements?.length
     ? `<ul class="onculler">${q.statements.map((t, i) => `<li><b>${ROMEN[i] ?? i + 1}.</b><span>${satirIci(t)}</span></li>`).join("")}</ul>` : "";
   // Şekil solda (soruyla birlikte), grafik sağda (seçeneklerin üstünde); ikisi de varsa ikisi de gösterilir.
@@ -135,6 +201,10 @@ export function soruHtml(q, bankaUnitesi) {
 
 /** Soru ekranının etkileşimi; { ileri, geri } kancası döner (ok tuşları önce çözüm adımlarını açar/kapatır). */
 export function soruBaglan(kok, q) {
+  if (bicim(q) !== "coktan") {
+    ekBaglan(kok, [q], _ekDurum, { dyKendi: true });
+    return { ileri: () => false, geri: () => false, temizle() {} };
+  }
   const secenekler = [...kok.querySelectorAll(".secenek")];
   const geri = kok.querySelector(".soru-geri");
   const dugme_ = kok.querySelector('[data-islem="cozum"]');

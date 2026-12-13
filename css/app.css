@@ -706,9 +706,29 @@ table.adimli tr.simdiki td:first-child { box-shadow: inset 4px 0 0 var(--vurgu);
   body.yazdirma .kitap-no { color: #000; text-decoration: none; }
   body.yazdirma .kitap-soru { margin-bottom: 8mm; }
   body.yazdirma .kitap-metin .soru-sekil img { max-height: 55mm; }
+  body.yazdirma .dy-dugme { border-color: #000; }
+  body.yazdirma .dy-dugme.dogru { background: none; font-weight: 700; }
+  body.yazdirma .acik-yanit { min-height: 38mm; border: 1px solid #000; resize: none; }
+  body.yazdirma .acik-denetim, body.yazdirma .acik-olcut select { display: none; }
 }
 
 .kitap-secenek:disabled { cursor: default; opacity: 1; color: inherit; }
+
+/* Doğru-yanlış ve açık uçlu (web/sorular-ek) */
+.kitap-ek .dy-ifade { font-weight: 500; }
+.kitap-sec.dy { display: flex; gap: .6em; flex-wrap: wrap; margin-top: .4em; }
+.kitap-secenek.dy-dugme { align-items: center; padding: .3em .8em; border: 1px solid var(--kenar); }
+.kitap-secenek.dy-dugme b { border: 1.5px solid currentColor; border-radius: 6px; padding: 0 .35em; font-size: .9em; }
+.dy-gerekce { margin: .5em 0 0; padding: .4em .6em; border-left: 3px solid var(--vurgu); background: rgba(0,0,0,.03); border-radius: 0 6px 6px 0; }
+.dy-gerekce.gizli, .acik-ornek.gizli { display: none; }
+.acik-yanit { width: 100%; box-sizing: border-box; margin-top: .5em; padding: .5em .6em; border: 1px solid var(--kenar); border-radius: 8px; font: inherit; resize: vertical; background: #fff; }
+.acik-denetim { margin: .4em 0; }
+.acik-ornek { margin-top: .4em; padding: .5em .7em; border: 1px dashed var(--kenar); border-radius: 8px; background: rgba(0,0,0,.02); }
+.acik-ornek h4 { margin: .3em 0; }
+.acik-olcut { display: flex; justify-content: space-between; align-items: center; gap: .8em; padding: .2em 0; }
+.acik-olcut select { font: inherit; }
+.acik-toplam { margin: .4em 0 0; }
+
 
 /* sayfa görünümü: alt gezinme ve çözüm penceresi */
 .kitap-cozum { margin-top: .4em; padding: .15em .7em; border: 1px solid var(--kenar); border-radius: 999px; background: #fff; font: inherit; font-size: .85em; color: var(--vurgu); cursor: pointer; }

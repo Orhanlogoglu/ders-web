@@ -1,0 +1,421 @@
+{
+  "konu": "g11-kuvvet-ve-hareket-iki-boyutta-sabit-ivmeli-hareket",
+  "sorular": [
+    {
+      "id": "g11-kuvvet-ve-hareket-iki-boyutta-sabit-ivmeli-hareket-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:yatay"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.11.1.3"
+      ],
+      "verified": true,
+      "story": "Elif, yatay bir masanın kenarından bir bilyeyi yatay doğrultuda fırlatıyor ve bilye yere düşüyor. Hava direnci önemsenmiyor.",
+      "ifadeler": [
+        {
+          "ifade": "Bilye havadayken hızının yatay bileşeni sabit kalır.",
+          "dogru": true,
+          "gerekce": "Yatayda kuvvet yoktur; yatay bileşen değişmez."
+        },
+        {
+          "ifade": "Bilye daha büyük bir hızla fırlatılırsa yere daha erken çarpar.",
+          "dogru": false,
+          "gerekce": "Düşme süresini yalnızca düşey hareket belirler. Yatay hız artsa da süre aynı kalır; bilye yalnızca daha uzağa düşer."
+        },
+        {
+          "ifade": "Bilyenin ivmesi havadayken her an düşey ve aşağı yönlüdür; büyüklüğü *g*'dir.",
+          "dogru": true,
+          "gerekce": "Bilyeye yalnızca yer çekimi etki eder; ivme yatay bileşeni olmayan, sabit *g* ivmesidir."
+        }
+      ]
+    },
+    {
+      "id": "g11-kuvvet-ve-hareket-iki-boyutta-sabit-ivmeli-hareket-dy2",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:egik"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.11.1.3"
+      ],
+      "verified": true,
+      "story": "Deniz, düz bir sahada topu yerden yatayla 37° açı yapacak biçimde atıyor. Hava direnci önemsenmiyor.",
+      "ifadeler": [
+        {
+          "ifade": "Top en yüksek noktasındayken hızı bir an sıfır olur.",
+          "dogru": false,
+          "gerekce": "Tepe noktasında yalnızca düşey bileşen sıfırdır; yatay bileşen sabit kaldığından top durmaz ve hızı yatay bileşene eşittir."
+        },
+        {
+          "ifade": "Top en yüksek noktasındayken hızının düşey bileşeni sıfırdır.",
+          "dogru": true,
+          "gerekce": "Çıkarken düşey bileşen her saniye 10 m/s azalır; tepede sıfır olur, sonra yön değiştirir."
+        },
+        {
+          "ifade": "Top en yüksek noktasındayken ivmesi sıfırdır.",
+          "dogru": false,
+          "gerekce": "Topa yer çekimi her an etki eder; ivme tepe noktasında da düşey, aşağı yönlü ve 10 m/s²'dir."
+        }
+      ]
+    },
+    {
+      "id": "g11-kuvvet-ve-hareket-iki-boyutta-sabit-ivmeli-hareket-dy3",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:yatay"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.11.1.3"
+      ],
+      "verified": true,
+      "ifade": "Aynı yükseklikten biri serbest bırakılan, öteki yatay doğrultuda fırlatılan iki cisim yere aynı anda çarpar (hava direnci önemsenmez).",
+      "dogru": true,
+      "gerekce": "İkisinin de düşey hareketi aynıdır: ilk düşey hızı sıfır, ivmesi *g*. Süreyi düşey hareket belirler."
+    },
+    {
+      "id": "g11-kuvvet-ve-hareket-iki-boyutta-sabit-ivmeli-hareket-dy4",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:yatay"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.11.1.3"
+      ],
+      "verified": true,
+      "ifade": "Yatay atılan bir cismin yere çarptığı andaki sürati, ilk sürate eşittir.",
+      "dogru": false,
+      "gerekce": "Yere çarparken düşey bileşen de vardır. Sürat, yatay ve düşey bileşenlerden bulunur ve ilk süratten büyüktür."
+    },
+    {
+      "id": "g11-kuvvet-ve-hareket-iki-boyutta-sabit-ivmeli-hareket-dy5",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:yatay"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.11.1.3"
+      ],
+      "verified": true,
+      "ifade": "Yatay atışta cismin havada kaldığı süre iki katına çıkarsa yatay yer değiştirmesi de iki katına çıkar (yatay hız aynı kalır).",
+      "dogru": true,
+      "gerekce": "Yatayda hız sabittir: *x* = *v*ₓ · *t*. *v*ₓ aynıyken *x*, *t* ile doğru orantılıdır."
+    },
+    {
+      "id": "g11-kuvvet-ve-hareket-iki-boyutta-sabit-ivmeli-hareket-dy6",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:egik"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.11.1.3"
+      ],
+      "verified": true,
+      "ifade": "Yerden atılıp yine aynı yüksekliğe düşen bir topun yükselme süresi, alçalma süresine eşittir.",
+      "dogru": true,
+      "gerekce": "Düşey hareket simetriktir: çıkış ve iniş aynı sürer; uçuş süresi çıkış süresinin iki katıdır."
+    },
+    {
+      "id": "g11-kuvvet-ve-hareket-iki-boyutta-sabit-ivmeli-hareket-dy7",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:bilesenler"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.11.1.3"
+      ],
+      "verified": true,
+      "ifade": "Bir hızın büyüklüğü, yatay ve düşey bileşenlerinin büyüklüklerinin toplamına eşittir.",
+      "dogru": false,
+      "gerekce": "Bileşenler dik olduğundan *v*² = *v*ₓ² + *v*ᵧ² olur. Örneğin 8 m/s ve 6 m/s bileşenli hız 14 m/s değil, 10 m/s'dir."
+    },
+    {
+      "id": "g11-kuvvet-ve-hareket-iki-boyutta-sabit-ivmeli-hareket-dy8",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:bilesenler"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.11.1.3"
+      ],
+      "verified": true,
+      "ifade": "İlk sürat sabit tutulup atış açısı 0°'den 90°'ye doğru artırıldıkça ilk hızın yatay bileşeni küçülür.",
+      "dogru": true,
+      "gerekce": "Yatay bileşen *v*₀·cos *θ*'dır ve *θ* büyüdükçe cos *θ* azalır; 90°'de sıfır olur."
+    },
+    {
+      "id": "g11-kuvvet-ve-hareket-iki-boyutta-sabit-ivmeli-hareket-dy9",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:temel"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.11.1.3"
+      ],
+      "verified": true,
+      "ifade": "Hava direnci önemsenmezse kütlesi büyük cisim, aynı yükseklikten bırakılan küçük kütleli cisimden daha erken yere çarpar.",
+      "dogru": false,
+      "gerekce": "Yere yakın her cisim aynı *g* ivmesiyle düşer; düşme süresi kütleye bağlı değildir."
+    },
+    {
+      "id": "g11-kuvvet-ve-hareket-iki-boyutta-sabit-ivmeli-hareket-dy10",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:temel"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.11.1.3"
+      ],
+      "verified": true,
+      "ifade": "Düşey yukarı atılan bir cismin ivmesi yükselirken aşağı yönlü, alçalırken yukarı yönlüdür.",
+      "dogru": false,
+      "gerekce": "İvme her an aşağı yönlü ve 10 m/s²'dir. Yükselirken hız yukarı, ivme aşağı olduğundan cisim yavaşlar; alçalırken ikisi de aşağı olduğundan hızlanır."
+    },
+    {
+      "id": "g11-kuvvet-ve-hareket-iki-boyutta-sabit-ivmeli-hareket-dy11",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:farkli"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.11.1.3"
+      ],
+      "verified": true,
+      "ifade": "Düz raylarda sabit hızla giden bir trenin içinde düşey yukarı atılan top, yerdeki gözlemciye göre düz bir çizgi boyunca yükselip alçalır.",
+      "dogru": false,
+      "gerekce": "Top trenin yatay hızını da taşır. Yerdeki gözlemci eğri bir yörünge görür; yalnızca trendeki kişiye göre top düşey çizgide gider."
+    },
+    {
+      "id": "g11-kuvvet-ve-hareket-iki-boyutta-sabit-ivmeli-hareket-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:yatay"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.11.1.3"
+      ],
+      "verified": true,
+      "figure": {
+        "file": "g11-kuvvet-ve-hareket-iki-boyutta-sabit-ivmeli-hareket-q04.svg",
+        "alt": "Yatay bir masa. Sol kenarın hemen dışında serbest bırakılacak K bilyesi, sağ kenarda sağa doğru yatay hız okuyla fırlatılacak L bilyesi. İki bilye aynı yükseklikte."
+      },
+      "stem": "Şekildeki K bilyesi serbest bırakılırken aynı anda L bilyesi yatay doğrultuda fırlatılıyor; hava direnci önemsenmiyor. Hangisinin önce yere çarpacağını tahmin ediniz ve tahmininizin nedenini açıklayınız.",
+      "ornekYanit": "İkisi yere aynı anda çarpar. Düşeyde ikisinin de ilk hızı sıfırdır ve ikisine de yalnızca yer çekimi etki eder; düşey hareketleri aynıdır. L'nin yatay hızı yalnızca onu daha uzağa taşır, düşme süresini değiştirmez.",
+      "puanlama": [
+        {
+          "olcut": "Yere aynı anda çarpacaklarını söylüyor.",
+          "puan": 2
+        },
+        {
+          "olcut": "Düşey hareketlerinin aynı olduğunu (ilk düşey hız sıfır, ikisinde de ivme *g*) gerekçe olarak belirtiyor.",
+          "puan": 2
+        },
+        {
+          "olcut": "Yatay hızın yalnızca L'nin yatay yer değiştirmesini (menzilini) artırdığını, düşme süresini değiştirmediğini söylüyor.",
+          "puan": 2
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g11-kuvvet-ve-hareket-iki-boyutta-sabit-ivmeli-hareket-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:yatay"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.11.1.3"
+      ],
+      "verified": true,
+      "story": "Selin, yerden 1,8 m yüksekteki bir masanın kenarından bir bilyeyi yatay doğrultuda 8 m/s hızla fırlatıyor. Hava direnci önemsenmiyor, *g* = 10 m/s².",
+      "stem": "Bilyenin havada kalma süresini, masanın kenarından yatayda ne kadar uzağa düştüğünü ve yere çarpma süratini adım adım hesaplayınız.",
+      "ornekYanit": "Düşey: 1,8 = ½ · 10 · *t*² → *t* = 0,6 s. Yatay: *x* = 8 · 0,6 = 4,8 m. Yere çarparken düşey bileşen 10 · 0,6 = 6 m/s, yatay bileşen 8 m/s; sürat = √(8² + 6²) = 10 m/s.",
+      "puanlama": [
+        {
+          "olcut": "Süreyi yalnızca düşey hareketten buluyor: *t* = 0,6 s.",
+          "puan": 2
+        },
+        {
+          "olcut": "Yatay uzaklığı *x* = *v*ₓ · *t* = 4,8 m buluyor.",
+          "puan": 2
+        },
+        {
+          "olcut": "Çarpma anındaki düşey bileşeni 6 m/s buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Bileşenlerden sürati 10 m/s buluyor.",
+          "puan": 2
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "sqrt(8**2 + (10*0.6)**2)",
+        "expected": 10
+      }
+    },
+    {
+      "id": "g11-kuvvet-ve-hareket-iki-boyutta-sabit-ivmeli-hareket-au3",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:egik"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.11.1.3"
+      ],
+      "verified": true,
+      "figure": {
+        "file": "g11-kuvvet-ve-hareket-iki-boyutta-sabit-ivmeli-hareket-q06.svg",
+        "alt": "Yerdeki topun yanında yatayla 37° açı yapan mavi hız oku ve 20 m/s yazısı. Topun izleyeceği eğri yol kesik çizgiyle çizilmiş."
+      },
+      "story": "Mert, şekildeki gibi topu yerden 20 m/s ilk hızla yatayla 37° açı yapacak biçimde atıyor. Hava direnci önemsenmiyor; sin 37° = 0,6, cos 37° = 0,8, *g* = 10 m/s².",
+      "stem": "İlk hızın bileşenlerini, topun tepe noktasına çıkış süresini ve yere düştüğü noktanın atış noktasına yatay uzaklığını adım adım bulunuz; ayrıca tepe noktasındaki hızını söyleyiniz.",
+      "ornekYanit": "Bileşenler: yatay 20 · 0,8 = 16 m/s, düşey 20 · 0,6 = 12 m/s. Çıkış süresi 12 / 10 = 1,2 s; uçuş süresi 2,4 s. Uzaklık: 16 · 2,4 = 38,4 m. Tepede düşey bileşen sıfırdır, hız yalnızca yatay bileşendir: 16 m/s.",
+      "puanlama": [
+        {
+          "olcut": "İlk hızı bileşenlerine ayırıyor: 16 m/s ve 12 m/s.",
+          "puan": 2
+        },
+        {
+          "olcut": "Çıkış süresini 1,2 s, uçuş süresini 2,4 s buluyor.",
+          "puan": 2
+        },
+        {
+          "olcut": "Yatay uzaklığı 38,4 m buluyor.",
+          "puan": 2
+        },
+        {
+          "olcut": "Tepe noktasındaki hızı 16 m/s (yatay) olarak veriyor.",
+          "puan": 2
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "20*0.8*2*(20*0.6)/10",
+        "expected": 38.4
+      }
+    },
+    {
+      "id": "g11-kuvvet-ve-hareket-iki-boyutta-sabit-ivmeli-hareket-au4",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:egik"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.11.1.3"
+      ],
+      "verified": true,
+      "story": "Kaan, yerden eğik atılan bir topun en yüksek noktasında hızının sıfır olduğunu, çünkü topun orada bir an durduğunu söylüyor. Hava direnci önemsenmiyor.",
+      "stem": "Kaan'ın söylediği doğru mudur? Hızın bileşenlerine dayanarak nedenini açıklayınız.",
+      "ornekYanit": "Doğru değildir. Tepe noktasında yalnızca hızın düşey bileşeni sıfırdır. Yatayda kuvvet olmadığından yatay bileşen atıştaki değerinde kalır; top yatay doğrultuda ilerlemeyi sürdürür ve hızı yatay bileşene eşittir.",
+      "puanlama": [
+        {
+          "olcut": "Kaan'ın yanıldığını söylüyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Tepede düşey bileşenin sıfır olduğunu belirtiyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Yatay bileşenin sabit kaldığını, çünkü yatayda kuvvet olmadığını söylüyor.",
+          "puan": 2
+        },
+        {
+          "olcut": "Tepedeki hızın yatay bileşene eşit olduğunu söylüyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g11-kuvvet-ve-hareket-iki-boyutta-sabit-ivmeli-hareket-au5",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:bilesenler"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.11.1.3"
+      ],
+      "verified": true,
+      "story": "Ayla, bir topu yerden 25 m/s ilk hızla yatayla 53° açı yapacak biçimde atıyor; sin 53° = 0,8, cos 53° = 0,6. Arkadaşı bileşenlerin toplamının hıza eşit olması gerektiğini düşünüyor.",
+      "stem": "İlk hızın yatay ve düşey bileşenlerini bulunuz; bileşenlerin büyüklüklerinin toplamının 25 m/s etmemesinin nedenini açıklayınız.",
+      "ornekYanit": "Yatay: 25 · 0,6 = 15 m/s; düşey: 25 · 0,8 = 20 m/s. Bileşenler birbirine dik vektörlerdir; büyüklükleri değil vektörleri toplanır. Dik bileşenlerin bileşkesi √(15² + 20²) = 25 m/s olur; 15 + 20 = 35 m/s değildir.",
+      "puanlama": [
+        {
+          "olcut": "Yatay bileşeni 15 m/s buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Düşey bileşeni 20 m/s buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Bileşenlerin dik olduğunu, büyüklüklerinin doğrudan toplanmayacağını belirtiyor.",
+          "puan": 2
+        },
+        {
+          "olcut": "√(15² + 20²) = 25 m/s ile hızı doğruluyor.",
+          "puan": 2
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "sqrt(15**2 + 20**2)",
+        "expected": 25
+      }
+    },
+    {
+      "id": "g11-kuvvet-ve-hareket-iki-boyutta-sabit-ivmeli-hareket-au6",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:temel"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.11.1.3"
+      ],
+      "verified": true,
+      "story": "Berk, düşey yukarı atılan bir topun en yüksek noktasında hızının sıfır olduğunu gördüğü için ivmesinin de orada sıfır olması gerektiğini düşünüyor. Hava direnci önemsenmiyor.",
+      "stem": "Berk'in düşüncesi doğru mudur? Topun hızı ve ivmesi arasındaki farkı belirterek açıklayınız.",
+      "ornekYanit": "Doğru değildir. Topa yer çekimi her an etki eder; ivme tepe noktasında da aşağı yönlü ve 10 m/s²'dir. Hız her saniye 10 m/s azalır ve tepede bir an sıfır olur, ama hızın sıfır olması ivmenin sıfır olduğu anlamına gelmez; hızın yönü değişirken ivme aynı kalır.",
+      "puanlama": [
+        {
+          "olcut": "İvmenin tepede de sıfır olmadığını söylüyor.",
+          "puan": 2
+        },
+        {
+          "olcut": "İvmenin aşağı yönlü ve 10 m/s² olduğunu belirtiyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Hızın sıfır olmasıyla ivmenin sıfır olmasının aynı şey olmadığını açıklıyor (hız yön değiştirir).",
+          "puan": 2
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    }
+  ]
+}

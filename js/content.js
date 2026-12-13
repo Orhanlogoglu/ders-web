@@ -62,6 +62,24 @@ export const konu = (id) => {
   return konuOnbellek.get(id);
 };
 /** Soru bankası dosyası: konu kimliği ya da "karma" (ünite karma testi). */
+// Yalnız web'de olan ek soru biçimleri (doğru-yanlış, açık uçlu): web/sorular-ek/<konu>.json → { konu, sorular: [...] }.
+// `ifadeler` taşıyan doğru-yanlış grubu, ortak `story` ile tek tek ifadelere açılır (kimlik: <grup>.<n>).
+const _ek = new Map();
+export function ekSorular(ad) {
+  if (!_ek.has(ad)) {
+    _ek.set(ad, (async () => {
+      let d;
+      try { const r = await fetch(new URL(`../sorular-ek/${ad}.json`, import.meta.url)); if (!r.ok) return []; d = await r.json(); } catch { return []; }
+      const out = [];
+      for (const x of d.sorular ?? []) {
+        if (x.bicim === "dogruYanlis" && Array.isArray(x.ifadeler)) x.ifadeler.forEach((e, k) => out.push({ ...x, id: `${x.id}.${k + 1}`, ifade: e.ifade, dogru: e.dogru, gerekce: e.gerekce, ifadeler: undefined, grup: x.id }));
+        else out.push(x);
+      }
+      return out;
+    })());
+  }
+  return _ek.get(ad);
+}
 export const soruDosyasi = (bankaUnitesi, ad) => getir(`questions/${bankaUnitesi}/${ad}.json`);
 /** Ekranda görünen banka soruları: doğrulanmış, zenginleştirme ve program dışı olmayanlar (QuestionBankBrowse.isVisible). */
 export const gorunur = (q) => q.verified && !q.enrichment && !q.beyondProgram;
