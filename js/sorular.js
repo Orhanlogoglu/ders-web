@@ -54,7 +54,7 @@ export async function sorulariSec(bankaUnitesi, dosyalar, secim) {
 }
 
 const ozet = (q) => {
-  const m = (q.story || q.stem || q.ifade || "").replace(/<\/?u>|[*]|_\{|\}/g, "");
+  const m = ((bicim(q) === "dogruYanlis" ? q.ifade : "") || q.story || q.stem || "").replace(/<\/?u>|[*]|_\{|\}/g, "");
   return m.length > 150 ? m.slice(0, 148) + "…" : m;
 };
 const rozet = (q) => (ZORLUK[q.difficulty] ? `<span class="zorluk-rozeti ${ZORLUK[q.difficulty][1]}">${ZORLUK[q.difficulty][0]}</span>` : "");
@@ -100,14 +100,14 @@ export function listeHtml({ altlar = [], unite, konular, secim, sorular, etkinli
 
 
 /** Basılı soru bankası gibi sayfa görünümü: sayfada birkaç soru, iki sütun, yakınlaştırma. */
-const kitapSoru = (s, no, bankaUnitesi, cevaplar, secilen) => {
+const kitapSoru = (s, no, bankaUnitesi, cevaplar, secilen, hikayeGoster = true) => {
   const q = s.q;
   const oncul = q.statements?.length ? `<ul class="onculler">${q.statements.map((t, i) => `<li><b>${ROMEN[i] ?? i + 1}.</b><span>${satirIci(t)}</span></li>`).join("")}</ul>` : "";
   const sekil = q.figure ? `<figure class="soru-sekil"><img src="${gorsel(`questions/${bankaUnitesi}/${q.figure.file}`)}" alt="${kac(q.figure.alt ?? "")}" loading="lazy"></figure>` : "";
   let grafik = ""; if (q.graph) { try { grafik = `<div class="sk grafik-kart">${grafikHtml(q.graph)}</div>`; } catch { grafik = ""; } }
   const sec = secilen[q.id];
   if (bicim(q) !== "coktan") return `<article class="kitap-soru kitap-ek" data-id="${kac(q.id)}"><a class="kitap-no" href="#/soru/${s.unite}/${no}" title="Tek soru">${no + 1}.</a>
-    <div class="kitap-metin">${q.story ? `<div class="soru-hikaye">${paragraflar(q.story)}</div>` : ""}${bicim(q) === "dogruYanlis" ? `<p class="soru-kok dy-ifade">${satirIci(q.ifade)}</p>` : `<p class="soru-kok">${satirIci(q.stem)}</p>`}${sekil}${grafik}
+    <div class="kitap-metin">${q.story && hikayeGoster ? `<div class="soru-hikaye">${paragraflar(q.story)}</div>` : ""}${bicim(q) === "dogruYanlis" ? `<p class="soru-kok dy-ifade">${satirIci(q.ifade)}</p>` : `<p class="soru-kok">${satirIci(q.stem)}</p>`}${sekil}${grafik}
     ${ekKontrolHtml(q, secilen, cevaplar)}</div></article>`;
   return `<article class="kitap-soru" data-id="${kac(q.id)}"><a class="kitap-no" href="#/soru/${s.unite}/${no}" title="Tek soru ve çözüm">${no + 1}.</a>
     <div class="kitap-metin">${q.story ? `<div class="soru-hikaye">${paragraflar(q.story)}</div>` : ""}${oncul}<p class="soru-kok">${satirIci(q.stem)}</p>${sekil}${grafik}
@@ -118,7 +118,7 @@ export function kitapHtml(sorular, { sayfa, adet, bankaUnitesi, baslik, cevaplar
   const dilim = sorular.slice(p * adet, p * adet + adet);
   const anahtar = cevaplar && dilim.length ? `<div class="kitap-anahtar"><b>Cevap anahtarı:</b> ${dilim.map((s, i) => `${p * adet + i + 1}-${anahtarHarf(s.q)}`).join(" · ")}</div>` : "";
   return { p, toplamSayfa, html: `<div class="kitap-sayfa"><header class="kitap-ust"><span>${satirIci(baslik)}</span><span>${dilim.length ? `${p * adet + 1}–${p * adet + dilim.length}` : ""}</span></header>
-    <div class="kitap-sutunlar">${dilim.map((s, i) => kitapSoru({ ...s, unite }, p * adet + i, bankaUnitesi, cevaplar, secilen)).join("") || '<p class="bos">Seçime uyan soru yok.</p>'}</div>${anahtar}
+    <div class="kitap-sutunlar">${dilim.map((s, i) => kitapSoru({ ...s, unite }, p * adet + i, bankaUnitesi, cevaplar, secilen, !(i > 0 && s.q.grup && dilim[i - 1].q.grup === s.q.grup))).join("") || '<p class="bos">Seçime uyan soru yok.</p>'}</div>${anahtar}
     <footer class="kitap-alt">${p + 1}</footer></div>` };
 }
 
