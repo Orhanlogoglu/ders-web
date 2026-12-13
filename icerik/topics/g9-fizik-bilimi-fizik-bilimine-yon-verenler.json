@@ -141,6 +141,38 @@
     },
     {
       "type": "steps",
+      "title": "Galileo: eğik düzlemde ölçüm",
+      "steps": [
+        "Teleskopla Ay'daki dağlar ve Jüpiter'in dört uydusu gözlenir.",
+        "Top eğik düzlemde yuvarlanır; inerken hızlanır.",
+        "Eşit zaman aralıklarında yollar 1 : 3 : 5 : 7 oranında artar.",
+        "Gözlem, deney, ölçüm ve matematik birleşir."
+      ],
+      "webScene": {
+        "scene": "galileoInclinedPlane",
+        "beats": [
+          {
+            "phase": "scope",
+            "caption": "Teleskopla Ay'daki dağlar ve Jüpiter'in dört uydusu gözlenir."
+          },
+          {
+            "phase": "roll",
+            "caption": "Top eğik düzlemde yuvarlanır; inerken hızlanır."
+          },
+          {
+            "phase": "measure",
+            "caption": "Eşit zaman aralıklarında yollar 1 : 3 : 5 : 7 oranında artar."
+          },
+          {
+            "phase": "result",
+            "caption": "Gözlem, deney, ölçüm ve matematik birleşir."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
       "title": "Isaac Newton",
       "steps": [
         "**Dönemi:** 17. ve 18. yüzyıllarda İngiltere'de yaşadı; Galileo'nun ve öncekilerin çalışmalarından yararlandı.",
@@ -149,6 +181,38 @@
         "**Çalışma biçimi:** Gözlem ve deneylerden genel yasalara ulaştı; yasalarını matematikle ifade etti.",
         "**Etkisi:** Yerdeki ve gökteki hareketleri aynı yasalarla açıkladı; yasaları bugün de mühendislikte kullanılır."
       ]
+    },
+    {
+      "type": "steps",
+      "title": "Newton: prizma deneyi",
+      "steps": [
+        "Karanlık odanın deliğinden giren beyaz ışık prizmaya gelir.",
+        "Prizma ışığı renklere ayırır: mor en çok, kırmızı en az sapar.",
+        "Ters çevrilmiş prizma renkleri yeniden beyaz ışığa birleştirir.",
+        "Renkler beyaz ışığın içindedir; Newton bunu deneyle gösterdi."
+      ],
+      "webScene": {
+        "scene": "newtonPrism",
+        "beats": [
+          {
+            "phase": "beam",
+            "caption": "Karanlık odanın deliğinden giren beyaz ışık prizmaya gelir."
+          },
+          {
+            "phase": "split",
+            "caption": "Prizma ışığı renklere ayırır: mor en çok, kırmızı en az sapar."
+          },
+          {
+            "phase": "recombine",
+            "caption": "Ters çevrilmiş prizma renkleri yeniden beyaz ışığa birleştirir."
+          },
+          {
+            "phase": "result",
+            "caption": "Renkler beyaz ışığın içindedir; Newton bunu deneyle gösterdi."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "imageText",

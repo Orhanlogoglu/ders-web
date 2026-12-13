@@ -211,7 +211,9 @@ function cubuklar(ctx, p, sx, sy, sw, sh) {
       for (const b of liste) { const hh = segment(b.deger); ctx.fillStyle = b.renk; ctx.fillRect(x, y - hh, gen, hh); y -= hh; }
     } else { ctx.fillStyle = liste.find((b) => b.ad === ad).renk; ctx.fillRect(x, yTaban - yuksek, gen, yuksek); }
     ctx.restore();
-    zenginYazi(ctx, ad, x + gen / 2, yTaban + 4 + 18, { boyut: 20, renk: RENK.yazi, hiza: "center", taban: "middle" });
+    // "Toplam" sütun genişliğinden uzun: son sütunda sağa hizalı, tuval kenarında kırpılmasın
+    if (parcalar) zenginYazi(ctx, ad, x + gen, yTaban + 4 + 18, { boyut: 20, renk: RENK.yazi, hiza: "right", taban: "middle" });
+    else zenginYazi(ctx, ad, x + gen / 2, yTaban + 4 + 18, { boyut: 20, renk: RENK.yazi, hiza: "center", taban: "middle" });
   };
   liste.forEach((b, i) => sutunCiz(i, b.ad, b.deger, false));
   sutunCiz(liste.length, "Toplam", toplam, true);
