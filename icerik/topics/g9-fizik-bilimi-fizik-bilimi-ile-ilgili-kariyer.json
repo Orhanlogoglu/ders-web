@@ -146,10 +146,46 @@
       ]
     },
     {
-      "type": "imageText",
-      "title": "Kariyer yol haritası",
-      "image": "g9-fizik-bilimi-kariyer-yol-haritasi.png",
-      "body": ""
+      "type": "steps",
+      "title": "Kurumdan mesleğe: kariyer yol haritası",
+      "steps": [
+        "TENMAK: nükleer teknoloji ve enerji → nükleer fizik → nükleer enerji mühendisi, fizikçi.",
+        "MTA: maden ve jeotermal arama → elektromanyetizma, termodinamik → jeofizik mühendisi.",
+        "ASELSAN: radar ve haberleşme → elektromanyetizma → elektrik-elektronik mühendisi.",
+        "TUA, ESA, NASA: uydu ve roket → mekanik, termodinamik → uzay mühendisi.",
+        "Bir meslek birçok alt daldan yararlanır; bir alt dal birçok meslekte kullanılır.",
+        "Yol: merak; lise (fizik, matematik, kulüp, proje); üniversite; deneyim (staj, yarışma); meslek."
+      ],
+      "webScene": {
+        "scene": "careerMap",
+        "beats": [
+          {
+            "phase": "tenmak",
+            "caption": "TENMAK: nükleer teknoloji ve enerji → nükleer fizik → nükleer enerji mühendisi, fizikçi."
+          },
+          {
+            "phase": "mta",
+            "caption": "MTA: maden ve jeotermal arama → elektromanyetizma, termodinamik → jeofizik mühendisi."
+          },
+          {
+            "phase": "aselsan",
+            "caption": "ASELSAN: radar ve haberleşme → elektromanyetizma → elektrik-elektronik mühendisi."
+          },
+          {
+            "phase": "space",
+            "caption": "TUA, ESA, NASA: uydu ve roket → mekanik, termodinamik → uzay mühendisi."
+          },
+          {
+            "phase": "overlap",
+            "caption": "Bir meslek birçok alt daldan yararlanır; bir alt dal birçok meslekte kullanılır."
+          },
+          {
+            "phase": "roadmap",
+            "caption": "Yol: merak; lise (fizik, matematik, kulüp, proje); üniversite; deneyim (staj, yarışma); meslek."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",

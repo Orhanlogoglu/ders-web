@@ -106,9 +106,10 @@ function kisiSerit(ctx, i, a, vurgu, tp) {
   const g = yumusat(tp), sol = vurgu ? 1 : 0.5;
   ctx.save(); ctx.globalAlpha = a * (vurgu ? 1 : 0.7);
   cizgi(ctx, xa, AY, karistir(xa, xb, g), AY, k.renk, vurgu ? 12 : 9);
-  cizgi(ctx, xm, AY + (k.ust ? -8 : 8), xm, k.ust ? AY - 26 : AY + 52, k.renk, 2.5);
+  const xe = Math.min(Math.max(xm, 60), W - 55);  // etiketin x'i; sınırda dikme etikete doğru eğilir
+  cizgi(ctx, k.isaret ? xYil(k.isaret) : xm, AY + (k.ust ? -8 : 8), xe, k.ust ? AY - 26 : AY + 52, k.renk, 2.5);
   ctx.beginPath(); ctx.arc(k.isaret ? xYil(k.isaret) : xm, AY, vurgu ? 9 : 7, 0, 2 * Math.PI); ctx.fillStyle = k.renk; ctx.fill(); ctx.lineWidth = 2.5; ctx.strokeStyle = "#FFFFFF"; ctx.stroke();
-  yazi(ctx, k.ad, Math.min(Math.max(xm, 60), W - 55), ya, { boyut: 20, kalin: true, renk: k.renk, hiza: "center" });
+  yazi(ctx, k.ad, xe, ya, { boyut: 20, kalin: true, renk: k.renk, hiza: "center" });
   ctx.restore(); void sol;
 }
 
