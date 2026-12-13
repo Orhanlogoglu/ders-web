@@ -222,12 +222,21 @@
     },
     {
       "type": "steps",
-      "title": "Türkiye'den ve İslam dünyasından fizikçiler",
+      "title": "İslam dünyasından bilim insanları",
       "steps": [
         "**Cezeri (12.–13. yüzyıl):** Su gücüyle çalışan otomatik makineler ve saatler tasarladı; tasarımlarını 1206'da yazdığı kitapta çizimleriyle anlattı.",
+        "**Farabi (9.–10. yüzyıl):** İhsâü'l-Ulûm adlı eserinde bilimleri sınıflandırdı; optik ve müzik de bu sınıflandırmada yer alır. Müzik üzerine eserinde sesin tizlik ve pestliğini, aralıkları inceledi. Boşluk (vakum) üzerine yazdığı risalede, boşluğu öne süren açıklamaları gözlemlerle tartıştı.",
+        "**İbn-i Sina (yaklaşık 980–1037):** Hareketi inceledi; fırlatılan cisimde hareketi sürdüren “meyl” (itki) adını verdiği bir etkinin bulunduğunu öne sürdü. Işığın hızı ne kadar büyük olursa olsun sonlu olduğunu savundu.",
+        "**Ortak yön:** Gözlemi ve düşünceyi sınıflandırdı, tasarladı, tartıştı; eserleri sonraki araştırmacılara yol gösterdi."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Türkiye'den fizikçiler",
+      "steps": [
         "**Feza Gürsey (1921–1992):** İstanbul'da doğan Türk fizikçi; temel parçacıkların simetrilerini matematikle (grup kuramıyla) inceledi. Türkiye'de ve ABD'de araştırma yaptı.",
         "**Asım Orhan Barut (1926–1994):** Malatya doğumlu Türk fizikçi; elektrodinamik ve temel parçacıklar üzerine kuramsal çalışmalar yaptı, ABD'de Colorado Üniversitesi'nde çalıştı.",
-        "**Ortak yön:** Her biri gözlemi ya da düşünceyi ölçüm, çizim ya da matematikle ifade etti; çalışmaları sonraki araştırmacılara yol gösterdi.",
+        "**Ortak yön:** İkisi de doğayı matematikle ifade etti ve çalışmalarını uluslararası bilim topluluğuyla paylaştı.",
         "**Soru:** Bu bilim insanlarının bakış açısı ve çalışma biçimi öteki bilim insanlarınınkiyle nasıl benzeşir?"
       ]
     },
