@@ -138,7 +138,13 @@
     {
       "type": "simulation",
       "title": "Simülasyon: kızakta hangi alt dallar var?",
-      "simulation": "energyConservation"
+      "simulation": "energyConservation",
+      "webSim": {
+        "simulation": "energyConservation",
+        "start": {
+          "subBranchLabels": true
+        }
+      }
     },
     {
       "type": "steps",

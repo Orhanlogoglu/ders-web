@@ -4,10 +4,15 @@
 // Web'e uyarlama: Swift'te sağ paneldeki çubuklar ve h/v göstergeleri tuvalin sağ sütununa çizilir (okumalar() yerel durumu
 // göremediği için); kızak sürüklenebilir (tutulurken durur, bırakılınca kaldığı yerden sürer); "Oynat/Duraklat" ortak düğmedir.
 import { RENK, alfaRenk, yazi, zenginYazi, nicelikTR, sayiTR, yuvarlakDikdortgen, ok } from "../anim/cizim.js";
+import { R3 } from "../anim/elektrik3d.js";
+import { arkaPlan, pistGovde, kizak3 } from "../anim/pist3d.js";
+export { ekSahneKur } from "../anim/elektrik3d.js";
 
 export const ayarlar = [
   { id: "releaseHeight", ad: "Bırakma yüksekliği *h*₀", min: 5, max: 20, adim: 1, varsayilan: 20, birim: "m", ondalik: 0 },
   { id: "friction", ad: "Sürtünme", tur: "anahtar", varsayilan: false },
+  // Slayt `webSim.start: { subBranchLabels: true }` ile açar; ayarlar listesinde görünmez (varsayılan kapalı).
+  { id: "subBranchLabels", ad: "Alt dal etiketleri", tur: "anahtar", varsayilan: false, gorunurmu: () => false },
 ];
 export const zamanli = true;
 export const formuller = ["m = 40 kg · g = 10 m/s²"];
@@ -111,10 +116,11 @@ export function isaretci(tur, x, y, durum) {
 }
 
 // ---- Çizim ----
-function sahne(ctx, p) {
+function sahne(ctx, p, lab, etiketler) {
   const e = esleme(p), L = p.L;
   const yaziRenk = RENK.yazi, ikincil = RENK.ikincil, izgara = RENK.izgara, potansiyel = RENK.uyari, hizRenk = RENK.hiz;
 
+  arkaPlan(ctx, 640, 420);
   // Yükseklik çizgileri ve etiketleri
   for (let h = 0; h <= p.H; h += 5) {
     ctx.save();
@@ -123,28 +129,36 @@ function sahne(ctx, p) {
     yazi(ctx, nicelikTR(h, "m", 0), e.sol - 12, e.sy(h), { boyut: 20, renk: ikincil, hiza: "right", taban: "middle", kalin: true });
   }
 
-  // Pist ve altı
-  const yol = new Path2D();
-  const N = 120;
-  for (let i = 0; i <= N; i++) { const x = -L + 2 * L * i / N; (i === 0 ? yol.moveTo : yol.lineTo).call(yol, e.sx(x), e.sy(p.yuk(x))); }
-  const zemin = new Path2D(yol);
-  zemin.lineTo(e.sx(L), e.sy(-1)); zemin.lineTo(e.sx(-L), e.sy(-1)); zemin.closePath();
-  ctx.fillStyle = alfaRenk(ikincil, 0.12); ctx.fill(zemin);
-  ctx.strokeStyle = yaziRenk; ctx.lineWidth = 4; ctx.lineCap = "round"; ctx.lineJoin = "round"; ctx.stroke(yol);
+  // Pist ve altı: 3B blok (lab yoksa ya da 3B çizim başarısızsa 2B yedek)
+  const x = p.x, temas = [e.sx(x), e.sy(p.yuk(x))], aci = -Math.atan(p.egim(x));
+  const kw = 3.2 * e.olcek, kh = 1.6 * e.olcek;
+  const boyutlu = lab?.ciz(ctx, (g) => {
+    pistGovde(g, L, e.sx, e.sy, (u) => p.yuk(u), -1);
+    kizak3(g, temas[0], temas[1], aci, kw, kh, R3.koyu);
+  });
+  if (!boyutlu) {
+    const yol = new Path2D();
+    const N = 120;
+    for (let i = 0; i <= N; i++) { const u = -L + 2 * L * i / N; (i === 0 ? yol.moveTo : yol.lineTo).call(yol, e.sx(u), e.sy(p.yuk(u))); }
+    const zemin = new Path2D(yol);
+    zemin.lineTo(e.sx(L), e.sy(-1)); zemin.lineTo(e.sx(-L), e.sy(-1)); zemin.closePath();
+    ctx.fillStyle = alfaRenk(ikincil, 0.12); ctx.fill(zemin);
+    ctx.strokeStyle = yaziRenk; ctx.lineWidth = 4; ctx.lineCap = "round"; ctx.lineJoin = "round"; ctx.stroke(yol);
+  }
 
   // Bırakma yüksekliği
   ctx.save(); ctx.setLineDash([10, 8]); ctx.strokeStyle = alfaRenk(potansiyel, 0.8); ctx.lineWidth = 2;
   ctx.beginPath(); ctx.moveTo(e.sx(-L), e.sy(p.h0)); ctx.lineTo(e.sx(L), e.sy(p.h0)); ctx.stroke(); ctx.restore();
   zenginYazi(ctx, "*h*₀", e.sx(L) - 6, e.sy(p.h0) - 6, { boyut: 20, renk: potansiyel, hiza: "right", taban: "bottom", kalin: true });
 
-  // Kızak: pistin teğetine göre döndürülmüş
-  const x = p.x, temas = [e.sx(x), e.sy(p.yuk(x))], aci = -Math.atan(p.egim(x));
-  const kw = 3.2 * e.olcek, kh = 1.6 * e.olcek;
-  ctx.save(); ctx.translate(temas[0], temas[1]); ctx.rotate(aci);
-  yuvarlakDikdortgen(ctx, -kw / 2, -kh - 4, kw, kh, kh * 0.3); ctx.fillStyle = yaziRenk; ctx.fill();
-  ctx.beginPath(); ctx.moveTo(-kw / 2 - 6, -2); ctx.lineTo(kw / 2, -2); ctx.quadraticCurveTo(kw / 2 + 12, -2, kw / 2 + 10, -kh * 0.6);
-  ctx.strokeStyle = yaziRenk; ctx.lineWidth = 3; ctx.lineCap = "round"; ctx.stroke();
-  ctx.restore();
+  // Kızak (2B yedek): pistin teğetine göre döndürülmüş
+  if (!boyutlu) {
+    ctx.save(); ctx.translate(temas[0], temas[1]); ctx.rotate(aci);
+    yuvarlakDikdortgen(ctx, -kw / 2, -kh - 4, kw, kh, kh * 0.3); ctx.fillStyle = yaziRenk; ctx.fill();
+    ctx.beginPath(); ctx.moveTo(-kw / 2 - 6, -2); ctx.lineTo(kw / 2, -2); ctx.quadraticCurveTo(kw / 2 + 12, -2, kw / 2 + 10, -kh * 0.6);
+    ctx.strokeStyle = yaziRenk; ctx.lineWidth = 3; ctx.lineCap = "round"; ctx.stroke();
+    ctx.restore();
+  }
 
   // Yükseklik ölçüsü
   const yuk = p.yuk(x);
@@ -163,6 +177,15 @@ function sahne(ctx, p) {
     const uz = hiz / 20 * 150;
     ok(ctx, mx, my, mx + yon * Math.cos(aci) * uz, my + yon * Math.sin(aci) * uz, { renk: hizRenk, kalinlik: 4, hale: false });
   }
+
+  // Alt dal etiketleri (isteğe bağlı): Mekanik hep, Termodinamik yalnız sürtünme açıkken
+  etiketler.forEach(([ust, alt], i) => {
+    const y = 62 + i * 70;
+    yuvarlakDikdortgen(ctx, e.sx(0) - 130, y - 26, 260, 58, 10); ctx.fillStyle = alfaRenk("#FFFFFF", 0.92); ctx.fill();
+    ctx.strokeStyle = alfaRenk(i ? RENK.kuvvet : RENK.vurgu, 0.8); ctx.lineWidth = 2; ctx.stroke();
+    yazi(ctx, ust, e.sx(0), y - 10, { boyut: 20, kalin: true, renk: i ? RENK.kuvvet : RENK.vurgu, hiza: "center", taban: "middle" });
+    yazi(ctx, alt, e.sx(0), y + 14, { boyut: 20, renk: RENK.yazi, hiza: "center", taban: "middle" });
+  });
 }
 
 /** EnergyBarsView: Ep, Ek, (Isı) ve bileşenlerin üst üste konduğu "Toplam" sütunu. */
@@ -200,7 +223,12 @@ export function ciz(ctx, w, h, durum) {
   if (dt > 0 && !y.tutuyor && !durum.azHareket) p.adim(dt);
   y.sonT = durum.t;
 
-  sahne(ctx, p);
+  const etiketler = [];
+  if (durum.deger.subBranchLabels) {
+    etiketler.push(["Mekanik:", "kuvvet ve hareket"]);
+    if (p.f > 0) etiketler.push(["Termodinamik:", "sürtünme ısıya dönüşüyor"]);
+  }
+  sahne(ctx, p, durum.lab, etiketler);
   const bx = 430, bw = w - bx - 4;
   cubuklar(ctx, p, bx, 8, bw, 290);
   // h ve v göstergeleri (sağ sütun altı)

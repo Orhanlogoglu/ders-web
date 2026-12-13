@@ -6,6 +6,9 @@
 // Canlandırma gerçek zamanlıdır; süre iniş süresidir (≈ 2,0–3,0 s). Yalnızca açık tema.
 import { RENK, yazi, zenginYazi, alfaRenk, sayiTR, nicelikTR, yuvarlakDikdortgen, ok } from "../../anim/cizim.js";
 import { ayarSik } from "../oturum.js";
+import { R3 } from "../../anim/elektrik3d.js";
+import { arkaPlan, pistGovde, kizak3, kapi3 } from "../../anim/pist3d.js";
+export { ekSahneKur } from "../../anim/elektrik3d.js";
 
 const NS = " ";            // dar bölünmez boşluk (değer ile birim arası)
 const G = 10;                   // m/s²
@@ -186,7 +189,7 @@ function kizak(ctx, tx, ty, aci, gen, yuk, renk) {
   ctx.restore();
 }
 
-function duzenek(ctx, W, H, p, d, okunanHiz) {
+function duzenek(ctx, W, H, p, d, okunanHiz, lab) {
   const yaziRenk = RENK.yazi, ikincil = RENK.ikincil, izgara = RENK.izgara, potansiyelRenk = RENK.uyari, hizRenk = RENK.hiz;
   const L = p.L, yuk = PIST_YUKSEKLIGI;
   // Dünya (m) → ekran, eşit ölçekli ve ortalanmış (PlotMapping.uniform).
@@ -203,16 +206,30 @@ function duzenek(ctx, W, H, p, d, okunanHiz) {
   for (let k = 1; k <= yuk / IZGARA_ARALIGI; k++) { const y = sy(k * IZGARA_ARALIGI); ctx.moveTo(cetvelSX, y); ctx.lineTo(sx(L), y); }
   ctx.stroke(); ctx.restore();
 
-  // Pist ve altı.
-  const egri = new Path2D(), N = 120;
-  for (let i = 0; i <= N; i++) {
-    const x = -L + 2 * L * i / N, px = sx(x), py = sy(p.yuk(x));
-    if (i === 0) egri.moveTo(px, py); else egri.lineTo(px, py);
+  // Kızak ölçüleri (boyu kütleyle, küp kökü, biraz büyür) ve pist/kızak/kapı: 3B blok (lab yoksa 2B yedek).
+  const kutleOlcegi = Math.cbrt(p.m / 40);
+  const kizakGen = Math.max(3.4 * olcek * kutleOlcegi, 16), kizakYuk = Math.max(1.7 * olcek * kutleOlcegi, 8);
+  const birakY = sy(p.h0);
+  const kapiYari = 1.2, kapiTepe = 4.5, kapiTepeY = sy(kapiTepe);
+  const tx = sx(d.x), ty = sy(d.yukseklik), aci = -Math.atan(d.egim);
+  const izVar = d.x > p.birakX + 0.01;
+  const boyutlu = lab?.ciz(ctx, (g) => {
+    pistGovde(g, L, sx, sy, (u) => p.yuk(u), -1);
+    kapi3(g, sx(-kapiYari), sx(kapiYari), sy(p.yuk(kapiYari)), kapiTepeY, d.kapida);
+    if (izVar) kizak3(g, sx(p.birakX), birakY, -Math.atan(p.egim(p.birakX)), kizakGen, kizakYuk, R3.koyu, .22);
+    kizak3(g, tx, ty, aci, kizakGen, kizakYuk, R3.koyu);
+  });
+  if (!boyutlu) {
+    const egri = new Path2D(), N = 120;
+    for (let i = 0; i <= N; i++) {
+      const x = -L + 2 * L * i / N, px = sx(x), py = sy(p.yuk(x));
+      if (i === 0) egri.moveTo(px, py); else egri.lineTo(px, py);
+    }
+    const zemin = new Path2D(egri);
+    zemin.lineTo(sx(L), sy(-1)); zemin.lineTo(sx(-L), sy(-1)); zemin.closePath();
+    ctx.fillStyle = alfaRenk(ikincil, 0.12); ctx.fill(zemin);
+    ctx.strokeStyle = yaziRenk; ctx.lineWidth = 4; ctx.lineCap = "round"; ctx.lineJoin = "round"; ctx.stroke(egri);
   }
-  const zemin = new Path2D(egri);
-  zemin.lineTo(sx(L), sy(-1)); zemin.lineTo(sx(-L), sy(-1)); zemin.closePath();
-  ctx.fillStyle = alfaRenk(ikincil, 0.12); ctx.fill(zemin);
-  ctx.strokeStyle = yaziRenk; ctx.lineWidth = 4; ctx.lineCap = "round"; ctx.lineJoin = "round"; ctx.stroke(egri);
 
   // Yükseklik cetveli: 1 m'de bir çentik, 5 m'de bir etiket; sıfır düzeyi pistin en alt noktası.
   ctx.strokeStyle = ikincil; ctx.lineWidth = 2; ctx.lineCap = "butt";
@@ -225,29 +242,28 @@ function duzenek(ctx, W, H, p, d, okunanHiz) {
   }
 
   // Bırakma yüksekliği: cetvelde renkli şerit, bırakma noktasına kesik çizgi, h₀ etiketi.
-  const birakY = sy(p.h0);
   ctx.strokeStyle = potansiyelRenk; ctx.lineWidth = 6; ctx.beginPath(); ctx.moveTo(cetvelSX + 5, zeminY); ctx.lineTo(cetvelSX + 5, birakY); ctx.stroke();
   ctx.save(); ctx.setLineDash([8, 6]); ctx.strokeStyle = alfaRenk(potansiyelRenk, 0.8); ctx.lineWidth = 2;
   ctx.beginPath(); ctx.moveTo(cetvelSX + 5, birakY); ctx.lineTo(sx(p.birakX), birakY); ctx.stroke(); ctx.restore();
   const birakEtiketY = zeminY - birakY >= 44 ? (zeminY + birakY) / 2 : birakY - 18;
   zenginYazi(ctx, "*h*₀", cetvelSX + 14, birakEtiketY, { boyut: 20, renk: potansiyelRenk, taban: "middle" });
 
-  // Fotokapı: pistin en alt noktasının üstünde kemer; ışın üst koldan en alt noktaya iner.
-  const kapiYari = 1.2, kapiTepe = 4.5, kapiTepeY = sy(kapiTepe);
-  ctx.beginPath();
-  ctx.moveTo(sx(-kapiYari), sy(p.yuk(-kapiYari))); ctx.lineTo(sx(-kapiYari), kapiTepeY);
-  ctx.lineTo(sx(kapiYari), kapiTepeY); ctx.lineTo(sx(kapiYari), sy(p.yuk(kapiYari)));
-  ctx.strokeStyle = ikincil; ctx.lineWidth = 4; ctx.lineCap = "round"; ctx.lineJoin = "round"; ctx.stroke();
+  // Fotokapı: pistin en alt noktasının üstünde kemer (3B ya da 2B yedek); ışın üst koldan en alt noktaya iner.
+  if (!boyutlu) {
+    ctx.beginPath();
+    ctx.moveTo(sx(-kapiYari), sy(p.yuk(-kapiYari))); ctx.lineTo(sx(-kapiYari), kapiTepeY);
+    ctx.lineTo(sx(kapiYari), kapiTepeY); ctx.lineTo(sx(kapiYari), sy(p.yuk(kapiYari)));
+    ctx.strokeStyle = ikincil; ctx.lineWidth = 4; ctx.lineCap = "round"; ctx.lineJoin = "round"; ctx.stroke();
+  }
   ctx.save(); ctx.setLineDash([4, 4]); ctx.strokeStyle = d.kapida ? hizRenk : alfaRenk(ikincil, 0.7); ctx.lineWidth = 2;
   ctx.beginPath(); ctx.moveTo(kapiX, kapiTepeY); ctx.lineTo(kapiX, zeminY); ctx.stroke(); ctx.restore();
-  yuvarlakDikdortgen(ctx, kapiX - 10, kapiTepeY - 8, 20, 16, 4); ctx.fillStyle = d.kapida ? hizRenk : yaziRenk; ctx.fill();
+  if (!boyutlu) { yuvarlakDikdortgen(ctx, kapiX - 10, kapiTepeY - 8, 20, 16, 4); ctx.fillStyle = d.kapida ? hizRenk : yaziRenk; ctx.fill(); }
 
-  // Kızak: boyu kütleyle (küp kökü) biraz büyür. Hareket başladıysa bırakma noktasında silik izi.
-  const kutleOlcegi = Math.cbrt(p.m / 40);
-  const kizakGen = Math.max(3.4 * olcek * kutleOlcegi, 16), kizakYuk = Math.max(1.7 * olcek * kutleOlcegi, 8);
-  if (d.x > p.birakX + 0.01) kizak(ctx, sx(p.birakX), birakY, -Math.atan(p.egim(p.birakX)), kizakGen, kizakYuk, alfaRenk(yaziRenk, 0.22));
-  const tx = sx(d.x), ty = sy(d.yukseklik), aci = -Math.atan(d.egim);
-  kizak(ctx, tx, ty, aci, kizakGen, kizakYuk, yaziRenk);
+  // 2B yedek kızak (izi ve kızağın kendisi).
+  if (!boyutlu) {
+    if (izVar) kizak(ctx, sx(p.birakX), birakY, -Math.atan(p.egim(p.birakX)), kizakGen, kizakYuk, alfaRenk(yaziRenk, 0.22));
+    kizak(ctx, tx, ty, aci, kizakGen, kizakYuk, yaziRenk);
+  }
 
   // Hız oku: pistin teğeti boyunca, boyu hızla orantılı (20 m/s → 10 m).
   if (d.hiz > 0.3) {
@@ -305,10 +321,11 @@ function cubuklar(ctx, x, y, genislik, d, okuma) {
 }
 
 /** ctx 640×420 mantıksal. `zaman` null: ölçüm yok (kızak bırakma noktasında durgun). `okuma` yalnızca kızak kapıdayken kullanılır. */
-export function sahne(ctx, w, h, { ayar, zaman = null, okuma = null }) {
+export function sahne(ctx, w, h, { ayar, zaman = null, okuma = null, lab = null }) {
   const { p } = hazirla(ayar), d = durum(ayar, zaman ?? 0);
   const gosterilen = d.kapida ? okuma : null;
   const cubukYuk = 4 * CUBUK_SATIRI, bos = 8;
-  duzenek(ctx, w, h - cubukYuk - bos, p, d, gosterilen?.speed ?? null);
+  arkaPlan(ctx, w, h);
+  duzenek(ctx, w, h - cubukYuk - bos, p, d, gosterilen?.speed ?? null, lab);
   cubuklar(ctx, 4, h - cubukYuk, w - 8, d, gosterilen);
 }
