@@ -7,7 +7,11 @@
 //   döteron, ...). Örnek: proton, v = 4·10⁶ m/s, B = 0,2 T → r = 0,209 m, T = 3,28·10⁻⁷ s.
 // Çizim: yörünge yarıçapı r ile ORANTILI çizilir (260 px/m, sabit ölçek); sığmayan yörünge alan sınırında kırpılır ("alana sığmıyor").
 //   Animasyon süresi: bir tur = 4 s × (T / T₀), T₀ = proton, 0,2 T için dönme periyodu: yani T yalnızca B ve m ile değişir, v ile değişmez.
-import { RENK, yazi, zenginYazi, yaziGenisligi, alfaRenk, nicelikTR, sayiTR, yuvarlakDikdortgen, ok } from "../anim/cizim.js";
+// Görünüş (Enerji ünitesi stili): parçacık gölgeli 3B küre (elektrik3d.js; serbest modda durum.lab); yörünge, ⊗ ızgarası, oklar,
+//   etiketler ve panel 2B. Deney modu aynı çizimi lab olmadan (2B) kullanır.
+import { zenginYazi, yaziGenisligi, alfaRenk, nicelikTR, sayiTR, yuvarlakDikdortgen, ok } from "../anim/cizim.js";
+import { etema, R3 } from "../anim/elektrik3d.js";
+export { ekSahneKur } from "../anim/elektrik3d.js";
 
 // ---- Model (saf işlevler; SI) ----
 export const Q = 1.6e-19, MP = 1.67e-27;                      // C, kg
@@ -71,7 +75,7 @@ export function aciklama(deger) {
 }
 
 // ---- Çizim (ortak: Deney sahnesi de kullanır) ----
-const MOR = "#7A3FB5", KIRMIZI = "#D32F2F", MAVI = "#0066E6", HIZ = RENK.hiz, KUV = RENK.kuvvet, INK = RENK.yazi, SOLUK = RENK.ikincil;
+const MOR = etema.alan, KIRMIZI = etema.kuzey, MAVI = etema.guney, HIZ = etema.hiz, KUV = etema.kuvvet, INK = etema.yazi, SOLUK = etema.ikincil;
 const BX0 = 14, BX1 = 468, BY0 = 52, BY1 = 410, CX = 241, CY = 231, OLCEK = 260;   // px/m
 const PI = Math.PI;
 
@@ -85,11 +89,15 @@ function etik(ctx, metin, x, y, { renk = INK, boyut = 20, hiza = "center" } = {}
 }
 
 /**
- * g: { v, B, m, isaret (±1), r, T, fi (dönülen açı), iz (yörüngenin ne kadarı çizili: 0…1, varsayılan 1), ana: { r, T } metinleri, vurgu }
+ * g: { v, B, m, isaret (±1), r, T, fi (dönülen açı), iz (yörüngenin ne kadarı çizili: 0…1, varsayılan 1), ana: { r, T } metinleri, vurgu,
+ *     lab (3B; yoksa 2B) }
  */
 export function cizSahne(ctx, w, h, g) {
   const s = g.isaret, rpx = g.r * OLCEK, fi = g.fi ?? 0;
-  ctx.save(); ctx.lineCap = "round"; ctx.lineJoin = "round"; ctx.setLineDash([]);
+  ctx.save();
+  const fon = ctx.createLinearGradient(0, 0, 0, h); fon.addColorStop(0, etema.ust); fon.addColorStop(1, etema.alt);
+  ctx.fillStyle = fon; ctx.fillRect(0, 0, w, h);
+  ctx.lineCap = "round"; ctx.lineJoin = "round"; ctx.setLineDash([]);
   // alan bölgesi (kırpma) ve ⊗ ızgarası; sık ızgara B ile artar
   yuvarlakDikdortgen(ctx, BX0, BY0, BX1 - BX0, BY1 - BY0, 12); ctx.fillStyle = "rgba(122,63,181,0.06)"; ctx.fill();
   ctx.strokeStyle = alfaRenk(MOR, 0.35); ctx.lineWidth = 1.5; ctx.stroke();
@@ -114,7 +122,10 @@ export function cizSahne(ctx, w, h, g) {
   ok(ctx, px, py, px + fx * kuvUz, py + fy * kuvUz, { renk: KUV, kalinlik: 5 });
   zenginYazi(ctx, "*v*", px + hx * (hizUz + 14) - 5, py + hy * (hizUz + 14), { kalin: true, renk: HIZ, taban: "middle" });
   zenginYazi(ctx, "*F*", px + fx * (kuvUz + 14) - 5, py + fy * (kuvUz + 14), { kalin: true, renk: KUV, taban: "middle" });
-  ctx.beginPath(); ctx.arc(px, py, 11, 0, 7); ctx.fillStyle = s > 0 ? KIRMIZI : MAVI; ctx.fill(); ctx.lineWidth = 2; ctx.strokeStyle = "#FFFFFF"; ctx.stroke();
+  // parçacık: 3B küre (alan bölgesinin kırpması 3B katmana da uygulanır); yoksa 2B daire
+  if (!g.lab?.ciz(ctx, l => l.top(px, py, 6, 11, s > 0 ? R3.kuzey : R3.guney, 1, .7))) {
+    ctx.beginPath(); ctx.arc(px, py, 11, 0, 7); ctx.fillStyle = s > 0 ? KIRMIZI : MAVI; ctx.fill(); ctx.lineWidth = 2; ctx.strokeStyle = "#FFFFFF"; ctx.stroke();
+  }
   ctx.strokeStyle = "#FFFFFF"; ctx.lineWidth = 2.4; ctx.beginPath(); ctx.moveTo(px - 5, py); ctx.lineTo(px + 5, py); if (s > 0) { ctx.moveTo(px, py - 5); ctx.lineTo(px, py + 5); } ctx.stroke();
   ctx.restore();
   // etiketler
@@ -123,11 +134,11 @@ export function cizSahne(ctx, w, h, g) {
   const sb = 0.2 * OLCEK, sx = BX0 + 14, sy = BY1 - 18;
   ctx.strokeStyle = INK; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(sx, sy); ctx.lineTo(sx + sb, sy); ctx.moveTo(sx, sy - 6); ctx.lineTo(sx, sy + 6); ctx.moveTo(sx + sb, sy - 6); ctx.lineTo(sx + sb, sy + 6); ctx.stroke();
   etik(ctx, "20 cm", sx + sb + 44, sy);
-  if (rpx > 172) etik(ctx, "yörünge alana sığmıyor", CX, BY0 + 18, { renk: RENK.uyari });
+  if (rpx > 172) etik(ctx, "yörünge alana sığmıyor", CX, BY0 + 18, { renk: etema.akimYazi });
 
   // sağ panel: ölçülen yörünge
   const gx = 484, gw = 146;
-  yuvarlakDikdortgen(ctx, gx, 8, gw, 404, 12); ctx.fillStyle = RENK.yuzey; ctx.fill(); ctx.strokeStyle = g.vurgu ? RENK.vurgu : RENK.cizgi; ctx.lineWidth = g.vurgu ? 3 : 1.5; ctx.stroke();
+  yuvarlakDikdortgen(ctx, gx, 8, gw, 404, 12); ctx.fillStyle = "#FFFFFF"; ctx.fill(); ctx.strokeStyle = g.vurgu ? etema.soguk : etema.kalin; ctx.lineWidth = g.vurgu ? 3 : 1.5; ctx.stroke();
   zenginYazi(ctx, "Yörünge", gx + gw / 2, 36, { boyut: 22, kalin: true, renk: INK, hiza: "center", taban: "middle" });
   const ana = g.ana ?? { r: yaricapMetni(g.r), T: bilimsel(g.T, 2) + " s" };
   zenginYazi(ctx, "Yarıçap *r*", gx + gw / 2, 80, { boyut: 20, renk: SOLUK, hiza: "center", taban: "middle" });
@@ -144,5 +155,5 @@ export function cizSahne(ctx, w, h, g) {
 export function ciz(ctx, w, h, durum) {
   const s = kur(durum.deger);
   const fi = durum.azHareket ? 0.62 * 2 * PI : (2 * PI * durum.t) / (4 * (s.T / T0));
-  cizSahne(ctx, w, h, { ...s, fi });
+  cizSahne(ctx, w, h, { ...s, fi, lab: durum.lab });
 }

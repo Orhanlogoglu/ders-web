@@ -4,7 +4,11 @@
 //   I A, ℓ cm alınınca B = 4π·10⁻⁷·N·I / (ℓ·10⁻²) T = 4π·10⁻²·N·I/ℓ mT (= 0,12566·N·I/ℓ). Örnek: 2 A, 100 sarım, 25 cm → 1,005 mT.
 //   Demir çekirdek: ŞEMATİK olarak B 4 kat alınır (gerçek çekirdeklerde çarpan yüzlerce–binlerce olabilir).
 //   Yön: üst sıra ⊙ (akım okuyucuya), alt sıra ⊗ ise iç alan sağa, N kutbu sağda (sağ el kuralı); akım ters ise N solda.
-import { RENK, yazi, zenginYazi, alfaRenk, nicelikTR, sayiTR, yuvarlakDikdortgen } from "../anim/cizim.js";
+// Görünüş (Enerji ünitesi stili): bakır sarımlar ve demir çekirdek 3B laboratuvarda (elektrik3d.js; serbest modda durum.lab);
+//   alan çizgileri, ⊙/⊗ kesit işaretleri, kutuplar, ölçüler, ölçer ve yazılar 2B. Deney modu aynı çizimi lab olmadan (2B) kullanır.
+import { yazi, zenginYazi, alfaRenk, nicelikTR, sayiTR, yuvarlakDikdortgen } from "../anim/cizim.js";
+import { etema, bobin } from "../anim/elektrik3d.js";
+export { ekSahneKur } from "../anim/elektrik3d.js";
 
 // ---- Model (saf işlevler) ----
 export const K = 1e-7;                          // N/A²
@@ -58,7 +62,7 @@ export function aciklama(deger) {
 }
 
 // ---- Çizim (ortak: Deney sahnesi de kullanır) ----
-const MOR = "#7A3FB5", AKIM = "#B8620A", KIRMIZI = "#D43A30", MAVI = "#2A6FD6";
+const MOR = etema.alan, AKIM = etema.akim, KIRMIZI = etema.kuzey, MAVI = etema.guney;
 const YAZI = 20;
 const SC = 9;                    // px/cm (boy)
 const CX = 320, CY = 232, YF = 56;   // makara merkezi, tel sıraları eksenden ±YF
@@ -87,13 +91,17 @@ export function kesitSayisi(N, lPx) {
   return { n, her: N / n };
 }
 
-/** girdi: { I, N, l, cekirdek, solda, B, ana, anaRenk, alt, vurgu } */
+/** girdi: { I, N, l, cekirdek, solda, B, ana, anaRenk, alt, vurgu, lab }; lab: 3B laboratuvar (yoksa 2B). */
 export function cizSahne(ctx, w, h, g) {
   const { I, N, l, cekirdek, solda, B } = g;
-  const ink = RENK.yazi, soft = RENK.ikincil;
+  const ink = etema.yazi, soft = etema.ikincil;
   const Lpx = l * SC, xL = CX - Lpx / 2, xR = CX + Lpx / 2;
   const s = solda ? -1 : 1;                  // alan yönü (+1: sağa)
+  const { n, her } = kesitSayisi(N, Lpx);
+  const kesitX = (i) => xL + (Lpx * (i + 0.5)) / n;
   ctx.save();
+  const fon = ctx.createLinearGradient(0, 0, 0, h); fon.addColorStop(0, etema.ust); fon.addColorStop(1, etema.alt);
+  ctx.fillStyle = fon; ctx.fillRect(0, 0, w, h);
   ctx.lineCap = "round"; ctx.lineJoin = "round"; ctx.setLineDash([]);
 
   // Dışarıdaki dönüş çizgileri (N kutbundan S kutbuna)
@@ -109,15 +117,22 @@ export function cizSahne(ctx, w, h, g) {
     oklu(ctx, (xN + xS) / 2, my, s > 0 ? Math.PI : 0, alfaRenk(MOR, 0.65), 8);
   }
 
-  // Demir çekirdek
-  if (cekirdek) {
-    ctx.fillStyle = "#B8BEC7"; ctx.strokeStyle = "#7D858F"; ctx.lineWidth = 2;
-    yuvarlakDikdortgen(ctx, xL + 6, CY - 30, Lpx - 12, 60, 4); ctx.fill(); ctx.stroke();
-  }
+  // 3B: sarımlar (yatay eksenli bobin; her halka bir kesit çiftidir) ve demir çekirdek
+  const boyutlu = g.lab?.ciz(ctx, l3 => bobin(l3, CX, CY, {
+    eksen: "x", konumlar: Array.from({ length: n }, (_, i) => kesitX(i)), r: YF, tel: Math.min(3.6, (Lpx / n) * 0.3),
+    cekirdek: cekirdek ? { r: 30, boy: Lpx - 12 } : null,
+  }));
 
-  // Makara gövdesi
-  ctx.strokeStyle = alfaRenk(AKIM, 0.5); ctx.lineWidth = 2;
-  ctx.beginPath(); ctx.moveTo(xL, CY - YF); ctx.lineTo(xR, CY - YF); ctx.moveTo(xL, CY + YF); ctx.lineTo(xR, CY + YF); ctx.stroke();
+  if (!boyutlu) {
+    // Demir çekirdek
+    if (cekirdek) {
+      ctx.fillStyle = "#B8BEC7"; ctx.strokeStyle = "#7D858F"; ctx.lineWidth = 2;
+      yuvarlakDikdortgen(ctx, xL + 6, CY - 30, Lpx - 12, 60, 4); ctx.fill(); ctx.stroke();
+    }
+    // Makara gövdesi
+    ctx.strokeStyle = alfaRenk(AKIM, 0.5); ctx.lineWidth = 2;
+    ctx.beginPath(); ctx.moveTo(xL, CY - YF); ctx.lineTo(xR, CY - YF); ctx.moveTo(xL, CY + YF); ctx.lineTo(xR, CY + YF); ctx.stroke();
+  }
 
   // İç alan çizgileri: sayı alanla artar
   const adet = Math.max(2, Math.min(9, Math.round(1.5 + 1.6 * Math.log2(1 + B * 4))));
@@ -135,10 +150,13 @@ export function cizSahne(ctx, w, h, g) {
   }
 
   // Tel kesitleri: üst sıra ⊙ (akım okuyucuya), alt sıra ⊗; N kutbu solda ise tersi
-  const { n, her } = kesitSayisi(N, Lpx);
   const yar = Math.min(6, (Lpx / n) * 0.42);
   for (let i = 0; i < n; i++) {
-    const x = xL + (Lpx * (i + 0.5)) / n;
+    const x = kesitX(i);
+    if (boyutlu) {           // bakırın üstünde okunsun diye beyaz zemin
+      ctx.fillStyle = "rgba(255,255,255,0.9)";
+      for (const y of [CY - YF, CY + YF]) { ctx.beginPath(); ctx.arc(x, y, yar + 1.5, 0, Math.PI * 2); ctx.fill(); }
+    }
     sembol(ctx, x, CY - YF, yar, !solda, AKIM, 2);
     sembol(ctx, x, CY + YF, yar, solda, AKIM, 2);
   }
@@ -172,7 +190,7 @@ export function cizSahne(ctx, w, h, g) {
   if (cekirdek) yazi(ctx, "Demir çekirdek: şematik ×4", 12, 74, { boyut: YAZI, renk: soft, taban: "middle" });
   const gx = w - 262, gy = 4, gw = 250, gh = 70;
   yuvarlakDikdortgen(ctx, gx, gy, gw, gh, 12);
-  ctx.fillStyle = RENK.yuzey; ctx.fill(); ctx.strokeStyle = g.vurgu ? RENK.vurgu : RENK.cizgi; ctx.lineWidth = g.vurgu ? 3 : 1.5; ctx.stroke();
+  ctx.fillStyle = "#FFFFFF"; ctx.fill(); ctx.strokeStyle = g.vurgu ? etema.soguk : etema.kalin; ctx.lineWidth = g.vurgu ? 3 : 1.5; ctx.stroke();
   zenginYazi(ctx, g.ana, gx + gw / 2, gy + 22, { boyut: 28, kalin: true, renk: g.anaRenk, hiza: "center", taban: "middle" });
   zenginYazi(ctx, g.alt, gx + gw / 2, gy + gh - 6, { boyut: YAZI, renk: soft, hiza: "center", taban: "bottom" });
   yazi(ctx, her > 1.01 ? `Her kesit ≈ ${sayiTR(her, her % 1 ? 1 : 0)} sarımı temsil eder` : "Her kesit bir sarım", w - 12, h - 10, { boyut: YAZI, renk: soft, hiza: "right", taban: "bottom" });
@@ -181,5 +199,5 @@ export function cizSahne(ctx, w, h, g) {
 
 export function ciz(ctx, w, h, durum) {
   const s = kur(durum.deger);
-  cizSahne(ctx, w, h, { ...s, ana: "*B* = " + nicelikTR(s.B, "mT", 3), anaRenk: MOR, alt: "alan ölçer" });
+  cizSahne(ctx, w, h, { ...s, ana: "*B* = " + nicelikTR(s.B, "mT", 3), anaRenk: MOR, alt: "alan ölçer", lab: durum.lab });
 }

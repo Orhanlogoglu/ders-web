@@ -23,6 +23,8 @@ export const etema = {
   akim: "#C4660F",         // akım okları
   akimYazi: "#9A4F0C",     // akımla ilgili yazı (açık zeminde okunur koyulukta)
   gerilim: tema.yesil,
+  kuvvet: "#C2313F",       // manyetik kuvvet okları (açık zeminde okunur kırmızı)
+  hiz: "#2F6DB5",          // hız okları
 };
 
 // 3B cisim renkleri (ışıkla birlikte açık zeminde ayırt edilsin diye 2B renklerden biraz canlı).
@@ -66,6 +68,16 @@ export function pusula(g, x, y, aci, { a = 1, r = 17, z = 0, yukseklik = 7 } = {
   g.top(x, y, ust + 1, 1.9, R3.koyu, a, .6);
 }
 
+/** Çift uçlu ibre (atomik mıknatıs, pusula iğnesi gövdesiz): (x, y) merkez, aci N ucunun ekran açısı (y aşağı). */
+export function ibre(g, x, y, aci, { boy = 26, gen = boy * .17, a = 1, z = 2, renkN = R3.kuzey, renkS = R3.guney } = {}) {
+  if (!gorunur(a)) return;
+  const geo = g.tanimla("igne", T => new T.ConeGeometry(1, 1, 4)), L = boy / 2;
+  for (const [yon, renk] of [[0, renkN], [Math.PI, renkS]]) {
+    const b = aci + yon;
+    g.nesne(geo, x + Math.cos(b) * L / 2, y + Math.sin(b) * L / 2, z, gen, L, gen * .55, renk, a, .4).rotation.z = -b - P2;
+  }
+}
+
 /** Kablo ya da düz tel: noktalar [[x,y],…] arasında boru, köşelerde küre. */
 export function kablo(g, noktalar, { r = 2.2, renk = R3.kablo, a = 1, z = 0, parlak = .3 } = {}) {
   if (!gorunur(a)) return;
@@ -77,6 +89,18 @@ export function kablo(g, noktalar, { r = 2.2, renk = R3.kablo, a = 1, z = 0, par
 }
 /** Bakır düz tel (iki uç). */
 export const tel = (g, x0, y0, x1, y1, s = {}) => kablo(g, [[x0, y0], [x1, y1]], { renk: R3.bakir, parlak: .7, ...s });
+
+/** Sayfaya dik tel (kesit görünüşü): z0…z1 arası bakır silindir; üst yüzü z1'de (2B ⊙/⊗ işareti üstüne çizilir). */
+export function dikTel(g, x, y, { r = 12, z0 = -60, z1 = 4, a = 1, renk = R3.bakir } = {}) {
+  if (!gorunur(a)) return;
+  g.sil(x, y, (z0 + z1) / 2, r, z1 - z0, renk, a, .7).rotation.x = P2;
+}
+
+/** Ekran düzleminde duran çembersel tel (önden görünüş): yarıçap r, tel yarıçapı `tel`. Ağı döndürür (döndürülebilir). */
+export function halkaTel(g, x, y, r, { tel: t = 3.5, a = 1, renk = R3.bakir, z = 0 } = {}) {
+  if (!gorunur(a) || r <= t) return null;
+  return g.nesne(simit(g, t / r), x, y, z, r, r, r, renk, a, .75);
+}
 
 /** Akım makarası (bobin): eksen boyunca eşit aralıklı sarımlar.
  *  eksen "y" → düşey eksen (sarımlar yatay halka), "x" → yatay eksen. n kesirli olabilir: son sarım saydamlaşır.
@@ -151,6 +175,43 @@ export function anahtar(g, x, y, uz, aci, { kx = x + uz, a = 1 } = {}) {
   if (!gorunur(a)) return;
   for (const px of [x, kx]) g.sil(px, y, 2, 4.5, 5, 0xe8ecef, a, .8).rotation.x = P2;
   g.boru(x, y, x + uz * Math.cos(aci), y - uz * Math.sin(aci), 6, 2.1, R3.koyu, a, .5);
+}
+
+/** Çivi: (hx, hy) başın merkezi; gövde ekranda (sin a, cos a) yönünde (a = 0 → aşağı), boy: baştan uca. */
+export function civi(g, hx, hy, a, { boy = 52, a: alfa = 1, renk = 0x8a929c } = {}) {
+  if (!gorunur(alfa)) return;
+  const dx = Math.sin(a), dy = Math.cos(a), don = Math.PI + a;
+  g.sil(hx, hy, 0, 9, 6, renk, alfa, .8).rotation.z = don;
+  const uc = g.tanimla("civiUcu", T => new T.ConeGeometry(1, 1, 14));
+  const L = boy - 3, m = (3 + boy) / 2;
+  g.nesne(uc, hx + dx * m, hy + dy * m, 0, 2.6, L, 2.6, renk, alfa, .8).rotation.z = don;
+}
+
+/** Ekran düzleminde `aci` (ekran açısı, saat yönü +) kadar döndürülmüş kutu (ör. hurda parçası, armatür). */
+export function donukKutu(g, x, y, w, h, d, aci, renk, { a = 1, z = 0, parlak = .4 } = {}) {
+  if (!gorunur(a)) return null;
+  const m = g.kutu(x, y, z, w, h, d, renk, a, parlak);
+  m.rotation.z = -aci;
+  return m;
+}
+
+/** Köşeleri yuvarlatılmış gövde: ekranda w×h, köşe yarıçapı r, z yönünde kalınlık d (tren gövdesi, kart simgeleri). */
+export function yuvarlakKutu(g, x, y, w, h, r, d, renk, { a = 1, z = 0, parlak = .35 } = {}) {
+  if (!gorunur(a)) return;
+  r = Math.min(r, w / 2, h / 2);
+  const duz = g.tanimla("kutuDuz", T => new T.BoxGeometry(1, 1, 1));   // keskin kutu: yuvarlak köşeler silindirlerden
+  if (w > 2 * r + .5) g.nesne(duz, x, y, z, w - 2 * r, h, d, renk, a, parlak);
+  if (h > 2 * r + .5) g.nesne(duz, x, y, z, w, h - 2 * r, d, renk, a, parlak);
+  for (const sx of [-1, 1]) for (const sy of [-1, 1])
+    g.sil(x + sx * (w / 2 - r), y + sy * (h / 2 - r), z, r, d, renk, a, parlak).rotation.x = P2;
+}
+
+/** Hoparlör konisi: ekseni yatay kesik koni (açık uçlu); geniş ağız solda (xSol, yarıçap R), dar uç sağda (xSag, yarıçap r). */
+export function koni(g, xSol, xSag, y, R, r, { renk = 0xe4e7ea, a = 1 } = {}) {
+  if (!gorunur(a)) return;
+  const o = Math.round(r / R * 100) / 100;
+  const geo = g.tanimla(`koni${o}`, T => new T.CylinderGeometry(o, 1, 1, 48, 1, true));
+  g.nesne(geo, (xSol + xSag) / 2, y, 0, R, xSag - xSol, R, renk, a, .3).rotation.z = -P2;
 }
 
 /** Metal küre (elektroskop topuzu, iletken küre). */

@@ -1,7 +1,11 @@
 // `straightWireField` sahnesi (11. sınıf Elektrik, Manyetik Alan): akım geçen düz telin çevresindeki alan.
 // Yalnızca web (Swift karşılığı yok). Üstten görünüş: tel sayfaya dik; ⊗ akım içeri, ⊙ akım dışarı.
 // Konum açıları matematik yönünde (saat yönünün tersi, y yukarı); ekrana çizerken y çevrilir.
-import { RENK, yazi, zenginYazi, yumusat, alfaRenk, ok as okCiz, sinirla, yuvarlakDikdortgen } from "../anim/cizim.js";
+// Görünüş (Enerji ünitesi stili): karton, bakır tel ve pusulalar (yandan görünüşte düşey tel) 3B laboratuvarda
+//   (elektrik3d.js); alan çizgileri, oklar, ⊙/⊗ işareti, ölçü okları ve yazılar 2B üst katmanda. WebGL yoksa 2B çizilir.
+import { yazi as yaziHam, zenginYazi as zenginHam, yumusat, alfaRenk, ok as okCiz, sinirla, yuvarlakDikdortgen } from "../anim/cizim.js";
+import { etema, pusula as pusula3, tel as tel3, dikTel } from "../anim/elektrik3d.js";
+export { ekSahneKur } from "../anim/elektrik3d.js";
 
 export const fazlar = [
   { name: "noCurrent", duration: 1.5 },
@@ -34,8 +38,10 @@ export function durum(kare) {
 }
 
 // ---------- Çizim ----------
-const MOR = RENK.elektrik, KIRMIZI = "#D32F2F", TURUNCU = RENK.uyari, INK = RENK.ink;
-const WX = 205, WY = 215, HALKALAR = [62, 95, 128];
+const MOR = etema.alan, KIRMIZI = etema.kuzey, TURUNCU = etema.akim, TURUNCU_YAZI = etema.akimYazi, INK = etema.yazi;
+const yazi = (ctx, m, x, y, s = {}) => yaziHam(ctx, m, x, y, { renk: INK, ...s });
+const zenginYazi = (ctx, m, x, y, s = {}) => zenginHam(ctx, m, x, y, { renk: INK, ...s });
+const WX = 205, WY = 215, HALKALAR = [62, 95, 128], PUSULA_R = 26;
 const ekr = (r, th) => [WX + r * Math.cos(th), WY - r * Math.sin(th)];
 
 function uc(ctx, x, y, aciMat, boy = 12, renk = MOR) {
@@ -57,28 +63,70 @@ function igne(ctx, x, y, aciMat, alfa = 1) {
   ctx.restore();
 }
 
-function tel(ctx, akim) {
-  ctx.beginPath(); ctx.arc(WX, WY, 15, 0, 7); ctx.fillStyle = "#FFFFFF"; ctx.fill();
-  ctx.lineWidth = 3.5; ctx.strokeStyle = INK; ctx.stroke();
-  ctx.fillStyle = INK; ctx.strokeStyle = INK; ctx.lineWidth = 3.5; ctx.lineCap = "round";
+/** Tel kesiti. boyutlu: 3B bakır telin üst yüzüne yalnızca işaret (ve ince çerçeve) çizilir. */
+function tel(ctx, akim, boyutlu = false) {
+  ctx.beginPath(); ctx.arc(WX, WY, boyutlu ? 11 : 15, 0, 7);
+  if (boyutlu) { if (akim === 0) return; ctx.fillStyle = "rgba(255,255,255,0.88)"; ctx.fill(); ctx.lineWidth = 2; ctx.strokeStyle = INK; ctx.stroke(); }
+  else { ctx.fillStyle = "#FFFFFF"; ctx.fill(); ctx.lineWidth = 3.5; ctx.strokeStyle = INK; ctx.stroke(); }
+  const k = boyutlu ? 5.5 : 7;
+  ctx.fillStyle = INK; ctx.strokeStyle = INK; ctx.lineWidth = boyutlu ? 3 : 3.5; ctx.lineCap = "round";
   if (akim > 0) { ctx.beginPath(); ctx.arc(WX, WY, 4.6, 0, 7); ctx.fill(); }
-  else if (akim < 0) { ctx.beginPath(); ctx.moveTo(WX - 7, WY - 7); ctx.lineTo(WX + 7, WY + 7); ctx.moveTo(WX - 7, WY + 7); ctx.lineTo(WX + 7, WY - 7); ctx.stroke(); }
+  else if (akim < 0) { ctx.beginPath(); ctx.moveTo(WX - k, WY - k); ctx.lineTo(WX + k, WY + k); ctx.moveTo(WX - k, WY + k); ctx.lineTo(WX + k, WY - k); ctx.stroke(); }
 }
 
 function cizgiOku(ctx, x0, y0, x1, y1, renk, kal = 5) { okCiz(ctx, x0, y0, x1, y1, { renk, kalinlik: kal }); }
 
-export function ciz(ctx, w, h, kare) {
+export function ciz(ctx, w, h, kare, baslangic, ortam, alan, lab) {
   const d = durum(kare);
   const mesafe = kare.ilerleme("distance"), guc = kare.ilerleme("strength"), el = kare.ilerleme("rightHand");
   const olcuModu = kare.basladi("distance");
+  const igneAlfa = olcuModu ? 0.18 : 1, elA = el > 0 ? yumusat(el) : 0, cx = 490, cy = 238, rx = 54, ry = 17;
+  const igneler = [];
+  for (let k = 0; k < 6; k++) {
+    const th = (30 + 60 * k) * PI / 180, [x, y] = ekr(95, th);
+    igneler.push({ x, y, aci: d.igneAci(th) });
+  }
   ctx.save();
+  const bg = ctx.createLinearGradient(w / 2, 0, w / 2, h); bg.addColorStop(0, etema.ust); bg.addColorStop(1, etema.alt);
+  ctx.fillStyle = bg; ctx.fillRect(0, 0, w, h);
+
+  // Yandan görünüş paneli: zemin ve arka (kesikli) yay 3B telin arkasında kalsın diye önce çizilir.
+  const panelZemin = () => {
+    ctx.save(); ctx.globalAlpha = elA;
+    yuvarlakDikdortgen(ctx, 395, 84, 180, 262, 10); ctx.fillStyle = "rgba(251,250,244,0.95)"; ctx.fill();
+    ctx.lineWidth = 1; ctx.strokeStyle = alfaRenk("#7F95AA", 0.7); ctx.stroke();
+    ctx.restore();
+  };
+  const arkaYay = () => {
+    ctx.save(); ctx.globalAlpha = elA;
+    ctx.strokeStyle = alfaRenk(MOR, 0.4); ctx.lineWidth = 4; ctx.setLineDash([7, 6]);
+    ctx.beginPath(); ctx.ellipse(cx, cy, rx, ry, 0, PI, 2 * PI); ctx.stroke(); ctx.setLineDash([]);
+    ctx.restore();
+  };
+  const panelOnce = !!lab && elA > 0;
+  if (panelOnce) { panelZemin(); arkaYay(); }
+
+  // 3B: karton (telin geçtiği yatay levha), bakır tel (sayfaya dik), pusulalar; yandan görünüşte düşey tel
+  const boyutlu = lab?.ciz(ctx, g => {
+    g.kutu(WX, WY, -16, 300, 300, 6, 0xfffdf6, 1, 0.1);
+    dikTel(g, WX, WY, { r: 14, z0: -106, z1: 6 });
+    for (const p of igneler) pusula3(g, p.x, p.y, -p.aci, { a: igneAlfa, r: PUSULA_R, z: -13 });
+    if (elA > 0) tel3(g, cx, 322, cx, 176, { r: 4.5, a: elA });
+  });
+  if (!panelOnce && elA > 0) { panelZemin(); arkaYay(); }
+
   yazi(ctx, "Üstten görünüş", 16, 26, { kalin: true, taban: "middle" });
   if (d.akim !== 0) yazi(ctx, d.akim > 0 ? "• akım dışarı" : "× akım içeri", 16, 54, { taban: "middle", renk: INK });
 
-  // Alan çizgileri (eş merkezli oklu daireler)
+  // Alan çizgileri (eş merkezli oklu daireler). 3B'de pusula gövdelerinin üstünden geçmesin diye pusula diskleri kırpılır.
   const solgun = olcuModu ? 0.5 : 1;
   if (d.alanAlfa > 0.01) {
     ctx.save(); ctx.globalAlpha = d.alanAlfa * solgun;
+    if (boyutlu && !olcuModu) {
+      ctx.beginPath(); ctx.rect(0, 0, w, h);
+      for (const p of igneler) { ctx.moveTo(p.x + PUSULA_R + 3, p.y - 1); ctx.arc(p.x, p.y - 1, PUSULA_R + 3, 0, 2 * PI); }
+      ctx.clip("evenodd");
+    }
     ctx.strokeStyle = MOR; ctx.lineWidth = 3;
     HALKALAR.forEach((r, k) => {
       ctx.beginPath(); ctx.arc(WX, WY, r, 0, 2 * PI); ctx.stroke();
@@ -88,34 +136,28 @@ export function ciz(ctx, w, h, kare) {
     });
     ctx.restore();
   }
-  // İğneler (r = 95)
-  for (let k = 0; k < 6; k++) {
-    const th = (30 + 60 * k) * PI / 180, [x, y] = ekr(95, th);
-    igne(ctx, x, y, d.igneAci(th), olcuModu ? 0.18 : 1);
-  }
-  tel(ctx, d.akim);
+  // İğneler (r = 95; 2B yedek)
+  if (!boyutlu) for (const p of igneler) igne(ctx, p.x, p.y, p.aci, igneAlfa);
+  tel(ctx, d.akim, boyutlu);
 
   // Sağ el kuralı: yandan görünüş
-  if (el > 0) {
-    const a = yumusat(el), cx = 490;
+  if (elA > 0) {
+    const a = elA;
     ctx.save(); ctx.globalAlpha = a;
-    yuvarlakDikdortgen(ctx, 395, 84, 180, 262, 10); ctx.fillStyle = "rgba(251,250,244,0.95)"; ctx.fill();
-    ctx.lineWidth = 1; ctx.strokeStyle = alfaRenk("#7F95AA", 0.7); ctx.stroke();
     yazi(ctx, "Yandan", cx, 102, { kalin: true, hiza: "center", taban: "middle" });
-    // tel (düşey çubuk) ve başparmak (akım yukarı)
-    ctx.lineCap = "round"; ctx.strokeStyle = "#9AA2AB"; ctx.lineWidth = 9;
-    ctx.beginPath(); ctx.moveTo(cx, 322); ctx.lineTo(cx, 176); ctx.stroke();
-    // arka yay (kesikli, uzaktaki yarı) ve ön yay
-    const cy = 238, rx = 54, ry = 17;
-    ctx.strokeStyle = alfaRenk(MOR, 0.4); ctx.lineWidth = 4; ctx.setLineDash([7, 6]);
-    ctx.beginPath(); ctx.ellipse(cx, cy, rx, ry, 0, PI, 2 * PI); ctx.stroke(); ctx.setLineDash([]);
+    // tel (düşey çubuk; 2B yedek) ve başparmak (akım yukarı)
+    if (!boyutlu) {
+      ctx.lineCap = "round"; ctx.strokeStyle = "#9AA2AB"; ctx.lineWidth = 9;
+      ctx.beginPath(); ctx.moveTo(cx, 322); ctx.lineTo(cx, 176); ctx.stroke();
+    }
+    // ön yay (arka yay telin arkasında, yukarıda çizildi)
     ctx.strokeStyle = MOR; ctx.lineWidth = 5;
     ctx.beginPath(); ctx.ellipse(cx, cy, rx, ry, 0, 0, PI, false); ctx.stroke();
     // ön yay solda sağa doğru (akım yukarı → alan yukarıdan bakınca saat yönünün tersi)
     uc(ctx, cx + 20, cy + ry * 0.94, 0.1, 17);
     uc(ctx, cx - 20, cy - ry * 0.94, PI - 0.1, 14, alfaRenk(MOR, 0.5));
     cizgiOku(ctx, cx, 205, cx, 160, TURUNCU, 7);
-    yazi(ctx, "akım", cx, 138, { kalin: true, hiza: "center", taban: "middle", renk: TURUNCU });
+    yazi(ctx, "akım", cx, 138, { kalin: true, hiza: "center", taban: "middle", renk: TURUNCU_YAZI });
     yazi(ctx, "alan", cx, 284, { kalin: true, hiza: "center", taban: "middle", renk: MOR });
     ctx.restore();
   }

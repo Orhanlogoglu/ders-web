@@ -50,7 +50,9 @@ export function laboratuvar(tuval, canvas, gl, { w:AN_W=en, h:AN_H=boy, sabit=fa
     mat.specular.setScalar(.16+parlak*.7);
     mat.emissive.set(0);
     mat.opacity = a;
-    mat.transparent = a<1;
+    // Havuzdaki malzeme saydam ↔ opak arasında geçince gölgelendirici yeniden derlenmeli (Three.js "OPAQUE"
+    // tanımı alfayı 1'e sabitler); yoksa ilk karede opak derlenen cisim sonra hiç solmaz.
+    if (mat.transparent !== (a<1)) { mat.transparent = a<1; mat.needsUpdate = true; }
     mat.depthWrite = !mat.transparent;
     m.renderOrder = 0;
     return m;

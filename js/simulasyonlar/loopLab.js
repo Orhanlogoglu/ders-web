@@ -4,7 +4,11 @@
 //   I A, r cm alınınca B(μT) = 2π·10⁻⁷·N·I / (r·10⁻²) · 10⁶ = 20π·N·I / r  (= 62,83·N·I/r).
 //   Örnek: I = 4 A, N = 3, r = 5 cm → 150,8 μT. (Görev metnindeki "≈ 15,1 μT" 10 kat küçük: k=10⁻⁷ ile 150,8 μT çıkar.)
 //   Yön: akım saat yönünün tersine ise merkezde alan okuyucuya (⊙), saat yönünde ise sayfaya (⊗).
-import { RENK, yazi, zenginYazi, alfaRenk, nicelikTR, sayiTR, yuvarlakDikdortgen } from "../anim/cizim.js";
+// Görünüş (Enerji ünitesi stili): bakır sarımlar 3B laboratuvarda (elektrik3d.js; serbest modda durum.lab);
+//   alan sembolleri, akım okları, yarıçap, ölçer kutusu ve yazılar 2B. Deney modu aynı çizimi lab olmadan (2B) kullanır.
+import { yazi, zenginYazi, alfaRenk, nicelikTR, sayiTR, yuvarlakDikdortgen } from "../anim/cizim.js";
+import { etema, halkaTel } from "../anim/elektrik3d.js";
+export { ekSahneKur } from "../anim/elektrik3d.js";
 
 // ---- Model (saf işlevler) ----
 export const K = 1e-7;                          // N/A²
@@ -54,7 +58,7 @@ export function aciklama(deger) {
 }
 
 // ---- Çizim (ortak: Deney sahnesi de kullanır) ----
-const MOR = "#7A3FB5", AKIM = "#B8620A";
+const MOR = etema.alan, AKIM = etema.akim;
 const YAZI = 20;
 const SC = 17;                  // px/cm
 const CX = 240, CY = 240;       // halka merkezi
@@ -78,12 +82,14 @@ function sembol(ctx, x, y, yarim, okuyucuya, renk, kalinlik = 2.5) {
   }
 }
 
-/** girdi: { I, N, r, ters, B, ana, anaRenk, alt, vurgu } */
+/** girdi: { I, N, r, ters, B, ana, anaRenk, alt, vurgu, lab }; lab: 3B laboratuvar (yoksa 2B). */
 export function cizSahne(ctx, w, h, g) {
   const { I, N, r, ters } = g;
   const R = r * SC;
-  const ink = RENK.yazi, soft = RENK.ikincil;
+  const ink = etema.yazi, soft = etema.ikincil;
   ctx.save();
+  const fon = ctx.createLinearGradient(0, 0, 0, h); fon.addColorStop(0, etema.ust); fon.addColorStop(1, etema.alt);
+  ctx.fillStyle = fon; ctx.fillRect(0, 0, w, h);
   ctx.lineCap = "round"; ctx.lineJoin = "round"; ctx.setLineDash([]);
 
   // Alan sembolleri: halkanın içinde alanın yönünde, dışında ters yönde (soluk)
@@ -92,7 +98,10 @@ export function cizSahne(ctx, w, h, g) {
 
   // Sarımlar: N halka, hafif kaydırılmış yığın görünümü
   const kay = Math.min(2.4, 16 / N);
-  for (let j = 0; j < N; j++) {
+  const boyutlu = g.lab?.ciz(ctx, l => {
+    for (let j = 0; j < N; j++) halkaTel(l, CX + (j - (N - 1) / 2) * kay, CY, R, { tel: 2.6 });
+  });
+  if (!boyutlu) for (let j = 0; j < N; j++) {
     const x = CX + (j - (N - 1) / 2) * kay;
     ctx.beginPath(); ctx.arc(x, CY, R, 0, Math.PI * 2);
     ctx.strokeStyle = j === N - 1 ? AKIM : alfaRenk(AKIM, 0.8); ctx.lineWidth = 3.5; ctx.stroke();
@@ -125,7 +134,7 @@ export function cizSahne(ctx, w, h, g) {
   zenginYazi(ctx, `*N* = ${N} sarım`, 12, 48, { boyut: YAZI, kalin: true, renk: ink, taban: "middle" });
   const gx = w - 262, gy = 4, gw = 250, gh = 70;
   yuvarlakDikdortgen(ctx, gx, gy, gw, gh, 12);
-  ctx.fillStyle = RENK.yuzey; ctx.fill(); ctx.strokeStyle = g.vurgu ? RENK.vurgu : RENK.cizgi; ctx.lineWidth = g.vurgu ? 3 : 1.5; ctx.stroke();
+  ctx.fillStyle = "#FFFFFF"; ctx.fill(); ctx.strokeStyle = g.vurgu ? etema.soguk : etema.kalin; ctx.lineWidth = g.vurgu ? 3 : 1.5; ctx.stroke();
   zenginYazi(ctx, g.ana, gx + gw / 2, gy + 22, { boyut: 28, kalin: true, renk: g.anaRenk, hiza: "center", taban: "middle" });
   zenginYazi(ctx, g.alt, gx + gw / 2, gy + gh - 6, { boyut: YAZI, renk: soft, hiza: "center", taban: "bottom" });
   const ys = 366;
@@ -136,5 +145,5 @@ export function cizSahne(ctx, w, h, g) {
 
 export function ciz(ctx, w, h, durum) {
   const s = kur(durum.deger);
-  cizSahne(ctx, w, h, { ...s, ana: "*B* = " + nicelikTR(s.B, "μT", 1), anaRenk: MOR, alt: "alan ölçer" });
+  cizSahne(ctx, w, h, { ...s, ana: "*B* = " + nicelikTR(s.B, "μT", 1), anaRenk: MOR, alt: "alan ölçer", lab: durum.lab });
 }

@@ -2,7 +2,12 @@
 // Yalnızca web (Swift karşılığı yok). Dünya'nın kesiti (daire), düşey dönme ekseni, içinde ~11° eğik çubuk mıknatıs ve
 // dışarıda dipol alan çizgileri. Dünya'nın coğrafi kuzeye yakın ucu mıknatısın S kutbudur: alan çizgileri güneyden çıkar,
 // kuzeyde girer (ekvatorda alan kuzeye bakar). Ölçekler şematik; kayma (drift) görünür olsun diye abartılıdır.
-import { RENK, yazi, yumusat, alfaRenk, ok as okCiz, pencere, etiket, yuvarlakDikdortgen } from "../anim/cizim.js";
+// Görünüş (Enerji ünitesi stili): Dünya küresi (yarı saydam, dönen meridyenler, enlemler), içindeki çubuk mıknatıs ve
+//   pusulalar (sapma kutusundaki pusula dahil) 3B laboratuvarda (elektrik3d.js); alan çizgileri, eksen, kutup noktaları, açı
+//   yayları ve etiketler 2B. Alan çizgileri küreden önce (arkada), geri kalanlar sonra çizilir. WebGL yoksa 2B.
+import { yazi as yaziHam, yumusat, alfaRenk, ok as okCiz, pencere, etiket as etiketHam, yuvarlakDikdortgen } from "../anim/cizim.js";
+import { etema, R3, halkaTel, donukKutu, pusula as pusula3 } from "../anim/elektrik3d.js";
+export { ekSahneKur } from "../anim/elektrik3d.js";
 
 export const fazlar = [
   { name: "axis", duration: 3.6 },
@@ -44,7 +49,9 @@ export function durum(kare) {
 }
 
 // ---------- Çizim ----------
-const MOR = RENK.elektrik, INK = RENK.ink, KIRMIZI = "#D32F2F", MAVI = "#0066E6";
+const MOR = etema.alan, INK = etema.yazi, KIRMIZI = etema.kuzey, MAVI = etema.guney, YESIL = etema.yesil, IKINCIL = etema.ikincil;
+const yazi = (ctx, m, x, y, s = {}) => yaziHam(ctx, m, x, y, { renk: INK, ...s });
+const etiket = (ctx, m, x, y, s = {}) => etiketHam(ctx, m, x, y, { renk: INK, ...s });
 const CX = 292, CY = 214, R = 76;
 const LLER = [1.6, 2.3, 3.1];
 
@@ -111,31 +118,76 @@ function pusula(ctx, rx, ry, egim, alfa) {
   ctx.restore();
 }
 
-export function ciz(ctx, w, h, kare, baslangic, ortam) {
+/** 3B Dünya: yarı saydam küre, dönen meridyenler ve enlemler (2B `dunya` ile aynı izdüşüm). */
+function dunya3(g, donus) {
+  g.top(CX, CY, 0, R, 0xaecbe4, 0.36, 0.6);
+  for (let k = 0; k < 3; k++) {
+    const m = halkaTel(g, CX, CY, R, { tel: 1, renk: 0x4c7396, a: 0.6 });
+    if (m) { m.rotation.y = donus + k * Math.PI / 3; m.renderOrder = 5; }
+  }
+  for (const dy of [0, -38, 38]) {
+    const m = halkaTel(g, CX, CY + dy, Math.sqrt(R * R - dy * dy), { tel: 1, renk: 0x4c7396, a: 0.6 });
+    if (m) { m.rotation.x = Math.PI / 2; m.renderOrder = 5; }
+  }
+}
+
+export function ciz(ctx, w, h, kare, baslangic, ortam, alan, lab) {
   const d = durum(kare), egim = d.egim;
   const ax = yumusat(kare.ilerleme("axis")), mg = yumusat(kare.ilerleme("magnet")), ln = yumusat(kare.ilerleme("lines"));
   const cp = yumusat(kare.ilerleme("compass")), dc = yumusat(kare.ilerleme("declination")), kay = d.kay;
   const donus = ortam == null ? 0.4 : 0.35 * ortam;
   const a = eksenYonu(egim), p = [Math.cos(egim), Math.sin(egim)];
   const solukLn = 1 - 0.7 * dc * (1 - kay);          // sapma evresinde çizgiler soluklaşır; drift'te geri gelir
+  const yar = R * 0.62, gen = 14;
+  const r1 = [-Math.sin(rad(55)), -Math.cos(rad(55))], r2 = [Math.cos(rad(22)), Math.sin(rad(22))];
+  const dg = dc * (1 - yumusat(pencere(kare.ilerleme("drift"), 0, 0.25)));
+  const bx = 500, by = 134, br = 50, dl = rad(SAPMA_DERECE) * dc;
   ctx.save();
+  const bg = ctx.createLinearGradient(w / 2, 0, w / 2, h); bg.addColorStop(0, etema.ust); bg.addColorStop(1, etema.alt);
+  ctx.fillStyle = bg; ctx.fillRect(0, 0, w, h);
 
   yazi(ctx, "Dünya (kesit)", 16, 26, { kalin: true, taban: "middle" });
 
   // alan çizgileri
   alanCizgileri(ctx, egim, ln * solukLn);
 
-  // Dünya
-  dunya(ctx, donus);
+  // sapma kutusunun zemini (3B pusula üstünde dursun diye 3B'den önce)
+  const panel = () => {
+    ctx.save(); ctx.globalAlpha = dg;
+    yuvarlakDikdortgen(ctx, 418, 34, 160, 196, 10); ctx.fillStyle = "rgba(251,250,244,0.97)"; ctx.fill();
+    ctx.lineWidth = 1; ctx.strokeStyle = alfaRenk("#7F95AA", 0.8); ctx.stroke();
+    ctx.restore();
+  };
+  const panelOnce = !!lab && dg > 0.01;
+  if (panelOnce) panel();
 
-  // çubuk mıknatıs (Dünya'nın içinde): S ucu coğrafi kuzeye yakın
+  // 3B: Dünya, mıknatıs (S ucu coğrafi kuzeye yakın), pusulalar
+  const boyutlu = lab?.ciz(ctx, g => {
+    dunya3(g, donus);
+    if (mg > 0.01) {
+      donukKutu(g, CX + a[0] * yar / 2, CY + a[1] * yar / 2, 2 * gen, yar, 2 * gen, egim, R3.guney, { a: mg, parlak: .3 });
+      donukKutu(g, CX - a[0] * yar / 2, CY - a[1] * yar / 2, 2 * gen, yar, 2 * gen, egim, R3.kuzey, { a: mg, parlak: .3 });
+    }
+    if (cp > 0.01) for (const [rx, ry] of [r1, r2]) {
+      const [ex, ey] = alanYonu(rx, ry, egim);
+      pusula3(g, CX + rx * (R + 40), CY + ry * (R + 40), Math.atan2(ey, ex), { a: cp * (1 - dc), r: 25 });
+    }
+    if (dg > 0.01) pusula3(g, bx, by, dl - Math.PI / 2, { a: dg, r: 50, yukseklik: 8 });
+  });
+
+  if (!boyutlu) {
+    // Dünya
+    dunya(ctx, donus);
+  }
+  // çubuk mıknatıs (Dünya'nın içinde): S ucu coğrafi kuzeye yakın (3B'de yalnızca harfler)
   if (mg > 0.01) {
     ctx.save(); ctx.globalAlpha = mg;
-    const yar = R * 0.62, gen = 14;
     ctx.translate(CX, CY); ctx.rotate(egim);          // yerel −y = a yönü
-    ctx.fillStyle = MAVI; ctx.fillRect(-gen, -yar, 2 * gen, yar);       // üst yarı: S
-    ctx.fillStyle = KIRMIZI; ctx.fillRect(-gen, 0, 2 * gen, yar);       // alt yarı: N
-    ctx.lineWidth = 2.5; ctx.strokeStyle = INK; ctx.strokeRect(-gen, -yar, 2 * gen, 2 * yar);
+    if (!boyutlu) {
+      ctx.fillStyle = MAVI; ctx.fillRect(-gen, -yar, 2 * gen, yar);       // üst yarı: S
+      ctx.fillStyle = KIRMIZI; ctx.fillRect(-gen, 0, 2 * gen, yar);       // alt yarı: N
+      ctx.lineWidth = 2.5; ctx.strokeStyle = INK; ctx.strokeRect(-gen, -yar, 2 * gen, 2 * yar);
+    }
     yazi(ctx, "S", 0, -yar / 2, { kalin: true, hiza: "center", taban: "middle", renk: "#FFFFFF" });
     yazi(ctx, "N", 0, yar / 2, { kalin: true, hiza: "center", taban: "middle", renk: "#FFFFFF" });
     ctx.restore();
@@ -152,7 +204,7 @@ export function ciz(ctx, w, h, kare, baslangic, ortam) {
     ctx.restore();
     etiket(ctx, "Coğrafi K", CX - 62, CY - R - 62, { opaklik: ax });
     etiket(ctx, "Coğrafi G", CX + 62, CY + R + 62, { opaklik: ax });
-    etiket(ctx, "dönme ekseni", CX + 82, CY - R - 40, { opaklik: ax * (1 - mg), renk: RENK.ikincilYazi });
+    etiket(ctx, "dönme ekseni", CX + 82, CY - R - 40, { opaklik: ax * (1 - mg), renk: IKINCIL });
   }
 
   // manyetik kutuplar + eğiklik yayı
@@ -162,13 +214,13 @@ export function ciz(ctx, w, h, kare, baslangic, ortam) {
     noktaDolgu(ctx, pK[0], pK[1], 7, MAVI); noktaDolgu(ctx, pG[0], pG[1], 7, KIRMIZI);
     // eğiklik yayı (dönme ekseni ile mıknatıs ekseni arasında)
     const ry = R + 44;
-    ctx.lineWidth = 3; ctx.strokeStyle = "#1B7A3A";
+    ctx.lineWidth = 3; ctx.strokeStyle = YESIL;
     ctx.beginPath(); ctx.arc(CX, CY, ry, -Math.PI / 2, -Math.PI / 2 + egim * mg); ctx.stroke();
     ctx.setLineDash([5, 5]); ctx.lineWidth = 2; ctx.strokeStyle = alfaRenk(MAVI, 0.8);
     ctx.beginPath(); ctx.moveTo(CX, CY); ctx.lineTo(CX + a[0] * (R + 62), CY + a[1] * (R + 62)); ctx.stroke();
     ctx.beginPath(); ctx.moveTo(CX, CY); ctx.lineTo(CX - a[0] * (R + 62), CY - a[1] * (R + 62)); ctx.stroke();
     ctx.restore();
-    if (kay < 0.01) etiket(ctx, "≈11°", CX + 62, CY - R - 62, { opaklik: mg, renk: "#1B7A3A" });
+    if (kay < 0.01) etiket(ctx, "≈11°", CX + 62, CY - R - 62, { opaklik: mg, renk: YESIL });
     const gk = 1 - yumusat(pencere(kare.ilerleme("drift"), 0, 0.2));
     etiket(ctx, "Manyetik K", pK[0] + 74, pK[1] - 4, { opaklik: mg * gk * (1 - dc) });
     etiket(ctx, "Manyetik G", pG[0] - 74, pG[1] + 4, { opaklik: mg * gk * (1 - dc) });
@@ -195,28 +247,26 @@ export function ciz(ctx, w, h, kare, baslangic, ortam) {
 
   // pusulalar
   if (cp > 0.01) {
-    const r1 = [-Math.sin(rad(55)), -Math.cos(rad(55))], r2 = [Math.cos(rad(22)), Math.sin(rad(22))];
-    pusula(ctx, r1[0], r1[1], egim, cp * (1 - dc)); pusula(ctx, r2[0], r2[1], egim, cp * (1 - dc));
-    etiket(ctx, "pusula", CX + r2[0] * (R + 40) + 4, CY + r2[1] * (R + 40) + 44, { opaklik: cp * (1 - dc), renk: RENK.ikincilYazi });
+    if (!boyutlu) { pusula(ctx, r1[0], r1[1], egim, cp * (1 - dc)); pusula(ctx, r2[0], r2[1], egim, cp * (1 - dc)); }
+    etiket(ctx, "pusula", CX + r2[0] * (R + 40) + 4, CY + r2[1] * (R + 40) + 44, { opaklik: cp * (1 - dc), renk: IKINCIL });
   }
 
   // sapma açısı: haritadan (yukarıdan) bakış
-  const dg = dc * (1 - yumusat(pencere(kare.ilerleme("drift"), 0, 0.25)));
   if (dg > 0.01) {
-    const bx = 500, by = 134, br = 50;
+    if (!panelOnce) panel();
     ctx.save(); ctx.globalAlpha = dg;
-    yuvarlakDikdortgen(ctx, 418, 34, 160, 196, 10); ctx.fillStyle = "rgba(251,250,244,0.97)"; ctx.fill();
-    ctx.lineWidth = 1; ctx.strokeStyle = alfaRenk("#7F95AA", 0.8); ctx.stroke();
-    ctx.beginPath(); ctx.arc(bx, by, br, 0, 7); ctx.fillStyle = "#FFFFFF"; ctx.fill(); ctx.lineWidth = 2.5; ctx.strokeStyle = INK; ctx.stroke();
-    ctx.setLineDash([7, 5]); ctx.lineWidth = 2.6; ctx.beginPath(); ctx.moveTo(bx, by); ctx.lineTo(bx, by - br - 10); ctx.stroke(); ctx.setLineDash([]);
-    const dl = rad(SAPMA_DERECE) * dc, nx = Math.sin(dl), ny = -Math.cos(dl);
-    ctx.lineCap = "round"; ctx.lineWidth = 8;
-    ctx.strokeStyle = "#8A929C"; ctx.beginPath(); ctx.moveTo(bx, by); ctx.lineTo(bx - nx * 38, by - ny * 38); ctx.stroke();
-    ctx.strokeStyle = KIRMIZI; ctx.beginPath(); ctx.moveTo(bx, by); ctx.lineTo(bx + nx * 42, by + ny * 42); ctx.stroke();
-    ctx.lineWidth = 4; ctx.strokeStyle = "#1B7A3A"; ctx.beginPath(); ctx.arc(bx, by, 34, -Math.PI / 2, -Math.PI / 2 + dl); ctx.stroke();
+    if (!boyutlu) { ctx.beginPath(); ctx.arc(bx, by, br, 0, 7); ctx.fillStyle = "#FFFFFF"; ctx.fill(); ctx.lineWidth = 2.5; ctx.strokeStyle = INK; ctx.stroke(); }
+    ctx.setLineDash([7, 5]); ctx.lineWidth = 2.6; ctx.strokeStyle = INK; ctx.beginPath(); ctx.moveTo(bx, by - (boyutlu ? 12 : 0)); ctx.lineTo(bx, by - br - 10); ctx.stroke(); ctx.setLineDash([]);
+    const nx = Math.sin(dl), ny = -Math.cos(dl);
+    if (!boyutlu) {
+      ctx.lineCap = "round"; ctx.lineWidth = 8;
+      ctx.strokeStyle = "#8A929C"; ctx.beginPath(); ctx.moveTo(bx, by); ctx.lineTo(bx - nx * 38, by - ny * 38); ctx.stroke();
+      ctx.strokeStyle = KIRMIZI; ctx.beginPath(); ctx.moveTo(bx, by); ctx.lineTo(bx + nx * 42, by + ny * 42); ctx.stroke();
+    }
+    ctx.lineWidth = 4; ctx.strokeStyle = YESIL; ctx.beginPath(); ctx.arc(bx, by, 34, -Math.PI / 2, -Math.PI / 2 + dl); ctx.stroke();
     ctx.restore();
     etiket(ctx, "Coğrafi K", bx, 58, { opaklik: dg });
-    etiket(ctx, "sapma açısı", bx, 208, { opaklik: dg, renk: "#1B7A3A" });
+    etiket(ctx, "sapma açısı", bx, 208, { opaklik: dg, renk: YESIL });
   }
 
   // manyetik kutup kayması: eski konum (halka) → yeni konum, coğrafi kutup sabit
@@ -227,7 +277,7 @@ export function ciz(ctx, w, h, kare, baslangic, ortam) {
     ctx.beginPath(); ctx.arc(eski[0], eski[1], 8, 0, 7); ctx.fillStyle = "#FFFFFF"; ctx.fill(); ctx.setLineDash([4, 3]); ctx.lineWidth = 2.5; ctx.strokeStyle = MAVI; ctx.stroke(); ctx.setLineDash([]);
     const R2 = R + 20, e1 = egim, bas = [CX + Math.sin(e0) * R2, CY - Math.cos(e0) * R2];
     const son = [CX + Math.sin(e1) * R2, CY - Math.cos(e1) * R2];
-    okCiz(ctx, bas[0], bas[1], son[0], son[1], { renk: "#1B7A3A", kalinlik: 4 });
+    okCiz(ctx, bas[0], bas[1], son[0], son[1], { renk: YESIL, kalinlik: 4 });
     ctx.restore();
     etiket(ctx, "eski", eski[0] - 46, eski[1] + 22, { opaklik: g });
     etiket(ctx, "yeni", son[0] + 50, son[1] - 14, { opaklik: g });

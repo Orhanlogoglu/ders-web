@@ -3,7 +3,11 @@
 // Fizik: sonsuz uzun düz telden d uzaktaki alan B = 2·k·I / d, k = 10⁻⁷ N/A² (= μ₀/4π); yön sağ el kuralıyla,
 //   tele teğet çemberler. Tel sayfaya dik (üstten görünüş): akım içeri (⊗) ise alan saat yönünde, dışarı (⊙) ise saat yönünün tersine.
 //   I A, d cm alınınca B(μT) = 2·10⁻⁷·I / (d·10⁻²) · 10⁶ = 20·I/d. Örnek: I = 10 A, d = 5 cm → 40 μT. Dünya'nın alanı yok sayılır.
-import { RENK, yazi, zenginYazi, ok, alfaRenk, nicelikTR, sayiTR, yuvarlakDikdortgen } from "../anim/cizim.js";
+// Görünüş (Enerji ünitesi stili): bakır tel (sayfaya dik) ve pusula (algılayıcı) 3B laboratuvarda (elektrik3d.js; serbest modda
+//   durum.lab); alan çizgileri, oklar, ölçüler, ölçer kutusu ve yazılar 2B. Deney modu aynı çizimi lab olmadan (2B) kullanır.
+import { yazi, zenginYazi, ok, alfaRenk, nicelikTR, sayiTR, yuvarlakDikdortgen } from "../anim/cizim.js";
+import { etema, dikTel, pusula as pusula3 } from "../anim/elektrik3d.js";
+export { ekSahneKur } from "../anim/elektrik3d.js";
 
 // ---- Model (saf işlevler) ----
 export const K = 1e-7;                          // N/A²
@@ -53,7 +57,7 @@ export function aciklama(deger) {
 }
 
 // ---- Çizim (ortak: Deney sahnesi de kullanır) ----
-const MOR = "#7A3FB5";
+const MOR = etema.alan;
 const YAZI = 20;
 const SC = 28;                 // px/cm
 const WX = 190, WY = 215;      // tel kesiti (üstten görünüş)
@@ -72,13 +76,15 @@ function oklu(ctx, x, y, aci, renk) {
 }
 
 /**
- * girdi: { I, d, ic, B, p, igne (açı), ana, anaRenk, alt, vurgu }; p: B okunun ilerlemesi 0–1.
+ * girdi: { I, d, ic, B, p, igne (açı), ana, anaRenk, alt, vurgu, lab }; p: B okunun ilerlemesi 0–1. lab: 3B laboratuvar (yoksa 2B).
  */
 export function cizSahne(ctx, w, h, g) {
   const { I, d, ic, B } = g, p = g.p ?? 1;
   const sx = WX + d * SC;
-  const ink = RENK.yazi, soft = RENK.ikincil;
+  const ink = etema.yazi, soft = etema.ikincil;
   ctx.save();
+  const fon = ctx.createLinearGradient(0, 0, 0, h); fon.addColorStop(0, etema.ust); fon.addColorStop(1, etema.alt);
+  ctx.fillStyle = fon; ctx.fillRect(0, 0, w, h);
   ctx.lineCap = "round"; ctx.lineJoin = "round"; ctx.setLineDash([]);
 
   // Alan çizgileri: yarıçaplar geometrik dizilir (tele yakın sık, uzakta seyrek); akım artınca çizgi sayısı artar.
@@ -99,13 +105,18 @@ export function cizSahne(ctx, w, h, g) {
   ctx.strokeStyle = alfaRenk(soft, 0.7); ctx.lineWidth = 1.5; ctx.setLineDash([5, 5]);
   ctx.beginPath(); ctx.arc(WX, WY, d * SC, 0, Math.PI * 2); ctx.stroke(); ctx.setLineDash([]);
 
-  // Tel kesiti
-  ctx.beginPath(); ctx.arc(WX, WY, RT, 0, Math.PI * 2);
-  ctx.fillStyle = "#FFFFFF"; ctx.fill(); ctx.strokeStyle = ink; ctx.lineWidth = 2.5; ctx.stroke();
+  // 3B: bakır tel ve pusula
+  const ia = g.igne ?? igneAcisi(ic);
+  const boyutlu = g.lab?.ciz(ctx, l => { dikTel(l, WX, WY, { r: RT, z0: -20, z1: 4 }); pusula3(l, sx, WY, ia, { r: RP, yukseklik: 6 }); });
+
+  // Tel kesiti (3B'de bakırın üst yüzünde işaret)
+  const rt = boyutlu ? 7.5 : RT;
+  ctx.beginPath(); ctx.arc(WX, WY, rt, 0, Math.PI * 2);
+  ctx.fillStyle = boyutlu ? "rgba(255,255,255,0.88)" : "#FFFFFF"; ctx.fill(); ctx.strokeStyle = ink; ctx.lineWidth = boyutlu ? 2 : 2.5; ctx.stroke();
   ctx.fillStyle = ink; ctx.strokeStyle = ink;
   if (ic) {
     ctx.lineWidth = 2.5; ctx.beginPath();
-    const a = RT * 0.55;
+    const a = rt * 0.55;
     ctx.moveTo(WX - a, WY - a); ctx.lineTo(WX + a, WY + a); ctx.moveTo(WX + a, WY - a); ctx.lineTo(WX - a, WY + a); ctx.stroke();
   } else { ctx.beginPath(); ctx.arc(WX, WY, 3.2, 0, Math.PI * 2); ctx.fill(); }
 
@@ -118,13 +129,15 @@ export function cizSahne(ctx, w, h, g) {
     zenginYazi(ctx, "*B*", sx + 14, yb + Math.sin(ya) * uz * 0.6, { boyut: YAZI, kalin: true, renk: MOR, hiza: "left", taban: "middle" });
   }
 
-  // Pusula (algılayıcı): iğne alan yönünde; ucu kırmızı
-  ctx.beginPath(); ctx.arc(sx, WY, RP, 0, Math.PI * 2);
-  ctx.fillStyle = "#FFFFFF"; ctx.fill(); ctx.strokeStyle = ink; ctx.lineWidth = 2.5; ctx.stroke();
-  const ia = g.igne ?? ya, ux = Math.cos(ia), uy = Math.sin(ia), vx = -uy, vy = ux;
-  const iguc = (s, c) => { ctx.beginPath(); ctx.moveTo(sx + ux * s, WY + uy * s); ctx.lineTo(sx + vx * 4.5, WY + vy * 4.5); ctx.lineTo(sx - vx * 4.5, WY - vy * 4.5); ctx.closePath(); ctx.fillStyle = c; ctx.fill(); };
-  iguc(12, "#D43A30"); iguc(-12, "#8A93A3");
-  ctx.beginPath(); ctx.arc(sx, WY, 2, 0, Math.PI * 2); ctx.fillStyle = ink; ctx.fill();
+  // Pusula (algılayıcı, 2B yedek): iğne alan yönünde; ucu kırmızı
+  if (!boyutlu) {
+    ctx.beginPath(); ctx.arc(sx, WY, RP, 0, Math.PI * 2);
+    ctx.fillStyle = "#FFFFFF"; ctx.fill(); ctx.strokeStyle = ink; ctx.lineWidth = 2.5; ctx.stroke();
+    const ux = Math.cos(ia), uy = Math.sin(ia), vx = -uy, vy = ux;
+    const iguc = (s, c) => { ctx.beginPath(); ctx.moveTo(sx + ux * s, WY + uy * s); ctx.lineTo(sx + vx * 4.5, WY + vy * 4.5); ctx.lineTo(sx - vx * 4.5, WY - vy * 4.5); ctx.closePath(); ctx.fillStyle = c; ctx.fill(); };
+    iguc(12, etema.kuzey); iguc(-12, "#8A93A3");
+    ctx.beginPath(); ctx.arc(sx, WY, 2, 0, Math.PI * 2); ctx.fillStyle = ink; ctx.fill();
+  }
 
   // Uzaklık ölçü çizgisi (altta) ve kesikli uzantılar
   const yd = 366, xm = (WX + sx) / 2;
@@ -140,7 +153,7 @@ export function cizSahne(ctx, w, h, g) {
   yazi(ctx, ic ? "⊗ akım sayfaya girer" : "⊙ akım sayfadan çıkar", 12, 48, { boyut: YAZI, renk: soft, taban: "middle" });
   const gx = w - 262, gy = 4, gw = 250, gh = 70;
   yuvarlakDikdortgen(ctx, gx, gy, gw, gh, 12);
-  ctx.fillStyle = RENK.yuzey; ctx.fill(); ctx.strokeStyle = g.vurgu ? RENK.vurgu : RENK.cizgi; ctx.lineWidth = g.vurgu ? 3 : 1.5; ctx.stroke();
+  ctx.fillStyle = "#FFFFFF"; ctx.fill(); ctx.strokeStyle = g.vurgu ? etema.soguk : etema.kalin; ctx.lineWidth = g.vurgu ? 3 : 1.5; ctx.stroke();
   zenginYazi(ctx, g.ana, gx + gw / 2, gy + 22, { boyut: 28, kalin: true, renk: g.anaRenk, hiza: "center", taban: "middle" });
   zenginYazi(ctx, g.alt, gx + gw / 2, gy + gh - 6, { boyut: YAZI, renk: soft, hiza: "center", taban: "bottom" });
   yazi(ctx, ic ? "Alan saat yönünde" : "Alan saat yönünün tersinde", w / 2, h - 10, { boyut: YAZI, renk: soft, hiza: "center", taban: "bottom" });
@@ -152,6 +165,6 @@ export function ciz(ctx, w, h, durum) {
   cizSahne(ctx, w, h, {
     ...s, p: 1,
     ana: "*B* = " + nicelikTR(s.B, "μT", 1), anaRenk: MOR,
-    alt: "alan ölçer",
+    alt: "alan ölçer", lab: durum.lab,
   });
 }
