@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="300" fill="#FFFFFF"/>
+<line x1="40" y1="200" x2="860" y2="200" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<line x1="60.0" y1="190" x2="60.0" y2="210" stroke="#151B26" stroke-width="2" stroke-linecap="round"/>
+<line x1="157.5" y1="190" x2="157.5" y2="210" stroke="#151B26" stroke-width="2" stroke-linecap="round"/>
+<line x1="255.0" y1="190" x2="255.0" y2="210" stroke="#151B26" stroke-width="2" stroke-linecap="round"/>
+<line x1="352.5" y1="190" x2="352.5" y2="210" stroke="#151B26" stroke-width="2" stroke-linecap="round"/>
+<line x1="450.0" y1="190" x2="450.0" y2="210" stroke="#151B26" stroke-width="2" stroke-linecap="round"/>
+<line x1="547.5" y1="190" x2="547.5" y2="210" stroke="#151B26" stroke-width="2" stroke-linecap="round"/>
+<line x1="645.0" y1="190" x2="645.0" y2="210" stroke="#151B26" stroke-width="2" stroke-linecap="round"/>
+<line x1="742.5" y1="190" x2="742.5" y2="210" stroke="#151B26" stroke-width="2" stroke-linecap="round"/>
+<line x1="840.0" y1="190" x2="840.0" y2="210" stroke="#151B26" stroke-width="2" stroke-linecap="round"/>
+<line x1="157.5" y1="182" x2="157.5" y2="218" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<circle cx="157.5" cy="200" r="11" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<text x="157.5" y="160" font-size="40" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke" font-weight="700">Ev</text>
+<text x="157.5" y="268" font-size="36" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">0</text>
+<line x1="547.5" y1="182" x2="547.5" y2="218" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<circle cx="547.5" cy="200" r="11" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<text x="547.5" y="160" font-size="40" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke" font-weight="700">Kırtasiye</text>
+<text x="547.5" y="268" font-size="36" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">+400</text>
+<line x1="742.5" y1="182" x2="742.5" y2="218" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<circle cx="742.5" cy="200" r="11" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<text x="742.5" y="160" font-size="40" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke" font-weight="700">Kütüphane</text>
+<text x="742.5" y="268" font-size="36" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">+600</text>
+<text x="860" y="308" font-size="34" text-anchor="end" fill="#4A5464" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">Konum (m), doğu +</text>
+</svg>

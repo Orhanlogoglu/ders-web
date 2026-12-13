@@ -855,11 +855,11 @@
 "karma": 10
 },
 "g9-kuvvet-ve-hareket": {
-"g9-kuvvet-ve-hareket-dogadaki-temel-kuvvetler": 12,
-"g9-kuvvet-ve-hareket-hareket-ve-hareket-turleri": 23,
-"g9-kuvvet-ve-hareket-skaler-ve-vektorel-nicelikler": 12,
-"g9-kuvvet-ve-hareket-temel-ve-turetilmis-nicelikler": 13,
-"g9-kuvvet-ve-hareket-vektorler": 26,
+"g9-kuvvet-ve-hareket-dogadaki-temel-kuvvetler": 52,
+"g9-kuvvet-ve-hareket-hareket-ve-hareket-turleri": 63,
+"g9-kuvvet-ve-hareket-skaler-ve-vektorel-nicelikler": 52,
+"g9-kuvvet-ve-hareket-temel-ve-turetilmis-nicelikler": 53,
+"g9-kuvvet-ve-hareket-vektorler": 66,
 "karma": 10
 },
 "m10-analitik": {

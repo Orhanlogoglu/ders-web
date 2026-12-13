@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 444 204" width="444" height="204" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="444" height="204" fill="#FFFFFF"/>
+<line x1="12" y1="192" x2="12" y2="12" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="72" y1="192" x2="72" y2="12" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="132" y1="192" x2="132" y2="12" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="192" y1="192" x2="192" y2="12" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="252" y1="192" x2="252" y2="12" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="312" y1="192" x2="312" y2="12" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="372" y1="192" x2="372" y2="12" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="432" y1="192" x2="432" y2="12" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="12" y1="192" x2="432" y2="192" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="12" y1="132" x2="432" y2="132" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="12" y1="72" x2="432" y2="72" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="12" y1="12" x2="432" y2="12" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="72.0" y1="72.0" x2="356.0" y2="72.0" stroke="#151B26" stroke-width="6"/>
+<polygon points="372.0,72.0 354.0,81.0 354.0,63.0" fill="#151B26"/>
+<text x="222.0" y="55.0" font-size="40" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke" font-weight="700">K</text>
+<line x1="72.0" y1="132.0" x2="236.0" y2="132.0" stroke="#151B26" stroke-width="6"/>
+<polygon points="252.0,132.0 234.0,141.0 234.0,123.0" fill="#151B26"/>
+<text x="162.0" y="115.0" font-size="40" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke" font-weight="700">L</text>
+</svg>

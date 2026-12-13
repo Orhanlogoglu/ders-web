@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 412" width="900" height="412" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="412" fill="#FFFFFF"/>
+<line x1="40" y1="20" x2="860" y2="20" stroke="#151B26" stroke-width="3"/>
+<line x1="40" y1="82" x2="860" y2="82" stroke="#151B26" stroke-width="3"/>
+<line x1="40" y1="144" x2="860" y2="144" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="40" y1="206" x2="860" y2="206" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="40" y1="268" x2="860" y2="268" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="40" y1="330" x2="860" y2="330" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="40" y1="392" x2="860" y2="392" stroke="#151B26" stroke-width="3"/>
+<line x1="40" y1="20" x2="40" y2="392" stroke="#151B26" stroke-width="3"/>
+<line x1="258.66666666666663" y1="20" x2="258.66666666666663" y2="392" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="450.0" y1="20" x2="450.0" y2="392" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="860.0" y1="20" x2="860.0" y2="392" stroke="#151B26" stroke-width="3"/>
+<text x="149.3" y="60.3" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke" font-weight="700">Ön ek</text>
+<text x="354.3" y="60.3" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke" font-weight="700">Simge</text>
+<text x="655.0" y="60.3" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke" font-weight="700">Birimi kaç katı yapar</text>
+<text x="149.3" y="122.3" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">kilo</text>
+<text x="354.3" y="122.3" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">k</text>
+<text x="655.0" y="122.3" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">bin kat</text>
+<text x="149.3" y="184.3" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">santi</text>
+<text x="354.3" y="184.3" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">c</text>
+<text x="655.0" y="184.3" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">yüzde bir</text>
+<text x="149.3" y="246.3" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">mili</text>
+<text x="354.3" y="246.3" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">m</text>
+<text x="655.0" y="246.3" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">binde bir</text>
+<text x="149.3" y="308.3" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">mikro</text>
+<text x="354.3" y="308.3" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">µ</text>
+<text x="655.0" y="308.3" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">milyonda bir</text>
+<text x="149.3" y="370.3" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">mega</text>
+<text x="354.3" y="370.3" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">M</text>
+<text x="655.0" y="370.3" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">milyon kat</text>
+</svg>
