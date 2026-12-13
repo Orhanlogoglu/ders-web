@@ -222,6 +222,17 @@
     },
     {
       "type": "steps",
+      "title": "Türkiye'den ve İslam dünyasından fizikçiler",
+      "steps": [
+        "**Cezeri (12.–13. yüzyıl):** Su gücüyle çalışan otomatik makineler ve saatler tasarladı; tasarımlarını 1206'da yazdığı kitapta çizimleriyle anlattı.",
+        "**Feza Gürsey (1921–1992):** İstanbul'da doğan Türk fizikçi; temel parçacıkların simetrilerini matematikle (grup kuramıyla) inceledi. Türkiye'de ve ABD'de araştırma yaptı.",
+        "**Asım Orhan Barut (1926–1994):** Malatya doğumlu Türk fizikçi; elektrodinamik ve temel parçacıklar üzerine kuramsal çalışmalar yaptı, ABD'de Colorado Üniversitesi'nde çalıştı.",
+        "**Ortak yön:** Her biri gözlemi ya da düşünceyi ölçüm, çizim ya da matematikle ifade etti; çalışmaları sonraki araştırmacılara yol gösterdi.",
+        "**Soru:** Bu bilim insanlarının bakış açısı ve çalışma biçimi öteki bilim insanlarınınkiyle nasıl benzeşir?"
+      ]
+    },
+    {
+      "type": "steps",
       "title": "Etkinlik: belgesel izlerken not alın",
       "steps": [
         "**Dönem:** Bilim insanı nerede, ne zaman yaşadı? O dönemin olanakları nelerdi?",
