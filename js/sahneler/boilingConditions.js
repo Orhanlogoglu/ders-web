@@ -1,3 +1,6 @@
+import { tema } from "../anim/enerjiTema.js";
+export { ekSahneKur } from "../anim/enerji3d.js";
+import { termometre, isiticiCiz, kabarcik, cam } from "../anim/isi.js";
 // `boilingConditions` sahnesi (9. sınıf Enerji, "Hâl Değişimi", "Basınç ve saflık"): dört karşılaştırma.
 // Swift: FizikKit/.../Animations/BoilingConditions.swift (model) + FizikDers/.../Views/Animations/BoilingConditionsView.swift (çizim).
 import { sinirla, yumusat, yuvarlakDikdortgen, dikeyGrad, alfaRenk, pencere, ok, nicelikTR } from "../anim/cizim.js";
@@ -53,7 +56,7 @@ function durum(kare, ortam) {
       return { x: k.serit + 0.05 * Math.sin(2 * Math.PI * tur_ * 2), yuksel, opaklik: buhar ? kaynama * sonmeK : 0 };
     });
     const titreme = 0.85 + 0.15 * Math.sin(2 * Math.PI * saat / 1.7 + tohum * 5);
-    return { tur, sicaklik, basinc: basincDegeri, kaynama, isitici, soguk, buz, hukum, parilti: isitici * titreme, kabarciklar, buharlar };
+    return { saat, tur, sicaklik, basinc: basincDegeri, kaynama, isitici, soguk, buz, hukum, parilti: isitici * titreme, kabarciklar, buharlar };
   };
   const kaynamaSiddeti = (t, nokta) => pencere(t, nokta - 10, nokta);
 
@@ -96,10 +99,10 @@ function durum(kare, ortam) {
 
 // ---------- Çizim (BoilingConditionsView.swift) ----------
 const R = {
-  ink: "#2A313B", ikincil: "#5B6470", labUst: "#F5F6F7", labAlt: "#E7E9EC", kagit: "#FBFAF4", izgara: "#9CCBD6",
-  sol: "#0066E6", sag: "#A65A00", isi: "#A23615", plaka: "#586068", sogukPlaka: "#4F6D8A", soguk: "#1F6FA8",
-  suUst: "#D3E8FB", suAlt: "#A9D0F2", kabarcikKenar: "#6C8FB4", buhar: "#7C8EA3", buzDolgu: "#F1FAFF", buzKenar: "#5E8DB3",
-  kapak: "#6B7682", parilti: "#FF6A2A",
+  ink: tema.yazi, ikincil: tema.ikincil, labUst: tema.ust, labAlt: tema.alt, kagit: "#FFFFFF", izgara: tema.ince,
+  sol: tema.soguk, sag: "#986020", isi: tema.sicak, soguk: "#1F6FA8",
+  suUst: "#D6F4EB", suAlt: "#87BFCB", kabarcikKenar: "#6C8FB4", buhar: "#7C8EA3", buzDolgu: "#F1FAFF", buzKenar: "#5E8DB3",
+  kapak: "#6B7682",
 };
 const SATIR = 24, FONT = 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif';
 const PAD = 6, SUTUN_ARA = 8, ROZET_ARA = 4, PLAKA_YUK = 16, OK_ARA = 18, GOSTERGE_YUK = 30;
@@ -147,12 +150,12 @@ function rozetCiz(ctx, L, rozetler) {
   });
 }
 
-function sahneCiz(ctx, L, sahne, adlar) {
+function sahneCiz(ctx, L, sahne, adlar, lab) {
   const g = yumusat(sahne.gorunurluk); if (!(g > 0.003)) return;
   ctx.save(); ctx.globalAlpha = g;
   [sahne.sol, sahne.sag].forEach((kap, s) => {
     yz(ctx, s === 0 ? adlar[0] : adlar[1], L.sutunSol(s) + L.sutunGen / 2, L.adMerkez, tint(s), "700");
-    kapCiz(ctx, L, kap, s);
+    kapCiz(ctx, L, kap, s, lab);
   });
   ctx.restore();
 }
@@ -160,92 +163,78 @@ function sahneCiz(ctx, L, sahne, adlar) {
 const SIVI_SEVIYE = 0.62;
 const sicaklikMetni = (v) => nicelikTR(Math.round(Math.max(v, 0)), "°C", 0);
 
-function kapCiz(ctx, L, kap, sutun) {
+function kapCiz(ctx, L, kap, sutun, lab) {
   const renk = tint(sutun), sol = L.sutunSol(sutun), colW = L.sutunGen, alt = L.beherAlt, agiz = L.agiz, govde = alt - agiz;
   const beherGen = Math.min(0.40 * colW, 0.62 * govde), yarim = beherGen / 2, xc = sol + 0.36 * colW, plakaGen = beherGen + 24;
   const plakaUst = L.plakaUst, plakaAlt = L.plakaAlt, duduklu = kap.tur === "duduklu";
 
   yumusakGolge(ctx, xc, plakaAlt + 3, plakaGen + 6, 9, 0.28);
   const sogutma = kap.soguk > 0.01;
-  if (kap.parilti > 0.01) {
-    ctx.save(); ctx.globalAlpha *= Math.min(kap.parilti, 1);
-    const my = (plakaUst + plakaAlt) / 2, yr = plakaGen * 0.75;
-    ctx.translate(xc, my); ctx.scale(1, 22 / yr);
-    const gr = ctx.createRadialGradient(0, 0, 0, 0, 0, yr);
-    gr.addColorStop(0, alfaRenk(R.parilti, 0.75)); gr.addColorStop(1, alfaRenk(R.parilti, 0));
-    ctx.fillStyle = gr; ctx.beginPath(); ctx.ellipse(0, 0, yr, 22, 0, 0, Math.PI * 2); ctx.fill(); ctx.restore();
-  }
-  yuvarlakDikdortgen(ctx, xc - plakaGen / 2, plakaUst, plakaGen, PLAKA_YUK, 4);
-  ctx.fillStyle = sogutma ? R.sogukPlaka : R.plaka; ctx.fill(); ctx.strokeStyle = R.ink; ctx.lineWidth = 2; ctx.stroke();
-  const solTel = xc - plakaGen / 2 + 6, sagTel = xc + plakaGen / 2 - 6;
-  if (sogutma) {
-    ctx.beginPath();
-    for (let k = 0; k < 7; k++) { const x = solTel + (sagTel - solTel) * (k + 0.5) / 7; ctx.moveTo(x, (plakaUst + plakaAlt) / 2 - 4); ctx.lineTo(x, (plakaUst + plakaAlt) / 2 + 4); }
-    ctx.strokeStyle = "rgba(255,255,255,0.9)"; ctx.lineWidth = 2.5; ctx.lineCap = "round"; ctx.stroke();
-  } else {
-    ctx.beginPath();
-    for (let k = 0; k <= 40; k++) {
-      const t = k / 40, px = solTel + (sagTel - solTel) * t, py = (plakaUst + plakaAlt) / 2 + 4 * Math.sin(2 * Math.PI * 3 * t);
-      if (k === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py);
-    }
-    const sc = sinirla(kap.parilti);
-    ctx.strokeStyle = `rgb(${Math.round(122 + 118 * sc)},${Math.round(42 + 44 * sc)},${Math.round(20 + 23 * sc)})`;
-    ctx.lineWidth = 3; ctx.lineCap = "round"; ctx.lineJoin = "round"; ctx.stroke();
-  }
-
-  // Sıvı
   const yuzey = alt - govde * SIVI_SEVIYE, sx = xc - yarim + 1, sy = yuzey, sGen = beherGen - 2, sYuk = alt - yuzey - 1;
-  ctx.fillStyle = dikeyGrad(ctx, yuzey, alt, R.suUst, R.suAlt); ctx.fillRect(sx, sy, sGen, sYuk);
-  ctx.beginPath(); ctx.moveTo(xc - yarim + 1, yuzey); ctx.lineTo(xc + yarim - 1, yuzey);
-  ctx.strokeStyle = "rgba(255,255,255,0.7)"; ctx.lineWidth = 2; ctx.lineCap = "butt"; ctx.stroke();
-
-  // Tuz taneleri
-  if (kap.tur === "tuzlu") {
-    for (let k = 0; k < 14; k++) {
-      const fx = 0.5 + 0.43 * Math.sin(k * 12.9898 + 1.3), fy = 0.5 + 0.43 * Math.sin(k * 78.233 + 0.7);
-      const gx = sx + 6 + fx * (sGen - 12), gy = sy + 8 + fy * (sYuk - 16);
-      daire(ctx, gx, gy, 2.6); ctx.fillStyle = "#FFFFFF"; ctx.fill(); ctx.strokeStyle = alfaRenk(R.kabarcikKenar, 0.8); ctx.lineWidth = 1; ctx.stroke();
+  if (!lab?.ciz(ctx, g => {
+    g.ocak(xc,plakaGen/2,alt,plakaAlt-4,kap.parilti,sogutma);
+    g.beher(xc,yarim,agiz,alt,yuzey);
+    g.olcer(xc+.24*yarim,agiz+8,alt-12,alt-12-(alt-agiz-26)*sinirla(kap.sicaklik/125));
+    g.kabarciklar(xc,yarim,yuzey,alt,kap.kabarciklar);
+    if (duduklu) {
+      g.sil(xc,agiz-4,0,yarim+5,11,g.celik,1,.9);
+      g.sil(xc-18,agiz-15,0,7,12,g.koyu);
+      for (const yon of [-1,1]) g.kutu(xc+yon*yarim,agiz+5,0,8,24,10,g.koyu);
     }
-  }
-  // Buz
-  if (kap.buz > 0.003) {
-    const derin = sYuk * 0.42 * yumusat(kap.buz), maxX = sx + sGen;
-    ctx.beginPath(); ctx.moveTo(sx, yuzey); ctx.lineTo(maxX, yuzey); ctx.lineTo(maxX, yuzey + derin);
-    for (let k = 5; k >= 0; k--) {
-      ctx.lineTo(sx + sGen * (k + 0.5) / 6, yuzey + derin * 1.18); ctx.lineTo(sx + sGen * k / 6, yuzey + derin);
+    if (kap.buz > .003) {
+      const h = sYuk*.42*yumusat(kap.buz);
+      g.sil(xc,yuzey+.42*h,0,yarim-3,h,0xd6f6ff,1,.85);
     }
-    ctx.closePath(); ctx.fillStyle = alfaRenk(R.buzDolgu, 0.96); ctx.fill();
-    ctx.strokeStyle = R.buzKenar; ctx.lineWidth = 2; ctx.lineJoin = "round"; ctx.stroke();
-    ctx.beginPath();
-    ctx.moveTo(sx + 0.2 * sGen, yuzey + 0.2 * derin); ctx.lineTo(sx + 0.34 * sGen, yuzey + 0.6 * derin);
-    ctx.moveTo(sx + 0.62 * sGen, yuzey + 0.15 * derin); ctx.lineTo(sx + 0.74 * sGen, yuzey + 0.5 * derin);
-    ctx.strokeStyle = alfaRenk(R.buzKenar, 0.7); ctx.lineWidth = 2; ctx.lineCap = "round"; ctx.stroke();
-  }
-  // Kabarcıklar
-  for (const b of kap.kabarciklar) {
-    if (!(b.opaklik > 0.02)) continue;
-    const r = KABARCIK_YARICAP * b.olcek * yarim, cx = xc + b.x * yarim, cy = alt - 4 - b.yuksel * (alt - yuzey - 8);
-    daire(ctx, cx, cy, r); ctx.fillStyle = `rgba(255,255,255,${0.55 * b.opaklik})`; ctx.fill();
-    ctx.strokeStyle = alfaRenk(R.kabarcikKenar, 0.8 * b.opaklik); ctx.lineWidth = 1.2; ctx.stroke();
-  }
-  // Cam
-  ctx.beginPath(); ctx.moveTo(xc - yarim, agiz); ctx.lineTo(xc - yarim, alt); ctx.lineTo(xc + yarim, alt); ctx.lineTo(xc + yarim, agiz);
-  ctx.strokeStyle = R.ink; ctx.lineWidth = 2.4; ctx.lineJoin = "round"; ctx.stroke();
+    if (kap.tur === "tuzlu") for (let i=0; i<14; i++) {
+      g.top(xc+.76*yarim*Math.sin(i*13+1.3),yuzey+sYuk*(.5+.37*Math.sin(i*78+.7)),8,3,0xffffff);
+    }
+  })) {
+    isiticiCiz(ctx, xc, plakaUst, plakaGen, PLAKA_YUK, kap.parilti, alt, sogutma);
 
-  // Termometre (0–125 °C)
-  const tx = xc + 0.24 * yarim, tupUst = agiz + 8, hazneY = alt - 12;
-  yuvarlakDikdortgen(ctx, tx - 4.5, tupUst, 9, hazneY - tupUst, 4.5);
-  ctx.fillStyle = "rgba(255,255,255,0.92)"; ctx.fill(); ctx.strokeStyle = R.ink; ctx.lineWidth = 1.8; ctx.stroke();
-  const sutun_ = hazneY - (hazneY - (tupUst + 6)) * sinirla(kap.sicaklik / 125);
-  ctx.fillStyle = R.isi; ctx.fillRect(tx - 2, sutun_, 4, hazneY - sutun_);
-  daire(ctx, tx, hazneY, 7); ctx.fillStyle = R.isi; ctx.fill(); ctx.strokeStyle = R.ink; ctx.lineWidth = 1.8; ctx.stroke();
+    // Sıvı
 
-  // Düdüklü kapağı
-  if (duduklu) {
-    const kutu = (x, y, w, h, r, lw) => { yuvarlakDikdortgen(ctx, x, y, w, h, r); ctx.fillStyle = R.kapak; ctx.fill(); ctx.strokeStyle = R.ink; ctx.lineWidth = lw; ctx.stroke(); };
-    kutu(xc - yarim - 7, agiz - 9, beherGen + 14, 11, 3, 2);
-    kutu(xc - 0.45 * yarim - 6, agiz - 21, 12, 12, 2, 2);
-    for (const yon of [-1, 1]) kutu(xc + yon * (yarim + 2) - 3, agiz - 4, 6, 22, 2, 1.6);
+    ctx.fillStyle = dikeyGrad(ctx, yuzey, alt, R.suUst, R.suAlt); ctx.fillRect(sx, sy, sGen, sYuk);
+    ctx.beginPath(); ctx.moveTo(xc - yarim + 1, yuzey); ctx.lineTo(xc + yarim - 1, yuzey);
+    ctx.strokeStyle = "rgba(255,255,255,0.7)"; ctx.lineWidth = 2; ctx.lineCap = "butt"; ctx.stroke();
+
+    // Tuz taneleri
+    if (kap.tur === "tuzlu") {
+      for (let k = 0; k < 14; k++) {
+        const fx = 0.5 + 0.43 * Math.sin(k * 12.9898 + 1.3), fy = 0.5 + 0.43 * Math.sin(k * 78.233 + 0.7);
+        const gx = sx + 6 + fx * (sGen - 12), gy = sy + 8 + fy * (sYuk - 16);
+        daire(ctx, gx, gy, 2.6); ctx.fillStyle = "#FFFFFF"; ctx.fill(); ctx.strokeStyle = alfaRenk(R.kabarcikKenar, 0.8); ctx.lineWidth = 1; ctx.stroke();
+      }
+    }
+    // Buz
+    if (kap.buz > 0.003) {
+      const derin = sYuk * 0.42 * yumusat(kap.buz), maxX = sx + sGen;
+      ctx.beginPath(); ctx.moveTo(sx, yuzey); ctx.lineTo(maxX, yuzey); ctx.lineTo(maxX, yuzey + derin);
+      for (let k = 5; k >= 0; k--) {
+        ctx.lineTo(sx + sGen * (k + 0.5) / 6, yuzey + derin * 1.18); ctx.lineTo(sx + sGen * k / 6, yuzey + derin);
+      }
+      ctx.closePath(); ctx.fillStyle = alfaRenk(R.buzDolgu, 0.96); ctx.fill();
+      ctx.strokeStyle = R.buzKenar; ctx.lineWidth = 2; ctx.lineJoin = "round"; ctx.stroke();
+      ctx.beginPath();
+      ctx.moveTo(sx + 0.2 * sGen, yuzey + 0.2 * derin); ctx.lineTo(sx + 0.34 * sGen, yuzey + 0.6 * derin);
+      ctx.moveTo(sx + 0.62 * sGen, yuzey + 0.15 * derin); ctx.lineTo(sx + 0.74 * sGen, yuzey + 0.5 * derin);
+      ctx.strokeStyle = alfaRenk(R.buzKenar, 0.7); ctx.lineWidth = 2; ctx.lineCap = "round"; ctx.stroke();
+    }
+    // Kabarcıklar
+    for (const b of kap.kabarciklar) {
+      if (!(b.opaklik > 0.02)) continue;
+      const r = KABARCIK_YARICAP * b.olcek * yarim, cx = xc + b.x * yarim, cy = alt - 4 - b.yuksel * (alt - yuzey - 8);
+      kabarcik(ctx, cx, cy, r, b.opaklik);
+    }
+    termometre(ctx, xc + .24 * yarim, agiz + 8, alt - 12, kap.sicaklik / 125);
+    cam(ctx, xc, yarim, agiz, alt, yuzey, kap.saat, kap.kaynama);
+
+    // Düdüklü kapağı
+    if (duduklu) {
+      const kutu = (x, y, w, h, r, lw) => { yuvarlakDikdortgen(ctx, x, y, w, h, r); ctx.fillStyle = R.kapak; ctx.fill(); ctx.strokeStyle = R.ink; ctx.lineWidth = lw; ctx.stroke(); };
+      kutu(xc - yarim - 7, agiz - 9, beherGen + 14, 11, 3, 2);
+      kutu(xc - 0.45 * yarim - 6, agiz - 21, 12, 12, 2, 2);
+      for (const yon of [-1, 1]) kutu(xc + yon * (yarim + 2) - 3, agiz - 4, 6, 22, 2, 1.6);
+    }
   }
   // Buhar çizgileri
   const buharUst = agiz - 24;
@@ -353,13 +342,13 @@ function saflikCiz(ctx, L, st) {
   ctx.restore();
 }
 
-export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
+export function ciz(ctx, w, h, kare, baslangic, ortam, alan, lab) {
   const L = yerlesim(ctx, w, h), d = durum(kare, ortam);
   ctx.save();
   ctx.fillStyle = dikeyGrad(ctx, 0, h, R.labUst, R.labAlt); ctx.fillRect(0, 0, w, h);
-  sahneCiz(ctx, L, d.yuk, ["Deniz seviyesi", "Yüksek dağ"]);
-  sahneCiz(ctx, L, d.bas, ["Açık kap", "Düdüklü tencere"]);
-  sahneCiz(ctx, L, d.tuz, ["Saf su", "Tuzlu su"]);
+  sahneCiz(ctx, L, d.yuk, ["Deniz seviyesi", "Yüksek dağ"], lab);
+  sahneCiz(ctx, L, d.bas, ["Açık kap", "Düdüklü tencere"], lab);
+  sahneCiz(ctx, L, d.tuz, ["Saf su", "Tuzlu su"], lab);
   saflikCiz(ctx, L, d.saflik);
   rozetCiz(ctx, L, d.rozetler);
   ctx.save(); ctx.globalAlpha = yumusat(d.not);

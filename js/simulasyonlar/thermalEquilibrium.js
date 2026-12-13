@@ -3,7 +3,10 @@
 // Birebir taşıma: FizikKit/Simulations/ThermalEquilibrium/ThermalEquilibriumExperiment.swift (model, serbest mod)
 // ve FizikDers/Simulations/ThermalEquilibrium/ThermalEquilibriumScene.swift (çizim). Serbest mod: 6 s'lik canlandırma
 // döngüyle oynar, göstergeler hatasız modeli yazar (ölçüm hatası yalnızca deney modundadır, web'de yok).
-import { RENK, alfaRenk, yazi, yaziGenisligi, zenginYazi, yuvarlakDikdortgen, kesikli, ok } from "../anim/cizim.js";
+import * as model from "../anim/isiSim.js";
+export { ekSahneKur } from "../anim/enerji3d.js";
+const { RENK } = model;
+import { alfaRenk, yazi, yaziGenisligi, zenginYazi, yuvarlakDikdortgen, kesikli, ok } from "../anim/cizim.js";
 
 // ---- Model (ThermalEquilibriumExperiment) ----
 const SICAK_MADDELER = [
@@ -119,6 +122,8 @@ export function aciklama(deger) {
 const satirY = (boyut) => Math.round(boyut * 1.2);
 
 export function ciz(ctx, W, H, durum) {
+  const lab = durum.lab;
+  model.zemin(ctx,W,H);
   const s = kur(durum.deger);
   const t = turZamani(durum, CANLANDIRMA);
   const d = durumHesapla(s, t);
@@ -132,7 +137,7 @@ export function ciz(ctx, W, H, durum) {
   const kurW = Math.min(Math.max(W * 0.42, 180), 420), aralik = 16;
   // Soldaki düzenek.
   ctx.save(); ctx.beginPath(); ctx.rect(0, 0, kurW, H); ctx.clip();
-  duzenek(ctx, kurW, H, s, d);
+  duzenek(ctx, kurW, H, s, d, lab);
   ctx.restore();
 
   // Sağda: iki gösterge ve grafik.
@@ -182,7 +187,7 @@ function bloktaRenk(sira) {
 }
 
 /** Yalıtılmış kap, soğuk sıvı, sıcak madde, iki termometre ve ısı okları. */
-function duzenek(ctx, w, h, s, d) {
+function duzenek(ctx, w, h, s, d, lab) {
   const ink = RENK.yazi, ikincil = RENK.ikincil, yuzey = RENK.yuzey, yalitim = RENK.cizgi;
   const sicakRenk = RENK.isi, sogukRenk = RENK.vurgu;
   const sivi = s.sicakMadde.sivi;
@@ -200,29 +205,6 @@ function duzenek(ctx, w, h, s, d) {
   const ic = { x: kap.x + duvar, y: kap.y, w: Math.max(kap.w - 2 * duvar, 10), h: Math.max(kap.h - duvar, 10) };
   const icAlt = ic.y + ic.h;
 
-  // Yalıtılmış kabın duvarı: dolu, taralı (köpük).
-  ctx.save();
-  ctx.beginPath(); ctx.rect(kap.x, kap.y, kap.w, kap.h); ctx.rect(ic.x, ic.y, ic.w, ic.h);
-  ctx.fillStyle = yalitim; ctx.fill("evenodd");
-  ctx.clip("evenodd");
-  ctx.beginPath();
-  for (let b = kap.x - kap.h; b < kap.x + kap.w; b += 12) { ctx.moveTo(b, kap.y + kap.h); ctx.lineTo(b + kap.h, kap.y); }
-  ctx.strokeStyle = alfaRenk(ikincil, 0.35); ctx.lineWidth = 1.5; ctx.stroke();
-  ctx.restore();
-
-  // Soğuk sıvı.
-  const sviUst = icAlt - ic.h * sviOran;
-  ctx.fillStyle = sivilik; ctx.fillRect(ic.x, sviUst, ic.w, icAlt - sviUst);
-  ctx.beginPath(); ctx.moveTo(ic.x, sviUst); ctx.lineTo(ic.x + ic.w, sviUst);
-  ctx.strokeStyle = alfaRenk(sogukRenk, 0.6); ctx.lineWidth = 2; ctx.stroke();
-
-  // Kabın çizgileri: dış ve iç kenar (U biçimi) ve duvarların üstü; ağzı açık.
-  ctx.beginPath();
-  ctx.moveTo(kap.x, kap.y); ctx.lineTo(kap.x, kap.y + kap.h); ctx.lineTo(kap.x + kap.w, kap.y + kap.h); ctx.lineTo(kap.x + kap.w, kap.y);
-  ctx.lineTo(ic.x + ic.w, kap.y); ctx.lineTo(ic.x + ic.w, icAlt); ctx.lineTo(ic.x, icAlt); ctx.lineTo(ic.x, kap.y);
-  ctx.closePath();
-  ctx.strokeStyle = ink; ctx.lineWidth = 2; ctx.lineJoin = "round"; ctx.stroke();
-
   // Sıcak madde: boyutu ve konumu (askıda → kabın dibinde).
   let govdeW, govdeH;
   if (sivi) { govdeW = ic.w * 0.40; govdeH = ic.h * 0.46; }
@@ -234,6 +216,33 @@ function duzenek(ctx, w, h, s, d) {
   const alt = asBas + (durBas - asBas) * yumus;
   const gv = { x: govdeX - govdeW / 2, y: alt - govdeYuk, w: govdeW, h: govdeYuk };
 
+  const sviUst = icAlt - ic.h * sviOran;
+  const uc = gv.y + gv.h - (sivi ? 10 : gv.h/2);
+  const boyutlu = lab?.ciz(ctx, g => model.denge(g,ic,duvar,sviUst,s,gv,kutuDolu,parilti));
+  if (!boyutlu) {
+    // Yalıtılmış kabın duvarı: dolu, taralı (köpük).
+    ctx.save();
+    ctx.beginPath(); ctx.rect(kap.x, kap.y, kap.w, kap.h); ctx.rect(ic.x, ic.y, ic.w, ic.h);
+    ctx.fillStyle = yalitim; ctx.fill("evenodd");
+    ctx.clip("evenodd");
+    ctx.beginPath();
+    for (let b = kap.x - kap.h; b < kap.x + kap.w; b += 12) { ctx.moveTo(b, kap.y + kap.h); ctx.lineTo(b + kap.h, kap.y); }
+    ctx.strokeStyle = alfaRenk(ikincil, 0.35); ctx.lineWidth = 1.5; ctx.stroke();
+    ctx.restore();
+
+    // Soğuk sıvı.
+    ctx.fillStyle = sivilik; ctx.fillRect(ic.x, sviUst, ic.w, icAlt - sviUst);
+    ctx.beginPath(); ctx.moveTo(ic.x, sviUst); ctx.lineTo(ic.x + ic.w, sviUst);
+    ctx.strokeStyle = alfaRenk(sogukRenk, 0.6); ctx.lineWidth = 2; ctx.stroke();
+
+    // Kabın çizgileri: dış ve iç kenar (U biçimi) ve duvarların üstü; ağzı açık.
+    ctx.beginPath();
+    ctx.moveTo(kap.x, kap.y); ctx.lineTo(kap.x, kap.y + kap.h); ctx.lineTo(kap.x + kap.w, kap.y + kap.h); ctx.lineTo(kap.x + kap.w, kap.y);
+    ctx.lineTo(ic.x + ic.w, kap.y); ctx.lineTo(ic.x + ic.w, icAlt); ctx.lineTo(ic.x, icAlt); ctx.lineTo(ic.x, kap.y);
+    ctx.closePath();
+    ctx.strokeStyle = ink; ctx.lineWidth = 2; ctx.lineJoin = "round"; ctx.stroke();
+  }
+
   // Isı okları: sıcak maddeden sıvıya, sıcaklık farkı azaldıkça kısalır.
   if (akisVar) {
     const okY = Math.max(gv.y + gv.h / 2, sviUst + 14);
@@ -244,21 +253,20 @@ function duzenek(ctx, w, h, s, d) {
     }
   }
 
-  // Sıcak maddenin çevresinde parıltı (sıcakken); gövde.
-  const r = sivi ? 4 : 6;
-  if (parilti > 0) { yuvarlakDikdortgen(ctx, gv.x, gv.y, gv.w, gv.h, r); ctx.strokeStyle = alfaRenk(sicakRenk, 0.55 * parilti); ctx.lineWidth = 8; ctx.stroke(); }
-  let uc;
-  if (sivi) {
-    // İnce metal kutu: içi sıcak su (üstü boş).
-    yuvarlakDikdortgen(ctx, gv.x, gv.y, gv.w, gv.h, r); ctx.fillStyle = yuzey; ctx.fill();
-    const suUst = gv.y + gv.h - gv.h * kutuDolu;
-    ctx.fillStyle = alfaRenk(sicakRenk, 0.25); ctx.fillRect(gv.x, suUst, gv.w, gv.y + gv.h - suUst);
-    yuvarlakDikdortgen(ctx, gv.x, gv.y, gv.w, gv.h, r); ctx.strokeStyle = ikincil; ctx.lineWidth = 2; ctx.stroke();
-    uc = gv.y + gv.h - 10;
-  } else {
-    yuvarlakDikdortgen(ctx, gv.x, gv.y, gv.w, gv.h, r); ctx.fillStyle = bloktaRenk(s.sicakSira); ctx.fill();
-    ctx.strokeStyle = ink; ctx.lineWidth = 2; ctx.stroke();
-    uc = gv.y + gv.h / 2;
+  if (!boyutlu) {
+    // Sıcak maddenin çevresinde parıltı (sıcakken); gövde.
+    const r = sivi ? 4 : 6;
+    if (parilti > 0) { yuvarlakDikdortgen(ctx, gv.x, gv.y, gv.w, gv.h, r); ctx.strokeStyle = alfaRenk(sicakRenk, 0.55 * parilti); ctx.lineWidth = 8; ctx.stroke(); }
+    if (sivi) {
+      // İnce metal kutu: içi sıcak su (üstü boş).
+      yuvarlakDikdortgen(ctx, gv.x, gv.y, gv.w, gv.h, r); ctx.fillStyle = yuzey; ctx.fill();
+      const suUst = gv.y + gv.h - gv.h * kutuDolu;
+      ctx.fillStyle = alfaRenk(sicakRenk, 0.25); ctx.fillRect(gv.x, suUst, gv.w, gv.y + gv.h - suUst);
+      yuvarlakDikdortgen(ctx, gv.x, gv.y, gv.w, gv.h, r); ctx.strokeStyle = ikincil; ctx.lineWidth = 2; ctx.stroke();
+    } else {
+      yuvarlakDikdortgen(ctx, gv.x, gv.y, gv.w, gv.h, r); ctx.fillStyle = bloktaRenk(s.sicakSira); ctx.fill();
+      ctx.strokeStyle = ink; ctx.lineWidth = 2; ctx.stroke();
+    }
   }
 
   // Termometreler: çubuk, renkli sap ve sağa, göstergelere giden kablo.

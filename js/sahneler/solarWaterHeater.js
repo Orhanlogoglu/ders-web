@@ -1,3 +1,6 @@
+import { tema, gunesHalesi } from "../anim/enerjiTema.js";
+export { ekSahneKur } from "../anim/enerji3d.js";
+import { gunes } from "../anim/isi.js";
 // `solarWaterHeater` sahnesi (9. sınıf Enerji, "Isı Aktarım Yolları", "Örnek: güneş enerjili su ısıtıcısı"):
 // çatıda 65° eğik üç vakum tüpü, yatay yalıtımlı su deposu, solda Güneş; ışıma, iletim, konveksiyon, vakum evreleri.
 // Swift: FizikKit/.../Animations/SolarWaterHeater.swift (model) + FizikDers/.../Views/Animations/SolarWaterHeaterView.swift (çizim).
@@ -133,8 +136,8 @@ function durum(kare, ortam) {
 }
 
 // ---------- Çizim (SolarWaterHeaterView.swift) ----------
-const MUREKKEP = "#2A313B", HALE = "#FFFFFF";
-const ILETIM_R = "#6D28D9", KONVEKSIYON_R = "#15803D", ISIMA_R = "#C2410C"; // ThreeWays.Way.colorHex
+const MUREKKEP = tema.yazi, HALE = "#FFFFFF";
+const ILETIM_R = tema.mor, KONVEKSIYON_R = tema.yesil, ISIMA_R = tema.sicak; // ThreeWays.Way.colorHex
 
 function rgba(hex, a) {
   const n = parseInt(hex.slice(1), 16);
@@ -195,16 +198,7 @@ function gunesCiz(ctx, d) {
     let g = ctx.createRadialGradient(cx, cy, 0, cx, cy, 58);
     g.addColorStop(0, "rgba(255,204,51,0.55)"); g.addColorStop(1, "rgba(255,204,51,0)");
     ctx.fillStyle = g; ctx.beginPath(); ctx.arc(cx, cy, 58, 0, Math.PI * 2); ctx.fill();
-    // Gölgeli top (drawShadedBall)
-    const r = G.gunesYaricap;
-    ctx.fillStyle = "rgb(252,189,41)"; ctx.beginPath(); ctx.arc(cx, cy, r, 0, Math.PI * 2); ctx.fill();
-    g = ctx.createRadialGradient(cx, cy, 0, cx, cy, r);
-    g.addColorStop(0.55, "rgba(0,0,0,0)"); g.addColorStop(1, "rgba(0,0,0,0.45)");
-    ctx.fillStyle = g; ctx.fill();
-    const lx = cx - r * 0.35, ly = cy - r * 0.4;
-    g = ctx.createRadialGradient(lx, ly, 0, lx, ly, r * 0.75);
-    g.addColorStop(0, "rgba(255,255,255,0.9)"); g.addColorStop(1, "rgba(255,255,255,0)");
-    ctx.fillStyle = g; ctx.fill();
+    gunes(ctx, cx, cy, G.gunesYaricap);
   });
 }
 
@@ -241,45 +235,99 @@ function tuplariCiz(ctx, d) {
   }
 }
 
+// Yalıtımlı gövde, bombeli uç kapakları ve kolektör bağlantıları.
+function depo3B(g, alfa) {
+  if (alfa < .003) return;
+  const y = (G.tankUst+G.tankAlt)/2, r = (G.tankAlt-G.tankUst)/2;
+  const sol = G.tankSol+18, sag = G.tankSag-18;
+  const porselen = 0xfff9ec, bant = 0x78a9ac;
+  g.boru(sol,y,sag,y,5,r,porselen,alfa,.18);
+  for (const [x,yon] of [[sol,1],[sag,-1]]) {
+    const kapak = g.top(x,y,5,r,0xbcdad9,alfa,.35);
+    kapak.scale.x = 18;
+    g.boru(x-3,y,x+3,y,5,r+1,bant,alfa,.56);
+    g.boru(x+yon*7-1,y,x+yon*7+1,y,5,r+.5,g.celik,alfa,.85);
+  }
+  g.sil(516,G.tankUst,4,10,18,g.celik,alfa,.8);
+  g.sil(516,G.tankUst-10,4,14,5,bant,alfa,.55);
+  for (let i=0;i<TUP_SAYISI;i++) {
+    const [x,y] = nokta(i,uzunluk(i));
+    g.sil(x,y,0,26,14,bant,alfa,.5);
+    g.sil(x,y+6,0,28,5,g.celik,alfa,.7);
+  }
+}
+
 function depoCiz(ctx, d) {
   const a = easeInOut(d.tank);
-  if (!(a > 0.003)) return;
-  katman(ctx, a, () => {
-    const x = G.tankSol, y = G.tankUst, w = G.tankSag - G.tankSol, h = G.tankAlt - G.tankUst, yar = h / 2;
-    yumusakGolge(ctx, x + w / 2, y + h + 6, w * 0.9, 10, 0.2);
-    const kabuk = new Path2D(); kabuk.roundRect(x, y, w, h, yar);
-    let g = ctx.createLinearGradient(0, y, 0, y + h);
-    g.addColorStop(0, "#F1F3F5"); g.addColorStop(1, "#B7BEC6");
-    ctx.fillStyle = g; ctx.fill(kabuk);
-    ctx.strokeStyle = MUREKKEP; ctx.lineWidth = 1.8; ctx.lineJoin = "round"; ctx.stroke(kabuk);
-    // İç hazne
-    const ix = x + G.tankKilif, iy = y + G.tankKilif, iw = w - 2 * G.tankKilif, ih = h - 2 * G.tankKilif;
-    const ic = new Path2D(); ic.roundRect(ix, iy, iw, ih, yar - G.tankKilif);
-    ctx.fillStyle = "#E9F1F7"; ctx.fill(ic);
-    ctx.save(); ctx.clip(ic);
-    g = ctx.createLinearGradient(0, G.suDuzeyi, 0, iy + ih);
-    g.addColorStop(0, isiRengi(d.tankWater)); g.addColorStop(1, isiRengi(d.tankWater * 0.6));
-    ctx.fillStyle = g; ctx.fillRect(x, G.suDuzeyi, w, y + h - G.suDuzeyi);
-    ctx.beginPath(); ctx.moveTo(ix, G.suDuzeyi);
-    for (let xx = ix; xx < ix + iw; xx += 44) {
-      ctx.quadraticCurveTo(xx + 22, G.suDuzeyi - 3 + (Math.trunc((xx - ix) / 44) % 2 === 0 ? 0 : 6), xx + 44, G.suDuzeyi);
+  if (a < .003) return;
+  katman(ctx,a,() => {
+    const x = G.tankSol, y = G.tankUst, w = G.tankSag-x, h = G.tankAlt-y;
+    yumusakGolge(ctx,x+w/2,y+h+6,w*.9,10,.16);
+    const boya = (x,y,w,h,r,renk) => {
+      const yol = new Path2D(); yol.roundRect(x,y,w,h,r);
+      ctx.fillStyle = renk; ctx.fill(yol);
+      ctx.strokeStyle = "#527780"; ctx.lineWidth = 1.2; ctx.stroke(yol);
+    };
+    for (let i=0;i<TUP_SAYISI;i++) {
+      const [bx,by] = nokta(i,uzunluk(i));
+      boya(bx-26,by-7,52,14,3,"#8fb9b9");
+      boya(bx-28,by+4,56,5,2,"#cddbdd");
     }
-    ctx.strokeStyle = "rgba(255,255,255,0.8)"; ctx.lineWidth = 1.6; ctx.stroke();
+    boya(506,y-9,20,12,3,"#bfced5");
+    boya(502,y-13,28,6,3,"#82acb0");
+    const g = ctx.createLinearGradient(0,y,0,y+h);
+    g.addColorStop(0,"#cfdfdc"); g.addColorStop(.29,"#fffdf7");
+    g.addColorStop(.65,"#eeeae1"); g.addColorStop(1,"#a1babd");
+    boya(x,y,w,h,20,g);
+    for (const bx of [x+18,x+w-18]) boya(bx-3,y-1,6,h+2,3,"#91b9bb");
+  });
+}
+
+// Kesit ve ibre akış oklarıyla aynı düzlemde kalır. İbre göreli ısınmayı gösterir.
+function depoKesiti(ctx,d) {
+  const a = easeInOut(d.tank);
+  if (a < .003) return;
+  katman(ctx,a,() => {
+    const sol = G.tankSol+38, sag = G.tankSag-100;
+    const ust = G.tankUst+G.tankKilif, alt = G.boyunY;
+    const sicak = sinirla((d.tankWater-SU_BASLANGIC)/(DEPO_SU_KONVEKSIYON-SU_BASLANGIC));
+    const pencere = new Path2D();
+    pencere.roundRect(sol,ust,sag-sol,alt-ust,15);
+    ctx.fillStyle = "#eff8f8"; ctx.fill(pencere);
+    ctx.save(); ctx.clip(pencere);
+    const su = ctx.createLinearGradient(0,G.suDuzeyi,0,alt);
+    su.addColorStop(0,karisim("#aee9e8","#ffbf8d",sicak));
+    su.addColorStop(1,karisim("#62aace","#e49a70",sicak));
+    ctx.beginPath(); ctx.moveTo(sol,alt);
+    for (let x=sol;x<=sag;x+=2) {
+      const dalga = Math.sin((x-sol)*.09+d.wavePhase);
+      ctx.lineTo(x,G.suDuzeyi+dalga*(.4+1.1*d.flow));
+    }
+    ctx.lineTo(sag,alt); ctx.fillStyle=su; ctx.fill();
+    ctx.strokeStyle = "#ffffffc9"; ctx.lineWidth = 1.8; ctx.stroke();
+    ctx.fillStyle = "#ffffff42";
+    for (const x of [sol+62,sol+75,sag-125]) {
+      ctx.beginPath(); ctx.moveTo(x,ust); ctx.lineTo(x+7,ust);
+      ctx.lineTo(x-12,alt); ctx.lineTo(x-19,alt); ctx.fill();
+    }
     ctx.restore();
-    ctx.strokeStyle = rgba(MUREKKEP, 0.4); ctx.lineWidth = 0.8; ctx.stroke(ic);
-    // Kapaklar
-    const flans = new Path2D(); flans.roundRect(x + w - 4, y + 14, 12, h - 28, 3);
-    ctx.fillStyle = "#8B939C"; ctx.fill(flans); ctx.strokeStyle = MUREKKEP; ctx.lineWidth = 1.4; ctx.stroke(flans);
-    const kapak = new Path2D(); kapak.roundRect(496, y - 9, 26, 11, 3);
-    ctx.fill(kapak); ctx.stroke(kapak);
-    // Tüp boyunları
-    for (let tup = 0; tup < TUP_SAYISI; tup++) {
-      const boyun = nokta(tup, boyunca(tup, G.tankAlt - 4)), yari = G.suYari / Math.sin(ACI);
-      const yaka = new Path2D(); yaka.roundRect(boyun[0] - yari - 3, G.tankAlt - 1, 2 * yari + 6, 9, 2);
-      ctx.fillStyle = isiRengi(d.tubeWater * 0.9); ctx.fillRect(boyun[0] - yari, G.boyunY, 2 * yari, G.tankAlt + 8 - G.boyunY);
-      ctx.fillStyle = "#8B939C"; ctx.fill(yaka);
-      ctx.strokeStyle = MUREKKEP; ctx.lineWidth = 1.2; ctx.stroke(yaka);
+    ctx.strokeStyle="#547784"; ctx.lineWidth=2; ctx.stroke(pencere);
+    ctx.translate(516,55);
+    const daire = (r,renk) => {
+      ctx.beginPath(); ctx.arc(0,0,r,0,Math.PI*2); ctx.fillStyle=renk; ctx.fill();
+    };
+    daire(21,"#688392"); daire(18.5,"#fffdf7");
+    ctx.lineCap="round";
+    for (let i=0;i<=10;i++) {
+      const t = Math.PI*(.8+1.4*i/10);
+      ctx.beginPath(); ctx.moveTo(11*Math.cos(t),11*Math.sin(t));
+      ctx.lineTo(15*Math.cos(t),15*Math.sin(t));
+      ctx.strokeStyle=i<5 ? "#4e9ab0" : "#e28561"; ctx.lineWidth=2.5; ctx.stroke();
     }
+    ctx.rotate(Math.PI*(.95+1.1*sicak));
+    ctx.beginPath(); ctx.moveTo(-3,0); ctx.lineTo(12,0);
+    ctx.strokeStyle=tema.yazi; ctx.lineWidth=2.4; ctx.stroke();
+    daire(3,tema.yazi);
   });
 }
 
@@ -415,17 +463,35 @@ function yazilariCiz(ctx, d) {
   yaz("Şematik gösterim (ölçek ve oranlar gerçek değildir)", 579, 382, "right", "rgba(255,255,255,0.92)", d.note, false);
 }
 
-export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
+export function ciz(ctx, w, h, kare, baslangic, ortam, alan, lab) {
   const d = durum(kare, ortam);
   ctx.save();
   // Laboratuvar duvarı
   const g = ctx.createLinearGradient(0, 0, 0, h);
-  g.addColorStop(0, "#F5F6F7"); g.addColorStop(1, "#E7E9EC");
+  g.addColorStop(0, tema.ust); g.addColorStop(1, tema.alt);
   ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
   // Tasarım uzayı (585×395) alana ölçeklenip ortalanır.
   const olcek = Math.max(Math.min(w / G.genislik, h / G.yukseklik), 0.1);
   ctx.translate((w - G.genislik * olcek) / 2, (h - G.yukseklik * olcek) / 2); ctx.scale(olcek, olcek);
-  catiCiz(ctx, d); gunesCiz(ctx, d); tuplariCiz(ctx, d); depoCiz(ctx, d); akisCiz(ctx, d);
+  catiCiz(ctx, d);
+  gunesHalesi(ctx,...G.gunes,G.gunesYaricap,ortam ?? d.time,easeInOut(d.sun));
+  if (!lab?.ciz(ctx, g => {
+    const a = easeInOut(d.tube), b = easeInOut(d.tank);
+    g.gunes(...G.gunes,G.gunesYaricap,easeInOut(d.sun));
+    for (let i=0; i<TUP_SAYISI; i++) {
+      const bas = nokta(i,0), son = nokta(i,uzunluk(i)+9);
+      for (const [r,renk,alfa] of [[G.disCam,d.gapGlow>.5 ? 0xfacc53 : 0x7db2d4,.35],
+          [G.aralikIc,g.koyu,.44],[G.suYari,isiRengi(d.tubeWater),1]]) {
+        g.boru(...bas,...son,-4,r,renk,a*alfa,.62);
+        g.top(...bas,-4,r,renk,a*alfa,.72);
+      }
+    }
+    depo3B(g,b);
+  })) {
+    gunesCiz(ctx,d); tuplariCiz(ctx,d); depoCiz(ctx,d);
+  }
+  depoKesiti(ctx,d);
+  akisCiz(ctx, d);
   isinlariCiz(ctx, d); iletimCiz(ctx, d); kayipCiz(ctx, d); yazilariCiz(ctx, d);
   ctx.restore();
 }

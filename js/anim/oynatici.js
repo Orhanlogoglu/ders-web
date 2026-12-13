@@ -37,12 +37,19 @@ export function animasyonBaglan(kok, s, bilgi = {}) {
   const adimlar = [...kok.querySelectorAll(".anim-adimlar li")];
   let hata = false, modul = null, fazlar = null, adim = 0, t0 = performance.now(), basla = performance.now(), ham = null;
   const az = azHareket();
+  let ekSahne = null, kapali = false;
+  function temizle() {
+    kapali = true;
+    cancelAnimationFrame(ham);
+    ekSahne?.temizle();
+    ekSahne = null;
+  }
 
   const goster = () => adimlar.forEach((li, i) => { li.classList.toggle("simdi", i === adim); li.classList.toggle("gecti", i < adim); });
   const git = (i) => { adim = Math.max(0, Math.min(s.beats.length - 1, i)); t0 = performance.now(); goster(); };
 
   const ciz = (simdi) => {
-    if (!kok.isConnected) return; // slayt değişti
+    if (kapali || !kok.isConnected) return temizle(); // slayt değişti
     if (modul && fazlar) {
       const f = fazlar.findIndex((x) => x.name === s.beats[adim].phase);
       const gecen = az ? 1e9 : (simdi - t0) / 1000;
@@ -50,7 +57,7 @@ export function animasyonBaglan(kok, s, bilgi = {}) {
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
       ctx.clearRect(0, 0, AN_W, AN_H);
       ctx.save();
-      if (!hata) try { modul.ciz(ctx, AN_W, AN_H, kare, s.start ?? {}, az ? null : (simdi - basla) / 1000, bilgi.alan); }
+      if (!hata) try { modul.ciz(ctx, AN_W, AN_H, kare, s.start ?? {}, az ? null : (simdi - basla) / 1000, bilgi.alan, ekSahne); }
       catch (e) { hata = true; console.error(`sahne ${s.scene}:`, e); } // ilk hatadan sonra durur
       ctx.restore(); // çizim durumu (kesik çizgi, saydamlık…) sahneler arasında sızmasın
     }
@@ -58,6 +65,13 @@ export function animasyonBaglan(kok, s, bilgi = {}) {
   };
 
   Promise.all([import(`../sahneler/${s.scene}.js`), fazlarOnbellek]).then(([m, fz]) => {
+    if (kapali || !kok.isConnected) return;
+    if (m.ekSahneKur) {
+      m.ekSahneKur(tuval).then((sahne) => {
+        if (kapali) sahne?.temizle();
+        else ekSahne = sahne;
+      }).catch((e) => console.warn("2B çizim kullanılacak.", e));
+    }
     modul = m; fazlar = m.fazlar ?? fz[s.scene]?.phases ?? []; // yalnız-web sahne evrelerini kendi modülünde tanımlar (`export const fazlar`)
     goster(); ham = requestAnimationFrame(ciz);
   }).catch((e) => {
@@ -73,6 +87,6 @@ export function animasyonBaglan(kok, s, bilgi = {}) {
   return {
     ileri() { if (adim < s.beats.length - 1) { git(adim + 1); return true; } return false; },
     geri() { if (adim > 0) { git(adim - 1); return true; } return false; },
-    temizle() { cancelAnimationFrame(ham); },
+    temizle,
   };
 }

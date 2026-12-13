@@ -1,3 +1,6 @@
+import { tema, gunesHalesi } from "../anim/enerjiTema.js";
+export { ekSahneKur } from "../anim/enerji3d.js";
+import { gunes } from "../anim/isi.js";
 // `greenhouse` sahnesi (9. sınıf Enerji, "Isı Aktarım Yolları", "Sera etkisi"): kürenin kenarından kesit, Güneş ışınları (yansıma yasası), kızılötesi ve sera gazı.
 // Swift: FizikKit/.../Animations/Greenhouse.swift (model) + FizikDers/.../Views/Animations/GreenhouseView.swift (çizim).
 import { sinirla, yumusat, dikeyGrad, alfaRenk, pencere, ok } from "../anim/cizim.js";
@@ -7,7 +10,7 @@ const SOLAR_HEX = 0xC2410C, INFRARED_HEX = 0x6B1D0A;
 const G = {
   genislik: 585, yukseklik: 395,
   earthCenter: { x: 330, y: 1000 }, earthRadius: 700, gasRadius: 772, cloudRadius: 822, atmosphereRadius: 834,
-  sunCenter: { x: 30, y: 110 }, sunRadius: 26,
+  sunCenter: { x: 32, y: 110 }, sunRadius: 22,
   rayAngle: 45 * Math.PI / 180, rayStarts: [{ x: 56, y: 34 }, { x: 56, y: 110 }, { x: 56, y: 186 }],
   cloudReflectLength: 40, groundReflectLength: 40,
   incomingWidth: 6, reflectedWidth: 2.5, transmittedWidth: 3.5, groundReflectedWidth: 2,
@@ -115,7 +118,7 @@ function durum(kare, ortam) {
 }
 
 // ---------- Çizim (GreenhouseView.swift) ----------
-const R = { ink: "#2A313B", labUst: "#F5F6F7", labAlt: "#E7E9EC", solar: "#C2410C", kizilotesi: "#6B1D0A", okyanus: 0x4F93B3, derin: 0x1F4A66 };
+const R = { ink: tema.yazi, labUst: tema.ust, labAlt: tema.alt, solar: tema.sicak, kizilotesi: "#6B1D0A", okyanus: 0x4F93B3, derin: 0x1F4A66 };
 const FONT = 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif';
 const TUP_SOL = 236, TUP_SAG = 400, TUP_ORTA = 352;
 const CLOUD_XS = [62, 112, 163, 214];
@@ -165,6 +168,12 @@ function atmosferCiz(ctx, d) {
     for (const r of [ic, dis]) { daire(ctx, c.x, c.y, r); ctx.strokeStyle = "rgba(13,115,128,0.55)"; ctx.lineWidth = 1.5; ctx.setLineDash([6, 5]); ctx.stroke(); ctx.setLineDash([]); }
     ctx.restore();
   }
+  ctx.restore();
+}
+
+function bulutCiz(ctx,d) {
+  ctx.save();
+  ctx.globalAlpha = yumusat(d.atmosfer);
   for (const x of CLOUD_XS) {
     const y = ringY(x, G.cloudRadius - 7), egim = (ringY(x + 5, G.cloudRadius - 7) - ringY(x - 5, G.cloudRadius - 7)) / 10;
     ctx.save(); ctx.translate(x, y); ctx.rotate(Math.atan(egim));
@@ -182,12 +191,14 @@ function kenarRengi(sicaklik) {
   return t < 0.5 ? karisim(0x5AA9E6, 0xF2A33A, t / 0.5) : karisim(0xF2A33A, 0xDC3A1E, (t - 0.5) / 0.5);
 }
 
-function dunyaCiz(ctx, d) {
+function dunyaCiz(ctx, d, boyutlu) {
   const a = yumusat(d.dunya); if (!(a > 0.003)) return;
   ctx.save(); ctx.globalAlpha = a;
   const c = G.earthCenter;
-  daire(ctx, c.x, c.y, G.earthRadius);
-  ctx.fillStyle = dikeyGrad(ctx, c.y - G.earthRadius, 395, karisim(R.okyanus, R.derin, 0.15), karisim(R.okyanus, R.derin, 0.9)); ctx.fill();
+  if (!boyutlu) {
+    daire(ctx, c.x, c.y, G.earthRadius);
+    ctx.fillStyle = dikeyGrad(ctx, c.y - G.earthRadius, 395, karisim(R.okyanus, R.derin, 0.15), karisim(R.okyanus, R.derin, 0.9)); ctx.fill();
+  }
   const isi = kenarRengi(d.sicaklik), sicaklikOrani = Math.max((d.sicaklik - T_START) / (T_MORE - T_START), 0);
   ctx.save();
   if ("filter" in ctx) ctx.filter = "blur(6px)";
@@ -231,7 +242,7 @@ function gunesCiz(ctx, d) {
   const a = yumusat(d.gunes); if (!(a > 0.003)) return;
   ctx.save(); ctx.globalAlpha = a;
   hale(ctx, G.sunCenter.x, G.sunCenter.y, 62, "255,204,51", 0.55);
-  golgeliTop(ctx, G.sunCenter.x, G.sunCenter.y, G.sunRadius, "rgb(252,189,41)");
+  gunes(ctx, G.sunCenter.x, G.sunCenter.y, G.sunRadius);
   ctx.restore();
 }
 
@@ -347,14 +358,36 @@ function etiketlerCiz(ctx, d, olcek) {
   yaziBoyu = 20;
 }
 
-export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
+export function ciz(ctx, w, h, kare, baslangic, ortam, alan, lab) {
   const d = durum(kare, ortam);
   ctx.save();
   ctx.fillStyle = dikeyGrad(ctx, 0, h, R.labUst, R.labAlt); ctx.fillRect(0, 0, w, h);
   const olcek = Math.max(Math.min(w / G.genislik, h / G.yukseklik), 0.1), ox = (w - G.genislik * olcek) / 2, oy = (h - G.yukseklik * olcek) / 2;
   ctx.save(); ctx.translate(ox, oy); ctx.scale(olcek, olcek);
-  atmosferCiz(ctx, d); dunyaCiz(ctx, d); sogurmaCiz(ctx, d); termometreCiz(ctx, d); gunesCiz(ctx, d);
-  kizilotesiCiz(ctx, d); solarCiz(ctx, d); aciIsaretleriCiz(ctx, d); molekullerCiz(ctx, d);
+  atmosferCiz(ctx, d);
+  gunesHalesi(ctx,G.sunCenter.x,G.sunCenter.y,G.sunRadius,ortam ?? d.zaman,yumusat(d.gunes));
+  const boyutlu = lab?.ciz(ctx, g => {
+    const dunya = g.top(G.earthCenter.x,G.earthCenter.y,0,G.earthRadius,0x5388a7,yumusat(d.dunya));
+    dunya.scale.z = 65;
+    g.gunes(G.sunCenter.x,G.sunCenter.y,G.sunRadius,yumusat(d.gunes));
+    for (const x of CLOUD_XS) {
+      const y = ringY(x,G.cloudRadius-7);
+      const egim = Math.atan((ringY(x+5,G.cloudRadius-7)-ringY(x-5,G.cloudRadius-7))/10);
+      for (const [dx,dy,r] of [[-15,0,12],[0,-3,16],[16,0,11]]) {
+        const bulut = g.top(x+dx,y+dy+dx*egim,0,r,0xf5faff,yumusat(d.atmosfer));
+        bulut.scale.y *= .64;
+      }
+    }
+    for (const m of d.moleculler) {
+      for (const yon of [-1,0,1]) {
+        const dx = 9.5*yon*Math.cos(m.aci), dy = 9.5*yon*Math.sin(m.aci);
+        g.top(m.x+dx,m.y+dy,0,yon ? 5 : 5.5,yon ? 0x147894 : 0x425472,yumusat(m.alfa),.5);
+      }
+    }
+  });
+  dunyaCiz(ctx, d, boyutlu); sogurmaCiz(ctx, d); termometreCiz(ctx, d);
+  if (!boyutlu) { bulutCiz(ctx,d); gunesCiz(ctx, d); }
+  kizilotesiCiz(ctx, d); solarCiz(ctx, d); aciIsaretleriCiz(ctx, d); if (!boyutlu) molekullerCiz(ctx, d);
   ctx.restore();
   ctx.save(); ctx.translate(ox, oy); // etiketler ölçeklenmez (585×395'te olcek = 1)
   etiketlerCiz(ctx, d, olcek);

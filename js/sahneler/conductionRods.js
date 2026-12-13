@@ -1,3 +1,6 @@
+import { tema } from "../anim/enerjiTema.js";
+export { ekSahneKur } from "../anim/enerji3d.js";
+import { metal, alevCiz } from "../anim/isi.js";
 // `conductionRods` sahnesi (9. sınıf Enerji, "Isı İletim Hızı"): alevle ısıtılan blok, bakır/alüminyum/demir/cam çubuk,
 // mumla yapışık raptiyeler, sayaçlar. Swift: FizikKit/.../Animations/ConductionRods.swift (model) +
 // FizikDers/.../Views/Animations/ConductionRodsView.swift (çizim).
@@ -67,7 +70,7 @@ function durum(kare, ortam) {
 }
 
 // ---------- Çizim (ConductionRodsView.swift) ----------
-const MUREKKEP = "#2A313B", IKINCIL = "#5B6470";
+const MUREKKEP = tema.yazi, IKINCIL = tema.ikincil;
 const BLOK_SOL = 10, BLOK_GEN = 58, KALINLIK = 14, SUTUN = 190, RAPTIYE_INIS = 24, TANECIK_R = 2.4, SATIR_Y = 24;
 const SOGUK = ["#B87333", "#C4C9CF", "#4A4F57", "#D8EAF3"], SICAK = ["#F0471E", "#F2573B", "#B5311D", "#F4806C"];
 
@@ -129,17 +132,14 @@ function blokVeAlev(ctx, L, d) {
       const taban = [26, 34, 26];
       for (let k = 0; k < 3; k++) {
         const cx = ortaX + (k - 1) * 13, yuk = taban[k] * d.titresim[k] * alev;
-        ctx.beginPath(); ctx.moveTo(cx - 8, tabanY);
-        ctx.quadraticCurveTo(cx - 8, tabanY - yuk * 0.55, cx, tabanY - yuk);
-        ctx.quadraticCurveTo(cx + 8, tabanY - yuk * 0.55, cx + 8, tabanY); ctx.closePath();
-        ctx.fillStyle = "#EC7A3E"; ctx.fill(); ctx.strokeStyle = "#A3401A"; ctx.lineWidth = 1.6; ctx.lineJoin = "miter"; ctx.stroke();
+        alevCiz(ctx, cx, tabanY, yuk, 30 * (d.titresim[k] - 1));
       }
       metin(ctx, "alev", bx + bw + 20, tabanY - 12, "left", "#A3381A");
     });
     // Blok: soğukken koyu gri, ısındıkça kızarır.
     const parilti = sinirla(d.blokParilti);
-    const govde = karisim("#5B6068", "#C2452C", 0.75 * parilti);
-    const acik = karisim("#5B6068", "#C2452C", 0.75 * parilti);
+    const govde = karisim("#5B6068", "#D37967", 0.75 * parilti);
+    const acik = karisim("#5B6068", "#D37967", 0.75 * parilti);
     const [r0, g0, b0] = acik.match(/\d+/g).map(Number);
     const hafif = `rgb(${Math.round(r0 + (255 - r0) * 0.12)},${Math.round(g0 + (255 - g0) * 0.12)},${Math.round(b0 + (255 - b0) * 0.12)})`;
     const gr = ctx.createLinearGradient(bx, ust, bx + bw, alt);
@@ -157,6 +157,7 @@ function cubukCiz(ctx, L, d, c) {
   const gr = ctx.createLinearGradient(L.x0, y, L.x1, y);
   for (let k = 0; k <= 24; k++) { const u = k / 24; gr.addColorStop(u, karisim(SOGUK[c.i], SICAK[c.i], isinma(c.i, u, d.saniye))); }
   ctx.fillStyle = gr; ctx.fill(sekil); ctx.strokeStyle = MUREKKEP; ctx.lineWidth = 1.8; ctx.stroke(sekil);
+  metal(ctx, sekil, y - KALINLIK / 2, y + KALINLIK / 2);
   if (!(buyume >= 1)) return;
   const aralik = L.uz / TANECIK_SAYISI, dikey = KALINLIK / 2 - TANECIK_R - 1;
   for (const p of c.parcaciklar) {
@@ -202,16 +203,43 @@ function etiketCiz(ctx, L, c) {
   });
 }
 
-export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
+export function ciz(ctx, w, h, kare, baslangic, ortam, alan, lab) {
   const d = durum(kare, ortam), L = yerlesim(w, h);
   ctx.save();
   const g = ctx.createLinearGradient(w / 2, 0, w / 2, h);
-  g.addColorStop(0, "#F5F6F7"); g.addColorStop(1, "#E7E9EC");
+  g.addColorStop(0, tema.ust); g.addColorStop(1, tema.alt);
   ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
   tepsiCiz(ctx, L, d);
   blokVeAlev(ctx, L, d);
-  d.cubuklar.forEach((c) => cubukCiz(ctx, L, d, c));
-  d.cubuklar.forEach((c) => raptiyeCiz(ctx, L, c));
+  if (!lab?.ciz(ctx, g => {
+    const renk = karisim("#5B6068","#D37967",.75*d.blokParilti);
+    g.kutu(BLOK_SOL+BLOK_GEN/2,(L.blokUst+L.blokAlt)/2,0,BLOK_GEN,L.blokAlt-L.blokUst,32,renk,easeInOut(d.blok),.5);
+    for (const c of d.cubuklar) {
+      const y = L.cubukY(c.i);
+      if (c.buyume <= .003) continue;
+      const n = 24;
+      for (let i=0; i<n; i++) {
+        const u = i*c.buyume/n, x = L.x0+L.uz*u;
+        const sicak = isinma(c.i,u,d.saniye);
+        g.boru(x,y,x+L.uz*c.buyume/n+.2,y,0,KALINLIK/2,karisim(SOGUK[c.i],SICAK[c.i],sicak),1,.6);
+      }
+      const x = L.raptiyeX(c.i), kenar = y + KALINLIK/2;
+      const a = easeInOut(c.raptiye);
+      const yol = (L.tepsiUst-L.raptiyeUcu(c.i))*c.dusus;
+      const mum = g.top(x,kenar+2,0,1,0xf5e8bd,a);
+      mum.scale.set(8.5*(1-.55*c.mum),5*(1-.45*c.mum),5);
+      g.boru(x,kenar+5+yol,x,L.raptiyeUcu(c.i)+yol,2,1.35,g.koyu,a);
+      g.top(x,kenar+5+yol,2,5,g.koyu,a,.64);
+      if (c.buyume < 1) continue;
+      for (const p of c.parcaciklar) {
+        const x = L.x0 + L.uz*(p.yer+p.dx/TANECIK_SAYISI);
+        g.top(x,y+p.dy*(KALINLIK-2*TANECIK_R-2),8,TANECIK_R,karisim("#FFFFFF","#FFD04A",p.isi));
+      }
+    }
+  })) {
+    d.cubuklar.forEach((c) => cubukCiz(ctx, L, d, c));
+    d.cubuklar.forEach((c) => raptiyeCiz(ctx, L, c));
+  }
   d.cubuklar.forEach((c) => etiketCiz(ctx, L, c));
   metin(ctx, "Örnek veri (gerçek ölçüm değildir).", 8, L.notUst + SATIR_Y / 2, "left", IKINCIL, false);
   const hiz = easeInOut(d.hizNotu);

@@ -4,13 +4,17 @@
 // Birebir taşıma: FizikKit/Physics/HeatTransferWays.swift (içerik, sınıflama), FizikDers/Views/HeatTransferSimulation.swift
 // (denetimler, kartlar, yan panel) ve HeatTransferScenes.swift (sahne çizimleri). Zaman ayarı ve hesap yoktur.
 // Sahne seçimi (Mutfak / Odamız / Güneşli bir gün) yan paneldeki seçimdir; yan paneldeki durum metinleri `okumalar` satırlarıdır.
-import { RENK, alfaRenk, yazi, yaziGenisligi, yuvarlakDikdortgen, ok } from "../anim/cizim.js";
+import { gunesHalesi, tema } from "../anim/enerjiTema.js";
+import * as model from "../anim/isiSim.js";
+export { ekSahneKur } from "../anim/enerji3d.js";
+const { RENK } = model;
+import { alfaRenk, yazi, yaziGenisligi, yuvarlakDikdortgen, ok } from "../anim/cizim.js";
 
 // ---- İçerik (HeatTransferWays) ----
 const YOLLAR = {
-  conduction: { ad: "iletim", kart: "İletim", renk: "#6D28D9", tanim: "Madde akmaz, taneciklerden taneciğe" },
-  convection: { ad: "konveksiyon", kart: "Konveksiyon", renk: "#15803D", tanim: "Isınan madde akıp ısıyı taşır" },
-  radiation: { ad: "ışıma", kart: "Işıma", renk: "#C2410C", tanim: "Maddesel ortam gerekmez" },
+  conduction: { ad: "iletim", kart: "İletim", renk: tema.mor, tanim: "Madde akmaz, taneciklerden taneciğe" },
+  convection: { ad: "konveksiyon", kart: "Konveksiyon", renk: tema.yesil, tanim: "Isınan madde akıp ısıyı taşır" },
+  radiation: { ad: "ışıma", kart: "Işıma", renk: tema.sicak, tanim: "Maddesel ortam gerekmez" },
 };
 const YOL_SIRASI = ["conduction", "convection", "radiation"];
 const YERLER = ["Mutfak", "Odamız", "Güneşli bir gün"];
@@ -217,7 +221,7 @@ export function isaretci(tur, x, y, durum) {
 
 // ---- Çizim ----
 const hex = (n) => "#" + n.toString(16).padStart(6, "0");
-const MUREKKEP = "#2A313B", HALE = "#FFFFFF", SILUET = "#3B4450", LAB_UST = "#F5F6F7", LAB_ALT = "#E7E9EC";
+const MUREKKEP = "#2A313B", HALE = "#FFFFFF", SILUET = "#3B4450", LAB_UST = tema.ust, LAB_ALT = tema.alt;
 const SECILMEMIS = "#6B7480";
 
 function karisim(a, b, t) {
@@ -228,12 +232,14 @@ function karisim(a, b, t) {
 }
 
 export function ciz(ctx, w, h, durum) {
+  const lab = durum.lab;
+  model.zemin(ctx,w,h);
   const o = oyunuAl(durum.deger);
   const yer = yerinNoktalari(o.yer);
   const yl = yerlesim(ctx, w, h);
   o.sahne = yl.sahne; o.kartlar = yl.kartlar;
   const evre = durum.azHareket ? 0.3 : (performance.now() / 1000 / 4) % 1;
-  const girdi = { yer: o.yer, cozulen: o.cozulen, secili: o.secili, evre };
+  const girdi = { lab, yer: o.yer, cozulen: o.cozulen, secili: o.secili, evre };
   const s = yl.sahne;
 
   // Sahne: yuvarlak kırpma, çizim, ince kenar.
@@ -576,6 +582,7 @@ function mutfak(ctx, g) {
     ctx.fillStyle = gr; ctx.fill();
   }
   yumusakGolge(ctx, 280, 336, 220, 12);
+  if (g.lab?.ciz(ctx, model.mutfak)) return;
   // Tencere: kesit penceresinde çorba.
   gradBlok(ctx, 190, 172, 180, 122, hex(0xE3E6E9), hex(0x9AA2AB), { r: 10, kenar: MUREKKEP, yatay: true });
   yuvarlakDikdortgen(ctx, 202, 196, 156, 92, 6);
@@ -615,9 +622,12 @@ function oda(ctx, g) {
   // Sağ pencere: Güneş.
   blok(ctx, 446, 30, 150, 176, hex(0xF0EEE6), { r: 4, kenar: MUREKKEP, kalin: 2 });
   gradBlok(ctx, 456, 40, 130, 156, hex(0xA9D6F2), hex(0xE0F1FB), { kenar: MUREKKEP });
-  parilti(ctx, 552, 78, 60, hex(0xFBBF24), 0.55);
-  ctx.beginPath(); ctx.arc(552, 78, 17, 0, Math.PI * 2); ctx.fillStyle = hex(0xFBBF24); ctx.fill();
-  ctx.strokeStyle = hex(0xD97706); ctx.lineWidth = 1.6; ctx.stroke();
+  if (g.lab) gunesHalesi(ctx,552,78,19,g.evre*3,1);
+  else {
+    parilti(ctx, 552, 78, 60, hex(0xFBBF24), 0.55);
+    ctx.beginPath(); ctx.arc(552, 78, 17, 0, Math.PI * 2); ctx.fillStyle = hex(0xFBBF24); ctx.fill();
+    ctx.strokeStyle = hex(0xD97706); ctx.lineWidth = 1.6; ctx.stroke();
+  }
   ctx.fillStyle = alfaRenk(MUREKKEP, 0.8); ctx.fillRect(519, 40, 4, 156);
   blok(ctx, 438, 206, 166, 9, hex(0xF0EEE6), { r: 3, kenar: MUREKKEP, kalin: 1.4 });
   // Halı.
@@ -625,6 +635,7 @@ function oda(ctx, g) {
   gradBlok(ctx, 330, 338, 220, 48, hex(0xA9644F), hex(0x8A4C3A), { r: 5, kenar: MUREKKEP });
   ctx.fillStyle = alfaRenk(hex(0xE6C9A1), 0.7);
   for (let x = 346; x <= 534; x += 24) ctx.fillRect(x, 344, 6, 36);
+  if (g.lab?.ciz(ctx, model.oda)) return;
   // Petek: kenar çubuklu metal gövde, borular.
   yumusakGolge(ctx, 315, 306, 150, 9);
   blok(ctx, 258, 300, 114, 12, hex(0x7D858F), { r: 3 });
@@ -638,14 +649,17 @@ function oda(ctx, g) {
 function gunesli(ctx, g) {
   gradBlok(ctx, 0, 0, 640, 300, hex(0xA9D6F2), hex(0xE8F5FC));
   // Güneş.
-  parilti(ctx, 62, 56, 90, hex(0xFBBF24), 0.5);
-  ctx.lineCap = "round"; ctx.strokeStyle = hex(0xF59E0B); ctx.lineWidth = 4;
-  for (let i = 0; i < 12; i++) {
-    const a = i * Math.PI / 6;
-    ctx.beginPath(); ctx.moveTo(62 + Math.cos(a) * 41, 56 + Math.sin(a) * 41); ctx.lineTo(62 + Math.cos(a) * 53, 56 + Math.sin(a) * 53); ctx.stroke();
+  if (g.lab) gunesHalesi(ctx,62,56,36,g.evre*3,1);
+  else {
+    parilti(ctx, 62, 56, 90, hex(0xFBBF24), 0.5);
+    ctx.lineCap = "round"; ctx.strokeStyle = hex(0xF59E0B); ctx.lineWidth = 4;
+    for (let i = 0; i < 12; i++) {
+      const a = i * Math.PI / 6;
+      ctx.beginPath(); ctx.moveTo(62 + Math.cos(a) * 41, 56 + Math.sin(a) * 41); ctx.lineTo(62 + Math.cos(a) * 53, 56 + Math.sin(a) * 53); ctx.stroke();
+    }
+    ctx.beginPath(); ctx.arc(62, 56, 34, 0, Math.PI * 2); ctx.fillStyle = hex(0xFBBF24); ctx.fill();
+    ctx.strokeStyle = hex(0xD97706); ctx.lineWidth = 2; ctx.stroke();
   }
-  ctx.beginPath(); ctx.arc(62, 56, 34, 0, Math.PI * 2); ctx.fillStyle = hex(0xFBBF24); ctx.fill();
-  ctx.strokeStyle = hex(0xD97706); ctx.lineWidth = 2; ctx.stroke();
   // Kara ve deniz.
   gradBlok(ctx, 0, 300, 410, 100, hex(0xE8D7A8), hex(0xD7BF86));
   gradBlok(ctx, 410, 290, 230, 110, hex(0x6DB3DE), hex(0x2F7FB4));
@@ -656,6 +670,7 @@ function gunesli(ctx, g) {
     for (let k = 0; k < 4; k++) { const x = 430 + kayma + k * 44; ctx.quadraticCurveTo(x + 22, y - 7, x + 44, y); }
     ctx.strokeStyle = "rgba(255,255,255,0.5)"; ctx.lineWidth = 2; ctx.lineCap = "round"; ctx.stroke();
   });
+  if (g.lab?.ciz(ctx, model.sahil)) return;
   // Metal kaydırak: merdiven, platform, eğik yüzey.
   yumusakGolge(ctx, 175, 303, 170, 10);
   ctx.beginPath();

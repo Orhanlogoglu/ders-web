@@ -1,3 +1,5 @@
+import { tema } from "../anim/enerjiTema.js";
+export { ekSahneKur } from "../anim/enerji3d.js";
 // `particleModel` sahnesi (9. sınıf Enerji, "Sıcaklık mı, iç enerji mi?"): fincanda çay, küvette ılık su; tanecikler, hız okları, iç enerji çubuğu.
 // Swift: FizikKit/.../Animations/ParticleModel.swift (model) + FizikDers/.../Views/Animations/ParticleModelView.swift (çizim).
 import { sinirla, yumusat, yuvarlakDikdortgen, dikeyGrad, alfaRenk, pencere, ok, nicelikTR, splitMix64 } from "../anim/cizim.js";
@@ -153,8 +155,8 @@ function durum(kare, ortam) {
 
 // ---------- Çizim (ParticleModelView.swift) ----------
 const R = {
-  ink: "#2A313B", ikincil: "#5B6470", labUst: "#F5F6F7", labAlt: "#E7E9EC", hiz: "#0066E6",
-  cayTanecik: "#B3441B", cayOzut: "#F6D5C6", suTanecik: "#2A5CAA", suSivi: "#D7E8F8",
+  ink: tema.yazi, ikincil: tema.ikincil, labUst: tema.ust, labAlt: tema.alt, hiz: tema.soguk,
+  cayTanecik: "#B76047", cayOzut: "#F6D5C6", suTanecik: "#477EA3", suSivi: "#D7E8F8",
 };
 const SATIR = 24, FONT = 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif';
 const MARJ = 10, DIK_MARJ = 4, DUVAR = 3, ARA = 34, KULP = 26, BASLIK_ARA = 6, ALT = 8, SATIR_ARA = 2;
@@ -185,7 +187,7 @@ function golgeliTop(ctx, cx, cy, r, renk, opaklik) {
 }
 const sicaklikMetni = (v) => nicelikTR(Math.round(v), "°C", 0);
 
-export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
+export function ciz(ctx, w, h, kare, baslangic, ortam, alan, lab) {
   const d = durum(kare, ortam);
   ctx.save();
   ctx.fillStyle = dikeyGrad(ctx, 0, h, R.labUst, R.labAlt); ctx.fillRect(0, 0, w, h);
@@ -230,26 +232,63 @@ export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
     yz(ctx, "ayrılan yarı", k.x + k.gen / 2, (icUst + suUst) / 2, R.ikincil, "500");
     ctx.restore();
   }
-  // Tanecikler
-  for (const k of kaplar) for (const p of k.d.tanecikler) {
-    if (!(p.opaklik > 0.01)) continue;
-    const [cx, cy] = nokta(k, p.x, p.y); golgeliTop(ctx, cx, cy, yaricap, k.renk, p.opaklik);
-  }
-  // Duvarlar, kulp
-  for (const k of kaplar) {
-    const g = yumusat(k.d.gorunum); if (!(g > 0)) continue;
-    ctx.save(); ctx.globalAlpha = g;
-    const x0 = k.x - DUVAR / 2, x1 = k.x + k.gen + DUVAR / 2, yAlt = icAlt + DUVAR / 2, yUst = icUst - DUVAR;
-    ctx.beginPath(); ctx.moveTo(x0, yUst); ctx.lineTo(x0, yAlt - KOSE); ctx.quadraticCurveTo(x0, yAlt, x0 + KOSE, yAlt);
-    ctx.lineTo(x1 - KOSE, yAlt); ctx.quadraticCurveTo(x1, yAlt, x1, yAlt - KOSE); ctx.lineTo(x1, yUst);
-    ctx.strokeStyle = R.ink; ctx.lineWidth = DUVAR; ctx.lineCap = "round"; ctx.lineJoin = "round"; ctx.stroke();
-    if (k.tur === "cay") {
-      const y1 = icUst + 0.22 * icYuk, y2 = icUst + 0.66 * icYuk;
-      ctx.beginPath(); ctx.moveTo(x1 + DUVAR / 2, y1);
-      ctx.bezierCurveTo(x1 + KULP + 4, y1 - 4, x1 + KULP + 4, y2 + 4, x1 + DUVAR / 2, y2);
-      ctx.lineWidth = 4; ctx.stroke();
+  if (!lab?.ciz(ctx, g => {
+    for (const k of kaplar) {
+      const a = yumusat(k.d.gorunum);
+      const x = k.x+k.gen/2;
+      const h = k.d.seviye*icYuk;
+      g.kutu(x,icAlt-h/2,0,k.gen,h,42,k.tur === "cay" ? 0xf19652 : 0x58bafa,a*.31,.6);
+      g.kutu(x,icAlt,0,k.gen+5,5,44,g.celik,a);
+      for (const yan of [-1,1]) g.kutu(x+yan*k.gen/2,icAlt-icYuk/2,0,5,icYuk,44,g.celik,a);
+      if (k.tur === "cay") {
+        const kulp = g.nesne("kulp",k.x+k.gen,icUst+.44*icYuk,-2,.22*icYuk,21,24,g.celik,a);
+        kulp.rotation.z = -Math.PI/2;
+      }
+      k.d.tanecikler.forEach((p,i) => {
+        const [cx,cy] = nokta(k,p.x,p.y);
+        g.top(cx,cy,10*Math.sin(i*2),yaricap,k.renk,p.opaklik,.55);
+      });
     }
-    ctx.restore();
+  })) {
+    // Tanecikler
+    for (const k of kaplar) for (const p of k.d.tanecikler) {
+      if (!(p.opaklik > 0.01)) continue;
+      const [cx, cy] = nokta(k, p.x, p.y);
+      if (ortam != null) {
+        ctx.save();
+        ctx.beginPath();
+        ctx.rect(k.x, icAlt - k.d.seviye * icYuk, k.gen, k.d.seviye * icYuk);
+        ctx.clip();
+        ctx.lineCap = "round";
+        for (let i = 1; i <= 4; i++) {
+          const dt = i * .018 * olcek;
+          ctx.beginPath();
+          ctx.moveTo(cx, cy);
+          ctx.lineTo(cx - dt * p.vx, cy + dt * p.vy);
+          ctx.strokeStyle = alfaRenk(k.renk, .09 * p.opaklik);
+          ctx.lineWidth = yaricap * (1.5 - i * .2);
+          ctx.stroke();
+        }
+        ctx.restore();
+      }
+      golgeliTop(ctx, cx, cy, yaricap, k.renk, p.opaklik);
+    }
+    // Duvarlar, kulp
+    for (const k of kaplar) {
+      const g = yumusat(k.d.gorunum); if (!(g > 0)) continue;
+      ctx.save(); ctx.globalAlpha = g;
+      const x0 = k.x - DUVAR / 2, x1 = k.x + k.gen + DUVAR / 2, yAlt = icAlt + DUVAR / 2, yUst = icUst - DUVAR;
+      ctx.beginPath(); ctx.moveTo(x0, yUst); ctx.lineTo(x0, yAlt - KOSE); ctx.quadraticCurveTo(x0, yAlt, x0 + KOSE, yAlt);
+      ctx.lineTo(x1 - KOSE, yAlt); ctx.quadraticCurveTo(x1, yAlt, x1, yAlt - KOSE); ctx.lineTo(x1, yUst);
+      ctx.strokeStyle = R.ink; ctx.lineWidth = DUVAR; ctx.lineCap = "round"; ctx.lineJoin = "round"; ctx.stroke();
+      if (k.tur === "cay") {
+        const y1 = icUst + 0.22 * icYuk, y2 = icUst + 0.66 * icYuk;
+        ctx.beginPath(); ctx.moveTo(x1 + DUVAR / 2, y1);
+        ctx.bezierCurveTo(x1 + KULP + 4, y1 - 4, x1 + KULP + 4, y2 + 4, x1 + DUVAR / 2, y2);
+        ctx.lineWidth = 4; ctx.stroke();
+      }
+      ctx.restore();
+    }
   }
   // Hız okları
   const okG = yumusat(d.oklar);
@@ -286,7 +325,7 @@ export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
       satir("ortalamada hızlı", k, s1, hizG * (1 - sogG)); satir("ısı verir, yavaşlar", k, s1, sogG); satir("az tanecik", k, s2, sayiG);
     } else {
       satir("ortalamada yavaş", k, s1, hizG * (1 - yariG)); satir("ortalama hız aynı", k, s1, yariG);
-      satir("çok tanecik", k, s2, sayiG * (1 - yariG)); satir("yarısı kadar tanecik", k, s2, yariG);
+      satir("çok tanecik", k, s2, sayiG * Math.max(1 - 2 * yariG, 0)); satir("yarısı kadar tanecik", k, s2, Math.max(2 * yariG - 1, 0));
     }
   }
   // Enerji çubukları

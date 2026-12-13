@@ -1,3 +1,5 @@
+import { tema } from "../anim/enerjiTema.js";
+import { termometre, isiticiCiz, kabarcik, cam, buz, kilavuz, tasinim } from "../anim/isi.js";
 // `phaseCurve` sahnesi (9. sınıf Enerji, "Hâl Değişimi"): buz → su → buhar, sıcaklık–verilen ısı grafiği.
 // Swift: FizikKit/.../Animations/PhaseCurve.swift (model) + FizikDers/.../Views/Animations/PhaseCurveView.swift (çizim).
 import { RENK, sinirla, yumusat, yuvarlakDikdortgen, dikeyGrad, alfaRenk, pencere, ok, nicelikTR, sayiTR } from "../anim/cizim.js";
@@ -94,7 +96,7 @@ function durum(kare, ortam) {
   });
 
   return {
-    zaman, isi, sicaklik, bolum, vurgu,
+    saat, zaman, isi, sicaklik, bolum, vurgu,
     beher: pencere(kurulum, 0, 0.5), gosterge: pencere(kurulum, 0.4, 0.8), grafik: pencere(kurulum, 0.2, 0.6),
     ilkNokta: pencere(kurulum, 0.7, 1), zamanNotu: pencere(buz, 0, 0.3), isitici, parilti: isitici * titreme,
     erimis, kaynamis, buharYogunlugu, yatayNot,
@@ -105,10 +107,10 @@ function durum(kare, ortam) {
 
 // ---------- Çizim (PhaseCurveView.swift) ----------
 const P = {
-  ink: "#2A313B", ikincil: "#5B6470", labUst: "#F5F6F7", labAlt: "#E7E9EC", kagit: "#FBFAF4", izgara: "#9CCBD6", izgaraKoyu: "#6FB3C4",
-  isi: "#A23615", seri: ["#0066E6", "#00796B", "#1F3A6E", "#A65A00", "#7B3FA0"], plaka: "#586068",
-  suUst: "#D3E8FB", suAlt: "#A9D0F2", buzUst: "#F2FAFF", buzAlt: "#B9DCF0", buzKenar: "#5F93BA",
-  kabarcikKenar: "#6C8FB4", sis: "#C2D0DF", sisKenar: "#6F88A3", parilti: "#FF6A2A",
+  ink: tema.yazi, ikincil: tema.ikincil, labUst: tema.ust, labAlt: tema.alt, kagit: "#FFFFFF", izgara: tema.ince, izgaraKoyu: tema.kalin,
+  isi: tema.sicak, seri: [tema.soguk, "#00796B", "#645887", "#986020", "#7B3FA0"],
+  suUst: "#D6F4EB", suAlt: "#87BFCB",
+  kabarcikKenar: "#6C8FB4", sis: "#C2D0DF",
 };
 const SATIR = 24; // SwiftUI 20 pt kalın satır yüksekliği ≈ 24
 const FONT = 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif';
@@ -143,32 +145,14 @@ function yerlesim(w, h) {
 function beherCiz(ctx, L, d) {
   const gorun = yumusat(d.beher);
   if (!(gorun > 0.003)) return;
-  const renk = P.seri[d.bolum];
+
   const xc = L.merkez, alt = L.beherAlt, agiz = L.agiz, govde = alt - agiz, yarim = L.beherGen / 2;
   const isiticiAlt = L.isiticiAlt, isiticiUst = isiticiAlt - 20, plakaGen = L.beherGen + 24;
   ctx.save(); ctx.globalAlpha = 1;
-  // Isıtıcı: gölge, parıltı, plaka, tel
+  // Isıtıcı
   yumusakGolge(ctx, xc, isiticiAlt + 3, plakaGen + 8, 9, 0.28 * gorun);
-  if (d.parilti > 0.01) {
-    ctx.save(); ctx.globalAlpha = gorun * Math.min(d.parilti, 1);
-    const my = (isiticiUst + isiticiAlt) / 2, yr = plakaGen * 0.75;
-    ctx.translate(xc, my); ctx.scale(1, 22 / yr);
-    const g = ctx.createRadialGradient(0, 0, 0, 0, 0, yr);
-    g.addColorStop(0, alfaRenk(P.parilti, 0.75)); g.addColorStop(1, alfaRenk(P.parilti, 0));
-    ctx.fillStyle = g; ctx.beginPath(); ctx.ellipse(0, 0, yr, 22, 0, 0, Math.PI * 2); ctx.fill(); ctx.restore();
-  }
   ctx.globalAlpha = gorun;
-  yuvarlakDikdortgen(ctx, xc - plakaGen / 2, isiticiUst, plakaGen, 20, 4);
-  ctx.fillStyle = P.plaka; ctx.fill(); ctx.strokeStyle = P.ink; ctx.lineWidth = 2; ctx.stroke();
-  ctx.beginPath();
-  const solTel = xc - plakaGen / 2 + 6, sagTel = xc + plakaGen / 2 - 6;
-  for (let k = 0; k <= 40; k++) {
-    const t = k / 40, px = solTel + (sagTel - solTel) * t, py = (isiticiUst + isiticiAlt) / 2 + 4 * Math.sin(2 * Math.PI * 3 * t);
-    if (k === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py);
-  }
-  const sc = sinirla(d.parilti);
-  ctx.strokeStyle = `rgb(${Math.round(122 + 118 * sc)},${Math.round(42 + 44 * sc)},${Math.round(20 + 23 * sc)})`;
-  ctx.lineWidth = 3; ctx.lineCap = "round"; ctx.lineJoin = "round"; ctx.stroke();
+  isiticiCiz(ctx, xc, isiticiUst, plakaGen, 20, d.parilti, alt);
 
   // Sıvı
   const sivi = d.siviKesri, yuzey = alt - govde * (DOLU_SEVIYE * sivi);
@@ -178,53 +162,41 @@ function beherCiz(ctx, L, d) {
     ctx.beginPath(); ctx.moveTo(xc - yarim + 1, yuzey); ctx.lineTo(xc + yarim - 1, yuzey);
     ctx.strokeStyle = "rgba(255,255,255,0.7)"; ctx.lineWidth = 2; ctx.stroke();
   }
+  tasinim(ctx, xc, yarim, yuzey, alt, d.saat, d.isitici * d.erimis);
   // Buz kalıpları
   if (d.buzKesri > 0.004) {
     const kenar = KALIP_KENAR * yarim * kalipOlcegi(d.buzKesri);
     for (const k of KALIPLAR) {
-      const cx = xc + k.x * yarim, cy = alt - 1.5 - kenar * (k.sira + 0.5), a = k.egim * Math.PI / 180;
-      const doner = (x, y) => [cx + x * Math.cos(a) - y * Math.sin(a), cy + x * Math.sin(a) + y * Math.cos(a)];
-      ctx.save(); ctx.globalAlpha = gorun * 0.94;
-      ctx.save(); ctx.translate(cx, cy); ctx.rotate(a);
-      yuvarlakDikdortgen(ctx, -kenar / 2, -kenar / 2, kenar, kenar, 3);
-      ctx.restore(); // yol ekran uzayında kalır; degrade dönmeden uygulanır (Swift gibi)
-      ctx.fillStyle = dikeyGrad(ctx, cy - kenar / 2, cy + kenar / 2, P.buzUst, P.buzAlt); ctx.fill();
-      ctx.strokeStyle = P.buzKenar; ctx.lineWidth = 1.8; ctx.stroke();
-      ctx.beginPath();
-      ctx.moveTo(...doner(-kenar * 0.32, -kenar * 0.18)); ctx.lineTo(...doner(-kenar * 0.32, -kenar * 0.36)); ctx.lineTo(...doner(-kenar * 0.12, -kenar * 0.36));
-      ctx.strokeStyle = "rgba(255,255,255,0.9)"; ctx.lineWidth = 2; ctx.stroke();
-      ctx.restore();
+      // Üstteki kalıp su yükselirken iki grup arasındaki boşluğa kayar.
+      const ayrilma = yumusat(pencere(d.erimis, .05, .36));
+      const cx = xc + (k.x + k.sira * .66 * ayrilma) * yarim;
+      const dalga = Math.sin(d.saat * 2 + k.x * 4);
+      const taban = alt - 1.5 - kenar * (k.sira + .5);
+      const sira = k.sira * (1 - yumusat(pencere(ayrilma, .83, 1)));
+      const y = Math.min(taban + (k.sira - sira) * kenar, yuzey + kenar * (.4 - sira) + dalga * 1.5);
+      buz(ctx, cx, y, kenar, (k.egim + dalga * 6 * d.erimis) * Math.PI / 180);
     }
   }
   // Kabarcıklar
   for (const b of d.kabarciklar) {
     if (!(b.opaklik > 0.02)) continue;
     const r = KABARCIK_YARICAP * b.olcek * yarim, cx = xc + b.x * yarim, cy = alt - 4 - b.yuksel * Math.max(alt - yuzey - 8, 0);
-    daire(ctx, cx, cy, r); ctx.fillStyle = `rgba(255,255,255,${0.55 * b.opaklik})`; ctx.fill();
-    ctx.strokeStyle = alfaRenk(P.kabarcikKenar, 0.8 * b.opaklik); ctx.lineWidth = 1.2; ctx.stroke();
+    kabarcik(ctx, cx, cy, r, b.opaklik);
   }
   // Buhar
   const buharBas = sivi > 0.004 ? yuzey - 4 : alt - 10, buharSon = agiz - 28;
   for (const b of d.buharlar) {
     if (!(b.opaklik > 0.02)) continue;
     const r = 0.18 * b.olcek * yarim, cx = xc + b.x * yarim, cy = buharBas - b.yuksel * (buharBas - buharSon);
-    for (const [dx, dy, rr] of [[0, 0, 1], [-0.62, -0.28, 0.72], [0.66, 0.08, 0.68]]) {
-      daire(ctx, cx + dx * r, cy + dy * r, rr * r); ctx.fillStyle = alfaRenk(P.sis, 0.8 * b.opaklik); ctx.fill();
-    }
-    daire(ctx, cx, cy, r); ctx.strokeStyle = alfaRenk(P.sisKenar, 0.55 * b.opaklik); ctx.lineWidth = 1.2; ctx.stroke();
+    const sis = ctx.createRadialGradient(cx, cy, 0, cx, cy, 2*r);
+    sis.addColorStop(0, alfaRenk(P.sis, .56*b.opaklik));
+    sis.addColorStop(1, alfaRenk(P.sis, 0));
+    ctx.fillStyle = sis;
+    ctx.fillRect(cx-2*r, cy-2*r, 4*r, 4*r);
   }
-  // Cam
-  ctx.beginPath(); ctx.moveTo(xc - yarim, agiz); ctx.lineTo(xc - yarim, alt); ctx.lineTo(xc + yarim, alt); ctx.lineTo(xc + yarim, agiz);
-  ctx.strokeStyle = P.ink; ctx.lineWidth = 2.4; ctx.lineJoin = "round"; ctx.stroke();
-
-  // Termometre
-  const tx = xc + 0.24 * yarim, tupUst = L.termometreUst, hazneY = alt - 12;
-  yuvarlakDikdortgen(ctx, tx - 4.5, tupUst, 9, hazneY - tupUst, 4.5);
-  ctx.fillStyle = "rgba(255,255,255,0.92)"; ctx.fill(); ctx.strokeStyle = P.ink; ctx.lineWidth = 1.8; ctx.stroke();
   const kesir = (d.sicaklik - SICAKLIK_MIN) / (SICAKLIK_MAX - SICAKLIK_MIN);
-  const sutun = hazneY - (hazneY - (tupUst + 6)) * sinirla(kesir);
-  ctx.fillStyle = P.isi; ctx.fillRect(tx - 2, sutun, 4, hazneY - sutun);
-  daire(ctx, tx, hazneY, 7); ctx.fillStyle = P.isi; ctx.fill(); ctx.strokeStyle = P.ink; ctx.lineWidth = 1.8; ctx.stroke();
+  termometre(ctx, xc + .44 * yarim, L.termometreUst, alt - 12, kesir);
+  cam(ctx, xc, yarim, agiz, alt, yuzey, d.saat, d.isitici * d.erimis);
   ctx.restore();
 
   // Isı oku
@@ -235,6 +207,10 @@ function beherCiz(ctx, L, d) {
     ok(ctx, x, isiticiUst - 2, x, alt + 2, { renk: P.isi, kalinlik: 4 });
     ctx.restore();
   }
+}
+
+function gostergeCiz(ctx, L, d) {
+  const gorun = yumusat(d.beher), xc = L.merkez, renk = P.seri[d.bolum];
   // Hâl adı ve sıcaklık göstergesi
   ctx.save(); ctx.globalAlpha = gorun;
   yz(ctx, ["katı", "katı + sıvı", "sıvı", "sıvı + gaz", "gaz"][d.bolum], xc, 4 + SATIR / 2, renk, "700");
@@ -299,10 +275,11 @@ function grafikCiz(ctx, L, d) {
   yz(ctx, "Verilen ısı (kcal)", sag, alt + 44, P.ink, "700", "right");
   yz(ctx, "Sıcaklık (°C)", ex + 12, k.y + 20, P.ink, "700", "left");
 
+  if (d.isi > 0) kilavuz(ctx, ex, alt, px(d.isi), py(d.sicaklik), P.seri[d.bolum]);
   // Notlar
   const notX = px(NOKTALAR[3].isi) + 10;
-  notCiz(ctx, L, ["Zaman ölçeği", "evreden evreye", "değişir."], P.ikincil, "500", notX, py(52), yumusat(d.zamanNotu));
-  for (const b of [1, 3]) notCiz(ctx, L, ["sıcaklık sabit,", "verilen ısı sürüyor"], P.seri[b], "700", notX, py(86), yumusat(d.vurgu[b]));
+  notCiz(ctx, L, ["Zaman ölçeği", "evreye göre değişir."], P.ikincil, "500", notX, py(34), yumusat(d.zamanNotu));
+  for (const b of [1, 3]) notCiz(ctx, L, [b === 1 ? "Erime" : "Kaynama", "Isı alır, sıcaklığı", "sabit kalır."], P.seri[b], "700", notX, py(86), yumusat(d.vurgu[b]));
 
   // Bölümler
   const isiSimdi = d.isi;
@@ -350,11 +327,20 @@ function grafikCiz(ctx, L, d) {
   ctx.restore();
 }
 
-export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
+export async function ekSahneKur(tuval) {
+  const canvas = document.createElement("canvas");
+  const gl = canvas.getContext("webgl2", { alpha: true, antialias: true, preserveDrawingBuffer: true });
+  if (!gl) return null;
+  const { laboratuvar } = await import("./phaseLab.js");
+  return laboratuvar(tuval, canvas, gl);
+}
+
+export function ciz(ctx, w, h, kare, baslangic, ortam, alan, lab) {
   const L = yerlesim(w, h), d = durum(kare, ortam);
   ctx.save();
   ctx.fillStyle = dikeyGrad(ctx, 0, h, P.labUst, P.labAlt); ctx.fillRect(0, 0, w, h);
-  beherCiz(ctx, L, d);
+  if (!lab?.ciz(ctx, L, d)) beherCiz(ctx, L, d);
+  gostergeCiz(ctx, L, d);
   grafikCiz(ctx, L, d);
   yz(ctx, "Örnek veri (gerçek ölçüm değildir).", 8, L.noteTop + SATIR / 2, P.ikincil, "500", "left");
   yz(ctx, "Yaklaşık değerler, deniz seviyesinde.", 8, L.noteTop + SATIR * 1.5, P.ikincil, "500", "left");

@@ -40,10 +40,15 @@ export function simulasyonBaglan(kok, s) {
   const az = azHareketMi();
   const durum = { deger, yerel, azHareket: az, get t() { return t; }, get hiz() { return hiz; }, get calisiyor() { return calisiyor; }, set calisiyor(v) { calisiyor = !!v; const b = kok.querySelector('[data-z="oynat"]'); if (b) b.textContent = calisiyor ? "Duraklat" : "Oynat"; }, // modül durum.calisiyor = false ile oynatmayı durdurabilir (Swift'te "kaydırıcı oynatmayı durdurur")
    get ayarSurumu() { return surum; }, ata: (id, v) => { deger[id] = v; surum++; yenile?.(); } };
-  let yenile = null;
+  let yenile = null, kapali = false;
 
   import(`../simulasyonlar/${s.simulation}.js`).then((m) => {
+    if (kapali) return;
     modul = m;
+    m.ekSahneKur?.(tuval, { w: SIM_W, h: SIM_H, sabit: !!m.isaretci }).then(lab => {
+      if (kapali || !kok.isConnected) lab?.temizle();
+      else durum.lab = lab;
+    }).catch(console.warn);
     for (const a of m.ayarlar ?? []) {
       const v = s.start?.[a.id] ?? a.varsayilan ?? a.min ?? 0;
       deger[a.id] = a.tur || typeof v !== "number" ? v : Math.min(Math.max(v, a.min), a.max); // Swift'teki gibi aralığa sıkıştır
@@ -96,7 +101,7 @@ export function simulasyonBaglan(kok, s) {
       sim.classList.toggle("deney-modu", deneyde); kap.hidden = !deneyde;
       if (deneyde && !deney) {
         deney = {}; // yükleme sürerken ikinci tıklama tekrar yüklemesin
-        try { deney = await (await import("../deney/arayuz.js")).deneyAc(kap, deneyKimligi); }
+        try { deney = await (await import("../deney/arayuz.js")).deneyAc(kap, deneyKimligi); if (kapali) deney.temizle(); }
         catch (err) { console.error(err); deney = null; kap.innerHTML = `<div class="yer-tutucu-kutu"><strong>Deney modu yüklenemedi</strong></div>`; }
       }
       if (!deneyde) son = performance.now();
@@ -126,7 +131,7 @@ export function simulasyonBaglan(kok, s) {
   }
 
   function dongu(simdi) {
-    if (!kok.isConnected) return;
+    if (!kok.isConnected) return temizle();
     const dt = Math.min((simdi - son) / 1000, 0.1); son = simdi;
     if (deneyde) { ham = requestAnimationFrame(dongu); return; } // Deney modunda serbest sahne durur
     if (modul.zamanli && calisiyor && !az) t += dt * hiz;
@@ -136,7 +141,13 @@ export function simulasyonBaglan(kok, s) {
     if (modul.okumalar && modul.zamanli && calisiyor) yenile?.();
     ham = requestAnimationFrame(dongu);
   }
-  return { temizle() { cancelAnimationFrame(ham); deney?.temizle?.(); } };
+  function temizle() {
+    kapali = true;
+    cancelAnimationFrame(ham);
+    durum.lab?.temizle();
+    deney?.temizle?.();
+  }
+  return { temizle };
 }
 
 function denetimHtml(a) {

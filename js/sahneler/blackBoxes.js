@@ -1,3 +1,6 @@
+import { tema, gunesHalesi } from "../anim/enerjiTema.js";
+export { ekSahneKur } from "../anim/enerji3d.js";
+import { gunes, kilavuz } from "../anim/isi.js";
 // `blackBoxes` sahnesi (9. sınıf Enerji, "Isı Aktarım Yolları", "Güneşteki iki kutu"): mat siyah ve parlak kutu, ışıma okları, sıcaklık–zaman grafiği.
 // Swift: FizikKit/.../Animations/BlackBoxes.swift (model) + FizikDers/.../Views/Animations/BlackBoxesView.swift (çizim).
 import { sinirla, yumusat, yuvarlakDikdortgen, dikeyGrad, alfaRenk, pencere, ok, nicelikTR, sayiTR } from "../anim/cizim.js";
@@ -45,8 +48,8 @@ function durum(kare, ortam) {
 
 // ---------- Çizim (BlackBoxesView.swift) ----------
 const R = {
-  ink: "#2A313B", ikincil: "#5B6470", labUst: "#F5F6F7", labAlt: "#E7E9EC", kagit: "#FBFAF4", izgara: "#9CCBD6", izgaraKoyu: "#6FB3C4",
-  siyah: "#20262E", parlak: "#0066E6", termo: "#A23615", gunesCekirdek: "#FFC21A", isin: "#E08A00", parilti: "#FF6A2A",
+  ink: tema.yazi, ikincil: tema.ikincil, labUst: tema.ust, labAlt: tema.alt, kagit: "#FFFFFF", izgara: tema.ince, izgaraKoyu: tema.kalin,
+  siyah: "#20262E", parlak: tema.soguk, termo: tema.sicak, gunesCekirdek: "#FFC21A", isin: "#CE8141", parilti: "#FF6A2A",
   siyahUst: "#30353D", siyahAlt: "#15171B", siyahKapak: "#464C56", gumusUst: "#F6F8FA", gumusAlt: "#B7BEC8", gumusKapak: "#FFFFFF",
 };
 const renkOf = (ad) => (ad === "siyah" ? R.siyah : R.parlak);
@@ -92,7 +95,7 @@ function gunesCiz(ctx, L, d) {
   ctx.save(); ctx.globalAlpha = g;
   const r = GUNES_YARICAP * d.gunesDarbesi;
   hale(ctx, L.gunes.x, L.gunes.y, r * 1.7, R.gunesCekirdek, 0.55);
-  daire(ctx, L.gunes.x, L.gunes.y, r); ctx.fillStyle = R.gunesCekirdek; ctx.fill(); ctx.strokeStyle = R.isin; ctx.lineWidth = 2; ctx.stroke();
+  gunes(ctx, L.gunes.x, L.gunes.y, r);
   ctx.restore();
 }
 
@@ -123,31 +126,33 @@ function isinlarCiz(ctx, L, kutu, indeks, akis) {
   }
 }
 
-function kutuCiz(ctx, L, kutu, indeks, gostergeler) {
+function kutuCiz(ctx, L, kutu, indeks, gostergeler, boyutlu) {
   const gorun = yumusat(kutu.gorunum); if (!(gorun > 0.003)) return;
   const siyah = kutu.ad === "siyah", renk = renkOf(kutu.ad), xc = L.merkezler[indeks], yarim = L.kutuGen / 2;
   ctx.save(); ctx.globalAlpha = gorun;
   const yx = xc - yarim, yy = L.yuzUst;
   yumusakGolge(ctx, xc, L.kutuAlt + 3, L.kutuGen + 14, 9, 0.28);
-  yuvarlakDikdortgen(ctx, yx, yy, L.kutuGen, YUZ_YUK, 6);
-  ctx.fillStyle = dikeyGrad(ctx, yy, yy + YUZ_YUK, siyah ? R.siyahUst : R.gumusUst, siyah ? R.siyahAlt : R.gumusAlt); ctx.fill();
-  if (!siyah) { ctx.fillStyle = "rgba(255,255,255,0.85)"; ctx.fillRect(xc + yarim * 0.38, yy + 4, yarim * 0.16, YUZ_YUK - 8); }
-  yuvarlakDikdortgen(ctx, yx, yy, L.kutuGen, YUZ_YUK, 6); ctx.strokeStyle = R.ink; ctx.lineWidth = 2.4; ctx.stroke();
-  yuvarlakDikdortgen(ctx, xc - yarim - 2, L.kapakUst, L.kutuGen + 4, KAPAK_YUK, 4);
-  ctx.fillStyle = siyah ? R.siyahKapak : R.gumusKapak; ctx.fill(); ctx.stroke();
-
+  if (!boyutlu) {
+    yuvarlakDikdortgen(ctx, yx, yy, L.kutuGen, YUZ_YUK, 6);
+    ctx.fillStyle = dikeyGrad(ctx, yy, yy + YUZ_YUK, siyah ? R.siyahUst : R.gumusUst, siyah ? R.siyahAlt : R.gumusAlt); ctx.fill();
+    if (!siyah) { ctx.fillStyle = "rgba(255,255,255,0.85)"; ctx.fillRect(xc + yarim * 0.38, yy + 4, yarim * 0.16, YUZ_YUK - 8); }
+    yuvarlakDikdortgen(ctx, yx, yy, L.kutuGen, YUZ_YUK, 6); ctx.strokeStyle = R.ink; ctx.lineWidth = 2.4; ctx.stroke();
+    yuvarlakDikdortgen(ctx, xc - yarim - 2, L.kapakUst, L.kutuGen + 4, KAPAK_YUK, 4);
+    ctx.fillStyle = siyah ? R.siyahKapak : R.gumusKapak; ctx.fill(); ctx.stroke();
+  }
   const sog = yumusat(kutu.sogurulan);
   if (sog > 0.003) { ctx.save(); ctx.globalAlpha = gorun * sog; for (const kay of ISIN_KAYMA) hale(ctx, xc + kay, L.kapakUst, 18, R.parilti, 0.6); ctx.restore(); }
 
   // Termometre
   const tx = yx + 13, tupUst = yy + 9, hazneY = yy + YUZ_YUK - 14, kenar = siyah ? "rgba(255,255,255,0.92)" : R.ink;
-  yuvarlakDikdortgen(ctx, tx - 4.5, tupUst, 9, hazneY - tupUst, 4.5);
-  ctx.fillStyle = "rgba(255,255,255,0.95)"; ctx.fill(); ctx.strokeStyle = kenar; ctx.lineWidth = 1.8; ctx.stroke();
-  const kesir = (kutu.sicaklik - SICAKLIK_MIN) / (SICAKLIK_MAX - SICAKLIK_MIN);
-  const sutun = hazneY - (hazneY - (tupUst + 5)) * sinirla(kesir);
-  ctx.fillStyle = R.termo; ctx.fillRect(tx - 2, sutun, 4, hazneY - sutun);
-  daire(ctx, tx, hazneY, 7); ctx.fillStyle = R.termo; ctx.fill(); ctx.strokeStyle = kenar; ctx.lineWidth = 1.8; ctx.stroke();
-
+  if (!boyutlu) {
+    yuvarlakDikdortgen(ctx, tx - 4.5, tupUst, 9, hazneY - tupUst, 4.5);
+    ctx.fillStyle = "rgba(255,255,255,0.95)"; ctx.fill(); ctx.strokeStyle = kenar; ctx.lineWidth = 1.8; ctx.stroke();
+    const kesir = (kutu.sicaklik - SICAKLIK_MIN) / (SICAKLIK_MAX - SICAKLIK_MIN);
+    const sutun = hazneY - (hazneY - (tupUst + 5)) * sinirla(kesir);
+    ctx.fillStyle = R.termo; ctx.fillRect(tx - 2, sutun, 4, hazneY - sutun);
+    daire(ctx, tx, hazneY, 7); ctx.fillStyle = R.termo; ctx.fill(); ctx.strokeStyle = kenar; ctx.lineWidth = 1.8; ctx.stroke();
+  }
   // Yüz yazısı
   const etiket = yumusat(kutu.etiket);
   if (etiket > 0.003) {
@@ -230,6 +235,7 @@ function grafikCiz(ctx, L, d) {
   // Eğriler
   for (const ad of ["parlak", "siyah"]) {
     const kt = d[ad]; if (!(kt.dakika > 0)) continue;
+    if (px(kt.dakika) < sag) kilavuz(ctx, ex, alt, px(kt.dakika), py(sicaklik(ad, kt.dakika)), renkOf(ad));
     const adim = Math.max(Math.trunc(kt.dakika * 4), 1);
     ctx.beginPath();
     for (let i = 0; i <= adim; i++) { const m = kt.dakika * i / adim, x = px(m), y = py(sicaklik(ad, m)); if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y); }
@@ -258,13 +264,25 @@ function grafikCiz(ctx, L, d) {
   ctx.restore();
 }
 
-export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
+export function ciz(ctx, w, h, kare, baslangic, ortam, alan, lab) {
   const L = yerlesim(w, h), d = durum(kare, ortam);
   ctx.save();
   ctx.fillStyle = dikeyGrad(ctx, 0, h, R.labUst, R.labAlt); ctx.fillRect(0, 0, w, h);
-  gunesCiz(ctx, L, d);
+  gunesHalesi(ctx,L.gunes.x,L.gunes.y,GUNES_YARICAP*d.gunesDarbesi,ortam ?? d.zaman,yumusat(d.gunes));
+  const boyutlu = lab?.ciz(ctx, g => {
+    g.gunes(L.gunes.x,L.gunes.y,GUNES_YARICAP*d.gunesDarbesi,yumusat(d.gunes));
+    [d.siyah,d.parlak].forEach((k,i) => {
+      const x = L.merkezler[i], a = yumusat(k.gorunum);
+      g.kutu(x,L.yuzUst+YUZ_YUK/2,0,L.kutuGen,YUZ_YUK,43,i ? 0xd3e1ec : 0x18212e,a,i);
+      const alt = L.yuzUst+YUZ_YUK-14;
+      const t = sinirla((k.sicaklik-SICAKLIK_MIN)/(SICAKLIK_MAX-SICAKLIK_MIN));
+      g.olcer(x-L.kutuGen/2+14,L.yuzUst+14,alt,alt-t*(YUZ_YUK-28),a,26);
+      g.kutu(x,L.kapakUst+KAPAK_YUK/2,0,L.kutuGen+4,KAPAK_YUK,48,i ? g.celik : 0x272e3c,a,i);
+    });
+  });
+  if (!boyutlu) gunesCiz(ctx, L, d);
   const g = yumusat(d.gostergeler);
-  kutuCiz(ctx, L, d.siyah, 0, g); kutuCiz(ctx, L, d.parlak, 1, g);
+  kutuCiz(ctx, L, d.siyah, 0, g, boyutlu); kutuCiz(ctx, L, d.parlak, 1, g, boyutlu);
   isinlarCiz(ctx, L, d.siyah, 0, d.akis); isinlarCiz(ctx, L, d.parlak, 1, d.akis);
   grafikCiz(ctx, L, d);
   yz(ctx, "Örnek veri (gerçek ölçüm değildir).", 8, L.noteTop + SATIR / 2, R.ikincil, "500", "left");

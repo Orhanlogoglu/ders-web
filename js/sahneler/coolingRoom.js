@@ -1,3 +1,6 @@
+import { tema } from "../anim/enerjiTema.js";
+export { ekSahneKur } from "../anim/enerji3d.js";
+import { kilavuz } from "../anim/isi.js";
 // `coolingRoom` sahnesi (9. sınıf Enerji, "Çorba soğuyor, süt ılınıyor"): masada çorba ve süt, ısı okları, tanecik kutuları, sıcaklık–zaman grafiği.
 // Swift: FizikKit/.../Animations/CoolingRoom.swift (model) + FizikDers/.../Views/Animations/CoolingRoomView.swift (çizim).
 import { sinirla, yumusat, yuvarlakDikdortgen, dikeyGrad, alfaRenk, pencere, ok, nicelikTR, sayiTR, splitMix64 } from "../anim/cizim.js";
@@ -109,8 +112,8 @@ function durum(kare, ortam) {
 
 // ---------- Çizim (CoolingRoomView.swift) ----------
 const R = {
-  ink: "#2A313B", ikincil: "#5B6470", labUst: "#F5F6F7", labAlt: "#E7E9EC", kagit: "#FBFAF4", izgara: "#9CCBD6", izgaraKoyu: "#6FB3C4",
-  corba: "#C2410C", sut: "#0066E6", oda: "#4A5464", isi: "#A23615",
+  ink: tema.yazi, ikincil: tema.ikincil, labUst: tema.ust, labAlt: tema.alt, kagit: "#FFFFFF", izgara: tema.ince, izgaraKoyu: tema.kalin,
+  corba: tema.sicak, sut: tema.soguk, oda: "#4A5464", isi: tema.sicak,
   masaUst: "#DAD3C6", masaOn: "#C4BCAD", masaKenar: "#8F8777",
   corbaSivi: "#C8662B", corbaKenar: "#8E4A1E", serAcik: "#FBF8EF", serOrta: "#EEE8D9", serKoyu: "#CFC7B3", agiz: "#E8E1D0",
   sutAcik: "#FFFEF9", sutOrta: "#F6F1E3", sutKoyu: "#DDD5C0", sutYuzey: "#FBF8EE", sutKenar: "#BDB49C", buhar: "#76828F",
@@ -316,6 +319,7 @@ function grafikCiz(ctx, L, d) {
 
   const dakika = d.dakika, noktalar = yumusat(d.baslangicNoktalari);
   for (const [ad, renk] of [["corba", R.corba], ["sut", R.sut]]) {
+    if (dakika > 0 && px(dakika) < sag) kilavuz(ctx, ex, alt, px(dakika), py(sicaklik(ad, dakika)), renk);
     const adim = Math.trunc(dakika * 4);
     ctx.beginPath(); ctx.moveTo(px(0), py(sicaklik(ad, 0)));
     for (let i = 1; i <= adim; i++) { const m = i / 4; ctx.lineTo(px(m), py(sicaklik(ad, m))); }
@@ -331,14 +335,25 @@ function grafikCiz(ctx, L, d) {
   ctx.restore();
 }
 
-export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
+export function ciz(ctx, w, h, kare, baslangic, ortam, alan, lab) {
   const L = yerlesim(w, h), d = durum(kare, ortam);
   ctx.save();
   ctx.fillStyle = dikeyGrad(ctx, 0, h, R.labUst, R.labAlt); ctx.fillRect(0, 0, w, h);
   const oda = yumusat(d.oda), gostergeler = yumusat(d.gostergeler), taban = L.masaUst + 3;
   masaCiz(ctx, L, oda, oda * gostergeler);
-  kaseCiz(ctx, L, yumusat(d.corba.gorunum), taban);
-  bardakCiz(ctx, L, yumusat(d.sut.gorunum), taban);
+  if (!lab?.ciz(ctx, g => {
+    const [x,y] = L.merkezler, r = L.kaseGen/2, h = L.kaseYuk;
+    const a = yumusat(d.corba.gorunum), b = yumusat(d.sut.gorunum);
+    g.nesne("kase",x,taban-h/2,0,r,h,r,0xf0dfc4,a,.6);
+    g.halka(x,taban-h,r,g.celik,a);
+    g.sil(x,taban-h,0,r-3,2,0xf49352,a);
+    for (let i=0;i<8;i++) g.top(x+Math.sin(i*7)*r*.6,taban-h-1,Math.cos(i*2)*r*.56,2.3,0x628331,a);
+    g.beher(y,L.bardakGen/2,taban-L.bardakYuk,taban-3,taban-.82*L.bardakYuk,b,0xfffcdf);
+    g.sil(y,taban-.41*L.bardakYuk,0,L.bardakGen/2-4,.8*L.bardakYuk,0xfffae5,b);
+  })) {
+    kaseCiz(ctx, L, yumusat(d.corba.gorunum), taban);
+    bardakCiz(ctx, L, yumusat(d.sut.gorunum), taban);
+  }
   buharCiz(ctx, L, d.corba, taban);
   gostergelerCiz(ctx, L, d, oda * gostergeler);
   oklarCiz(ctx, L, d, taban);

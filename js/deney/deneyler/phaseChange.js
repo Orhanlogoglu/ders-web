@@ -5,7 +5,10 @@
 // fark: durum kabuğun `zaman`ından gelir, kronometrenin ara zamanları (tₑ, tₖ) ölçüm bitince yalnızca `okuma`daki (tablodaki, ölçüm hatalı) değeri yazar; yoksa "…".
 // Birimler soru bankasındaki gibi: kütle g, öz ısı cal/(g·°C), erime ve buharlaşma ısısı cal/g, güç cal/s (1 cal = 4,2 J), sıcaklık °C, süre s.
 // Ölçüm hatası yalnızca kronometre okumalarında (%1); hâl değişimi sıcaklıkları hatasız. Türetilmiş büyüklük yok. Canlandırma hızlandırılmış: 3,2–8 s. Yalnızca açık tema.
-import { RENK, alfaRenk, yazi, yaziGenisligi, zenginYazi, yuvarlakDikdortgen, kesikli } from "../../anim/cizim.js";
+import * as model from "../../anim/isiSim.js";
+export { ekSahneKur } from "../../anim/enerji3d.js";
+const { RENK } = model;
+import { alfaRenk, yazi, yaziGenisligi, zenginYazi, yuvarlakDikdortgen, kesikli } from "../../anim/cizim.js";
 import { ayarSik } from "../oturum.js";
 
 const NS = " ";            // dar bölünmez boşluk (değer ile birim arası)
@@ -174,7 +177,8 @@ function guzelAdim(ham) {
 const kesisir = (a, b) => a.x < b.x + b.w && b.x < a.x + a.w && a.y < b.y + b.h && b.y < a.y + a.h;
 
 /** ctx 640×420 mantıksal. `zaman` null: ölçüm yok (ısıtıcı kapalı, madde katı ve ilk sıcaklıkta). `okuma` yalnızca kaynama bitince kullanılır. */
-export function sahne(ctx, w, h, { ayar, zaman = null, okuma = null }) {
+export function sahne(ctx, w, h, { ayar, zaman = null, okuma = null, lab }) {
+  model.zemin(ctx,w,h);
   const s = kurulum(ayar), basladi = zaman !== null;
   const d = durum(ayar, zaman ?? 0);
   const bitti = basladi && d.bitti;
@@ -190,7 +194,7 @@ export function sahne(ctx, w, h, { ayar, zaman = null, okuma = null }) {
   const ortaY = g.yuk + aralik;
   const beherW = Math.max(Math.min(w * 0.32, 300), 120);
   ctx.save(); ctx.translate(0, ortaY); ctx.beginPath(); ctx.rect(0, 0, beherW, orta); ctx.clip();
-  beherCiz(ctx, beherW, orta, s, d, basladi); ctx.restore();
+  beherCiz(ctx, beherW, orta, s, d, basladi, lab); ctx.restore();
   ctx.save(); ctx.translate(beherW + 16, ortaY); ctx.beginPath(); ctx.rect(0, 0, w - beherW - 16, orta); ctx.clip();
   egriCiz(ctx, w - beherW - 16, orta, d, basladi ? d.gecen : 0); ctx.restore();
   ctx.save(); ctx.translate(0, ortaY + orta + aralik); bolgeCiz(ctx, w, yaz, basladi ? d.bolge : -1); ctx.restore();
@@ -292,7 +296,7 @@ function bolgeCiz(ctx, w, yaz, simdiki) {
 }
 
 // ---- Beher: ısıtıcı, madde, kabarcıklar, buhar, termometre ----
-function beherCiz(ctx, width, height, s, d, basladi) {
+function beherCiz(ctx, width, height, s, d, basladi, lab) {
   const ink = RENK.yazi, ikincil = RENK.ikincil, yuzey = RENK.yuzey, sicak = RENK.kuvvet, levhaRenk = RENK.genel;
   const su = s.sira === 0;
   const kati = su ? RENK.vurgu : RENK.genel, sivi = su ? RENK.vurgu : RENK.enerji;
@@ -325,6 +329,10 @@ function beherCiz(ctx, width, height, s, d, basladi) {
   const sol = width / 2 - beherW / 2, sag = width / 2 + beherW / 2;
   const icSol = sol + 3, icW = beherW - 6, icAlt = beherAlt - 3;
 
+  if (lab?.ciz(ctx, g => model.hal(g,width/2,beherW/2,beherUst-16,beherAlt-19,s,d,parcaSayisi,katiPayi,siviPayi,kaynarken))) {
+    yazi(ctx, guc, width/2, levhaY+18, { boyut: 18, kalin: true, renk: ink, hiza: "center", taban: "middle" });
+    return;
+  }
   // Isıtıcı: gövde, çalışırken kızaran üst yüz, gücü.
   yuvarlakDikdortgen(ctx, levhaX, levhaY, levhaW, 30, 6);
   ctx.fillStyle = alfaRenk(levhaRenk, 0.35); ctx.fill();

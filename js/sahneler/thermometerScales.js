@@ -1,3 +1,6 @@
+import { tema } from "../anim/enerjiTema.js";
+export { ekSahneKur } from "../anim/enerji3d.js";
+import { cam } from "../anim/isi.js";
 // `thermometerScales` sahnesi (9. sınıf Enerji, "Sıcaklığı ölçmek: termometre ölçekleri"): ocakta ısıtılan kap su ve
 // Celsius/Fahrenheit/Kelvin sıvılı cam termometreler. Swift: FizikKit/.../Animations/ThermometerScales.swift (model) +
 // FizikDers/.../Views/Animations/ThermometerScalesView.swift (çizim).
@@ -86,12 +89,12 @@ function durum(kare, ortam) {
 }
 
 // ---------- Çizim (ThermometerScalesView.swift) ----------
-const MUREKKEP = "#2A313B", IKINCIL = "#5B6470";
+const MUREKKEP = tema.yazi, IKINCIL = tema.ikincil;
 const SIVI = { celsius: "#B8321C", fahrenheit: "#1F7A4D", kelvin: "#6A3FB5" };
 const SIVI_ACIK = { celsius: "#E0664D", fahrenheit: "#56B386", kelvin: "#A383E0" };
 const AD = { celsius: "Celsius", fahrenheit: "Fahrenheit", kelvin: "Kelvin" };
 const BIRIM = { celsius: "°C", fahrenheit: "°F", kelvin: "K" };
-const CAM = "#F7FAFC", DELIK = "#E2E8EE", SU = "#D7E8F8", SU_KENAR = "#2A5CAA", KABARCIK_KENAR = "#4F82BF", BUHAR = "#76828F";
+const CAM = "#F7FAFC", DELIK = "#E2E8EE", SU = "#D7E8F8", SU_KENAR = "#477EA3", KABARCIK_KENAR = "#4F82BF", BUHAR = "#76828F";
 const ALEV_DIS = "#3F7FD6", ALEV_CEKIRDEK = "#CFE3FA";
 
 const TEMEL_GEN = 585, KAP_SOL = 12, KAP_GEN = 408, ADIM = 136, NOT_SOL = 440, UST_PAY = 6, ISARET_UST = 22, OLCEK_UZ = 160, SUYA = 26;
@@ -144,9 +147,9 @@ function ocakCiz(ctx, L, d) {
     ctx.fillStyle = g; ctx.fill(hob); ctx.strokeStyle = "#7D858F"; ctx.lineWidth = 1; ctx.stroke(hob);
     for (let k = 0; k < 2; k++) {
       const cx = x1 - (22 + 28 * k) * s, cy = y + yuk / 2;
-      ctx.fillStyle = "#15181C"; ctx.fill(daire(cx, cy, 6 * s)); ctx.fillStyle = "#8D959E"; ctx.fill(daire(cx, cy, 2.2 * s));
+      ctx.fillStyle = "#3B4459"; ctx.fill(daire(cx, cy, 6 * s)); ctx.fillStyle = "#9CAAB7"; ctx.fill(daire(cx, cy, 2.2 * s));
     }
-    ctx.fillStyle = "#15181C"; ctx.fill(rr(L.kapX + 14 * s, y - 3 * s, (KAP_GENISLIGI * ADIM - 28) * s, 3 * s, 1.5 * s));
+    ctx.fillStyle = "#3B4459"; ctx.fill(rr(L.kapX + 14 * s, y - 3 * s, (KAP_GENISLIGI * ADIM - 28) * s, 3 * s, 1.5 * s));
     for (const x of [L.kapX + 34 * s, L.kapX + (KAP_GENISLIGI * ADIM - 34) * s - 10 * s]) {
       ctx.fillStyle = "#30363D"; ctx.fill(rr(x, L.kapAlt + DUVAR, 10 * s, L.ocakUst - L.kapAlt - DUVAR, 1.5));
     }
@@ -166,27 +169,29 @@ function ocakCiz(ctx, L, d) {
   });
 }
 
-function termometreCiz(ctx, L, d, olcek, eksen, seviye) {
+function termometreCiz(ctx, L, d, olcek, eksen, seviye, boyutlu) {
   const s = L.s, yari = GOVDE_YARI * s, delikYari = DELIK_YARI * s, hazneR = HAZNE_R * s;
   const hazneY = L.kapAlt - HAZNE_YUK * s, govdeUst = L.y100 - GOVDE_USTU * s, kavsak = hazneY - Math.sqrt(hazneR * hazneR - yari * yari);
-  const govde = rr(eksen - yari, govdeUst, 2 * yari, hazneY - govdeUst, yari), hazne = daire(eksen, hazneY, hazneR);
-  ctx.fillStyle = CAM; ctx.fill(govde); ctx.fill(hazne);
-  ctx.save(); ctx.beginPath(); ctx.rect(eksen - yari - 4, govdeUst - 4, 2 * yari + 8, kavsak - govdeUst + 4); ctx.clip();
-  ctx.strokeStyle = MUREKKEP; ctx.lineWidth = 1.6; ctx.stroke(govde); ctx.restore();
-  ctx.save(); ctx.beginPath(); ctx.rect(eksen - hazneR - 4, kavsak, 2 * hazneR + 8, hazneR + 8 + hazneY - kavsak); ctx.clip();
-  ctx.strokeStyle = MUREKKEP; ctx.lineWidth = 1.6; ctx.stroke(hazne); ctx.restore();
-  // Delik ve sıvı
-  const delikUst = L.y100 - DELIK_USTU * s;
-  ctx.fillStyle = DELIK; ctx.fill(rr(eksen - delikYari, delikUst, 2 * delikYari, hazneY - delikUst, delikYari));
-  ctx.fillStyle = SIVI[olcek]; ctx.fill(rr(eksen - delikYari, seviye, 2 * delikYari, hazneY - seviye, delikYari));
-  const ic = hazneR - 3 * s;
-  ctx.fillStyle = SIVI[olcek]; ctx.fill(daire(eksen, hazneY, ic));
-  const gx = eksen - ic * 0.35, gy = hazneY - ic * 0.4, gr = ctx.createRadialGradient(gx, gy, 0, gx, gy, ic * 0.9);
-  gr.addColorStop(0, rgbaHex(SIVI_ACIK[olcek], 0.8)); gr.addColorStop(1, rgbaHex(SIVI_ACIK[olcek], 0));
-  ctx.fillStyle = gr; ctx.fill(daire(eksen, hazneY, ic));
-  // Cam yansıması
-  ctx.beginPath(); ctx.moveTo(eksen - yari + 3.2 * s, govdeUst + yari); ctx.lineTo(eksen - yari + 3.2 * s, kavsak - 2 * s);
-  ctx.strokeStyle = "rgba(255,255,255,0.9)"; ctx.lineWidth = 1.6; ctx.lineCap = "round"; ctx.stroke();
+  if (!boyutlu) {
+    const govde = rr(eksen - yari, govdeUst, 2 * yari, hazneY - govdeUst, yari), hazne = daire(eksen, hazneY, hazneR);
+    ctx.fillStyle = CAM; ctx.fill(govde); ctx.fill(hazne);
+    ctx.save(); ctx.beginPath(); ctx.rect(eksen - yari - 4, govdeUst - 4, 2 * yari + 8, kavsak - govdeUst + 4); ctx.clip();
+    ctx.strokeStyle = MUREKKEP; ctx.lineWidth = 1.6; ctx.stroke(govde); ctx.restore();
+    ctx.save(); ctx.beginPath(); ctx.rect(eksen - hazneR - 4, kavsak, 2 * hazneR + 8, hazneR + 8 + hazneY - kavsak); ctx.clip();
+    ctx.strokeStyle = MUREKKEP; ctx.lineWidth = 1.6; ctx.stroke(hazne); ctx.restore();
+    // Delik ve sıvı
+    const delikUst = L.y100 - DELIK_USTU * s;
+    ctx.fillStyle = DELIK; ctx.fill(rr(eksen - delikYari, delikUst, 2 * delikYari, hazneY - delikUst, delikYari));
+    ctx.fillStyle = SIVI[olcek]; ctx.fill(rr(eksen - delikYari, seviye, 2 * delikYari, hazneY - seviye, delikYari));
+    const ic = hazneR - 3 * s;
+    ctx.fillStyle = SIVI[olcek]; ctx.fill(daire(eksen, hazneY, ic));
+    const gx = eksen - ic * 0.35, gy = hazneY - ic * 0.4, gr = ctx.createRadialGradient(gx, gy, 0, gx, gy, ic * 0.9);
+    gr.addColorStop(0, rgbaHex(SIVI_ACIK[olcek], 0.8)); gr.addColorStop(1, rgbaHex(SIVI_ACIK[olcek], 0));
+    ctx.fillStyle = gr; ctx.fill(daire(eksen, hazneY, ic));
+    // Cam yansıması
+    ctx.beginPath(); ctx.moveTo(eksen - yari + 3.2 * s, govdeUst + yari); ctx.lineTo(eksen - yari + 3.2 * s, kavsak - 2 * s);
+    ctx.strokeStyle = "rgba(255,255,255,0.9)"; ctx.lineWidth = 1.6; ctx.lineCap = "round"; ctx.stroke();
+  }
   // Çentikler
   const sabit = sabitNoktalar(olcek), aralik = sabit.kaynama - sabit.buz;
   ctx.beginPath();
@@ -214,10 +219,10 @@ function olcuCizgisi(ctx, x, ust, alt, s, renk) {
   ctx.fillStyle = renk; ctx.fill();
 }
 
-export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
+export function ciz(ctx, w, h, kare, baslangic, ortam, alan, lab) {
   const d = durum(kare, ortam), L = yerlesim(w, h), s = L.s;
   ctx.save();
-  const bg = ctx.createLinearGradient(w / 2, 0, w / 2, h); bg.addColorStop(0, "#F5F6F7"); bg.addColorStop(1, "#E7E9EC");
+  const bg = ctx.createLinearGradient(w / 2, 0, w / 2, h); bg.addColorStop(0, tema.ust); bg.addColorStop(1, tema.alt);
   ctx.fillStyle = bg; ctx.fillRect(0, 0, w, h);
   const kapGoster = easeInOut(d.kap), termGoster = easeInOut(d.termometreler);
 
@@ -226,7 +231,10 @@ export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
   // Su
   const icSol = L.kapX, icGen = KAP_GENISLIGI * ADIM * s;
   if (kapGoster > 0) katman(ctx, kapGoster, () => {
-    ctx.fillStyle = SU; ctx.fillRect(icSol, L.suY, icGen, L.kapAlt - L.suY);
+    const su = ctx.createLinearGradient(0, L.suY, 0, L.kapAlt);
+    su.addColorStop(0, SU);
+    su.addColorStop(1, "#75bee5");
+    ctx.fillStyle = su; ctx.fillRect(icSol, L.suY, icGen, L.kapAlt - L.suY);
     ctx.beginPath(); ctx.moveTo(icSol, L.suY); ctx.lineTo(icSol + icGen, L.suY);
     ctx.strokeStyle = rgbaHex(SU_KENAR, 0.45); ctx.lineWidth = 1.5; ctx.lineCap = "butt"; ctx.stroke();
   });
@@ -251,6 +259,7 @@ export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
   }
   // Kap duvarları
   if (kapGoster > 0) katman(ctx, kapGoster, () => {
+    cam(ctx, icSol + icGen / 2, icGen / 2, L.kenarY, L.kapAlt, L.suY);
     const x0 = icSol - DUVAR / 2, x1 = icSol + icGen + DUVAR / 2, yAlt = L.kapAlt + DUVAR / 2, yUst = L.kenarY, k = 14 * s;
     ctx.beginPath(); ctx.moveTo(x0, yUst); ctx.lineTo(x0, yAlt - k); ctx.quadraticCurveTo(x0, yAlt, x0 + k, yAlt);
     ctx.lineTo(x1 - k, yAlt); ctx.quadraticCurveTo(x1, yAlt, x1, yAlt - k); ctx.lineTo(x1, yUst);
@@ -259,7 +268,13 @@ export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
   // Termometreler
   if (termGoster > 0) katman(ctx, termGoster, () => {
     const seviye = L.seviyeY(d.sutun);
-    OLCEKLER.forEach((o, i) => termometreCiz(ctx, L, d, o, L.eksenler[i], seviye));
+    const boyutlu = lab?.ciz(ctx, g => {
+      OLCEKLER.forEach((o,i) => {
+        g.olcer(L.eksenler[i],L.y100-(GOVDE_USTU-GOVDE_YARI)*s,L.kapAlt-HAZNE_YUK*s,
+          seviye,1,0,SIVI[o],GOVDE_YARI*s*.87);
+      });
+    });
+    OLCEKLER.forEach((o, i) => termometreCiz(ctx, L, d, o, L.eksenler[i], seviye, boyutlu));
   });
   // Kılavuz çizgiler
   const kilavuz = easeInOut(d.kilavuz);

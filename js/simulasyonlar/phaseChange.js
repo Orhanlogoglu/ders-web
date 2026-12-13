@@ -1,8 +1,12 @@
+import { kabarcik, termometre, cam, buz, kilavuz, tasinim } from "../anim/isi.js";
 // Hâl değişimi (FİZ.9.4.3): beherdeki katı madde (buz ya da naftalin) sabit güçlü ısıtıcıyla ısıtılır; sıcaklık–zaman eğrisi çizilir.
 // Birebir taşıma: FizikKit/Simulations/PhaseChange/PhaseChangeExperiment.swift (model, serbest mod)
 // ve FizikDers/Simulations/PhaseChange/PhaseChangeScene.swift (çizim). Serbest mod: canlandırma döngüyle oynar,
 // kronometrenin ara zamanları hatasız modeli yazar (ölçüm hatası yalnızca deney modundadır, web'de yok).
-import { RENK, alfaRenk, yazi, yaziGenisligi, zenginYazi, yuvarlakDikdortgen, kesikli } from "../anim/cizim.js";
+import * as model from "../anim/isiSim.js";
+export { ekSahneKur } from "../anim/enerji3d.js";
+const { RENK } = model;
+import { alfaRenk, yazi, yaziGenisligi, zenginYazi, yuvarlakDikdortgen, kesikli } from "../anim/cizim.js";
 
 // ---- Model (PhaseChangeExperiment) ----
 const MADDELER = [
@@ -157,6 +161,8 @@ function guzelAdim(ham) {
 const kesisir = (a, b) => a.x < b.x + b.w && b.x < a.x + a.w && a.y < b.y + b.h && b.y < a.y + a.h;
 
 export function ciz(ctx, w, h, durum) {
+  const lab = durum.lab;
+  model.zemin(ctx,w,h);
   const s = kur(durum.deger), toplamSure = canlandirmaSuresi(s);
   const t = turZamani(durum, toplamSure);
   const d = durumHesapla(s, t);
@@ -170,7 +176,7 @@ export function ciz(ctx, w, h, durum) {
   const ortaY = gosterge.yuk + aralik;
   const beherW = Math.max(Math.min(w * 0.32, 300), 120);
   ctx.save(); ctx.translate(0, ortaY); ctx.beginPath(); ctx.rect(0, 0, beherW, orta); ctx.clip();
-  beherCiz(ctx, beherW, orta, s, d); ctx.restore();
+  beherCiz(ctx, beherW, orta, s, d, lab); ctx.restore();
   ctx.save(); ctx.translate(beherW + 16, ortaY); ctx.beginPath(); ctx.rect(0, 0, w - beherW - 16, orta); ctx.clip();
   egriCiz(ctx, w - beherW - 16, orta, d); ctx.restore();
   ctx.save(); ctx.translate(0, ortaY + orta + aralik); bolgeCiz(ctx, w, yaz, d.bolge); ctx.restore();
@@ -274,11 +280,10 @@ function bolgeCiz(ctx, w, yaz, simdiki) {
 }
 
 // ---- Beher: ısıtıcı, madde, kabarcıklar, buhar, termometre ----
-function beherCiz(ctx, width, height, s, d) {
-  const ink = RENK.yazi, ikincil = RENK.ikincil, yuzey = RENK.yuzey, sicak = RENK.kuvvet, levhaRenk = RENK.genel;
+function beherCiz(ctx, width, height, s, d, lab) {
+  const ink = RENK.yazi, ikincil = RENK.ikincil, sicak = RENK.kuvvet, levhaRenk = RENK.genel;
   const su = s.sira === 0;
   const kati = su ? RENK.vurgu : RENK.genel, sivi = su ? RENK.vurgu : RENK.enerji;
-  const cizgi = 3;
   const baslik = `${s.madde.ad}, ${nicelik(s.kutle, "g", 0)}`;
   const guc = nicelik(s.guc, "cal/s", 0);
   const hizNotu = `${sayi(d.hizlanma, 0)} kat hızlı`;
@@ -307,6 +312,10 @@ function beherCiz(ctx, width, height, s, d) {
   const sol = width / 2 - beherW / 2, sag = width / 2 + beherW / 2;
   const icSol = sol + 3, icW = beherW - 6, icAlt = beherAlt - 3;
 
+  if (lab?.ciz(ctx, g => model.hal(g,width/2,beherW/2,beherUst-16,beherAlt-19,s,d,parcaSayisi,katiPayi,siviPayi,kaynarken))) {
+    yazi(ctx, guc, width/2, levhaY+18, { boyut: 18, kalin: true, renk: ink, hiza: "center", taban: "middle" });
+    return;
+  }
   // Isıtıcı: gövde, çalışırken kızaran üst yüz, gücü.
   yuvarlakDikdortgen(ctx, levhaX, levhaY, levhaW, 30, 6);
   ctx.fillStyle = alfaRenk(levhaRenk, 0.35); ctx.fill();
@@ -320,7 +329,10 @@ function beherCiz(ctx, width, height, s, d) {
   const siviYuk = tamYukseklik * kutlePayi * siviPayi;
   const siviUst = icAlt - siviYuk;
   if (siviYuk > 0.5) {
-    ctx.fillStyle = alfaRenk(sivi, 0.35); ctx.fillRect(icSol, siviUst, icW, siviYuk);
+    const dolgu = ctx.createLinearGradient(0, siviUst, 0, icAlt);
+    dolgu.addColorStop(0, su ? "#9DEAF5" : "#FFE18A");
+    dolgu.addColorStop(1, su ? "#329CD6" : "#EF9828");
+    ctx.fillStyle = dolgu; ctx.fillRect(icSol, siviUst, icW, siviYuk);
     ctx.beginPath(); ctx.moveTo(icSol, siviUst); ctx.lineTo(icSol + icW, siviUst); ctx.strokeStyle = sivi; ctx.lineWidth = 2; ctx.stroke();
   }
 
@@ -332,21 +344,25 @@ function beherCiz(ctx, width, height, s, d) {
     const sr = Math.floor(i / satirdaki), sut = i % satirdaki;
     const x = icSol + bosluk + sut * (parca + bosluk) + (sr % 2 === 1 ? bosluk / 2 : 0);
     const y = icAlt - (sr + 1) * (parca * 0.9) - 1;
+    if (su) {
+      const pay = Math.min(1, parcaSayisi * katiPayi - i);
+      buz(ctx, x + parca/2, Math.min(y + parca*.43, siviUst + (.35 - sr)*parca), parca*.85*Math.cbrt(pay));
+      continue;
+    }
     yuvarlakDikdortgen(ctx, x, y, parca, parca * 0.85, parca * 0.18);
     ctx.fillStyle = alfaRenk(kati, 0.28); ctx.fill();
     ctx.strokeStyle = kati; ctx.lineWidth = 1.5; ctx.stroke();
   }
 
+  if (isitiyor) tasinim(ctx, width/2, icW/2, siviUst, icAlt, an, d.erimisKesir);
   // Kaynarken kabarcıklar (sıvının içinde yükselir).
   if (kaynarken && siviYuk > 6) {
-    ctx.beginPath();
     for (let k = 0; k < 9; k++) {
       const tohum = k, fx = (tohum * 0.618034) % 1, yuksel = (tohum * 0.371 + an * 0.9) % 1;
       const r = 2.5 + ((tohum * 0.47) % 1) * 2.5;
       const x = icSol + r + fx * (icW - 2 * r), y = icAlt - r - yuksel * Math.max(siviYuk - 2 * r, 0);
-      ctx.moveTo(x + r, y); ctx.arc(x, y, r, 0, Math.PI * 2);
+      kabarcik(ctx, x, y, Math.min(r, siviYuk/2), 1);
     }
-    ctx.strokeStyle = sivi; ctx.lineWidth = 1.5; ctx.stroke();
   }
   // Kapalı kap: buhar kapağın altında toplanır; sayısı buharlaşan kısımla artar.
   const buharSayisi = Math.round(d.kaynamisKesir * 36) + (kaynarken ? 3 : 0);
@@ -365,16 +381,9 @@ function beherCiz(ctx, width, height, s, d) {
 
   // Termometre: beherin sağ yanından dibe iner.
   const termoX = sag - beherW * 0.18, govdeUst = Math.max(beherUst - 24, yaziAlt), ampulY = icAlt - 9;
-  yuvarlakDikdortgen(ctx, termoX - 4, govdeUst, 8, Math.max(ampulY - govdeUst, 0), 4);
-  ctx.fillStyle = yuzey; ctx.fill(); ctx.strokeStyle = ikincil; ctx.lineWidth = 1.5; ctx.stroke();
-  ctx.beginPath(); ctx.arc(termoX, ampulY, 6, 0, Math.PI * 2); ctx.fillStyle = sicak; ctx.fill();
-
-  // Beher: cam çeper ve ağız.
-  ctx.save();
-  ctx.beginPath();
-  ctx.moveTo(sol - 6, beherUst); ctx.lineTo(sol, beherUst + 6); ctx.lineTo(sol, beherAlt); ctx.lineTo(sag, beherAlt); ctx.lineTo(sag, beherUst);
-  ctx.strokeStyle = ikincil; ctx.lineWidth = cizgi; ctx.lineCap = "round"; ctx.lineJoin = "round"; ctx.stroke();
-  ctx.restore();
+  const oran = (d.sicaklik - s.madde.ilkSicaklik) / (s.madde.kaynamaNoktasi - s.madde.ilkSicaklik);
+  termometre(ctx, termoX, govdeUst, ampulY, oran);
+  cam(ctx, width/2, beherW/2, beherUst, icAlt, siviUst, an, isitiyor ? d.erimisKesir : 0);
 
   // Kapak (tıpa).
   yuvarlakDikdortgen(ctx, sol - 8, beherUst - 9, beherW + 16, 9, 3);
@@ -431,6 +440,7 @@ function egriCiz(ctx, W, H, d) {
   }
   ctx.strokeStyle = ink; ctx.lineWidth = 1.5; ctx.stroke();
 
+  kilavuz(ctx, px, py + ph, sx(simdi), sy(z.sicaklik(simdi)), BOLGE_RENKLERI[d.bolge]);
   // Eğri: her bölüm hâl bölgesinin renginde, şimdiki ana kadar.
   ctx.lineCap = "round"; ctx.lineJoin = "round"; ctx.lineWidth = 4;
   for (let i = 0; i < koseler.length - 1; i++) {

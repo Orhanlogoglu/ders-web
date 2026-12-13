@@ -729,3 +729,47 @@ table.adimli tr.simdiki td:first-child { box-shadow: inset 4px 0 0 var(--vurgu);
 .adimlar.terimler { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--s); }
 .adimlar.terimler > .adim { flex: 0 0 calc((100% - (var(--kol, 2) - 1) * var(--s)) / var(--kol, 2)); box-sizing: border-box; }
 @media (max-width: 720px) { .adimlar.terimler > .adim { flex-basis: 100%; } }
+
+/* Enerji şekillerindeki modellerin izdüşümleri sütun başlıklarıyla hizalanır. */
+.gorsel-metin:has(.kavramlar), .gorsel-metin:has(img[src$="g9-enerji-kavram-tablosu.png"]) { grid-template-columns: minmax(0, 1fr); }
+.enerji-sekil { background: linear-gradient(#fffcf6,#e4f0ec); border-radius: var(--gorsel-kose); overflow: hidden; }
+.enerji-sekil canvas { width: 100%; }
+.kavramlar canvas { width: 84%; margin-left: 16%; }
+.kavramlar table { table-layout: fixed; width: 100%; border-collapse: collapse; font-size: calc(21 * var(--u)); color: #34455b; text-align: center; line-height: 1.3; }
+.kavramlar :is(td,th) { padding: calc(12 * var(--u)); border: 2px solid white; text-align: center; vertical-align: middle; }
+.kavramlar th:first-child { width: 16%; background: #dcebe9; }
+.kavramlar tr:nth-child(odd) td { background: #ffffff91; }
+.kavramlar thead th { font-size: 1.1em; background: #dceafa; }
+.kavramlar thead th:nth-child(3) { background: #f8dece; }
+.kavramlar thead th:nth-child(4) { background: #e7dcf4; }
+@media (max-width: 720px) {
+  .kavramlar canvas { width: 100%; margin: 0; }
+  .kavramlar table { font-size: clamp(13px,3.6vw,17px); }
+  .kavramlar tr { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); }
+  .kavramlar thead th:first-child { display: none; }
+  .kavramlar tbody th:first-child { grid-column: 1 / -1; width: auto; }
+  .kavramlar :is(td,th) { padding: 7px 3px; border-width: 1px; }
+}
+
+.gorsel-kap.model-acik > :is(img,figcaption) { display: none; }
+.foto-model { background: linear-gradient(155deg,#fff8e9,#deefed 72%,#dae9f3); border-radius: var(--gorsel-kose); overflow: hidden; }
+.foto-model canvas { display: block; width: 100%; height: auto; cursor: grab; touch-action: pan-y; }
+.foto-model canvas:active { cursor: grabbing; }
+.foto-gecis { align-self: center; padding: .42em 1em; border-radius: 2em; background: #e1efed; color: #30565f; font-size: max(14px,var(--f-kaynak)); font-weight: 700; }
+.foto-gecis:hover { background: #cee5e2; }
+.foto-model.termal { background: linear-gradient(#162556,#47588e); }
+.termal-olcek { color: white; display: flex; align-items: center; gap: .6em; font-size: clamp(13px,1.35vw,20px); padding: 0 5% 4%; }
+.termal-olcek i { flex: 1; height: .7em; border-radius: 1em; background: linear-gradient(90deg,#275de4,#62de9e,#ffe35d,#ff6244); }
+.termal-olcek span { margin-right: auto; }
+
+.iletim-grafik { margin: 0; padding: var(--s); background: linear-gradient(150deg,#fffcf6,#e4f0ec); color: #34455b; }
+.iletim-grafik svg { display: block; width: 100%; max-height: 54vh; font: 20px Arial,sans-serif; fill: #34455b; }
+.iletim-grafik .grafik-birim { font-size: 23px; font-weight: bold; }
+.iletim-nokta { cursor: pointer; font-weight: bold; fill: #287568; }
+.iletim-nokta text { stroke: #f6faf5; stroke-width: 5px; paint-order: stroke; }
+.iletim-nokta .hale { opacity: 0; }
+.iletim-nokta:is([aria-pressed=true],:focus-visible,:hover) .hale { opacity: 1; }
+.iletim-nokta[aria-pressed=true] { fill: #ac5042; }
+.iletim-grafik figcaption { background: #ffffffb8; padding: var(--s); border-radius: var(--s); font-size: max(15px,var(--f-ikincil)); line-height: 1.4; }
+.iletim-nokta:focus { outline: none; }
+.iletim-nokta:focus-visible .hale { stroke: #34455b; stroke-width: 2px; }

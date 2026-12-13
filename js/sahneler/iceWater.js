@@ -1,3 +1,6 @@
+import { tema } from "../anim/enerjiTema.js";
+export { ekSahneKur } from "../anim/enerji3d.js";
+import { buz, kilavuz } from "../anim/isi.js";
 // `iceWater` sahnesi (9. sınıf Enerji, "Isıl Denge", "Buz bitmeden denge 0 °C'de"): yalıtılmış kapta 25 °C su, bol buz kalıbı;
 // sonra az buz (üç kalıp, buz biter, denge 7,5 °C). Sağda canlı sıcaklık–zaman grafiği.
 // Swift: FizikKit/.../Animations/IceWater.swift (model) + FizikDers/.../Views/Animations/IceWaterView.swift (çizim).
@@ -123,11 +126,11 @@ function durum(kare, ortam) {
 }
 
 // ---------- Çizim (IceWaterView.swift) ----------
-const MUREKKEP = "#2A313B", IKINCIL = "#5B6470", HALE = "#FFFFFF";
-const SU = "#0066E6", BUZ = "#0E7C93", BUZ_BANT = "#7FD3E6", ISI = "#A23615", IYI = "#1B7A3A";
-const KOPUK_UST = "#F4EDDC", KOPUK_ALT = "#D9CDB2", BOSLUK = "#FAFAF7", SU_UST = "#D3E8FB", SU_ALT = "#A9D0F2";
-const KUP_UST = "#F3FBFE", KUP_ALT = "#BFE4F0", KUP_KENAR_R = "#4E9FBA", KASE_UST = "#E3E6E9", KASE_ALT = "#9AA2AB";
-const KAGIT = "#FBFAF4", KAGIT_IZGARA = "#9CCBD6", KAGIT_IZGARA_KOYU = "#6FB3C4";
+const MUREKKEP = tema.yazi, IKINCIL = tema.ikincil, HALE = "#FFFFFF";
+const SU = tema.soguk, BUZ = "#0E7C93", BUZ_BANT = "#7FD3E6", ISI = tema.sicak, IYI = "#1B7A3A";
+const KOPUK_UST = "#F4EDDC", KOPUK_ALT = "#D9CDB2", BOSLUK = "#FAFAF7", SU_UST = "#9DEAF5", SU_ALT = "#329CD6";
+const KASE_UST = "#E3E6E9", KASE_ALT = "#9AA2AB";
+const KAGIT = "#FFFFFF", KAGIT_IZGARA = tema.ince, KAGIT_IZGARA_KOYU = tema.kalin;
 const PAD = 6, DUVAR = 7, TABAN = 8, KENAR_Y = 128, OLCER_YUK = 30, OK_UZ = 70, SATIR = 24;
 
 const rgbaHex = (hex, a) => { const n = parseInt(hex.slice(1), 16); return `rgba(${(n >> 16) & 255},${(n >> 8) & 255},${n & 255},${a})`; };
@@ -157,12 +160,29 @@ function yerlesim(w, h) {
   };
 }
 
-function kapCiz(ctx, L, d) {
+function kapCiz(ctx, L, d, lab) {
   const a = easeInOut(d.kap);
   if (!(a > 0.003)) return;
   const half = L.yari, cx = L.merkezX, rim = L.kenar, bottom = L.alt, surface = L.yuzey;
   const icYari = half - DUVAR, icAlt = bottom - TABAN, unit = half;
   const icerik = a * d.icerik;
+  const dis = new Path2D(); dis.roundRect(cx-half,rim,2*half,bottom-rim,[3,3,12,12]);
+  const boyutlu = lab?.ciz(ctx, g => {
+    const y = surface + 1.3*d.dalgaGenlik*Math.sin(2*Math.PI*d.dalgaEvresi);
+    g.beher(cx,icYari,rim,icAlt,y,a,0x75c7d0,icerik);
+    g.sil(cx,icAlt,0,half,bottom-icAlt,0xefe6cf,a);
+    for (const yon of [-1,1]) g.kutu(cx+yon*(half-DUVAR/2),(rim+icAlt)/2,0,DUVAR,icAlt-rim,19,0xf2e5c8,a);
+    g.olcer(L.termX,L.termUst,icAlt-14,icAlt-14-(icAlt-20-L.termUst)*sinirla(d.gosterilenSu/30),icerik);
+    const ciz = (liste,kase,alfa) => liste.forEach((k,i) => {
+      const boy = k.kenar*unit;
+      const kup = g.kutu(cx+k.x*unit,surface-k.lift*unit,i%2 ? 7 : -7,boy,boy,boy,0xbceaff,
+        icerik*alfa*(k.kasede ? kase : 1),.92);
+      kup.rotation.y = .18*Math.sin(i*5);
+      kup.rotation.z = k.kasede ? 0 : .1*Math.cos(i*3+d.dalgaEvresi);
+    });
+    ciz(d.kupler,d.kase,d.eskiKupler);
+    ciz(d.fewKupler,d.fewKase,d.isFew ? 1 : 0);
+  });
   // Kase
   const kase = easeInOut(Math.max(d.kase, d.fewKase)), kaseAlt = surface - (YIGIN_ALT - 0.5) * KUP_KENAR * unit;
   if (kase > 0.003) {
@@ -174,49 +194,46 @@ function kapCiz(ctx, L, d) {
       ctx.fillStyle = g; ctx.fill(); ctx.strokeStyle = MUREKKEP; ctx.lineWidth = 2; ctx.lineJoin = "round"; ctx.stroke();
     });
   }
-  // Kap gövdesi
-  const dis = new Path2D(); dis.roundRect(cx - half, rim, 2 * half, bottom - rim, [3, 3, 12, 12]);
-  yumusakGolge(ctx, cx, bottom + 3, 2 * half, 9, 0.25 * a);
-  katman(ctx, a, () => {
-    const g = ctx.createLinearGradient(cx - half, 0, cx + half, 0); g.addColorStop(0, KOPUK_UST); g.addColorStop(1, KOPUK_ALT);
-    ctx.fillStyle = g; ctx.fill(dis);
-    ctx.fillStyle = BOSLUK; ctx.fillRect(cx - icYari, rim, 2 * icYari, icAlt - rim);
-  });
-  // Su
-  const genlik = 1.3 * d.dalgaGenlik, yuzeyY = (x) => surface + genlik * Math.sin(2 * Math.PI * ((x - cx) / (0.9 * half) + d.dalgaEvresi));
-  const SUTUN = 24;
-  katman(ctx, icerik, () => {
-    ctx.beginPath(); ctx.moveTo(cx - icYari, icAlt);
-    for (let k = 0; k <= SUTUN; k++) { const x = cx - icYari + 2 * icYari * k / SUTUN; ctx.lineTo(x, yuzeyY(x)); }
-    ctx.lineTo(cx + icYari, icAlt); ctx.closePath();
-    const g = ctx.createLinearGradient(0, surface, 0, icAlt); g.addColorStop(0, SU_UST); g.addColorStop(1, SU_ALT);
-    ctx.fillStyle = g; ctx.fill();
-    ctx.beginPath();
-    for (let k = 0; k <= SUTUN; k++) { const x = cx - icYari + 2 * icYari * k / SUTUN; if (k === 0) ctx.moveTo(x, yuzeyY(x)); else ctx.lineTo(x, yuzeyY(x)); }
-    ctx.strokeStyle = "rgba(255,255,255,0.8)"; ctx.lineWidth = 2; ctx.lineJoin = "miter"; ctx.stroke();
-  });
-  // Kalıplar
-  const kupCiz = (kupler, kaseA, solma) => {
-    for (const c of kupler) {
-      const opak = c.kasede ? kaseA : 1;
-      if (!(opak * solma > 0.003) || !(c.kenar > 0.004)) continue;
-      const side = c.kenar * unit, mx = cx + c.x * unit, my = surface - c.lift * unit;
-      const rx = mx - side / 2, ry = my - side / 2, sekil = rr(rx, ry, side, side, Math.max(side * 0.12, 2));
-      katman(ctx, icerik * opak * solma, () => {
-        const g = ctx.createLinearGradient(rx, ry, rx + side, ry + side); g.addColorStop(0, KUP_UST); g.addColorStop(1, KUP_ALT);
-        ctx.fillStyle = g; ctx.fill(sekil);
-        if (ry + side > surface) {
-          ctx.save(); ctx.clip(sekil); ctx.fillStyle = rgbaHex(SU_ALT, 0.4);
-          ctx.fillRect(rx - 1, Math.max(surface, ry), side + 2, side); ctx.restore();
-        }
-        ctx.beginPath(); ctx.moveTo(rx + side * 0.2, ry + side * 0.55); ctx.lineTo(rx + side * 0.2, ry + side * 0.22); ctx.lineTo(rx + side * 0.5, ry + side * 0.22);
-        ctx.strokeStyle = "rgba(255,255,255,0.95)"; ctx.lineWidth = 2.2; ctx.lineCap = "round"; ctx.lineJoin = "round"; ctx.stroke();
-        ctx.strokeStyle = KUP_KENAR_R; ctx.lineWidth = 1.8; ctx.stroke(sekil);
-      });
-    }
-  };
-  kupCiz(d.kupler, d.kase, d.eskiKupler);
-  kupCiz(d.fewKupler, d.fewKase, d.isFew ? 1 : 0);
+  if (!boyutlu) {
+    // Kap gövdesi
+    yumusakGolge(ctx, cx, bottom + 3, 2 * half, 9, 0.25 * a);
+    katman(ctx, a, () => {
+      const g = ctx.createLinearGradient(cx - half, 0, cx + half, 0); g.addColorStop(0, KOPUK_UST); g.addColorStop(1, KOPUK_ALT);
+      ctx.fillStyle = g; ctx.fill(dis);
+      ctx.fillStyle = BOSLUK; ctx.fillRect(cx - icYari, rim, 2 * icYari, icAlt - rim);
+    });
+    // Su
+    const genlik = 1.3 * d.dalgaGenlik, yuzeyY = (x) => surface + genlik * Math.sin(2 * Math.PI * ((x - cx) / (0.9 * half) + d.dalgaEvresi));
+    const SUTUN = 24;
+    katman(ctx, icerik, () => {
+      ctx.beginPath(); ctx.moveTo(cx - icYari, icAlt);
+      for (let k = 0; k <= SUTUN; k++) { const x = cx - icYari + 2 * icYari * k / SUTUN; ctx.lineTo(x, yuzeyY(x)); }
+      ctx.lineTo(cx + icYari, icAlt); ctx.closePath();
+      const g = ctx.createLinearGradient(0, surface, 0, icAlt); g.addColorStop(0, SU_UST); g.addColorStop(1, SU_ALT);
+      ctx.fillStyle = g; ctx.fill();
+      ctx.beginPath();
+      for (let k = 0; k <= SUTUN; k++) { const x = cx - icYari + 2 * icYari * k / SUTUN; if (k === 0) ctx.moveTo(x, yuzeyY(x)); else ctx.lineTo(x, yuzeyY(x)); }
+      ctx.strokeStyle = "rgba(255,255,255,0.8)"; ctx.lineWidth = 2; ctx.lineJoin = "miter"; ctx.stroke();
+    });
+    // Kalıplar
+    const kupCiz = (kupler, kaseA, solma) => {
+      for (const c of kupler) {
+        const opak = c.kasede ? kaseA : 1;
+        if (!(opak * solma > 0.003) || !(c.kenar > 0.004)) continue;
+        const side = c.kenar * unit, mx = cx + c.x * unit, my = surface - c.lift * unit;
+        const rx = mx - side / 2, ry = my - side / 2, sekil = rr(rx, ry, side, side, Math.max(side * 0.12, 2));
+        katman(ctx, icerik * opak * solma, () => {
+          buz(ctx, mx, my, side);
+          if (ry + side > surface) {
+            ctx.save(); ctx.clip(sekil); ctx.fillStyle = rgbaHex(SU_ALT, 0.4);
+            ctx.fillRect(rx - 1, Math.max(surface, ry), side + 2, side); ctx.restore();
+          }
+        });
+      }
+    };
+    kupCiz(d.kupler, d.kase, d.eskiKupler);
+    kupCiz(d.fewKupler, d.fewKase, d.isFew ? 1 : 0);
+  }
   // Isı oku
   const akisD = d.isFew ? d.fewAkis : d.akis;
   if (akisD > 0.03) {
@@ -226,19 +243,23 @@ function kapCiz(ctx, L, d) {
       kalin(ctx, "ısı", x + 14, uc + OK_UZ / 2, "left", ISI);
     });
   }
-  // Termometre
-  katman(ctx, icerik, () => {
-    const tx = L.termX, boruUst = L.termUst, hazneY = icAlt - 14, boru = rr(tx - 4.5, boruUst, 9, hazneY - boruUst, 4.5);
-    ctx.fillStyle = "rgba(255,255,255,0.92)"; ctx.fill(boru); ctx.strokeStyle = MUREKKEP; ctx.lineWidth = 1.8; ctx.stroke(boru);
-    const sutun = hazneY - (hazneY - (boruUst + 6)) * sinirla(d.gosterilenSu / 30);
-    ctx.fillStyle = ISI; ctx.fillRect(tx - 2, sutun, 4, hazneY - sutun);
-    ctx.fill(daire(tx, hazneY, 7)); ctx.stroke(daire(tx, hazneY, 7));
-  });
+  if (!boyutlu) {
+    // Termometre
+    katman(ctx, icerik, () => {
+      const tx = L.termX, boruUst = L.termUst, hazneY = icAlt - 14, boru = rr(tx - 4.5, boruUst, 9, hazneY - boruUst, 4.5);
+      ctx.fillStyle = "rgba(255,255,255,0.92)"; ctx.fill(boru); ctx.strokeStyle = MUREKKEP; ctx.lineWidth = 1.8; ctx.stroke(boru);
+      const sutun = hazneY - (hazneY - (boruUst + 6)) * sinirla(d.gosterilenSu / 30);
+      ctx.fillStyle = ISI; ctx.fillRect(tx - 2, sutun, 4, hazneY - sutun);
+      ctx.fill(daire(tx, hazneY, 7)); ctx.stroke(daire(tx, hazneY, 7));
+    });
+  }
   // Dış çizgi ve iç kenar
   katman(ctx, a, () => {
-    ctx.strokeStyle = MUREKKEP; ctx.lineWidth = 2.4; ctx.lineJoin = "round"; ctx.stroke(dis);
-    ctx.beginPath(); ctx.moveTo(cx - icYari, rim); ctx.lineTo(cx - icYari, icAlt); ctx.lineTo(cx + icYari, icAlt); ctx.lineTo(cx + icYari, rim);
-    ctx.strokeStyle = rgbaHex(MUREKKEP, 0.6); ctx.lineWidth = 1.6; ctx.stroke();
+    if (!boyutlu) {
+      ctx.strokeStyle = MUREKKEP; ctx.lineWidth = 2.4; ctx.lineJoin = "round"; ctx.stroke(dis);
+      ctx.beginPath(); ctx.moveTo(cx - icYari, rim); ctx.lineTo(cx - icYari, icAlt); ctx.lineTo(cx + icYari, icAlt); ctx.lineTo(cx + icYari, rim);
+      ctx.strokeStyle = rgbaHex(MUREKKEP, 0.6); ctx.lineWidth = 1.6; ctx.stroke();
+    }
     // Kap adı
     const ad = easeInOut(d.buzAdi), adY = bottom + 5 + SATIR / 2;
     katman(ctx, 1 - ad, () => kalin(ctx, "su", cx, adY, "center", SU));
@@ -327,6 +348,7 @@ function grafikCiz(ctx, L, d) {
       ctx.strokeStyle = BUZ; ctx.lineWidth = 5 * 0.6; ctx.stroke();
     });
     if (dk > 0) katman(ctx, eski, () => {
+      kilavuz(ctx, ex, alt, px(dk), py(suSicakligi(dk)), SU);
       const adim = Math.max(Math.ceil(dk * 8), 1);
       ctx.beginPath();
       for (let s = 0; s <= adim; s++) { const m = dk * s / adim, x = px(m), y = py(suSicakligi(m)); if (s === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y); }
@@ -335,6 +357,7 @@ function grafikCiz(ctx, L, d) {
     // Az buz eğrileri
     const fd = easeInOut(d.fewNokta), fm = d.fewMin;
     if (fm > 0 && fd > 0.003) {
+      kilavuz(ctx, ex, alt, px(fm), py(azSuSicakligi(fm)), SU);
       const adim = Math.max(Math.ceil(fm * 8), 1);
       const buz = new Path2D(), su = new Path2D();
       for (let s = 0; s <= adim; s++) {
@@ -366,12 +389,12 @@ function grafikCiz(ctx, L, d) {
   });
 }
 
-export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
+export function ciz(ctx, w, h, kare, baslangic, ortam, alan, lab) {
   const d = durum(kare, ortam), L = yerlesim(w, h);
   ctx.save();
-  const bg = ctx.createLinearGradient(w / 2, 0, w / 2, h); bg.addColorStop(0, "#F5F6F7"); bg.addColorStop(1, "#E7E9EC");
+  const bg = ctx.createLinearGradient(w / 2, 0, w / 2, h); bg.addColorStop(0, tema.ust); bg.addColorStop(1, tema.alt);
   ctx.fillStyle = bg; ctx.fillRect(0, 0, w, h);
-  kapCiz(ctx, L, d);
+  kapCiz(ctx, L, d, lab);
   gostergeCiz(ctx, L, d);
   grafikCiz(ctx, L, d);
   metin(ctx, "Örnek veri (gerçek ölçüm değildir). Kap yalıtılmış,", 8, L.notUst + SATIR / 2, "left", IKINCIL);

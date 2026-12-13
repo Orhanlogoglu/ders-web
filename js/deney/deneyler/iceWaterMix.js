@@ -5,7 +5,10 @@
 // Çizim serbest moddaki (simulasyonlar/iceWaterMix.js) çizimden alındı; fark: durum kabuğun `zaman`ından gelir, son durum ve değerler ölçüm bitince `okuma`dan (tablodaki, ölçüm hatalı sıcaklık) okunur; yoksa "…".
 // Birimler Swift'tekiyle aynı: kütle g, öz ısı cal/(g·°C), erime ısısı cal/g, sıcaklık °C (1 cal = 4,2 J). Isı büyüklüğü tabloda yok, formül sahnede yok.
 // Ölçüm hatası yalnızca termometrede (son sıcaklık, %1); kalan buz, kalan su kefeden (hatasız). `turet`: eriyen buz = ilk buz − tablodaki kalan buz. Canlandırma her ayarda 8 s. Yalnızca açık tema.
-import { RENK, alfaRenk, yazi, zenginYazi, yuvarlakDikdortgen, kesikli, ok } from "../../anim/cizim.js";
+import * as model from "../../anim/isiSim.js";
+export { ekSahneKur } from "../../anim/enerji3d.js";
+const { RENK } = model;
+import { alfaRenk, yazi, zenginYazi, yuvarlakDikdortgen, kesikli, ok } from "../../anim/cizim.js";
 import { ayarSik } from "../oturum.js";
 
 const NS = "\u202F";   // dar bölünmez boşluk
@@ -210,7 +213,8 @@ const BUZ_RENK = "#0E7C93";   // sRGB (0.055, 0.486, 0.576)
 const rgb = (r, g, b, a = 1) => `rgba(${Math.round(r * 255)},${Math.round(g * 255)},${Math.round(b * 255)},${a})`;
 
 /** ctx 640×420 mantıksal; 500×360 tasarım uzayı orantılı ölçeklenip ortalanır. `zaman` null: ölçüm yok. `okuma` yalnızca ölçüm bitince kullanılır. */
-export function sahne(ctx, W, H, { ayar, zaman = null, okuma = null }) {
+export function sahne(ctx, W, H, { ayar, zaman = null, okuma = null, lab }) {
+  model.zemin(ctx,W,H);
   const s = kur(ayar), r = sonuc(s);
   const basladi = zaman !== null;
   const d = durumHesapla(s, zaman ?? 0);
@@ -237,7 +241,7 @@ export function sahne(ctx, W, H, { ayar, zaman = null, okuma = null }) {
   ctx.translate((W - 500 * olcek) / 2, (H - 360 * olcek) / 2);
   ctx.scale(olcek, olcek);
   ustYazi(ctx, cerceve);
-  kapCiz(ctx, cerceve);
+  kapCiz(ctx, cerceve, lab);
   termometreler(ctx, cerceve);
   grafik(ctx, cerceve);
   // Altta sıcaklık değerleri.
@@ -298,7 +302,7 @@ function ustYazi(ctx, c) {
   if (c.ayrinti) zenginYazi(ctx, c.ayrinti, 14, 54, { boyut: 20, kalin: false, renk: c.ink, taban: "middle" });
 }
 
-function kapCiz(ctx, c) {
+function kapCiz(ctx, c, lab) {
   const { s, d } = c;
   const cx = (KAP_SOL + KAP_SAG) / 2, icSol = KAP_SOL + DUVAR, icSag = KAP_SAG - DUVAR;
   const taban = KAP_ALT - TABAN;
@@ -306,42 +310,45 @@ function kapCiz(ctx, c) {
   const derinlik = (taban - AGIZ) * seviye, yuzey = taban - derinlik;
   const dis = () => { ctx.beginPath(); ctx.roundRect(KAP_SOL, AGIZ, KAP_SAG - KAP_SOL, KAP_ALT - AGIZ, [3, 3, 12, 12]); };
 
-  // Gövde (köpük) ve boşluk.
-  dis(); ctx.fillStyle = rgb(0.93, 0.89, 0.80); ctx.fill();
-  ctx.fillStyle = rgb(0.98, 0.98, 0.97); ctx.fillRect(icSol, AGIZ, icSag - icSol, taban - AGIZ);
+  const boyutlu = lab?.ciz(ctx, g => model.karisim(g,icSol,icSag,AGIZ,taban,DUVAR,yuzey,c));
+  if (!boyutlu) {
+    // Gövde (köpük) ve boşluk.
+    dis(); ctx.fillStyle = rgb(0.93, 0.89, 0.80); ctx.fill();
+    ctx.fillStyle = rgb(0.98, 0.98, 0.97); ctx.fillRect(icSol, AGIZ, icSag - icSol, taban - AGIZ);
 
-  // Su: sıcaklığa göre hafifçe kızarır.
-  ctx.fillStyle = rgb(0.72, 0.84, 0.96); ctx.fillRect(icSol, yuzey, icSag - icSol, taban - yuzey);
-  const sicaklik = sinir(d.su / 80, 0, 1);
-  ctx.fillStyle = alfaRenk(c.isiRenk, 0.28 * sicaklik); ctx.fillRect(icSol, yuzey, icSag - icSol, taban - yuzey);
-  ctx.beginPath(); ctx.moveTo(icSol, yuzey); ctx.lineTo(icSag, yuzey);
-  ctx.strokeStyle = "rgba(255,255,255,0.85)"; ctx.lineWidth = 2; ctx.stroke();
+    // Su: sıcaklığa göre hafifçe kızarır.
+    ctx.fillStyle = rgb(0.72, 0.84, 0.96); ctx.fillRect(icSol, yuzey, icSag - icSol, taban - yuzey);
+    const sicaklik = sinir(d.su / 80, 0, 1);
+    ctx.fillStyle = alfaRenk(c.isiRenk, 0.28 * sicaklik); ctx.fillRect(icSol, yuzey, icSag - icSol, taban - yuzey);
+    ctx.beginPath(); ctx.moveTo(icSol, yuzey); ctx.lineTo(icSag, yuzey);
+    ctx.strokeStyle = "rgba(255,255,255,0.85)"; ctx.lineWidth = 2; ctx.stroke();
 
-  // Yüzeyde yeni buz (su donarken): ince bir tabaka.
-  const donan = Math.max(d.buzKutle - s.buz, 0);
-  if (donan > 0.05) {
-    const kalinlik = Math.min(2 + 40 * (donan / Math.max(s.su, 1)), 10);
-    ctx.fillStyle = rgb(0.90, 0.97, 0.99); ctx.fillRect(icSol, yuzey, icSag - icSol, kalinlik);
-    ctx.strokeStyle = alfaRenk(c.buzRenk, 0.8); ctx.lineWidth = 1.5; ctx.strokeRect(icSol, yuzey, icSag - icSol, kalinlik);
-  }
+    // Yüzeyde yeni buz (su donarken): ince bir tabaka.
+    const donan = Math.max(d.buzKutle - s.buz, 0);
+    if (donan > 0.05) {
+      const kalinlik = Math.min(2 + 40 * (donan / Math.max(s.su, 1)), 10);
+      ctx.fillStyle = rgb(0.90, 0.97, 0.99); ctx.fillRect(icSol, yuzey, icSag - icSol, kalinlik);
+      ctx.strokeStyle = alfaRenk(c.buzRenk, 0.8); ctx.lineWidth = 1.5; ctx.strokeRect(icSol, yuzey, icSag - icSol, kalinlik);
+    }
 
-  // Buz kalıpları: sayı sabit, kenar buz kütlesinin karekökü ile orantılı.
-  const adet = c.kalipSayisi;
-  if (adet > 0 && d.buzKutle > 0.05) {
-    const kenar = Math.min(2.7 * Math.sqrt(d.buzKutle / adet), 34), aralik = kenar + 4;
-    for (let i = 0; i < adet; i++) {
-      const sira = Math.floor(i / 3), sutun = i % 3, satirda = Math.min(3, adet - 3 * sira);
-      const x = cx + (sutun - (satirda - 1) / 2) * aralik, ust = yuzey - 0.4 * kenar - sira * kenar;
-      const rx = x - kenar / 2;
-      yuvarlakDikdortgen(ctx, rx, ust, kenar, kenar, Math.max(kenar * 0.12, 2));
-      ctx.fillStyle = rgb(0.93, 0.98, 1.0); ctx.fill();
-      // Suyun altındaki kısım (yalnız alt sıra) mavimsi.
-      if (sira === 0) {
-        ctx.fillStyle = alfaRenk(c.suRenk, 0.22);
-        ctx.fillRect(rx + 1, yuzey, kenar - 2, Math.max(ust + kenar - yuzey - 1, 0));
+    // Buz kalıpları: sayı sabit, kenar buz kütlesinin karekökü ile orantılı.
+    const adet = c.kalipSayisi;
+    if (adet > 0 && d.buzKutle > 0.05) {
+      const kenar = Math.min(2.7 * Math.sqrt(d.buzKutle / adet), 34), aralik = kenar + 4;
+      for (let i = 0; i < adet; i++) {
+        const sira = Math.floor(i / 3), sutun = i % 3, satirda = Math.min(3, adet - 3 * sira);
+        const x = cx + (sutun - (satirda - 1) / 2) * aralik, ust = yuzey - 0.4 * kenar - sira * kenar;
+        const rx = x - kenar / 2;
+        yuvarlakDikdortgen(ctx, rx, ust, kenar, kenar, Math.max(kenar * 0.12, 2));
+        ctx.fillStyle = rgb(0.93, 0.98, 1.0); ctx.fill();
+        // Suyun altındaki kısım (yalnız alt sıra) mavimsi.
+        if (sira === 0) {
+          ctx.fillStyle = alfaRenk(c.suRenk, 0.22);
+          ctx.fillRect(rx + 1, yuzey, kenar - 2, Math.max(ust + kenar - yuzey - 1, 0));
+        }
+        yuvarlakDikdortgen(ctx, rx, ust, kenar, kenar, Math.max(kenar * 0.12, 2));
+        ctx.strokeStyle = c.buzRenk; ctx.lineWidth = 2; ctx.stroke();
       }
-      yuvarlakDikdortgen(ctx, rx, ust, kenar, kenar, Math.max(kenar * 0.12, 2));
-      ctx.strokeStyle = c.buzRenk; ctx.lineWidth = 2; ctx.stroke();
     }
   }
 
@@ -354,6 +361,7 @@ function kapCiz(ctx, c) {
     });
   }
 
+  if (boyutlu) return;
   // Kabın ön kenarı.
   dis(); ctx.strokeStyle = c.ink; ctx.lineWidth = 2.5; ctx.stroke();
 }

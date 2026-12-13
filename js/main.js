@@ -183,7 +183,7 @@ async function konuSayfasi(konuId, indeks) {
   const i = Math.max(0, Math.min(n - 1, indeks));
   konuIlerlemeYaz(konuId, i);
   const s = k.slides[i];
-  const { html, baglan } = slaytCiz(s, { alan: alanRengi(alan) });
+  const { html, baglan } = slaytCiz(s, { alan: alanRengi(alan), konuId });
   const geri = `#/ders/${d.id}/${sinif?.id ?? ""}${konum ? "/" + konum.unite.id : ""}`;
   const simgeAdi = konum ? uniteSimgesi(konum.unite) : alanSimgesi(alan);
   ciz(`<div class="sunum-zemin"><div class="sunum" style="--alan:${alanRengi(alan)}">

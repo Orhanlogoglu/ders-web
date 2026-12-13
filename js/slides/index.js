@@ -1,3 +1,6 @@
+import { iletimGrafigi } from "./iletimGrafigi.js";
+import { fotografBaglan } from "./fotograf.js";
+import { enerjiSekli, sekilBaglan } from "./enerjiSekilleri.js";
 import { kac, satirIci } from "../richtext.js";
 import { gorsel } from "../content.js";
 import { grafikHtml } from "../graph.js";
@@ -69,7 +72,7 @@ const rakam = (n, sinif = "") => `<span class="rakam-rozeti ${sinif}">${n}</span
 
 // Her çizici { html, baglan? } döndürür; baglan etkileşimleri bağlar.
 const cizicilar = {
-  title: (s) => ({ html: `<section class="kapak"><div class="kapak-metin">${alanSimgesi("kapak-simge")}<h1>${satirIci(s.title)}</h1><i class="alt-cizgi uzun"></i>${s.subtitle ? `<p class="kapak-alt">${satirIci(s.subtitle)}</p>` : ""}</div>${resim(s.image, s.title, true)}</section>` }),
+  title: (s) => ({ baglan: kok => fotografBaglan(kok.querySelector(".kapak img"),s.image), html: `<section class="kapak"><div class="kapak-metin">${alanSimgesi("kapak-simge")}<h1>${satirIci(s.title)}</h1><i class="alt-cizgi uzun"></i>${s.subtitle ? `<p class="kapak-alt">${satirIci(s.subtitle)}</p>` : ""}</div>${resim(s.image, s.title, true)}</section>` }),
 
   imageText: (s) => {
     const paragraf = paragrafKartlari(s.body ?? "");
@@ -86,6 +89,9 @@ const cizicilar = {
       baglan(kok) {
         // Çok yatay görsel (kolaj) yan yana sığmaz: metnin üstüne tam genişlikte yerleşir.
         const im = kok.querySelector(".gorsel-kap img"), kap = kok.querySelector(".gorsel-metin");
+        if (im && enerjiSekli(s.image)) return sekilBaglan(im,s.image);
+        const fotograf = fotografBaglan(im,s.image);
+        if (fotograf) return fotograf;
         if (!im || !kap || !kart) return;
         const dene = () => { if (im.naturalHeight && im.naturalWidth / im.naturalHeight > 1.9) kap.classList.add("yatay"); };
         im.complete ? dene() : im.addEventListener("load", dene, { once: true });
@@ -104,7 +110,9 @@ const cizicilar = {
       ${sozler.map((e) => `<div class="sk ton soz">${simge("lightbulb.fill")}<span>${satirIci(e.metin)}</span></div>`).join("")}</div>` };
   },
 
-  graph: (s) => ({ html: `${baslik(s)}<div class="sk grafik-kart">${grafikHtml(s.graph)}</div>` }),
+  graph: (s, bilgi) => bilgi.konuId === "g9-enerji-isi-iletim-hizi" && s.graph.series[0]?.name === "Strafor levha"
+    ? iletimGrafigi(s.graph, baslik(s))
+    : ({ html: `${baslik(s)}<div class="sk grafik-kart">${grafikHtml(s.graph)}</div>` }),
 
   // Karşılaştırma: iPad'deki gibi satır satır açılır; gizli satırlar yer tutar ve soluk sıra numarası gösterir (ComparisonSlideView).
   comparison: (s) => ({

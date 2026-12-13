@@ -1,3 +1,6 @@
+import { tema, elYolu } from "../anim/enerjiTema.js";
+export { ekSahneKur } from "../anim/enerji3d.js";
+import { alevCiz as alevDili } from "../anim/isi.js";
 // `threeWays` sahnesi (9. sınıf Enerji, "Isı Aktarım Yolları", "Bir tencerede üç yol"): iletim kaşıkta, konveksiyon suda, ışıma elde.
 // Swift: FizikKit/.../Animations/ThreeWays.swift (model) + FizikDers/.../Views/Animations/ThreeWaysView.swift (çizim).
 import { sinirla, yumusat, yuvarlakDikdortgen, dikeyGrad, alfaRenk, pencere, ok } from "../anim/cizim.js";
@@ -103,9 +106,9 @@ function durum(kare, ortam) {
 }
 
 // ---------- Çizim (ThreeWaysView.swift) ----------
-const YOL_RENK = { iletim: "#6D28D9", konveksiyon: "#15803D", isima: "#C2410C" };
-const R = { ink: "#2A313B", labUst: "#F5F6F7", labAlt: "#E7E9EC", celik: "#B7BEC6", sicak: "#E0502A", soguk: "#3B82C4",
-  ocakUst: "#4C545E", ocakAlt: "#262B31", ocakKenar: "#15181C", tekerlek: "#15181C", hub: "#8D959E" };
+const YOL_RENK = { iletim: tema.mor, konveksiyon: tema.yesil, isima: tema.sicak };
+const R = { ink: tema.yazi, labUst: tema.ust, labAlt: tema.alt, celik: "#B7BEC6", sicak: "#DF8471", soguk: "#73AFCE",
+  ocakUst: "#7B8FA3", ocakAlt: "#53647A", ocakKenar: "#45566B", tekerlek: "#45566B", hub: "#9CAAB7" };
 const FONT = 'system-ui, -apple-system, "Segoe UI", Roboto, sans-serif';
 
 function karisim(a, b, t) {
@@ -145,11 +148,7 @@ function alevCiz(ctx, d) {
   const y0 = G.stoveTop;
   G.flameXs.forEach((x, i) => {
     const h = 28 * d.titreme[i];
-    ctx.beginPath(); ctx.moveTo(x - 8, y0); ctx.quadraticCurveTo(x - 9, y0 - h * 0.5, x, y0 - h); ctx.quadraticCurveTo(x + 9, y0 - h * 0.5, x + 8, y0); ctx.closePath();
-    ctx.fillStyle = karisim(0xF97316, 0xEA580C, 0.3); ctx.fill();
-    const ih = h * 0.55;
-    ctx.beginPath(); ctx.moveTo(x - 4.5, y0); ctx.quadraticCurveTo(x - 5, y0 - ih * 0.5, x, y0 - ih); ctx.quadraticCurveTo(x + 5, y0 - ih * 0.5, x + 4.5, y0); ctx.closePath();
-    ctx.fillStyle = karisim(0xFDE047, 0xFBBF24, 0.4); ctx.fill();
+    alevDili(ctx, x, y0, h, 28 * (d.titreme[i] - 1));
   });
   ctx.restore();
 }
@@ -187,7 +186,7 @@ function tencereCiz(ctx, d) {
   ctx.restore();
 }
 
-function akisCiz(ctx, d) {
+function akisCiz(ctx, d, boyutlu) {
   const akis = yumusat(d.akis);
   if (akis > 0.003) {
     ctx.save(); ctx.globalAlpha = akis;
@@ -201,10 +200,11 @@ function akisCiz(ctx, d) {
     }
     ctx.restore();
   }
+  if (boyutlu) return;
   const alfa = yumusat(d.parcacikAlfa) * yumusat(d.su); if (!(alfa > 0.003)) return;
   ctx.save(); ctx.globalAlpha = alfa;
   for (const p of d.parcaciklar) {
-    daire(ctx, p.x, p.y, PARTICLE_RADIUS); ctx.fillStyle = karisim(0x3B82C4, 0xE0502A, p.isi); ctx.fill();
+    daire(ctx, p.x, p.y, PARTICLE_RADIUS); ctx.fillStyle = karisim(0x73AFCE, 0xDF8471, p.isi); ctx.fill();
     ctx.strokeStyle = alfaRenk(R.ink, 0.8); ctx.lineWidth = 1.2; ctx.stroke();
   }
   ctx.restore();
@@ -227,12 +227,12 @@ function kasikCiz(ctx, d) {
     const s0 = k / parca, s1 = (k + 1) / parca;
     ctx.beginPath(); ctx.moveTo(tip.x + (end.x - tip.x) * s0, tip.y + (end.y - tip.y) * s0);
     ctx.lineTo(tip.x + (end.x - tip.x) * (s1 + 0.004), tip.y + (end.y - tip.y) * (s1 + 0.004));
-    ctx.strokeStyle = karisim(0xB7BEC6, 0xE0502A, isiDegeri(d.kasikIsi, (s0 + s1) / 2)); ctx.lineWidth = 2 * G.spoonHalfWidth; ctx.lineCap = "butt"; ctx.stroke();
+    ctx.strokeStyle = karisim(0xB7BEC6, 0xDF8471, isiDegeri(d.kasikIsi, (s0 + s1) / 2)); ctx.lineWidth = 2 * G.spoonHalfWidth; ctx.lineCap = "butt"; ctx.stroke();
   }
   ctx.save();
   ctx.translate(tip.x + ux * (G.spoonBowl.halfLength - 2), tip.y + uy * (G.spoonBowl.halfLength - 2)); ctx.rotate(Math.atan2(uy, ux));
   ctx.beginPath(); ctx.ellipse(0, 0, G.spoonBowl.halfLength, G.spoonBowl.halfWidth, 0, 0, Math.PI * 2);
-  ctx.fillStyle = karisim(0xB7BEC6, 0xE0502A, isiDegeri(d.kasikIsi, 0.03)); ctx.fill();
+  ctx.fillStyle = karisim(0xB7BEC6, 0xDF8471, isiDegeri(d.kasikIsi, 0.03)); ctx.fill();
   ctx.strokeStyle = R.ink; ctx.lineWidth = 1.8; ctx.stroke();
   ctx.restore(); ctx.restore();
 }
@@ -270,23 +270,35 @@ function isinCiz(ctx, d) {
   ctx.restore();
 }
 
-function elCiz(ctx, d) {
+function elCiz(ctx, d, boyutlu) {
   const gorun = yumusat(d.el); if (!(gorun > 0.003)) return;
   ctx.save(); ctx.globalAlpha = gorun; ctx.translate((1 - gorun) * 60, 0);
   const isinma = sinirla(d.elIsinma);
-  if (isinma > 0.003) {
-    const gr = ctx.createRadialGradient(520, 222, 0, 520, 222, 74);
-    gr.addColorStop(0, alfaRenk(YOL_RENK.isima, 0.5 * yumusat(isinma))); gr.addColorStop(1, alfaRenk(YOL_RENK.isima, 0));
-    ctx.fillStyle = gr; ctx.beginPath(); ctx.arc(520, 222, 74, 0, Math.PI * 2); ctx.fill();
+  if (!boyutlu) {
+    const yol = new Path2D();
+    elYolu(yol);
+    ctx.fillStyle = dikeyGrad(ctx,148,306,karisim(0xffd3af,0xff9f81,isinma),"#e49f80");
+    ctx.fill(yol);
+    ctx.strokeStyle = "#bc7761";
+    ctx.lineWidth = 1.3;
+    ctx.stroke(yol);
+    yuvarlakDikdortgen(ctx,493,310,60,96,11); ctx.fillStyle = "#96afc6"; ctx.fill();
+    yuvarlakDikdortgen(ctx,495,303,55,23,7); ctx.fillStyle = "#b6cddd"; ctx.fill();
   }
-  const m = 0.85 * yumusat(isinma);
-  const g = ctx.createLinearGradient(0, 150, 0, 330);
-  g.addColorStop(0, karisim(0x3B4450, 0xC24A2E, m)); g.addColorStop(1, karisim(0x20262D, 0xA23615, m));
-  yuvarlakDikdortgen(ctx, 500, 250, 42, 150, 10); ctx.fillStyle = g; ctx.fill();
-  yuvarlakDikdortgen(ctx, 496, 318, 50, 90, 6); ctx.fillStyle = "#5D6B7A"; ctx.fill();
-  yuvarlakDikdortgen(ctx, 492, 200, 58, 62, 14); ctx.fillStyle = g; ctx.fill();
-  [160, 152, 158, 170].forEach((y, k) => { yuvarlakDikdortgen(ctx, 493 + k * 14.5, y, 12.5, 214 - y, 6); ctx.fillStyle = g; ctx.fill(); });
-  ctx.beginPath(); ctx.moveTo(500, 242); ctx.lineTo(466, 214); ctx.strokeStyle = g; ctx.lineWidth = 15; ctx.lineCap = "round"; ctx.stroke();
+  // Yumuşak gölge, avuç içi ve parmak kıvrımları.
+  const sicak = ctx.createRadialGradient(493,230,1,493,230,49);
+  sicak.addColorStop(0,alfaRenk("#f97859",.12+.4*yumusat(isinma))); sicak.addColorStop(1,"#ef785400");
+  const yol = new Path2D();
+  elYolu(yol);
+  ctx.fillStyle = sicak; ctx.fill(yol);
+  ctx.strokeStyle = "#a058476e"; ctx.lineWidth = 1.4; ctx.lineCap = "round";
+  ctx.stroke(new Path2D("M496 225 Q515 232 512 256 M502 224 Q516 214 538 219 M515 233 Q530 224 542 226 M509 276 Q521 279 533 276 M493 184 l6 -1 M509 178 h6 M527 183 l6 1 M545 194 l5 1"));
+  ctx.strokeStyle = "#fff8e499"; ctx.lineWidth = 2;
+  ctx.stroke(new Path2D("M491 166 L493 178 M509 154 L509 170 M530 161 L529 175 M549 181 L547 189 M465 216 Q470 214 477 221"));
+  ctx.strokeStyle = "#526b8455"; ctx.lineWidth = 1.3;
+  for(let x=501;x<545;x+=5) {
+    ctx.beginPath(); ctx.moveTo(x,309); ctx.lineTo(x,322); ctx.stroke();
+  }
   ctx.restore();
 }
 
@@ -305,13 +317,37 @@ function etiketlerCiz(ctx, d) {
   if (b > 0.003) { ctx.save(); ctx.globalAlpha = b; yz(ctx, "Üçü birlikte", 400, 24, R.ink, "700", "center"); ctx.restore(); }
 }
 
-export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
+export function ciz(ctx, w, h, kare, baslangic, ortam, alan, lab) {
   const d = durum(kare, ortam);
   ctx.save();
   ctx.fillStyle = dikeyGrad(ctx, 0, h, R.labUst, R.labAlt); ctx.fillRect(0, 0, w, h);
   const olcek = Math.max(Math.min(w / G.genislik, h / G.yukseklik), 0.1);
   ctx.translate((w - G.genislik * olcek) / 2, (h - G.yukseklik * olcek) / 2); ctx.scale(olcek, olcek);
-  ocakCiz(ctx, d); alevCiz(ctx, d); tencereCiz(ctx, d); akisCiz(ctx, d); isinCiz(ctx, d); elCiz(ctx, d); kasikCiz(ctx, d); iletimOklariCiz(ctx, d);
+  ocakCiz(ctx, d); alevCiz(ctx, d);
+  const boyutlu = lab?.ciz(ctx, g => {
+    g.el((1-yumusat(d.el))*60,yumusat(d.el),yumusat(d.elIsinma));
+    const a = yumusat(d.tencere), b = yumusat(d.kasik);
+    const cx = (G.potLeft+G.potRight)/2, r = cx-G.potLeft;
+    const h = G.potBottom-G.potRim;
+    // Tencerenin ön yüzü, akış oklarının görülebilmesi için kesit olarak açık.
+    g.kutu(cx,G.potBottom-h/2,-15,2*r,h,18,g.celik,a,.78);
+    g.kutu(cx,(G.potBottom+G.waterSurface)/2-3,0,2*r-14,G.potBottom-G.waterSurface-6,12,
+      karisim(0x93d9dc,0xf8b28c,d.suSicakligi*.25),a*yumusat(d.su));
+    for (const x of [G.potLeft,G.potRight]) g.kutu(x,G.potRim+h/2,0,9,h,32,g.celik,a,.8);
+    g.kutu(cx,G.potBottom-2,0,2*r,8,32,g.celik,a,.8);
+    for (const p of d.parcaciklar) {
+      g.top(p.x,p.y,11,PARTICLE_RADIUS,karisim(0x5795bd,0xe57b61,p.isi),yumusat(d.parcacikAlfa)*yumusat(d.su));
+    }
+    const tip=G.spoonTip, end=G.spoonEnd;
+    const renk = u => karisim(0x859bad,0xe9815e,isiDegeri(d.kasikIsi,u));
+    const nokta = u => [tip.x+(end.x-tip.x)*u,tip.y+(end.y-tip.y)*u];
+    for(let i=0;i<20;i++) g.boru(...nokta(i/20),...nokta((i+1)/20),20,5,renk(i/20),b,.62);
+    const kase = g.top(...nokta(.04),21,1,renk(0),b,.75);
+    kase.scale.set(9,15,5);
+    kase.rotation.z = .54;
+  });
+  if (!boyutlu) { tencereCiz(ctx,d); kasikCiz(ctx,d); }
+  akisCiz(ctx,d,boyutlu); isinCiz(ctx,d); elCiz(ctx,d,boyutlu); iletimOklariCiz(ctx,d);
   ctx.restore();
   ctx.save();
   ctx.translate((w - G.genislik * olcek) / 2, (h - G.yukseklik * olcek) / 2); // etiketler ölçeklenmez; 585×395'te olcek = 1

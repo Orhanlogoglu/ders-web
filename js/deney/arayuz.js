@@ -52,7 +52,7 @@ function kabukKur(kap, modul) {
   let panel = "tablo";          // tablo | grafik | sorular
   let grafikNo = 0, doguGoster = true;
   let soruNo = 0, aciklamaAcik = false;
-  let ham = 0, sonKare = 0, bagli = true;
+  let ham = 0, sonKare = 0, bagli = true, lab = null;
 
   kap.innerHTML = `
     <div class="dn-sol">
@@ -89,7 +89,7 @@ function kabukKur(kap, modul) {
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     ctx.clearRect(0, 0, SAHNE_W, SAHNE_H);
     ctx.save();
-    try { modul.sahne(ctx, SAHNE_W, SAHNE_H, { ayar: { ...oturum.ayar }, zaman: zaman(), okuma: olcuyor() ? null : sonOkuma }); }
+    try { modul.sahne(ctx, SAHNE_W, SAHNE_H, { lab, ayar: { ...oturum.ayar }, zaman: zaman(), okuma: olcuyor() ? null : sonOkuma }); }
     catch (e) { console.error(`deney ${tanim.id} sahnesi:`, e); }
     ctx.restore();
   }
@@ -275,12 +275,17 @@ function kabukKur(kap, modul) {
   });
   gozlem.observe(panelKap);
 
+  modul.ekSahneKur?.(tuval, { w: SAHNE_W, h: SAHNE_H, yenile: ciz }).then(sahne => {
+    if (!bagli || !kap.isConnected) return sahne?.temizle();
+    lab = sahne;
+    ciz();
+  }).catch(console.warn);
   guncelle();
   return {
     ciz,
     /** Modül ya da oturum dışarıdan sınansın diye (konsol): { oturum, modul }. */
     oturum, modul,
-    temizle() { bagli = false; if (ham) cancelAnimationFrame(ham); gozlem.disconnect(); },
+    temizle() { bagli = false; lab?.temizle(); if (ham) cancelAnimationFrame(ham); gozlem.disconnect(); },
   };
 }
 

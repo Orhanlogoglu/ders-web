@@ -3,7 +3,10 @@
 // Birebir taşıma: FizikKit/Simulations/HeatAndTemperature/HeatAndTemperatureExperiment.swift (model, serbest mod)
 // ve FizikDers/Simulations/HeatAndTemperature/HeatAndTemperatureScene.swift (çizim). Serbest mod: canlandırma döngüyle oynar,
 // göstergeler hatasız modeli yazar (ölçüm hatası yalnızca deney modundadır, web'de yok).
-import { RENK, alfaRenk, yazi, yaziGenisligi, zenginYazi, yuvarlakDikdortgen, kesikli, ok } from "../anim/cizim.js";
+import * as model from "../anim/isiSim.js";
+export { ekSahneKur } from "../anim/enerji3d.js";
+const { RENK } = model;
+import { alfaRenk, yazi, yaziGenisligi, zenginYazi, yuvarlakDikdortgen, kesikli, ok } from "../anim/cizim.js";
 
 // ---- Model (HeatAndTemperatureExperiment) ----
 const MADDELER = [
@@ -100,6 +103,8 @@ const KENAR = RENK.cizgi;
 const satirY = (boyut) => Math.round(boyut * 1.2);
 
 export function ciz(ctx, W, H, durum) {
+  const lab = durum.lab;
+  model.zemin(ctx,W,H);
   const s = kur(durum.deger);
   const t = turZamani(durum, canlandirmaSuresi(s));
   const d = durumHesapla(s, t);
@@ -135,7 +140,7 @@ export function ciz(ctx, W, H, durum) {
   ctx.save();
   ctx.translate(0, kutuH + aralik);
   ctx.beginPath(); ctx.rect(0, 0, W, H - kutuH - aralik); ctx.clip();
-  duzenek(ctx, W, H - kutuH - aralik, s, d, okundu);
+  duzenek(ctx, W, H - kutuH - aralik, s, d, okundu, lab, t);
   ctx.restore();
 }
 
@@ -166,7 +171,7 @@ function simgeCiz(ctx, tur, cx, cy, b, renk) {
 }
 
 /** Tezgâh, beher (sıvı) ya da alüminyum blok, daldırma ısıtıcısı, cam termometre ve ölçeği, ΔT oku, hızlandırma notu. */
-function duzenek(ctx, width, height, s, d, okunan) {
+function duzenek(ctx, width, height, s, d, okunan, lab, an) {
   const ink = RENK.yazi, ikincil = RENK.ikincil, yuzey = RENK.yuzey, sicak = RENK.kuvvet, vurgu = RENK.vurgu;
   const maddeRenkleri = [RENK.vurgu, RENK.enerji, RENK.genel];
   const md = s.madde, dolgu = maddeRenkleri[sinir(s.sira, 0, 2)];
@@ -186,58 +191,60 @@ function duzenek(ctx, width, height, s, d, okunan) {
   const cx = Math.max(width * 0.36, kapW / 2 + kenar + 20);
   const sol = cx - kapW / 2, sag = cx + kapW / 2, ust = tezgahY - kapH;
   const isiticiX = cx - kapW * 0.2, termoX = cx + kapW * 0.2, ampulY = tezgahY - 10;
-  const olcekUst = kenar + 14, olcekAlt = Math.max(ust - 16, olcekUst + 40);
+  const olcekUst = kenar + 14, olcekAlt = Math.max(ust - 34, olcekUst + 40);
   const yOf = (c) => olcekAlt - (c / olcekMax) * (olcekAlt - olcekUst);
 
   // Tezgâh.
   ctx.beginPath(); ctx.moveTo(0, tezgahY); ctx.lineTo(width, tezgahY);
   ctx.strokeStyle = ink; ctx.lineWidth = cizgi; ctx.stroke();
 
-  // Madde: beherde sıvı ya da tezgâhta blok (içinde ısıtıcı ve termometre delikleri).
-  const icH = kapH - 6;
-  if (kati) {
-    const blokH = Math.max(icH * dolgu_orani, 24);
-    const bx = sol + 4, by = tezgahY - blokH, bw = kapW - 8;
-    yuvarlakDikdortgen(ctx, bx, by, bw, blokH, 4); ctx.fillStyle = alfaRenk(dolgu, 0.55); ctx.fill();
-    ctx.strokeStyle = ink; ctx.lineWidth = 2; ctx.stroke();
-    ctx.fillStyle = alfaRenk(ikincil, 0.35);
-    for (const x of [isiticiX, termoX]) ctx.fillRect(x - 8, by, 16, blokH - 4);
-  } else {
-    const sH = Math.max(icH * dolgu_orani, 26), sx = sol + 2, sy = tezgahY - 2 - sH, sw = kapW - 4;
-    ctx.fillStyle = alfaRenk(dolgu, 0.35); ctx.fillRect(sx, sy, sw, sH);
-    ctx.beginPath(); ctx.moveTo(sx, sy); ctx.lineTo(sx + sw, sy); ctx.strokeStyle = dolgu; ctx.lineWidth = 2; ctx.stroke();
-    // Beher: cam çeper ve ağız.
-    ctx.beginPath(); ctx.moveTo(sol - 6, ust); ctx.lineTo(sol, ust + 6); ctx.lineTo(sol, tezgahY - 2); ctx.lineTo(sag, tezgahY - 2); ctx.lineTo(sag, ust);
-    ctx.strokeStyle = ikincil; ctx.lineWidth = cizgi; ctx.lineCap = "round"; ctx.lineJoin = "round"; ctx.stroke();
-  }
+  if (!lab?.ciz(ctx, g => model.isitma(g,cx,kapW,ust,tezgahY,s,dolgu_orani,isitiyor,an,isiticiX,termoX,olcekUst,yOf(gosterilen)))) {
+    // Madde: beherde sıvı ya da tezgâhta blok (içinde ısıtıcı ve termometre delikleri).
+    const icH = kapH - 6;
+    if (kati) {
+      const blokH = Math.max(icH * dolgu_orani, 24);
+      const bx = sol + 4, by = tezgahY - blokH, bw = kapW - 8;
+      yuvarlakDikdortgen(ctx, bx, by, bw, blokH, 4); ctx.fillStyle = alfaRenk(dolgu, 0.55); ctx.fill();
+      ctx.strokeStyle = ink; ctx.lineWidth = 2; ctx.stroke();
+      ctx.fillStyle = alfaRenk(ikincil, 0.35);
+      for (const x of [isiticiX, termoX]) ctx.fillRect(x - 8, by, 16, blokH - 4);
+    } else {
+      const sH = Math.max(icH * dolgu_orani, 26), sx = sol + 2, sy = tezgahY - 2 - sH, sw = kapW - 4;
+      ctx.fillStyle = alfaRenk(dolgu, 0.35); ctx.fillRect(sx, sy, sw, sH);
+      ctx.beginPath(); ctx.moveTo(sx, sy); ctx.lineTo(sx + sw, sy); ctx.strokeStyle = dolgu; ctx.lineWidth = 2; ctx.stroke();
+      // Beher: cam çeper ve ağız.
+      ctx.beginPath(); ctx.moveTo(sol - 6, ust); ctx.lineTo(sol, ust + 6); ctx.lineTo(sol, tezgahY - 2); ctx.lineTo(sag, tezgahY - 2); ctx.lineTo(sag, ust);
+      ctx.strokeStyle = ikincil; ctx.lineWidth = cizgi; ctx.lineCap = "round"; ctx.lineJoin = "round"; ctx.stroke();
+    }
 
-  // Daldırma ısıtıcısı: üstte sap ve kablo, aşağıda bobin. Çalışırken bobin kızarır.
-  const sapY = kenar, sapH = 26;
-  yuvarlakDikdortgen(ctx, isiticiX - 9, sapY, 18, sapH, 4); ctx.fillStyle = ink; ctx.fill();
-  ctx.beginPath(); ctx.moveTo(isiticiX - 9, sapY + 6); ctx.quadraticCurveTo(kenar + 6, sapY + 4, kenar, sapY + 30);
-  ctx.strokeStyle = ink; ctx.lineWidth = 3; ctx.lineCap = "butt"; ctx.stroke();
-  const bobinAlt = tezgahY - 8, bobinUst = bobinAlt - 14;
-  ctx.beginPath(); ctx.moveTo(isiticiX, sapY + sapH); ctx.lineTo(isiticiX, bobinUst);
-  ctx.strokeStyle = ink; ctx.lineWidth = 4; ctx.stroke();
-  if (isitiyor) {
-    ctx.beginPath(); ctx.ellipse(isiticiX, bobinUst - 6 + (bobinAlt - bobinUst + 12) / 2, 16, (bobinAlt - bobinUst + 12) / 2, 0, 0, Math.PI * 2);
-    ctx.fillStyle = alfaRenk(sicak, 0.3); ctx.fill();
-  }
-  ctx.beginPath(); ctx.moveTo(isiticiX, bobinUst);
-  const tur = 4;
-  for (let i = 0; i < tur; i++) {
-    const y = bobinUst + (i + 1) * (bobinAlt - bobinUst) / tur;
-    ctx.lineTo(isiticiX + (i % 2 === 0 ? 7 : -7), y - (bobinAlt - bobinUst) / (2 * tur));
-    ctx.lineTo(isiticiX, y);
-  }
-  ctx.strokeStyle = isitiyor ? sicak : ink; ctx.lineWidth = 3; ctx.lineCap = "round"; ctx.lineJoin = "round"; ctx.stroke();
+    // Daldırma ısıtıcısı: üstte sap ve kablo, aşağıda bobin. Çalışırken bobin kızarır.
+    const sapY = kenar, sapH = 26;
+    yuvarlakDikdortgen(ctx, isiticiX - 9, sapY, 18, sapH, 4); ctx.fillStyle = ink; ctx.fill();
+    ctx.beginPath(); ctx.moveTo(isiticiX - 9, sapY + 6); ctx.quadraticCurveTo(kenar + 6, sapY + 4, kenar, sapY + 30);
+    ctx.strokeStyle = ink; ctx.lineWidth = 3; ctx.lineCap = "butt"; ctx.stroke();
+    const bobinAlt = tezgahY - 8, bobinUst = bobinAlt - 14;
+    ctx.beginPath(); ctx.moveTo(isiticiX, sapY + sapH); ctx.lineTo(isiticiX, bobinUst);
+    ctx.strokeStyle = ink; ctx.lineWidth = 4; ctx.stroke();
+    if (isitiyor) {
+      ctx.beginPath(); ctx.ellipse(isiticiX, bobinUst - 6 + (bobinAlt - bobinUst + 12) / 2, 16, (bobinAlt - bobinUst + 12) / 2, 0, 0, Math.PI * 2);
+      ctx.fillStyle = alfaRenk(sicak, 0.3); ctx.fill();
+    }
+    ctx.beginPath(); ctx.moveTo(isiticiX, bobinUst);
+    const tur = 4;
+    for (let i = 0; i < tur; i++) {
+      const y = bobinUst + (i + 1) * (bobinAlt - bobinUst) / tur;
+      ctx.lineTo(isiticiX + (i % 2 === 0 ? 7 : -7), y - (bobinAlt - bobinUst) / (2 * tur));
+      ctx.lineTo(isiticiX, y);
+    }
+    ctx.strokeStyle = isitiyor ? sicak : ink; ctx.lineWidth = 3; ctx.lineCap = "round"; ctx.lineJoin = "round"; ctx.stroke();
 
-  // Termometre: cam gövde, hazne, sıvı sütunu.
-  yuvarlakDikdortgen(ctx, termoX - 5, olcekUst - 8, 10, ampulY - olcekUst + 8, 5);
-  ctx.fillStyle = yuzey; ctx.fill(); ctx.strokeStyle = ikincil; ctx.lineWidth = 1.5; ctx.stroke();
-  const sutunUst = yOf(gosterilen);
-  ctx.fillStyle = sicak; ctx.fillRect(termoX - 2, sutunUst, 4, Math.max(ampulY - sutunUst, 0));
-  ctx.beginPath(); ctx.arc(termoX, ampulY, 7, 0, Math.PI * 2); ctx.fill();
+    // Termometre: cam gövde, hazne, sıvı sütunu.
+    yuvarlakDikdortgen(ctx, termoX - 5, olcekUst - 8, 10, ampulY - olcekUst + 8, 5);
+    ctx.fillStyle = yuzey; ctx.fill(); ctx.strokeStyle = ikincil; ctx.lineWidth = 1.5; ctx.stroke();
+    const sutunUst = yOf(gosterilen);
+    ctx.fillStyle = sicak; ctx.fillRect(termoX - 2, sutunUst, 4, Math.max(ampulY - sutunUst, 0));
+    ctx.beginPath(); ctx.arc(termoX, ampulY, 7, 0, Math.PI * 2); ctx.fill();
+  }
 
   // Ölçek: beşte birde etiketli çentik, onda birde kısa çentik; en üst etiket birimli.
   const buyukAdim = olcekMax / 5, seyrek = (olcekAlt - olcekUst) / 5 < 30;

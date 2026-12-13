@@ -1,3 +1,6 @@
+import { tema } from "../anim/enerjiTema.js";
+export { ekSahneKur } from "../anim/enerji3d.js";
+import { metal, kilavuz } from "../anim/isi.js";
 // `thermalBeforeAfter` sahnesi (9. sınıf Enerji, "Isıl Denge", "Önce ve sonra"): yalıtılmış kutuda aynı maddeden iki blok
 // (K: C, 80 °C; L: 2C, 20 °C), ısı K'den L'ye akar, sıcaklık–zaman grafiği eş zamanlı çizilir.
 // Swift: FizikKit/.../Animations/ThermalBeforeAfter.swift (model) + FizikDers/.../Views/Animations/ThermalBeforeAfterView.swift (çizim).
@@ -51,10 +54,10 @@ function durum(kare, ortam) {
 }
 
 // ---------- Çizim (ThermalBeforeAfterView.swift) ----------
-const MUREKKEP = "#2A313B", IKINCIL = "#5B6470", HALE = "#FFFFFF";
-const SERI = { k: "#A23615", l: "#0066E6" };
+const MUREKKEP = tema.yazi, IKINCIL = tema.ikincil, HALE = "#FFFFFF";
+const SERI = { k: tema.sicak, l: tema.soguk };
 const KOPUK_UST = "#FBF9F2", KOPUK_ALT = "#E6E0D0", BOSLUK_UST = "#CDD3D9", BOSLUK_ALT = "#E4E8EB";
-const KAGIT = "#FBFAF4", KAGIT_IZGARA = "#9CCBD6", KAGIT_IZGARA_KOYU = "#6FB3C4";
+const KAGIT = "#FFFFFF", KAGIT_IZGARA = tema.ince, KAGIT_IZGARA_KOYU = tema.kalin;
 const DUVAR = 9, IC_PAY = 6, ENCOK_ARA = 34, BOLGE_YUK = 56, OLCER_YUK = 30, SATIR = 24;
 
 /** Blok rengi: 20 °C açık mavi, 50 °C soluk krem, 80 °C turuncu-kırmızı; arası doğrusal. */
@@ -100,7 +103,7 @@ function yerlesim(ctx, w, h) {
   };
 }
 
-function kutuCiz(ctx, L, d) {
+function kutuCiz(ctx, L, d, lab) {
   const kutuA = easeInOut(d.kutu);
   if (kutuA > 0.003) {
     yumusakGolge(ctx, L.kutu.x + L.kutu.w / 2, L.kutu.y + L.kutu.h + 3, L.kutu.w, 10, 0.25 * kutuA);
@@ -115,14 +118,22 @@ function kutuCiz(ctx, L, d) {
   }
   const f = L.bloklar(d.bosluk);
   const ogeler = [["k", f.k, d.kGorunum, d.tk, "K"], ["l", f.l, d.lGorunum, d.tl, "L"]];
+  const boyutlu = lab?.ciz(ctx, g => {
+    for (const [,r,gorunum,t] of ogeler) {
+      g.kutu(r.x+r.w/2,r.y+r.h/2-3,0,r.w,r.h-6,44,blokRengi(t),easeInOut(gorunum),.65);
+    }
+  });
   for (const [c, r, gorunum, t, ad] of ogeler) {
     const a = easeInOut(gorunum);
     if (!(a > 0.003)) continue;
     katman(ctx, a, () => {
-      const sekil = rr(r.x, r.y, r.w, r.h, 6);
-      ctx.fillStyle = blokRengi(t); ctx.fill(sekil);
-      ctx.fillStyle = "rgba(255,255,255,0.35)"; ctx.fill(rr(r.x + 4, r.y + 4, r.w - 8, 8, 4));
-      ctx.strokeStyle = MUREKKEP; ctx.lineWidth = 2.4; ctx.stroke(sekil);
+      if (!boyutlu) {
+        const sekil = rr(r.x, r.y, r.w, r.h, 6);
+        ctx.fillStyle = blokRengi(t); ctx.fill(sekil);
+        metal(ctx, sekil, r.y, r.y + r.h);
+        ctx.fillStyle = "rgba(255,255,255,0.35)"; ctx.fill(rr(r.x + 4, r.y + 4, r.w - 8, 8, 4));
+        ctx.strokeStyle = MUREKKEP; ctx.lineWidth = 2.4; ctx.stroke(sekil);
+      }
       zenginYazi(ctx, (c === "k" ? "" : "2") + "*C*", r.x + r.w / 2, r.y + r.h / 2 + 6, { kalin: true, renk: MUREKKEP, hiza: "center", taban: "middle" });
       const g = easeInOut(d.gostergeler);
       if (!(g > 0.003)) return;
@@ -196,6 +207,7 @@ function grafikCiz(ctx, L, d) {
     const dk = d.dakika;
     for (const cs of ["l", "k"]) {
       if (!(dk > 0)) continue;
+      if (d.guc > .03) kilavuz(ctx, ex, alt, px(dk), py(sicaklik(cs, dk)), SERI[cs]);
       const adim = Math.max(Math.trunc(dk * 8), 1);
       ctx.beginPath();
       for (let s = 0; s <= adim; s++) { const m = dk * s / adim, x = px(m), y = py(sicaklik(cs, m)); if (s === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y); }
@@ -217,12 +229,12 @@ function grafikCiz(ctx, L, d) {
   });
 }
 
-export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
+export function ciz(ctx, w, h, kare, baslangic, ortam, alan, lab) {
   const d = durum(kare, ortam), L = yerlesim(ctx, w, h);
   ctx.save();
-  const bg = ctx.createLinearGradient(w / 2, 0, w / 2, h); bg.addColorStop(0, "#F5F6F7"); bg.addColorStop(1, "#E7E9EC");
+  const bg = ctx.createLinearGradient(w / 2, 0, w / 2, h); bg.addColorStop(0, tema.ust); bg.addColorStop(1, tema.alt);
   ctx.fillStyle = bg; ctx.fillRect(0, 0, w, h);
-  kutuCiz(ctx, L, d);
+  kutuCiz(ctx, L, d, lab);
   grafikCiz(ctx, L, d);
   metin(ctx, "Örnek veri (gerçek ölçüm değildir).", 8, L.notUst + SATIR / 2, "left", IKINCIL);
   metin(ctx, "Aynı madde, yalıtılmış kutu; ısı kaybı yok.", 8, L.notUst + SATIR * 1.5, "left", IKINCIL);

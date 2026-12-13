@@ -2,7 +2,10 @@
 // Birebir taşıma: FizikKit/Simulations/ConductionRate/ConductionRateExperiment.swift (model, serbest mod)
 // ve FizikDers/Simulations/ConductionRate/ConductionRateScene.swift (çizim, 500×360 tasarım uzayı).
 // Serbest mod: 6 s'lik canlandırma döngüyle oynar; sayaçlar hatasız modeli yazar (ölçüm hatası yalnızca deney modundadır).
-import { RENK, alfaRenk, yazi, zenginYazi, yuvarlakDikdortgen, ok } from "../anim/cizim.js";
+import * as model from "../anim/isiSim.js";
+export { ekSahneKur } from "../anim/enerji3d.js";
+const { RENK } = model;
+import { alfaRenk, yazi, zenginYazi, yuvarlakDikdortgen, ok } from "../anim/cizim.js";
 
 // ---- Model (ConductionRateExperiment) ----
 const MADDELER = [
@@ -117,6 +120,8 @@ export function aciklama(deger) {
 
 // ---- Çizim (ConductionRateDrawing): 500×360 tasarım uzayı, alana orantılı ölçeklenir ve ortalanır ----
 export function ciz(ctx, W, H, durum) {
+  const lab = durum.lab;
+  model.zemin(ctx,W,H);
   const s = kur(durum.deger);
   const t = turZamani(durum, CANLANDIRMA);
   const d = durumHesapla(s, t);
@@ -153,25 +158,27 @@ export function ciz(ctx, W, H, durum) {
   const cubuk = { x: sicakBlok.x + blokW, y: merkezY - cubukH / 2, w: cubukUz, h: cubukH };
   const sogukBlok = { x: cubuk.x + cubuk.w, y: sicakBlok.y, w: blokW, h: blokH };
 
-  // Kaynak ve soğuk uç: sıcaklık farkı büyüdükçe sıcak uç koyulaşır.
-  const farkKesir = (s.fark - 5) / 55;
-  yuvarlakDikdortgen(ctx, sicakBlok.x, sicakBlok.y, sicakBlok.w, sicakBlok.h, 8); ctx.fillStyle = alfaRenk(sicakRenk, 0.35 + 0.55 * farkKesir); ctx.fill();
-  yuvarlakDikdortgen(ctx, sogukBlok.x, sogukBlok.y, sogukBlok.w, sogukBlok.h, 8); ctx.fillStyle = alfaRenk(sogukRenk, 0.35); ctx.fill();
-  ctx.strokeStyle = ink; ctx.lineWidth = 2.5;
-  yuvarlakDikdortgen(ctx, sicakBlok.x, sicakBlok.y, sicakBlok.w, sicakBlok.h, 8); ctx.stroke();
-  yuvarlakDikdortgen(ctx, sogukBlok.x, sogukBlok.y, sogukBlok.w, sogukBlok.h, 8); ctx.stroke();
+  if (!lab?.ciz(ctx, g => model.iletim(g,s,sicakBlok,sogukBlok,cubuk,u => bagilSicaklik(u, calisiyor ? d.gelisme : 1)))) {
+    // Kaynak ve soğuk uç: sıcaklık farkı büyüdükçe sıcak uç koyulaşır.
+    const farkKesir = (s.fark - 5) / 55;
+    yuvarlakDikdortgen(ctx, sicakBlok.x, sicakBlok.y, sicakBlok.w, sicakBlok.h, 8); ctx.fillStyle = alfaRenk(sicakRenk, 0.35 + 0.55 * farkKesir); ctx.fill();
+    yuvarlakDikdortgen(ctx, sogukBlok.x, sogukBlok.y, sogukBlok.w, sogukBlok.h, 8); ctx.fillStyle = alfaRenk(sogukRenk, 0.35); ctx.fill();
+    ctx.strokeStyle = ink; ctx.lineWidth = 2.5;
+    yuvarlakDikdortgen(ctx, sicakBlok.x, sicakBlok.y, sicakBlok.w, sicakBlok.h, 8); ctx.stroke();
+    yuvarlakDikdortgen(ctx, sogukBlok.x, sogukBlok.y, sogukBlok.w, sogukBlok.h, 8); ctx.stroke();
 
-  // Çubuk: madde rengi, üstünde sıcaklık dağılımı (soğuk taban, sıcak katman).
-  const [r, g, b] = s.madde.renk.map((c) => Math.round(c * 255));
-  ctx.fillStyle = `rgb(${r},${g},${b})`; ctx.fillRect(cubuk.x, cubuk.y, cubuk.w, cubuk.h);
-  ctx.fillStyle = alfaRenk(sogukRenk, 0.28); ctx.fillRect(cubuk.x, cubuk.y, cubuk.w, cubuk.h);
-  const dilim = 48, dilimW = cubuk.w / dilim;
-  for (let i = 0; i < dilim; i++) {
-    const u = (i + 0.5) / dilim, deg = bagilSicaklik(u, calisiyor ? d.gelisme : 1);
-    ctx.fillStyle = alfaRenk(sicakRenk, 0.72 * deg);
-    ctx.fillRect(cubuk.x + i * dilimW, cubuk.y, dilimW + 0.5, cubuk.h);
+    // Çubuk: madde rengi, üstünde sıcaklık dağılımı (soğuk taban, sıcak katman).
+    const [r, g, b] = s.madde.renk.map((c) => Math.round(c * 255));
+    ctx.fillStyle = `rgb(${r},${g},${b})`; ctx.fillRect(cubuk.x, cubuk.y, cubuk.w, cubuk.h);
+    ctx.fillStyle = alfaRenk(sogukRenk, 0.28); ctx.fillRect(cubuk.x, cubuk.y, cubuk.w, cubuk.h);
+    const dilim = 48, dilimW = cubuk.w / dilim;
+    for (let i = 0; i < dilim; i++) {
+      const u = (i + 0.5) / dilim, deg = bagilSicaklik(u, calisiyor ? d.gelisme : 1);
+      ctx.fillStyle = alfaRenk(sicakRenk, 0.72 * deg);
+      ctx.fillRect(cubuk.x + i * dilimW, cubuk.y, dilimW + 0.5, cubuk.h);
+    }
+    ctx.strokeStyle = ink; ctx.lineWidth = 3; ctx.strokeRect(cubuk.x, cubuk.y, cubuk.w, cubuk.h);
   }
-  ctx.strokeStyle = ink; ctx.lineWidth = 3; ctx.strokeRect(cubuk.x, cubuk.y, cubuk.w, cubuk.h);
 
   // Isı okları: sıcak uçtan soğuk uca; sayı ve kalınlık P ile nitel; akış kuruldukça belirir.
   const okY = 112, adet = Math.max(okSayisi(s.guc), 1), aralik = cubukUz + blokW, parca = aralik / adet;
@@ -187,12 +194,12 @@ export function ciz(ctx, W, H, durum) {
 
   // Uç sıcaklıkları (altta, iki satır: simge, değer).
   for (const [blok, simge, deg, renk] of [[sicakBlok, "*T*₁", nicelik(s.sicak, "°C", 0), sicakRenk], [sogukBlok, "*T*₂", nicelik(s.soguk, "°C", 0), sogukRenk]]) {
-    zenginYazi(ctx, simge, blok.x + blok.w / 2, blok.y + blok.h + 20, { boyut: 22, kalin: true, renk, hiza: "center", taban: "middle" });
-    yazi(ctx, deg, blok.x + blok.w / 2, blok.y + blok.h + 43, { boyut: 20, renk: ink, hiza: "center", taban: "middle" });
+    zenginYazi(ctx, simge, blok.x + blok.w / 2, blok.y + blok.h + 34, { boyut: 22, kalin: true, renk, hiza: "center", taban: "middle" });
+    yazi(ctx, deg, blok.x + blok.w / 2, blok.y + blok.h + 57, { boyut: 20, renk: ink, hiza: "center", taban: "middle" });
   }
 
   // Uzunluk ölçüsü: çubuğun altında, iki uçta çentikli çizgi.
-  const olcuY = sicakBlok.y + blokH + 66;
+  const olcuY = sicakBlok.y + blokH + 60;
   ctx.beginPath();
   ctx.moveTo(cubuk.x, olcuY); ctx.lineTo(cubuk.x + cubuk.w, olcuY);
   for (const x of [cubuk.x, cubuk.x + cubuk.w]) { ctx.moveTo(x, olcuY - 7); ctx.lineTo(x, olcuY + 7); }
