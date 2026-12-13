@@ -13,13 +13,43 @@
       "type": "steps",
       "title": "Bir günde kaç fizik olayı?",
       "steps": [
-        "Sabah çaydanlıktaki su kaynar; buhar kapağı titretir.",
-        "Otobüs aniden fren yapınca yolcular öne doğru savrulur.",
-        "Şarj olan telefon hafifçe ısınır.",
-        "Yağmurdan sonra Güneş'i arkamıza alınca gökkuşağı görürüz.",
-        "Akşam Ay'ın görünüşü günden güne değişir.",
-        "Bu olayların ortak yanı ne? Hangileri fiziğin konusu?"
-      ]
+        "Sabah çaydanlıkta su kaynar; buhar kapağı titretir. Alt dal: termodinamik.",
+        "Otobüs aniden fren yapar; yolcular öne savrulur. Mekanik: eylemsizlik.",
+        "Şarj olan telefon hafifçe ısınır. Elektrik enerjisinin bir kısmı ısıya dönüşür.",
+        "Güneş arkada, yağmurdan sonra gökkuşağı görünür. Alt dal: optik.",
+        "Ay'ın evreleri günden güne değişir. Ay, Güneş ışığını yansıtır.",
+        "Beş olay yan yana: ortak nokta madde, enerji ve etkileşim."
+      ],
+      "webScene": {
+        "scene": "dailyPhysics",
+        "beats": [
+          {
+            "phase": "kettle",
+            "caption": "Sabah çaydanlıkta su kaynar; buhar kapağı titretir. Alt dal: termodinamik."
+          },
+          {
+            "phase": "brake",
+            "caption": "Otobüs aniden fren yapar; yolcular öne savrulur. Mekanik: eylemsizlik."
+          },
+          {
+            "phase": "phone",
+            "caption": "Şarj olan telefon hafifçe ısınır. Elektrik enerjisinin bir kısmı ısıya dönüşür."
+          },
+          {
+            "phase": "rainbow",
+            "caption": "Güneş arkada, yağmurdan sonra gökkuşağı görünür. Alt dal: optik."
+          },
+          {
+            "phase": "moon",
+            "caption": "Ay'ın evreleri günden güne değişir. Ay, Güneş ışığını yansıtır."
+          },
+          {
+            "phase": "summary",
+            "caption": "Beş olay yan yana: ortak nokta madde, enerji ve etkileşim."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
