@@ -9,7 +9,12 @@
 //   Eksi işaret Lenz: ε'nin işareti ibrenin yönünü verir (ε < 0 → sağ, ε > 0 → sol).
 //   ∫ε dt = −N·ΔΦ. En büyük |ε|: dΦ/dz'nin en büyüğü z = −L/√2'de, |dΦ/dz|maks = Φ₀·√(2/e)/L → ε_maks = N·Φ₀·v·√(2/e)/L.
 //   Varsayılan (N = 200, B₀ = 3 → Φ₀ = 1,5 mWb, v = 0,5 m/s): ε_maks = 200·1,5e-3·0,5·0,8578/0,08 = 1,608 V.
-import { RENK, yazi, zenginYazi, alfaRenk, nicelikTR, sayiTR, yuvarlakDikdortgen } from "../anim/cizim.js";
+// Görünüş (Enerji ünitesi stili): çubuk mıknatıs, sarmal bobin, bağlantı telleri ve galvanometre gövdesi 3B laboratuvarda
+//   (elektrik3d.js; serbest modda durum.lab, Deney modunda deneyin lab'ı); alan çizgileri, kutup çubukları ve rozetleri, akım
+//   okları, kadran ve ibre, okuma kutusu, grafikler ve yazılar 2B. lab yoksa (WebGL yok) aynı çizim 2B.
+import { yazi as yaziHam, zenginYazi, alfaRenk, nicelikTR, sayiTR, yuvarlakDikdortgen } from "../anim/cizim.js";
+import { etema, miknatis, sarmal, kablo, yuvarlakKutu } from "../anim/elektrik3d.js";
+export { ekSahneKur } from "../anim/elektrik3d.js";
 
 // ---- Model (saf işlevler) ----
 export const L = 0.08, Z_BAS = -0.40, Z_SON = 0, YOL = Z_SON - Z_BAS;          // m
@@ -138,9 +143,11 @@ export function aciklama(deger) {
 }
 
 // ---- Çizim (ortak: Deney sahnesi de kullanır) ----
-const MOR = "#7A3FB5", KIRMIZI = "#D32F2F", MAVI = "#0066E6", AKIM = "#B8620A", INK = RENK.ink;
+const MOR = etema.alan, KIRMIZI = etema.kuzey, MAVI = etema.guney, AKIM = etema.akim, INK = etema.yazi, IKINCIL = etema.ikincil;
+const yazi = (ctx, m, x, y, s = {}) => yaziHam(ctx, m, x, y, { renk: INK, ...s });
 export const X_MERKEZ = 315, PX_M = 637.5;                // z = 0 → x = 315; 1 m → 637,5 px
 const BL = 255, BR = 375, BT = 62, BB = 138, CY = 100, TUR = 5, ADIM = (BR - BL) / TUR;
+const KAYMA = 0.3, ON_KAYMA = KAYMA * (BB - BT) / 2;     // 3B sarmalda ön tel ortası bu kadar sağda
 
 function uc(ctx, x, y, dx, dy, boy = 13, renk = AKIM) {
   const n = Math.hypot(dx, dy) || 1; dx /= n; dy /= n;
@@ -159,23 +166,30 @@ function bobinTelleri(ctx, on) {
   }
   ctx.restore();
 }
-function mıknatıs(ctx, xm) {
+/** mod: "cizgi" yalnızca alan çizgileri (3B'den önce), "harf" yalnızca N/S harfleri (3B gövdenin üstünde), yoksa tümü (2B). */
+function mıknatıs(ctx, xm, mod) {
   const E = 46, H = 14;
   // alan çizgileri (N sağ uçtan çıkar, S sol uca girer)
+  if (mod !== "harf") {
   ctx.save(); ctx.strokeStyle = alfaRenk(MOR, 0.8); ctx.lineWidth = 2.4;
   for (const [h, c1] of [[34, 60], [58, 100]]) for (const s of [1, -1]) {
     ctx.beginPath(); ctx.moveTo(xm + E, CY + s * 6); ctx.bezierCurveTo(xm + E + c1, CY + s * h, xm - E - c1, CY + s * h, xm - E, CY + s * 6); ctx.stroke();
     uc(ctx, xm, CY + s * (h * 0.75 + 4), -1, 0, 12, MOR);
   }
   ctx.restore();
-  ctx.fillStyle = MAVI; ctx.fillRect(xm - E, CY - H, E, 2 * H); ctx.fillStyle = KIRMIZI; ctx.fillRect(xm, CY - H, E, 2 * H);
-  ctx.lineWidth = 2.5; ctx.strokeStyle = INK; ctx.strokeRect(xm - E, CY - H, 2 * E, 2 * H);
+  }
+  if (mod === "cizgi") return;
+  if (mod !== "harf") {
+    ctx.fillStyle = MAVI; ctx.fillRect(xm - E, CY - H, E, 2 * H); ctx.fillStyle = KIRMIZI; ctx.fillRect(xm, CY - H, E, 2 * H);
+    ctx.lineWidth = 2.5; ctx.strokeStyle = INK; ctx.strokeRect(xm - E, CY - H, 2 * E, 2 * H);
+  }
   yazi(ctx, "S", xm - E / 2, CY + 1, { kalin: true, hiza: "center", taban: "middle", renk: "#FFFFFF" });
   yazi(ctx, "N", xm + E / 2, CY + 1, { kalin: true, hiza: "center", taban: "middle", renk: "#FFFFFF" });
 }
-function galvanometre(ctx, ib) {
+function galvanometre(ctx, ib, boyutlu) {
   const bx = 235, by = 146, bw = 150, bh = 76, px = 310, py = 214;
-  yuvarlakDikdortgen(ctx, bx, by, bw, bh, 10); ctx.fillStyle = "#F5F6F7"; ctx.fill(); ctx.lineWidth = 3; ctx.strokeStyle = INK; ctx.stroke();
+  if (boyutlu) { yuvarlakDikdortgen(ctx, bx + 8, by + 7, bw - 16, bh - 12, 7); ctx.fillStyle = "rgba(255,255,255,0.94)"; ctx.fill(); }
+  else { yuvarlakDikdortgen(ctx, bx, by, bw, bh, 10); ctx.fillStyle = "#F5F6F7"; ctx.fill(); ctx.lineWidth = 3; ctx.strokeStyle = INK; ctx.stroke(); }
   ctx.save(); ctx.beginPath(); ctx.rect(bx + 3, by + 3, bw - 6, bh - 6); ctx.clip();
   ctx.lineWidth = 2.5; ctx.strokeStyle = alfaRenk(INK, 0.6);
   ctx.beginPath(); ctx.arc(px, py, 52, -Math.PI / 2 - 1.05, -Math.PI / 2 + 1.05); ctx.stroke();
@@ -196,7 +210,7 @@ function grafik(ctx, x0, y0, w, h, baslik, birim, deg, tMin, tMax, vMin, vMax, u
   const X = (t) => gx + ((t - tMin) / (tMax - tMin)) * gw, Y = (v) => gy + gh - ((v - vMin) / (vMax - vMin)) * gh;
   yazi(ctx, `${baslik} (${birim})`, x0 + 4, y0 + 10, { boyut: 20, kalin: true, renk, taban: "middle" });
   ctx.fillStyle = "#FFFFFF"; ctx.fillRect(gx, gy, gw, gh);
-  ctx.strokeStyle = RENK.izgara; ctx.lineWidth = 1; ctx.strokeRect(gx, gy, gw, gh);
+  ctx.strokeStyle = alfaRenk(IKINCIL, 0.45); ctx.lineWidth = 1; ctx.strokeRect(gx, gy, gw, gh);
   ctx.strokeStyle = alfaRenk(INK, 0.5); ctx.lineWidth = 1.5;
   if (vMin < 0) { ctx.beginPath(); ctx.moveTo(gx, Y(0)); ctx.lineTo(gx + gw, Y(0)); ctx.stroke(); }
   ctx.save(); ctx.beginPath(); ctx.rect(gx, gy, gw, gh); ctx.clip();
@@ -205,23 +219,34 @@ function grafik(ctx, x0, y0, w, h, baslik, birim, deg, tMin, tMax, vMin, vMax, u
   if (deg.length) { const [t, v] = deg[deg.length - 1]; ctx.fillStyle = renk; ctx.beginPath(); ctx.arc(X(t), Y(v), 5, 0, 7); ctx.fill(); }
   ctx.restore();
   // Eksen değerleri gerçek konumlarında: üst değer (ve eksi yarısı) ile 0
-  const ust = Math.min(vMax, Math.max(ustDeger, 0)), gri = { boyut: 20, hiza: "right", taban: "middle", renk: RENK.ikincil };
+  const ust = Math.min(vMax, Math.max(ustDeger, 0)), gri = { boyut: 20, hiza: "right", taban: "middle", renk: IKINCIL };
   ctx.strokeStyle = alfaRenk(INK, 0.2); ctx.lineWidth = 1; ctx.setLineDash([4, 4]);
   ctx.beginPath(); ctx.moveTo(gx, Y(ust)); ctx.lineTo(gx + gw, Y(ust)); if (vMin < 0) { ctx.moveTo(gx, Y(-ust)); ctx.lineTo(gx + gw, Y(-ust)); } ctx.stroke(); ctx.setLineDash([]);
   yazi(ctx, ustEtiket, gx - 4, Y(ust), gri); yazi(ctx, "0", gx - 4, Y(0), gri);
   if (vMin < 0) yazi(ctx, altEtiket, gx - 4, Y(-ust), gri);
-  yazi(ctx, "t (s)", x0 + w - 4, y0 + 10, { boyut: 20, hiza: "right", taban: "middle", renk: RENK.ikincil });
+  yazi(ctx, "t (s)", x0 + w - 4, y0 + 10, { boyut: 20, hiza: "right", taban: "middle", renk: IKINCIL });
 }
 
 /** g: { z, N, B0, phi, eps, egri, baslik, ana?, vurgu?, zGizle? } */
+/** g.lab: 3B laboratuvar (yoksa 2B). */
 export function cizSahne(ctx, w, h, g) {
   ctx.save(); ctx.lineCap = "round"; ctx.lineJoin = "round"; ctx.setLineDash([]);
+  const fon = ctx.createLinearGradient(0, 0, 0, h); fon.addColorStop(0, etema.ust); fon.addColorStop(1, etema.alt);
+  ctx.fillStyle = fon; ctx.fillRect(0, 0, w, h);
   const xm = X_MERKEZ + g.z * PX_M, ib = ibre(g.eps), akim = Math.abs(g.eps) < 0.005 ? 0 : g.eps < 0 ? 1 : -1;
   yazi(ctx, g.baslik, 12, 22, { kalin: true, taban: "middle" });
-  zenginYazi(ctx, `*N* = ${g.N} sarım`, 12, 48, { boyut: 20, renk: RENK.ikincil, taban: "middle" });
-  bobinTelleri(ctx, false);
-  mıknatıs(ctx, xm);
-  bobinTelleri(ctx, true);
+  zenginYazi(ctx, `*N* = ${g.N} sarım`, 12, 48, { boyut: 20, renk: IKINCIL, taban: "middle" });
+  if (g.lab) mıknatıs(ctx, xm, "cizgi");   // alan çizgileri 3B cisimlerin arkasında
+  const boyutlu = g.lab?.ciz(ctx, l3 => {
+    miknatis(l3, xm, CY, 92, 28, { derinlik: 24 });
+    sarmal(l3, BL, BR, CY, (BB - BT) / 2, TUR, { tel: 2.6, renk: 0x56657a, parlak: .5, kayma: KAYMA });
+    for (const x of [BL, BR]) kablo(l3, [[x, BB], [x, 150]], { r: 2 });
+    yuvarlakKutu(l3, 310, 184, 150, 76, 10, 22, 0xe9edf0, { z: -6, parlak: .3 });
+  });
+  if (!boyutlu) bobinTelleri(ctx, false);
+  if (!boyutlu) mıknatıs(ctx, xm);
+  else mıknatıs(ctx, xm, "harf");
+  if (!boyutlu) bobinTelleri(ctx, true);
   // bobin ucu kutupları (Lenz): akım varken sol uç yaklaşırken N, uzaklaşırken S
   if (akim !== 0) {
     const sol = akim > 0 ? "N" : "S", sag = akim > 0 ? "S" : "N";
@@ -231,22 +256,24 @@ export function cizSahne(ctx, w, h, g) {
       ctx.beginPath(); ctx.arc(x, 38, 15, 0, 7); ctx.fillStyle = ad === "N" ? KIRMIZI : MAVI; ctx.fill(); ctx.lineWidth = 2; ctx.strokeStyle = INK; ctx.stroke();
       yazi(ctx, ad, x, 39, { kalin: true, hiza: "center", taban: "middle", renk: "#FFFFFF" });
     }
-    for (const k of [0, 2, 4]) uc(ctx, BL + k * ADIM + ADIM * 0.75, CY, -akim * ADIM / 2, -akim * (BB - BT), 20);
+    for (const k of [0, 2, 4]) uc(ctx, BL + k * ADIM + ADIM * 0.75 + (boyutlu ? ON_KAYMA : 0), CY, -akim * ADIM / 2, -akim * (BB - BT), 20);
   }
-  ctx.lineWidth = 2; ctx.strokeStyle = alfaRenk(INK, 0.5); ctx.strokeRect(BL, BT, BR - BL, BB - BT);
-  // bobin ucundan galvanometreye teller (pil yok)
-  ctx.strokeStyle = INK; ctx.lineWidth = 4;
-  for (const x of [BL, BR]) { ctx.beginPath(); ctx.moveTo(x, BB); ctx.lineTo(x, 146); ctx.stroke(); }
-  galvanometre(ctx, ib);
+  if (!boyutlu) {
+    ctx.lineWidth = 2; ctx.strokeStyle = alfaRenk(INK, 0.5); ctx.strokeRect(BL, BT, BR - BL, BB - BT);
+    // bobin ucundan galvanometreye teller (pil yok)
+    ctx.strokeStyle = INK; ctx.lineWidth = 4;
+    for (const x of [BL, BR]) { ctx.beginPath(); ctx.moveTo(x, BB); ctx.lineTo(x, 146); ctx.stroke(); }
+  }
+  galvanometre(ctx, ib, boyutlu);
   // sol alt: akım yönü; sağ üst: okumalar
   const yaz = akim === 0 ? ["Akım yok", "(akı değişmiyor)"] : akim > 0 ? ["Soldan bakışta akım:", "saat yönünün tersi"] : ["Soldan bakışta akım:", "saat yönü"];
-  if (akim === 0) { yazi(ctx, yaz[0], 12, 176, { boyut: 20, kalin: true, renk: RENK.ikincil, taban: "middle" }); yazi(ctx, yaz[1], 12, 202, { boyut: 20, renk: RENK.ikincil, taban: "middle" }); }
+  if (akim === 0) { yazi(ctx, yaz[0], 12, 176, { boyut: 20, kalin: true, renk: IKINCIL, taban: "middle" }); yazi(ctx, yaz[1], 12, 202, { boyut: 20, renk: IKINCIL, taban: "middle" }); }
   else { yazi(ctx, yaz[0], 12, 176, { boyut: 20, renk: AKIM, kalin: true, taban: "middle" }); yazi(ctx, yaz[1], 12, 202, { boyut: 20, renk: AKIM, kalin: true, taban: "middle" }); }
   const gx = 410, gw = w - gx - 8;
-  yuvarlakDikdortgen(ctx, gx, 6, gw, 94, 12); ctx.fillStyle = RENK.yuzey; ctx.fill(); ctx.strokeStyle = g.vurgu ? RENK.vurgu : RENK.cizgi; ctx.lineWidth = g.vurgu ? 3 : 1.5; ctx.stroke();
+  yuvarlakDikdortgen(ctx, gx, 6, gw, 94, 12); ctx.fillStyle = "#FFFFFF"; ctx.fill(); ctx.strokeStyle = g.vurgu ? etema.soguk : etema.kalin; ctx.lineWidth = g.vurgu ? 3 : 1.5; ctx.stroke();
   zenginYazi(ctx, g.ana ?? `ε = ${nicelikTR(g.eps, "V", 2)}`, gx + gw / 2, 30, { boyut: 24, kalin: true, renk: MOR, hiza: "center", taban: "middle" });
   zenginYazi(ctx, g.ana2 ?? `Φ = ${nicelikTR(g.phi, "mWb", 2)}`, gx + gw / 2, 62, { boyut: 22, kalin: true, renk: INK, hiza: "center", taban: "middle" });
-  yazi(ctx, g.alt ?? (Math.abs(g.eps) < 0.005 ? "ibre sıfırda" : g.eps < 0 ? "ibre sağa" : "ibre sola"), gx + gw / 2, 86, { boyut: 20, renk: RENK.ikincil, hiza: "center", taban: "middle" });
+  yazi(ctx, g.alt ?? (Math.abs(g.eps) < 0.005 ? "ibre sıfırda" : g.eps < 0 ? "ibre sağa" : "ibre sola"), gx + gw / 2, 86, { boyut: 20, renk: IKINCIL, hiza: "center", taban: "middle" });
   // iki zaman grafiği
   const e = g.egri, Tn = (n) => sayiTR(n, 1);
   const em = e.olcekMaks ?? e.epsMax * 1.15;
@@ -257,5 +284,5 @@ export function cizSahne(ctx, w, h, g) {
 
 export function ciz(ctx, w, h, durum) {
   const a = anlik(durum), s = a.s;
-  cizSahne(ctx, w, h, { z: a.z, N: s.N, B0: s.B0, phi: a.phi, eps: a.eps, egri: a.egri, baslik: s.yon === 2 ? "Mıknatısı sürükleyin" : s.yon === 0 ? "Mıknatıs yaklaşıyor" : "Mıknatıs uzaklaşıyor" });
+  cizSahne(ctx, w, h, { z: a.z, N: s.N, B0: s.B0, phi: a.phi, eps: a.eps, egri: a.egri, baslik: s.yon === 2 ? "Mıknatısı sürükleyin" : s.yon === 0 ? "Mıknatıs yaklaşıyor" : "Mıknatıs uzaklaşıyor", lab: durum.lab });
 }

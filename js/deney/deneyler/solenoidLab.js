@@ -5,6 +5,7 @@
 import { nicelikTR } from "../../anim/cizim.js";
 import { ayarSik } from "../oturum.js";
 import { alan, cizSahne } from "../../simulasyonlar/solenoidLab.js";
+export { ekSahneKur } from "../../anim/elektrik3d.js";      // görünüş: düzenek 3B (Enerji deneyleri gibi)
 
 const NS = " ";
 const BASLAMA = 0.2, YUKSELME_SONU = 1.2, OTURMA = 1.5;
@@ -68,7 +69,7 @@ export function durum(ayar, zaman) {
   return { zaman: t, oturdu: t >= OTURMA - 1e-9, pay, B: k.B * pay };
 }
 
-export function sahne(ctx, w, h, { ayar, zaman = null, okuma = null }) {
+export function sahne(ctx, w, h, { ayar, zaman = null, okuma = null, lab = null }) {
   const k = kurulum(ayar);
   const basladi = zaman !== null;
   const d = durum(ayar, zaman ?? 0);
@@ -81,5 +82,6 @@ export function sahne(ctx, w, h, { ayar, zaman = null, okuma = null }) {
   cizSahne(ctx, w, h, {
     I: k.I, N: k.N, l: k.l, cekirdek: false, solda: false, B: k.B, vurgu,
     ana: "*B* = " + gosterge, anaRenk: basladi ? MOR : "#151B26", alt: "alan ölçer",
+    lab,
   });
 }

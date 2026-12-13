@@ -5,6 +5,7 @@
 import { nicelikTR } from "../../anim/cizim.js";
 import { ayarSik } from "../oturum.js";
 import { kuvvet, cizSahne } from "../../simulasyonlar/wireForceLab.js";
+export { ekSahneKur } from "../../anim/elektrik3d.js";      // görünüş: düzenek 3B (Enerji deneyleri gibi)
 
 const NS = " ";
 const BASLAMA = 0.2, YUKSELME_SONU = 1.2, OTURMA = 1.5;
@@ -69,7 +70,7 @@ export function durum(ayar, zaman) {
   return { zaman: t, oturdu: t >= OTURMA - 1e-9, pay, F: k.F * pay };
 }
 
-export function sahne(ctx, w, h, { ayar, zaman = null, okuma = null }) {
+export function sahne(ctx, w, h, { ayar, zaman = null, okuma = null, lab = null }) {
   const k = kurulum(ayar);
   const basladi = zaman !== null;
   const d = durum(ayar, zaman ?? 0);
@@ -79,5 +80,5 @@ export function sahne(ctx, w, h, { ayar, zaman = null, okuma = null }) {
   else if (!d.oturdu) gosterge = nicelikTR(d.F, "N", 4);
   else if (okunan != null && Number.isFinite(okunan)) { gosterge = nicelikTR(okunan, "N", 4); vurgu = true; }
   else gosterge = "…";
-  cizSahne(ctx, w, h, { ...k, p: basladi ? d.pay : 0, vurgu, ana: gosterge, anaRenk: basladi ? KIRMIZI : "#151B26", alt: "dinamometre" });
+  cizSahne(ctx, w, h, { ...k, p: basladi ? d.pay : 0, vurgu, ana: gosterge, anaRenk: basladi ? KIRMIZI : "#151B26", alt: "dinamometre", lab });
 }

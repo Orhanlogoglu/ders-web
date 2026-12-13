@@ -6,7 +6,11 @@
 //  * Çıkarken akı azalır → indüksiyon alanı ⊗ → akım saat yönünde (SY). Alandaki kenar sol kenardır; SY'de sol kenarda
 //    akım +y. F = (+y)×(−z) = −x → sola, harekete zıt (çerçeveyi içeri çeker).
 //  * Tamamen içerideyken akı sabit: akım ve kuvvet yok.
-import { RENK, yazi, yumusat, alfaRenk, ok as okCiz, pencere, etiket, yuvarlakDikdortgen, sinirla } from "../anim/cizim.js";
+// Görünüş (Enerji ünitesi stili): bakır tel çerçeve 3B laboratuvarda (elektrik3d.js); alan bölgesi, ⊗ işaretleri, akıyı
+//   gösteren gölge, akım/kuvvet/hız okları ve yazılar 2B. WebGL yoksa 2B.
+import { yazi as yaziHam, yumusat, alfaRenk, ok as okCiz, pencere } from "../anim/cizim.js";
+import { etema, R3, kablo } from "../anim/elektrik3d.js";
+export { ekSahneKur } from "../anim/elektrik3d.js";
 
 export const fazlar = [
   { name: "outside", duration: 2.4 },
@@ -71,7 +75,8 @@ export function durum(kare) {
 }
 
 // ---------- Çizim ----------
-const MOR = RENK.elektrik, INK = RENK.ink, AKIM = RENK.dogru;
+const MOR = etema.alan, INK = etema.yazi, AKIM = etema.yesil;
+const yazi = (ctx, m, x, y, s = {}) => yaziHam(ctx, m, x, y, { renk: INK, ...s });
 const YC = 200, YT = YC - CERCEVE / 2, YB = YC + CERCEVE / 2;
 
 function uc(ctx, x, y, dx, dy, boy = 13, renk = MOR) {
@@ -95,11 +100,22 @@ function alanBolgesi(ctx) {
 }
 
 /** Çerçeve: akı alanı (alandaki kısım) gölgelenir, tel, akım okları (akim: +1 SYT, −1 SY, 0 yok), kuvvet oku. */
-function cerceve(ctx, xl, akim, k, v, alfa, cokluYazi) {
+function akiGolgesi(ctx, xl, alfa) {
+  const a0 = Math.max(xl, ALAN.x0), a1 = Math.min(xl + CERCEVE, ALAN.x1);
+  if (a1 > a0) { ctx.save(); ctx.globalAlpha = alfa; ctx.fillStyle = alfaRenk(MOR, 0.2); ctx.fillRect(a0, YT, a1 - a0, CERCEVE); ctx.restore(); }
+}
+/** 3B bakır çerçeve (kare tel halka). */
+function cerceve3(g, xl, alfa) {
+  const xr = xl + CERCEVE;
+  kablo(g, [[xl, YT], [xr, YT], [xr, YB], [xl, YB], [xl, YT]], { r: 3.4, renk: R3.bakir, parlak: .75, a: alfa });
+}
+function cerceve(ctx, xl, akim, k, v, alfa, boyutlu) {
   ctx.save(); ctx.globalAlpha = alfa;
-  const xr = xl + CERCEVE, a0 = Math.max(xl, ALAN.x0), a1 = Math.min(xr, ALAN.x1);
-  if (a1 > a0) { ctx.fillStyle = alfaRenk(MOR, 0.2); ctx.fillRect(a0, YT, a1 - a0, CERCEVE); }
-  ctx.lineWidth = 6; ctx.strokeStyle = INK; ctx.lineJoin = "round"; ctx.strokeRect(xl, YT, CERCEVE, CERCEVE);
+  const xr = xl + CERCEVE;
+  if (!boyutlu) {
+    akiGolgesi(ctx, xl, 1);
+    ctx.lineWidth = 6; ctx.strokeStyle = INK; ctx.lineJoin = "round"; ctx.strokeRect(xl, YT, CERCEVE, CERCEVE);
+  }
   if (akim !== 0) {
     // SYT: üst kenar sola, sol kenar aşağı, alt kenar sağa, sağ kenar yukarı (ekranda); SY ters
     const s = akim;
@@ -108,39 +124,45 @@ function cerceve(ctx, xl, akim, k, v, alfa, cokluYazi) {
   }
   if (k.kenar) {
     const ex = k.kenar === "sag" ? xr : xl, L = 56;
-    okCiz(ctx, ex, YC + 28, ex + k.fx * L, YC + 28, { renk: RENK.kuvvet, kalinlik: 7 });
-    yazi(ctx, "F", ex + k.fx * L / 2, YC + 6, { kalin: true, hiza: "center", taban: "middle", renk: RENK.kuvvet });
+    okCiz(ctx, ex, YC + 28, ex + k.fx * L, YC + 28, { renk: etema.kuvvet, kalinlik: 7 });
+    yazi(ctx, "F", ex + k.fx * L / 2, YC + 6, { kalin: true, hiza: "center", taban: "middle", renk: etema.kuvvet });
   }
   if (v > 0) {
-    okCiz(ctx, xl + CERCEVE / 2 - 28, 330, xl + CERCEVE / 2 + 28, 330, { renk: RENK.hiz, kalinlik: 5 });
-    yazi(ctx, "v", xl + CERCEVE / 2 + 44, 330, { kalin: true, hiza: "center", taban: "middle", renk: RENK.hiz });
+    okCiz(ctx, xl + CERCEVE / 2 - 28, 330, xl + CERCEVE / 2 + 28, 330, { renk: etema.hiz, kalinlik: 5 });
+    yazi(ctx, "v", xl + CERCEVE / 2 + 44, 330, { kalin: true, hiza: "center", taban: "middle", renk: etema.hiz });
   }
   ctx.restore();
 }
 
-export function ciz(ctx, w, h, kare) {
+export function ciz(ctx, w, h, kare, baslangic, ortam, alan, lab) {
   const d = durum(kare);
   ctx.save();
+  const bg = ctx.createLinearGradient(w / 2, 0, w / 2, h); bg.addColorStop(0, etema.ust); bg.addColorStop(1, etema.alt);
+  ctx.fillStyle = bg; ctx.fillRect(0, 0, w, h);
   alanBolgesi(ctx);
   // gösterge
   capraz(ctx, 316, 370, 9, MOR); yazi(ctx, "düzgün manyetik alan (içe)", 332, 370, { taban: "middle" });
 
   const ozet = kare.ilerleme("summary"), ozetteMi = kare.indeks === kare.fazlar.findIndex((f) => f.name === "summary");
+  const g = yumusat(pencere(ozet, 0, 0.35)), xg = 130, xc = 400;
+  // 3B çerçeve(ler): akı gölgesi telin altında kalsın diye önce
+  const cerceveler = ozetteMi ? [[xg, g], [xc, g]] : [[d.xl, 1]];
+  if (lab) for (const [x, a] of cerceveler) akiGolgesi(ctx, x, a);
+  const boyutlu = lab?.ciz(ctx, l3 => { for (const [x, a] of cerceveler) cerceve3(l3, x, a); });
+
   if (!ozetteMi) {
-    cerceve(ctx, d.xl, d.kuvvet.akim, d.kuvvet, d.v, 1);
+    cerceve(ctx, d.xl, d.kuvvet.akim, d.kuvvet, d.v, 1, boyutlu);
     // durum yazıları (sol üst)
     const akiYazi = d.ad === "outside" ? "yok" : d.aki > 0 ? "artıyor" : d.aki < 0 ? "azalıyor" : "sabit";
     const akimYazi = d.kuvvet.akim > 0 ? "saat yönünün tersi" : d.kuvvet.akim < 0 ? "saat yönünde" : "yok";
     const kuvvYazi = d.kuvvet.fx !== 0 ? "harekete zıt" : "yok";
     yazi(ctx, `Akı: ${akiYazi}`, 16, 26, { kalin: true, taban: "middle" });
-    yazi(ctx, `Akım: ${akimYazi}`, 16, 52, { kalin: true, taban: "middle", renk: d.kuvvet.akim ? AKIM : RENK.ikincilYazi });
-    yazi(ctx, `Kuvvet: ${kuvvYazi}`, 16, 78, { kalin: true, taban: "middle", renk: d.kuvvet.fx ? RENK.kuvvet : RENK.ikincilYazi });
+    yazi(ctx, `Akım: ${akimYazi}`, 16, 52, { kalin: true, taban: "middle", renk: d.kuvvet.akim ? AKIM : etema.ikincil });
+    yazi(ctx, `Kuvvet: ${kuvvYazi}`, 16, 78, { kalin: true, taban: "middle", renk: d.kuvvet.fx ? etema.kuvvet : etema.ikincil });
   } else {
-    const g = yumusat(pencere(ozet, 0, 0.35));
     // iki an: girerken (sağ kenar alanda) ve çıkarken (sol kenar alanda)
-    const xg = 130, xc = 400;
-    cerceve(ctx, xg, 1, kuvvet(xg, 1), HIZ, g);
-    cerceve(ctx, xc, -1, kuvvet(xc, 1), HIZ, g);
+    cerceve(ctx, xg, 1, kuvvet(xg, 1), HIZ, g, boyutlu);
+    cerceve(ctx, xc, -1, kuvvet(xc, 1), HIZ, g, boyutlu);
     ctx.save(); ctx.globalAlpha = g;
     yazi(ctx, "girerken", xg + 50, 26, { kalin: true, hiza: "center", taban: "middle" });
     yazi(ctx, "çıkarken", xc + 50, 26, { kalin: true, hiza: "center", taban: "middle" });

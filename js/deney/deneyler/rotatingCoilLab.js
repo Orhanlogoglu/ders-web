@@ -5,6 +5,7 @@
 import { nicelikTR } from "../../anim/cizim.js";
 import { ayarSik } from "../oturum.js";
 import { gerilimMaks, omega, cizSahne } from "../../simulasyonlar/rotatingCoilLab.js";
+export { ekSahneKur } from "../../anim/elektrik3d.js";      // görünüş: düzenek 3B (Enerji deneyleri gibi)
 
 const NS = " ";
 export const tanim = {
@@ -62,7 +63,7 @@ export function olc(ayar) { const k = kurulum(ayar); return { emax: k.emax, ett:
 export function turet(degerler) { return { emax: degerler.emax, ett: 2 * degerler.emax }; }
 export function sure(ayar) { return Math.min(4, Math.max(1, 2 / kurulum(ayar).f)); }
 
-export function sahne(ctx, w, h, { ayar, zaman = null, okuma = null }) {
+export function sahne(ctx, w, h, { ayar, zaman = null, okuma = null, lab = null }) {
   const k = kurulum(ayar), basladi = zaman !== null, T = sure(ayar);
   const t = basladi ? Math.min(zaman, T) : 0, bitti = basladi && zaman >= T - 1e-9;
   const theta = basladi ? omega(k.f) * t : 0;
@@ -70,5 +71,5 @@ export function sahne(ctx, w, h, { ayar, zaman = null, okuma = null }) {
   const g = { ...k, theta, izTheta: bitti ? 4 * Math.PI : basladi ? Math.max(iz, 1e-4) : 1e-4 };
   if (!basladi) Object.assign(g, { ana: "ε_maks = —", ana2: "ε_tt = —", alt: "ölçüm bekliyor", durumYazi: " " });
   else if (bitti && okuma?.emax != null) Object.assign(g, { ana: `ε_maks = ${nicelikTR(okuma.emax, "V", 3)}`, ana2: `ε_tt = ${nicelikTR(okuma.ett, "V", 3)}`, alt: "ölçüm tamam", vurgu: true });
-  cizSahne(ctx, w, h, g);
+  cizSahne(ctx, w, h, { ...g, lab });
 }

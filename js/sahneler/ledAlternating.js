@@ -9,7 +9,12 @@
 //    "A-yönlü emk" e = −(ω/ω₀)·sinθ·(N/N₀); e > 0 → A, e < 0 → B. θ ∈ (π, 2π) (N altta, bobine yaklaşıyor): A; θ ∈ (0, π): B.
 //  * ε ∝ N·ω (sarım sayısı ve dönme hızı iki katına çıkınca tepe emk 2 katı). LED eşik gerilimi: parlaklık b = sınır((|e| − 0,15)/2): |e| = 1 → 0,43; |e| = 2 → 0,93.
 //  * Tek LED: yalnız e > 0 yarım dalgasında iletir (LED bir diyottur: tek yönlü).
-import { RENK, yazi, alfaRenk, etiket, yuvarlakDikdortgen, sinirla, pencere, yumusat, karistir } from "../anim/cizim.js";
+// Görünüş (Enerji ünitesi stili): çubuk mıknatıs, makara gövdesi ve sarmal tel, devre telleri, düğüm noktaları ve LED gövdeleri
+//   (sembol biçiminde üçgen + katot çubuğu; yanınca ışır) 3B laboratuvarda (elektrik3d.js); LED parıltısı ve ışık okları, akım
+//   noktaları, N/S harfleri, grafik ve yazılar 2B. WebGL yoksa 2B.
+import { yazi as yaziHam, alfaRenk, etiket as etiketHam, yuvarlakDikdortgen, sinirla, pencere, yumusat, karistir } from "../anim/cizim.js";
+import { etema, R3, donukKutu, sarmal, kablo, prizma } from "../anim/elektrik3d.js";
+export { ekSahneKur } from "../anim/elektrik3d.js";
 
 export const fazlar = [
   { name: "approach", duration: 4.0 },
@@ -33,7 +38,9 @@ export function hangiLed(e, ledB = true) { return e > ESIK ? "A" : e < -ESIK && 
 export const akiDonen = (theta) => Math.cos(theta);
 
 // ---------- Geometri ve renk ----------
-const KIRMIZI = "#D32F2F", YESIL = "#1B9E4B", MAVI = "#0066E6", AKIM = "#B8620A", INK = RENK.ink;
+const KIRMIZI = etema.kuvvet, YESIL = "#1F8A4C", MAVI = etema.guney, AKIM = etema.akim, INK = etema.yazi;
+const yazi = (ctx, m, x, y, s = {}) => yaziHam(ctx, m, x, y, { renk: INK, ...s });
+const etiket = (ctx, m, x, y, s = {}) => etiketHam(ctx, m, x, y, { renk: INK, ...s });
 const CY = 100;                       // mıknatıs ve bobin ekseni
 const BOB_X0 = 322, BOB_X1 = 458, BOB_Y0 = 66, BOB_Y1 = 134;
 const RAIL_L = 300, RAIL_R = 482, YA = 215, YB = 290, MX = 390;
@@ -66,11 +73,13 @@ export function durum(kare, ortam) {
 }
 
 // ---------- Çizim ----------
-function cubuk(ctx, cx, cy, aci, alfa = 1) {
+function cubuk(ctx, cx, cy, aci, alfa = 1, boyutlu = false) {
   ctx.save(); ctx.globalAlpha *= alfa; ctx.translate(cx, cy); ctx.rotate(-aci);       // aci: N ucu yönü (matematik, saat yönünün tersi)
   const L = 46, H = 15;
-  ctx.fillStyle = KIRMIZI; ctx.fillRect(0, -H, L, 2 * H); ctx.fillStyle = MAVI; ctx.fillRect(-L, -H, L, 2 * H);
-  ctx.lineWidth = 2.5; ctx.strokeStyle = INK; ctx.strokeRect(-L, -H, 2 * L, 2 * H);
+  if (!boyutlu) {
+    ctx.fillStyle = KIRMIZI; ctx.fillRect(0, -H, L, 2 * H); ctx.fillStyle = MAVI; ctx.fillRect(-L, -H, L, 2 * H);
+    ctx.lineWidth = 2.5; ctx.strokeStyle = INK; ctx.strokeRect(-L, -H, 2 * L, 2 * H);
+  }
   ctx.restore();
   yazi(ctx, "N", cx + Math.cos(aci) * 24, cy - Math.sin(aci) * 24, { boyut: 20, kalin: true, hiza: "center", taban: "middle", renk: "#FFFFFF" });
   yazi(ctx, "S", cx - Math.cos(aci) * 24, cy + Math.sin(aci) * 24, { boyut: 20, kalin: true, hiza: "center", taban: "middle", renk: "#FFFFFF" });
@@ -82,8 +91,9 @@ function bobin(ctx, N) {
   for (let i = 0; i < n; i++) { const x = BOB_X0 + 6 + ((BOB_X1 - BOB_X0 - 24) * (n === 1 ? 0 : i)) / Math.max(1, n - 1); ctx.beginPath(); ctx.moveTo(x, BOB_Y0 + 4); ctx.lineTo(x + 12, BOB_Y1 - 4); ctx.stroke(); }
 }
 /** LED simgesi: üçgen (anot → katot yönünde sivri) + çubuk; yon +1: sağa, −1: sola. */
-function led(ctx, cx, cy, yon, renk, parlak, ad) {
+function led(ctx, cx, cy, yon, renk, parlak, ad, boyutlu = false) {
   const s = 18;
+  if (boyutlu) { ledIsik(ctx, cx, cy, s, renk, parlak); return; }
   ctx.save();
   if (parlak > 0.02) { ctx.shadowColor = renk; ctx.shadowBlur = 8 + 40 * parlak; }
   ctx.beginPath();
@@ -93,6 +103,10 @@ function led(ctx, cx, cy, yon, renk, parlak, ad) {
   ctx.lineWidth = 3; ctx.strokeStyle = INK; ctx.lineJoin = "round";
   ctx.beginPath(); ctx.moveTo(cx - yon * s, cy - s); ctx.lineTo(cx - yon * s, cy + s); ctx.lineTo(cx + yon * s, cy); ctx.closePath(); ctx.stroke();
   ctx.beginPath(); ctx.moveTo(cx + yon * s, cy - s); ctx.lineTo(cx + yon * s, cy + s); ctx.stroke();
+  ledIsik(ctx, cx, cy, s, renk, parlak);
+}
+/** LED'in ışık okları (2B, gövdenin üstünde). */
+function ledIsik(ctx, cx, cy, s, renk, parlak) {
   if (parlak > 0.1) {                             // ışık okları
     ctx.strokeStyle = renk; ctx.lineWidth = 3; ctx.lineCap = "round";
     for (const dx of [-8, 8]) { const x0 = cx + dx, y0 = cy - s - 6, uz = 8 + 12 * parlak; ctx.beginPath(); ctx.moveTo(x0, y0); ctx.lineTo(x0 + 4, y0 - uz); ctx.stroke(); }
@@ -125,8 +139,8 @@ function grafik(ctx, d, ortam, alfa) {
   if (!(alfa > 0.01)) return;
   ctx.save(); ctx.globalAlpha *= alfa;
   const x0 = 10, y0 = 190, w = 280, h = 196, ay = y0 + h / 2 + 2;
-  yuvarlakDikdortgen(ctx, x0, y0, w, h, 10); ctx.fillStyle = "#FFFFFF"; ctx.fill(); ctx.lineWidth = 1.5; ctx.strokeStyle = RENK.cizgi; ctx.stroke();
-  ctx.strokeStyle = RENK.izgara; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.moveTo(x0 + 8, ay); ctx.lineTo(x0 + w - 8, ay); ctx.stroke();
+  yuvarlakDikdortgen(ctx, x0, y0, w, h, 10); ctx.fillStyle = "#FFFFFF"; ctx.fill(); ctx.lineWidth = 1.5; ctx.strokeStyle = etema.kalin; ctx.stroke();
+  ctx.strokeStyle = alfaRenk(etema.ikincil, 0.45); ctx.lineWidth = 1.5; ctx.beginPath(); ctx.moveTo(x0 + 8, ay); ctx.lineTo(x0 + w - 8, ay); ctx.stroke();
   yazi(ctx, "A yanar", x0 + 12, y0 + 20, { boyut: 20, kalin: true, renk: KIRMIZI, taban: "middle" });
   yazi(ctx, "B yanar", x0 + 12, y0 + h - 18, { boyut: 20, kalin: true, renk: d.ledB ? YESIL : "#9AA2AB", taban: "middle" });
   const T = 3.0, gx0 = x0 + 14, gw = w - 28, olc = 28;
@@ -150,39 +164,81 @@ function grafik(ctx, d, ortam, alfa) {
   ctx.restore();
 }
 
-export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
+// ---------- 3B ----------
+const tamRenk = (a, b, t) => [16, 8, 0].reduce((r, k) => r | (Math.round(karistir((a >> k) & 255, (b >> k) & 255, t)) << k), 0);
+/** LED gövdesi: sembol biçiminde saydamımsı üçgen (anot → katot sivri) ve katot çubuğu; parlak → ışıma. */
+function led3(g, cx, cy, yon, renk, parlak, a) {
+  const s = 18;
+  const govde = prizma(g, cx, cy, [[-yon * s, -s], [-yon * s, s], [yon * s, 0]], 14, tamRenk(0xf1f3f5, renk, 0.3 + 0.7 * parlak), { a: a * (.88 + .12 * parlak), z: 2, parlak: .9, ad: yon > 0 ? "ledSag" : "ledSol" });
+  if (govde && parlak > 0.02) govde.material.emissive.set(renk).multiplyScalar(.75 * parlak);
+  g.kutu(cx + yon * s, cy, 2, 4, 2 * s + 2, 16, 0x3c4656, a, .5);
+}
+function cisimler3(g, d, N, bA, bB, mx, aci) {
+  // mıknatıs (ekran düzleminde döner)
+  const c = Math.cos(aci), s = Math.sin(aci);
+  donukKutu(g, mx + c * 23, CY - s * 23, 46, 30, 26, -aci, R3.kuzey, { parlak: .3 });
+  donukKutu(g, mx - c * 23, CY + s * 23, 46, 30, 26, -aci, R3.guney, { parlak: .3 });
+  // makara gövdesi ve sarımlar
+  g.sil((BOB_X0 + BOB_X1) / 2, CY, 0, 26, BOB_X1 - BOB_X0, 0xe9edf0, 1, .3).rotation.z = Math.PI / 2;
+  for (const x of [BOB_X0, BOB_X1]) g.sil(x, CY, 0, 34, 4, 0xd5dbe0, 1, .3).rotation.z = Math.PI / 2;
+  const n = Math.round(N);
+  sarmal(g, BOB_X0 + 8, BOB_X1 - 8, CY, 30, n, { tel: n > 8 ? 2 : 2.6, kayma: .25 });
+  // devre telleri ve düğümler
+  const bGor = d.ledB ? 1 : d.bGor;
+  kablo(g, [[BOB_X0 + 8, 128], [RAIL_L, 128], [RAIL_L, YA], [RAIL_R, YA], [RAIL_R, 128], [BOB_X1 - 8, 128]]);
+  kablo(g, [[RAIL_L, YA], [RAIL_L, YB], [RAIL_R, YB], [RAIL_R, YA]], { a: bGor });
+  for (const [x, y] of [[RAIL_L, YA], [RAIL_R, YA]]) g.top(x, y, 0, 4.6, R3.koyu, 1, .5);
+  for (const [x, y] of [[RAIL_L, YB], [RAIL_R, YB]]) g.top(x, y, 0, 4.6, R3.koyu, bGor, .5);
+  led3(g, MX, YA, 1, 0xd83a3a, bA, 1);
+  led3(g, MX, YB, -1, 0x22a659, bB, bGor);
+}
+
+export function ciz(ctx, w, h, kare, baslangic, ortam, alan, lab) {
   const d = durum(kare, ortam), idx = d.idx;
-  ctx.fillStyle = "#F7F9FC"; ctx.fillRect(0, 0, w, h);
+  const bg = ctx.createLinearGradient(w / 2, 0, w / 2, h); bg.addColorStop(0, etema.ust); bg.addColorStop(1, etema.alt);
+  ctx.fillStyle = bg; ctx.fillRect(0, 0, w, h);
   ctx.setLineDash([]);
 
   const donuyor = d.donuyor;
   const bA = d.e > 0 ? parlaklik(d.e) : 0;
   const bB = d.ledB && d.e < 0 ? parlaklik(d.e) : 0;
   const A = bA > 0 ? 1 : 0, B = bB > 0 ? 1 : 0;
+  const N = idx === 4 ? d.Nf * 6 : idx > 4 ? 12 : 6;
+  const mx = donuyor ? MIKX_DONEN : d.x, aci = donuyor ? d.theta : 0;
+
+  // 3B: LED parıltısı gövdenin arkasında
+  if (lab) for (const [y, renk, b, a] of [[YA, KIRMIZI, bA, 1], [YB, YESIL, bB, d.ledB ? 1 : d.bGor]]) {
+    if (!(b > 0.02)) continue;
+    const r = 26 + 40 * b, gr = ctx.createRadialGradient(MX, y, 4, MX, y, r);
+    gr.addColorStop(0, alfaRenk(renk, 0.55 * b * a)); gr.addColorStop(1, alfaRenk(renk, 0));
+    ctx.fillStyle = gr; ctx.beginPath(); ctx.arc(MX, y, r, 0, 7); ctx.fill();
+  }
+  const boyutlu = lab?.ciz(ctx, g => cisimler3(g, d, N, bA, bB, mx, aci));
 
   // mıknatıs
-  if (donuyor) cubuk(ctx, MIKX_DONEN, CY, d.theta); else cubuk(ctx, d.x, CY, 0);
+  cubuk(ctx, mx, CY, aci, 1, boyutlu);
 
   // bobin (+ sol uç kutbu)
-  const N = idx === 4 ? d.Nf * 6 : idx > 4 ? 12 : 6;
-  bobin(ctx, N);
+  if (!boyutlu) bobin(ctx, N);
   if (d.e !== 0 && Math.abs(d.e) > ESIK) {
     const sol = d.e > 0 ? "N" : "S";
     etiket(ctx, `bobinin sol ucu ${sol}`, 400, 40, { renk: sol === "N" ? KIRMIZI : MAVI, sinirW: w });
   }
 
   // devre: teller
-  tel(ctx, [[BOB_X0, 128], [RAIL_L, 128], [RAIL_L, YA]]); tel(ctx, [[BOB_X1, 128], [RAIL_R, 128], [RAIL_R, YA]]);
-  tel(ctx, [[RAIL_L, YA], [RAIL_R, YA]]);
-  // LED-B dalı (tek LED evresinde kaybolur); iki dal yalnız raylarla bobine bağlı, aralarında başka bağlantı yok
-  ctx.save(); ctx.globalAlpha *= d.ledB ? 1 : d.bGor;
-  tel(ctx, [[RAIL_L, YA], [RAIL_L, YB], [RAIL_R, YB], [RAIL_R, YA]]);
-  ctx.restore();
-  for (const [x, y] of [[RAIL_L, YA], [RAIL_R, YA], [RAIL_L, YB], [RAIL_R, YB]]) { if (y === YB && !d.ledB && d.bGor < 0.05) continue; ctx.beginPath(); ctx.arc(x, y, 5, 0, 7); ctx.fillStyle = INK; ctx.fill(); }
+  if (!boyutlu) {
+    tel(ctx, [[BOB_X0, 128], [RAIL_L, 128], [RAIL_L, YA]]); tel(ctx, [[BOB_X1, 128], [RAIL_R, 128], [RAIL_R, YA]]);
+    tel(ctx, [[RAIL_L, YA], [RAIL_R, YA]]);
+    // LED-B dalı (tek LED evresinde kaybolur); iki dal yalnız raylarla bobine bağlı, aralarında başka bağlantı yok
+    ctx.save(); ctx.globalAlpha *= d.ledB ? 1 : d.bGor;
+    tel(ctx, [[RAIL_L, YA], [RAIL_L, YB], [RAIL_R, YB], [RAIL_R, YA]]);
+    ctx.restore();
+    for (const [x, y] of [[RAIL_L, YA], [RAIL_R, YA], [RAIL_L, YB], [RAIL_R, YB]]) { if (y === YB && !d.ledB && d.bGor < 0.05) continue; ctx.beginPath(); ctx.arc(x, y, 5, 0, 7); ctx.fillStyle = INK; ctx.fill(); }
+  }
 
   // LED'ler
-  led(ctx, MX, YA, 1, KIRMIZI, bA, "A");
-  ctx.save(); ctx.globalAlpha *= d.ledB ? 1 : d.bGor; led(ctx, MX, YB, -1, YESIL, bB, "B"); ctx.restore();
+  led(ctx, MX, YA, 1, KIRMIZI, bA, "A", boyutlu);
+  ctx.save(); ctx.globalAlpha *= d.ledB ? 1 : d.bGor; led(ctx, MX, YB, -1, YESIL, bB, "B", boyutlu); ctx.restore();
   yazi(ctx, "LED-A", RAIL_R + 12, YA, { boyut: 20, kalin: true, renk: KIRMIZI, taban: "middle" });
   ctx.save(); ctx.globalAlpha *= d.ledB ? 1 : d.bGor; yazi(ctx, "LED-B", RAIL_R + 12, YB, { boyut: 20, kalin: true, renk: YESIL, taban: "middle" }); ctx.restore();
 

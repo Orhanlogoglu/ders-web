@@ -5,6 +5,7 @@
 import { nicelikTR } from "../../anim/cizim.js";
 import { ayarSik } from "../oturum.js";
 import { aki, kosinus, uc3, cizSahne } from "../../simulasyonlar/fluxLab.js";
+export { ekSahneKur } from "../../anim/elektrik3d.js";      // görünüş: düzenek 3B (Enerji deneyleri gibi)
 
 const NS = " ";
 const BASLAMA = 0.2, YUKSELME_SONU = 1.2, OTURMA = 1.5;
@@ -70,7 +71,7 @@ export function durum(ayar, zaman) {
   return { zaman: t, oturdu: t >= OTURMA - 1e-9, pay, phi: k.phi * pay };
 }
 
-export function sahne(ctx, w, h, { ayar, zaman = null, okuma = null }) {
+export function sahne(ctx, w, h, { ayar, zaman = null, okuma = null, lab = null }) {
   const k = kurulum(ayar);
   const basladi = zaman !== null;
   const d = durum(ayar, zaman ?? 0);
@@ -84,5 +85,6 @@ export function sahne(ctx, w, h, { ayar, zaman = null, okuma = null }) {
   cizSahne(ctx, w, h, {
     B: k.B, A: k.A, teta: k.teta, phi: k.phi, vurgu,
     ana: "*Φ* = " + gosterge, anaRenk: basladi ? MOR_KOYU : "#151B26", alt: "akı ölçer",
+    lab,
   });
 }

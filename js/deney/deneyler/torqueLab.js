@@ -5,6 +5,7 @@
 import { nicelikTR } from "../../anim/cizim.js";
 import { ayarSik } from "../oturum.js";
 import { moment, kuvvet, cizSahne } from "../../simulasyonlar/torqueLab.js";
+export { ekSahneKur } from "../../anim/elektrik3d.js";      // görünüş: düzenek 3B (Enerji deneyleri gibi)
 
 const NS = " ";
 const BASLAMA = 0.2, YUKSELME_SONU = 1.2, OTURMA = 1.5;
@@ -70,7 +71,7 @@ export function durum(ayar, zaman) {
   return { zaman: t, oturdu: t >= OTURMA - 1e-9, pay, tau: k.tau * pay };
 }
 
-export function sahne(ctx, w, h, { ayar, zaman = null, okuma = null }) {
+export function sahne(ctx, w, h, { ayar, zaman = null, okuma = null, lab = null }) {
   const k = kurulum(ayar);
   const basladi = zaman !== null;
   const d = durum(ayar, zaman ?? 0);
@@ -83,5 +84,6 @@ export function sahne(ctx, w, h, { ayar, zaman = null, okuma = null }) {
   cizSahne(ctx, w, h, {
     ...k, ters: false, vurgu,
     ana: "τ = " + gosterge, anaRenk: basladi ? MOR : "#151B26", alt: "moment ölçer",
+    lab,
   });
 }

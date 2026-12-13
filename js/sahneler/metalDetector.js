@@ -6,7 +6,12 @@
 // Model (elle doğrulandı): kavrama c = iletkenlik · exp(−(dx/80)²) · exp(−derinlik/90); dx bobin–nesne yatay uzaklığı (px), derinlik toprak yüzeyinden (px).
 //   Metal M1 (derinlik 42 px, dx = 0): c = exp(−0,4667) = 0,627; derin metal (derinlik 122 px, dx = 0): 0,258; plastik (iletkenlik 0): 0.
 //   Gösterge ibresi v = min(1, 1,35·Σc): M1 → 0,847; derin metal → 0,349; plastik → 0.
-import { RENK, yazi, alfaRenk, etiket, yuvarlakDikdortgen, sinirla, pencere, yumusat, karistir } from "../anim/cizim.js";
+// Görünüş (Enerji ünitesi stili): arama bobini (üç sarım), kablo, gösterge kutusunun gövdesi ve topraktaki metal/plastik
+//   diskler 3B laboratuvarda (elektrik3d.js); toprak, alan çizgileri, girdap akımı halkası ve okları, kadran, hoparlör,
+//   alternatif akım rozeti ve yazılar 2B. WebGL yoksa 2B.
+import { yazi as yaziHam, alfaRenk, etiket as etiketHam, yuvarlakDikdortgen, sinirla, pencere, yumusat, karistir } from "../anim/cizim.js";
+import { etema, R3, bobin as bobin3, kablo, yuvarlakKutu } from "../anim/elektrik3d.js";
+export { ekSahneKur } from "../anim/elektrik3d.js";
 
 export const fazlar = [
   { name: "coil", duration: 4.0 },
@@ -48,7 +53,9 @@ export function bobinX(kare) {
 }
 
 // ---------- Çizim ----------
-const MOR = RENK.elektrik, AKIM = "#B8620A", TEAL = "#0B7A75", INK = RENK.ink, KIRMIZI = "#D32F2F";
+const MOR = etema.alan, AKIM = etema.akim, TEAL = "#0B7A75", INK = etema.yazi, KIRMIZI = etema.kuvvet, YESIL = etema.yesil;
+const yazi = (ctx, m, x, y, s = {}) => yaziHam(ctx, m, x, y, { renk: INK, ...s });
+const etiket = (ctx, m, x, y, s = {}) => etiketHam(ctx, m, x, y, { renk: INK, ...s });
 const BX = 405, BY = 8, BW = 172, BH = 128;            // gösterge kutusu
 const GCX = 502, GCY = 120, GR = 54;                    // kadran
 
@@ -88,8 +95,8 @@ function toprak(ctx, w, h) {
   ctx.fillStyle = "rgba(90,62,36,0.35)";
   for (let i = 0; i < 70; i++) { const x = (i * 83.7) % w, y = TOPRAK + 8 + ((i * 47.3) % (h - TOPRAK - 12)); ctx.fillRect(x, y, 3, 2); }
 }
-function nesne(ctx, n, alfa) {
-  if (!(alfa > 0.01)) return;
+function nesne(ctx, n, alfa, boyutlu) {
+  if (!(alfa > 0.01) || boyutlu) return;
   ctx.save(); ctx.globalAlpha *= alfa;
   if (n.tur === "metal") {
     const g = ctx.createLinearGradient(n.x - 32, n.y, n.x + 32, n.y);
@@ -113,8 +120,17 @@ function girdap(ctx, n, k, turev) {
   uc(ctx, n.x, n.y - 1 - 16, sol ? 1 : -1, 0, 15, KIRMIZI);     // arka
   ctx.restore();
 }
-function bobin(ctx, x, parlak) {
+/** Bobinden kutuya giden kablonun eğrisi (2B ile aynı ikinci dereceden eğri) örneklenmiş. */
+function kabloYolu(x) {
+  const p0 = [x + 68, BOBIN_Y - 4], [p1, p2] = x + 68 < BX - 10 ? [[x + 110, 150], [BX, 112]] : [[x + 80, 170], [Math.min(x + 40, BX + BW - 30), BY + BH]];
+  return Array.from({ length: 17 }, (_, i) => { const t = i / 16, u = 1 - t; return [u * u * p0[0] + 2 * u * t * p1[0] + t * t * p2[0], u * u * p0[1] + 2 * u * t * p1[1] + t * t * p2[1]]; });
+}
+function bobin(ctx, x, parlak, boyutlu) {
   ctx.save();
+  if (boyutlu) {                    // 3B bobinin arkasında kızıl parıltı (ek gerilim)
+    if (parlak > 0.01) { ctx.shadowColor = alfaRenk(KIRMIZI, 0.9 * parlak); ctx.shadowBlur = 18 * parlak; ctx.beginPath(); ctx.ellipse(x, BOBIN_Y, 72, 14, 0, 0, Math.PI * 2); ctx.lineWidth = 6; ctx.strokeStyle = alfaRenk(KIRMIZI, 0.6 * parlak); ctx.stroke(); }
+    ctx.restore(); return;
+  }
   if (parlak > 0.01) { ctx.shadowColor = alfaRenk(KIRMIZI, 0.9 * parlak); ctx.shadowBlur = 16 * parlak; }
   for (let i = 0; i < 3; i++) {
     ctx.beginPath(); ctx.ellipse(x, BOBIN_Y - 3 + i * 3.5, 70, 14, 0, 0, Math.PI * 2);
@@ -126,12 +142,12 @@ function bobin(ctx, x, parlak) {
   if (x + 68 < BX - 10) ctx.quadraticCurveTo(x + 110, 150, BX, 112); else ctx.quadraticCurveTo(x + 80, 170, Math.min(x + 40, BX + BW - 30), BY + BH);
   ctx.lineWidth = 4; ctx.strokeStyle = INK; ctx.lineCap = "round"; ctx.stroke();
 }
-function gosterge(ctx, v, ortam, sessiz) {
-  yuvarlakDikdortgen(ctx, BX, BY, BW, BH, 12);
-  ctx.fillStyle = "#FFFFFF"; ctx.fill(); ctx.lineWidth = 2; ctx.strokeStyle = RENK.cizgi; ctx.stroke();
+function gosterge(ctx, v, ortam, sessiz, boyutlu) {
+  if (boyutlu) { yuvarlakDikdortgen(ctx, BX + 8, BY + 8, BW - 16, BH - 14, 8); ctx.fillStyle = "rgba(255,255,255,0.94)"; ctx.fill(); }
+  else { yuvarlakDikdortgen(ctx, BX, BY, BW, BH, 12); ctx.fillStyle = "#FFFFFF"; ctx.fill(); ctx.lineWidth = 2; ctx.strokeStyle = etema.kalin; ctx.stroke(); }
   // kadran
   ctx.beginPath(); ctx.arc(GCX, GCY, GR, Math.PI, 2 * Math.PI); ctx.lineWidth = 6; ctx.strokeStyle = "#E3E6E9"; ctx.stroke();
-  ctx.beginPath(); ctx.arc(GCX, GCY, GR, Math.PI, Math.PI + Math.PI * v); ctx.lineWidth = 6; ctx.strokeStyle = v > 0.6 ? KIRMIZI : v > 0.05 ? "#E07B00" : RENK.dogru; ctx.stroke();
+  ctx.beginPath(); ctx.arc(GCX, GCY, GR, Math.PI, Math.PI + Math.PI * v); ctx.lineWidth = 6; ctx.strokeStyle = v > 0.6 ? KIRMIZI : v > 0.05 ? AKIM : YESIL; ctx.stroke();
   for (let i = 0; i <= 8; i++) { const a = Math.PI + (Math.PI * i) / 8; ctx.beginPath(); ctx.moveTo(GCX + Math.cos(a) * (GR - 11), GCY + Math.sin(a) * (GR - 11)); ctx.lineTo(GCX + Math.cos(a) * (GR - 20), GCY + Math.sin(a) * (GR - 20)); ctx.lineWidth = 2; ctx.strokeStyle = INK; ctx.stroke(); }
   const a = Math.PI + Math.PI * v;
   ctx.beginPath(); ctx.moveTo(GCX, GCY); ctx.lineTo(GCX + Math.cos(a) * (GR - 8), GCY + Math.sin(a) * (GR - 8)); ctx.lineWidth = 4; ctx.strokeStyle = INK; ctx.stroke();
@@ -139,7 +155,7 @@ function gosterge(ctx, v, ortam, sessiz) {
   // hoparlör
   const sx = 428, sy = 50;
   ctx.fillStyle = INK; ctx.beginPath(); ctx.moveTo(sx - 12, sy - 6); ctx.lineTo(sx - 4, sy - 6); ctx.lineTo(sx + 8, sy - 16); ctx.lineTo(sx + 8, sy + 16); ctx.lineTo(sx - 4, sy + 6); ctx.lineTo(sx - 12, sy + 6); ctx.closePath(); ctx.fill();
-  if (sessiz) { ctx.strokeStyle = RENK.dogru; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(sx + 14, sy - 8); ctx.lineTo(sx + 30, sy + 8); ctx.moveTo(sx + 30, sy - 8); ctx.lineTo(sx + 14, sy + 8); ctx.stroke(); }
+  if (sessiz) { ctx.strokeStyle = YESIL; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(sx + 14, sy - 8); ctx.lineTo(sx + 30, sy + 8); ctx.moveTo(sx + 30, sy - 8); ctx.lineTo(sx + 14, sy + 8); ctx.stroke(); }
   else if (v > 0.05) {
     const dalga = ortam === null ? 0 : (ortam * 2.2) % 1;
     for (let i = 0; i < 3; i++) {
@@ -153,7 +169,7 @@ function gosterge(ctx, v, ortam, sessiz) {
 function acRozeti(ctx, t, alfa) {
   if (!(alfa > 0.01)) return;
   ctx.save(); ctx.globalAlpha *= alfa;
-  yuvarlakDikdortgen(ctx, 8, 8, 150, 70, 10); ctx.fillStyle = "#FFFFFF"; ctx.fill(); ctx.lineWidth = 1.5; ctx.strokeStyle = RENK.cizgi; ctx.stroke();
+  yuvarlakDikdortgen(ctx, 8, 8, 150, 70, 10); ctx.fillStyle = "#FFFFFF"; ctx.fill(); ctx.lineWidth = 1.5; ctx.strokeStyle = etema.kalin; ctx.stroke();
   ctx.beginPath();
   for (let i = 0; i <= 60; i++) { const x = 18 + (i / 60) * 130, y = 36 - 16 * Math.sin((i / 60) * 4 * Math.PI); i ? ctx.lineTo(x, y) : ctx.moveTo(x, y); }
   ctx.lineWidth = 3; ctx.strokeStyle = AKIM; ctx.stroke();
@@ -163,7 +179,18 @@ function acRozeti(ctx, t, alfa) {
   ctx.restore();
 }
 
-export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
+function cisimler3(g, xc, gorunen) {
+  for (const n of NESNELER) {
+    const a = gorunen(n);
+    if (!(a > 0.01)) continue;
+    g.sil(n.x, n.y + 2, 0, 32, 8, n.tur === "metal" ? 0xb8c1c9 : 0xf4d35e, a, n.tur === "metal" ? .95 : .3);
+  }
+  bobin3(g, xc, BOBIN_Y, { eksen: "y", n: 3, aralik: 3.5, r: 70, rz: 70, tel: 2.4, renk: R3.bakir });
+  kablo(g, kabloYolu(xc), { r: 2.2, renk: 0x3c4656 });
+  yuvarlakKutu(g, BX + BW / 2, BY + BH / 2, BW, BH, 12, 28, 0xdfe5ea, { z: -8, parlak: .3 });
+}
+
+export function ciz(ctx, w, h, kare, baslangic, ortam, alan, lab) {
   const idx = kare.indeks;
   const p = (ad) => kare.ilerleme(ad);
   const { b, turev } = alanDurumu(ortam);
@@ -171,7 +198,8 @@ export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
   const yon = b >= 0 ? 1 : -1;                         // eksende yukarı (+) / aşağı (−)
 
   // arka plan
-  ctx.fillStyle = "#F7F9FC"; ctx.fillRect(0, 0, w, h);
+  const bg = ctx.createLinearGradient(w / 2, 0, w / 2, h); bg.addColorStop(0, etema.ust); bg.addColorStop(1, etema.alt);
+  ctx.fillStyle = bg; ctx.fillRect(0, 0, w, h);
   toprak(ctx, w, h);
 
   // bobinin alan çizgileri (alternatif: ok yönü ve şiddet B ile)
@@ -181,10 +209,13 @@ export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
   // nesneler
   const metalA = idx === 5 ? pencere(kare.gecen, 0, 0.5) : 0;
   const gorunen = (n) => (n.x === 300 ? (idx >= 3 ? 1 : idx === 2 ? pencere(kare.gecen, 0, 0.8) : 0) : metalA);
+  const ek = idx === 3 ? pencere(kare.oynayanIlerleme, 0.55, 0.9) : 0;
+  if (lab) bobin(ctx, xc, ek, true);
+  const boyutlu = lab?.ciz(ctx, g => cisimler3(g, xc, gorunen));
   let toplam = 0;
   for (const n of NESNELER) {
     const a = gorunen(n);
-    nesne(ctx, n, a);
+    nesne(ctx, n, a, boyutlu);
     const c = kavrama(xc - n.x, n.y - TOPRAK, n.iletken) * a;
     toplam += c;
     const k = idx >= 2 ? c / 0.627 : 0;
@@ -197,20 +228,19 @@ export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
   }
 
   // bobin: ek gerilim vurgusu
-  const ek = idx === 3 ? pencere(kare.oynayanIlerleme, 0.55, 0.9) : 0;
-  bobin(ctx, xc, ek);
+  if (!boyutlu) bobin(ctx, xc, ek);
 
   // gösterge: ibre yalnızca "signal" evresinden sonra
   const oturan = idx < 4 ? 0 : idx === 4 ? yumusat(pencere(kare.gecen / 4.5, 0, 0.6)) : 1;
   const v = Math.min(1, 1.35 * toplam) * oturan;
-  gosterge(ctx, v, ortam, idx === 1);
+  gosterge(ctx, v, ortam, idx === 1, boyutlu);
   acRozeti(ctx, ortam, idx === 0 ? pencere(kare.oynayanIlerleme, 0, 0.2) : 1);
 
   // etiketler
   if (idx === 0) etiket(ctx, "bobin", xc, BOBIN_Y - 40, { sinirW: w });
   if (idx === 1) {
     etiket(ctx, "toprakta metal yok", 190, 300, { sinirW: w });
-    etiket(ctx, "temiz: ses yok", BX + BW / 2, 168, { sinirW: w, renk: RENK.dogru });
+    etiket(ctx, "temiz: ses yok", BX + BW / 2, 168, { sinirW: w, renk: YESIL });
   }
   if (idx === 2 && p("approach") < 1) etiket(ctx, "metal", 300, 332, { opaklik: pencere(kare.oynayanIlerleme, 0.1, 0.3), sinirW: w });
   if (idx === 2) etiket(ctx, "metalde indüksiyon akımı", Math.max(xc, 200), 168, { opaklik: pencere(kare.oynayanIlerleme, 0.7, 0.95), renk: KIRMIZI, sinirW: w });
@@ -221,9 +251,9 @@ export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
   if (idx === 4) etiket(ctx, "ses ve gösterge", BX + BW / 2, 168, { opaklik: pencere(kare.oynayanIlerleme, 0.2, 0.5), renk: KIRMIZI, sinirW: w });
   if (idx === 5) {
     const te = kare.gecen;
-    etiket(ctx, "yalıtkan: yok", 140, 268, { opaklik: pencere(te, 1.2, 1.7), renk: RENK.dogru, sinirW: w });
+    etiket(ctx, "yalıtkan: yok", 140, 268, { opaklik: pencere(te, 1.2, 1.7), renk: YESIL, sinirW: w });
     etiket(ctx, "metal: güçlü", 300, 336, { opaklik: pencere(te, 2.8, 3.3), renk: KIRMIZI, sinirW: w });
-    etiket(ctx, "derin: zayıf", 440, 332, { opaklik: pencere(te, 3.8, 4.3), renk: "#A65A00", sinirW: w });
+    etiket(ctx, "derin: zayıf", 440, 332, { opaklik: pencere(te, 3.8, 4.3), renk: etema.akimYazi, sinirW: w });
   }
   yazi(ctx, "toprak", 14, h - 12, { boyut: 20, kalin: true, renk: "#FFF7E8" });
 }

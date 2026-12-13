@@ -5,6 +5,7 @@
 import { nicelikTR } from "../../anim/cizim.js";
 import { ayarSik } from "../oturum.js";
 import { yaricap, periyot, cizSahne, bilimsel, yaricapMetni } from "../../simulasyonlar/movingChargeLab.js";
+export { ekSahneKur } from "../../anim/elektrik3d.js";      // görünüş: düzenek 3B (Enerji deneyleri gibi)
 
 const NS = " ";
 const TUR = 2.5, OTURMA = 3;
@@ -69,7 +70,7 @@ export function durum(ayar, zaman) {
   return { zaman: t, oturdu: t >= OTURMA - 1e-9, tur, fi: 2 * Math.PI * tur * 0.999 };
 }
 
-export function sahne(ctx, w, h, { ayar, zaman = null, okuma = null }) {
+export function sahne(ctx, w, h, { ayar, zaman = null, okuma = null, lab = null }) {
   const k = kurulum(ayar);
   const basladi = zaman !== null;
   const d = durum(ayar, zaman ?? 0);
@@ -77,6 +78,6 @@ export function sahne(ctx, w, h, { ayar, zaman = null, okuma = null }) {
   if (basladi && d.oturdu && okuma && Number.isFinite(okuma.r) && Number.isFinite(okuma.T)) {
     ana = { r: nicelikTR(okuma.r, "m", 4), T: nicelikTR(okuma.T, "ns", 1) }; vurgu = true;
   } else if (basladi) ana = { r: "…", T: "…" };
-  cizSahne(ctx, w, h, { ...k, fi: d.fi, iz: basladi ? Math.max(d.tur, 0.001) : 1, ana, vurgu, anaRenk: basladi ? KIRMIZI : "#151B26" });
+  cizSahne(ctx, w, h, { ...k, fi: d.fi, iz: basladi ? Math.max(d.tur, 0.001) : 1, ana, vurgu, anaRenk: basladi ? KIRMIZI : "#151B26", lab });
 }
 void bilimsel; void yaricapMetni;

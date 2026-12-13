@@ -214,6 +214,46 @@ export function koni(g, xSol, xSag, y, R, r, { renk = 0xe4e7ea, a = 1 } = {}) {
   g.nesne(geo, (xSol + xSag) / 2, y, 0, R, xSag - xSol, R, renk, a, .3).rotation.z = -P2;
 }
 
+/** Prizma: ekran düzlemindeki çokgen (noktalar (x, y)'ye göre, y aşağı) z yönünde `d` kalınlıkta (z merkezli) yükseltilir.
+ *  aci: ekran düzleminde dönüş (saat yönü +). ad: geometri önbellek adı (yoksa noktalardan üretilir). Baraj duvarı, çatı, pervane kanadı. */
+export function prizma(g, x, y, noktalar, d, renk, { a = 1, z = 0, aci = 0, parlak = .35, ad = null, pah = .08 } = {}) {
+  if (!gorunur(a)) return null;
+  const anahtar = ad ?? "prizma" + noktalar.map(([u, v]) => `${Math.round(u * 10)},${Math.round(v * 10)}`).join(";");
+  const geo = g.tanimla(anahtar, T => {
+    const s = new T.Shape();
+    noktalar.forEach(([u, v], i) => (i ? s.lineTo(u, -v) : s.moveTo(u, -v)));
+    s.closePath();
+    const e = new T.ExtrudeGeometry(s, { depth: 1 - 2 * pah, bevelEnabled: pah > 0, bevelSize: pah * 8, bevelThickness: pah, bevelSegments: 2 });
+    e.translate(0, 0, -.5);
+    return e;
+  });
+  const m = g.nesne(geo, x, y, z, 1, 1, d, renk, a, parlak);
+  m.rotation.z = -aci;
+  return m;
+}
+
+/** Sarmal tel (yatay eksenli bobin, yandan): x0'dan x1'e `tur` sarım, eksen y'de, yarıçap r (derinlik rz).
+ *  Açı θ = 0'da tel altta ve arkadan başlar: arka yarı (z < 0) aşağıdan yukarı "/", ön yarı (z > 0) yukarıdan aşağı "\"
+ *  (2B çizimlerdeki "ön teller \" kuralı). kayma: z ile orantılı yatay kayma (ön yarı sağa, arka yarı sola eğilir;
+ *  ön tel ortası x'te kayma·rz kadar sağdadır), sarımlar yandan düz çizgi yerine eğik halka gibi görünür.
+ *  Geometri parametrelerden önbelleklenir (sabit bobinler için). */
+export function sarmal(g, x0, x1, y, r, tur, { rz = r, tel: t = 3, renk = R3.bakir, a = 1, parlak = .75, kayma = 0 } = {}) {
+  if (!gorunur(a)) return null;
+  const yuv = (v) => Math.round(v * 10) / 10;
+  const ad = `sarmal${yuv(x0)},${yuv(x1)},${yuv(y)},${yuv(r)},${yuv(rz)},${yuv(tur)},${yuv(t)},${yuv(kayma)}`;
+  const geo = g.tanimla(ad, T => {
+    class Yol extends T.Curve {
+      getPoint(u, h = new T.Vector3()) {
+        const th = u * tur * 2 * Math.PI;
+        const z = -rz * Math.sin(th);
+        return h.set(x0 + (x1 - x0) * u + kayma * z, -(y + r * Math.cos(th)), z);
+      }
+    }
+    return new T.TubeGeometry(new Yol(), Math.max(64, Math.round(tur * 48)), t, 10, false);
+  });
+  return g.nesne(geo, 0, 0, 0, 1, 1, 1, renk, a, parlak);
+}
+
 /** Metal küre (elektroskop topuzu, iletken küre). */
 export const metalKure = (g, x, y, r, { renk = R3.celik, a = 1, z = 0 } = {}) => gorunur(a) && g.top(x, y, z, r, renk, a, .95);
 

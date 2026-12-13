@@ -10,7 +10,12 @@
 //    n=4 (iki çerçeve 90° kaydırılmış): V = cos(en yakın parça merkezine uzaklık) = max(|cosθ|, |sinθ|) ∈ [0,707; 1] (basit model: büyük emk'li çerçeve devrede).
 //  * Motor (+ pil ucu sağ fırçada): ia_A = sign(cosθ) (komütatörle; A solda iken −z, sağda iken +z), moment ∝ cosθ·ia = |cosθ| ≥ 0 → hep CCW.
 //    Halkalarla (komütatör yok): A ucu + fırçaya bağlı → ia = −1 sabit, moment ∝ −cosθ: kararlı denge θ = 270° (çerçeve düzlemi B'ye dik), salınır.
-import { RENK, yazi, yumusat, alfaRenk, ok as okCiz, pencere, etiket, yuvarlakDikdortgen, sinirla } from "../anim/cizim.js";
+// Görünüş (Enerji ünitesi stili): kutup mıknatısları, tel çerçeve(ler) (uç kesitleri bağlı oldukları halka/dilim renginde),
+//   kayma halkaları, komütatör dilimleri, fırçalar, devre telleri, ölçer gövdesi ve pil 3B laboratuvarda (elektrik3d.js);
+//   alan çizgileri, mil ekseni, ⊙/⊗ işaretleri, kuvvet ve dönme okları, ibre, grafikler, kutular ve yazılar 2B. WebGL yoksa 2B.
+import { yazi as yaziHam, yumusat, alfaRenk, ok as okCiz, pencere, etiket as etiketHam, yuvarlakDikdortgen, sinirla } from "../anim/cizim.js";
+import { etema, R3, kablo, dikTel, halkaTel, prizma } from "../anim/elektrik3d.js";
+export { ekSahneKur } from "../anim/elektrik3d.js";
 
 export const fazlar = [
   { name: "rings", duration: 5.0 },
@@ -91,7 +96,10 @@ export function durum(kare, ortam) {
 }
 
 // ---------- Geometri ve renk ----------
-const KIRMIZI = "#D32F2F", MAVI = "#0066E6", MOR = RENK.elektrik, TURUNCU = "#E07B00", INK = RENK.ink, YESIL = RENK.dogru;
+const KIRMIZI = etema.kuzey, MAVI = etema.guney, MOR = etema.alan, TURUNCU = etema.akim, INK = etema.yazi, YESIL = etema.yesil;
+const KUVVET = etema.kuvvet, VURGU = etema.soguk;
+const yazi = (ctx, m, x, y, s = {}) => yaziHam(ctx, m, x, y, { renk: INK, ...s });
+const etiket = (ctx, m, x, y, s = {}) => etiketHam(ctx, m, x, y, { renk: INK, ...s });
 const A1 = "#C77D3C", B1 = "#8E5A2B", A2 = "#2E9E8F", B2 = "#1F6F65";
 const LX0 = 3, LW = 284, CX = 145, CY = 94, R = 34, KY = 215, KR = 22, WX = 44, GY = 362;
 const RX0 = 295, RW = 287;
@@ -113,12 +121,12 @@ function tel(ctx, pts, renk = INK, lw = 4) {
 function kapsa(ctx, alfa, f) { if (!(alfa > 0.005)) return; ctx.save(); ctx.globalAlpha *= sinirla(alfa); f(); ctx.restore(); }
 function panelZemin(ctx, x0, w, baslik) {
   yuvarlakDikdortgen(ctx, x0, 3, w, 389, 10);
-  ctx.fillStyle = "#F8F9FB"; ctx.fill(); ctx.lineWidth = 1.5; ctx.strokeStyle = RENK.cizgi; ctx.stroke();
+  ctx.fillStyle = alfaRenk("#FFFFFF", 0.6); ctx.fill(); ctx.lineWidth = 1.5; ctx.strokeStyle = etema.kalin; ctx.stroke();
   yazi(ctx, baslik, x0 + w / 2, 21, { kalin: true, hiza: "center", taban: "middle" });
 }
-function kutuplar(ctx) {
+function kutuplar(ctx, boyutlu) {
   for (const [x, renk, ad] of [[8, KIRMIZI, "N"], [244, MAVI, "S"]]) {
-    ctx.fillStyle = renk; ctx.fillRect(x, 44, 36, 100); ctx.lineWidth = 2; ctx.strokeStyle = INK; ctx.strokeRect(x, 44, 36, 100);
+    if (!boyutlu) { ctx.fillStyle = renk; ctx.fillRect(x, 44, 36, 100); ctx.lineWidth = 2; ctx.strokeStyle = INK; ctx.strokeRect(x, 44, 36, 100); }
     yazi(ctx, ad, x + 18, CY, { kalin: true, hiza: "center", taban: "middle", renk: "#FFFFFF" });
   }
 }
@@ -130,8 +138,9 @@ function alanCizgileri(ctx) {
     for (const f of [0.18, 0.82]) uc(ctx, xa + (xb - xa) * f, y, 1, 0, 11, alfaRenk(MOR, 0.8));
   }
 }
-function kenarSembolu(ctx, x, y, ia, halka) {
-  ctx.beginPath(); ctx.arc(x, y, 11, 0, 7); ctx.fillStyle = "#FFFFFF"; ctx.fill(); ctx.lineWidth = 3.5; ctx.strokeStyle = halka; ctx.stroke();
+function kenarSembolu(ctx, x, y, ia, halka, boyutlu) {
+  if (boyutlu) { if (ia === null) return; ctx.beginPath(); ctx.arc(x, y, 7.5, 0, 7); ctx.fillStyle = "rgba(255,255,255,0.92)"; ctx.fill(); }
+  else { ctx.beginPath(); ctx.arc(x, y, 11, 0, 7); ctx.fillStyle = "#FFFFFF"; ctx.fill(); ctx.lineWidth = 3.5; ctx.strokeStyle = halka; ctx.stroke(); }
   const a = sinirla(Math.abs(ia) * 3);
   if (a <= 0.02) return;
   ctx.save(); ctx.globalAlpha *= a;
@@ -140,16 +149,17 @@ function kenarSembolu(ctx, x, y, ia, halka) {
   ctx.restore();
 }
 /** Bir çerçeve: çizgi + iki uç. ia null ise sembol yok. kuvvetAlfa > 0: F okları. */
-function cerceve(ctx, th, ia, rA, rB, kuvvetAlfa = 0) {
-  const x = R * Math.cos(th), y = -R * Math.sin(th), A = [CX + x, CY + y], B = [CX - x, CY - y];
-  tel(ctx, [A, B], INK, 5);
-  kenarSembolu(ctx, A[0], A[1], ia ?? 0, rA);
-  kenarSembolu(ctx, B[0], B[1], -(ia ?? 0), rB);
+const uclar = (th) => { const x = R * Math.cos(th), y = -R * Math.sin(th); return [[CX + x, CY + y], [CX - x, CY - y]]; };
+function cerceve(ctx, th, ia, rA, rB, kuvvetAlfa = 0, boyutlu = false) {
+  const [A, B] = uclar(th);
+  if (!boyutlu) tel(ctx, [A, B], INK, 5);
+  kenarSembolu(ctx, A[0], A[1], boyutlu ? ia : ia ?? 0, rA, boyutlu);
+  kenarSembolu(ctx, B[0], B[1], boyutlu && ia === null ? null : -(ia ?? 0), rB, boyutlu);
   const L = 24 * Math.abs(ia ?? 0) * kuvvetAlfa * (0.5 + 0.5 * Math.abs(Math.cos(th)));
   if (L > 9) for (const [P, s] of [[A, 1], [B, -1]]) {
     const yon = -Math.sign(ia) * s, y0 = P[1] + yon * 13;
-    okCiz(ctx, P[0], y0, P[0], y0 + yon * L, { renk: RENK.kuvvet, kalinlik: 5 });
-    yazi(ctx, "F", P[0] + 16, y0 + yon * L / 2, { kalin: true, taban: "middle", renk: RENK.kuvvet });
+    okCiz(ctx, P[0], y0, P[0], y0 + yon * L, { renk: KUVVET, kalinlik: 5 });
+    yazi(ctx, "F", P[0] + 16, y0 + yon * L / 2, { kalin: true, taban: "middle", renk: KUVVET });
   }
 }
 function donmeOku(ctx, ccw, renk, alfa) {
@@ -163,7 +173,8 @@ function donmeOku(ctx, ccw, renk, alfa) {
 }
 
 // ----- halkalar ve komütatör -----
-function halkalar(ctx, alfa) {
+function halkalar(ctx, alfa, boyutlu) {
+  if (boyutlu) return;
   kapsa(ctx, alfa, () => {
     for (const [s, renk] of [[1, A1], [-1, B1]]) {
       const x = CX + s * 30;
@@ -172,9 +183,10 @@ function halkalar(ctx, alfa) {
     }
   });
 }
-function komutator(ctx, th, n, alfa, vurgu) {
+function komutator(ctx, th, n, alfa, vurgu, boyutlu) {
   kapsa(ctx, alfa, () => {
     if (vurgu > 0.02) for (const s of [-1, 1]) { ctx.beginPath(); ctx.arc(CX + s * (KR + 8), KY, 17, 0, 7); ctx.fillStyle = alfaRenk("#FFC400", 0.55 * vurgu); ctx.fill(); }
+    if (boyutlu) return;
     const g = rad(n === 2 ? 7 : 6), yari = Math.PI / n;
     for (let k = 0; k < n; k++) {
       const c = th + Math.PI + tur * k / n;
@@ -189,13 +201,15 @@ function komutator(ctx, th, n, alfa, vurgu) {
 function mil(ctx, alfa) { kapsa(ctx, alfa, () => { ctx.setLineDash([4, 4]); tel(ctx, [[CX, CY + 4], [CX, KY - 6]], "#9AA2AB", 3); ctx.setLineDash([]); }); }
 
 // ----- dış devre -----
-function teller(ctx, halkaA, komA) {
+function teller(ctx, halkaA, komA, boyutlu) {
+  if (boyutlu) return;
   kapsa(ctx, halkaA, () => { for (const s of [-1, 1]) tel(ctx, [[CX + s * 30, KY + 23], [CX + s * 30, KY + 30], [CX + s * WX, KY + 30], [CX + s * WX, GY]], "#7D858F", 3); });
   kapsa(ctx, komA, () => { for (const s of [-1, 1]) tel(ctx, [[CX + s * (KR + 18), KY], [CX + s * WX, KY], [CX + s * WX, GY]], "#7D858F", 3); });
 }
-function ibre(ctx, v, alfa) {
+function ibre(ctx, v, alfa, boyutlu) {
   kapsa(ctx, alfa, () => {
-    ctx.beginPath(); ctx.arc(CX, GY, 40, Math.PI, 2 * Math.PI); ctx.closePath(); ctx.fillStyle = "#FFFFFF"; ctx.fill(); ctx.lineWidth = 3; ctx.strokeStyle = INK; ctx.stroke();
+    if (!boyutlu) { ctx.beginPath(); ctx.arc(CX, GY, 40, Math.PI, 2 * Math.PI); ctx.closePath(); ctx.fillStyle = "#FFFFFF"; ctx.fill(); ctx.lineWidth = 3; ctx.strokeStyle = INK; ctx.stroke(); }
+    else { ctx.beginPath(); ctx.arc(CX, GY - 1, 36, Math.PI, 2 * Math.PI); ctx.closePath(); ctx.fillStyle = "rgba(255,255,255,0.94)"; ctx.fill(); }   // kadran yüzü (3B gövdenin üstünde)
     for (const a of [-55, 0, 55]) { const r = rad(a); tel(ctx, [[CX + 33 * Math.sin(r), GY - 33 * Math.cos(r)], [CX + 39 * Math.sin(r), GY - 39 * Math.cos(r)]], "#7D858F", 2.5); }
     const r = rad(55 * sinirla(v, -1, 1));
     tel(ctx, [[CX, GY], [CX + 33 * Math.sin(r), GY - 33 * Math.cos(r)]], KIRMIZI, 4);
@@ -203,10 +217,12 @@ function ibre(ctx, v, alfa) {
     etiket(ctx, "ibre", CX + 98, GY - 4, {});
   });
 }
-function pilCiz(ctx, alfa) {
+function pilCiz(ctx, alfa, boyutlu) {
   kapsa(ctx, alfa, () => {
-    tel(ctx, [[CX + WX, GY - 12], [CX + 6, GY - 12]], "#7D858F", 3); tel(ctx, [[CX - WX, GY - 12], [CX - 8, GY - 12]], "#7D858F", 3);
-    tel(ctx, [[CX + 6, GY - 28], [CX + 6, GY + 4]], INK, 4); tel(ctx, [[CX - 8, GY - 21], [CX - 8, GY - 3]], INK, 7);
+    if (!boyutlu) {
+      tel(ctx, [[CX + WX, GY - 12], [CX + 6, GY - 12]], "#7D858F", 3); tel(ctx, [[CX - WX, GY - 12], [CX - 8, GY - 12]], "#7D858F", 3);
+      tel(ctx, [[CX + 6, GY - 28], [CX + 6, GY + 4]], INK, 4); tel(ctx, [[CX - 8, GY - 21], [CX - 8, GY - 3]], INK, 7);
+    }
     yazi(ctx, "+", CX + 24, GY - 32, { kalin: true, hiza: "center", taban: "middle", renk: KIRMIZI });
     etiket(ctx, "pil", CX + 98, GY - 12, {});
   });
@@ -227,8 +243,8 @@ function grafik(ctx, y0, a, seriler, imlec, etk, alfa = 1) {
     uc(ctx, GX1 + 4, y0, 1, 0, 11, "#9AA2AB");
     ctx.beginPath(); ctx.moveTo(GX0, y0 - a - 10); ctx.lineTo(GX0, y0 + a + 10); ctx.stroke();
     for (const f of [0.25, 0.5, 0.75, 1]) { const x = nokta(f); ctx.beginPath(); ctx.moveTo(x, y0 - 4); ctx.lineTo(x, y0 + 4); ctx.stroke(); }
-    yazi(ctx, "+", GX0 - 12, y0 - a * 0.6, { kalin: true, hiza: "center", taban: "middle", renk: KIRMIZI });
-    yazi(ctx, "−", GX0 - 12, y0 + a * 0.6, { kalin: true, hiza: "center", taban: "middle", renk: MAVI });
+    yazi(ctx, "+", GX0 - 12, y0 - a * 0.6, { kalin: true, hiza: "center", taban: "middle", renk: KUVVET });
+    yazi(ctx, "−", GX0 - 12, y0 + a * 0.6, { kalin: true, hiza: "center", taban: "middle", renk: VURGU });
     for (const s of seriler) {
       const upto = s.upto ?? 1; if (!(upto > 0)) continue;
       kapsa(ctx, s.alfa ?? 1, () => {
@@ -261,33 +277,82 @@ const motorAk = (u) => motorAkimi(rad(TH5 + PENCERE_DERECE * u), true);
 const motorTork = (u) => { const th = rad(TH5 + PENCERE_DERECE * u); return moment(th, motorAkimi(th, true)); };
 const takiliTork = (u) => moment(salinimAcisi(u * (fazlar[5].duration - MOTOR_SURE)), -1);
 
-export function ciz(ctx, w, h, kare, baslangic, ortam) {
+// ---------- 3B cisimler ----------
+const P2 = Math.PI / 2, hex = (c) => parseInt(c.slice(1), 16);
+const dilimGeo = (g, n) => g.tanimla(`komDilim${n}`, T => new T.TorusGeometry(1, .25, 10, 32, tur / n - 2 * rad(n === 2 ? 7 : 6)));
+function cerceve3(g, th, rA, rB) {
+  const [A, B] = uclar(th);
+  g.boru(A[0], A[1], B[0], B[1], -14, 3, R3.bakir, 1, .7);
+  dikTel(g, A[0], A[1], { r: 10, z0: -34, z1: 4, renk: hex(rA) });
+  dikTel(g, B[0], B[1], { r: 10, z0: -34, z1: 4, renk: hex(rB) });
+}
+function cisimler3(g, d, halkaA, komA) {
+  g.kutu(26, CY, -4, 36, 100, 40, R3.kuzey, 1, .3);
+  g.kutu(262, CY, -4, 36, 100, 40, R3.guney, 1, .3);
+  if (d.iki) { cerceve3(g, d.th, A1, B1); cerceve3(g, d.th + P2, A2, B2); }
+  else cerceve3(g, d.th, A1, B1);
+  // kayma halkaları ve fırçaları
+  if (halkaA > 0.003) for (const [s, renk] of [[1, A1], [-1, B1]]) {
+    halkaTel(g, CX + s * 30, KY, 12, { tel: 3.6, renk: hex(renk), a: halkaA });
+    g.kutu(CX + s * 30, KY + 18.5, 0, 12, 9, 12, 0x3c4656, halkaA, .4);
+  }
+  // komütatör dilimleri, göbek, fırçalar
+  if (komA > 0.003) {
+    const n = d.iki ? 4 : 2, yari = Math.PI / n, gap = rad(n === 2 ? 7 : 6), geo = dilimGeo(g, n);
+    for (let k = 0; k < n; k++) {
+      const c = d.th + Math.PI + tur * k / n;
+      const renk = k === 0 ? A1 : k === 1 && n === 4 ? A2 : k === 2 && n === 4 ? B1 : k === 3 && n === 4 ? B2 : B1;
+      g.nesne(geo, CX, KY, 0, KR, KR, KR * 1.4, hex(renk), komA, .75).rotation.z = c - yari + gap;
+    }
+    g.sil(CX, KY, -4, 5, 14, 0x8d969f, komA, .8).rotation.x = P2;
+    for (const s of [-1, 1]) g.kutu(s > 0 ? CX + KR + 12 : CX - KR - 12, KY, 0, 12, 10, 12, 0x3c4656, komA, .4);
+  }
+  // dış devre telleri
+  const tk = { r: 1.7, renk: 0x7d858f };
+  if (halkaA > 0.003) for (const s of [-1, 1]) kablo(g, [[CX + s * 30, KY + 23], [CX + s * 30, KY + 30], [CX + s * WX, KY + 30], [CX + s * WX, GY - (d.motor ? 12 : 0)]], { ...tk, a: halkaA });
+  if (komA > 0.003) for (const s of [-1, 1]) kablo(g, [[CX + s * (KR + 18), KY], [CX + s * WX, KY], [CX + s * WX, GY - (d.motor ? 12 : 0)]], { ...tk, a: komA });
+  if (d.motor) {
+    for (const s of [-1, 1]) kablo(g, [[CX + s * WX, GY - 12], [CX + s * 18, GY - 12]], tk);
+    g.sil(CX, GY - 12, 0, 10, 36, 0x3c4a5d, 1, .45).rotation.z = P2;
+    g.sil(CX + 12, GY - 12, 0, 10.1, 11, 0xd9a441, 1, .8).rotation.z = P2;
+    g.sil(CX + 19.5, GY - 12, 0, 3.8, 3, 0xc9cfd4, 1, .9).rotation.z = P2;
+  } else {
+    const yay = Array.from({ length: 25 }, (_, i) => [40 * Math.cos(Math.PI * i / 24), -40 * Math.sin(Math.PI * i / 24)]);
+    prizma(g, CX, GY, yay, 10, 0x9aa5b1, { z: -3, parlak: .5, ad: "olcerYari" });
+  }
+}
+
+export function ciz(ctx, w, h, kare, baslangic, ortam, alan, lab) {
   const d = durum(kare, ortam), { idx, te } = d;
   ctx.save();
+  const bg = ctx.createLinearGradient(w / 2, 0, w / 2, h); bg.addColorStop(0, etema.ust); bg.addColorStop(1, etema.alt);
+  ctx.fillStyle = bg; ctx.fillRect(0, 0, w, h);
   panelZemin(ctx, LX0, LW, d.motor ? "ELEKTRİK MOTORU" : "JENERATÖR");
   panelZemin(ctx, RX0, RW, d.motor ? "Çerçeve ve tork" : "Dış devredeki gerilim");
-  alanCizgileri(ctx); kutuplar(ctx);
+  alanCizgileri(ctx);
 
   const halkaA = idx === 0 ? 1 : idx === 1 ? 1 - pencere(te, 0.2, 0.7) : d.motor && d.takili ? pencere(d.ts, 0.1, 0.6) : 0;
   const komA = idx === 0 ? 0 : idx === 1 ? pencere(te, 0.5, 1.0) : d.motor && d.takili ? 1 - pencere(d.ts, 0, 0.5) : 1;
   const yakin = idx === 2 ? 1 - pencere(Math.abs(Math.cos(d.th)), 0, 0.22) : 0;
   mil(ctx, 1);
+  const boyutlu = lab?.ciz(ctx, g => cisimler3(g, d, halkaA, komA));
+  kutuplar(ctx, boyutlu);
   // çerçeve(ler)
   if (d.iki) {
-    cerceve(ctx, d.th, null, A1, B1); cerceve(ctx, d.th + Math.PI / 2, null, A2, B2);
+    cerceve(ctx, d.th, null, A1, B1, 0, boyutlu); cerceve(ctx, d.th + Math.PI / 2, null, A2, B2, 0, boyutlu);
   } else {
     const kuv = d.motor ? 1 : 0;
-    cerceve(ctx, d.th, d.ia, A1, B1, kuv);
+    cerceve(ctx, d.th, d.ia, A1, B1, kuv, boyutlu);
     if (d.motor) {
       const tork = moment(d.th, d.ia);
-      donmeOku(ctx, tork >= 0, tork >= 0 ? YESIL : RENK.uyari, sinirla(Math.abs(tork) * 3) * pencere(te, 0.3, 0.8));
+      donmeOku(ctx, tork >= 0, tork >= 0 ? YESIL : etema.akimYazi, sinirla(Math.abs(tork) * 3) * pencere(te, 0.3, 0.8));
     }
   }
-  halkalar(ctx, halkaA);
-  komutator(ctx, d.th, d.iki ? 4 : 2, komA, yakin);
-  teller(ctx, halkaA, komA);
-  if (d.motor) { pilCiz(ctx, 1); devreOklari(ctx, -1, 1); }
-  else { ibre(ctx, d.v, 1); devreOklari(ctx, Math.sign(d.v), Math.abs(d.v) * 3); }
+  halkalar(ctx, halkaA, boyutlu);
+  komutator(ctx, d.th, d.iki ? 4 : 2, komA, yakin, boyutlu);
+  teller(ctx, halkaA, komA, boyutlu);
+  if (d.motor) { pilCiz(ctx, 1, boyutlu); devreOklari(ctx, -1, 1); }
+  else { ibre(ctx, d.v, 1, boyutlu); devreOklari(ctx, Math.sign(d.v), Math.abs(d.v) * 3); }
 
   // etiketler
   if (idx === 0) {
@@ -316,11 +381,11 @@ export function ciz(ctx, w, h, kare, baslangic, ortam) {
     const cur = idx === 0 ? sinus : idx === 2 ? komut : idx === 3 ? komut : idx === 4 ? komut4 : null;
     const uIm = idx === 3 ? ((W * te) % PENCERE_DERECE) / PENCERE_DERECE : u;
     grafik(ctx, 150, 78, seriler, cur ? { u: uIm, f: cur, renk: TURUNCU } : null, null);
-    yazi(ctx, "zaman (iki tur)", (GX0 + GX1) / 2, 252, { hiza: "center", taban: "middle", renk: RENK.ikincilYazi });
+    yazi(ctx, "zaman (iki tur)", (GX0 + GX1) / 2, 252, { hiza: "center", taban: "middle", renk: etema.ikincil });
     const kutular = [
-      ["alternatif akım", "yön her yarım turda değişir", MAVI],
-      ["komütatör takıldı", "halka çerçeveyle döner", MAVI],
-      ["yarık nötr konumda", "dış devre ters bağlanır", MAVI],
+      ["alternatif akım", "yön her yarım turda değişir", VURGU],
+      ["komütatör takıldı", "halka çerçeveyle döner", VURGU],
+      ["yarık nötr konumda", "dış devre ters bağlanır", VURGU],
       ["doğru akım (titreşimli)", "dış devrede yön hep aynı", YESIL],
       ["iki çerçeve, dört bölme", "dalgalanma azalır", YESIL],
     ][idx];
@@ -332,11 +397,11 @@ export function ciz(ctx, w, h, kare, baslangic, ortam) {
     const f1 = d.takili ? () => -1 : motorAk;
     grafik(ctx, 100, 30, [{ f: f1, renk: TURUNCU, upto }], !d.takili ? { u, f: motorAk, renk: TURUNCU } : null, ["çerçevedeki akım (A ucu)", GX0 + 4], ust);
     const f2 = d.takili ? takiliTork : motorTork;
-    grafik(ctx, 200, 30, [{ f: f2, renk: RENK.kuvvet, upto: d.takili ? sinirla(d.ts / (fazlar[5].duration - MOTOR_SURE)) : u }],
-      { u: d.takili ? sinirla(d.ts / (fazlar[5].duration - MOTOR_SURE)) : u, f: f2, renk: RENK.kuvvet }, [d.takili ? "tork (komütatör yok)" : "tork", GX0 + 4], ust);
-    yazi(ctx, d.takili ? "zaman" : "zaman (iki tur)", (GX0 + GX1) / 2, 252, { hiza: "center", taban: "middle", renk: RENK.ikincilYazi });
+    grafik(ctx, 200, 30, [{ f: f2, renk: KUVVET, upto: d.takili ? sinirla(d.ts / (fazlar[5].duration - MOTOR_SURE)) : u }],
+      { u: d.takili ? sinirla(d.ts / (fazlar[5].duration - MOTOR_SURE)) : u, f: f2, renk: KUVVET }, [d.takili ? "tork (komütatör yok)" : "tork", GX0 + 4], ust);
+    yazi(ctx, d.takili ? "zaman" : "zaman (iki tur)", (GX0 + GX1) / 2, 252, { hiza: "center", taban: "middle", renk: etema.ikincil });
     if (!d.takili) kutu(ctx, "komütatör akımı çevirir", "tork hep aynı yönde", YESIL, pencere(te, 0.5, 1.0));
-    else kutu(ctx, "komütatör yok", "çerçeve takılır, salınır", KIRMIZI, pencere(d.ts, 0.2, 0.7));
+    else kutu(ctx, "komütatör yok", "çerçeve takılır, salınır", KUVVET, pencere(d.ts, 0.2, 0.7));
   }
   ctx.restore();
 }

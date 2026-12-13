@@ -5,6 +5,7 @@
 import { nicelikTR } from "../../anim/cizim.js";
 import { ayarSik } from "../oturum.js";
 import { aki, gerilimMaks, gecisSuresi, egriler, anlikOto, turSuresi, PHI_BIRIM, YOL, Z_BAS, Z_SON, cizSahne } from "../../simulasyonlar/magnetCoilLab.js";
+export { ekSahneKur } from "../../anim/elektrik3d.js";      // görünüş: düzenek 3B (Enerji deneyleri gibi)
 
 const NS = " ";
 const ONCE = 0.3, SONRA = 0.5;
@@ -62,7 +63,7 @@ export function kurulum(ayar) {
 export function olc(ayar) { const k = kurulum(ayar); return { emax: k.emax, dphi: k.dphi, dt: k.dt }; }
 export function sure(ayar) { return turSuresi(kurulum(ayar).v, ONCE, SONRA); }
 
-export function sahne(ctx, w, h, { ayar, zaman = null, okuma = null }) {
+export function sahne(ctx, w, h, { ayar, zaman = null, okuma = null, lab = null }) {
   const k = kurulum(ayar), T = turSuresi(k.v, ONCE, SONRA), basladi = zaman !== null;
   const tt = basladi ? Math.min(zaman, T) : 0, bitti = basladi && zaman >= T - 1e-9;
   const a = anlikOto(k, tt, ONCE);
@@ -70,5 +71,5 @@ export function sahne(ctx, w, h, { ayar, zaman = null, okuma = null }) {
   let ana = "ε = —", ana2 = "ΔΦ = —", vurgu = false, alt = basladi ? "ölçülüyor…" : "mıknatıs bekliyor";
   if (basladi) { ana = `ε = ${nicelikTR(a.eps, "V", 2)}`; ana2 = `Φ = ${nicelikTR(a.phi, "mWb", 2)}`; }
   if (bitti && okuma?.emax != null) { ana = `ε_maks = ${nicelikTR(okuma.emax, "V", 3)}`; ana2 = `ΔΦ = ${nicelikTR(okuma.dphi, "mWb", 3)}`; alt = "ölçüm tamam"; vurgu = true; }
-  cizSahne(ctx, w, h, { z: a.z, N: k.N, B0: k.B0, phi: a.phi, eps: a.eps, egri: e, baslik: "Mıknatıs yaklaşıyor", ana, ana2, alt, vurgu });
+  cizSahne(ctx, w, h, { z: a.z, N: k.N, B0: k.B0, phi: a.phi, eps: a.eps, egri: e, baslik: "Mıknatıs yaklaşıyor", ana, ana2, alt, vurgu, lab });
 }

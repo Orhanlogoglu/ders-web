@@ -4,7 +4,12 @@
 //   V₂ = V₁·N₂/N₁;  I₂ = V₂/R (ikincilde yük direnci);  I₁ = I₂·N₂/N₁ (güç korunur: V₁·I₁ = V₂·I₂).
 //   Varsayılan (N₁ = 200, N₂ = 400, V₁ = 6 V, R = 60 Ω): V₂ = 12 V, I₂ = 12/60 = 0,2 A, I₁ = 0,2·400/200 = 0,4 A, P = 6·0,4 = 12·0,2 = 2,4 W.
 // Kaynak doğru akım (pil) yapılırsa akı değişmez: V₂ = 0, lamba söner (I₁ için ideal model bir şey söylemez: "—").
-import { RENK, yazi, zenginYazi, sayiTR, yuvarlakDikdortgen, etiket } from "../anim/cizim.js";
+// Görünüş (Enerji ünitesi stili): katmanlı çekirdek, iki bobin, devre telleri ve düğümler, kaynak gövdesi, ölçer gövdeleri ve lamba
+//   3B laboratuvarda (elektrik3d.js; serbest modda durum.lab, Deney modunda deneyin lab'ı); akı okları, kaynak simgesi (~ / pil),
+//   ölçer harfleri, lamba ışıması ve teli, okumalar, etiketler ve alt panel 2B. lab yoksa aynı çizim 2B.
+import { yazi as yaziHam, zenginYazi as zenginHam, sayiTR, yuvarlakDikdortgen, etiket as etiketHam } from "../anim/cizim.js";
+import { etema, R3, kablo as kablo3, cekirdek as cekirdek3, bobin as bobin3, ampul as ampul3 } from "../anim/elektrik3d.js";
+export { ekSahneKur } from "../anim/elektrik3d.js";
 
 // ---- Model (saf işlevler) ----
 export const VARSAYILAN = { N1: 200, N2: 400, V1: 6, R: 60 };
@@ -65,7 +70,12 @@ export function aciklama(deger) {
 }
 
 // ---- Çizim (ortak: Deney sahnesi de kullanır) ----
-const MOR = "#7A3FB5", BAKIR = "#B8703A", INK = RENK.ink, TURUNCU = "#E07B00";
+const MOR = etema.mor, BAKIR = "#B8703A", INK = etema.yazi, TURUNCU = etema.akim;
+const RENK = { yazi: etema.yazi, ikincil: etema.ikincil, kuvvet: etema.kuvvet, dogru: etema.yesil, uyari: etema.akimYazi, vurgu: etema.soguk,
+  yuzey: "#FFFFFF", cizgi: etema.kalin, celikUst: "#E3E6E9", celikAlt: "#9AA2AB" };
+const yazi = (ctx, m, x, y, s = {}) => yaziHam(ctx, m, x, y, { renk: INK, ...s });
+const zenginYazi = (ctx, m, x, y, s = {}) => zenginHam(ctx, m, x, y, { renk: INK, ...s });
+const etiket = (ctx, m, x, y, s = {}) => etiketHam(ctx, m, x, y, { renk: INK, ...s });
 const CX0 = 190, CX1 = 430, CY0 = 50, CY1 = 250, KOL = 40, WX0 = CX0 + KOL, WX1 = CX1 - KOL, WY0 = CY0 + KOL, WY1 = CY1 - KOL;
 const RAY_U = 78, RAY_A = 222, BOB_U = 80, BOB_A = 220;
 const SOLX = 36, SAGX = 606;
@@ -102,7 +112,8 @@ function aki(ctx, s, sabit) {
   ctx.restore();
 }
 /** Bobin: n sarım, BOB_U…BOB_A aralığına eşit dağılır (çok sarım = sıkışık). xl..xr kolun kenarları; dis: uç tellerinin x'i. */
-function bobin(ctx, xl, xr, n, dis, rayU, rayA) {
+function bobin(ctx, xl, xr, n, dis, rayU, rayA, boyutlu) {
+  if (boyutlu) return;
   const pitch = (BOB_A - BOB_U) / n, y = (i) => BOB_U + (i + 0.5) * pitch;
   const lw = Math.max(2, Math.min(5.5, pitch * 0.5));
   const x0 = xl - 6, x1 = xr + 6, egim = Math.min(6, pitch * 0.35);
@@ -115,12 +126,15 @@ function bobin(ctx, xl, xr, n, dis, rayU, rayA) {
     ctx.beginPath(); ctx.moveTo(x0, yy + egim); ctx.lineTo(x1, yy - egim); ctx.lineWidth = lw; ctx.strokeStyle = BAKIR; ctx.stroke();
   }
 }
-function olcer(ctx, x, y, harf, vurgu) {
-  ctx.beginPath(); ctx.arc(x, y, 22, 0, 7); ctx.fillStyle = "#FFFFFF"; ctx.fill(); ctx.lineWidth = vurgu ? 3.5 : 2.5; ctx.strokeStyle = vurgu ? RENK.vurgu : INK; ctx.stroke();
+function olcer(ctx, x, y, harf, vurgu, boyutlu) {
+  ctx.beginPath(); ctx.arc(x, y, boyutlu ? 18 : 22, 0, 7);
+  if (boyutlu) { ctx.fillStyle = "rgba(255,255,255,0.94)"; ctx.fill(); if (vurgu) { ctx.beginPath(); ctx.arc(x, y, 24, 0, 7); ctx.lineWidth = 3.5; ctx.strokeStyle = RENK.vurgu; ctx.stroke(); } }
+  else { ctx.fillStyle = "#FFFFFF"; ctx.fill(); ctx.lineWidth = vurgu ? 3.5 : 2.5; ctx.strokeStyle = vurgu ? RENK.vurgu : INK; ctx.stroke(); }
   zenginYazi(ctx, harf, x, y + 1, { boyut: 20, kalin: true, hiza: "center", taban: "middle" });
 }
-function kaynak(ctx, x, y, dc) {
-  ctx.beginPath(); ctx.arc(x, y, 26, 0, 7); ctx.fillStyle = "#FFFFFF"; ctx.fill(); ctx.lineWidth = 2.5; ctx.strokeStyle = INK; ctx.stroke();
+function kaynak(ctx, x, y, dc, boyutlu) {
+  ctx.beginPath(); ctx.arc(x, y, boyutlu ? 21 : 26, 0, 7); ctx.fillStyle = boyutlu ? "rgba(255,255,255,0.94)" : "#FFFFFF"; ctx.fill();
+  if (!boyutlu) { ctx.lineWidth = 2.5; ctx.strokeStyle = INK; ctx.stroke(); }
   ctx.lineWidth = 3.5; ctx.strokeStyle = INK;
   if (dc) {
     ctx.beginPath(); ctx.moveTo(x - 12, y - 10); ctx.lineTo(x + 12, y - 10); ctx.stroke();
@@ -130,10 +144,17 @@ function kaynak(ctx, x, y, dc) {
     ctx.beginPath(); for (let k = 0; k <= 24; k++) { const px = x - 16 + (32 * k) / 24, py = y - Math.sin((k / 24) * 2 * Math.PI) * 9; k ? ctx.lineTo(px, py) : ctx.moveTo(px, py); } ctx.stroke();
   }
 }
-function lamba(ctx, x, y, b) {
-  if (b > 0.02) {
+/** asama: "isik" yalnızca ışıma (3B'den önce), "tel" yalnızca lamba teli (3B camın üstünde), yoksa tümü (2B). */
+function lamba(ctx, x, y, b, asama) {
+  if (b > 0.02 && asama !== "tel") {
     const g = ctx.createRadialGradient(x, y, 8, x, y, 30 + 24 * b); g.addColorStop(0, `rgba(255,214,64,${0.75 * b})`); g.addColorStop(1, "rgba(255,214,64,0)");
     ctx.fillStyle = g; ctx.beginPath(); ctx.arc(x, y, 30 + 24 * b, 0, 7); ctx.fill();
+  }
+  if (asama === "isik") return;
+  if (asama === "tel") {
+    ctx.beginPath(); ctx.moveTo(x - 10, y + 15); ctx.lineTo(x - 6, y - 2); ctx.lineTo(x - 2, y + 7); ctx.lineTo(x + 2, y - 2); ctx.lineTo(x + 6, y + 7); ctx.lineTo(x + 10, y + 15);
+    ctx.lineWidth = 2.5; ctx.strokeStyle = b > 0.02 ? "#B85C00" : "#7B8490"; ctx.stroke();
+    return;
   }
   ctx.beginPath(); ctx.arc(x, y, 27, 0, 7);
   ctx.fillStyle = b > 0.02 ? `rgb(${255},${Math.round(244 - 30 * b)},${Math.round(200 - 140 * b)})` : "#F2F4F6"; ctx.fill(); ctx.lineWidth = 3; ctx.strokeStyle = INK; ctx.stroke();
@@ -142,25 +163,50 @@ function lamba(ctx, x, y, b) {
   ctx.fillStyle = "#9AA2AB"; ctx.fillRect(x - 12, y + 26, 24, 16); ctx.strokeStyle = INK; ctx.lineWidth = 2; ctx.strokeRect(x - 12, y + 26, 24, 16);
 }
 
-/** g: { N1, N2, V1, dc, faz (−1…1), b (parlaklık 0…1), yazi: {v1, v2, i1, i2}, satirlar: [3 metin], vurgu? } */
+/** 3B: çekirdek, bobinler (uç telleriyle), dış devre telleri ve düğümler, kaynak ve ölçer gövdeleri, lamba. */
+function cisimler3(l3, g, xo1, xo2, ls, ll) {
+  const tel3 = (pts) => kablo3(l3, pts, { r: 1.9 });
+  tel3([[xo1, RAY_U], [SOLX, RAY_U], [SOLX, RAY_A], [xo1, RAY_A]]);
+  tel3([[xo2, RAY_U], [SAGX, RAY_U], [SAGX, RAY_A], [xo2, RAY_A]]);
+  tel3([[ls, RAY_U], [ls, RAY_A]]); tel3([[ll, RAY_U], [ll, RAY_A]]);
+  for (const [x, y] of [[ls, RAY_U], [ls, RAY_A], [ll, RAY_U], [ll, RAY_A]]) l3.top(x, y, 0, 4.2, R3.koyu, 1, .5);
+  cekirdek3(l3, CX0, CY0, CX1, CY1, KOL, KOL, { derinlik: 46, kat: 6 });
+  for (const [xl, xr, N, dis] of [[CX0, WX0, g.N1, xo1], [WX1, CX1, g.N2, xo2]]) {
+    const n = Math.max(1, Math.round(N / 50)), pitch = (BOB_A - BOB_U) / n, y0 = BOB_U + pitch / 2, y1 = BOB_A - pitch / 2;
+    const cx = (xl + xr) / 2, r = (xr - xl) / 2 + 5, dx = dis < cx ? xl - 5 : xr + 5;
+    bobin3(l3, cx, (BOB_U + BOB_A) / 2, { eksen: "y", n, aralik: pitch, r, rz: 28, tel: Math.max(1.6, Math.min(3.6, pitch * 0.3)) });
+    tel3([[dis, RAY_U], [dis, y0], [dx, y0]]); tel3([[dis, RAY_A], [dis, y1], [dx, y1]]);
+  }
+  l3.sil(ls, 150, 0, 26, 12, R3.beyaz, 1, .3).rotation.x = Math.PI / 2;
+  for (const [x, y] of [[SOLX, 150], [145, RAY_U], [SAGX, 150], [495, RAY_U]]) l3.sil(x, y, 0, 22, 10, R3.beyaz, 1, .3).rotation.x = Math.PI / 2;
+  ampul3(l3, ll, 146, { r: 27, parlak: g.b, duy: true });
+}
+
+/** g: { N1, N2, V1, dc, faz (−1…1), b (parlaklık 0…1), yazi: {v1, v2, i1, i2}, satirlar: [3 metin], vurgu?, lab? }; lab: 3B laboratuvar (yoksa 2B). */
 export function cizSahne(ctx, w, h, g) {
   const tr = tur(g.N1, g.N2);
   ctx.save(); ctx.lineCap = "round"; ctx.lineJoin = "round"; ctx.setLineDash([]);
+  const fon = ctx.createLinearGradient(0, 0, 0, h); fon.addColorStop(0, etema.ust); fon.addColorStop(1, etema.alt);
+  ctx.fillStyle = fon; ctx.fillRect(0, 0, w, h);
   // dış devre telleri
   const xo1 = CX0 - 12, xo2 = CX1 + 12, ls = 104, ll = 548;
-  tel(ctx, [[xo1, RAY_U], [SOLX, RAY_U], [SOLX, RAY_A], [xo1, RAY_A]]);
-  tel(ctx, [[xo2, RAY_U], [SAGX, RAY_U], [SAGX, RAY_A], [xo2, RAY_A]]);
-  tel(ctx, [[ls, RAY_U], [ls, RAY_A]]); tel(ctx, [[ll, RAY_U], [ll, RAY_A]]);
-  for (const [x, y] of [[ls, RAY_U], [ls, RAY_A], [ll, RAY_U], [ll, RAY_A]]) { ctx.fillStyle = INK; ctx.beginPath(); ctx.arc(x, y, 4.5, 0, 7); ctx.fill(); }
-  cekirdek(ctx);
+  if (g.lab) lamba(ctx, ll, 146, g.b, "isik");
+  const boyutlu = g.lab?.ciz(ctx, l3 => cisimler3(l3, g, xo1, xo2, ls, ll));
+  if (!boyutlu) {
+    tel(ctx, [[xo1, RAY_U], [SOLX, RAY_U], [SOLX, RAY_A], [xo1, RAY_A]]);
+    tel(ctx, [[xo2, RAY_U], [SAGX, RAY_U], [SAGX, RAY_A], [xo2, RAY_A]]);
+    tel(ctx, [[ls, RAY_U], [ls, RAY_A]]); tel(ctx, [[ll, RAY_U], [ll, RAY_A]]);
+    for (const [x, y] of [[ls, RAY_U], [ls, RAY_A], [ll, RAY_U], [ll, RAY_A]]) { ctx.fillStyle = INK; ctx.beginPath(); ctx.arc(x, y, 4.5, 0, 7); ctx.fill(); }
+    cekirdek(ctx);
+  }
   aki(ctx, g.faz, g.dc);
-  bobin(ctx, CX0, WX0, Math.max(1, Math.round(g.N1 / 50)), xo1, RAY_U, RAY_A);
-  bobin(ctx, WX1, CX1, Math.max(1, Math.round(g.N2 / 50)), xo2, RAY_U, RAY_A);
+  bobin(ctx, CX0, WX0, Math.max(1, Math.round(g.N1 / 50)), xo1, RAY_U, RAY_A, boyutlu);
+  bobin(ctx, WX1, CX1, Math.max(1, Math.round(g.N2 / 50)), xo2, RAY_U, RAY_A, boyutlu);
   // elemanlar
-  kaynak(ctx, ls, 150, g.dc);
-  olcer(ctx, SOLX, 150, "V₁", false); olcer(ctx, 145, RAY_U, "A₁", false);
-  lamba(ctx, ll, 146, g.b);
-  olcer(ctx, SAGX, 150, "V₂", g.vurgu); olcer(ctx, 495, RAY_U, "A₂", g.vurgu);
+  kaynak(ctx, ls, 150, g.dc, boyutlu);
+  olcer(ctx, SOLX, 150, "V₁", false, boyutlu); olcer(ctx, 145, RAY_U, "A₁", false, boyutlu);
+  lamba(ctx, ll, 146, g.b, boyutlu ? "tel" : undefined);
+  olcer(ctx, SAGX, 150, "V₂", g.vurgu, boyutlu); olcer(ctx, 495, RAY_U, "A₂", g.vurgu, boyutlu);
   // okumalar (ölçerlerin yanında)
   const ok = (m, x, y, renk = RENK.yazi) => yazi(ctx, m, x, y, { boyut: 20, kalin: true, hiza: "center", taban: "middle", renk });
   ok(g.yazi.v1, SOLX, 188); ok(g.yazi.i1, 145, 114);
@@ -192,6 +238,6 @@ export function ciz(ctx, w, h, durum) {
   cizSahne(ctx, w, h, {
     N1: s.N1, N2: s.N2, V1: s.V1, dc: s.dc, faz, b: parlaklik(hh.P),
     yazi: { v1: `${sayiTR(s.V1, 1)} V`, v2: `${sayiTR(hh.V2, 1)} V`, i1: hh.I1 === null ? "—" : `${sayiTR(hh.I1, 2)} A`, i2: `${sayiTR(hh.I2, 2)} A` },
-    satirlar: satirlar(s.N1, s.N2, s.dc, gg, gg),
+    satirlar: satirlar(s.N1, s.N2, s.dc, gg, gg), lab: durum.lab,
   });
 }

@@ -6,6 +6,7 @@
 import { nicelikTR } from "../../anim/cizim.js";
 import { ayarSik } from "../oturum.js";
 import { hesapla, parlaklik, cizSahne, satirlar } from "../../simulasyonlar/transformerLab.js";
+export { ekSahneKur } from "../../anim/elektrik3d.js";      // görünüş: düzenek 3B (Enerji deneyleri gibi)
 
 const NS = " ";
 const BASLAMA = 0.2, YUKSELME_SONU = 1.2, OTURMA = 1.6, PERIYOT = 1.2;
@@ -75,7 +76,7 @@ export function durum(ayar, zaman) {
   return { zaman: t, oturdu: t >= OTURMA - 1e-9, pay: x * x * (3 - 2 * x) };
 }
 
-export function sahne(ctx, w, h, { ayar, zaman = null, okuma = null }) {
+export function sahne(ctx, w, h, { ayar, zaman = null, okuma = null, lab = null }) {
   const k = kurulum(ayar), basladi = zaman !== null, d = durum(ayar, zaman ?? 0);
   const bitti = basladi && d.oturdu && okuma?.V2 != null;
   const V2 = bitti ? okuma.V2 : k.V2 * d.pay, I1 = bitti ? okuma.I1 : k.I1 * d.pay, I2 = bitti ? okuma.I2 : k.I2 * d.pay;
@@ -86,5 +87,6 @@ export function sahne(ctx, w, h, { ayar, zaman = null, okuma = null }) {
     N1: k.N1, N2: k.N2, V1: k.V1, dc: false, faz, b: basladi ? parlaklik(V2 * I2) : 0, vurgu: bitti,
     yazi: { v1: nicelikTR(k.V1, "V", 1), v2: goster(V2, 1, "V"), i1: goster(I1, 2, "A"), i2: goster(I2, 2, "A") },
     satirlar: satirlar(k.N1, k.N2, false, P1, P2),
+    lab,
   });
 }

@@ -5,7 +5,12 @@
 // Çizim: alan +x yönünde (sağa); yüzey dikey eksen etrafında döner, normal n = (cosθ, 0, sinθ) (x sağ, y yukarı, z izleyiciye).
 //   Eğik (oblik) izdüşüm: ekran = (x − 0,5·z, −y + 0,35·z). Alan çizgileri x'e paralel, (y, z) ızgarasında; ızgara aralığı d = 40/√B px,
 //   yani birim kesite düşen çizgi sayısı ∝ B. Yüzeyi delen çizgiler: |y| ≤ H/2 ve |z| ≤ (s·cosθ)/2 (yüzeyin alana dik izdüşümü).
-import { RENK, yazi, zenginYazi, alfaRenk, nicelikTR, sayiTR, yuvarlakDikdortgen } from "../anim/cizim.js";
+// Görünüş (Enerji ünitesi stili): yüzeyi çevreleyen bakır tel çerçeve 3B laboratuvarda (elektrik3d.js; köşeler bu dosyanın eğik
+//   izdüşümüyle ekran düzleminde hesaplanır, böylece 2B alan çizgileri ve delik noktalarıyla hizalı kalır); yarı saydam yüzey,
+//   alan çizgileri, delik noktaları, normal oku, θ yayı, okuma kutusu ve yazılar 2B. lab yoksa (WebGL yok) aynı çizim 2B.
+import { yazi as yaziHam, zenginYazi, alfaRenk, nicelikTR, sayiTR, yuvarlakDikdortgen } from "../anim/cizim.js";
+import { etema, R3, kablo } from "../anim/elektrik3d.js";
+export { ekSahneKur } from "../anim/elektrik3d.js";
 
 // ---- Model (saf işlevler) ----
 export const B_ARALIK = [0.1, 1.0], A_ARALIK = [0.01, 0.05], TETA_ARALIK = [0, 90];
@@ -59,7 +64,8 @@ export function aciklama(deger) {
 }
 
 // ---- Çizim (ortak: Deney sahnesi de kullanır) ----
-const MOR = "#7A3FB5", MOR_KOYU = "#5B2A8C", YUZEY = "#2F5F9E", NORMAL = RENK.dogru;
+const MOR = etema.alan, MOR_KOYU = "#4B3B72", YUZEY = etema.soguk, NORMAL = etema.yesil;
+const yazi = (ctx, m, x, y, s = {}) => yaziHam(ctx, m, x, y, { renk: etema.yazi, ...s });
 const YAZI = 20;
 const S = 900;                  // px/m (yüzey kenarı s = √A m)
 const CX = 300, CY = 232;       // yüzey merkezi
@@ -90,13 +96,15 @@ export function delenSayisi(B, A, tetaDerece) {
   return n;
 }
 
-/** girdi: { B, A, teta, phi, ana, anaRenk, alt, vurgu } */
+/** girdi: { B, A, teta, phi, ana, anaRenk, alt, vurgu, lab }; lab: 3B laboratuvar (yoksa 2B). */
 export function cizSahne(ctx, w, h, g) {
   const { B, A, teta } = g;
-  const ink = RENK.yazi, soft = RENK.ikincil;
+  const ink = etema.yazi, soft = etema.ikincil;
   const t = (teta * Math.PI) / 180, c = kosinus(teta), sn = Math.sin(t);
   const s = Math.sqrt(A) * S;
   ctx.save();
+  const fon = ctx.createLinearGradient(0, 0, 0, h); fon.addColorStop(0, etema.ust); fon.addColorStop(1, etema.alt);
+  ctx.fillStyle = fon; ctx.fillRect(0, 0, w, h);
   ctx.lineCap = "round"; ctx.lineJoin = "round"; ctx.setLineDash([]);
 
   // Alan çizgileri
@@ -117,7 +125,8 @@ export function cizSahne(ctx, w, h, g) {
   const kose = [[-vx, -hy, -vz], [vx, -hy, vz], [vx, hy, vz], [-vx, hy, -vz]].map(([x, y, z]) => ekran(x, y, z));
   ctx.beginPath(); kose.forEach(([x, y], i) => (i ? ctx.lineTo(x, y) : ctx.moveTo(x, y))); ctx.closePath();
   ctx.fillStyle = alfaRenk(YUZEY, 0.3); ctx.fill();
-  ctx.strokeStyle = YUZEY; ctx.lineWidth = 3.5; ctx.stroke();
+  const boyutlu = g.lab?.ciz(ctx, l3 => kablo(l3, [...kose, kose[0]], { r: 3, renk: R3.bakir, parlak: .75 }));
+  if (!boyutlu) { ctx.strokeStyle = YUZEY; ctx.lineWidth = 3.5; ctx.stroke(); }
 
   // Delik noktaları: çizgi yüzey düzlemini x = −z·tanθ noktasında deler
   if (c > 0) for (const Y of ys) for (const Z of zs) {
@@ -151,13 +160,13 @@ export function cizSahne(ctx, w, h, g) {
   const bx = w - 16;
   const eb = "*B* →";
   ctx.font = `bold ${YAZI}px system-ui, sans-serif`;
-  ctx.fillStyle = "rgba(255,255,255,0.88)"; ctx.fillRect(bx - 66, 84, 66, 28);
+  yuvarlakDikdortgen(ctx, bx - 66, 84, 66, 28, 8); ctx.fillStyle = "rgba(251,250,244,0.94)"; ctx.fill();
   zenginYazi(ctx, eb, bx - 4, 98, { boyut: YAZI, kalin: true, renk: MOR_KOYU, hiza: "right", taban: "middle" });
 
   // Okuma kutusu (sol üst)
   const gx = 10, gy = 4, gw = 300, gh = 70;
   yuvarlakDikdortgen(ctx, gx, gy, gw, gh, 12);
-  ctx.fillStyle = RENK.yuzey; ctx.fill(); ctx.strokeStyle = g.vurgu ? RENK.vurgu : RENK.cizgi; ctx.lineWidth = g.vurgu ? 3 : 1.5; ctx.stroke();
+  ctx.fillStyle = "#FFFFFF"; ctx.fill(); ctx.strokeStyle = g.vurgu ? etema.soguk : etema.kalin; ctx.lineWidth = g.vurgu ? 3 : 1.5; ctx.stroke();
   zenginYazi(ctx, g.ana, gx + gw / 2, gy + 24, { boyut: 28, kalin: true, renk: g.anaRenk, hiza: "center", taban: "middle" });
   zenginYazi(ctx, g.alt, gx + gw / 2, gy + gh - 7, { boyut: YAZI, renk: soft, hiza: "center", taban: "bottom" });
 
@@ -165,7 +174,7 @@ export function cizSahne(ctx, w, h, g) {
   const ys2 = 392;
   const mt = (v, ond) => sayiTR(v, ond);
   zenginYazi(ctx, `*B* = ${mt(B, 1)} T    *A* = ${mt(A, 3)} m²    *θ* = ${mt(teta, 0)}°`, 12, ys2, { boyut: YAZI, kalin: true, renk: ink, taban: "bottom" });
-  ctx.fillStyle = "rgba(255,255,255,0.9)"; ctx.fillRect(w - 296, ys2 - 52, 290, 28);
+  yuvarlakDikdortgen(ctx, w - 296, ys2 - 52, 290, 28, 8); ctx.fillStyle = "rgba(251,250,244,0.94)"; ctx.fill();
   yazi(ctx, "kalın çizgiler yüzeyi deler", w - 12, ys2 - 28, { boyut: YAZI, renk: MOR_KOYU, hiza: "right", taban: "bottom", kalin: true });
   ctx.restore();
 }
@@ -175,6 +184,6 @@ export function ciz(ctx, w, h, durum) {
   cizSahne(ctx, w, h, {
     ...s,
     ana: "*Φ* = " + (s.phi === 0 ? "0" : uc3(s.phi)) + " Wb", anaRenk: MOR_KOYU,
-    alt: `${sayiTR(s.B, 1)}·${sayiTR(s.A, 3)}·${sayiTR(s.kos, 3)}`,
+    alt: `${sayiTR(s.B, 1)}·${sayiTR(s.A, 3)}·${sayiTR(s.kos, 3)}`, lab: durum.lab,
   });
 }
