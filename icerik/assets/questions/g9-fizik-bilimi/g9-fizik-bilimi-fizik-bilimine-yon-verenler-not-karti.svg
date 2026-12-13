@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 648" width="900" height="648" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="648" fill="#FFFFFF"/>
+<text x="44" y="62" font-size="36" text-anchor="start" fill="#151B26" font-weight="700">Başlık</text>
+<text x="380" y="62" font-size="36" text-anchor="start" fill="#151B26" font-weight="700">Newton için not</text>
+<line x1="20" y1="84" x2="880" y2="84" stroke="#151B26" stroke-width="3"/>
+<text x="44" y="130" font-size="36" text-anchor="start" fill="#151B26" font-weight="700">Dönem</text>
+<text x="380" y="130" font-size="36" text-anchor="start" fill="#151B26">17. ve 18. yüzyıllarda</text>
+<text x="380" y="174" font-size="36" text-anchor="start" fill="#151B26">İngiltere'de yaşadı.</text>
+<line x1="20" y1="198" x2="880" y2="198" stroke="#4A5464" stroke-width="1.5"/>
+<text x="44" y="244" font-size="36" text-anchor="start" fill="#151B26" font-weight="700">Çalışma</text>
+<text x="380" y="244" font-size="36" text-anchor="start" fill="#151B26">1687'de Principia:</text>
+<text x="380" y="288" font-size="36" text-anchor="start" fill="#151B26">hareket yasaları ve</text>
+<text x="380" y="332" font-size="36" text-anchor="start" fill="#151B26">evrensel kütle çekimi.</text>
+<line x1="20" y1="356" x2="880" y2="356" stroke="#4A5464" stroke-width="1.5"/>
+<text x="44" y="402" font-size="36" text-anchor="start" fill="#151B26" font-weight="700">Çalışma biçimi</text>
+<text x="380" y="402" font-size="36" text-anchor="start" fill="#151B26">Gözlem ve deneylerden</text>
+<text x="380" y="446" font-size="36" text-anchor="start" fill="#151B26">genel yasalara ulaştı;</text>
+<text x="380" y="490" font-size="36" text-anchor="start" fill="#151B26">yasaları matematikle</text>
+<text x="380" y="534" font-size="36" text-anchor="start" fill="#151B26">ifade etti.</text>
+<line x1="20" y1="558" x2="880" y2="558" stroke="#4A5464" stroke-width="1.5"/>
+<text x="44" y="604" font-size="36" text-anchor="start" fill="#151B26" font-weight="700">Etkisi</text>
+<text x="380" y="604" font-size="36" text-anchor="start" fill="#151B26">?</text>
+<line x1="20" y1="628" x2="880" y2="628" stroke="#4A5464" stroke-width="1.5"/>
+<rect x="20" y="20" width="860" height="608" fill="none" stroke="#151B26" stroke-width="3"/>
+<line x1="364" y1="20" x2="364" y2="628" stroke="#4A5464" stroke-width="2"/>
+</svg>

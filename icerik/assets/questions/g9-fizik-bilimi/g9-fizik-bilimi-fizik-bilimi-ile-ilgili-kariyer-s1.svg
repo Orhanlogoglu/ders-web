@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 630" width="1040" height="630" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="1040" height="630" fill="#FFFFFF"/>
+<text x="34" y="70" font-size="40" text-anchor="start" fill="#151B26" font-weight="700">Kurum</text>
+<text x="264" y="70" font-size="40" text-anchor="start" fill="#151B26" font-weight="700">Çalışma alanı</text>
+<text x="644" y="70" font-size="40" text-anchor="start" fill="#151B26" font-weight="700">Alt dal</text>
+<line x1="20" y1="98" x2="1020" y2="98" stroke="#151B26" stroke-width="3"/>
+<text x="34" y="148" font-size="40" text-anchor="start" fill="#151B26" font-weight="700">ASELSAN</text>
+<text x="264" y="148" font-size="40" text-anchor="start" fill="#151B26">radar ve</text>
+<text x="264" y="198" font-size="40" text-anchor="start" fill="#151B26">haberleşme</text>
+<text x="644" y="148" font-size="40" text-anchor="start" fill="#151B26">K</text>
+<line x1="20" y1="226" x2="1020" y2="226" stroke="#4A5464" stroke-width="1.5"/>
+<text x="34" y="276" font-size="40" text-anchor="start" fill="#151B26" font-weight="700">MTA</text>
+<text x="264" y="276" font-size="40" text-anchor="start" fill="#151B26">L</text>
+<text x="644" y="276" font-size="40" text-anchor="start" fill="#151B26">elektromanyetizma,</text>
+<text x="644" y="326" font-size="40" text-anchor="start" fill="#151B26">termodinamik</text>
+<line x1="20" y1="354" x2="1020" y2="354" stroke="#4A5464" stroke-width="1.5"/>
+<text x="34" y="404" font-size="40" text-anchor="start" fill="#151B26" font-weight="700">TENMAK</text>
+<text x="264" y="404" font-size="40" text-anchor="start" fill="#151B26">nükleer teknoloji</text>
+<text x="264" y="454" font-size="40" text-anchor="start" fill="#151B26">ve enerji</text>
+<text x="644" y="404" font-size="40" text-anchor="start" fill="#151B26">M</text>
+<line x1="20" y1="482" x2="1020" y2="482" stroke="#4A5464" stroke-width="1.5"/>
+<text x="34" y="532" font-size="40" text-anchor="start" fill="#151B26" font-weight="700">TUA</text>
+<text x="264" y="532" font-size="40" text-anchor="start" fill="#151B26">uydu ve roket</text>
+<text x="644" y="532" font-size="40" text-anchor="start" fill="#151B26">mekanik,</text>
+<text x="644" y="582" font-size="40" text-anchor="start" fill="#151B26">termodinamik</text>
+<line x1="250" y1="20" x2="250" y2="610" stroke="#151B26" stroke-width="3"/>
+<line x1="630" y1="20" x2="630" y2="610" stroke="#151B26" stroke-width="3"/>
+<rect x="20" y="20" width="1000" height="590" fill="none" stroke="#151B26" stroke-width="3"/>
+</svg>
