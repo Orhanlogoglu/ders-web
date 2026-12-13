@@ -22,6 +22,48 @@
     },
     {
       "type": "steps",
+      "title": "Yıldırımın evreleri ve alt dalları",
+      "steps": [
+        "Bulutun altı eksi (mavi), yer artı (kırmızı) yüklenir.",
+        "Yükler bulutla yer arasında boşalır: yıldırım kanalı oluşur.",
+        "Kanaldaki hava çok ısınır ve hızla genişler.",
+        "Isınan hava plazma olur: artı iyonlar ve serbest elektronlar.",
+        "Atomlar ışık yayar; gökyüzü aydınlanır. Işık anında görülür.",
+        "Ses çok daha yavaş yayılır: önce şimşek, sonra gök gürültüsü."
+      ],
+      "webScene": {
+        "scene": "lightningStages",
+        "beats": [
+          {
+            "phase": "charge",
+            "caption": "Bulutun altı eksi (mavi), yer artı (kırmızı) yüklenir."
+          },
+          {
+            "phase": "strike",
+            "caption": "Yükler bulutla yer arasında boşalır: yıldırım kanalı oluşur."
+          },
+          {
+            "phase": "heat",
+            "caption": "Kanaldaki hava çok ısınır ve hızla genişler."
+          },
+          {
+            "phase": "plasma",
+            "caption": "Isınan hava plazma olur: artı iyonlar ve serbest elektronlar."
+          },
+          {
+            "phase": "light",
+            "caption": "Atomlar ışık yayar; gökyüzü aydınlanır. Işık anında görülür."
+          },
+          {
+            "phase": "sound",
+            "caption": "Ses çok daha yavaş yayılır: önce şimşek, sonra gök gürültüsü."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
       "title": "Hatırlayalım: fizik biliminin tanımı",
       "recallFrom": [
         "g9-fizik-bilimi-fizik-bilimi"
