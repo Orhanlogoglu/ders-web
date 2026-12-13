@@ -24,10 +24,46 @@
       ]
     },
     {
-      "type": "imageText",
+      "type": "steps",
       "title": "Zaman şeridi",
-      "image": "g9-fizik-bilimi-zaman-seridi.png",
-      "body": ""
+      "steps": [
+        "Yüzyıllar boyunca farklı kültürlerde yaşamış bilim insanları zaman şeridinde.",
+        "İbnülheysem (yaklaşık 965–1040): Optik Kitabı; ışık ve görme.",
+        "Hazini (12. yüzyıl): Hikmet Terazisi; duyarlı terazi.",
+        "Galileo (1564–1642): teleskop ve eğik düzlem.",
+        "Newton (17.–18. yüzyıl): Principia, 1687; prizmayla ışık.",
+        "Einstein (1879–1955): görelilik, 1905 ve 1915."
+      ],
+      "webScene": {
+        "scene": "scientistsTimeline",
+        "beats": [
+          {
+            "phase": "axis",
+            "caption": "Yüzyıllar boyunca farklı kültürlerde yaşamış bilim insanları zaman şeridinde."
+          },
+          {
+            "phase": "ibnAlhaytham",
+            "caption": "İbnülheysem (yaklaşık 965–1040): Optik Kitabı; ışık ve görme."
+          },
+          {
+            "phase": "alKhazini",
+            "caption": "Hazini (12. yüzyıl): Hikmet Terazisi; duyarlı terazi."
+          },
+          {
+            "phase": "galileo",
+            "caption": "Galileo (1564–1642): teleskop ve eğik düzlem."
+          },
+          {
+            "phase": "newton",
+            "caption": "Newton (17.–18. yüzyıl): Principia, 1687; prizmayla ışık."
+          },
+          {
+            "phase": "einstein",
+            "caption": "Einstein (1879–1955): görelilik, 1905 ve 1915."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
@@ -76,6 +112,15 @@
         ],
         "start": {}
       }
+    },
+    {
+      "type": "steps",
+      "title": "Etkinlik: kendi karanlık odanı yap",
+      "steps": [
+        "**Düzenek:** Kutunun bir yüzüne iğneyle küçük bir delik açın, karşı yüze yağlı kâğıt perde gerin. Deliği aydınlık bir pencereye, sonra karanlık odada bir el fenerine çevirin.",
+        "**Değişkenler:** El fenerini kutunun önünde yukarı ve aşağı hareket ettirin; perdedeki ışık lekesinin nereye düştüğünü gözleyin.",
+        "**Beklenen sonuç:** Pencerenin görüntüsü ters oluşur; fener yukarı çıkınca leke aşağı iner. Çünkü ışık doğrular boyunca yayılır: üstten gelen ışık perdenin altına düşer."
+      ]
     },
     {
       "type": "steps",
