@@ -1,6 +1,6 @@
 // Soru bankası (iPad: QuestionBankView / QuestionModeView): ünite seç → konu ve zorluk süz → soru sunumu.
 // Ekranda yalnızca doğrulanmış, zenginleştirme ve program dışı olmayan sorular görünür (content.js gorunur).
-import { soruDosyasi, gorunur, gorsel } from "./content.js";
+import { soruDosyasi, gorunur, gorsel, altEtiketi } from "./content.js";
 import { satirIci, kac, paragraflar } from "./richtext.js";
 import { grafikHtml } from "./graph.js";
 import { soruSonucu, soruSonucuYaz } from "./state.js";
@@ -16,11 +16,12 @@ const ROMEN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII"];
 /** Seçime uyan sorular: dosyalar verilen sırada (konular, sonra karma), her dosyada dosyadaki sırada. */
 export async function sorulariSec(bankaUnitesi, dosyalar, secim) {
   const gelen = await Promise.all(dosyalar.map(async (ad) => ({ ad, d: await soruDosyasi(bankaUnitesi, ad) })));
-  const tum = [], sayilar = {};
+  const tum = [], sayilar = {}, altSayilar = {};
   for (const { ad, d } of gelen) {
     for (const q of d.questions) {
       if (!(secim.disi ? q.verified && !q.enrichment : gorunur(q))) continue;
       if (secim.zorluk.size && !secim.zorluk.has(q.difficulty)) continue;
+      const alt = altEtiketi(q);
       if (secim.tur.size && !secim.tur.has(q.questionType)) continue;
       if (secim.kalip.size && !kaliplari(q).some((k) => secim.kalip.has(k))) continue;
       if (secim.kaynak.size && !secim.kaynak.has(q.similarTo || q.source === "ÖSYM tarzı" ? "osym" : "ozgun")) continue;
@@ -33,10 +34,13 @@ export async function sorulariSec(bankaUnitesi, dosyalar, secim) {
         if (!secim.ara.toLocaleLowerCase("tr").split(/\s+/).every((k) => m.includes(k))) continue;
       }
       sayilar[ad] = (sayilar[ad] ?? 0) + 1;
+      if (secim.dosyalar.has(ad) && alt) altSayilar[alt] = (altSayilar[alt] ?? 0) + 1;
+      if (secim.alt?.size && !secim.alt.has(alt)) continue;
       tum.push({ dosya: ad, q });
     }
   }
   const liste = secim.dosyalar.size ? tum.filter((x) => secim.dosyalar.has(x.dosya)) : tum;
+  liste.altSayilar = altSayilar; // seçili konulardaki alt başlık başına eşleşen soru (alt süzgeci hariç)
   liste.sayilar = sayilar; // her konudaki (konu süzgeci hariç) eşleşen soru sayısı
   return liste;
 }
@@ -52,13 +56,14 @@ const dugme = (grup, deger, ad, secili, sayi) => `<button class="kapsul secim ${
 const SEKIL_ADI = { oncullu: "Öncüllü", sekilli: "Şekilli", grafikli: "Grafikli", seri: "Seri" };
 
 /** İki bölmeli soru bankası: solda süzgeç paneli (kendi içinde kayar), sağda kart ızgarası (kendi içinde kayar). */
-export function listeHtml({ unite, konular, secim, sorular, etkinlikler = "", panelAcik = false, gorunum = "kart", kitap = null, bankaUnitesi, yakin = 1, adet = 6, sayfa = 0 }) {
+export function listeHtml({ altlar = [], unite, konular, secim, sorular, etkinlikler = "", panelAcik = false, gorunum = "kart", kitap = null, bankaUnitesi, yakin = 1, adet = 6, sayfa = 0 }) {
   const grup = (baslik, ic) => `<section class="p-grup"><h3>${baslik}</h3>${ic}</section>`;
   const say = sorular.sayilar ?? {};
   const konuOge = (k) => `<button class="konu-oge secim ${secim.dosyalar.has(k.ad) ? "secili" : ""}" data-grup="dosya" data-deger="${kac(k.ad)}" aria-pressed="${secim.dosyalar.has(k.ad)}"><span>${satirIci(k.baslik)}</span><small>${say[k.ad] ?? 0}</small></button>`;
   const panel = `<aside class="banka-panel" aria-label="Süzgeçler">
       <input type="search" class="suzgec-ara" placeholder="Sorularda ara…" value="${kac(secim.ara ?? "")}" aria-label="Sorularda ara">
       ${grup("Konu", `<div class="p-konular">${konular.map(konuOge).join("")}</div>`)}
+      ${altlar.length ? grup("Alt başlık", `<div class="kapsullar">${dugme("alt", "", "Tümü", !secim.alt?.size)}${altlar.map((a) => dugme("alt", a.alt, a.ad, secim.alt?.has(a.alt), sorular.altSayilar?.[a.alt] ?? 0)).join("")}</div>`) : ""}
       ${grup("Zorluk", `<div class="kapsullar">${[1, 2, 3].map((z) => dugme("zorluk", z, ZORLUK[z][0], secim.zorluk.has(z))).join("")}</div>`)}
       ${grup("Tür", `<div class="kapsullar">${Object.entries(TUR).map(([k, ad]) => dugme("tur", k, ad, secim.tur.has(k))).join("")}</div>`)}
       ${grup("Kalıp", `<div class="kapsullar">${Object.entries(KALIP).map(([k, ad]) => dugme("kalip", k, ad, secim.kalip.has(k))).join("")}</div>`)}

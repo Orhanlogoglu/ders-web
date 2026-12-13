@@ -31,6 +31,14 @@ export const ders = (id) => DERSLER.find((d) => d.id === id);
 export const dersOfSinif = (sinifId) => DERSLER.find((d) => d.onek === sinifId[0]);
 
 export const mufredat = () => getir("curriculum.json");
+// Alt başlıklar (yalnız web): web/altkonular.json, konu → [{ alt, ad, ilkSlayt, sonSlayt }]; sorularda `alt:<kimlik>` etiketi.
+let _alt = null;
+export const altkonular = () => (_alt ??= fetch(new URL("../altkonular.json", import.meta.url)).then((r) => (r.ok ? r.json() : {})).catch(() => ({})));
+/** Slaytın alt başlığı ({alt, ad}) ya da null. */
+export const slaytAlti = (altlar, indeks) => (altlar ?? []).find((x) => indeks >= x.ilkSlayt && indeks <= x.sonSlayt) ?? null;
+/** Konunun alt başlıkları, sırayla, tekrarsız: [{alt, ad}]. */
+export const altListesi = (altlar) => { const g = new Set(); return (altlar ?? []).filter((x) => !g.has(x.alt) && g.add(x.alt)).map(({ alt, ad }) => ({ alt, ad })); };
+export const altEtiketi = (q) => (q.tags ?? []).find((t) => t.startsWith("alt:"))?.slice(4);
 export const dizin = () => fetch(new URL("../dizin.json", import.meta.url)).then((r) => r.json());
 // Yalnızca web'de olan ek slaytlar (iPad henüz bilmeyen sahneler): web/ek/<konuKimliği>.json, { ek: [{ sonra: "slayt başlığı", slayt }] }.
 // iPad bu sahneyi alınca slayt ortak içeriğe taşınır ve ek dosyası silinir.
