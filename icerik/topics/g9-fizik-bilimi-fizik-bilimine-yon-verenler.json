@@ -41,10 +41,41 @@
       ]
     },
     {
-      "type": "imageText",
+      "type": "steps",
       "title": "Deney: İbnülheysem'in karanlık odası",
-      "image": "g9-fizik-bilimi-karanlik-oda.png",
-      "body": "**Düzenek:** Kutunun bir yüzüne iğneyle küçük bir delik açın, karşı yüze yağlı kâğıt perde gerin. Deliği aydınlık bir pencereye, sonra karanlık odada bir el fenerine çevirin.\n\n**Değişkenler:** El fenerini kutunun önünde yukarı ve aşağı hareket ettirin; perdedeki ışık lekesinin nereye düştüğünü gözleyin.\n\n**Beklenen sonuç:** Pencerenin görüntüsü ters oluşur; fener yukarı çıkınca leke aşağı iner. Çünkü ışık doğrular boyunca yayılır: üstten gelen ışık perdenin altına düşer."
+      "steps": [
+        "Kutunun bir yüzünde iğne deliği, karşı yüzde yağlı kâğıt perde; önünde aydınlık pencere.",
+        "Pencerenin üst ve alt noktalarından çıkan ışınlar doğrusal gider, delikte çaprazlanır.",
+        "Üstten gelen ışık perdenin altına düşer: pencerenin görüntüsü ters oluşur.",
+        "El feneri yukarı çıkınca perdedeki ışık lekesi aşağı iner.",
+        "Delik büyürse görüntü bulanıklaşır; küçülünce netleşir."
+      ],
+      "webScene": {
+        "scene": "cameraObscura",
+        "beats": [
+          {
+            "phase": "setup",
+            "caption": "Kutunun bir yüzünde iğne deliği, karşı yüzde yağlı kâğıt perde; önünde aydınlık pencere."
+          },
+          {
+            "phase": "rays",
+            "caption": "Pencerenin üst ve alt noktalarından çıkan ışınlar doğrusal gider, delikte çaprazlanır."
+          },
+          {
+            "phase": "inverted",
+            "caption": "Üstten gelen ışık perdenin altına düşer: pencerenin görüntüsü ters oluşur."
+          },
+          {
+            "phase": "variable",
+            "caption": "El feneri yukarı çıkınca perdedeki ışık lekesi aşağı iner."
+          },
+          {
+            "phase": "aperture",
+            "caption": "Delik büyürse görüntü bulanıklaşır; küçülünce netleşir."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
