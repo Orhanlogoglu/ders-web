@@ -1,7 +1,11 @@
 // `obliqueThrow` sahnesi (11. sınıf, İki Boyutta Sabit İvmeli Hareket): yerden 37° ile atılan topun stroboskop fotoğrafı + hız bileşenleri grafiği.
 // Swift: FizikKit/.../Animations/ObliqueThrow.swift (model) + FizikDers/.../Views/Animations/ObliqueThrowView.swift (çizim).
 import { RENK, ok as okCiz, sayiTR } from "../anim/cizim.js";
-import { R, hex, pencere, sirali, yumusat, yaz, olc, daire, fotoZemin, parlama, golgeliTop, yumusakGolge, haleliOk, bulanikCiz, bulanik, dikGrad, kagitKarti, cetvel } from "./_kuvvet.js";
+import { R, hex, pencere, sirali, yumusat, yaz, olc, daire, parlama, golgeliTop, yumusakGolge, haleliOk, bulanikCiz, bulanik, dikGrad, kagitKarti, cetvel } from "./_kuvvet.js";
+import { tema } from "../anim/enerjiTema.js";
+import { etema } from "../anim/elektrik3d.js";
+export { ekSahneKur } from "../anim/enerji3d.js";
+// Görsel stil: top ve zemin ile cetvel 3B laboratuvarda (lab); yörünge işaretleri, oklar, ızgara, etiketler ve grafik 2B üst katmanda. WebGL yoksa 2B yedek.
 
 // ---------- Model (ObliqueThrow.swift) ----------
 const g = 10, ILK_HIZ = 10, ACI = 37, SIN = 0.6, COS = 0.8, ARALIK = 0.2, OYNATMA = 0.25, INIS_SURESI = 3.2, OK_BUYUME = 0.4;
@@ -58,11 +62,11 @@ function durum(kare) {
 
 // ---------- Çizim (ObliqueThrowView.swift) ----------
 const C = {
-  top: "#F28A2A", isik: "#FFD9A8", isikOpak: 0.55, hiz: "#3EA6FF", hale: "rgba(12,14,18,0.8)", bileske: "#8CC4FF", hizYazi: "#8CC4FF",
-  baslik: "rgba(255,255,255,0.72)", esle: "rgba(255,255,255,0.55)", izgara: "rgba(255,255,255,0.07)", izgaraBuyuk: "rgba(255,255,255,0.12)",
-  zeminCizgi: "rgba(169,178,188,0.85)", yuzeyArka: "#3A414B", yuzeyOn: "#5A626D", zeminUst: "#4B535E", zeminOrta: "#333A43", zeminAlt: "#181B20",
-  isaret: "rgba(255,255,255,0.72)", ayrac: "rgba(255,255,255,0.6)", mesafe: "rgba(255,255,255,0.88)", vurgu: "rgba(255,255,255,0.95)", yay: "rgba(255,255,255,0.8)",
-  cetvelGolge: "#2A1A04", grafikHiz: RENK.vurgu, ink: R.ink, ikincil: R.ikincilYazi,
+  top: "#F28A2A", isik: "#FFB05C", isikOpak: 0.38, hiz: etema.hiz, hale: "rgba(255,255,255,0.92)", bileske: "#6F9FD8", hizYazi: etema.hiz,
+  baslik: tema.ikincil, esle: "rgba(52,69,91,0.55)", izgara: "rgba(182,208,203,0.45)", izgaraBuyuk: "rgba(182,208,203,0.95)",
+  zeminCizgi: "rgba(80,101,121,0.7)", yuzeyArka: "#D3E0DB", yuzeyOn: "#BFD1CB", zeminUst: "#C9D9D3", zeminOrta: "#BBCEC7", zeminAlt: "#A9BEB7",
+  isaret: "rgba(52,69,91,0.78)", ayrac: "rgba(52,69,91,0.72)", mesafe: tema.yazi, vurgu: tema.yazi, yay: "rgba(52,69,91,0.85)", halka: "rgba(52,69,91,0.8)",
+  cetvelGolge: "#6B5A2E", grafikHiz: RENK.vurgu, ink: R.ink, ikincil: R.ikincilYazi,
 };
 const INSET = 8, PANEL_ARA = 10, KART_MIN = 140, KOSE = 14, FOTO_UST = 8, FOTO_SOL = 10, FOTO_SAG = 10, FOTO_ALT = 5;
 const KARE = 0.2, BUYUK_HER = 5, YARICAP_ORAN = 0.14, MIN_R = 5.5, MAX_R = 8, PARLAMA_OLCEK = 2.6, OK_ZAMANI = 0.12;
@@ -79,7 +83,7 @@ const satir = 24;
 const basYariGen = (uz, lw) => { const bas = Math.min(4.5 * lw, uz * 0.6); return 2.6 * lw * bas / (4.5 * lw); };
 const yariKutu = (ctx, metin, o = {}) => olc(ctx, metin, o).g;
 
-export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
+export function ciz(ctx, w, h, kare, baslangic, ortam, alan, lab) {
   const d = durum(kare), gorunum = yumusat(d.gorunum);
   const basPayi = BAS_YARI + HALE_PAYI;
 
@@ -108,26 +112,40 @@ export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
   const cetvelUst = tepe[1] - CETVEL_TASMA;
   const cet = { x: cetvelX - CETVEL_EN / 2, y: cetvelUst, g: CETVEL_EN, h: temasY + 1 - cetvelUst };
 
-  // Grafik kartı
+  // Zemin (açık laboratuvar geçişi) ve grafik kartı
+  const fon = ctx.createLinearGradient(0, 0, 0, h); fon.addColorStop(0, tema.ust); fon.addColorStop(1, tema.alt);
+  ctx.fillStyle = fon; ctx.fillRect(0, 0, w, h);
   kart_(ctx, kart, d, (t) => nokta(konum(t).x, 0)[0], r);
 
   // Fotoğraf
   ctx.save();
   ctx.beginPath(); ctx.roundRect(foto.x, foto.y, foto.g, foto.h, KOSE); ctx.clip();
-  fotoZemin(ctx, foto.x, foto.y, foto.g, foto.h, KOSE);
   ctx.save(); ctx.globalAlpha = gorunum;
   izgara(ctx, uz(KARE), atis, foto.y, w, temasY - YUZEY_SOLMA);
-  zemin(ctx, temasY - YUZEY_SOLMA, kenarY, w, h);
+  ctx.restore();
+  // 3B: zemin ve cetvel (yedek: 2B)
   const tikSayisi = Math.round(tepeYuksekligi / KARE);
-  cetvel(ctx, cet.x, cet.y, cet.g, cet.h, Array.from({ length: tikSayisi + 1 }, (_, i) => ({ y: nokta(0, i * KARE)[1], buyuk: i % BUYUK_HER === 0 })));
+  const tikler = Array.from({ length: tikSayisi + 1 }, (_, i) => ({ y: nokta(0, i * KARE)[1], buyuk: i % BUYUK_HER === 0 }));
+  const zeminBoyutlu = lab?.ciz(ctx, (L) => {
+    const alt = h - temasY + 30;
+    L.kutu(w / 2, temasY + alt / 2, 27, w + 120, alt, 75, 0xbfd1cb, gorunum, .25);
+    L.kutu(cet.x + cet.g / 2, cet.y + cet.h / 2, 0, cet.g, cet.h, 10, 0xf3d27e, gorunum, .6);
+  });
+  ctx.save(); ctx.globalAlpha = gorunum;
+  if (!zeminBoyutlu) { zemin(ctx, temasY - YUZEY_SOLMA, kenarY, w, h); cetvel(ctx, cet.x, cet.y, cet.g, cet.h, tikler); }
+  else {
+    ctx.beginPath(); for (const t of tikler) { ctx.moveTo(cet.x, t.y); ctx.lineTo(cet.x + (t.buyuk ? cet.g * 0.55 : cet.g * 0.32), t.y); }
+    ctx.strokeStyle = "#4A3208"; ctx.lineWidth = 1.6; ctx.lineCap = "butt"; ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(0, temasY); ctx.lineTo(w, temasY); ctx.strokeStyle = C.zeminCizgi; ctx.lineWidth = 1.2; ctx.stroke();
+  }
   ctx.restore();
   yaz(ctx, "Görüntüler " + sayiTR(ARALIK, 1) + " s arayla", FOTO_SOL, foto.y + FOTO_UST, { kalin: false, agirlik: 500, renk: C.baslik, bag: [0, 0], opaklik: gorunum });
   yaz(ctx, "1 kare = " + sayiTR(KARE, 1) + " m", FOTO_SOL, foto.y + FOTO_UST + satir, { kalin: false, agirlik: 500, renk: C.baslik, bag: [0, 0], opaklik: gorunum });
 
   // Gölgeler ve işaretler
   const simdi = nokta(d.yatay, d.yukseklik);
-  yumusakGolge(ctx, simdi[0], temasY + 1.5, 3.4 * r, 5, 0.85 * gorunum);
-  bulanik(ctx, 1.5, `rgba(42,26,4,${0.6 * gorunum})`, () => { daire(ctx, cetvelX, simdi[1], 0.95 * r); ctx.fill(); });
+  yumusakGolge(ctx, simdi[0], temasY + 1.5, 3.4 * r, 5, 0.4 * gorunum);
+  bulanik(ctx, 1.5, `rgba(74,50,8,${0.35 * gorunum})`, () => { daire(ctx, cetvelX, simdi[1], 0.95 * r); ctx.fill(); });
   for (const im of d.goruntuler) {
     const c = nokta(im.yatay, im.yukseklik);
     ctx.beginPath(); ctx.moveTo(c[0], kenarY + ISARET_UST); ctx.lineTo(c[0] + ISARET_YARI, kenarY + ISARET_UST + ISARET_YUK); ctx.lineTo(c[0] - ISARET_YARI, kenarY + ISARET_UST + ISARET_YUK); ctx.closePath();
@@ -181,7 +199,7 @@ export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
   const ayri = yumusat(d.ayri);
   if (ayri > 0) {
     ctx.beginPath(); ctx.moveTo(atisUc[0], atis[1]); ctx.lineTo(...atisUc); ctx.lineTo(atis[0], atisUc[1]);
-    ctx.strokeStyle = `rgba(255,255,255,${0.55 * ayri})`; ctx.lineWidth = 1.4; ctx.lineCap = "butt"; ctx.setLineDash([4, 3]); ctx.stroke(); ctx.setLineDash([]);
+    ctx.strokeStyle = `rgba(52,69,91,${0.55 * ayri})`; ctx.lineWidth = 1.4; ctx.lineCap = "butt"; ctx.setLineDash([4, 3]); ctx.stroke(); ctx.setLineDash([]);
   }
 
   // Hız okları
@@ -239,8 +257,14 @@ export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
   }
   for (const hy of hayaletler) parlama(ctx, hy.c[0], hy.c[1], r * PARLAMA_OLCEK, C.isik, C.isikOpak * (HAYALET_PARLAMA + (1 - HAYALET_PARLAMA) * hy.parlak));
   parlama(ctx, simdi[0], simdi[1], r * PARLAMA_OLCEK, C.isik, C.isikOpak * gorunum);
-  bulanikCiz(ctx, HAYALET_BULANIK, () => { for (const hy of hayaletler) golgeliTop(ctx, hy.c[0], hy.c[1], r, C.top, HAYALET + (1 - HAYALET) * hy.parlak); });
-  golgeliTop(ctx, simdi[0], simdi[1], r, C.top, gorunum);
+  const topBoyutlu = lab?.ciz(ctx, (L) => {
+    for (const hy of hayaletler) L.top(hy.c[0], hy.c[1], 0, r, 0xf28a2a, HAYALET + (1 - HAYALET) * hy.parlak, .5);
+    L.top(simdi[0], simdi[1], 0, r, 0xf28a2a, gorunum, .6);
+  });
+  if (!topBoyutlu) {
+    bulanikCiz(ctx, HAYALET_BULANIK, () => { for (const hy of hayaletler) golgeliTop(ctx, hy.c[0], hy.c[1], r, C.top, HAYALET + (1 - HAYALET) * hy.parlak); });
+    golgeliTop(ctx, simdi[0], simdi[1], r, C.top, gorunum);
+  }
 
   // Atış yazıları
   if (atisGos > 0) {
@@ -264,13 +288,13 @@ export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
   const tepeGos = yumusat(d.tepe);
   if (tepeGos > 0) {
     ctx.save(); ctx.globalAlpha = tepeGos;
-    halka(ctx, tepe[0], tepe[1], r + HALKA_ARA, "rgba(255,255,255,0.76)");
+    halka(ctx, tepe[0], tepe[1], r + HALKA_ARA, C.halka);
     ctx.restore();
     yaz(ctx, "*v* = *v*ₓ = " + sayiTR(Math.hypot(hiz(cikisSuresi).x, hiz(cikisSuresi).y), 1) + " m/s", tepe[0] - TEPE_YAZI_IC, tepe[1] - Math.max(r + HALKA_ARA, basPayi) - YAZI_BOSLUK,
       { renk: C.hizYazi, bag: [0, 1], opaklik: tepeGos });
   }
   const inisGos = yumusat(d.inisHalka);
-  if (inisGos > 0) { ctx.save(); ctx.globalAlpha = inisGos; const p = nokta(menzil, 0); halka(ctx, p[0], p[1], r + HALKA_ARA, "rgba(255,255,255,0.76)"); ctx.restore(); }
+  if (inisGos > 0) { ctx.save(); ctx.globalAlpha = inisGos; const p = nokta(menzil, 0); halka(ctx, p[0], p[1], r + HALKA_ARA, C.halka); ctx.restore(); }
   ctx.restore();
 }
 
@@ -299,7 +323,7 @@ function izgara(ctx, hucre, orijin, ust, sag, alt) {
 function zemin(ctx, yuzey, kenarY, w, h) {
   const ust = Math.max(kenarY - yuzey, 1);
   let gr = ctx.createLinearGradient(0, yuzey, 0, yuzey + ust);
-  gr.addColorStop(0, "rgba(58,65,75,0)"); gr.addColorStop(0.3, C.yuzeyArka); gr.addColorStop(1, C.yuzeyOn);
+  gr.addColorStop(0, "rgba(211,224,219,0)"); gr.addColorStop(0.3, C.yuzeyArka); gr.addColorStop(1, C.yuzeyOn);
   ctx.fillStyle = gr; ctx.fillRect(0, yuzey, w, ust);
   const bant = Math.max(h - kenarY, 1);
   gr = ctx.createLinearGradient(0, kenarY, 0, kenarY + bant);
