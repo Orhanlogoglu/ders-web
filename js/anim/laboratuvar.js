@@ -43,7 +43,7 @@ export function laboratuvar(tuval, canvas, gl, { w:AN_W=en, h:AN_H=boy, sabit=fa
     m.geometry = geolar[tip];
     m.position.set(x,-y,z);
     m.scale.set(w,h,d);
-    m.rotation.set(0,0,0);
+    m.rotation.set(0,0,0,"XYZ");
     const mat = m.material;
     mat.color.set(renk);
     mat.reflectivity = parlak*.33;
@@ -136,7 +136,12 @@ export function laboratuvar(tuval, canvas, gl, { w:AN_W=en, h:AN_H=boy, sabit=fa
     disk.material.emissive.set(0xffa432).multiplyScalar(.76);
     disk.material.specular.setScalar(0);
   }
-  const api = { el,gunes, kutu,top,sil,halka,boru,nesne,beher,olcer,ocak,kabarciklar,tasinim,celik,koyu };
+  // Ek geometri (ör. elektrik3d.js): ilk istekte üretilir, sonra `nesne(ad, …)` ile kullanılır; temizle() serbest bırakır.
+  function tanimla(ad, uret) {
+    geolar[ad] ??= uret(T);
+    return ad;
+  }
+  const api = { el,gunes, kutu,top,sil,halka,boru,nesne,beher,olcer,ocak,kabarciklar,tasinim,celik,koyu,tanimla };
   let bas;
   const olaylar = new AbortController();
   const dinle = (ad,fn) => tuval.addEventListener(ad,fn,{signal:olaylar.signal});

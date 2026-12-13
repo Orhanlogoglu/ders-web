@@ -8,7 +8,11 @@
 //   iki çizgi arasındaki akı sabit olduğundan çizgiler nerede sıksa orada |B| büyüktür.
 // Ölçüm düzlemi: eksen yatay (z → ekran x), ρ ≥ 0 → ekranda yukarı; alt yarı yansıtılır (eksen simetrisi).
 // Evreler: compass, filings, lines, attract, repel, split.
-import { RENK, yazi, zenginYazi, alfaRenk, yumusat, sinirla, karistir, etiket, splitMix64 } from "../anim/cizim.js";
+// Görünüş (Enerji ünitesi stili): mıknatıslar ve pusulalar 3B laboratuvarda (elektrik3d.js); demir tozu, alan çizgileri,
+//   kutup harfleri ve etiketler 2B üst katmanda. WebGL yoksa aynı sahne 2B çizilir.
+import { yazi, yumusat, sinirla, karistir, etiket as etiketHam, splitMix64 } from "../anim/cizim.js";
+import { etema, miknatis, pusula as pusula3 } from "../anim/elektrik3d.js";
+export { ekSahneKur } from "../anim/elektrik3d.js";
 
 export const fazlar = [
   { name: "compass", duration: 4.5 },
@@ -154,8 +158,9 @@ function tozlar() {
 }
 
 // ---------- Çizim ----------
-const MOR = "#7A3FB5", INK = RENK.ink, KIRMIZI = "#D32F2F", MAVI = "#0066E6", CX = 292, CY = 207;
+const MOR = etema.alan, INK = etema.yazi, KIRMIZI = etema.kuzey, MAVI = etema.guney, TOZ = etema.ikincil, CX = 292, CY = 207;
 const ekran = (z, r, ust = true) => [CX + z, CY + (ust ? -r : r)];
+const etiket = (ctx, m, x, y, s = {}) => etiketHam(ctx, m, x, y, { renk: INK, ...s });
 
 function govde(ctx, zc, boy, isaret, alfa = 1, olcek = 1) {
   const R = YARICAP;
@@ -167,14 +172,15 @@ function govde(ctx, zc, boy, isaret, alfa = 1, olcek = 1) {
   ctx.beginPath(); ctx.moveTo(0, -R); ctx.lineTo(0, R); ctx.lineWidth = 1.5; ctx.stroke();
   ctx.restore();
 }
-function harfler(ctx, zc, boy, isaret, alfa = 1, olcek = 1) {
+/** Kutup harfleri. boyutlu: 3B gövdenin boyalı yüzünde beyaz harf; 2B'de açık gövde üstünde renkli harf. */
+function harfler(ctx, zc, boy, isaret, alfa = 1, olcek = 1, boyutlu = false) {
   const sol = isaret > 0 ? ["S", MAVI] : ["N", KIRMIZI], sag = isaret > 0 ? ["N", KIRMIZI] : ["S", MAVI];
   ctx.save(); ctx.globalAlpha *= alfa; ctx.lineJoin = "round";
   for (const [[h, renk], dx] of [[sol, -boy / 4], [sag, boy / 4]]) {
     const x = CX + zc + dx * olcek, y = CY + 1;
     ctx.font = `bold 24px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif`; ctx.textAlign = "center"; ctx.textBaseline = "middle";
-    ctx.lineWidth = 5; ctx.strokeStyle = "rgba(255,255,255,0.9)"; ctx.strokeText(h, x, y);
-    ctx.fillStyle = renk; ctx.fillText(h, x, y);
+    ctx.lineWidth = boyutlu ? 4 : 5; ctx.strokeStyle = boyutlu ? "rgba(36,46,60,0.45)" : "rgba(255,255,255,0.9)"; ctx.strokeText(h, x, y);
+    ctx.fillStyle = boyutlu ? "#FFFFFF" : renk; ctx.fillText(h, x, y);
   }
   ctx.restore();
 }
@@ -248,19 +254,84 @@ export function alanEkranAcisi(dx, dy) {
   return Math.atan2(ust ? -br : br, bz);
 }
 
-/** Evre ilerlemesi → çizilecek olanlar. */
-export function ciz(ctx, w, h, kare) {
+/** Evre ilerlemesi → çizilecek olanlar. Önce sahnenin durumu (mıknatıslar, pusulalar) hesaplanır; sonra 3B (ya da 2B yedek)
+ *  gövdeler, en üstte 2B tozlar, çizgiler, harfler ve etiketler çizilir. */
+export function ciz(ctx, w, h, kare, baslangic, ortam, alan, lab) {
   const pC = kare.ilerleme("compass"), pF = kare.ilerleme("filings"), pL = kare.ilerleme("lines");
   const pA = kare.ilerleme("attract"), pR = kare.ilerleme("repel"), pS = kare.ilerleme("split");
   const ad = kare.faz;
-  ctx.save();
   const baslik = { compass: "Pusulalar", filings: "Demir tozları", lines: "Alan çizgileri", attract: "Zıt kutuplar karşı karşıya", repel: "Aynı kutuplar karşı karşıya", split: "Mıknatıs ikiye bölünür" }[ad];
 
+  // ---- durum: mıknatıslar { zc, boy, isaret, alfa, olcek (2B çevirme), aci (3B dönüş), dy (kalkış), harf } ve pusulalar
+  const miknatislar = [], pusulalar = [];
+  let rp = 0;
   if (ad === "compass" || ad === "filings" || ad === "lines") {
-    govde(ctx, 0, 190, 1);
+    miknatislar.push({ zc: 0, boy: 190, isaret: 1 });
+    if (pC > 0 && pL <= 0) {
+      const ap = pF <= 0 ? 1 : 1 - yumusat(sinirla(pF / 0.3));
+      if (ap > 0) {
+        const giris = yumusat(sinirla(pC / 0.2)), u = sinirla((pC - 0.15) / 0.85);
+        for (const [dx, dy] of PUSULALAR) {
+          const hedef = alanEkranAcisi(dx, dy), bas = -PI / 2;
+          const fark = ((bas - hedef + PI) % (2 * PI) + 2 * PI) % (2 * PI) - PI;
+          const sal = u >= 1 ? 0 : Math.exp(-4 * u) * Math.cos(10 * u);
+          pusulalar.push({ x: CX + dx, y: CY + dy, aci: hedef + fark * sal, a: ap * giris });
+        }
+      }
+    }
+  } else if (ad === "attract" || ad === "repel") {
+    const cek = ad === "attract";
+    const kaymaA = cek ? (1 - yumusat(sinirla(pA / 0.45))) * 170 : 0;
+    let isaretB = 1, olcek = 1, dikey = 0;
+    if (!cek) {
+      rp = yumusat(sinirla(pR / 0.55));
+      dikey = Math.sin(PI * rp) * 38;                      // B kalkar, döner, iner
+      olcek = Math.cos(PI * rp);                            // yatay çevirme: önce daralır, sonra ters yüzü görünür
+      isaretB = rp < 0.5 ? 1 : -1;
+      if (Math.abs(olcek) < 0.02) olcek = 0.02 * Math.sign(olcek || 1);
+    }
+    miknatislar.push({ zc: -95, boy: 130, isaret: 1 });
+    miknatislar.push({ zc: 95 + kaymaA, boy: 130, isaret: isaretB, olcek: Math.abs(olcek), aci: PI * rp, dy: dikey,
+      harf: sinirla((Math.abs(olcek) - 0.4) / 0.3) });
+  } else if (ad === "split") {
+    const ayir = yumusat(sinirla((pS - 0.32) / 0.28)), gir = yumusat(sinirla(pS / 0.1));
+    const merkez = 47.5 + 24 * ayir / 2;
+    miknatislar.push({ zc: -merkez, boy: 95, isaret: 1, alfa: gir }, { zc: merkez, boy: 95, isaret: 1, alfa: gir });
+  }
+
+  ctx.save();
+  const bg = ctx.createLinearGradient(w / 2, 0, w / 2, h); bg.addColorStop(0, etema.ust); bg.addColorStop(1, etema.alt);
+  ctx.fillStyle = bg; ctx.fillRect(0, 0, w, h);
+
+  // ---- gövdeler: 3B (ön yüz z = 0 düzleminde, harfler yüzde kalır), yoksa 2B
+  const boyutlu = lab?.ciz(ctx, g => {
+    for (const m of miknatislar) {
+      // 3B'de B mıknatısı gerçekten döner (π): uçları yer değiştirir; 2B'deki "isaret" çevirmesiyle aynı son durum.
+      const aci = m.aci ?? 0, isaret = m.aci != null ? 1 : m.isaret;
+      miknatis(g, CX + m.zc, CY - (m.dy ?? 0), m.boy, 2 * YARICAP, { isaret, aci, a: m.alfa ?? 1, z: -YARICAP });
+    }
+    for (const p of pusulalar) pusula3(g, p.x, p.y, p.aci, { a: p.a });
+  });
+  const govdeler = () => {
+    for (const m of miknatislar) {
+      ctx.save(); ctx.globalAlpha *= m.alfa ?? 1; ctx.translate(0, -(m.dy ?? 0));
+      govde(ctx, m.zc, m.boy, m.isaret, 1, m.olcek ?? 1);
+      ctx.restore();
+    }
+  };
+  const tumHarfler = () => {
+    for (const m of miknatislar) {
+      ctx.save(); ctx.translate(0, -(m.dy ?? 0));
+      harfler(ctx, m.zc, m.boy, m.isaret, (m.alfa ?? 1) * (m.harf ?? 1), m.olcek ?? 1, boyutlu);
+      ctx.restore();
+    }
+  };
+
+  if (ad === "compass" || ad === "filings" || ad === "lines") {
+    if (!boyutlu) govdeler();
     if (pF > 0) {
       const toz = tozlar(), aToz = pL > 0 ? karistir(1, 0.3, yumusat(pL)) : 1, e0 = pF;
-      ctx.save(); ctx.globalAlpha = aToz; ctx.strokeStyle = "#4A5464"; ctx.lineWidth = 2.4; ctx.lineCap = "round";
+      ctx.save(); ctx.globalAlpha = aToz; ctx.strokeStyle = TOZ; ctx.lineWidth = 2.4; ctx.lineCap = "round";
       for (const t of toz) {
         const e = yumusat(sinirla((e0 - t.gec * 0.45) / 0.55));
         const x = karistir(CX + t.bz, CX + t.z, e), y = karistir(CY + t.by, CY - t.y, e);
@@ -271,38 +342,16 @@ export function ciz(ctx, w, h, kare) {
       ctx.restore();
     }
     cizgiCiz(ctx, "tek", pL, 1);
-    harfler(ctx, 0, 190, 1);
-    if (pC > 0 && pL <= 0) {
-      const ap = pF <= 0 ? 1 : 1 - yumusat(sinirla(pF / 0.3));
-      if (ap > 0) {
-        const giris = yumusat(sinirla(pC / 0.2)), u = sinirla((pC - 0.15) / 0.85);
-        for (const [dx, dy] of PUSULALAR) {
-          const hedef = alanEkranAcisi(dx, dy), bas = -PI / 2;
-          const fark = ((bas - hedef + PI) % (2 * PI) + 2 * PI) % (2 * PI) - PI;
-          const sal = u >= 1 ? 0 : Math.exp(-4 * u) * Math.cos(10 * u);
-          pusula(ctx, CX + dx, CY + dy, hedef + fark * sal, ap * giris);
-        }
-      }
-    }
+    tumHarfler();
+    if (!boyutlu) for (const p of pusulalar) pusula(ctx, p.x, p.y, p.aci, p.a);
     if (ad === "lines" && pL > 0.6) {
       etiket(ctx, "içeride S → N, dışarıda N → S", CX, 372, { opaklik: (pL - 0.6) / 0.3, sinirW: 585 });
     }
     if (ad === "filings" && pF > 0.7) etiket(ctx, "kutuplarda sık: alan büyük", CX, 372, { opaklik: (pF - 0.7) / 0.25, sinirW: 585 });
   } else if (ad === "attract" || ad === "repel") {
-    const cek = ad === "attract";
-    const kaymaA = cek ? (1 - yumusat(sinirla(pA / 0.45))) * 170 : 0;
-    let isaretB = 1, olcek = 1, dikey = 0;
-    if (!cek) {
-      const ph = yumusat(sinirla(pR / 0.55));
-      dikey = Math.sin(PI * ph) * 38;                      // B kalkar, döner, iner
-      olcek = Math.cos(PI * ph);                            // yatay çevirme: önce daralır, sonra ters yüzü görünür
-      isaretB = ph < 0.5 ? 1 : -1;
-      if (Math.abs(olcek) < 0.02) olcek = 0.02 * Math.sign(olcek || 1);
-    }
-    const yer = () => { ctx.save(); ctx.translate(0, -dikey); };
-    govde(ctx, -95, 130, 1); harfler(ctx, -95, 130, 1);
-    yer(); govde(ctx, 95 + kaymaA, 130, isaretB, 1, Math.abs(olcek)); harfler(ctx, 95 + kaymaA, 130, isaretB, sinirla((Math.abs(olcek) - 0.4) / 0.3), Math.abs(olcek)); ctx.restore();
-    if (cek) {
+    if (!boyutlu) govdeler();
+    tumHarfler();
+    if (ad === "attract") {
       cizgiCiz(ctx, "cekim", yumusat(sinirla((pA - 0.5) / 0.5)), 1);
       if (pA > 0.8) etiket(ctx, "çizgiler birleşir: çeker", CX, 372, { opaklik: (pA - 0.8) / 0.15, sinirW: 585 });
     } else {
@@ -313,16 +362,12 @@ export function ciz(ctx, w, h, kare) {
     }
   } else if (ad === "split") {
     const kes = yumusat(sinirla((pS - 0.12) / 0.15)), ayir = yumusat(sinirla((pS - 0.32) / 0.28));
-    const gir = yumusat(sinirla(pS / 0.1));
-    ctx.save(); ctx.globalAlpha = gir;
-    const ara = 24 * ayir, merkez = 47.5 + ara / 2;
-    govde(ctx, -merkez, 95, 1); govde(ctx, merkez, 95, 1);
-    ctx.restore();
+    if (!boyutlu) govdeler();
     if (kes > 0 && ayir < 1) { // kesik çizgisi
       ctx.save(); ctx.setLineDash([6, 5]); ctx.strokeStyle = KIRMIZI; ctx.lineWidth = 2.5; ctx.globalAlpha = kes * (1 - ayir);
       ctx.beginPath(); ctx.moveTo(CX, CY - 52 * kes); ctx.lineTo(CX, CY + 52 * kes); ctx.stroke(); ctx.restore();
     }
-    harfler(ctx, -merkez, 95, 1, gir); harfler(ctx, merkez, 95, 1, gir);
+    tumHarfler();
     cizgiCiz(ctx, "bolunmus", yumusat(sinirla((pS - 0.62) / 0.3)), 1);
     if (pS > 0.65) {
       const a = yumusat(sinirla((pS - 0.65) / 0.15));
@@ -332,7 +377,7 @@ export function ciz(ctx, w, h, kare) {
     if (pS > 0.88) etiket(ctx, "iki küçük mıknatıs: tek kutup yok", CX, 372, { opaklik: (pS - 0.88) / 0.1, sinirW: 585 });
   }
   ctx.restore();
-  yazi(ctx, baslik, 14, 26, { kalin: true, taban: "middle" });
+  yazi(ctx, baslik, 14, 26, { kalin: true, taban: "middle", renk: INK });
 }
 
 export const model = { eliptik, halkaAlani, alan, ortaAki, cizgileriBul, cizgiler, YAPILAR, AKI_BASAMAK };

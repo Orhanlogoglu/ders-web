@@ -1,7 +1,12 @@
 // `solenoidField` sahnesi (11. sınıf Elektrik, Manyetik Alan): akım makarasının (bobin) alanı.
 // Yalnızca web (Swift karşılığı yok). Kesit görünüşü, eksen yatay. Üst sıra ⊙ (akım okuyucuya), alt sıra ⊗ (içe):
 // içeride alan sağa (N sağda). Akım ters çevrilince işaretler, alan yönü ve kutuplar yer değiştirir.
-import { RENK, yazi, zenginYazi, yumusat, alfaRenk, ok as okCiz, pencere, dikeyGrad, yuvarlakDikdortgen } from "../anim/cizim.js";
+// Görünüş (Enerji ünitesi stili): makara gövdesi, sarımlar ve demir çekirdek 3B laboratuvarda (elektrik3d.js); alan çizgileri,
+//   ⊙/⊗ işaretleri, kutup rozetleri, sağ el ve yazılar 2B üst katmanda. Sarımlar z = 0 düzlemini ⊙/⊗ noktalarında keser.
+//   WebGL yoksa aynı sahne 2B çizilir.
+import { yazi as yaziHam, yumusat, alfaRenk, ok as okCiz, pencere, dikeyGrad, yuvarlakDikdortgen } from "../anim/cizim.js";
+import { etema, R3, bobin } from "../anim/elektrik3d.js";
+export { ekSahneKur } from "../anim/elektrik3d.js";
 
 export const fazlar = [
   { name: "coil", duration: 1.4 },
@@ -33,7 +38,8 @@ export function durum(kare) {
 }
 
 // ---------- Geometri ----------
-const MOR = RENK.elektrik, TURUNCU = RENK.uyari, INK = RENK.ink, KIRMIZI = "#D32F2F", MAVI = "#0066E6";
+const MOR = etema.alan, TURUNCU = etema.akim, TURUNCU_YAZI = etema.akimYazi, INK = etema.yazi, KIRMIZI = etema.kuzey, MAVI = etema.guney;
+const yazi = (ctx, m, x, y, s = {}) => yaziHam(ctx, m, x, y, { renk: INK, ...s });
 const CY = 205, XL = 150, XR = 420, H = 44, XM = 285;
 const TELX = [170, 216, 262, 308, 354, 400];
 
@@ -92,12 +98,25 @@ function alanCizgisi(ctx, a, buyut, s, alfaIc, alfaDis, kalin = 3) {
   ctx.restore();
 }
 
-export function ciz(ctx, w, h, kare) {
+export function ciz(ctx, w, h, kare, baslangic, ortam, alan, lab) {
   const d = durum(kare);
   const ic = yumusat(kare.ilerleme("inside")), dis = yumusat(kare.ilerleme("outside")), el = yumusat(kare.ilerleme("rightHand"));
   const s = d.s, cek = d.cekirdek;
   const kalan = 1 - 0.85 * d.dip;
+  const telGorunum = (k) => yumusat(pencere(kare.ilerleme("coil"), k / 7, k / 7 + 0.35));
   ctx.save();
+  const bg = ctx.createLinearGradient(w / 2, 0, w / 2, h); bg.addColorStop(0, etema.ust); bg.addColorStop(1, etema.alt);
+  ctx.fillStyle = bg; ctx.fillRect(0, 0, w, h);
+
+  // 3B: saydam makara gövdesi, demir çekirdek ve bakır sarımlar (her sarım "coil" evresinde sırayla belirir)
+  const boyutlu = lab?.ciz(ctx, g => {
+    const govde = g.nesne("cam", XM, CY, 0, H - 11, XR - XL + 16, H - 11, 0xdfe7ec, 0.42, 0.6);
+    govde.rotation.z = Math.PI / 2; govde.renderOrder = 4;
+    if (cek > 0.01) g.sil(XM, CY, 0, 29, XR - XL - 4, R3.celik, cek, 0.6).rotation.z = Math.PI / 2;
+    // (sarım 3B'de biraz erken tamamlanır: saydam bakır soluk görünmesin; ⊙/⊗ işaretleri eski zamanlamayla gelir)
+    TELX.forEach((x, k) => bobin(g, x, CY, { eksen: "x", konumlar: [x], r: H, tel: 5,
+      a: yumusat(pencere(kare.ilerleme("coil"), k / 7, k / 7 + 0.28)) }));
+  });
 
   // başlık / sağ üst ölçer
   const baslik = cek > 0.05 ? "Demir çekirdek" : "Makara kesiti";
@@ -110,11 +129,13 @@ export function ciz(ctx, w, h, kare) {
     ctx.restore();
   }
 
-  // makara gövdesi
-  yuvarlakDikdortgen(ctx, XL - 8, CY - H - 14, XR - XL + 16, 2 * (H + 14), 12);
-  ctx.fillStyle = "rgba(231,233,236,0.55)"; ctx.fill(); ctx.lineWidth = 1.5; ctx.strokeStyle = alfaRenk(INK, 0.35); ctx.stroke();
-  // demir çekirdek
-  if (cek > 0.01) {
+  // makara gövdesi (2B yedek)
+  if (!boyutlu) {
+    yuvarlakDikdortgen(ctx, XL - 8, CY - H - 14, XR - XL + 16, 2 * (H + 14), 12);
+    ctx.fillStyle = "rgba(231,233,236,0.55)"; ctx.fill(); ctx.lineWidth = 1.5; ctx.strokeStyle = alfaRenk(INK, 0.35); ctx.stroke();
+  }
+  // demir çekirdek (2B yedek)
+  if (!boyutlu && cek > 0.01) {
     ctx.save(); ctx.globalAlpha = cek;
     yuvarlakDikdortgen(ctx, XL + 2, CY - 29, XR - XL - 4, 58, 6);
     ctx.fillStyle = dikeyGrad(ctx, CY - 29, CY + 29, "#E3E6E9", "#9AA2AB"); ctx.fill();
@@ -146,8 +167,7 @@ export function ciz(ctx, w, h, kare) {
   // teller
   const t = telIsaretleri(s);
   for (let k = 0; k < TELX.length; k++) {
-    const g = pencere(kare.ilerleme("coil"), k / 7, k / 7 + 0.35);
-    ctx.save(); ctx.globalAlpha = yumusat(g);
+    ctx.save(); ctx.globalAlpha = telGorunum(k);
     noktaIsareti(ctx, TELX[k], CY - H, 10, t.ust);
     noktaIsareti(ctx, TELX[k], CY + H, 10, t.alt);
     ctx.restore();
@@ -174,8 +194,8 @@ export function ciz(ctx, w, h, kare) {
     uc(ctx, XM + rx * Math.cos(tt), CY + ry * Math.sin(tt), Math.atan2(-vy, vx), 20, TURUNCU);
     okCiz(ctx, XM - 62 * ac, CY, XM + 62 * ac, CY, { renk: TURUNCU, kalinlik: 8 });
     ctx.globalAlpha = elGor;
-    yazi(ctx, "Dört parmak: akım", 16, 26, { kalin: true, taban: "middle", renk: TURUNCU });
-    yazi(ctx, "Başparmak: N kutbu", 16, 52, { kalin: true, taban: "middle", renk: TURUNCU });
+    yazi(ctx, "Dört parmak: akım", 16, 26, { kalin: true, taban: "middle", renk: TURUNCU_YAZI });
+    yazi(ctx, "Başparmak: N kutbu", 16, 52, { kalin: true, taban: "middle", renk: TURUNCU_YAZI });
     ctx.restore();
   }
 
