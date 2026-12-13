@@ -126,6 +126,48 @@
       ]
     },
     {
+      "type": "steps",
+      "title": "Su ısınırken: ölçümden grafiğe",
+      "steps": [
+        "Ocakta su dolu beher, termometre ve kronometre: başlangıçta 0 dk, 20 °C.",
+        "Her dakika termometre okunur, değer tabloya yazılır (0–5 dk): su düzenli ısınır.",
+        "Tablodaki her çift grafikte bir nokta olur: (zaman, sıcaklık).",
+        "Noktalar birleşince doğru bir çizgi çıkar: sıcaklık düzenli artar.",
+        "5–7 dk: su kaynar, sıcaklık 100 °C'de sabit kalır; çizgi yatay.",
+        "Fizik ölçer, matematik grafikle anlatır."
+      ],
+      "webScene": {
+        "scene": "measureToGraph",
+        "beats": [
+          {
+            "phase": "setup",
+            "caption": "Ocakta su dolu beher, termometre ve kronometre: başlangıçta 0 dk, 20 °C."
+          },
+          {
+            "phase": "measure",
+            "caption": "Her dakika termometre okunur, değer tabloya yazılır (0–5 dk): su düzenli ısınır."
+          },
+          {
+            "phase": "points",
+            "caption": "Tablodaki her çift grafikte bir nokta olur: (zaman, sıcaklık)."
+          },
+          {
+            "phase": "line",
+            "caption": "Noktalar birleşince doğru bir çizgi çıkar: sıcaklık düzenli artar."
+          },
+          {
+            "phase": "boil",
+            "caption": "5–7 dk: su kaynar, sıcaklık 100 °C'de sabit kalır; çizgi yatay."
+          },
+          {
+            "phase": "close",
+            "caption": "Fizik ölçer, matematik grafikle anlatır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
       "type": "graph",
       "title": "Fizik ve matematik: ölçümden grafiğe",
       "graph": {
