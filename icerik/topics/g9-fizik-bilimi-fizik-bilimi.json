@@ -250,6 +250,43 @@
     },
     {
       "type": "steps",
+      "title": "Yarasa yankısı: yakın ve uzak engel",
+      "steps": [
+        "Aynı yarasa, karşısında iki engel: biri yakın, biri uzak.",
+        "Yarasa ses çıkarır; ses halkalar hâlinde engele doğru yayılır.",
+        "Ses engele çarpıp geri döner: bu yankıdır.",
+        "Yakın engelin yankısı çabuk, uzak engelin yankısı geç gelir.",
+        "Ses, engel, yankı, gecikme, uzaklık: fizik biyolojiyi açıklar."
+      ],
+      "webScene": {
+        "scene": "batEcho",
+        "beats": [
+          {
+            "phase": "setup",
+            "caption": "Aynı yarasa, karşısında iki engel: biri yakın, biri uzak."
+          },
+          {
+            "phase": "emit",
+            "caption": "Yarasa ses çıkarır; ses halkalar hâlinde engele doğru yayılır."
+          },
+          {
+            "phase": "echo",
+            "caption": "Ses engele çarpıp geri döner: bu yankıdır."
+          },
+          {
+            "phase": "hear",
+            "caption": "Yakın engelin yankısı çabuk, uzak engelin yankısı geç gelir."
+          },
+          {
+            "phase": "summary",
+            "caption": "Ses, engel, yankı, gecikme, uzaklık: fizik biyolojiyi açıklar."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
       "title": "Örnek: üç karttan bir genelleme",
       "lead": "Üç bilgi kartı: (1) Deprem dalgaları yer kabuğunda yayılır. (2) Bitkiler Güneş ışığını kullanarak besin üretir. (3) Düdüklü tencerede yemek daha kısa sürede pişer. Bu kartlardan fizik hakkında hangi genellemeye ulaşılır?",
       "steps": [
