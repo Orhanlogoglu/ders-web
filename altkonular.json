@@ -1,0 +1,37 @@
+{
+  "g11-kuvvet-ve-hareket-iki-boyutta-sabit-ivmeli-hareket": [
+    {"alt": "temel", "ad": "Temel kavramlar ve serbest düşme", "ilkSlayt": 0, "sonSlayt": 5},
+    {"alt": "yatay", "ad": "Yatay atış", "ilkSlayt": 6, "sonSlayt": 6},
+    {"alt": "bilesenler", "ad": "Hız bileşenleri", "ilkSlayt": 7, "sonSlayt": 10},
+    {"alt": "egik", "ad": "Eğik atış", "ilkSlayt": 11, "sonSlayt": 13},
+    {"alt": "yatay", "ad": "Yatay atış", "ilkSlayt": 14, "sonSlayt": 14},
+    {"alt": "egik", "ad": "Eğik atış", "ilkSlayt": 15, "sonSlayt": 16},
+    {"alt": "farkli", "ad": "Farklı durumlarda fırlatma", "ilkSlayt": 17, "sonSlayt": 22}
+  ],
+  "g9-fizik-bilimi-fizik-bilimi": [
+    {"alt": "disiplinler", "ad": "Fizik ve öteki disiplinler", "ilkSlayt": 0, "sonSlayt": 7},
+    {"alt": "tanim", "ad": "Tanım, ölçüm ve matematik", "ilkSlayt": 8, "sonSlayt": 12},
+    {"alt": "ornekler", "ad": "Yarasa örneği ve genelleme", "ilkSlayt": 13, "sonSlayt": 16}
+  ],
+  "g9-fizik-bilimi-fizik-biliminin-alt-dallari": [
+    {"alt": "yildirim", "ad": "Yıldırım ve alt dallar", "ilkSlayt": 0, "sonSlayt": 3},
+    {"alt": "dallar", "ad": "Alt dallar ve çalışma alanları", "ilkSlayt": 4, "sonSlayt": 8},
+    {"alt": "simulasyon", "ad": "Kızak simülasyonu", "ilkSlayt": 9, "sonSlayt": 11},
+    {"alt": "teknoloji", "ad": "Örnekler ve teknoloji", "ilkSlayt": 12, "sonSlayt": 16}
+  ],
+  "g9-fizik-bilimi-fizik-bilimine-yon-verenler": [
+    {"alt": "bilim-insani", "ad": "Bilim insanı ve zaman şeridi", "ilkSlayt": 0, "sonSlayt": 2},
+    {"alt": "ibnulheysem", "ad": "İbnülheysem ve Hazini", "ilkSlayt": 3, "sonSlayt": 6},
+    {"alt": "galileo-newton", "ad": "Galileo ve Newton", "ilkSlayt": 7, "sonSlayt": 10},
+    {"alt": "einstein-turk", "ad": "Einstein, İslam dünyası ve Türkiye", "ilkSlayt": 11, "sonSlayt": 14},
+    {"alt": "cikarim", "ad": "Çıkarım ve kanıt", "ilkSlayt": 15, "sonSlayt": 20}
+  ],
+  "g9-fizik-bilimi-fizik-bilimi-ile-ilgili-kariyer": [
+    {"alt": "kurumlar", "ad": "Kurumlar", "ilkSlayt": 0, "sonSlayt": 8},
+    {"alt": "meslekler", "ad": "Meslekler ve yol haritası", "ilkSlayt": 9, "sonSlayt": 10},
+    {"alt": "kaynak", "ad": "Kaynak güvenilirliği", "ilkSlayt": 11, "sonSlayt": 12},
+    {"alt": "meslekler", "ad": "Meslekler ve yol haritası", "ilkSlayt": 13, "sonSlayt": 13},
+    {"alt": "kaynak", "ad": "Kaynak güvenilirliği", "ilkSlayt": 14, "sonSlayt": 14},
+    {"alt": "kurumlar", "ad": "Kurumlar", "ilkSlayt": 15, "sonSlayt": 16}
+  ]
+}
