@@ -774,7 +774,7 @@
 },
 "g11-kuvvet-ve-hareket": {
 "g11-kuvvet-ve-hareket-duzgun-cembersel-hareket": 19,
-"g11-kuvvet-ve-hareket-iki-boyutta-sabit-ivmeli-hareket": 19,
+"g11-kuvvet-ve-hareket-iki-boyutta-sabit-ivmeli-hareket": 59,
 "g11-kuvvet-ve-hareket-limit-hiz": 12,
 "g11-kuvvet-ve-hareket-newton-in-hareket-yasalari": 26,
 "g11-kuvvet-ve-hareket-serbest-dusme": 15,
