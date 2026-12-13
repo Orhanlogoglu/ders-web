@@ -1,0 +1,264 @@
+{
+  "konu": "g9-fizik-bilimi-fizik-bilimi",
+  "sorular": [
+    {
+      "id": "g9-fizik-bilimi-fizik-bilimi-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:tanim"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.1.1"
+      ],
+      "verified": true,
+      "story": "Elif ocakta su dolu bir beher ısıtıyor. Başlangıçta sıcaklık 20 °C. Her dakika termometreyi okuyup tabloya yazıyor ve (zaman, sıcaklık) çiftlerini grafiğe nokta olarak işaretliyor. Su 5. dakikada 100 °C'ye ulaşıp kaynıyor.",
+      "ifadeler": [
+        {
+          "ifade": "Grafikte 5–7 dk arasında çizginin yatay olması, su kaynarken sıcaklığın 100 °C'de sabit kaldığını gösterir.",
+          "dogru": true,
+          "gerekce": "Su kaynarken sıcaklığı 100 °C'de sabit kalır; sabit sıcaklık grafikte yatay çizgi olarak görünür."
+        },
+        {
+          "ifade": "Grafikte 0–5 dk arasındaki noktaların doğru bir çizgi üzerinde olması, sıcaklığın düzenli arttığını gösterir.",
+          "dogru": true,
+          "gerekce": "Noktalar birleşince doğru çizgi çıkıyorsa sıcaklık eşit zamanlarda eşit miktarda artıyor demektir: su düzenli ısınır."
+        },
+        {
+          "ifade": "Su kaynamaya başladıktan sonra, 5–7 dk arasında da sıcaklığı artmaya devam eder; bu yüzden çizgi yükselir.",
+          "dogru": false,
+          "gerekce": "Kaynarken sıcaklık 100 °C'de sabit kalır; çizgi yükselmez, yatay olur."
+        }
+      ]
+    },
+    {
+      "id": "g9-fizik-bilimi-fizik-bilimi-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:tanim"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.9.1.1"
+      ],
+      "verified": true,
+      "stem": "Fizik biliminin tanımını yazınız. Fiziğin bilgiyi nasıl elde ettiğini ve bulduğu ilişkileri nasıl anlattığını açıklayınız.",
+      "ornekYanit": "Fizik; madde, enerji ve aralarındaki etkileşimleri inceleyen temel bir bilimdir. Bilgiyi gözlem, deney ve ölçümle elde eder. Bulduğu ilişkileri tablo, grafik ve denklemler gibi matematik araçlarıyla anlatır.",
+      "puanlama": [
+        {
+          "olcut": "Fiziği madde, enerji ve aralarındaki etkileşimleri inceleyen bilim olarak tanımlıyor.",
+          "puan": 2
+        },
+        {
+          "olcut": "Bilginin gözlem, deney ve ölçümle elde edildiğini söylüyor.",
+          "puan": 2
+        },
+        {
+          "olcut": "Bulunan ilişkilerin matematikle (tablo, grafik, denklem) anlatıldığını söylüyor.",
+          "puan": 2
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g9-fizik-bilimi-fizik-bilimi-dy2",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:disiplinler"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.9.1.1"
+      ],
+      "verified": true,
+      "ifade": "Pilin kimyasal tepkimeyle elektrik enerjisi üretmesi, fizik ile kimyanın ortak konusuna örnektir.",
+      "dogru": true,
+      "gerekce": "Pilde kimyasal tepkime (kimya) elektrik enerjisi (fizik) üretir; atomun yapısı da iki bilimin ortak konusudur."
+    },
+    {
+      "id": "g9-fizik-bilimi-fizik-bilimi-dy3",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:disiplinler"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.1.1"
+      ],
+      "verified": true,
+      "ifade": "Bir çalgıda tel gerildikçe ses kalınlaşır.",
+      "dogru": false,
+      "gerekce": "Çalgılar titreşerek ses üretir; tel kısaldıkça ya da gerildikçe ses incelir, kalınlaşmaz."
+    },
+    {
+      "id": "g9-fizik-bilimi-fizik-bilimi-dy4",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:disiplinler"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.1.1"
+      ],
+      "verified": true,
+      "ifade": "Yıldızlardan gelen ışık incelenerek yıldızların sıcaklığı ve neyden oluştuğu anlaşılabilir.",
+      "dogru": true,
+      "gerekce": "Astronomi ve uzay bilimleri fiziğin ışık bilgisinden yararlanır; yıldıza gitmeye gerek kalmaz."
+    },
+    {
+      "id": "g9-fizik-bilimi-fizik-bilimi-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:disiplinler"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.1.1"
+      ],
+      "verified": true,
+      "stem": "Kuşların kanat çırparak havada kalmasını hangi disiplinin konusu olarak sınıflandırırsınız? Fiziğin bu olaydaki payını kuvvet açısından açıklayınız.",
+      "ornekYanit": "Olay biyolojinin konusudur, çünkü bir canlının hareketidir. Fizik payı: kanat havayı iter, hava da kanadı iter; kuşun uçuşu bu kuvvetlerle ve hareketle açıklanır.",
+      "puanlama": [
+        {
+          "olcut": "Olayı biyoloji disiplinine koyuyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Kanadın havayı ittiğini belirtiyor.",
+          "puan": 2
+        },
+        {
+          "olcut": "Havanın da kanadı ittiğini belirtiyor.",
+          "puan": 2
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g9-fizik-bilimi-fizik-bilimi-dy5",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ornekler"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.1.1"
+      ],
+      "verified": true,
+      "story": "Yarasa karanlıkta ses çıkarır. Ses engele çarpıp geri döner ve yarasa bu yankıyı duyar. Bir yarasanın karşısında biri yakın, biri uzak iki engel var.",
+      "ifadeler": [
+        {
+          "ifade": "Yarasanın yankıdan yararlanarak yolunu bulması fizik ile biyoloji arasındaki ilişkiye örnektir.",
+          "dogru": true,
+          "gerekce": "Olay canlının yaşamıyla ilgilidir (biyoloji); yankı ise bir fizik olayıdır."
+        },
+        {
+          "ifade": "Yakın engelin yankısı, uzak engelin yankısından daha geç gelir.",
+          "dogru": false,
+          "gerekce": "Yakın engelin yankısı çabuk, uzak engelin yankısı geç gelir."
+        },
+        {
+          "ifade": "Yankının gecikmesi, engelin uzaklığı hakkında bilgi verir.",
+          "dogru": true,
+          "gerekce": "Yarasa yankının gelme süresine bakarak engelin ne kadar uzakta olduğunu anlar."
+        }
+      ]
+    },
+    {
+      "id": "g9-fizik-bilimi-fizik-bilimi-dy6",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ornekler"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.1.1"
+      ],
+      "verified": true,
+      "ifade": "Düdüklü tencerede basınç arttıkça suyun kaynama sıcaklığı düşer; yemek bu yüzden daha kısa sürede pişer.",
+      "dogru": false,
+      "gerekce": "Basınç artınca su daha yüksek sıcaklıkta kaynar; yemekteki maddeler bu sıcaklıkta daha hızlı değişir."
+    },
+    {
+      "id": "g9-fizik-bilimi-fizik-bilimi-au3",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ornekler"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.1.1"
+      ],
+      "verified": true,
+      "stem": "Yarasaların karanlıkta yolunu bulmasını, fizik–biyoloji ilişkisi bakımından açıklayınız.",
+      "ornekYanit": "Olay bir canlının yaşamını sürdürmesiyle ilgilidir: biyoloji. Yarasanın çıkardığı ses engele çarpıp geri döner; bu yankı bir fizik olayıdır. Yankının gecikmesi engelin uzaklığı hakkında bilgi verir.",
+      "puanlama": [
+        {
+          "olcut": "Olayın canlının yaşamıyla ilgili olduğunu, yani biyolojiye ait olduğunu söylüyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Sesin engele çarpıp geri dönmesinin (yankı) fizik olayı olduğunu söylüyor.",
+          "puan": 2
+        },
+        {
+          "olcut": "Yankının gecikmesinin engelin uzaklığı hakkında bilgi verdiğini söylüyor.",
+          "puan": 2
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g9-fizik-bilimi-fizik-bilimi-au4",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ornekler"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.9.1.1"
+      ],
+      "verified": true,
+      "stem": "Üç kart var: (1) Deprem dalgaları yer kabuğunda yayılır. (2) Bitkiler Güneş ışığını kullanarak besin üretir. (3) Düdüklü tencerede yemek daha kısa sürede pişer. Bu kartlardan fizik hakkında ulaşılacak genellemeyi yazınız ve genellemeye hangi yöntemle ulaştığınızı belirtiniz.",
+      "ornekYanit": "Kartlar farklı disiplinlerden: yer bilimi, biyoloji, kimya. Her kartta madde ile enerji etkileşiyor. Genelleme: fizik, farklı disiplinlerin incelediği olaylarda madde ve enerji etkileşimini açıklar. Tek tek örneklerden genel sonuca varmak tümevarımdır.",
+      "puanlama": [
+        {
+          "olcut": "Kartların farklı disiplinlere ait olduğunu belirtiyor (yer bilimi, biyoloji, kimya).",
+          "puan": 1
+        },
+        {
+          "olcut": "Genellemeyi yazıyor: fizik, farklı disiplinlerin incelediği olaylarda madde ve enerji etkileşimini açıklar.",
+          "puan": 2
+        },
+        {
+          "olcut": "Yöntemin tümevarım olduğunu söylüyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g9-fizik-bilimi-fizik-bilimi-dy7",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ornekler"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.9.1.1"
+      ],
+      "verified": true,
+      "ifade": "Tek tek örneklerden genel bir sonuca varmaya tümevarım denir.",
+      "dogru": true,
+      "gerekce": "Tek tek örneklerden genel bir sonuca varmaya tümevarım denir; fiziğin tanımına da böyle ulaşılır."
+    }
+  ]
+}

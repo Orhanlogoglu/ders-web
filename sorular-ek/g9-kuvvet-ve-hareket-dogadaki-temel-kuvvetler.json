@@ -1,0 +1,279 @@
+{
+  "konu": "g9-kuvvet-ve-hareket-dogadaki-temel-kuvvetler",
+  "sorular": [
+    {
+      "id": "g9-kuvvet-ve-hareket-dogadaki-temel-kuvvetler-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:kuvvet"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.9.2.5"
+      ],
+      "verified": true,
+      "ifade": "Doğada gözlenen her kuvvet dört temel kuvvetten biridir ya da onlardan kaynaklanır.",
+      "dogru": true,
+      "gerekce": "Kütle çekim, elektromanyetik, güçlü nükleer ve zayıf nükleer kuvvet doğadaki bütün kuvvetlerin temelidir."
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-dogadaki-temel-kuvvetler-dy2",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:kuvvet"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.9.2.5"
+      ],
+      "verified": true,
+      "ifade": "Masanın üzerindeki kitabı iten kuvvet, dört temel kuvvetten hiçbirine dayanmaz.",
+      "dogru": false,
+      "gerekce": "Masanın kitabı itmesi ve sürtünme elektromanyetik kökenlidir; yani temel kuvvetlerden birine dayanır."
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-dogadaki-temel-kuvvetler-dy3",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:kutle-em"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.9.2.5"
+      ],
+      "verified": true,
+      "ifade": "Kütle çekim kuvveti kütlesi olan cisimler arasında etki eder ve yalnızca çeker.",
+      "dogru": true,
+      "gerekce": "Kütle çekim kuvveti hiçbir zaman itmez; kütlesi olan her cisim diğerini çeker."
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-dogadaki-temel-kuvvetler-dy4",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:kutle-em"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.2.5"
+      ],
+      "verified": true,
+      "ifade": "Elektromanyetik kuvvet yüklü parçacıkları yalnızca çeker, itme etkisi göstermez.",
+      "dogru": false,
+      "gerekce": "Aynı cins yükler birbirini iter, zıt cins yükler birbirini çeker; elektromanyetik kuvvet hem çekebilir hem itebilir."
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-dogadaki-temel-kuvvetler-dy5",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:nukleer"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.2.5"
+      ],
+      "verified": true,
+      "ifade": "Çekirdekteki protonlar birbirini elektriksel olarak iter; çekirdeğin dağılmamasını güçlü nükleer kuvvet sağlar.",
+      "dogru": true,
+      "gerekce": "Güçlü nükleer kuvvet proton ve nötronları birbirine çeker ve çekirdek içindeki uzaklıklarda elektriksel itmeden çok daha büyüktür."
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-dogadaki-temel-kuvvetler-dy6",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:nukleer"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.2.5"
+      ],
+      "verified": true,
+      "ifade": "Zayıf nükleer kuvvet proton ve nötronları çekirdekte bir arada tutan kuvvettir.",
+      "dogru": false,
+      "gerekce": "Çekirdeği bir arada tutan güçlü nükleer kuvvettir; zayıf nükleer kuvvet bir parçacığı başka bir parçacığa dönüştürür."
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-dogadaki-temel-kuvvetler-dy7",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:baskin"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.2.5"
+      ],
+      "verified": true,
+      "ifade": "Gezegen ve yıldız gibi büyük ölçekli cisimlerin yörüngelerini belirleyen baskın kuvvet kütle çekim kuvvetidir.",
+      "dogru": true,
+      "gerekce": "Büyük cisimler yüksüz sayılır, elektriksel etkiler dengelenir ve nükleer kuvvetlerin menzili çok kısadır; kütle çekim baskın olur."
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-dogadaki-temel-kuvvetler-dy8",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:baskin"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.2.5"
+      ],
+      "verified": true,
+      "ifade": "Taranan kuru saç tellerinin birbirinden uzaklaşmasında baskın kuvvet kütle çekim kuvvetidir.",
+      "dogru": false,
+      "gerekce": "Aynı cins yüklenen teller birbirini iter; baskın kuvvet elektromanyetik kuvvettir."
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-dogadaki-temel-kuvvetler-dy9",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:siralama"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.2.5"
+      ],
+      "verified": true,
+      "ifade": "İki proton arasında çekirdek boyutundaki bir uzaklıkta güçlü nükleer kuvvet elektromanyetik kuvvetten daha şiddetlidir.",
+      "dogru": true,
+      "gerekce": "Konu dosyasındaki şiddet sıralaması: güçlü nükleer > elektromanyetik > zayıf nükleer > kütle çekim."
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-dogadaki-temel-kuvvetler-dy10",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:siralama"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.2.5"
+      ],
+      "verified": true,
+      "ifade": "Çekirdek boyutundaki uzaklıkta şiddet sıralamasında kütle çekim kuvveti, zayıf nükleer kuvvetten daha şiddetlidir.",
+      "dogru": false,
+      "gerekce": "Sıralama güçlü nükleer > elektromanyetik > zayıf nükleer > kütle çekim biçimindedir; kütle çekim dördünün en zayıfıdır."
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-dogadaki-temel-kuvvetler-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:kuvvet"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.9.2.5"
+      ],
+      "verified": true,
+      "stem": "Ortaokulda öğrendiğiniz kuvvetin etkilerinden ikisini, her biri için günlük hayattan birer örnekle yazınız.",
+      "ornekYanit": "Kuvvet duran cismi hareket ettirir: duran topa vurunca top yuvarlanır. Kuvvet cismin biçimini değiştirir: yay gerilince uzar.",
+      "puanlama": [
+        {
+          "olcut": "Kuvvetin bir etkisini doğru belirtiyor (örn. harekete geçirir, hızlandırır, yavaşlatır, yönünü değiştirir, durdurur, biçimini değiştirir).",
+          "puan": 1
+        },
+        {
+          "olcut": "Birinci etkiye uygun bir günlük hayat örneği veriyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Birinciden farklı ikinci bir etkiyi doğru belirtiyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "İkinci etkiye uygun bir günlük hayat örneği veriyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-dogadaki-temel-kuvvetler-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:kutle-em"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.2.5"
+      ],
+      "verified": true,
+      "stem": "Kütle çekim kuvveti ile elektromanyetik kuvvet arasındaki bir benzerliği ve bir farkı yazınız.",
+      "ornekYanit": "Benzerlik: ikisinin de menzili sonsuzdur. Fark: kütle çekim yalnızca çeker; elektromanyetik kuvvet hem çekebilir hem itebilir.",
+      "puanlama": [
+        {
+          "olcut": "Bir benzerliği doğru yazıyor (örn. ikisinin de menzili sonsuzdur).",
+          "puan": 1
+        },
+        {
+          "olcut": "İki kuvveti karşılaştırarak bir farkı doğru yazıyor (örn. kütle çekim yalnızca çeker, elektromanyetik hem çeker hem iter; ya da biri kütleye, öbürü yüke bağlıdır).",
+          "puan": 3
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-dogadaki-temel-kuvvetler-au3",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:nukleer"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.2.5"
+      ],
+      "verified": true,
+      "stem": "Atom çekirdeğindeki protonlar artı yüklü oldukları hâlde çekirdek neden dağılmaz? Hangi temel kuvvet bu durumu sağlar? Bu kuvvetin menzili için ne söylenebilir?",
+      "ornekYanit": "Protonlar birbirini elektriksel kuvvetle iter, ama güçlü nükleer kuvvet proton ve nötronları birbirine çeker ve çekirdek içinde elektriksel itmeden çok daha büyüktür. Menzili çok kısadır, yaklaşık bir çekirdek boyudur.",
+      "puanlama": [
+        {
+          "olcut": "Protonların birbirini elektriksel olarak ittiğini belirtiyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Çekirdeği bir arada tutan kuvvetin güçlü nükleer kuvvet olduğunu yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Çekirdek içinde bu kuvvetin elektriksel itmeden büyük olduğunu belirtiyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Menzilinin çok kısa olduğunu (örn. yaklaşık bir çekirdek boyu) yazıyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-dogadaki-temel-kuvvetler-au4",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:baskin"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.9.2.5"
+      ],
+      "verified": true,
+      "stem": "Ay'ı Dünya'nın çevresinde yörüngede tutan kuvvet kütle çekimdir. Elektromanyetik kuvvet kütle çekimden çok daha güçlü olduğu hâlde bu ölçekte neden baskın değildir? Nedenini açıklayınız.",
+      "ornekYanit": "Dünya ve Ay'daki artı ve eksi yükler neredeyse eşittir, yani cisimler yüksüz sayılır; elektriksel çekme ve itmeler birbirini dengeler. Kütle çekim ise hep çeker ve katkılar toplanır.",
+      "puanlama": [
+        {
+          "olcut": "Büyük cisimlerin yüksüz sayıldığını (artı ve eksi yüklerin neredeyse eşit olduğunu) ve elektriksel çekme ile itmelerin birbirini dengelediğini belirtiyor.",
+          "puan": 2
+        },
+        {
+          "olcut": "Kütle çekimin hep çektiğini, katkıların toplandığını belirtiyor.",
+          "puan": 2
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    }
+  ]
+}
