@@ -1,0 +1,278 @@
+{
+  "konu": "g9-akiskanlar-kaldirma-kuvveti",
+  "sorular": [
+    {
+      "id": "g9-akiskanlar-kaldirma-kuvveti-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:kavram"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.3.5"
+      ],
+      "verified": true,
+      "story": "Dinamometreye asılı bir cisim havada 4 N, su dolu kaba tamamen batırıldığında 2,5 N gösteriyor. Suyun yoğunluğu 1 g/cm³, *g* = 10 N/kg'dır.",
+      "ifadeler": [
+        {
+          "ifade": "Cisme etki eden kaldırma kuvveti 1,5 N'dur.",
+          "dogru": true,
+          "gerekce": "Kaldırma kuvveti iki okumanın farkıdır: *F*ₖ = 4 − 2,5 = 1,5 N."
+        },
+        {
+          "ifade": "Cisim suyun içinde daha derine indirilirse dinamometre 2,5 N'dan küçük bir değer gösterir.",
+          "dogru": false,
+          "gerekce": "Cisim zaten tamamen batıktır; batan hacim değişmediğinden kaldırma kuvveti ve okuma değişmez (2,5 N kalır). Kaldırma kuvveti derinliğe bağlı değildir."
+        },
+        {
+          "ifade": "Cismin hacmi 150 cm³'tür.",
+          "dogru": true,
+          "gerekce": "*V* = *F*ₖ / (*d*·*g*) = 1,5 / (1000 · 10) = 0,00015 m³ = 150 cm³."
+        }
+      ]
+    },
+    {
+      "id": "g9-akiskanlar-kaldirma-kuvveti-dy2",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:yuzme"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.9.3.6"
+      ],
+      "verified": true,
+      "ifade": "Yoğunluğu sıvınınkine eşit olan bir cisim, sıvıya bırakıldığı derinlikte askıda kalır.",
+      "dogru": true,
+      "gerekce": "Yoğunluklar eşitse tamamen batık cisimde *F*ₖ = *G* olur; cisim hangi derinlikte olursa olsun dengede kalır."
+    },
+    {
+      "id": "g9-akiskanlar-kaldirma-kuvveti-dy3",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:yuzme"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.9.3.6"
+      ],
+      "verified": true,
+      "ifade": "Ağırlığı büyük olan bir cisim, ağırlığı küçük olan bir cisimden daha çok battığı için her zaman suya batar.",
+      "dogru": false,
+      "gerekce": "Cismin batıp batmayacağını ağırlığı değil yoğunluğu belirler. Ağır ama hacmi büyük bir tahta kütük yüzerken hafif bir çivi batar."
+    },
+    {
+      "id": "g9-akiskanlar-kaldirma-kuvveti-dy4",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:yuzme"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.9.3.6"
+      ],
+      "verified": true,
+      "ifade": "Ağzına kadar dolu bir bardakta yüzen buz küpü eridiğinde su bardaktan taşar.",
+      "dogru": false,
+      "gerekce": "Yüzen buz kendi ağırlığı kadar suyu yer değiştirir; eriyince aynı ağırlıkta su oluşur ve batan hacmi tam doldurur. Su seviyesi değişmez, su taşmaz."
+    },
+    {
+      "id": "g9-akiskanlar-kaldirma-kuvveti-dy5",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:yuzme"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.3.6"
+      ],
+      "verified": true,
+      "ifade": "Suda yüzen bir cisme etki eden kaldırma kuvveti, cismin ağırlığına eşittir.",
+      "dogru": true,
+      "gerekce": "Yüzen cisim dengededir; yukarı yönlü kaldırma kuvveti aşağı yönlü ağırlığı dengeler: *F*ₖ = *G*."
+    },
+    {
+      "id": "g9-akiskanlar-kaldirma-kuvveti-dy6",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:uygulama"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.9.3.6"
+      ],
+      "verified": true,
+      "ifade": "Yük boşaltan bir geminin suda batan hacmi azalır.",
+      "dogru": true,
+      "gerekce": "Yük boşalınca ağırlık azalır; gemi yüzdüğünden *F*ₖ = *G* olduğu için kaldırma kuvveti de azalır ve batan hacim küçülür."
+    },
+    {
+      "id": "g9-akiskanlar-kaldirma-kuvveti-dy7",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:uygulama"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.3.6"
+      ],
+      "verified": true,
+      "ifade": "Kemikli bir balığın yüzme kesesindeki gaz azalınca balığın hacmi küçülür, kaldırma kuvveti artar ve balık yükselir.",
+      "dogru": false,
+      "gerekce": "Gaz azalınca hacim küçülür; kaldırma kuvveti batan hacimle orantılı olduğundan azalır ve balık alçalır.",
+      "enrichment": true
+    },
+    {
+      "id": "g9-akiskanlar-kaldirma-kuvveti-dy8",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:uygulama"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.3.6"
+      ],
+      "verified": true,
+      "ifade": "Çelik gemi, çeliğin yoğunluğu sudan büyük olduğu için batar.",
+      "dogru": false,
+      "gerekce": "Geminin yüzüp yüzmeyeceğini yapıldığı maddenin değil ortalama yoğunluğu belirler. İçi boş gemi çok su yer değiştirir; ortalama yoğunluğu sudan küçük olduğundan yüzer."
+    },
+    {
+      "id": "g9-akiskanlar-kaldirma-kuvveti-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:kavram"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.3.5"
+      ],
+      "verified": true,
+      "stem": "Hacimleri eşit bir demir küp ile bir alüminyum küp, su dolu bir kaba tamamen batırılıyor. İki küpe etki eden kaldırma kuvvetlerini karşılaştırınız ve nedeninizi açıklayınız.",
+      "ornekYanit": "İki küpe etki eden kaldırma kuvvetleri eşittir. Kaldırma kuvveti *F*ₖ = *V*·*d*·*g* bağıntısıyla bulunur; batan hacim (*V*) ve sıvının yoğunluğu (*d*) aynıdır. Cismin maddesi ya da kütlesi kaldırma kuvvetini etkilemez.",
+      "puanlama": [
+        {
+          "olcut": "Kaldırma kuvvetlerinin eşit olduğunu söylüyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Kaldırma kuvvetinin batan hacme ve sıvının yoğunluğuna bağlı olduğunu (*F*ₖ = *V*·*d*·*g*) belirtiyor.",
+          "puan": 2
+        },
+        {
+          "olcut": "Hacimler ve sıvı aynı olduğundan; cismin maddesi ve kütlesinin etkisiz olduğunu açıklıyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g9-akiskanlar-kaldirma-kuvveti-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:yuzme"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.9.3.6"
+      ],
+      "verified": true,
+      "stem": "Kütlesi 240 g, hacmi 300 cm³ olan bir blok suda yüzüyor. Suyun yoğunluğu 1000 kg/m³, *g* = 10 N/kg'dır. Bloğun suda batan hacmini cm³ cinsinden bulunuz; işlem basamaklarını yazınız.",
+      "ornekYanit": "Blok yüzdüğü için *F*ₖ = *G* olur. *G* = *m*·*g* = 0,24 · 10 = 2,4 N, yani *F*ₖ = 2,4 N. *F*ₖ = *V*·*d*·*g* olduğundan *V* = 2,4 / (1000 · 10) = 0,00024 m³ = 240 cm³. Batan hacim 240 cm³'tür (300 cm³'ten küçüktür, blok yüzer).",
+      "puanlama": [
+        {
+          "olcut": "Yüzdüğü için kaldırma kuvvetinin ağırlığa eşit olduğunu (*F*ₖ = *G*) yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Ağırlığı ya da kaldırma kuvvetini 2,4 N buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "*V* = *F*ₖ / (*d*·*g*) bağıntısını kullanıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Batan hacmi 240 cm³ olarak (birim dönüşümüyle) buluyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "0.24*10/(1000*10)*1000000",
+        "expected": 240
+      }
+    },
+    {
+      "id": "g9-akiskanlar-kaldirma-kuvveti-au3",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:yuzme"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.9.3.6"
+      ],
+      "verified": true,
+      "stem": "Bir bardakta su ve içinde yüzen bir buz küpü var; bardak ağzına kadar dolu değil. Buz küpü tamamen eridiğinde bardaktaki su seviyesinin nasıl değişeceğini, kaldırma kuvveti ve yüzme koşuluyla açıklayınız.",
+      "ornekYanit": "Su seviyesi değişmez. Buz yüzdüğü için *F*ₖ = *G* olur; yer değiştirdiği suyun ağırlığı buzun ağırlığına eşittir. Buz eriyince aynı ağırlıkta su oluşur; bu su, buzun batan hacmini tam olarak doldurur. Toplam sıvı hacmi ve seviye aynı kalır.",
+      "puanlama": [
+        {
+          "olcut": "Su seviyesinin değişmediğini söylüyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Buz yüzdüğü için *F*ₖ = *G* olduğunu ve yer değiştirilen suyun ağırlığının buzun ağırlığına eşit olduğunu belirtiyor.",
+          "puan": 2
+        },
+        {
+          "olcut": "Erimeyle aynı ağırlıkta su oluştuğunu ve bu suyun batan hacmi doldurduğunu açıklıyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g9-akiskanlar-kaldirma-kuvveti-au4",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:uygulama"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.3.6"
+      ],
+      "verified": true,
+      "stem": "Kütlesi 60 kg olan bir kişiyi taşıyacak bir sal, 1,5 L'lik kapalı pet şişelerle yapılacaktır. Sal ve şişelerin ağırlığı önemsenmeyecektir; en kötü durumda şişelerin tamamı suyun içindedir. Suyun yoğunluğu 1000 kg/m³, *g* = 10 N/kg, 1 L = 0,001 m³'tür. En az kaç şişe gerekir? İşlem basamaklarını yazınız.",
+      "ornekYanit": "Sal dengede kalmak için *F*ₖ en az kişinin ağırlığı kadar olmalı: *G* = 60 · 10 = 600 N. *V* = *F*ₖ / (*d*·*g*) = 600 / (1000 · 10) = 0,06 m³ = 60 L. Her şişe 1,5 L olduğundan 60 / 1,5 = 40 şişe gerekir.",
+      "puanlama": [
+        {
+          "olcut": "Kaldırma kuvvetinin en az kişinin ağırlığına eşit olması gerektiğini yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Gerekli kaldırma kuvvetini 600 N buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "*V* = *F*ₖ / (*d*·*g*) ile hacmi 0,06 m³ = 60 L buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Şişe sayısını 40 olarak buluyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "60*10/(1000*10)/0.001/1.5",
+        "expected": 40
+      },
+      "enrichment": true
+    }
+  ]
+}

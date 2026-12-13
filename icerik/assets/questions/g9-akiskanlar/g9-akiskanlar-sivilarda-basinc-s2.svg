@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 450" width="900" height="450" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="450" fill="#FFFFFF"/>
+<polygon points="100,200 200,200 200,310 600,310 600,200 800,200 800,380 100,380" fill="#D3E6F7" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="100,120 100,380 800,380 800,120" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="200,120 200,310 600,310 600,120" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="102" y="180" width="96" height="20" fill="#D8D1C2" stroke="#151B26" stroke-width="3"/>
+<rect x="602" y="180" width="196" height="20" fill="#D8D1C2" stroke="#151B26" stroke-width="3"/>
+<text x="150" y="425" font-size="36" text-anchor="middle" fill="#4A5464">A₁ = 4 cm²</text>
+<text x="700" y="425" font-size="36" text-anchor="middle" fill="#4A5464">A₂ = 20 cm²</text>
+<text x="150" y="100" font-size="34" text-anchor="middle" fill="#4A5464">küçük</text>
+<text x="700" y="100" font-size="34" text-anchor="middle" fill="#4A5464">büyük</text>
+
+</svg>

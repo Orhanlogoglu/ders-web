@@ -1,0 +1,281 @@
+{
+  "konu": "g9-akiskanlar-acik-hava-basinci",
+  "sorular": [
+    {
+      "id": "g9-akiskanlar-acik-hava-basinci-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:hava"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.3.4"
+      ],
+      "verified": true,
+      "story": "Deniz seviyesinden başlayıp 3000 m yükseklikteki bir tepeye çıkan dağcı Kerem, yol boyunca açık hava basıncını ölçüyor. Tepede ölçülen değer, başlangıçtakinden küçüktür.",
+      "ifadeler": [
+        {
+          "ifade": "Tepede açık hava basıncının küçük olması, üstteki hava katmanının kısalıp ağırlığının azalmasından kaynaklanır.",
+          "dogru": true,
+          "gerekce": "Yükseldikçe üstte kalan hava azalır; havanın ağırlığı ve dolayısıyla açık hava basıncı küçülür."
+        },
+        {
+          "ifade": "Kerem'in ilk 1500 m'de ve son 1500 m'de ölçtüğü basınç azalmaları kesinlikle eşittir.",
+          "dogru": false,
+          "gerekce": "Havanın yoğunluğu yükseklikle azaldığından basınç düzgün azalmaz; alt katmanlardaki azalma daha büyüktür."
+        },
+        {
+          "ifade": "Tepede de açık hava basıncı yalnızca yukarıdan aşağıya değil, her yönde etki eder.",
+          "dogru": true,
+          "gerekce": "Açık hava basıncı, akışkan basıncı olduğundan her yönde etki eder; yalnızca değeri küçülür."
+        }
+      ]
+    },
+    {
+      "id": "g9-akiskanlar-acik-hava-basinci-dy2",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:torricelli"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.9.3.4"
+      ],
+      "verified": true,
+      "ifade": "Torricelli deneyinde cıva sütununun düşey yüksekliği, borunun eğimine bağlı değildir.",
+      "dogru": true,
+      "gerekce": "Boru eğilince cıvanın boru boyunca uzunluğu artar; ama düşey yükseklik açık hava basıncı tarafından belirlenir ve 76 cm kalır."
+    },
+    {
+      "id": "g9-akiskanlar-acik-hava-basinci-dy3",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:torricelli"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.9.3.4"
+      ],
+      "verified": true,
+      "ifade": "Torricelli deneyinde daha geniş bir boru kullanılırsa cıva sütunu daha yüksek durur.",
+      "dogru": false,
+      "gerekce": "Sütunun düşey yüksekliği borunun kesitine bağlı değildir; geniş boruda da aynı yerde yükseklik aynıdır."
+    },
+    {
+      "id": "g9-akiskanlar-acik-hava-basinci-dy4",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:torricelli"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.3.4"
+      ],
+      "verified": true,
+      "ifade": "Torricelli deneyi cıva yerine suyla yapılsaydı, aynı yerde su sütunu cıva sütunundan yaklaşık 13,6 kat uzun olurdu.",
+      "dogru": true,
+      "gerekce": "Cıvanın yoğunluğu suyunkinin 13,6 katıdır; aynı basıncı dengelemek için *h*·*d* sabit kalır, su sütunu 13,6 kat uzar (≈ 10,3 m)."
+    },
+    {
+      "id": "g9-akiskanlar-acik-hava-basinci-dy5",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:torricelli"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.3.4"
+      ],
+      "verified": true,
+      "ifade": "1 atm = 76 mmHg'dir.",
+      "dogru": false,
+      "gerekce": "1 atm = 76 cmHg = 760 mmHg'dir; 76 mmHg yalnızca yaklaşık 0,1 atm eder."
+    },
+    {
+      "id": "g9-akiskanlar-acik-hava-basinci-dy6",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:uygulama"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.3.4"
+      ],
+      "verified": true,
+      "ifade": "Pipetle içecek içilirken içeceği pipete çeken, ağızdan uygulanan emme kuvvetidir.",
+      "dogru": false,
+      "gerekce": "Ağız pipetin içindeki basıncı düşürür; içeceği pipette yukarı iten, içecek yüzeyine etki eden açık hava basıncıdır."
+    },
+    {
+      "id": "g9-akiskanlar-acik-hava-basinci-dy7",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:uygulama"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.3.4"
+      ],
+      "verified": true,
+      "ifade": "Yüksek bir dağda su, 100 °C'den düşük sıcaklıkta kaynar.",
+      "dogru": true,
+      "gerekce": "Yükseldikçe açık hava basıncı azalır; suyun buhar basıncı daha düşük sıcaklıkta dış basınca ulaşır ve su daha düşük sıcaklıkta kaynar.",
+      "enrichment": true
+    },
+    {
+      "id": "g9-akiskanlar-acik-hava-basinci-dy8",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:uygulama"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.3.4"
+      ],
+      "verified": true,
+      "ifade": "Bir vantuz, dağ evinde deniz kıyısındakinden daha büyük kuvvetle yüzeye bastırılır.",
+      "dogru": false,
+      "gerekce": "Vantuzu yüzeye bastıran kuvvet *F* = *P*₀·*A* ile bulunur; dağda açık hava basıncı küçük olduğundan kuvvet de küçüktür."
+    },
+    {
+      "id": "g9-akiskanlar-acik-hava-basinci-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:hava"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.3.4"
+      ],
+      "verified": true,
+      "stem": "Açık hava basıncı yükseldikçe neden azalır? Azalmanın düzgün olup olmadığını da açıklayınız.",
+      "ornekYanit": "Yükseldikçe üstümüzde kalan hava katmanı kısalır ve ağırlığı azalır; ayrıca havanın yoğunluğu yükseklikle azalır. Bu yüzden açık hava basıncı azalır. Hava yoğunluğu her yerde aynı olmadığından azalma düzgün değildir; alt katmanlarda basınç daha hızlı azalır.",
+      "puanlama": [
+        {
+          "olcut": "Üstte kalan hava katmanının kısalıp ağırlığının azaldığını belirtiyor.",
+          "puan": 2
+        },
+        {
+          "olcut": "Havanın yoğunluğunun yükseklikle azaldığını söylüyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Azalmanın düzgün olmadığını belirtiyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g9-akiskanlar-acik-hava-basinci-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:torricelli"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.3.4"
+      ],
+      "verified": true,
+      "stem": "Torricelli düzeneğinde cam boru eğilirse ve daha geniş bir boru kullanılırsa cıva sütununun düşey yüksekliği nasıl etkilenir? Nedenini açıklayınız.",
+      "ornekYanit": "Düşey yükseklik değişmez, 76 cm kalır. Sütunu, kaptaki cıva yüzeyine etki eden açık hava basıncı dengeler; bu basınç boru biçiminden bağımsızdır, yalnızca bulunulan yere (yüksekliğe) bağlıdır. Boru eğilince cıvanın boru boyunca uzunluğu artar, ama düşey yükseklik aynı kalır; kesit değişimi de yüksekliği etkilemez.",
+      "puanlama": [
+        {
+          "olcut": "Düşey yüksekliğin değişmediğini belirtiyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Sütunun kaptaki cıva yüzeyine etki eden açık hava basıncıyla dengelendiğini söylüyor.",
+          "puan": 2
+        },
+        {
+          "olcut": "Eğimde yalnızca boru boyunca uzunluğun arttığını belirtiyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Kesitin (genişliğin) yüksekliği etkilemediğini belirtiyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g9-akiskanlar-acik-hava-basinci-au3",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:torricelli"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.9.3.4"
+      ],
+      "verified": true,
+      "stem": "Bir yerde Torricelli deneyi cıvayla yapıldığında sütun 70 cm yükseliyor. Aynı yerde deney suyla yapılsaydı su sütunu kaç m olurdu? (Cıvanın yoğunluğu suyun yoğunluğunun 13,6 katıdır; işlemi gösteriniz.)",
+      "ornekYanit": "Aynı basıncı dengelediklerinden *h*(su)·*d*(su) = *h*(cıva)·*d*(cıva). *h*(su) = 0,70 m · 13,6 = 9,52 m.",
+      "puanlama": [
+        {
+          "olcut": "İki sütunun aynı basıncı dengelediğini yazıyor (*h*·*d* eşit).",
+          "puan": 1
+        },
+        {
+          "olcut": "Yoğunluk oranını (13,6) doğru kullanıyor.",
+          "puan": 2
+        },
+        {
+          "olcut": "70 cm'i metreye çeviriyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Sonucu 9,52 m olarak birimiyle yazıyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "0.7*13.6",
+        "expected": 9.52
+      }
+    },
+    {
+      "id": "g9-akiskanlar-acik-hava-basinci-au4",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:uygulama"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.3.4"
+      ],
+      "verified": true,
+      "stem": "Alanı 25 cm² olan bir vantuzun altındaki hava tamamen boşaltılmıştır. Açık hava basıncı 80 000 Pa olan bir yerde vantuzu yüzeye bastıran kuvveti hesaplayınız (işlemi gösteriniz).",
+      "ornekYanit": "Alan: 25 cm² = 0,0025 m². *F* = *P*₀·*A* = 80 000 Pa · 0,0025 m² = 200 N.",
+      "puanlama": [
+        {
+          "olcut": "Kuvvetin *F* = *P*₀·*A* ile bulunacağını yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Alanı 0,0025 m²'ye doğru çeviriyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Değerleri doğru yerine koyuyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Sonucu 200 N olarak birimiyle yazıyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "80000*0.0025",
+        "expected": 200
+      }
+    }
+  ]
+}

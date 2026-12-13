@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 420" width="620" height="420" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="620" height="420" fill="#FFFFFF"/>
+<rect x="0" y="0" width="200" height="84" fill="#EEF0F3" stroke="#4A5464" stroke-width="2.5"/>
+<text x="100" y="55" font-size="36" text-anchor="middle" fill="#151B26" >Yer</text>
+<rect x="200" y="0" width="420" height="84" fill="#EEF0F3" stroke="#4A5464" stroke-width="2.5"/>
+<text x="410" y="55" font-size="36" text-anchor="middle" fill="#151B26" >Cıva sütunu (cm)</text>
+<rect x="0" y="84" width="200" height="84" fill="#EEF0F3" stroke="#4A5464" stroke-width="2.5"/>
+<text x="100" y="139" font-size="36" text-anchor="middle" fill="#151B26" >K</text>
+<rect x="200" y="84" width="420" height="84" fill="none" stroke="#4A5464" stroke-width="2.5"/>
+<text x="410" y="139" font-size="36" text-anchor="middle" fill="#151B26" >68</text>
+<rect x="0" y="168" width="200" height="84" fill="#EEF0F3" stroke="#4A5464" stroke-width="2.5"/>
+<text x="100" y="223" font-size="36" text-anchor="middle" fill="#151B26" >L</text>
+<rect x="200" y="168" width="420" height="84" fill="none" stroke="#4A5464" stroke-width="2.5"/>
+<text x="410" y="223" font-size="36" text-anchor="middle" fill="#151B26" >76</text>
+<rect x="0" y="252" width="200" height="84" fill="#EEF0F3" stroke="#4A5464" stroke-width="2.5"/>
+<text x="100" y="307" font-size="36" text-anchor="middle" fill="#151B26" >M</text>
+<rect x="200" y="252" width="420" height="84" fill="none" stroke="#4A5464" stroke-width="2.5"/>
+<text x="410" y="307" font-size="36" text-anchor="middle" fill="#151B26" >57</text>
+<rect x="0" y="336" width="200" height="84" fill="#EEF0F3" stroke="#4A5464" stroke-width="2.5"/>
+<text x="100" y="391" font-size="36" text-anchor="middle" fill="#151B26" >N</text>
+<rect x="200" y="336" width="420" height="84" fill="none" stroke="#4A5464" stroke-width="2.5"/>
+<text x="410" y="391" font-size="36" text-anchor="middle" fill="#151B26" >63</text>
+</svg>

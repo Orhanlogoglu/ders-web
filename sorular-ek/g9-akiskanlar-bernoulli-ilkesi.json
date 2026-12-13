@@ -1,0 +1,264 @@
+{
+  "konu": "g9-akiskanlar-bernoulli-ilkesi",
+  "sorular": [
+    {
+      "id": "g9-akiskanlar-bernoulli-ilkesi-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:gozlem"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.3.7"
+      ],
+      "verified": true,
+      "story": "Bir öğrenci, düşey asılı ve aralarında 3 cm boşluk bulunan iki kâğıt şeridin arasına pipetle üflüyor. Şeritlerin dış yanlarındaki hava durgundur.",
+      "ifadeler": [
+        {
+          "ifade": "Şeritlerin arasındaki havanın sürati, dış yanlardaki durgun havanın süratinden büyüktür.",
+          "dogru": true,
+          "gerekce": "Üflenen hava şeritlerin arasında hızlı akar; dış yanlardaki hava durgundur."
+        },
+        {
+          "ifade": "Şeritlerin arasında hızlı akan havanın basıncı dış yanlardakinden büyük olduğu için şeritler birbirinden uzaklaşır.",
+          "dogru": false,
+          "gerekce": "Hızlı akan havanın basıncı küçüktür; aradaki basınç dıştakinden küçük olur ve şeritler birbirine yaklaşır."
+        },
+        {
+          "ifade": "Daha güçlü üflenirse şeritlerin arasındaki basınç daha da küçülür.",
+          "dogru": true,
+          "gerekce": "Üfleme güçlenince aradaki havanın sürati artar; sürat arttıkça basınç daha çok azalır."
+        }
+      ]
+    },
+    {
+      "id": "g9-akiskanlar-bernoulli-ilkesi-dy2",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:gunluk"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.9.3.7"
+      ],
+      "verified": true,
+      "ifade": "Hızlı bir tren perondan geçerken tren ile yolcu arasındaki hava hızlanır ve orada basınç küçülür.",
+      "dogru": true,
+      "gerekce": "Hızlanan havanın basıncı küçüktür; yolcunun arkasındaki durgun havanın büyük basıncı onu trene doğru iter."
+    },
+    {
+      "id": "g9-akiskanlar-bernoulli-ilkesi-dy3",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:gunluk"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.3.7"
+      ],
+      "verified": true,
+      "ifade": "Fırtınada bir çatının üstünden hızla akan havanın basıncı, evin içindeki durgun havanın basıncından büyüktür.",
+      "dogru": false,
+      "gerekce": "Hızlı akan havanın basıncı küçüktür; çatının üstündeki basınç içerideki basınçtan küçüktür, bu fark çatıyı yukarı iter."
+    },
+    {
+      "id": "g9-akiskanlar-bernoulli-ilkesi-dy4",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:gunluk"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.9.3.7"
+      ],
+      "verified": true,
+      "ifade": "Uçak kanadının üst yüzeyinde hava alt yüzeyine göre daha hızlı akıyorsa üst yüzeydeki basınç alt yüzeydekinden küçüktür.",
+      "dogru": true,
+      "gerekce": "Hızlı akan yerde basınç küçüktür; üstteki basınç alttakinden küçük olur ve basınç farkı kanadı yukarı iter."
+    },
+    {
+      "id": "g9-akiskanlar-bernoulli-ilkesi-dy5",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:gunluk"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.9.3.7"
+      ],
+      "verified": true,
+      "ifade": "Uçaklar havada yalnız kanadın üst ve alt yüzeyleri arasındaki basınç farkıyla kalır; kanadın havayı aşağı yönlendirmesinin etkisi yoktur.",
+      "dogru": false,
+      "gerekce": "Eğik duran kanat havayı aşağı yönlendirir ve hava da kanadı yukarı iter; uçaklar yalnız Bernoulli ilkesiyle uçmaz."
+    },
+    {
+      "id": "g9-akiskanlar-bernoulli-ilkesi-dy6",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:uygulama"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.3.7"
+      ],
+      "verified": true,
+      "ifade": "Su, kesiti daralan bir borudan geçerken dar bölümde yavaşlar ve orada çeper basıncı artar.",
+      "dogru": false,
+      "gerekce": "Dar kesitten geçen su hızlanır; hızlanan suyun çeper basıncı küçülür."
+    },
+    {
+      "id": "g9-akiskanlar-bernoulli-ilkesi-dy7",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:uygulama"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.3.7"
+      ],
+      "verified": true,
+      "ifade": "Hız ile basınç arasındaki ilişki yalnız gazlar için geçerlidir; sıvıların akışında böyle bir ilişki yoktur.",
+      "dogru": false,
+      "gerekce": "Bernoulli ilkesi hem sıvılar hem gazlar için geçerlidir; daralan borudaki su da hızlandığı yerde daha küçük basınç yapar."
+    },
+    {
+      "id": "g9-akiskanlar-bernoulli-ilkesi-dy8",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:uygulama"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.3.7"
+      ],
+      "verified": true,
+      "ifade": "Yarış arabasında gövdenin altından geçen hızlı havanın basıncı küçüktür; üstteki büyük basınç aracı yola doğru bastırır.",
+      "dogru": true,
+      "gerekce": "Hızlı akan yerde basınç küçüktür; üstteki büyük basınç aracı küçük basınca, yani yola doğru iter."
+    },
+    {
+      "id": "g9-akiskanlar-bernoulli-ilkesi-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:gozlem"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.3.7"
+      ],
+      "verified": true,
+      "stem": "Aralarında az boşluk bulunan iki kâğıt şeridin arasına üflendiğinde şeritlerin birbirine yaklaştığı gözleniyor. Bu gözlemi sürat ve basınç kavramlarını kullanarak açıklayınız.",
+      "ornekYanit": "Şeritlerin arasındaki hava üflenince hızlanır; hızlı akan havanın basıncı küçüktür. Dış yanlardaki hava durgun olduğu için oradaki basınç daha büyüktür. Büyük basınç şeritleri küçük basınca doğru, yani birbirine doğru iter; şeritler yaklaşır.",
+      "puanlama": [
+        {
+          "olcut": "Aradaki havanın hızlı, dıştaki havanın durgun olduğunu belirtiyor.",
+          "puan": 2
+        },
+        {
+          "olcut": "Hızlı akan yerde basıncın küçük olduğunu, dışarıdaki basıncın daha büyük olduğunu belirtiyor.",
+          "puan": 2
+        },
+        {
+          "olcut": "Basınç farkının şeritleri büyük basınçtan küçük basınca, yani birbirine doğru ittiğini söylüyor.",
+          "puan": 2
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g9-akiskanlar-bernoulli-ilkesi-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:gunluk"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.3.7"
+      ],
+      "verified": true,
+      "stem": "Şiddetli bir fırtınada bir evin çatısı yerinden kopuyor. Çatının üstündeki ve evin içindeki basıncı karşılaştırarak çatının neden yukarı doğru kalktığını açıklayınız.",
+      "ornekYanit": "Çatının üstünden hava çok hızlı akar ve orada basınç küçülür. Evin içindeki durgun havanın basıncı daha büyüktür. İçerideki büyük basınç çatıyı küçük basınca doğru, yani yukarı iter; bu kuvvet çatıyı kaldırır.",
+      "puanlama": [
+        {
+          "olcut": "Çatının üstündeki havanın hızlı olduğunu ve basıncın küçük olduğunu belirtiyor.",
+          "puan": 2
+        },
+        {
+          "olcut": "Evin içindeki basıncın daha büyük olduğunu belirtiyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Basınç farkının çatıyı büyük basınçtan küçük basınca, yani yukarı ittiğini söylüyor.",
+          "puan": 2
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g9-akiskanlar-bernoulli-ilkesi-au3",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:gunluk"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.3.7"
+      ],
+      "verified": true,
+      "stem": "Peronlarda yolcuların sarı çizginin gerisinde beklemesi neden istenir? Hızlı geçen trenin yanındaki hava ve basınç açısından açıklayınız.",
+      "ornekYanit": "Tren hızla geçerken tren ile yolcu arasındaki hava hızlanır ve basıncı küçülür. Yolcunun arkasındaki durgun havanın basıncı daha büyüktür. Basınç farkı yolcuyu trene doğru iter; bu yüzden yolcular hızlı hava bölgesinden uzakta, sarı çizginin gerisinde beklemelidir.",
+      "puanlama": [
+        {
+          "olcut": "Tren ile yolcu arasındaki havanın hızlandığını ve basıncın küçüldüğünü belirtiyor.",
+          "puan": 2
+        },
+        {
+          "olcut": "Yolcunun arkasındaki basıncın daha büyük olduğunu ve yolcunun trene doğru itildiğini söylüyor.",
+          "puan": 2
+        },
+        {
+          "olcut": "Bu yüzden trenden uzak durulması gerektiği sonucuna varıyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g9-akiskanlar-bernoulli-ilkesi-au4",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:uygulama"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.9.3.7"
+      ],
+      "verified": true,
+      "stem": "Bir öğrenci, “Hızlı akan hava basıncı artırır; uçak bu yüzden havalanır.” yorumunu yazıyor. Yorumdaki hatayı bulup düzeltiniz ve uçak kanadında basıncın nasıl oluştuğunu kısaca açıklayınız.",
+      "ornekYanit": "Hata: hızlı akan havanın basıncının büyük olduğunu söylemesidir. Doğrusu, hızlı akan havanın basıncı küçüktür. Uçak kanadında üst yüzeyde hava daha hızlı akar; üstteki basınç alttakinden küçük olur ve basınç farkı kanadı yukarı iter.",
+      "puanlama": [
+        {
+          "olcut": "Yorumdaki hatayı yakalıyor: hızlı akan havada basıncın büyük olduğu söylenmiş.",
+          "puan": 2
+        },
+        {
+          "olcut": "Düzeltmeyi yazıyor: hızlı akan havanın basıncı küçüktür.",
+          "puan": 2
+        },
+        {
+          "olcut": "Kanadın üstünde hızlı hava, küçük basınç ve basınç farkının kanadı yukarı itmesi ilişkisini kuruyor.",
+          "puan": 2
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    }
+  ]
+}

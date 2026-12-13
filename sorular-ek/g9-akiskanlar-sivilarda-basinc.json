@@ -1,0 +1,266 @@
+{
+  "konu": "g9-akiskanlar-sivilarda-basinc",
+  "sorular": [
+    {
+      "id": "g9-akiskanlar-sivilarda-basinc-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:sivi"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.9.3.2"
+      ],
+      "verified": true,
+      "ifade": "Durgun sıvıda, aynı sıvının aynı derinlikteki noktalarında basınç, kabın biçimi ne olursa olsun eşittir.",
+      "dogru": true,
+      "gerekce": "*P* = *h*·*d*·*g* bağıntısında kabın biçimi yoktur; derinlik ve yoğunluk aynıysa basınç da aynıdır."
+    },
+    {
+      "id": "g9-akiskanlar-sivilarda-basinc-dy2",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:sivi"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.3.2"
+      ],
+      "verified": true,
+      "ifade": "Aynı derinliğe kadar doldurulmuş iki kaptan, daha çok sıvı içerenin tabanındaki sıvı basıncı daha büyüktür.",
+      "dogru": false,
+      "gerekce": "Sıvı basıncı sıvı miktarına değil derinliğe ve yoğunluğa bağlıdır; derinlik ve sıvı aynıysa tabandaki basınç eşittir (kuvvet ise taban alanına bağlı olarak farklı olabilir)."
+    },
+    {
+      "id": "g9-akiskanlar-sivilarda-basinc-dy3",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:sivi"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.3.2"
+      ],
+      "verified": true,
+      "ifade": "Yoğunluğu 0,8 g/cm³ olan yağın 0,5 m derinliğindeki sıvı basıncı 4000 Pa'dır (*g* = 10 m/s²).",
+      "dogru": true,
+      "gerekce": "*P* = *h*·*d*·*g* = 0,5 m · 800 kg/m³ · 10 N/kg = 4000 Pa."
+    },
+    {
+      "id": "g9-akiskanlar-sivilarda-basinc-dy4",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:sivi"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.9.3.2"
+      ],
+      "verified": true,
+      "ifade": "Sıvı basıncı yalnızca aşağı yönde etki eder.",
+      "dogru": false,
+      "gerekce": "Durgun sıvıda aynı derinlikteki bir noktada basınç her yöne (aşağı, yana, yukarı) aynı büyüklükte etki eder."
+    },
+    {
+      "id": "g9-akiskanlar-sivilarda-basinc-dy5",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:iletim"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.9.3.3"
+      ],
+      "verified": true,
+      "ifade": "Kapalı kaptaki sıvıya uygulanan basınç, sıvının her noktasına aynı büyüklükte iletilir.",
+      "dogru": true,
+      "gerekce": "Pascal ilkesi: Kapalı kaptaki sıvıda basınç, her noktaya ve her yöne aynı büyüklükte iletilir."
+    },
+    {
+      "id": "g9-akiskanlar-sivilarda-basinc-dy6",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:iletim"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.3.3"
+      ],
+      "verified": true,
+      "ifade": "Kapalı kaptaki sıvıya uygulanan kuvvet, sıvının her noktasına aynı büyüklükte iletilir.",
+      "dogru": false,
+      "gerekce": "Sıvıda iletilen büyüklük kuvvet değil basınçtır; bir yüzeye etki eden kuvvet *F* = *P*·*A* ile yüzeyin alanına göre değişir."
+    },
+    {
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:hidrolik"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.3.3"
+      ],
+      "verified": true,
+      "id": "g9-akiskanlar-sivilarda-basinc-dy7",
+      "story": "Bir hidrolik sistemde küçük pistonun alanı 5 cm², büyük pistonun alanı 50 cm²'dir. Küçük pistona 20 N'luk kuvvet uygulanıyor. İki piston aynı seviyededir. Sıvı sıkıştırılamıyor; sürtünme ve piston ağırlıkları önemsenmiyor.",
+      "ifadeler": [
+        {
+          "ifade": "Büyük piston, en çok 200 N'luk yükü dengeleyebilir.",
+          "dogru": true,
+          "gerekce": "*F*₂ = *F*₁ · (*A*₂ / *A*₁) = 20 N · 10 = 200 N."
+        },
+        {
+          "ifade": "İki pistonun altındaki sıvı basıncı eşittir.",
+          "dogru": true,
+          "gerekce": "Kapalı kaptaki sıvı basıncı aynen ilettiği için iki pistonun altında da basınç aynıdır (20 N / 5 cm² = 4 N/cm²)."
+        },
+        {
+          "ifade": "Büyük piston, küçük pistonun aldığı yolun 10 katı kadar yol alır.",
+          "dogru": false,
+          "gerekce": "Sıvı hacmi korunur: *A*₁·*x*₁ = *A*₂·*x*₂. Büyük pistonun alanı 10 kat olduğundan yolu 10 kat küçüktür (kuvvet kazanılır, yol kaybedilir)."
+        }
+      ]
+    },
+    {
+      "id": "g9-akiskanlar-sivilarda-basinc-dy8",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:hidrolik"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.3.3"
+      ],
+      "verified": true,
+      "ifade": "Hidrolik sistemde kuvvetten kazanıldığı için yapılan iş (enerji) de artar.",
+      "dogru": false,
+      "gerekce": "Kuvvet kazancı kadar yoldan kayıp vardır; kuvvet ile yolun çarpımı (iş) değişmez. Hidrolik sistem enerji kazandırmaz."
+    },
+    {
+      "id": "g9-akiskanlar-sivilarda-basinc-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:sivi"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.3.2"
+      ],
+      "verified": true,
+      "stem": "Biri dar, öteki geniş iki kaba aynı sıvı aynı derinliğe kadar doldurulmuştur; geniş kapta daha çok sıvı vardır. İki kabın tabanındaki sıvı basıncını karşılaştırınız ve nedeninizi açıklayınız.",
+      "ornekYanit": "İki kabın tabanındaki sıvı basıncı eşittir. Sıvı basıncı *P* = *h*·*d*·*g* ile bulunur; derinlik (*h*) ve sıvının yoğunluğu (*d*) aynı olduğundan basınç aynıdır. Sıvı miktarı ya da kabın biçimi basıncı belirlemez.",
+      "puanlama": [
+        {
+          "olcut": "Basınçların eşit olduğunu söylüyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Basıncın derinliğe ve yoğunluğa bağlı olduğunu (*P* = *h*·*d*·*g*) belirtiyor.",
+          "puan": 2
+        },
+        {
+          "olcut": "Derinlik ve sıvı aynı olduğu için basıncın değişmediğini, sıvı miktarının/kabın biçiminin etkisiz olduğunu açıklıyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g9-akiskanlar-sivilarda-basinc-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:iletim"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.3.3"
+      ],
+      "verified": true,
+      "stem": "Ucu kapatılmış, içi su dolu bir şırıngada pistona bastırıldığında suyun içindeki basıncın nasıl değiştiğini açıklayınız. Hangi ilkeye dayanır?",
+      "ornekYanit": "Kapalı kaptaki sıvı, uygulanan basıncı her noktaya ve her yöne aynı büyüklükte iletir. Bu yüzden şırıngadaki suyun her noktasında basınç aynı miktarda artar. Bu, Pascal ilkesidir.",
+      "puanlama": [
+        {
+          "olcut": "Basıncın suyun her noktasında arttığını belirtiyor.",
+          "puan": 2
+        },
+        {
+          "olcut": "Artışın her noktada ve her yönde aynı büyüklükte olduğunu söylüyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "İlkeyi (Pascal ilkesi / kapalı kapta basınç iletimi) adlandırıyor ya da ifade ediyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g9-akiskanlar-sivilarda-basinc-au3",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:hidrolik"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.3.3"
+      ],
+      "verified": true,
+      "stem": "Bir hidrolik krikonun küçük pistonunun alanı 4 cm², büyük pistonunun alanı 120 cm²'dir. Büyük piston 6000 N'luk bir yükü dengeleyecekse küçük pistona uygulanması gereken kuvveti hesaplayınız (işlemi gösteriniz).",
+      "ornekYanit": "İki pistonun altında basınç eşittir: *F*₁ / *A*₁ = *F*₂ / *A*₂. *F*₁ / 4 = 6000 / 120 ⇒ *F*₁ = 6000 · 4 / 120 = 200 N.",
+      "puanlama": [
+        {
+          "olcut": "Basıncın iki pistonda eşit olduğunu yazıyor (*F*₁ / *A*₁ = *F*₂ / *A*₂).",
+          "puan": 1
+        },
+        {
+          "olcut": "Değerleri doğru yerine koyuyor.",
+          "puan": 2
+        },
+        {
+          "olcut": "Sonucu 200 N olarak birimiyle yazıyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "6000*4/120",
+        "expected": 200
+      }
+    },
+    {
+      "id": "g9-akiskanlar-sivilarda-basinc-au4",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:hidrolik"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.9.3.3"
+      ],
+      "verified": true,
+      "stem": "Küçük pistonun alanının büyük pistonun alanına oranı 1:6 olan iki pistonlu bir hidrolik sistemde, büyük pistonda kuvvet ve piston yolları açısından ne kazanılır, ne kaybedilir? Açıklayınız.",
+      "ornekYanit": "Büyük pistonda kuvvet, küçük pistona uygulanan kuvvetin 6 katıdır; yani kuvvetten 6 kat kazanılır. Sıvı hacmi korunduğu için büyük piston, küçük pistonun yolunun yalnızca 1/6'sı kadar yol alır; yoldan 6 kat kaybedilir. Hidrolik sistemde kuvvetten kazanılırken yoldan kaybedilir.",
+      "puanlama": [
+        {
+          "olcut": "Büyük pistondaki kuvvetin 6 kat olduğunu belirtiyor.",
+          "puan": 2
+        },
+        {
+          "olcut": "Büyük pistonun yolunun 6 kat küçük olduğunu (hacmin korunmasıyla) belirtiyor.",
+          "puan": 2
+        },
+        {
+          "olcut": "Kuvvetten kazanılırken yoldan kaybedildiğini, ikisinin birlikte olduğunu söylüyor.",
+          "puan": 2
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    }
+  ]
+}
