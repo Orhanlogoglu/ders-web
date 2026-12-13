@@ -179,6 +179,8 @@ async function konuSayfasi(konuId, indeks) {
   const sinif = konum?.sinif;
   const d = dersOfSinif(sinif?.id ?? konuId);
   const alan = konum?.unite?.field;
+  _dizin ??= await dizin();
+  const bk = konum ? konuBankasi(konum.unite.id, konuId) : null;
   const n = k.slides.length;
   const i = Math.max(0, Math.min(n - 1, indeks));
   konuIlerlemeYaz(konuId, i);
@@ -189,7 +191,7 @@ async function konuSayfasi(konuId, indeks) {
   ciz(`<div class="sunum-zemin"><div class="sunum" style="--alan:${alanRengi(alan)}">
     <header class="sunum-ust">${daireDugme("xmark", "Kapat", `href="${geri}"`)}
       <span class="sunum-simge">${simge(simgeAdi)}</span><span class="sunum-baslik">${satirIci(k.title)}</span>
-      <span class="sunum-ek">${rozet(s)}<button class="kapsul" data-islem="kalem" aria-pressed="false">${simge("scribble.variable")}<span>Tahtaya çiz</span></button><button class="kapsul" data-islem="geri-bildirim">${simge("pencil")}<span>Geri bildirim</span></button></span></header>
+      <span class="sunum-ek">${rozet(s)}${bk ? `<a class="kapsul" data-islem="soru-bankasi" href="#/sorular/${konum.unite.id}/${bk.ad}">${simge("questionmark.circle.fill")}<span>Soru bankası</span></a>` : ""}<button class="kapsul" data-islem="kalem" aria-pressed="false">${simge("scribble.variable")}<span>Tahtaya çiz</span></button><button class="kapsul" data-islem="geri-bildirim">${simge("pencil")}<span>Geri bildirim</span></button></span></header>
     <div class="sahne"><article class="slayt tur-${s.type}">${html}</article></div>
     <footer class="sunum-alt">
       <button class="ok-dugme" data-git="${i - 1}" aria-label="Önceki slayt" ${i === 0 ? "disabled" : ""}>${ok("sol")}</button>
@@ -242,12 +244,19 @@ async function uniteBilgisi(uniteId) {
   for (const sinif of m.grades) for (const unite of sinif.units) if (unite.id === uniteId) return { sinif, unite };
   return null;
 }
-async function bankaHazirla(uniteId) {
+/** Konunun banka dosyası adı (12. sınıf fen lisesi üniteleri Anadolu bankasını kullanır) ve sorusu varsa {b, ad}. */
+function konuBankasi(uniteId, konuId) {
+  const b = bankaUnitesi(uniteId, _dizin?.banka ?? {});
+  if (!b) return null;
+  const ad = uniteId !== b && konuId.startsWith(uniteId) ? b + konuId.slice(uniteId.length) : konuId;
+  return _dizin.banka[b][ad] ? { b, ad } : null;
+}
+async function bankaHazirla(uniteId, konuAd) {
   _dizin ??= await dizin();
   const konum = await uniteBilgisi(uniteId);
   const b = konum && bankaUnitesi(uniteId, _dizin.banka ?? {});
   if (!b) return null;
-  if (banka?.unite !== uniteId) {
+  if (banka?.unite !== uniteId || (konuAd && banka.konuAd !== konuAd)) {
     const var_ = _dizin.banka[b];
     const konular = konum.unite.topics.map((t) => {
       const ad = konum.unite.id !== b && t.id.startsWith(konum.unite.id) ? b + t.id.slice(konum.unite.id.length) : t.id;
@@ -255,12 +264,14 @@ async function bankaHazirla(uniteId) {
     }).filter((k) => var_[k.ad]);
     const karma = var_.karma ? [{ ad: "karma", baslik: "Ünite karması" }] : [];
     banka = { unite: uniteId, b, konum, konular: [...konular, ...karma], secim: { dosyalar: new Set(), zorluk: new Set(), tur: new Set(), kalip: new Set(), kaynak: new Set(), durum: new Set(), ara: "", disi: false }, sorular: [], gorunum: "kart", sayfa: 0, yakin: 1, adet: 6, cevaplar: false, secilen: {} };
+    // Sunumdaki "Soru bankası" düğmesi: yalnız o konunun soruları, sayfa görünümünde, sayfada 16 soru.
+    if (konuAd && banka.konular.some((x) => x.ad === konuAd)) { banka.konuAd = konuAd; banka.secim.dosyalar.add(konuAd); banka.gorunum = "sayfa"; banka.adet = 16; }
   }
   banka.sorular = await sorulariSec(b, banka.konular.map((k) => k.ad), banka.secim);
   return banka;
 }
-async function bankaSayfasi(uniteId) {
-  const k = await bankaHazirla(uniteId);
+async function bankaSayfasi(uniteId, konuAd) {
+  const k = await bankaHazirla(uniteId, konuAd);
   if (!k) return ciz(`<main class="ekran"><header class="ust">${daireDugme("chevron.left", "Geri", 'href="#/"')}<div class="ust-metin"><h1>Soru bankası yok</h1><p>Bu ünite için soru bankası henüz web sürümünde yok.</p></div></header></main>`, null, "acik-zemin");
   const d = dersOfSinif(k.konum.sinif.id);
   const geri = `#/ders/${d.id}/${k.konum.sinif.id}/${uniteId}`;
@@ -279,7 +290,7 @@ async function bankaSayfasi(uniteId) {
         <span class="ayrac"></span>
         <button class="daire-dugme kucuk" data-islem="yakin-azalt" aria-label="Küçült" ${k.yakin <= 0.6 ? "disabled" : ""}>−</button><span class="kitap-yuzde">%${Math.round(k.yakin * 100)}</span><button class="daire-dugme kucuk" data-islem="yakin-art" aria-label="Büyüt" ${k.yakin >= 2 ? "disabled" : ""}>+</button>
         <span class="ayrac"></span>
-        <label class="kitap-adet">Sayfada <select data-islem="adet">${[2, 4, 6, 8].map((n) => `<option ${n === k.adet ? "selected" : ""}>${n}</option>`).join("")}</select> soru</label>
+        <label class="kitap-adet">Sayfada <select data-islem="adet">${[2, 4, 6, 8, 12, 16, 20].map((n) => `<option ${n === k.adet ? "selected" : ""}>${n}</option>`).join("")}</select> soru</label>
         <button class="kapsul" data-islem="yazdir" title="Bütün sayfaları kâğıda yazdır (tarayıcıdan PDF olarak da kaydedebilirsiniz)">Yazdır</button>
         <button class="kapsul ${k.cevaplar ? "secili" : ""}" data-islem="cevaplar" aria-pressed="${k.cevaplar}">${k.cevaplar ? "Cevapları gizle" : "Cevapları göster"}</button></div>` };
     }
@@ -422,7 +433,7 @@ async function yonlendir() {
     if (tur === "ders") await dersSayfasi(a, b, c);
     else if (tur === "konu") await konuSayfasi(a, +(b ?? 0) || 0);
     else if (tur === "belgeler") await belgeSayfasi(a, b)
-    else if (tur === "sorular") await bankaSayfasi(a);
+    else if (tur === "sorular") await bankaSayfasi(a, b);
     else if (tur === "soru") await soruSayfasi(a, +(b ?? 0) || 0);
     else if (tur === "etkinlik") await etkinlikSayfasi(a);
     else await anaSayfa();

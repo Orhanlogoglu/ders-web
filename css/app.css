@@ -118,7 +118,7 @@ a.kart:active, .daire-dugme:active, .ok-dugme:not(:disabled):active, .kapsul:act
 .sunum { max-width: calc(1180 * var(--u)); margin: 0 auto; height: 100dvh; display: flex; flex-direction: column; gap: var(--s); padding: var(--s) var(--kenar-boy); }
 .sunum-ust { display: flex; align-items: center; gap: var(--s); min-height: var(--dokunma); }
 .sunum-simge { flex: none; display: grid; color: var(--alan); font-size: var(--f-govde); }
-.sunum-baslik { flex: 1; min-width: 0; font-size: var(--f-govde); font-weight: 500; line-height: 1.2; color: var(--yazi2); }
+.sunum-baslik { flex: 1; min-width: 0; font-size: var(--f-govde); font-weight: 500; line-height: 1.2; color: var(--yazi2);  display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
 .sunum-ek { display: flex; align-items: center; gap: var(--s); flex: none; }
 .kapsul, .etiket { display: inline-flex; align-items: center; gap: var(--xs); min-height: var(--dokunma); padding: 0 var(--m); border-radius: 99px; background: var(--yuzey); border: var(--cizgi) solid var(--kenar); color: var(--vurgu); font-size: var(--f-govde); font-weight: 500; line-height: 1; cursor: pointer; white-space: nowrap; }
 .etiket { min-height: 0; padding: 6px var(--s); color: var(--yazi2); font-size: var(--f-ikincil); font-weight: 600; cursor: default; }
