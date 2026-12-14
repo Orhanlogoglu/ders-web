@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 740" width="900" height="740" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="740" fill="#FFFFFF"/>
+<line x1="130.0" y1="600.0" x2="130.0" y2="40.0" stroke="#DDE2EA" stroke-width="1.5"/>
+<line x1="270.0" y1="600.0" x2="270.0" y2="40.0" stroke="#DDE2EA" stroke-width="1.5"/>
+<line x1="410.0" y1="600.0" x2="410.0" y2="40.0" stroke="#DDE2EA" stroke-width="1.5"/>
+<line x1="550.0" y1="600.0" x2="550.0" y2="40.0" stroke="#DDE2EA" stroke-width="1.5"/>
+<line x1="690.0" y1="600.0" x2="690.0" y2="40.0" stroke="#DDE2EA" stroke-width="1.5"/>
+<line x1="830.0" y1="600.0" x2="830.0" y2="40.0" stroke="#DDE2EA" stroke-width="1.5"/>
+<line x1="130.0" y1="600.0" x2="830.0" y2="600.0" stroke="#DDE2EA" stroke-width="1.5"/>
+<line x1="130.0" y1="530.0" x2="830.0" y2="530.0" stroke="#DDE2EA" stroke-width="1.5"/>
+<line x1="130.0" y1="460.0" x2="830.0" y2="460.0" stroke="#DDE2EA" stroke-width="1.5"/>
+<line x1="130.0" y1="390.0" x2="830.0" y2="390.0" stroke="#DDE2EA" stroke-width="1.5"/>
+<line x1="130.0" y1="320.0" x2="830.0" y2="320.0" stroke="#DDE2EA" stroke-width="1.5"/>
+<line x1="130.0" y1="250.0" x2="830.0" y2="250.0" stroke="#DDE2EA" stroke-width="1.5"/>
+<line x1="130.0" y1="180.0" x2="830.0" y2="180.0" stroke="#DDE2EA" stroke-width="1.5"/>
+<line x1="130.0" y1="110.0" x2="830.0" y2="110.0" stroke="#DDE2EA" stroke-width="1.5"/>
+<line x1="130.0" y1="40.0" x2="830.0" y2="40.0" stroke="#DDE2EA" stroke-width="1.5"/>
+<line x1="130.0" y1="600.0" x2="830.0" y2="600.0" stroke="#151B26" stroke-width="3"/>
+<line x1="130.0" y1="600.0" x2="130.0" y2="40.0" stroke="#151B26" stroke-width="3"/>
+<text x="130.0" y="640.0" font-size="36" text-anchor="middle" fill="#151B26">0</text>
+<text x="270.0" y="640.0" font-size="36" text-anchor="middle" fill="#151B26">10</text>
+<text x="410.0" y="640.0" font-size="36" text-anchor="middle" fill="#151B26">20</text>
+<text x="550.0" y="640.0" font-size="36" text-anchor="middle" fill="#151B26">30</text>
+<text x="690.0" y="640.0" font-size="36" text-anchor="middle" fill="#151B26">40</text>
+<text x="830.0" y="640.0" font-size="36" text-anchor="middle" fill="#151B26">50</text>
+<text x="118.0" y="612.0" font-size="36" text-anchor="end" fill="#151B26">0</text>
+<text x="118.0" y="542.0" font-size="36" text-anchor="end" fill="#151B26">10</text>
+<text x="118.0" y="472.0" font-size="36" text-anchor="end" fill="#151B26">20</text>
+<text x="118.0" y="402.0" font-size="36" text-anchor="end" fill="#151B26">30</text>
+<text x="118.0" y="332.0" font-size="36" text-anchor="end" fill="#151B26">40</text>
+<text x="118.0" y="262.0" font-size="36" text-anchor="end" fill="#151B26">50</text>
+<text x="118.0" y="192.0" font-size="36" text-anchor="end" fill="#151B26">60</text>
+<text x="118.0" y="122.0" font-size="36" text-anchor="end" fill="#151B26">70</text>
+<text x="118.0" y="52.0" font-size="36" text-anchor="end" fill="#151B26">80</text>
+<text x="480.0" y="690.0" font-size="36" text-anchor="middle" fill="#151B26">Proton sayısı (<tspan font-style="italic">Z</tspan>)</text>
+<text x="38" y="320.0" font-size="36" text-anchor="middle" fill="#151B26" transform="rotate(-90 38 320.0)">Nötron sayısı (<tspan font-style="italic">N</tspan>)</text>
+<line x1="130.0" y1="600.0" x2="830.0" y2="250.0" stroke="#4A5464" stroke-width="3" stroke-dasharray="12 10"/>
+<polyline points="130.0,600.0 410.0,460.0 494.0,390.0 550.0,362.0 690.0,250.0 830.0,110.0" fill="none" stroke="#1B7A3A" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" opacity="0.85"/>
+<rect x="138.0" y="46.0" width="440" height="104" fill="#FFFFFF" stroke="none"/>
+<line x1="150.0" y1="74.0" x2="210.0" y2="74.0" stroke="#1B7A3A" stroke-width="12" stroke-linecap="round" opacity="0.85"/>
+<text x="226.0" y="86.0" font-size="36" text-anchor="start" fill="#151B26">kararlı çekirdekler</text>
+<line x1="150.0" y1="124.0" x2="210.0" y2="124.0" stroke="#4A5464" stroke-width="3" stroke-dasharray="12 10"/>
+<text x="226.0" y="136.0" font-size="36" text-anchor="start" fill="#151B26"><tspan font-style="italic">N</tspan> = <tspan font-style="italic">Z</tspan></text>
+<circle cx="410.0" cy="390.0" r="10" fill="#151B26"/>
+<text x="392.0" y="376.0" font-size="40" text-anchor="end" fill="#151B26" font-weight="700">K</text>
+<circle cx="550.0" cy="460.0" r="10" fill="#151B26"/>
+<text x="568.0" y="500.0" font-size="40" text-anchor="start" fill="#151B26" font-weight="700">L</text>
+<circle cx="690.0" cy="250.0" r="10" fill="#151B26"/>
+<text x="670.0" y="234.0" font-size="40" text-anchor="end" fill="#151B26" font-weight="700">M</text>
+<circle cx="270.0" cy="460.0" r="10" fill="#151B26"/>
+<text x="252.0" y="446.0" font-size="40" text-anchor="end" fill="#151B26" font-weight="700">P</text>
+</svg>

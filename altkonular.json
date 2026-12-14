@@ -1400,5 +1400,65 @@
       "ilkSlayt": 15,
       "sonSlayt": 19
     }
+  ],
+  "g12-atom-fizigine-giris-atom-kavraminin-tarihsel": [
+    {
+      "alt": "tarihsel-modeller",
+      "ad": "Atom fikrinin gelişimi, Thomson, Millikan ve Rutherford deneyleri",
+      "ilkSlayt": 0,
+      "sonSlayt": 8
+    },
+    {
+      "alt": "bohr-modeli-ve-uyarilma",
+      "ad": "Bohr atom modeli, enerji seviyeleri, ışıma ve atomun uyarılması",
+      "ilkSlayt": 9,
+      "sonSlayt": 15
+    },
+    {
+      "alt": "ozet-ve-yazili",
+      "ad": "Modern atom teorisi, Türk bilim insanları, özet ve yazılı sorular",
+      "ilkSlayt": 16,
+      "sonSlayt": 18
+    }
+  ],
+  "g12-atom-fizigine-giris-buyuk-patlama-ve-evrenin-olusumu": [
+    {
+      "alt": "buyuk-patlama-teorisi",
+      "ad": "Büyük patlama teorisi, Hubble yasası, gözlemler ve evrenin geleceği",
+      "ilkSlayt": 0,
+      "sonSlayt": 9
+    },
+    {
+      "alt": "standart-model-ve-kuvvetler",
+      "ad": "Standart model, atom altı parçacıklar, temel kuvvetler ve korunum yasaları",
+      "ilkSlayt": 10,
+      "sonSlayt": 16
+    },
+    {
+      "alt": "ozet-ve-yazili",
+      "ad": "Maddenin oluşumu, madde-antimadde, örnekler, özet ve yazılı sorular",
+      "ilkSlayt": 17,
+      "sonSlayt": 22
+    }
+  ],
+  "g12-atom-fizigine-giris-radyoaktivite": [
+    {
+      "alt": "cekirdek-ve-kararlilik",
+      "ad": "Radyoaktivitenin keşfi, çekirdek kavramları ve çekirdeğin kararlılığı",
+      "ilkSlayt": 0,
+      "sonSlayt": 8
+    },
+    {
+      "alt": "isinlar-ve-bozunmalar",
+      "ad": "Alfa, beta ve gama ışınları, bozunma tepkimeleri, fisyon ve füzyon",
+      "ilkSlayt": 9,
+      "sonSlayt": 16
+    },
+    {
+      "alt": "ozet-ve-yazili",
+      "ad": "Nükleer enerji, radyasyon kaynakları ve etkileri, araştırma, özet ve yazılı sorular",
+      "ilkSlayt": 17,
+      "sonSlayt": 22
+    }
   ]
 }

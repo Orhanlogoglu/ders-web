@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="420" fill="#FFFFFF"/>
+<line x1="150" y1="24" x2="150" y2="384" stroke="#151B26" stroke-width="4" stroke-linecap="butt"/>
+<polygon points="150,402 138,376 162,376" fill="#151B26"/>
+<circle cx="150" cy="62" r="12" fill="#E8EEF5" stroke="#151B26" stroke-width="3"/>
+<text x="120" y="75" font-size="40" text-anchor="end" fill="#151B26" font-weight="700">1927</text>
+<text x="190" y="75" font-size="38" text-anchor="start" fill="#151B26">Genişleyen evren önerisi</text>
+<circle cx="150" cy="158" r="12" fill="#E8EEF5" stroke="#151B26" stroke-width="3"/>
+<text x="120" y="171" font-size="40" text-anchor="end" fill="#151B26" font-weight="700">1929</text>
+<text x="190" y="171" font-size="38" text-anchor="start" fill="#151B26">Uzaklık–hız gözlemi</text>
+<circle cx="150" cy="254" r="12" fill="#E8EEF5" stroke="#151B26" stroke-width="3"/>
+<text x="120" y="267" font-size="40" text-anchor="end" fill="#151B26" font-weight="700">1931</text>
+<text x="190" y="267" font-size="38" text-anchor="start" fill="#151B26">Yoğun başlangıç önerisi</text>
+<circle cx="150" cy="350" r="12" fill="#E8EEF5" stroke="#151B26" stroke-width="3"/>
+<text x="120" y="363" font-size="40" text-anchor="end" fill="#151B26" font-weight="700">1965</text>
+<text x="190" y="363" font-size="38" text-anchor="start" fill="#151B26">Kozmik arka plan ışıması</text>
+</svg>
