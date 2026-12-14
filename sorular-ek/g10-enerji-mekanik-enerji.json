@@ -1,0 +1,261 @@
+{
+  "konu": "g10-enerji-mekanik-enerji",
+  "sorular": [
+    {
+      "id": "g10-enerji-mekanik-enerji-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:kinetik-ve-potansiyel"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.2.4"
+      ],
+      "verified": true,
+      "story": "Kütlesi 2 kg olan bir top yerden 3 m yükseklikteki raftadır; sıfır düzeyi yer seçilmiştir (*g* = 10 m/s²). Aynı top yerde yuvarlanırken hızı 2 katına çıkarılıyor.",
+      "ifadeler": [
+        {
+          "ifade": "Topun raftaki çekim potansiyel enerjisi 60 J'dür.",
+          "dogru": true,
+          "gerekce": "*E*ₚ = *m*·*g*·*h* = 2 kg · 10 m/s² · 3 m = 60 J."
+        },
+        {
+          "ifade": "Top 6 m yüksekliğe çıkarılırsa çekim potansiyel enerjisi 4 katına çıkar.",
+          "dogru": false,
+          "gerekce": "Çekim potansiyel enerjisi yükseklikle doğru orantılıdır: yükseklik 2 katına çıkınca enerji 2 katına çıkar (120 J). 4 katı, hızla ilgili kinetik enerji ilişkisidir."
+        },
+        {
+          "ifade": "Yerde yuvarlanan topun hızı 2 katına çıkarılınca kinetik enerjisi de 2 katına çıkar.",
+          "dogru": false,
+          "gerekce": "*E*ₖ = ½·*m*·*v*² olduğundan kinetik enerji hızın karesiyle orantılıdır: hız 2 katına çıkınca enerji 4 katına çıkar."
+        }
+      ]
+    },
+    {
+      "id": "g10-enerji-mekanik-enerji-dy2",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:korunum-ve-ornekler"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.2.4"
+      ],
+      "verified": true,
+      "story": "Sürtünmesiz çanak biçimli bir pistin 0,8 m yüksekliğindeki kenarından, kütlesi 0,5 kg olan bir bilye durgun hâlde bırakılıyor. En alt nokta sıfır düzeyi seçilmiştir; hava direnci önemsenmiyor (*g* = 10 m/s²).",
+      "ifadeler": [
+        {
+          "ifade": "Bilye en alt noktadan 4 m/s hızla geçer.",
+          "dogru": true,
+          "gerekce": "Mekanik enerji korunur: *m*·*g*·*h* = ½·*m*·*v*² → *v*² = 2 · 10 m/s² · 0,8 m = 16 m²/s² → *v* = 4 m/s."
+        },
+        {
+          "ifade": "Aynı yerden kütlesi 2 katı olan bir bilye bırakılsa en alt noktadaki hızı 2 katına çıkar.",
+          "dogru": false,
+          "gerekce": "Kütle iki yanda da bulunduğu için sadeleşir: *v* = √(2·*g*·*h*). Kütle değişse de hız *v* = √(2·*g*·*h*) = 4 m/s olur."
+        },
+        {
+          "ifade": "Bilye karşı kenarda en çok 0,8 m yüksekliğe kadar çıkabilir.",
+          "dogru": true,
+          "gerekce": "Sürtünme yoktur; mekanik enerji korunduğundan bilye bırakıldığı yüksekliğe kadar çıkabilir."
+        }
+      ]
+    },
+    {
+      "id": "g10-enerji-mekanik-enerji-dy3",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.2.4"
+      ],
+      "verified": true,
+      "story": "Kütlesi 1 kg olan bir kutu, pürüzlü bir eğik yüzeyin yerden 3 m yüksekteki tepesinden durgun hâlde bırakılıyor ve tabana 6 m/s hızla ulaşıyor (*g* = 10 m/s²; sıfır düzeyi taban).",
+      "ifadeler": [
+        {
+          "ifade": "Kutunun başlangıçtaki mekanik enerjisi 30 J'dür.",
+          "dogru": true,
+          "gerekce": "*E*ₚ = 1 kg · 10 m/s² · 3 m = 30 J ve *E*ₖ = 0'dır."
+        },
+        {
+          "ifade": "İniş boyunca 12 J'lük enerji ısıya dönüşmüştür.",
+          "dogru": true,
+          "gerekce": "Tabandaki kinetik enerji ½ · 1 kg · (6 m/s)² = 18 J'dür; 30 J − 18 J = 12 J ısıya dönüşmüştür."
+        },
+        {
+          "ifade": "Isıya dönüşen enerji kadar mekanik enerji azaldığı için toplam enerji korunmamıştır.",
+          "dogru": false,
+          "gerekce": "Mekanik enerji azalır, ancak toplam enerji korunur: 18 J kinetik + 12 J ısı = 30 J. Enerji yok olmaz, biçim değiştirir."
+        }
+      ]
+    },
+    {
+      "id": "g10-enerji-mekanik-enerji-dy4",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.2.4"
+      ],
+      "verified": true,
+      "story": "Kütlesi 1 kg olan bir kutu, yerden 3 m yüksekteki eğik bir yüzeyin tepesinden durgun hâlde bırakılıyor. Kutunun tabana varış hızı, yüzeyin pürüzlü ya da sürtünmesiz olmasına göre karşılaştırılıyor; hava direnci önemsenmiyor.",
+      "ifade": "Pürüzlü yüzeyde kutunun tabana varış hızı, sürtünmesiz yüzeydekinden daha büyüktür.",
+      "dogru": false,
+      "gerekce": "Pürüzlü yüzeyde mekanik enerjinin bir kısmı ısıya dönüşür; tabandaki kinetik enerji ve hız sürtünmesiz yüzeydekinden küçüktür."
+    },
+    {
+      "id": "g10-enerji-mekanik-enerji-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:kinetik-ve-potansiyel"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.2.4"
+      ],
+      "verified": true,
+      "stem": "Kütlesi 3 kg olan bir oyuncak araç yatay yolda 4 m/s hızla gidiyor. Hızı 8 m/s'ye çıkarıldığında kinetik enerjisinin kaç J arttığını bulun ve hız 2 katına çıktığı hâlde enerjinin neden 2 katına çıkmadığını açıklayın.",
+      "ornekYanit": "İlk kinetik enerji: *E*ₖ = ½ · 3 kg · (4 m/s)² = 24 J. Son kinetik enerji: ½ · 3 kg · (8 m/s)² = 96 J. Artış: 96 J − 24 J = 72 J. Kinetik enerji hızın karesiyle orantılı olduğundan (*E*ₖ = ½·*m*·*v*²) hız 2 katına çıkınca enerji 2² = 4 katına çıkar.",
+      "puanlama": [
+        {
+          "olcut": "İlk kinetik enerjiyi ½·*m*·*v*² ile 24 J bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Son kinetik enerjiyi 96 J bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Artışı kendi bulduğu iki değerin farkı olarak hesaplar; doğru sonuç 72 J'dür.",
+          "puan": 1
+        },
+        {
+          "olcut": "Enerjinin hızın karesiyle orantılı olduğunu söyleyerek hız 2 katına çıkınca enerjinin 4 katına çıktığını açıklar.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "0.5*3*(8*8-4*4)",
+        "expected": 72
+      }
+    },
+    {
+      "id": "g10-enerji-mekanik-enerji-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:korunum-ve-ornekler"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.2.4"
+      ],
+      "verified": true,
+      "stem": "Sürtünmesiz çanak biçimli bir pistin kenarından, 1,8 m yükseklikte kütlesi 0,5 kg olan bir bilye durgun hâlde bırakılıyor; hava direnci önemsenmiyor ve en alt nokta sıfır düzeyi alınıyor (*g* = 10 m/s²). Bilyenin en alt noktadaki hızını bulun ve bu hızın bilyenin kütlesine bağlı olup olmadığını açıklayın.",
+      "ornekYanit": "Başlangıçta *E*ₚ = *m*·*g*·*h* = 0,5 kg · 10 m/s² · 1,8 m = 9 J ve *E*ₖ = 0'dır. Mekanik enerji korunduğundan en alt noktada ½ · 0,5 kg · *v*² = 9 J olur; *v*² = 36 m²/s² ve *v* = 6 m/s'dir. *m*·*g*·*h* = ½·*m*·*v*² eşitliğinde kütle sadeleştiği için hız kütleye bağlı değildir.",
+      "puanlama": [
+        {
+          "olcut": "Başlangıçtaki çekim potansiyel enerjisini 9 J bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Mekanik enerjinin korunumunu kullanarak en alttaki kinetik enerjiyi başlangıçtaki enerjiye eşitler.",
+          "puan": 1
+        },
+        {
+          "olcut": "Hızı kendi kurduğu eşitlikle hesaplar; doğru sonuç 6 m/s'dir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Kütlenin eşitlikte sadeleştiğini söyleyerek hızın kütleye bağlı olmadığını belirtir.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "sqrt(2*10*1.8)",
+        "expected": 6
+      }
+    },
+    {
+      "id": "g10-enerji-mekanik-enerji-au3",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.10.2.4"
+      ],
+      "verified": true,
+      "stem": "Kütlesi 2 kg olan bir blok, pürüzlü bir eğik yüzeyin yerden 5 m yüksekteki tepesinden durgun hâlde bırakılıyor ve tabana 8 m/s hızla ulaşıyor (*g* = 10 m/s², sıfır düzeyi taban). İniş boyunca ısıya dönüşen enerjiyi bulun ve toplam enerjinin bu olayda korunup korunmadığını açıklayın.",
+      "ornekYanit": "Tepedeki mekanik enerji: *E*ₚ = 2 kg · 10 m/s² · 5 m = 100 J. Tabandaki kinetik enerji: ½ · 2 kg · (8 m/s)² = 64 J. Isıya dönüşen enerji: 100 J − 64 J = 36 J. Mekanik enerji azalmıştır; ancak 64 J kinetik enerji ile 36 J ısının toplamı 100 J olduğundan toplam enerji korunmuştur.",
+      "puanlama": [
+        {
+          "olcut": "Tepedeki mekanik enerjiyi 100 J bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Tabandaki kinetik enerjiyi 64 J bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Isıya dönüşen enerjiyi iki değerin farkı olarak hesaplar; doğru sonuç 36 J'dür.",
+          "puan": 1
+        },
+        {
+          "olcut": "Kinetik enerji ile ısının toplamının ilk enerjiye eşit olduğunu belirterek toplam enerjinin korunduğunu açıklar.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "2*10*5-0.5*2*8*8",
+        "expected": 36
+      }
+    },
+    {
+      "id": "g10-enerji-mekanik-enerji-au4",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.2.4"
+      ],
+      "verified": true,
+      "stem": "Aynı kütleli iki cisim, aynı yükseklikten durgun hâlde bırakılıyor: biri sürtünmesiz, diğeri pürüzlü bir eğik yüzeyden iniyor. Tabana vardıklarında hangisinin hızının daha büyük olduğunu belirtin ve aradaki farkı enerji dönüşümü açısından açıklayın.",
+      "ornekYanit": "Sürtünmesiz yüzeyden inen cismin hızı daha büyüktür. Sürtünmesiz yüzeyde tepedeki çekim potansiyel enerjisinin tamamı tabanda kinetik enerjiye dönüşür. Pürüzlü yüzeyde enerjinin bir kısmı ısıya dönüşür; tabandaki kinetik enerji daha küçük olduğundan hız da daha küçüktür. Toplam enerji iki durumda da korunur.",
+      "puanlama": [
+        {
+          "olcut": "Sürtünmesiz yüzeyden inen cismin hızının daha büyük olduğunu belirtir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Sürtünmesiz yüzeyde tepedeki potansiyel enerjinin tamamının tabanda kinetik enerjiye dönüştüğünü söyler.",
+          "puan": 1
+        },
+        {
+          "olcut": "Pürüzlü yüzeyde enerjinin bir kısmının ısıya dönüştüğünü belirtir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Bu yüzden pürüzlü yüzeyde tabandaki kinetik enerjinin daha küçük olduğunu söyler.",
+          "puan": 1
+        },
+        {
+          "olcut": "Toplam enerjinin iki durumda da korunduğunu belirtir.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    }
+  ]
+}

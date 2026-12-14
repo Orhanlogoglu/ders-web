@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 567 488" width="567" height="488" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="567" height="488" fill="#FFFFFF"/>
+<rect x="4" y="4" width="559" height="480" fill="none" stroke="#151B26" stroke-width="3"/>
+<rect x="4" y="4" width="559" height="120" fill="#E8EDF5" stroke="#151B26" stroke-width="3"/>
+<line x1="4" y1="196" x2="563" y2="196" stroke="#151B26" stroke-width="2"/>
+<line x1="4" y1="268" x2="563" y2="268" stroke="#151B26" stroke-width="2"/>
+<line x1="4" y1="340" x2="563" y2="340" stroke="#151B26" stroke-width="2"/>
+<line x1="4" y1="412" x2="563" y2="412" stroke="#151B26" stroke-width="2"/>
+<text x="116.5" y="74" font-size="34" text-anchor="middle" fill="#151B26" font-weight="700">Kaynak</text>
+<text x="116.5" y="172.0" font-size="34" text-anchor="middle" fill="#151B26" font-weight="700">Kömür</text>
+<text x="116.5" y="244.0" font-size="34" text-anchor="middle" fill="#151B26" font-weight="700">Doğal gaz</text>
+<text x="116.5" y="316.0" font-size="34" text-anchor="middle" fill="#151B26" font-weight="700">Güneş</text>
+<text x="116.5" y="388.0" font-size="34" text-anchor="middle" fill="#151B26" font-weight="700">Rüzgâr</text>
+<text x="116.5" y="460.0" font-size="34" text-anchor="middle" fill="#151B26" font-weight="700">Akarsu</text>
+<line x1="229" y1="4" x2="229" y2="484" stroke="#151B26" stroke-width="2"/>
+<text x="312.5" y="52" font-size="34" text-anchor="middle" fill="#151B26" font-weight="700">1. yıl</text>
+<text x="312.5" y="96" font-size="34" text-anchor="middle" fill="#151B26" font-weight="700">(%)</text>
+<text x="312.5" y="172.0" font-size="34" text-anchor="middle" fill="#151B26">40</text>
+<text x="312.5" y="244.0" font-size="34" text-anchor="middle" fill="#151B26">25</text>
+<text x="312.5" y="316.0" font-size="34" text-anchor="middle" fill="#151B26">5</text>
+<text x="312.5" y="388.0" font-size="34" text-anchor="middle" fill="#151B26">10</text>
+<text x="312.5" y="460.0" font-size="34" text-anchor="middle" fill="#151B26">20</text>
+<line x1="396" y1="4" x2="396" y2="484" stroke="#151B26" stroke-width="2"/>
+<text x="479.5" y="52" font-size="34" text-anchor="middle" fill="#151B26" font-weight="700">2. yıl</text>
+<text x="479.5" y="96" font-size="34" text-anchor="middle" fill="#151B26" font-weight="700">(%)</text>
+<text x="479.5" y="172.0" font-size="34" text-anchor="middle" fill="#151B26">32</text>
+<text x="479.5" y="244.0" font-size="34" text-anchor="middle" fill="#151B26">23</text>
+<text x="479.5" y="316.0" font-size="34" text-anchor="middle" fill="#151B26">12</text>
+<text x="479.5" y="388.0" font-size="34" text-anchor="middle" fill="#151B26">15</text>
+<text x="479.5" y="460.0" font-size="34" text-anchor="middle" fill="#151B26">18</text>
+</svg>

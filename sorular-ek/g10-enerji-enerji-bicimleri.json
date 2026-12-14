@@ -1,0 +1,265 @@
+{
+  "konu": "g10-enerji-enerji-bicimleri",
+  "sorular": [
+    {
+      "id": "g10-enerji-enerji-bicimleri-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:enerji-bicimleri"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.2.3"
+      ],
+      "verified": true,
+      "story": "Fen kulübü, bir sandviçteki ekmeğin, rafta duran bir kitabın ve bükülmüş bir cetvelin enerjisini inceliyor.",
+      "ifadeler": [
+        {
+          "ifade": "Ekmekte depolanmış enerji kimyasal enerjidir.",
+          "dogru": true,
+          "gerekce": "Besinlerde enerji kimyasal biçimde depolanır."
+        },
+        {
+          "ifade": "Bükülmüş cetvelde depolanan enerji kinetik enerjidir.",
+          "dogru": false,
+          "gerekce": "Şekli değişen esnek cisimde depolanan enerji esneklik potansiyel enerjisidir; kinetik enerji cismin hareketinden gelir."
+        },
+        {
+          "ifade": "Rafta duran kitabın yerden yüksekliği arttıkça çekim potansiyel enerjisi artar.",
+          "dogru": true,
+          "gerekce": "Çekim potansiyel enerjisi yükseklik arttıkça artar."
+        }
+      ]
+    },
+    {
+      "id": "g10-enerji-enerji-bicimleri-dy2",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:donusum-ve-korunum"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.2.3"
+      ],
+      "verified": true,
+      "story": "Hızla giden bir bisikletli, sıradan frenlerle durmak için fren yapıyor.",
+      "ifade": "Frenleme sırasında bisikletin kinetik enerjisi fren balatalarında ısıya dönüşür.",
+      "dogru": true,
+      "gerekce": "Sıradan frenlerde kinetik enerji balata ve disklerde ısıya dönüşür; enerji yok olmaz."
+    },
+    {
+      "id": "g10-enerji-enerji-bicimleri-dy3",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:donusum-ve-korunum"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.2.3"
+      ],
+      "verified": true,
+      "story": "Sürtünmeli yatay bir zeminde kayan bir blok bir süre sonra duruyor.",
+      "ifade": "Sürtünme nedeniyle ısıya dönüşen enerji, toplam enerjinin azaldığını gösterir.",
+      "dogru": false,
+      "gerekce": "Toplam enerji korunur. Bloğun mekanik enerjisi azalır, ancak bu enerji ısıya dönüştüğü için zeminin ve bloğun iç enerjisi artar."
+    },
+    {
+      "id": "g10-enerji-enerji-bicimleri-dy4",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:donusum-ve-korunum"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.2.3"
+      ],
+      "verified": true,
+      "story": "Bir ampul 1 saniyede 100 J elektrik enerjisi alıyor; bunun 10 J'ünü ışığa, kalanını ısıya dönüştürüyor. Yararlı enerjinin giren enerjiye oranına verim denir.",
+      "ifade": "Ampulün verimi %90'dır.",
+      "dogru": false,
+      "gerekce": "Yararlı enerji ışıktır: verim = 10 J / 100 J = %10. %90, ısıya dönüşen enerjinin payıdır."
+    },
+    {
+      "id": "g10-enerji-enerji-bicimleri-dy5",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.2.3"
+      ],
+      "verified": true,
+      "story": "Pilli bir el feneri açıldığında lamba yanıyor; bir süre sonra lamba ısınıyor ve pil zayıflıyor.",
+      "ifadeler": [
+        {
+          "ifade": "Pilde depolanan enerji kimyasal enerjidir ve lambada ışığa ve ısıya dönüşür.",
+          "dogru": true,
+          "gerekce": "Pil kimyasal enerji depolar; elektrik akımıyla lambaya aktarılan enerji ışığa ve ısıya dönüşür."
+        },
+        {
+          "ifade": "Pil zayıfladığında pildeki enerji yok olmuştur.",
+          "dogru": false,
+          "gerekce": "Enerji yok olmaz; pildeki kimyasal enerji ışığa ve ısıya dönüşmüştür."
+        },
+        {
+          "ifade": "Lambanın ışığa çevirdiği enerji, pilin verdiği elektrik enerjisinin tamamıdır.",
+          "dogru": false,
+          "gerekce": "Elektrik enerjisinin bir kısmı ısıya dönüşür; lambanın ısınması bunun göstergesidir."
+        }
+      ]
+    },
+    {
+      "id": "g10-enerji-enerji-bicimleri-dy6",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.2.3"
+      ],
+      "verified": true,
+      "story": "Sıcak çay dolu bir bardağı tutan öğrencinin eli ısınıyor.",
+      "ifade": "Bardaktan ele sıcaklık farkı nedeniyle aktarılan enerji ısıdır.",
+      "dogru": true,
+      "gerekce": "Isı, sıcaklık farkı nedeniyle bir cisimden ötekine aktarılan enerjidir."
+    },
+    {
+      "id": "g10-enerji-enerji-bicimleri-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:enerji-bicimleri"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.2.3"
+      ],
+      "verified": true,
+      "stem": "Ece, bükülmüş bir cetveli bırakınca cetvelin titreştiğini, ses çıkardığını ve bir süre sonra durduğunu gözlüyor. Bükülmüş cetvelin sahip olduğu enerjinin hangi biçimlere dönüştüğünü yazın ve cetvel durduğunda bu enerjinin yok olup olmadığını açıklayın.",
+      "ornekYanit": "Bükülmüş cetvelde esneklik potansiyel enerjisi vardır. Bırakılınca bu enerji cetvelin kinetik enerjisine (titreşim), sese ve ısıya dönüşür. Cetvel durduğunda enerji yok olmaz; ses ve ısı olarak ortama aktarılmıştır, toplam enerji korunur.",
+      "puanlama": [
+        {
+          "olcut": "Başlangıçtaki enerji biçimini esneklik potansiyel enerjisi olarak belirtir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Enerjinin cetvelin hareketine, yani kinetik enerjiye dönüştüğünü yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Enerjinin ses ve/veya ısıya dönüştüğünü yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Cetvel durduğunda enerjinin yok olmadığını, başka biçimlere dönüştüğünü ve toplam enerjinin korunduğunu belirtir.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g10-enerji-enerji-bicimleri-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:donusum-ve-korunum"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.2.3"
+      ],
+      "verified": true,
+      "stem": "Oyuncak bir vinç, pilinden 500 J enerji alarak bir yükü sabit hızla yukarı kaldırıyor; yükün çekim potansiyel enerjisi 120 J artıyor. Bu sırada vinçten 30 J ses enerjisi yayılıyor ve kalan enerji ısıya dönüşüyor. Isıya dönüşen enerjiyi ve vincin verimini (yararlı enerjinin giren enerjiye oranı) hesaplayın; kalan enerjinin yok olup olmadığını yorumlayın.",
+      "ornekYanit": "Yük sabit hızla yükseldiği için kinetik enerjisi değişmez. Isıya dönüşen enerji: 500 J − 120 J − 30 J = 350 J. Verim = yararlı enerji / giren enerji = 120 J / 500 J = 0,24, yani %24. Enerji yok olmaz; pildeki kimyasal enerji yükün potansiyel enerjisine, sese ve ısıya dönüşmüştür.",
+      "puanlama": [
+        {
+          "olcut": "Isıya dönüşen enerjiyi, giren enerjiden yararlı enerji ve ses enerjisini çıkararak hesaplar; doğru sonuç 350 J'dür.",
+          "puan": 2
+        },
+        {
+          "olcut": "Verimi yararlı enerjinin giren enerjiye oranı olarak kurar ve %24 bulur.",
+          "puan": 2
+        },
+        {
+          "olcut": "Enerjinin yok olmadığını, başka biçimlere dönüştüğünü belirtir.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "500-120-30",
+        "expected": 350
+      }
+    },
+    {
+      "id": "g10-enerji-enerji-bicimleri-au3",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.10.2.3"
+      ],
+      "verified": true,
+      "stem": "Bir düzenekte yakıtın 2000 J kimyasal enerjisinin %50'si bir motorda kinetik enerjiye dönüşüyor. Motordan çıkan kinetik enerjinin %80'i bir jeneratörde elektrik enerjisine dönüşüyor. Jeneratörden elde edilen elektrik enerjisini, düzeneğin toplam verimini ve geri kalan enerjinin ne olduğunu yazın.",
+      "ornekYanit": "Motordan çıkan kinetik enerji: 2000 J · 0,50 = 1000 J. Jeneratörden çıkan elektrik enerjisi: 1000 J · 0,80 = 800 J. Toplam verim = 800 J / 2000 J = 0,40, yani %40. Geri kalan 1200 J yok olmaz; ısı ve sese dönüşür.",
+      "puanlama": [
+        {
+          "olcut": "Motordan çıkan kinetik enerjiyi 1000 J olarak bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Jeneratörden çıkan elektrik enerjisini kendi bulduğu kinetik enerjiyle tutarlı biçimde hesaplar; doğru sonuç 800 J'dür.",
+          "puan": 2
+        },
+        {
+          "olcut": "Toplam verimi elektrik enerjisinin yakıt enerjisine oranı olarak kurar ve %40 bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Geri kalan enerjinin yok olmadığını, ısı ve sese dönüştüğünü belirtir.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "2000*0.5*0.8",
+        "expected": 800
+      }
+    },
+    {
+      "id": "g10-enerji-enerji-bicimleri-au4",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.2.3"
+      ],
+      "verified": true,
+      "stem": "Bir öğrenci, “Elektrikli süpürge çalışırken elektrik enerjisinin bir kısmı kayboluyor.” diyor. Bu cümlenin enerjinin korunumu açısından neden düzeltilmesi gerektiğini, enerjinin bu kısmının hangi biçimlere dönüştüğünü ve süpürgede yararlı enerji biçimini yazın.",
+      "ornekYanit": "Enerji kaybolmaz, yok olmaz; toplam enerji korunur. Elektrik enerjisinin yararlı kısmı süpürgenin havayı ve tozu hareket ettiren kinetik enerjisine dönüşür. Geri kalan kısım ısıya ve sese dönüşür; “kayıp” sözü bu yararsız biçimlere dönen enerjiyi anlatır.",
+      "puanlama": [
+        {
+          "olcut": "Enerjinin kaybolmadığını, toplam enerjinin korunduğunu belirtir.",
+          "puan": 2
+        },
+        {
+          "olcut": "Enerjinin yararlı olmayan kısmının ısıya ve/veya sese dönüştüğünü yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Yararlı enerji biçimini kinetik enerji (hava ve tozun hareketi) olarak belirtir.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "konu": "g10-enerji-enerji-kaynaklari",
+  "sorular": [
+    {
+      "id": "g10-enerji-enerji-kaynaklari-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:kaynaklar"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.2.5"
+      ],
+      "verified": true,
+      "story": "Kıyıdaki bir ilçede rüzgâr santrali, iç bölgedeki bir ilçede kömürlü termik santral çalışıyor. İki santral de jeneratörle elektrik üretiyor.",
+      "ifadeler": [
+        {
+          "ifade": "Rüzgâr santralinde rüzgârın kinetik enerjisi, türbin ve jeneratör aracılığıyla elektrik enerjisine dönüşür.",
+          "dogru": true,
+          "gerekce": "Rüzgâr türbin kanatlarını döndürür; jeneratör bu hareketi elektrik enerjisine dönüştürür."
+        },
+        {
+          "ifade": "Termik santralde kömürün kimyasal enerjisi yakılarak ısıya dönüştürülür; ısı suyu buhara çevirir ve buhar türbini döndürür.",
+          "dogru": true,
+          "gerekce": "Kömür yanınca ısı açığa çıkar; buhar türbini, türbin de jeneratörü döndürerek elektrik üretir."
+        },
+        {
+          "ifade": "Kömür, rüzgâr gibi doğada kısa sürede yenilenen bir kaynaktır.",
+          "dogru": false,
+          "gerekce": "Kömür canlı kalıntılarından milyonlarca yılda oluşan bir fosil yakıttır; kullandıkça azalır ve yenilenemez. Doğada sürekli yenilenen kaynak rüzgârdır."
+        }
+      ]
+    },
+    {
+      "id": "g10-enerji-enerji-kaynaklari-dy2",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:tasarruf-ve-verim"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.2.5"
+      ],
+      "verified": true,
+      "story": "Ayşe'nin evinde bir televizyon kumandayla kapatılıp fişte bırakılıyor. Bir ampul de aynı ışığı veren bir LED ampulle değiştiriliyor; akkor ampulün gücü 60 W, LED ampulün gücü 10 W'tır (değerler örnek değerlerdir).",
+      "ifadeler": [
+        {
+          "ifade": "Kumandayla kapatılan televizyon fişte takılı kaldığı sürece bekleme konumunda güç çekmeyi sürdürebilir.",
+          "dogru": true,
+          "gerekce": "Bekleme konumundaki (vampir) cihazlar fişte kaldıkça az da olsa güç çekmeyi sürdürür."
+        },
+        {
+          "ifade": "LED ampul aynı ışığı verdiği için akkor ampulle aynı enerjiyi harcar.",
+          "dogru": false,
+          "gerekce": "Aynı süre için harcanan enerji güçle orantılıdır: LED ampul 10 W, akkor ampul 60 W olduğundan LED ampul akkor ampulün harcadığı enerjinin altıda biri kadar enerji harcar."
+        },
+        {
+          "ifade": "Ampul değişimiyle 1 sa'te sağlanan enerji tasarrufu 50 J'dür.",
+          "dogru": false,
+          "gerekce": "Güç farkı 60 W − 10 W = 50 W'tır; 1 sa = 3600 s'de tasarruf 50 W · 3600 s = 180 000 J'dür. 50 değeri enerji değil, güç farkıdır."
+        }
+      ]
+    },
+    {
+      "id": "g10-enerji-enerji-kaynaklari-dy3",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:uygulama-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.2.5"
+      ],
+      "verified": true,
+      "story": "Bir okulun çatısında güneş panelleri ve bir rüzgâr türbini var. Güneş panelleri geceleri, rüzgâr türbini ise rüzgârsız saatlerde elektrik üretemiyor; okul şebekeye bağlıdır.",
+      "ifadeler": [
+        {
+          "ifade": "Okulun geceleri de kesintisiz elektrik alabilmesi için pil gibi bir depolama ya da şebeke desteği gerekir.",
+          "dogru": true,
+          "gerekce": "Üretim olmayan saatlerde elektrik, depolanmış enerjiden ya da şebekeden karşılanır."
+        },
+        {
+          "ifade": "Güneş panelleri ve rüzgâr türbinleri çalışırken yakıt yaktığı için karbondioksit salar.",
+          "dogru": false,
+          "gerekce": "Bu santraller yakıt yakmaz; çalışırken sera gazı salmazlar."
+        },
+        {
+          "ifade": "Üretimin hava koşullarına bağlı olması, bu kaynakların yenilenemeyen kaynaklar olduğunu gösterir.",
+          "dogru": false,
+          "gerekce": "Güneş ve rüzgâr yenilenebilen kaynaklardır; kullandıkça tükenmezler. Üretimin değişken olması yenilenebilirlikle ilgili değildir, süreklilik sorunudur."
+        }
+      ]
+    },
+    {
+      "id": "g10-enerji-enerji-kaynaklari-dy4",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:uygulama-ve-yazili"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.2.5"
+      ],
+      "verified": true,
+      "ifade": "Fosil yakıt yerine yenilenebilen kaynak kullanımı arttıkça atmosfere salınan karbondioksit azalır; bu, küresel ısınmanın yavaşlamasına katkı sağlar.",
+      "dogru": true,
+      "gerekce": "Fosil yakıtların yanmasıyla artan karbondioksit gibi sera gazları atmosferde ısının bir kısmını tutar; yanan fosil yakıt azalınca salım da azalır."
+    },
+    {
+      "id": "g10-enerji-enerji-kaynaklari-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:kaynaklar"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.2.5"
+      ],
+      "verified": true,
+      "stem": "Bir termik santralde kömürle elektrik üretilirken gerçekleşen enerji dönüşümlerini sırasıyla yazın ve bu santralin iki farklı dezavantajını belirtin.",
+      "ornekYanit": "Kömürün kimyasal enerjisi yakılınca ısı enerjisine dönüşür. Isı suyu buhara çevirir, buhar türbini döndürür (ısı, kinetik enerjiye dönüşür). Türbine bağlı jeneratör bu hareket enerjisini elektrik enerjisine dönüştürür. Dezavantajları: kömür yenilenemeyen bir kaynaktır, kullandıkça tükenir; yanma sırasında karbondioksit ve kirletici gazlar açığa çıkar.",
+      "puanlama": [
+        {
+          "olcut": "Kömürün kimyasal enerjisinin yakılınca ısı enerjisine dönüştüğünü yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Buharın türbini döndürerek ısının kinetik (hareket) enerjisine dönüştüğünü yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Jeneratörün hareket enerjisini elektrik enerjisine dönüştürdüğünü yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Santralin bir dezavantajını gerekçesiyle belirtir (örneğin kaynağın kullandıkça tükenmesi).",
+          "puan": 1
+        },
+        {
+          "olcut": "Birinci dezavantajdan farklı ikinci bir dezavantaj belirtir (örneğin karbondioksit ve kirletici gaz salımı).",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g10-enerji-enerji-kaynaklari-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:tasarruf-ve-verim"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.2.5",
+        "FİZ.10.2.2"
+      ],
+      "verified": true,
+      "stem": "Bir sınıftaki her biri 60 W olan 12 akkor ampul, aynı ışığı veren 10 W'lık LED ampullerle değiştiriliyor; ampuller günde 4 sa yanıyor (değerler örnek değerlerdir). Bir günde sağlanan enerji tasarrufunu J cinsinden bulun ve LED ampulün harcadığı enerjinin akkor ampulünkine oranını yazın.",
+      "ornekYanit": "Bir ampulde güç farkı 60 W − 10 W = 50 W'tır; 12 ampulde 12 · 50 W = 600 W. Süre: 4 sa = 14 400 s. Tasarruf: *E* = *P*·Δ*t* = 600 W · 14 400 s = 8 640 000 J. Aynı sürede enerji güçle orantılı olduğundan LED ampul, akkor ampulün 10 W / 60 W = 1/6'sı kadar enerji harcar.",
+      "puanlama": [
+        {
+          "olcut": "Bir ampulde güç farkını 50 W bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "12 ampul için toplam güç farkını, bulduğu değerle, 600 W bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Süreyi 14 400 s'ye çevirir.",
+          "puan": 1
+        },
+        {
+          "olcut": "*E* = *P*·Δ*t* ile 8 640 000 J bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "LED ampulün enerjisinin akkor ampulünkinin altıda biri (1/6) olduğunu yazar.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "12*(60-10)*4*3600",
+        "expected": 8640000
+      }
+    },
+    {
+      "id": "g10-enerji-enerji-kaynaklari-au3",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:tasarruf-ve-verim"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.10.2.5",
+        "FİZ.10.2.2"
+      ],
+      "verified": true,
+      "stem": "Bir yurt koridorunda her biri 60 W olan 15 akkor ampul her gece 8 sa yanıyor. Ampuller aynı ışığı veren 15 W'lık tasarruflu (CFL) ampullerle değiştiriliyor (değerler örnek değerlerdir). 30 gecede toplam kaç kJ enerji tasarrufu sağlanır? İşlem basamaklarını yazın.",
+      "ornekYanit": "Bir ampulde güç farkı 60 W − 15 W = 45 W'tır; 15 ampulde 15 · 45 W = 675 W. Bir gece: 8 sa = 28 800 s; *E* = 675 W · 28 800 s = 19 440 000 J. 30 gecede: 30 · 19 440 000 J = 583 200 000 J = 583 200 kJ.",
+      "puanlama": [
+        {
+          "olcut": "Bir ampulde güç farkını 45 W bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "15 ampul için toplam güç farkını, bulduğu değerle, 675 W bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Bir gecelik enerjiyi *E* = *P*·Δ*t* ile 19 440 000 J bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "30 gece için toplam enerjiyi, bulduğu değerle, 583 200 000 J bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Sonucu kilojoule'e çevirerek 583 200 kJ yazar.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "15*(60-15)*8*3600*30/1000",
+        "expected": 583200
+      }
+    },
+    {
+      "id": "g10-enerji-enerji-kaynaklari-au4",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:uygulama-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.2.5"
+      ],
+      "verified": true,
+      "stem": "Bir ilçe, elektrik ihtiyacı için kömürlü bir termik santral ya da bir rüzgâr santrali kurmayı düşünüyor. İki santrali süreklilik ve çevreye etki bakımından karşılaştırın; rüzgâr santralinin sürekliliğini artırmak için bir önlem önerin.",
+      "ornekYanit": "Termik santral istenen anda kesintisiz üretim yapabilir; rüzgâr santralinin üretimi rüzgâr hızı değiştikçe değişir. Termik santral karbondioksit ve kirletici gaz salar, kaynağı da tükenir; rüzgâr santrali çalışırken sera gazı salmaz. Rüzgâr santralinin sürekliliği, fazla enerjiyi depolayarak ya da başka bir kaynakla destekleyerek artırılabilir.",
+      "puanlama": [
+        {
+          "olcut": "Termik santralin istenen anda kesintisiz üretim yapabildiğini yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Rüzgâr santralinin üretiminin rüzgâr hızına bağlı olarak değiştiğini yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Termik santralin çevreye ya da kaynağa ilişkin bir dezavantajını yazar (örneğin karbondioksit ve kirletici gaz salımı, kaynağın tükenmesi).",
+          "puan": 1
+        },
+        {
+          "olcut": "Rüzgâr santralinin çalışırken sera gazı salmadığını yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Süreklilik için depolama ya da başka bir kaynakla destek gibi uygun bir önlem önerir.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    }
+  ]
+}

@@ -560,5 +560,85 @@
       "ilkSlayt": 18,
       "sonSlayt": 31
     }
+  ],
+  "g10-enerji-is-enerji-ve-guc": [
+    {
+      "alt": "is-ve-kuvvet-yol",
+      "ad": "İş kavramı ve işin tanımı",
+      "ilkSlayt": 0,
+      "sonSlayt": 7
+    },
+    {
+      "alt": "grafik-ve-guc",
+      "ad": "Kuvvet–konum grafiği ve güç",
+      "ilkSlayt": 8,
+      "sonSlayt": 15
+    },
+    {
+      "alt": "harcanan-enerji-ve-yazili",
+      "ad": "Harcanan enerji, özet ve yazılı sorular",
+      "ilkSlayt": 16,
+      "sonSlayt": 30
+    }
+  ],
+  "g10-enerji-enerji-bicimleri": [
+    {
+      "alt": "enerji-bicimleri",
+      "ad": "Enerji biçimleri ve örnekler",
+      "ilkSlayt": 0,
+      "sonSlayt": 10
+    },
+    {
+      "alt": "donusum-ve-korunum",
+      "ad": "Enerji dönüşümü ve korunumu",
+      "ilkSlayt": 11,
+      "sonSlayt": 18
+    },
+    {
+      "alt": "ozet-ve-yazili",
+      "ad": "Özet ve yazılı sorular",
+      "ilkSlayt": 19,
+      "sonSlayt": 26
+    }
+  ],
+  "g10-enerji-mekanik-enerji": [
+    {
+      "alt": "kinetik-ve-potansiyel",
+      "ad": "Kinetik ve çekim potansiyel enerjisi",
+      "ilkSlayt": 0,
+      "sonSlayt": 9
+    },
+    {
+      "alt": "korunum-ve-ornekler",
+      "ad": "Mekanik enerjinin korunumu ve örnekler",
+      "ilkSlayt": 10,
+      "sonSlayt": 18
+    },
+    {
+      "alt": "ozet-ve-yazili",
+      "ad": "Özet ve yazılı sorular",
+      "ilkSlayt": 19,
+      "sonSlayt": 27
+    }
+  ],
+  "g10-enerji-enerji-kaynaklari": [
+    {
+      "alt": "kaynaklar",
+      "ad": "Enerji kaynakları ve karşılaştırma",
+      "ilkSlayt": 0,
+      "sonSlayt": 11
+    },
+    {
+      "alt": "tasarruf-ve-verim",
+      "ad": "Aydınlatma, tasarruf ve fatura",
+      "ilkSlayt": 12,
+      "sonSlayt": 22
+    },
+    {
+      "alt": "uygulama-ve-yazili",
+      "ad": "Uygulamalar, özet ve yazılı sorular",
+      "ilkSlayt": 23,
+      "sonSlayt": 34
+    }
   ]
 }

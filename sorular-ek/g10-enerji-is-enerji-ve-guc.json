@@ -1,0 +1,301 @@
+{
+  "konu": "g10-enerji-is-enerji-ve-guc",
+  "sorular": [
+    {
+      "id": "g10-enerji-is-enerji-ve-guc-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:is-ve-kuvvet-yol"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.2.1"
+      ],
+      "verified": true,
+      "story": "Seda, yatay zeminde duran bir kasayı hareket yönünde 40 N'luk yatay kuvvetle iterek 5 m sürüklüyor. Kasaya hareket yönüne zıt 10 N'luk sürtünme kuvveti etki ediyor ve hareket yönü (+) alınmıştır.",
+      "ifadeler": [
+        {
+          "ifade": "Seda'nın uyguladığı kuvvet kasaya +200 J iş yapar.",
+          "dogru": true,
+          "gerekce": "Kuvvet yer değiştirmeyle aynı yöndedir: *W* = 40 N · 5 m = +200 J."
+        },
+        {
+          "ifade": "Sürtünme kuvveti kasaya −50 J iş yapar.",
+          "dogru": true,
+          "gerekce": "Sürtünme kuvveti yer değiştirmeye zıttır; yaptığı iş negatiftir: *W* = −10 N · 5 m = −50 J."
+        },
+        {
+          "ifade": "Sürtünme kuvveti yer değiştirmeye zıt olduğundan kasaya iş yapmaz.",
+          "dogru": false,
+          "gerekce": "Zıt yönlü kuvvet, iş yapmaz demek değildir; negatif iş yapar (−50 J). Kuvvet yer değiştirmeye dikse ya da yer değiştirme sıfırsa iş yapılmaz."
+        }
+      ]
+    },
+    {
+      "id": "g10-enerji-is-enerji-ve-guc-dy2",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:grafik-ve-guc"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.2.1"
+      ],
+      "verified": true,
+      "story": "Orhun, düz bir rayda bir yük arabasını hareket yönündeki kuvvetle 8 m itiyor. Kuvvetin konuma göre grafiği verilmiştir.",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Konum (m)",
+        "yLabel": "Kuvvet (N)",
+        "series": [
+          {
+            "name": "*F*",
+            "points": [
+              [
+                0,
+                40
+              ],
+              [
+                4,
+                40
+              ],
+              [
+                8,
+                0
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false,
+        "xStep": 1,
+        "yStep": 10
+      },
+      "ifadeler": [
+        {
+          "ifade": "0–4 m aralığında Orhun'un kuvveti arabaya 160 J iş yapar.",
+          "dogru": true,
+          "gerekce": "Kuvvet–konum grafiğinin altındaki alan işi verir: 40 N · 4 m = 160 J."
+        },
+        {
+          "ifade": "4–8 m aralığında kuvvet azaldığı için yapılan iş negatiftir.",
+          "dogru": false,
+          "gerekce": "Kuvvet azalsa da yer değiştirmeyle aynı yöndedir; iş pozitiftir: 40 N · 4 m / 2 = +80 J."
+        },
+        {
+          "ifade": "0–8 m boyunca yapılan toplam iş 320 J'dür.",
+          "dogru": false,
+          "gerekce": "Toplam iş grafiğin altındaki alandır: 160 J + 80 J = 240 J. 320 J, 40 N'luk kuvvetin tüm yolda sabit kaldığını varsaymaktır."
+        }
+      ]
+    },
+    {
+      "id": "g10-enerji-is-enerji-ve-guc-dy3",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:harcanan-enerji-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.2.2"
+      ],
+      "verified": true,
+      "story": "Bir mutfakta 1000 W'lık fırın 30 dakika, 100 W'lık küçük bir radyo 5 saat çalışıyor. Cihazlar etiketlerindeki güçle çalışıyor.",
+      "ifadeler": [
+        {
+          "ifade": "Fırın 0,5 kWh elektrik enerjisi harcar.",
+          "dogru": true,
+          "gerekce": "*E* = *P*·Δ*t* = 1 kW · 0,5 sa = 0,5 kWh."
+        },
+        {
+          "ifade": "Radyo gücü küçük olduğu için fırından daha az enerji harcar.",
+          "dogru": false,
+          "gerekce": "Radyo: 0,1 kW · 5 sa = 0,5 kWh. İki cihaz da 0,5 kWh harcar; harcanan enerji hem güce hem süreye bağlıdır."
+        },
+        {
+          "ifade": "Radyo uzun süre çalıştığı için fırından çok daha fazla enerji harcar.",
+          "dogru": false,
+          "gerekce": "Radyonun gücü 10 kat küçük, süresi 10 kat uzundur; harcanan enerjiler eşittir (0,5 kWh)."
+        }
+      ]
+    },
+    {
+      "id": "g10-enerji-is-enerji-ve-guc-dy4",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:harcanan-enerji-ve-yazili"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.2.2"
+      ],
+      "verified": true,
+      "story": "Etiketinde 2 kW yazan bir elektrikli ısıtıcı 3 saat çalıştırılıyor ve cihaz etiketindeki güçle çalışıyor.",
+      "ifade": "Isıtıcının bu sürede harcadığı elektrik enerjisi 6 kWh'tır.",
+      "dogru": true,
+      "gerekce": "*E* = *P*·Δ*t* = 2 kW · 3 sa = 6 kWh."
+    },
+    {
+      "id": "g10-enerji-is-enerji-ve-guc-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:is-ve-kuvvet-yol"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.2.1"
+      ],
+      "verified": true,
+      "stem": "Defne, 25 kg kütleli bir sandığı yerden 1,2 m yükseklikteki rafa sabit hızla kaldırıyor; kaldırırken uyguladığı kuvvet sandığın ağırlığına eşit ve düşey yukarı yönlüdür (*g* = 10 m/s²). Sandığı rafta 10 s hareketsiz tutuyor. Defne'nin kaldırma sırasında sandığa uyguladığı kuvvetin yaptığı işi hesaplayın ve sandığı rafta tutarken bu kuvvetin neden iş yapmadığını açıklayın.",
+      "ornekYanit": "Kuvvet sandığın ağırlığına eşittir: *F* = *m*·*g* = 25 · 10 = 250 N. Kuvvet ve yer değiştirme yukarı yönlüdür: *W* = *F*·Δ*x* = 250 N · 1,2 m = 300 J. Sandığı rafta tutarken yer değiştirme sıfırdır; kuvvet olsa da *W* = *F*·0 = 0 olduğundan iş yapılmaz.",
+      "puanlama": [
+        {
+          "olcut": "Kuvvetin büyüklüğünü ağırlığa eşit alır (250 N); işlemde doğrudan m·g·h kullanması da bu ölçütü sağlar.",
+          "puan": 1
+        },
+        {
+          "olcut": "İşi *W* = *F*·Δ*x* ile, kendi bulduğu kuvvet ve 1,2 m ile tutarlı biçimde hesaplar; doğru sonuç 300 J'dür.",
+          "puan": 2
+        },
+        {
+          "olcut": "Rafta tutarken yer değiştirme sıfır olduğu için kuvvetin iş yapmadığını belirtir.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "25*10*1.2",
+        "expected": 300
+      }
+    },
+    {
+      "id": "g10-enerji-is-enerji-ve-guc-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:grafik-ve-guc"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.10.2.1",
+        "FİZ.10.2.2"
+      ],
+      "verified": true,
+      "stem": "Ayça, bir kızağı düz bir yolda hareket yönündeki kuvvetle 8 m çekiyor. Kuvvet 0–4 m aralığında 30 N'da sabit kalıyor, 4–8 m aralığında doğrusal olarak 10 N'a azalıyor (grafik verilmiştir). Ayça bu 8 m'yi 10 s'de aldığına göre kuvvetin yaptığı toplam işi ve ortalama gücü bulun.",
+      "ornekYanit": "0–4 m: dikdörtgen alan = 30 N · 4 m = 120 J. 4–8 m: yamuk alan = (30 N + 10 N)/2 · 4 m = 80 J. Toplam iş: 120 J + 80 J = 200 J. Ortalama güç: *P* = *W* / Δ*t* = 200 J / 10 s = 20 W.",
+      "puanlama": [
+        {
+          "olcut": "0–4 m aralığının işini alan olarak 120 J bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "4–8 m aralığının işini yamuk alanıyla 80 J bulur.",
+          "puan": 2
+        },
+        {
+          "olcut": "İki aralığın işini kendi değerleriyle tutarlı toplar; doğru toplam 200 J'dür.",
+          "puan": 1
+        },
+        {
+          "olcut": "Gücü *P* = *W* / Δ*t* ile, kendi bulduğu işi 10 s'ye bölerek hesaplar; doğru sonuç 20 W'tır.",
+          "puan": 2
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "((30*4)+((30+10)/2*4))/10",
+        "expected": 20
+      },
+      "graph": {
+        "kind": "line",
+        "xLabel": "Konum (m)",
+        "yLabel": "Kuvvet (N)",
+        "series": [
+          {
+            "name": "*F*",
+            "points": [
+              [
+                0,
+                30
+              ],
+              [
+                4,
+                30
+              ],
+              [
+                8,
+                10
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false,
+        "xStep": 1,
+        "yStep": 10
+      }
+    },
+    {
+      "id": "g10-enerji-is-enerji-ve-guc-au3",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:harcanan-enerji-ve-yazili"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.10.2.1",
+        "FİZ.10.2.2"
+      ],
+      "verified": true,
+      "stem": "Bir kule vincinin motoru 300 kg kütleli yükü 10 m yüksekliğe sabit hızla 15 s'de çıkarıyor; yük, ağırlığına eşit büyüklükteki kuvvetle kaldırılıyor (*g* = 10 m/s²). Motor bu sırada şebekeden 50 kJ elektrik enerjisi çekiyor. Yüke yapılan işi, ortalama gücü ve motorun verimini bulun.",
+      "ornekYanit": "Yük ağırlığına eşit kuvvetle kaldırılır: *F* = 300 · 10 = 3000 N; *W* = *F*·*h* = 3000 N · 10 m = 30 000 J = 30 kJ. Ortalama güç: *P* = 30 000 J / 15 s = 2000 W. Verim = yararlı iş / çekilen enerji = 30 kJ / 50 kJ = 0,6, yani %60.",
+      "puanlama": [
+        {
+          "olcut": "Yüke yapılan işi *W* = *m*·*g*·*h* ile 30 000 J (30 kJ) bulur.",
+          "puan": 2
+        },
+        {
+          "olcut": "Ortalama gücü *P* = *W* / Δ*t* ile hesaplar; kendi bulduğu işle tutarlıysa tam puan alır, doğru sonuç 2000 W'tır.",
+          "puan": 2
+        },
+        {
+          "olcut": "Verimi yararlı işin çekilen enerjiye oranı olarak kurar ve %60 bulur.",
+          "puan": 2
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "300*10*10/15",
+        "expected": 2000
+      }
+    },
+    {
+      "id": "g10-enerji-is-enerji-ve-guc-au4",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:harcanan-enerji-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.2.2"
+      ],
+      "verified": true,
+      "stem": "Bir öğrenci, gücü daha büyük olan cihazın daha çok elektrik enerjisi harcayacağını düşünüyor. Bu düşüncenin doğru olup olmadığını iki cihazın etiket gücü ve çalışma süresi için örnek değerler seçerek değerlendirin.",
+      "ornekYanit": "Harcanan enerji *E* = *P*·Δ*t* olduğundan yalnızca güce bağlı değildir; süreye de bağlıdır. Örneğin 1500 W'lık bir saç kurutma makinesi 0,1 saat çalışırsa 0,15 kWh, 60 W'lık bir lamba 5 saat yanarsa 0,3 kWh harcar. Gücü küçük olan lamba daha çok enerji harcadığı için bu düşünce doğru değildir.",
+      "puanlama": [
+        {
+          "olcut": "Harcanan enerjinin güç ile sürenin çarpımı olduğunu (*E* = *P*·Δ*t*) belirtir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Her cihaz için kendi seçtiği güç ve süre değerleriyle enerjiyi sayısal olarak hesaplar.",
+          "puan": 2
+        },
+        {
+          "olcut": "Gücü küçük olan cihazın daha çok enerji harcadığı bir örnekle düşüncenin doğru olmadığı sonucuna varır.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    }
+  ]
+}
