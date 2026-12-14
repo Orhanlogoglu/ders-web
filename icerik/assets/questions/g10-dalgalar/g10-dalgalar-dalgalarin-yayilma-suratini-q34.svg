@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="500" fill="#FFFFFF"/>
+<text x="95.0" y="98.0" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" >Dalga</text>
+<text x="300.0" y="75.0" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" >Boşlukta</text>
+<text x="300.0" y="121.0" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" >yayılır mı?</text>
+<text x="655.0" y="98.0" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" >Süratle ilgili bilgi</text>
+<text x="95.0" y="208.0" font-size="38" text-anchor="middle" fill="#151B26" >K</text>
+<text x="300.0" y="208.0" font-size="38" text-anchor="middle" fill="#151B26" >Hayır</text>
+<text x="655.0" y="185.0" font-size="38" text-anchor="middle" fill="#151B26" >Katı ortamda</text>
+<text x="655.0" y="231.0" font-size="38" text-anchor="middle" fill="#151B26" >havadakinden hızlı</text>
+<text x="95.0" y="318.0" font-size="38" text-anchor="middle" fill="#151B26" >L</text>
+<text x="300.0" y="318.0" font-size="38" text-anchor="middle" fill="#151B26" >Evet</text>
+<text x="655.0" y="295.0" font-size="38" text-anchor="middle" fill="#151B26" >Boşlukta yaklaşık</text>
+<text x="655.0" y="341.0" font-size="38" text-anchor="middle" fill="#151B26" >300 000 km/s</text>
+<text x="95.0" y="428.0" font-size="38" text-anchor="middle" fill="#151B26" >M</text>
+<text x="300.0" y="428.0" font-size="38" text-anchor="middle" fill="#151B26" >Hayır</text>
+<text x="655.0" y="405.0" font-size="38" text-anchor="middle" fill="#151B26" >Derin suda</text>
+<text x="655.0" y="451.0" font-size="38" text-anchor="middle" fill="#151B26" >sığ sudakinden hızlı</text>
+<line x1="30" y1="140" x2="870" y2="140" stroke="#151B26" stroke-width="3" />
+<line x1="30" y1="250" x2="870" y2="250" stroke="#4A5464" stroke-width="1.5" />
+<line x1="30" y1="360" x2="870" y2="360" stroke="#4A5464" stroke-width="1.5" />
+<line x1="160" y1="30" x2="160" y2="470" stroke="#4A5464" stroke-width="1.5" />
+<line x1="440" y1="30" x2="440" y2="470" stroke="#4A5464" stroke-width="1.5" />
+<rect x="30" y="30" width="840" height="440" fill="none" stroke="#151B26" stroke-width="3"/>
+</svg>

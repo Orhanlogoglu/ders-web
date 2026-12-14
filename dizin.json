@@ -735,12 +735,12 @@
 },
 "banka": {
 "g10-dalgalar": {
-"g10-dalgalar-dalgalarin-siniflandirilmasi": 13,
-"g10-dalgalar-dalgalarin-temel-kavramlari": 16,
-"g10-dalgalar-dalgalarin-yayilma-suratini": 15,
-"g10-dalgalar-periyodik-hareketler": 14,
-"g10-dalgalar-rezonans-ve-deprem": 12,
-"g10-dalgalar-su-dalgalarinda-yansima": 12,
+"g10-dalgalar-dalgalarin-siniflandirilmasi": 50,
+"g10-dalgalar-dalgalarin-temel-kavramlari": 51,
+"g10-dalgalar-dalgalarin-yayilma-suratini": 55,
+"g10-dalgalar-periyodik-hareketler": 50,
+"g10-dalgalar-rezonans-ve-deprem": 50,
+"g10-dalgalar-su-dalgalarinda-yansima": 52,
 "karma": 10
 },
 "g10-elektrik": {

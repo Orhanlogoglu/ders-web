@@ -1,0 +1,290 @@
+{
+  "konu": "g10-dalgalar-dalgalarin-yayilma-suratini",
+  "sorular": [
+    {
+      "id": "g10-dalgalar-dalgalarin-yayilma-suratini-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ses-dalgalari"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.4.4"
+      ],
+      "verified": true,
+      "story": "Elif, havası boşaltılabilen cam bir fanusun içine bir zil koyuyor. Fanustaki hava boşaltıldıkça zilin sesi azalıyor ve sonunda duyulmuyor; zilin çekici titreşmeyi sürdürüyor.",
+      "ifade": "Havası boşaltılan fanusta zilin sesinin duyulmaması, sesin yayılmak için maddesel ortam istediğini gösterir.",
+      "dogru": true,
+      "gerekce": "Titreşim sürdüğü hâlde ses duyulmuyorsa titreşimi ileten tanecikler kalmamıştır; ses mekanik dalgadır ve boşlukta yayılmaz."
+    },
+    {
+      "id": "g10-dalgalar-dalgalarin-yayilma-suratini-dy2",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ses-dalgalari"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.4.4"
+      ],
+      "verified": true,
+      "story": "Bir gözlemci şimşeği gördükten 3 s sonra gök gürültüsünü duyuyor. Havada sesin sürati 340 m/s'dir; ışığın ulaşma süresi önemsenmeyecek kadar kısadır.",
+      "ifade": "Şimşek gözlemciye yaklaşık 3 km uzaklıkta çakmıştır.",
+      "dogru": false,
+      "gerekce": "Uzaklık *x* = *v*·*t* = 340 m/s · 3 s = 1020 m ≈ 1 km'dir. “Her 3 saniye yaklaşık 1 km” kuralı, 3 saniyenin 3 km değil yaklaşık 1 km demek olduğunu gösterir."
+    },
+    {
+      "id": "g10-dalgalar-dalgalarin-yayilma-suratini-dy3",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ses-dalgalari"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.4.4"
+      ],
+      "verified": true,
+      "story": "Bir şimşek, aynı uzaklıkta çakan iki ayrı fırtınada gözleniyor: biri soğuk bir kış gününde, biri sıcak bir yaz gününde. Havanın sıcaklığı dışındaki koşullar aynıdır; ışığın ulaşma süresi önemsenmeyecek kadar kısadır.",
+      "ifade": "Gök gürültüsü, sıcak yaz gününde soğuk kış gününe göre şimşekten daha kısa süre sonra duyulur.",
+      "dogru": true,
+      "gerekce": "Havada sıcaklık arttıkça ses hızlanır (0 °C'ta yaklaşık 331 m/s, 20 °C'ta yaklaşık 343 m/s). Aynı uzaklıkta daha büyük sürat daha kısa süre demektir."
+    },
+    {
+      "id": "g10-dalgalar-dalgalarin-yayilma-suratini-dy4",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:su-ve-elektromanyetik"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.4.4"
+      ],
+      "verified": true,
+      "story": "Dalga leğeninde derin bölgedeki üreteç sabit frekansla dalgalar oluşturuyor; dalgalar cam levhanın bulunduğu sığ bölgeye geçiyor.",
+      "ifade": "Dalgalar sığ bölgeye geçerken kaynağın frekansı azalır.",
+      "dogru": false,
+      "gerekce": "Frekansı kaynak belirler; bölge değişince değişmez. Sığ bölgede yavaşlayan dalganın sürati ve dalga boyu azalır."
+    },
+    {
+      "id": "g10-dalgalar-dalgalarin-yayilma-suratini-dy5",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:su-ve-elektromanyetik"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.4.4"
+      ],
+      "verified": true,
+      "story": "Işık, radyo dalgası ve X ışını elektromanyetik dalgalardır. Üçü de boşlukta yol alıyor.",
+      "ifade": "Radyo dalgasının boşluktaki sürati, X ışınının boşluktaki süratine eşittir (yaklaşık 300 000 km/s).",
+      "dogru": true,
+      "gerekce": "Boşlukta bütün elektromanyetik dalgalar aynı süratle yayılır; dalga boyları ve frekansları farklıdır ama sürat değişmez."
+    },
+    {
+      "id": "g10-dalgalar-dalgalarin-yayilma-suratini-dy6",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:su-ve-elektromanyetik"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.4.4"
+      ],
+      "verified": true,
+      "story": "Işık boşluktan suya giriyor. Işığın boşluktaki sürati yaklaşık 300 000 km/s, suda yaklaşık 225 000 km/s'dir (örnek değerler).",
+      "ifade": "Işık, suda boşluktakinden daha hızlı yayılır.",
+      "dogru": false,
+      "gerekce": "Işık maddede boşluktakinden yavaştır; suda yaklaşık 225 000 km/s, boşlukta yaklaşık 300 000 km/s'dir."
+    },
+    {
+      "id": "g10-dalgalar-dalgalarin-yayilma-suratini-dy7",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g10-dalgalar-dalgalarin-yayilma-suratini-dy7",
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.4.4"
+      ],
+      "verified": true,
+      "story": "Zeynep, ses, su dalgası ve çelik ray ile ilgili gözlemlerini ders içeriğindeki bilgilerle karşılaştırıyor.",
+      "ifadeler": [
+        {
+          "ifade": "Gök gürültüsü şimşekten sonra duyulur, çünkü ses havada ışıktan daha yavaş yayılır.",
+          "dogru": true,
+          "gerekce": "Işık çok hızlıdır ve şimşek hemen görülür; ses havada çok daha yavaş yayıldığı için gök gürültüsü sonra duyulur."
+        },
+        {
+          "ifade": "Su dalgaları sığ bölgede derin bölgedekinden daha hızlı yayılır.",
+          "dogru": false,
+          "gerekce": "Su dalgalarının sürati derinlikle artar: derin suda hızlı, sığ suda yavaştır."
+        },
+        {
+          "ifade": "Çelik rayda ses, havadakinden daha hızlı yayılır.",
+          "dogru": true,
+          "gerekce": "Ses katılarda gazlardan daha hızlı yayılır; çelik katıdır."
+        }
+      ]
+    },
+    {
+      "id": "g10-dalgalar-dalgalarin-yayilma-suratini-dy8",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.10.4.4"
+      ],
+      "verified": true,
+      "story": "Sıcaklığı sabit bir salonda iki hoparlör yan yana duruyor; biri 200 Hz, diğeri 400 Hz frekanslı ses üretiyor.",
+      "ifade": "400 Hz'lik ses, 200 Hz'lik sesten havada daha hızlı yayılır.",
+      "dogru": false,
+      "gerekce": "Aynı ortamda sesin sürati frekansa bağlı değildir. *v* = *λ*·*f* gereği frekansı büyük olan sesin dalga boyu küçüktür, sürati değişmez."
+    },
+    {
+      "id": "g10-dalgalar-dalgalarin-yayilma-suratini-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ses-dalgalari"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.4.4"
+      ],
+      "verified": true,
+      "stem": "Bir şantiyede işçi, çelik rayın bir ucuna çekiçle vuruyor. Ray boyunca 510 m ötedeki gözlemci sesi hem raydan hem havadan duyuyor. Havada ses 340 m/s, çelik rayda 5100 m/s süratle (örnek değerler) ve her iki yolda sabit süratle yayılır.\na) Sesin raydan ve havadan gözlemciye ulaşma sürelerini bulun.\nb) Gözlemci sesi hangi yoldan önce duyar ve iki duyuş arasındaki süre kaç s'dir?",
+      "ornekYanit": "a) Raydan: *t* = 510 m / 5100 m/s = 0,1 s. Havadan: *t* = 510 m / 340 m/s = 1,5 s.\nb) Ses önce raydan duyulur; fark 1,5 s − 0,1 s = 1,4 s'dir.",
+      "puanlama": [
+        {
+          "olcut": "Raydan ulaşma süresini 0,1 s bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Havadan ulaşma süresini 1,5 s bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Sesin önce raydan duyulacağını yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Süre farkını, kendi bulduğu süreler tutarlıysa onlardan 1,4 s hesaplar.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "510/340-510/5100",
+        "expected": 1.4
+      }
+    },
+    {
+      "id": "g10-dalgalar-dalgalarin-yayilma-suratini-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:su-ve-elektromanyetik"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.4.4"
+      ],
+      "verified": true,
+      "stem": "Dalga leğeninde 5 Hz frekanslı bir üreteç düz dalgalar oluşturuyor. Derin bölgede ardışık dalga tepeleri arası 12 cm, cam levhanın bulunduğu sığ bölgede 8 cm ölçülüyor; üreteç aynı frekansla çalışmayı sürdürüyor ve her bölgede sürat sabittir.\na) Derin bölgedeki dalga süratini bulun.\nb) Sığ bölgedeki dalga süratini bulun.\nc) Süratin iki bölgede farklı olmasının nedenini yazın.",
+      "ornekYanit": "a) *v* = *λ*·*f* = 12 cm · 5 Hz = 60 cm/s.\nb) *v* = 8 cm · 5 Hz = 40 cm/s.\nc) Su dalgalarının sürati derinliğe bağlıdır; sığ bölgede su daha sığ olduğundan dalga yavaşlar.",
+      "puanlama": [
+        {
+          "olcut": "Derin bölgedeki sürati 60 cm/s bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Sığ bölgedeki sürati 40 cm/s bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Süratin sığ bölgede derin bölgedekinden küçük olduğunu belirtir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Süratin değişme nedenini suyun derinliğinin farklı olmasına bağlar.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "8*5",
+        "expected": 40
+      }
+    },
+    {
+      "id": "g10-dalgalar-dalgalarin-yayilma-suratini-au3",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.10.4.4"
+      ],
+      "verified": true,
+      "stem": "Işık boşlukta yaklaşık 300 000 km/s, suda yaklaşık 225 000 km/s süratle yayılır (örnek değerler). Bir ışık atması 450 000 km uzunluğunda düz bir yolu, önce boşlukta sonra (varsayımsal olarak) suda sabit süratle alıyor.\na) Atmanın bu yolu boşlukta ve suda alma sürelerini bulun.\nb) İki süre arasındaki farkı bulun.\nc) Işığın suda boşluktakinden daha uzun sürede yol almasını sürat açısından açıklayın.",
+      "ornekYanit": "a) Boşlukta: *t* = 450 000 km / 300 000 km/s = 1,5 s. Suda: *t* = 450 000 km / 225 000 km/s = 2 s.\nb) Fark 2 s − 1,5 s = 0,5 s'dir.\nc) Işık suda boşluktakinden yavaş yayılır; sürat küçük olunca aynı yol daha uzun sürede alınır.",
+      "puanlama": [
+        {
+          "olcut": "Boşluktaki süreyi 1,5 s bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Sudaki süreyi 2 s bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Süre farkını, kendi bulduğu süreler tutarlıysa onlardan 0,5 s hesaplar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Işığın suda boşluktakinden daha küçük süratle yayıldığını yazar.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "450000/225000-450000/300000",
+        "expected": 0.5
+      }
+    },
+    {
+      "id": "g10-dalgalar-dalgalarin-yayilma-suratini-au4",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.10.4.4"
+      ],
+      "verified": true,
+      "stem": "Sıcaklığı sabit bir salonda bir hoparlör sabit frekansla ses üretiyor. Ali, “Hoparlörün frekansını artırırsam, sesin karşıdaki gözlemciye ulaşma süresi kısalır” diyor. Salonun havası ve gözlemcinin uzaklığı değişmiyor.\na) Ali'nin yargısı doğru mudur?\nb) Yanıtınızı gerekçelendirin.\nc) Frekans artınca hangi nicelik değişir? *v* = *λ*·*f* bağıntısını kullanarak yazın.",
+      "ornekYanit": "a) Yanlıştır.\nb) Sesin sürati ortamı belirler; hava aynı olduğundan sürat sabittir, süre de değişmez.\nc) *v* sabitken *f* artınca *λ* = *v* / *f* küçülür; frekans artınca dalga boyu küçülür.",
+      "puanlama": [
+        {
+          "olcut": "Ali'nin yargısının yanlış olduğunu yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Süratin ortam tarafından belirlendiğini, ortam sabit olduğundan sürat ve süre sabit kaldığını yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "*v* = *λ*·*f* bağıntısından yola çıkıp frekans artınca dalga boyunun küçüldüğünü yazar.",
+          "puan": 2
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    }
+  ]
+}

@@ -1,0 +1,298 @@
+{
+  "konu": "g10-dalgalar-dalgalarin-temel-kavramlari",
+  "sorular": [
+    {
+      "id": "g10-dalgalar-dalgalarin-temel-kavramlari-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:dalga-nedir"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.4.2"
+      ],
+      "verified": true,
+      "story": "Durgun bir gölde dalgalar ilerlerken yüzeydeki bir yaprak izleniyor.",
+      "ifade": "Su dalgası ilerlerken yüzeydeki yaprak da dalgayla birlikte kıyıya taşınır.",
+      "dogru": false,
+      "gerekce": "Dalga enerjiyi taşır; ortamın tanecikleri ve yüzeydeki yaprak yerinde titreşir, dalgayla birlikte kıyıya gitmez."
+    },
+    {
+      "id": "g10-dalgalar-dalgalarin-temel-kavramlari-dy2",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:dalga-nedir"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.4.2"
+      ],
+      "verified": true,
+      "story": "Bir ipin ucu düzenli olarak sallanıyor ve ipte dalga ilerliyor.",
+      "ifade": "Dalga, enerjiyi bir yerden başka bir yere taşır.",
+      "dogru": true,
+      "gerekce": "Dalga, titreşimin ortam boyunca yayılmasıdır ve bu sırada enerji taşınır; ortamın tanecikleri yerlerinde titreşir."
+    },
+    {
+      "id": "g10-dalgalar-dalgalarin-temel-kavramlari-dy3",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:dalga-nedir"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.4.2"
+      ],
+      "verified": true,
+      "story": "Bir ipte düzenli bir dalga oluşturuluyor.",
+      "ifade": "İpteki dalganın genliği, ardışık iki tepe arasındaki uzaklıktır.",
+      "dogru": false,
+      "gerekce": "Ardışık iki tepe arasındaki uzaklık dalga boyudur. Genlik, tepenin denge konumuna uzaklığıdır."
+    },
+    {
+      "id": "g10-dalgalar-dalgalarin-temel-kavramlari-dy4",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g10-dalgalar-dalgalarin-temel-kavramlari-dy4",
+        "alt:nicelikler-ve-tel-dalgalari"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.4.2"
+      ],
+      "verified": true,
+      "story": "Gerginliği değişmeyen bir ipte kaynak 5 Hz frekansla titreşiyor ve ardışık iki dalga tepesi arasındaki uzaklık 20 cm ölçülüyor.",
+      "ifadeler": [
+        {
+          "ifade": "Dalganın periyodu 0,2 s'dir.",
+          "dogru": true,
+          "gerekce": "*T* = 1 / *f* = 1 / 5 Hz = 0,2 s."
+        },
+        {
+          "ifade": "Dalganın yayılma sürati 4 m/s'dir.",
+          "dogru": false,
+          "gerekce": "Ardışık iki tepe arası dalga boyudur: *v* = *λ*·*f* = 0,2 m · 5 Hz = 1 m/s; 4 m/s değildir."
+        },
+        {
+          "ifade": "İp ve gerginlik değişmeden kaynağın frekansı 10 Hz'e çıkarılırsa dalga boyu 10 cm olur.",
+          "dogru": true,
+          "gerekce": "Sürat ortama bağlıdır, 1 m/s olarak kalır; *λ* = *v* / *f* = 1 m/s / 10 Hz = 0,1 m = 10 cm."
+        }
+      ]
+    },
+    {
+      "id": "g10-dalgalar-dalgalarin-temel-kavramlari-dy5",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.4.2"
+      ],
+      "verified": true,
+      "story": "Fatma, bir ipteki dalgayı incelemek için cetvel ve kronometre kullanıyor.",
+      "ifade": "Dalga boyu cetvelle ölçülen bir uzunluktur; periyot ise kronometreyle ölçülen bir süredir.",
+      "dogru": true,
+      "gerekce": "Dalga boyu bir uzunluktur (birimi metre); periyot bir zamandır (birimi saniye) ve kronometreyle ölçülür."
+    },
+    {
+      "id": "g10-dalgalar-dalgalarin-temel-kavramlari-dy6",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.4.2"
+      ],
+      "verified": true,
+      "story": "Aynı gergin ipin ucu düzenli olarak sallanıyor; ip ve gerginlik değişmiyor.",
+      "ifade": "Elin sallanma genliği 2 katına çıkarılırsa dalganın yayılma sürati de 2 katına çıkar.",
+      "dogru": false,
+      "gerekce": "Yayılma sürati ortama bağlıdır, genliğe bağlı değildir. Genliğin 2 katına çıkması dalganın taşıdığı enerjiyi artırır, sürati değiştirmez."
+    },
+    {
+      "id": "g10-dalgalar-dalgalarin-temel-kavramlari-dy7",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.4.2"
+      ],
+      "verified": true,
+      "story": "Gerginliği değişmeyen bir ipte kaynağın frekansı 3 katına çıkarılıyor.",
+      "ifade": "Dalga boyu üçte birine iner.",
+      "dogru": true,
+      "gerekce": "Sürat sabittir; *λ* = *v* / *f* olduğundan frekans 3 katına çıkınca dalga boyu üçte birine iner."
+    },
+    {
+      "id": "g10-dalgalar-dalgalarin-temel-kavramlari-dy8",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.10.4.2"
+      ],
+      "verified": true,
+      "story": "Bir ses dalgası havadan suya geçiyor ve ses kaynağı değişmiyor.",
+      "ifade": "Dalga bir ortamdan başka bir ortama geçerken frekansı değişir.",
+      "dogru": false,
+      "gerekce": "Frekansı dalgayı oluşturan kaynak belirler, ortam değişince frekans değişmez; sürat ve dalga boyu değişir."
+    },
+    {
+      "id": "g10-dalgalar-dalgalarin-temel-kavramlari-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:dalga-nedir"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.4.2"
+      ],
+      "verified": true,
+      "stem": "Pınar, yere uzattığı bir ipin ortasına kırmızı bir kurdele bağlıyor. İpin ucunu düzenli olarak aşağı yukarı sallayınca ipte dalgalar ilerliyor; kurdele 8 s içinde 10 tam titreşim yapıyor. Sürtünme yok sayılacaktır.\na) Dalgalar geçerken kurdelenin nasıl hareket ettiğini ve dalganın ipte neyi taşıdığını açıklayın.\nb) Kurdelenin titreşim periyodunu ve frekansını bulun.",
+      "ornekYanit": "a) Kurdele bulunduğu yerde aşağı yukarı titreşir, dalgayla birlikte ilerlemez. Dalga enerjiyi taşır.\nb) *T* = 8 s / 10 = 0,8 s. *f* = 1 / *T* = 1 / 0,8 s = 1,25 Hz.",
+      "puanlama": [
+        {
+          "olcut": "Kurdelenin yerinde aşağı yukarı titreştiğini, dalgayla birlikte ilerlemediğini söyler.",
+          "puan": 1
+        },
+        {
+          "olcut": "Dalganın enerji taşıdığını belirtir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Periyodu *T* = 8 s / 10 = 0,8 s bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Frekansı *f* = 1 / *T* ile 1,25 Hz bulur.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "1/(8/10)",
+        "expected": 1.25
+      }
+    },
+    {
+      "id": "g10-dalgalar-dalgalarin-temel-kavramlari-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:nicelikler-ve-tel-dalgalari"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.4.2"
+      ],
+      "verified": true,
+      "stem": "Gerginliği değişmeyen bir ipte kaynak saniyede 4 tam titreşim yapıyor ve art arda gelen 5 dalga tepesi arasındaki uzaklık 30 cm ölçülüyor. Sürtünme yok sayılacaktır.\na) Dalga boyunu bulun.\nb) Dalganın yayılma süratini bulun.\nc) İp ve gerginlik değişmeden kaynağın frekansı 8 Hz yapılırsa dalga boyu kaç cm olur? Gerekçenizi yazın.",
+      "ornekYanit": "a) 5 tepe arasında 4 dalga boyu aralığı vardır: *λ* = 30 cm / 4 = 7,5 cm.\nb) *v* = *λ*·*f* = 7,5 cm · 4 Hz = 30 cm/s.\nc) İp ve gerginlik aynı olduğundan sürat 30 cm/s olarak kalır; *λ* = *v* / *f* = 30 cm/s / 8 Hz = 3,75 cm.",
+      "puanlama": [
+        {
+          "olcut": "5 tepe arasında 4 dalga boyu aralığı olduğunu belirtir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Dalga boyunu 7,5 cm bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Yayılma süratini *v* = *λ*·*f* ile 30 cm/s bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "İp ve gerginlik aynı olduğundan sürat değişmez der ya da *λ*·*f* çarpımının sabit olduğunu kullanır.",
+          "puan": 1
+        },
+        {
+          "olcut": "Yeni dalga boyunu 3,75 cm bulur.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "30/4*4/8",
+        "expected": 3.75
+      }
+    },
+    {
+      "id": "g10-dalgalar-dalgalarin-temel-kavramlari-au3",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.10.4.2"
+      ],
+      "verified": true,
+      "stem": "Bir dalga leğeninde kaynak 10 s içinde 40 tam titreşim yapıyor. Ekranda art arda gelen 4 dalga tepesi arası 18 cm ölçülüyor.\na) Kaynağın periyodunu ve frekansını bulun.\nb) Dalga boyunu bulun.\nc) Dalganın yayılma süratini bulun.",
+      "ornekYanit": "a) *T* = 10 s / 40 = 0,25 s; *f* = 1 / *T* = 4 Hz.\nb) 4 tepe arasında 3 dalga boyu aralığı vardır: *λ* = 18 cm / 3 = 6 cm.\nc) *v* = *λ*·*f* = 6 cm · 4 Hz = 24 cm/s.",
+      "puanlama": [
+        {
+          "olcut": "Periyodu *T* = 10 s / 40 = 0,25 s bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Frekansı 4 Hz bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "4 tepe arasında 3 dalga boyu aralığı olduğunu belirtir ve dalga boyunu 6 cm bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Yayılma süratini *v* = *λ*·*f* ile 24 cm/s bulur.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "18/3*40/10",
+        "expected": 24
+      }
+    },
+    {
+      "id": "g10-dalgalar-dalgalarin-temel-kavramlari-au4",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.10.4.2"
+      ],
+      "verified": true,
+      "stem": "Gergin bir ipin ucunu sallayan Ayşe, “Elimi hem daha hızlı hem daha geniş hareketle sallarsam ipteki dalga daha hızlı ilerler.” diyor. İp, gerginlik ve sürtünme koşulları değişmiyor; Ayşe'nin elinin frekansı 2 katına, genliği de 2 katına çıkıyor.\na) Ayşe'nin iddiasını değerlendirin: dalganın yayılma sürati nasıl değişir? Gerekçesini yazın.\nb) Dalga boyu nasıl değişir?\nc) Genliğin 2 katına çıkması dalganın hangi özelliğiyle ilgilidir?",
+      "ornekYanit": "a) İddia yanlıştır. Sürat ortama (ipe ve gerginliğe) bağlıdır; ortam değişmediği için sürat değişmez.\nb) *v* = *λ*·*f* ve *v* sabit olduğundan frekans 2 katına çıkınca dalga boyu yarıya iner.\nc) Genlik, dalganın taşıdığı enerjiyle ilgilidir; genlik artınca taşınan enerji artar.",
+      "puanlama": [
+        {
+          "olcut": "İddianın yanlış olduğunu, sürat değişmediğini söyler.",
+          "puan": 1
+        },
+        {
+          "olcut": "Gerekçe olarak sürat ortama (ip ve gerginliğe) bağlıdır der.",
+          "puan": 1
+        },
+        {
+          "olcut": "Dalga boyunun yarıya indiğini *v* = *λ*·*f* ile belirtir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Genlik artışının taşınan enerjiyi artırdığını söyler.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    }
+  ]
+}

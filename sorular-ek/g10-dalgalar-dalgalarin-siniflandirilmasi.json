@@ -1,0 +1,303 @@
+{
+  "konu": "g10-dalgalar-dalgalarin-siniflandirilmasi",
+  "sorular": [
+    {
+      "id": "g10-dalgalar-dalgalarin-siniflandirilmasi-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:titresim-dogrultusu"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.4.3"
+      ],
+      "verified": true,
+      "story": "Bir sarmal yayın ucu, yay doğrultusunda ileri geri itilip çekiliyor.",
+      "ifade": "Yayda oluşan dalga enine dalgadır.",
+      "dogru": false,
+      "gerekce": "Yay halkaları ilerleme doğrultusunda ileri geri titreşir; bu boyuna dalgadır. Yayın ucu yana sallanırsa enine dalga oluşur."
+    },
+    {
+      "id": "g10-dalgalar-dalgalarin-siniflandirilmasi-dy2",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:titresim-dogrultusu"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.4.3"
+      ],
+      "verified": true,
+      "story": "Gergin bir ipte ilerleyen dalgada ipin bir taneciği izleniyor.",
+      "ifade": "Enine dalgada taneciğin titreşim doğrultusu, dalganın ilerleme doğrultusuna diktir.",
+      "dogru": true,
+      "gerekce": "Enine dalgada tanecikler ilerleme doğrultusuna dik titreşir; ip tanecikleri dalgayla birlikte ilerlemez."
+    },
+    {
+      "id": "g10-dalgalar-dalgalarin-siniflandirilmasi-dy3",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:titresim-dogrultusu"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.4.3"
+      ],
+      "verified": true,
+      "story": "Bir gölde ilerleyen dalgaların bulunduğu yerde yüzen bir mantar tıpa izleniyor.",
+      "ifade": "Ders içeriğindeki sınıflamaya göre su dalgası hem enine hem boyuna dalgadır.",
+      "dogru": true,
+      "gerekce": "Su yüzeyinde tanecikler hem aşağı yukarı hem ileri geri hareket eder; ders içeriğinde su dalgası hem enine hem boyuna dalga olarak sınıflanır."
+    },
+    {
+      "id": "g10-dalgalar-dalgalarin-siniflandirilmasi-dy4",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:titresim-dogrultusu"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.4.3"
+      ],
+      "verified": true,
+      "beyondProgram": true,
+      "story": "Havada yayılan bir ses dalgası, yaydaki boyuna dalga modeliyle inceleniyor.",
+      "ifade": "Boyuna dalgada dalga boyu, ardışık iki sıkışma arasındaki uzaklıktır.",
+      "dogru": true,
+      "gerekce": "Boyuna dalgada dalga boyu ardışık iki sıkışmanın (ya da iki seyrelmenin) arasındaki uzaklıktır."
+    },
+    {
+      "id": "g10-dalgalar-dalgalarin-siniflandirilmasi-dy5",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:tasidigi-enerji"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.4.3"
+      ],
+      "verified": true,
+      "story": "Işık, Güneş'ten uzayın boşluğunu geçerek Dünya'ya ulaşıyor.",
+      "ifade": "Işığın boşlukta yayılması, ışığın mekanik dalga olduğunu gösterir.",
+      "dogru": false,
+      "gerekce": "Mekanik dalgalar maddesel ortam ister, boşlukta yayılmaz. Boşlukta yayılan dalga elektromanyetiktir; ışık elektromanyetik dalgadır."
+    },
+    {
+      "id": "g10-dalgalar-dalgalarin-siniflandirilmasi-dy6",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:tasidigi-enerji"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.4.3"
+      ],
+      "verified": true,
+      "story": "Bir hastanede bebeği görüntülemek için ultrason, kemikleri görüntülemek için röntgen cihazı kullanılıyor. Ultrason, kulağın duyamadığı yüksek frekanslı bir ses dalgasıdır.",
+      "ifade": "Ultrason dalgası, X-ışını gibi elektromanyetik dalgadır.",
+      "dogru": false,
+      "gerekce": "Ultrason ses dalgasıdır; mekanik dalgadır ve maddesel ortam ister. X-ışını ise elektromanyetik dalgadır."
+    },
+    {
+      "id": "g10-dalgalar-dalgalarin-siniflandirilmasi-dy7",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g10-dalgalar-dalgalarin-siniflandirilmasi-dy7",
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.4.3"
+      ],
+      "verified": true,
+      "story": "Zeynep, ışık, ses ve gergin ipteki dalgayı ders içeriğindeki sınıflamaya göre iki ölçütle adlandırıyor.",
+      "ifadeler": [
+        {
+          "ifade": "Işık dalgası enine dalgadır.",
+          "dogru": true,
+          "gerekce": "Işık elektromanyetik dalgadır ve elektromanyetik dalgalar enine dalgadır."
+        },
+        {
+          "ifade": "Ses dalgası enine ve mekanik dalgadır.",
+          "dogru": false,
+          "gerekce": "Ses mekanik dalgadır ama boyunadır; havanın tanecikleri dalganın ilerleme doğrultusunda ileri geri titreşir."
+        },
+        {
+          "ifade": "Gergin ipteki dalga hem enine hem mekanik dalgadır.",
+          "dogru": true,
+          "gerekce": "İpin tanecikleri ilerleme doğrultusuna dik titreşir (enine) ve dalga maddesel ortam olan ipte yayılır (mekanik)."
+        }
+      ]
+    },
+    {
+      "id": "g10-dalgalar-dalgalarin-siniflandirilmasi-dy8",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.10.4.3"
+      ],
+      "verified": true,
+      "story": "Bir öğrenci dalgaları sınıflandırırken bir genelleme yapıyor.",
+      "ifade": "Mekanik olan her dalga boyuna dalgadır.",
+      "dogru": false,
+      "gerekce": "İpteki ve yaydaki enine dalgalar da mekaniktir. Mekanik dalgalar boyuna, enine ya da hem enine hem boyuna olabilir."
+    },
+    {
+      "id": "g10-dalgalar-dalgalarin-siniflandirilmasi-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:titresim-dogrultusu"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.4.3"
+      ],
+      "verified": true,
+      "stem": "Bir sarmal yay masaya uzatılmıştır. Önce yayın ucu yay doğrultusuna dik yönde masa üzerinde sallanıyor, sonra yayın ucu yay doğrultusunda ileri geri itilip çekiliyor. Yay halkalarının hareketi dalganın türünü belirler.\na) Birinci durumda oluşan dalganın türünü ve nedenini yazın.\nb) İkinci durumda oluşan dalganın türünü ve nedenini yazın.",
+      "ornekYanit": "a) Enine dalga oluşur; yay halkaları dalganın ilerleme doğrultusuna dik titreşir.\nb) Boyuna dalga oluşur; yay halkaları dalganın ilerleme doğrultusunda ileri geri titreşir.",
+      "puanlama": [
+        {
+          "olcut": "Birinci durumda oluşan dalganın enine olduğunu yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Birinci durumun nedeni olarak halkaların ilerleme doğrultusuna dik titreştiğini yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "İkinci durumda oluşan dalganın boyuna olduğunu yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "İkinci durumun nedeni olarak halkaların ilerleme doğrultusunda ileri geri titreştiğini yazar.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g10-dalgalar-dalgalarin-siniflandirilmasi-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:tasidigi-enerji"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.4.3"
+      ],
+      "verified": true,
+      "stem": "Bir bilimkurgu filminde, çevresinde hiç madde bulunmayan uzay boşluğunda bir uzay aracı patlıyor. Sahnede aracın parlak ışığı görülüyor ve gürültülü patlama sesi duyuluyor. Işığın elektromanyetik dalga, sesin mekanik dalga olduğunu kabul edin.\na) Sahnede fiziksel olarak hatalı olan öğeyi belirtin ve nedenini dalga türü açısından açıklayın.\nb) Sahnenin doğru kalan öğesini nedeniyle yazın.",
+      "ornekYanit": "a) Hatalı olan patlama sesinin duyulmasıdır. Ses mekanik dalga olduğundan maddesel ortam ister; uzay boşluğunda ortam olmadığı için yayılamaz, duyulmaz.\nb) Işığın görülmesi doğrudur; ışık elektromanyetik dalgadır ve boşlukta da yayılır.",
+      "puanlama": [
+        {
+          "olcut": "Hatalı öğenin patlama sesinin duyulması olduğunu belirtir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Sesin mekanik dalga olduğunu ve maddesel ortam gerektirdiğini yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Boşlukta ortam bulunmadığı için sesin yayılamayacağını yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Işığın görülmesinin doğru olduğunu, elektromanyetik dalgaların boşlukta yayıldığını yazar.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g10-dalgalar-dalgalarin-siniflandirilmasi-au3",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.4.3"
+      ],
+      "verified": true,
+      "stem": "Ders içeriğindeki sınıflamaya göre ışık, havadaki ses dalgası ve gergin ipteki dalgayı iki ölçüte göre sınıflandıran bir tablo hazırlayın. Tabloda iki sütun olsun: titreşim doğrultusuna göre (enine ya da boyuna) ve taşıdığı enerjiye göre (mekanik ya da elektromanyetik).",
+      "ornekYanit": "Işık: enine, elektromanyetik. Ses dalgası: boyuna, mekanik. İpteki dalga: enine, mekanik.",
+      "puanlama": [
+        {
+          "olcut": "Işığı titreşim doğrultusuna göre enine olarak yerleştirir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Ses dalgasını titreşim doğrultusuna göre boyuna olarak yerleştirir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Gergin ipteki dalgayı titreşim doğrultusuna göre enine olarak yerleştirir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Işığı taşıdığı enerjiye göre elektromanyetik olarak yerleştirir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Ses dalgasını taşıdığı enerjiye göre mekanik olarak yerleştirir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Gergin ipteki dalgayı taşıdığı enerjiye göre mekanik olarak yerleştirir.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g10-dalgalar-dalgalarin-siniflandirilmasi-au4",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.10.4.3"
+      ],
+      "verified": true,
+      "stem": "Boşlukta yayılan bir radyo dalgasının frekansı 100 MHz'dir (1 MHz = 10⁶ Hz). Elektromanyetik dalgalar boşlukta 3·10⁸ m/s süratle yayılır ve *v* = *λ*·*f* bağıntısı geçerlidir.\na) Radyo dalgasını titreşim doğrultusuna ve taşıdığı enerjiye göre adlandırın.\nb) Radyo dalgasının dalga boyunu bulun.",
+      "ornekYanit": "a) Radyo dalgası enine ve elektromanyetik dalgadır.\nb) *f* = 100 MHz = 10⁸ Hz. *λ* = *v* / *f* = 3·10⁸ m/s / 10⁸ Hz = 3 m.",
+      "puanlama": [
+        {
+          "olcut": "Radyo dalgasının enine olduğunu yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Radyo dalgasının elektromanyetik olduğunu yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Frekansı 100 MHz = 10⁸ Hz olarak hertze çevirir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Dalga boyunu *λ* = *v* / *f* bağıntısıyla ilişkilendirir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Dalga boyunu 3 m bulur.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "3*10**8/(100*10**6)",
+        "expected": 3.0
+      }
+    }
+  ]
+}

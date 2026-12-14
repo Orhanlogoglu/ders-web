@@ -1,0 +1,309 @@
+{
+  "konu": "g10-dalgalar-rezonans-ve-deprem",
+  "sorular": [
+    {
+      "id": "g10-dalgalar-rezonans-ve-deprem-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:rezonans"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.4.6"
+      ],
+      "verified": true,
+      "story": "Bir salıncak her geri gelişinde küçük itişlerle itiliyor.",
+      "ifade": "İtişlerin frekansı salıncağın doğal frekansına eşit olduğunda salıncağın genliği giderek büyür.",
+      "dogru": true,
+      "gerekce": "Dış etkinin frekansı cismin doğal frekansına eşit olunca rezonans oluşur ve genlik giderek büyür."
+    },
+    {
+      "id": "g10-dalgalar-rezonans-ve-deprem-dy2",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:rezonans"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.4.6"
+      ],
+      "verified": true,
+      "story": "Sema, sarsma masasında bir model binayı farklı frekanslarla sarsıyor ve binanın üst katının genliğini ölçüyor.",
+      "ifade": "Masanın frekansı binanın doğal frekansına eşit olduktan sonra artırılmaya devam ederse bina genliği büyümeye devam eder.",
+      "dogru": false,
+      "gerekce": "Genlik masanın frekansı doğal frekansa eşit olduğunda en büyüktür; frekans bu değerden uzaklaştıkça genlik küçülür."
+    },
+    {
+      "id": "g10-dalgalar-rezonans-ve-deprem-dy3",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:rezonans"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.4.6"
+      ],
+      "verified": true,
+      "story": "Bir bina deprem sarsıntısıyla rezonansa giriyor.",
+      "ifade": "Rezonansa giren binanın doğal frekansı sarsıntının frekansına eşit olacak biçimde değişir.",
+      "dogru": false,
+      "gerekce": "Doğal frekans binanın kendi yapısına bağlı bir özelliğidir ve rezonansta değişmez. Rezonans, sarsıntı frekansının doğal frekansa eşit olmasıdır."
+    },
+    {
+      "id": "g10-dalgalar-rezonans-ve-deprem-dy4",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:deprem-ve-yapi"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.4.6"
+      ],
+      "verified": true,
+      "story": "Bir depremde yer kabuğundaki kırılma yerin altında başlıyor.",
+      "ifade": "Merkez üssü, odak noktasının tam üstündeki yüzey noktasıdır.",
+      "dogru": true,
+      "gerekce": "Odak noktası kırılmanın başladığı yerin altındaki noktadır; merkez üssü onun tam üstündeki yüzey noktasıdır."
+    },
+    {
+      "id": "g10-dalgalar-rezonans-ve-deprem-dy5",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:deprem-ve-yapi"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.4.6"
+      ],
+      "verified": true,
+      "story": "Aynı depremin etkisi, merkez üssüne farklı uzaklıktaki iki ilçede karşılaştırılıyor.",
+      "ifade": "Depremin büyüklüğü merkez üssünden uzaklaştıkça küçük bir değere düşer.",
+      "dogru": false,
+      "gerekce": "Büyüklük açığa çıkan enerjinin ölçüsüdür ve tek bir değerdir. Uzaklaştıkça azalan, depremin o yerdeki etkisi olan şiddettir."
+    },
+    {
+      "id": "g10-dalgalar-rezonans-ve-deprem-dy6",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:deprem-ve-yapi"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.4.7"
+      ],
+      "verified": true,
+      "story": "Bir sismografın gövdesi yere sabittir ve ağır bir kütle yaya asılıdır.",
+      "ifade": "Deprem sırasında sismografın kütlesi, eylemsizliği nedeniyle yerinde kalmaya çalışır.",
+      "dogru": true,
+      "gerekce": "Gövde yerle birlikte sarsılırken ağır kütle eylemsizliği nedeniyle yerinde kalmaya çalışır; aradaki göreli hareket kâğıda çizilir."
+    },
+    {
+      "id": "g10-dalgalar-rezonans-ve-deprem-dy9",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:deprem-ve-yapi"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.4.6"
+      ],
+      "verified": true,
+      "enrichment": true,
+      "story": "Bir istasyon, bir depremin P ve S dalgalarını kaydediyor. P dalgası boyuna, S dalgası enine cisim dalgasıdır.",
+      "ifade": "S dalgası sıvılarda yayılır.",
+      "dogru": false,
+      "gerekce": "S dalgası enine bir dalgadır ve sıvılarda yayılmaz. P dalgası ise katı, sıvı ve gazda yayılır."
+    },
+    {
+      "id": "g10-dalgalar-rezonans-ve-deprem-dy7",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g10-dalgalar-rezonans-ve-deprem-dy7",
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.4.7"
+      ],
+      "verified": true,
+      "story": "Yusuf, sarsma masasında bir izolatörsüz ve bir izolatörlü model binayı 1,5 Hz ile sarsıyor. İzolatörsüz binanın doğal frekansı 1,5 Hz, izolatörlü binanınki 0,5 Hz'dir (örnek veriler).",
+      "ifadeler": [
+        {
+          "ifade": "İzolatörsüz bina rezonansa girer.",
+          "dogru": true,
+          "gerekce": "Masanın frekansı (1,5 Hz) izolatörsüz binanın doğal frekansına eşittir; bu nedenle bina rezonansa girer."
+        },
+        {
+          "ifade": "İzolatörlü bina, doğal frekansı masanın frekansına daha yakın olduğu için daha çok sallanır.",
+          "dogru": false,
+          "gerekce": "İzolatörlü binanın doğal frekansı (0,5 Hz) masanın frekansından (1,5 Hz) uzaktır; rezonans oluşmaz ve bina daha az sallanır."
+        },
+        {
+          "ifade": "İzolatörlü binada doğal frekans sarsıntı frekansından uzak olduğu için rezonans oluşmaz.",
+          "dogru": true,
+          "gerekce": "İzolatör doğal frekansı küçültür; sarsıntı frekansından uzak olan bir bina rezonansa girmez."
+        }
+      ]
+    },
+    {
+      "id": "g10-dalgalar-rezonans-ve-deprem-dy8",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.4.6"
+      ],
+      "verified": true,
+      "story": "Ece, depremin büyüklüğü ile şiddetini karşılaştırıyor.",
+      "ifade": "Depremin şiddeti, depremin belli bir yerdeki etkisidir ve yerden yere değişir.",
+      "dogru": true,
+      "gerekce": "Şiddet insan, bina ve doğadaki gözlemlerle belirlenir; uzaklığa, zemine ve yapıya göre yerden yere değişir. Büyüklük ise tek bir değerdir."
+    },
+    {
+      "id": "g10-dalgalar-rezonans-ve-deprem-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:rezonans"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.4.6"
+      ],
+      "verified": true,
+      "stem": "Bir salıncağın doğal periyodu 2,5 s'dir (örnek değer). Salıncak küçük itişlerle ve eşit aralıklarla sallanıyor.\na) Salıncağın genliğinin giderek büyümesi için itişlerin frekansı kaç Hz olmalıdır? İşlemi yazın.\nb) Bu olayın adını ve oluşma koşulunu yazın.",
+      "ornekYanit": "a) Doğal frekans *f*₀ = 1 / *T* = 1 / 2,5 s = 0,4 Hz; itişlerin frekansı da 0,4 Hz olmalıdır.\nb) Olay rezonanstır; itişlerin frekansı salıncağın doğal frekansına eşit olduğunda oluşur.",
+      "puanlama": [
+        {
+          "olcut": "Doğal frekansı periyodun tersi olarak (*f* = 1 / *T*) hesaplamaya başlar.",
+          "puan": 1
+        },
+        {
+          "olcut": "İtişlerin frekansını 0,4 Hz bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Olayın adının rezonans olduğunu yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Oluşma koşulu olarak itiş frekansının doğal frekansa eşit olmasını yazar.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "1/2.5",
+        "expected": 0.4
+      }
+    },
+    {
+      "id": "g10-dalgalar-rezonans-ve-deprem-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:deprem-ve-yapi"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.4.6"
+      ],
+      "verified": true,
+      "stem": "Bir depremin ardından A ilçesinde (merkez üssüne yakın, zemin yumuşak) çok sayıda bina yıkılıyor; B ilçesinde (merkez üssünden uzak, zemin sağlam) sarsıntı hafif hissediliyor. Depremin büyüklüğü tek bir değer olarak açıklanmıştır (örnek senaryo).\na) Depremin büyüklüğü A ve B'de farklı mıdır? Nedenini yazın.\nb) A ve B'deki farklı etkiyi hangi kavram anlatır? Bu etkinin yerden yere değişmesinin bir nedenini yazın.",
+      "ornekYanit": "a) Hayır, büyüklük her iki yerde de aynıdır; büyüklük depremde açığa çıkan enerjinin ölçüsüdür ve tek bir değerdir.\nb) Etkiyi şiddet anlatır; şiddet merkez üssüne uzaklığa, zemine ve yapıya göre yerden yere değişir.",
+      "puanlama": [
+        {
+          "olcut": "Büyüklüğün A ve B'de aynı (tek değer) olduğunu yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Nedeni olarak büyüklüğün açığa çıkan enerjinin ölçüsü olduğunu yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Farklı etkiyi şiddet kavramıyla adlandırır.",
+          "puan": 1
+        },
+        {
+          "olcut": "Şiddetin değişme nedeni olarak uzaklık, zemin ya da yapı özelliklerinden en az birini yazar.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g10-dalgalar-rezonans-ve-deprem-au3",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.10.4.6"
+      ],
+      "verified": true,
+      "stem": "Bir model binanın doğal frekansı 2 Hz'dir (örnek değer). Sarsma masası dakikada 90 titreşimle çalışıyor ve her titreşimde modeli bir kez sarsıyor.\na) Masanın frekansını Hz cinsinden hesaplayın.\nb) Model bina rezonansa girer mi? Gerekçesini yazın.\nc) Rezonans oluşması için masa dakikada kaç titreşim yapmalıdır?",
+      "ornekYanit": "a) *f* = 90 / 60 s = 1,5 Hz.\nb) Girmez; masanın frekansı (1,5 Hz) binanın doğal frekansına (2 Hz) eşit değildir.\nc) Masanın frekansı 2 Hz olmalıdır: 2 · 60 = 120 titreşim.",
+      "puanlama": [
+        {
+          "olcut": "Masanın frekansını 90 / 60 işlemiyle 1,5 Hz bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Modelin rezonansa girmediğini yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Gerekçe olarak masa frekansının doğal frekansa eşit olmadığını belirtir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Rezonans için gereken titreşim sayısını dakikada 120 bulur.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "90/60",
+        "expected": 1.5
+      }
+    },
+    {
+      "id": "g10-dalgalar-rezonans-ve-deprem-au4",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.10.4.7"
+      ],
+      "verified": true,
+      "stem": "Deprem kuşağındaki bir kentte hastane binası izolatörlü yapılıyor. İzolatörlü binanın doğal frekansı 0,4 Hz, bölgedeki yer sarsıntısının baskın frekansı 2 Hz'dir (örnek veriler).\na) İzolatörlü bina bu sarsıntıda rezonansa girer mi? Gerekçenizi frekanslara dayandırın.\nb) Aynı bina izolatörsüz yapılsaydı ve doğal frekansı 2 Hz olsaydı ne beklenirdi?",
+      "ornekYanit": "a) Girmez; binanın doğal frekansı (0,4 Hz) sarsıntının frekansından (2 Hz) farklıdır.\nb) Bina rezonansa girerdi ve salınım genliği büyürdü.",
+      "puanlama": [
+        {
+          "olcut": "Doğal frekansın (0,4 Hz) sarsıntı frekansından (2 Hz) farklı olduğunu belirtir.",
+          "puan": 1
+        },
+        {
+          "olcut": "İzolatörlü binanın rezonansa girmediğini yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "İzolatörsüz binanın rezonansa gireceğini yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Rezonansta salınım genliğinin büyüyeceğini yazar.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    }
+  ]
+}

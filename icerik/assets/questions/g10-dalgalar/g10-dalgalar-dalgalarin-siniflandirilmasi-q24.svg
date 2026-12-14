@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" width="860" height="330" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="860" height="330" fill="#FFFFFF"/>
+<rect x="20" y="20" width="820" height="280" rx="0" fill="none" stroke="#151B26" stroke-width="3"/>
+<line x1="20" y1="90" x2="840" y2="90" stroke="#4A5464" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="20" y1="160" x2="840" y2="160" stroke="#4A5464" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="20" y1="230" x2="840" y2="230" stroke="#4A5464" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="20" y1="90" x2="840" y2="90" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="280" y1="20" x2="280" y2="300" stroke="#4A5464" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="580" y1="20" x2="580" y2="300" stroke="#4A5464" stroke-width="1.5" stroke-linecap="round"/>
+<text x="150.0" y="64.8" font-size="28" text-anchor="middle" fill="#151B26" font-weight="700">Gönderilen</text>
+<text x="430.0" y="64.8" font-size="28" text-anchor="middle" fill="#151B26" font-weight="700">Hava varken</text>
+<text x="710.0" y="64.8" font-size="28" text-anchor="middle" fill="#151B26" font-weight="700">Hava boşaltılınca</text>
+<text x="150.0" y="134.8" font-size="28" text-anchor="middle" fill="#151B26">Zilin sesi</text>
+<text x="430.0" y="134.8" font-size="28" text-anchor="middle" fill="#151B26">Duyuldu</text>
+<text x="710.0" y="134.8" font-size="28" text-anchor="middle" fill="#151B26">Duyulmadı</text>
+<text x="150.0" y="204.8" font-size="28" text-anchor="middle" fill="#151B26">Lambanın ışığı</text>
+<text x="430.0" y="204.8" font-size="28" text-anchor="middle" fill="#151B26">Görüldü</text>
+<text x="710.0" y="204.8" font-size="28" text-anchor="middle" fill="#151B26">Görüldü</text>
+<text x="150.0" y="274.8" font-size="28" text-anchor="middle" fill="#151B26">Radyo sinyali</text>
+<text x="430.0" y="274.8" font-size="28" text-anchor="middle" fill="#151B26">Alındı</text>
+<text x="710.0" y="274.8" font-size="28" text-anchor="middle" fill="#151B26">Alındı</text>
+</svg>

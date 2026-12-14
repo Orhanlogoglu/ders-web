@@ -780,5 +780,125 @@
       "ilkSlayt": 22,
       "sonSlayt": 28
     }
+  ],
+  "g10-dalgalar-periyodik-hareketler": [
+    {
+      "alt": "zaman-ve-salinim",
+      "ad": "Zaman, periyodik hareket ve salınım",
+      "ilkSlayt": 0,
+      "sonSlayt": 9
+    },
+    {
+      "alt": "periyot-deneyleri-ve-model",
+      "ad": "Periyot deneyleri ve matematiksel model",
+      "ilkSlayt": 10,
+      "sonSlayt": 24
+    },
+    {
+      "alt": "ozet-ve-yazili",
+      "ad": "Özet ve yazılı sorular",
+      "ilkSlayt": 25,
+      "sonSlayt": 32
+    }
+  ],
+  "g10-dalgalar-dalgalarin-temel-kavramlari": [
+    {
+      "alt": "dalga-nedir",
+      "ad": "Dalga nedir, dalganın kısımları",
+      "ilkSlayt": 0,
+      "sonSlayt": 11
+    },
+    {
+      "alt": "nicelikler-ve-tel-dalgalari",
+      "ad": "Periyot, frekans, sürat ve tel dalgaları",
+      "ilkSlayt": 12,
+      "sonSlayt": 27
+    },
+    {
+      "alt": "ozet-ve-yazili",
+      "ad": "Özet ve yazılı sorular",
+      "ilkSlayt": 28,
+      "sonSlayt": 36
+    }
+  ],
+  "g10-dalgalar-dalgalarin-siniflandirilmasi": [
+    {
+      "alt": "titresim-dogrultusu",
+      "ad": "Titreşim doğrultusuna göre dalgalar",
+      "ilkSlayt": 0,
+      "sonSlayt": 9
+    },
+    {
+      "alt": "tasidigi-enerji",
+      "ad": "Taşıdığı enerjiye göre dalgalar",
+      "ilkSlayt": 10,
+      "sonSlayt": 17
+    },
+    {
+      "alt": "ozet-ve-yazili",
+      "ad": "Özet ve yazılı sorular",
+      "ilkSlayt": 18,
+      "sonSlayt": 25
+    }
+  ],
+  "g10-dalgalar-dalgalarin-yayilma-suratini": [
+    {
+      "alt": "ses-dalgalari",
+      "ad": "Ses dalgalarının sürati",
+      "ilkSlayt": 0,
+      "sonSlayt": 11
+    },
+    {
+      "alt": "su-ve-elektromanyetik",
+      "ad": "Su derinliği ve elektromanyetik dalgalar",
+      "ilkSlayt": 12,
+      "sonSlayt": 19
+    },
+    {
+      "alt": "ozet-ve-yazili",
+      "ad": "Özet ve yazılı sorular",
+      "ilkSlayt": 20,
+      "sonSlayt": 27
+    }
+  ],
+  "g10-dalgalar-su-dalgalarinda-yansima": [
+    {
+      "alt": "yansima",
+      "ad": "Yansıma",
+      "ilkSlayt": 0,
+      "sonSlayt": 8
+    },
+    {
+      "alt": "kirilma-ve-yanki",
+      "ad": "Kırılma ve yankı",
+      "ilkSlayt": 9,
+      "sonSlayt": 20
+    },
+    {
+      "alt": "ozet-ve-yazili",
+      "ad": "Ayrılma, özet ve yazılı sorular",
+      "ilkSlayt": 21,
+      "sonSlayt": 32
+    }
+  ],
+  "g10-dalgalar-rezonans-ve-deprem": [
+    {
+      "alt": "rezonans",
+      "ad": "Rezonans",
+      "ilkSlayt": 0,
+      "sonSlayt": 11
+    },
+    {
+      "alt": "deprem-ve-yapi",
+      "ad": "Deprem, sismograf ve yapı",
+      "ilkSlayt": 12,
+      "sonSlayt": 32
+    },
+    {
+      "alt": "ozet-ve-yazili",
+      "ad": "Özet ve yazılı sorular",
+      "ilkSlayt": 33,
+      "sonSlayt": 40
+    }
   ]
 }

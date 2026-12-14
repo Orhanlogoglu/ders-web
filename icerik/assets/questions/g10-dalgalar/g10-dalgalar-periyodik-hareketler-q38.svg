@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 430" width="850" height="430" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="850" height="430" fill="#FFFFFF"/>
+<text x="75" y="69.6" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">Sarkaç</text>
+<text x="250" y="48.0" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">Salınım</text>
+<text x="250" y="91.2" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">sayısı</text>
+<text x="425" y="48.0" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">Süre</text>
+<text x="425" y="91.2" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">(s)</text>
+<text x="585" y="48.0" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">Periyot</text>
+<text x="585" y="91.2" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">(s)</text>
+<text x="760" y="48.0" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">Frekans</text>
+<text x="760" y="91.2" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">(Hz)</text>
+<text x="75" y="155.0" font-size="36" text-anchor="middle" fill="#151B26">K</text>
+<text x="250" y="155.0" font-size="36" text-anchor="middle" fill="#151B26">10</text>
+<text x="425" y="155.0" font-size="36" text-anchor="middle" fill="#151B26">20</text>
+<text x="585" y="155.0" font-size="36" text-anchor="middle" fill="#151B26">2,0</text>
+<text x="760" y="155.0" font-size="36" text-anchor="middle" fill="#151B26">0,5</text>
+<text x="75" y="219.0" font-size="36" text-anchor="middle" fill="#151B26">L</text>
+<text x="250" y="219.0" font-size="36" text-anchor="middle" fill="#151B26">24</text>
+<text x="425" y="219.0" font-size="36" text-anchor="middle" fill="#151B26">12</text>
+<text x="585" y="219.0" font-size="36" text-anchor="middle" fill="#151B26">0,5</text>
+<text x="760" y="219.0" font-size="36" text-anchor="middle" fill="#151B26">2,0</text>
+<text x="75" y="283.0" font-size="36" text-anchor="middle" fill="#151B26">M</text>
+<text x="250" y="283.0" font-size="36" text-anchor="middle" fill="#151B26">6</text>
+<text x="425" y="283.0" font-size="36" text-anchor="middle" fill="#151B26">3</text>
+<text x="585" y="283.0" font-size="36" text-anchor="middle" fill="#151B26">0,5</text>
+<text x="760" y="283.0" font-size="36" text-anchor="middle" fill="#151B26">2,0</text>
+<text x="75" y="347.0" font-size="36" text-anchor="middle" fill="#151B26">N</text>
+<text x="250" y="347.0" font-size="36" text-anchor="middle" fill="#151B26">8</text>
+<text x="425" y="347.0" font-size="36" text-anchor="middle" fill="#151B26">4</text>
+<text x="585" y="347.0" font-size="36" text-anchor="middle" fill="#151B26">2,0</text>
+<text x="760" y="347.0" font-size="36" text-anchor="middle" fill="#151B26">0,5</text>
+<text x="75" y="411.0" font-size="36" text-anchor="middle" fill="#151B26">P</text>
+<text x="250" y="411.0" font-size="36" text-anchor="middle" fill="#151B26">5</text>
+<text x="425" y="411.0" font-size="36" text-anchor="middle" fill="#151B26">10</text>
+<text x="585" y="411.0" font-size="36" text-anchor="middle" fill="#151B26">2,0</text>
+<text x="760" y="411.0" font-size="36" text-anchor="middle" fill="#151B26">0,5</text>
+<line x1="2" y1="110.39999999999999" x2="848" y2="110.39999999999999" stroke="#151B26" stroke-width="3"/>
+<line x1="2" y1="174.39999999999998" x2="848" y2="174.39999999999998" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="2" y1="238.39999999999998" x2="848" y2="238.39999999999998" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="2" y1="302.4" x2="848" y2="302.4" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="2" y1="366.4" x2="848" y2="366.4" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="150" y1="2" x2="150" y2="428" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="350" y1="2" x2="350" y2="428" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="500" y1="2" x2="500" y2="428" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="670" y1="2" x2="670" y2="428" stroke="#4A5464" stroke-width="1.5"/>
+<rect x="2" y="2" width="846" height="426" fill="none" stroke="#151B26" stroke-width="3"/></svg>
