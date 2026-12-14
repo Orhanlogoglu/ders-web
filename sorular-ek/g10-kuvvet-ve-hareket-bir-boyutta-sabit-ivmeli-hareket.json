@@ -1,0 +1,331 @@
+{
+  "konu": "g10-kuvvet-ve-hareket-bir-boyutta-sabit-ivmeli-hareket",
+  "sorular": [
+    {
+      "id": "g10-kuvvet-ve-hareket-bir-boyutta-sabit-ivmeli-hareket-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ivme-kavrami"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.1.2"
+      ],
+      "verified": true,
+      "story": "Doğu yönü (+) alınmıştır. Doğuya giden bir otomobilin hızı sabit ivmeyle 4 s içinde 20 m/s'den 8 m/s'ye düşüyor.",
+      "ifadeler": [
+        {
+          "ifade": "Otomobilin ivmesi −3 m/s²'dir.",
+          "dogru": true,
+          "gerekce": "*a* = (8 m/s − 20 m/s) / 4 s = −3 m/s²."
+        },
+        {
+          "ifade": "İvmesi eksi olduğu için otomobil hızlanmaktadır.",
+          "dogru": false,
+          "gerekce": "Hız (+) ve ivme (−) zıt yönlüdür; hızın büyüklüğü 20 m/s'den 8 m/s'ye azalır, otomobil yavaşlar."
+        },
+        {
+          "ifade": "Otomobilin ivmesi batıya yönlüdür.",
+          "dogru": true,
+          "gerekce": "İvme eksi işaretlidir; doğu (+) seçildiğinden ivme batıya, hıza zıt yöndedir."
+        }
+      ]
+    },
+    {
+      "id": "g10-kuvvet-ve-hareket-bir-boyutta-sabit-ivmeli-hareket-dy2",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:grafik-ve-model"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.1.3"
+      ],
+      "verified": true,
+      "story": "Doğu yönü (+) alınmıştır. Doğuya giden bir arabanın hız–zaman grafiği verilmiştir; ivme sabittir.",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Zaman (s)",
+        "yLabel": "Hız (m/s)",
+        "series": [
+          {
+            "name": "*v*",
+            "points": [
+              [
+                0,
+                2
+              ],
+              [
+                4,
+                10
+              ]
+            ]
+          }
+        ],
+        "xStep": 1,
+        "yStep": 2,
+        "shadeArea": false
+      },
+      "ifadeler": [
+        {
+          "ifade": "Arabanın ivmesi 2 m/s²'dir.",
+          "dogru": true,
+          "gerekce": "Eğim = (10 m/s − 2 m/s) / 4 s = 2 m/s²."
+        },
+        {
+          "ifade": "Arabanın 0–4 s aralığındaki yer değiştirmesi 40 m'dir.",
+          "dogru": false,
+          "gerekce": "Yer değiştirme grafiğin altındaki yamuk alanıdır: (2 + 10) · 4 / 2 = 24 m. 40 m, son hızı süreyle çarpmaktan çıkar (ivme göz ardı edilir)."
+        },
+        {
+          "ifade": "Arabanın konum–zaman grafiği eğik bir doğrudur.",
+          "dogru": false,
+          "gerekce": "Hız sabit değil artmaktadır; konum–zaman grafiğinin eğimi (hız) giderek büyür, grafik eğridir."
+        }
+      ]
+    },
+    {
+      "id": "g10-kuvvet-ve-hareket-bir-boyutta-sabit-ivmeli-hareket-dy3",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:grafik-ve-model"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.1.3"
+      ],
+      "verified": true,
+      "ifade": "İvme–zaman grafiğinin altında kalan alan, o zaman aralığındaki hız değişimini verir.",
+      "dogru": true,
+      "gerekce": "Δ*v* = *a*·Δ*t* ve sabit ivmede alan dikdörtgendir: 2 m/s² ivmeyle 3 s'de alan 6 m/s'dir; hız 6 m/s değişir."
+    },
+    {
+      "id": "g10-kuvvet-ve-hareket-bir-boyutta-sabit-ivmeli-hareket-dy4",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ivme-kavrami"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.1.2"
+      ],
+      "verified": true,
+      "ifade": "Doğu yönü (+) alınmıştır. Hızı −4 m/s olan bir cisim +2 m/s² ivmeyle hareket ederse hızlanır.",
+      "dogru": false,
+      "gerekce": "Hız eksi, ivme artı: zıt yönlüdür; cisim yavaşlar (hızın büyüklüğü azalır)."
+    },
+    {
+      "id": "g10-kuvvet-ve-hareket-bir-boyutta-sabit-ivmeli-hareket-dy5",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.1.3"
+      ],
+      "verified": true,
+      "ifade": "Durgun hâlden 2 m/s² sabit ivmeyle harekete geçen bir cismin 5 s'deki yer değiştirmesi 25 m'dir.",
+      "dogru": true,
+      "gerekce": "Δ*x* = *v*₀·*t* + ½·*a*·*t*² = 0 + ½ · 2 m/s² · (5 s)² = 25 m."
+    },
+    {
+      "id": "g10-kuvvet-ve-hareket-bir-boyutta-sabit-ivmeli-hareket-dy6",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.10.1.3"
+      ],
+      "verified": true,
+      "ifade": "Doğu (+) yönde 6 m/s ilk hızla, −2 m/s² sabit ivmeyle hareket eden bir cismin 0–5 s aralığında aldığı yol 5 m'dir.",
+      "dogru": false,
+      "gerekce": "Cisim 3. saniyede 9 m ilerleyip durur, sonra 2 s geri döner (−4 m). Yer değiştirme 9 − 4 = +5 m'dir; alınan yol 9 + 4 = 13 m'dir."
+    },
+    {
+      "id": "g10-kuvvet-ve-hareket-bir-boyutta-sabit-ivmeli-hareket-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ivme-kavrami"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.1.2"
+      ],
+      "verified": true,
+      "stem": "Doğu yönünü (+) seçiniz. Bir araç doğuya giderken hızı 5 s içinde 20 m/s'den 5 m/s'ye sabit ivmeyle düşüyor. (a) Aracın ivmesini bulunuz. (b) İvmenin yönünü ve aracın hızlanıp yavaşlamadığını gerekçesiyle söyleyiniz.",
+      "ornekYanit": "Hız değişimi Δ*v* = 5 m/s − 20 m/s = −15 m/s. İvme *a* = Δ*v* / Δ*t* = −15 m/s / 5 s = −3 m/s². Eksi işaret ivmenin batıya yönlü olduğunu gösterir. Hız doğuya (+), ivme batıya (−) yönlüdür; zıt yönlü olduklarından araç yavaşlar.",
+      "puanlama": [
+        {
+          "olcut": "Hız değişimini son hız − ilk hız olarak −15 m/s buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "İvmeyi hız değişiminin süreye oranı olarak −3 m/s² buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "İvmenin yönünü batı (hıza zıt) olarak belirtiyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Hız ve ivme zıt yönlü olduğundan aracın yavaşladığını söylüyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "(5-20)/5",
+        "expected": -3
+      }
+    },
+    {
+      "id": "g10-kuvvet-ve-hareket-bir-boyutta-sabit-ivmeli-hareket-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:grafik-ve-model"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.1.3"
+      ],
+      "verified": true,
+      "graph": {
+        "kind": "line",
+        "xLabel": "Zaman (s)",
+        "yLabel": "Hız (m/s)",
+        "series": [
+          {
+            "name": "*v*",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                5,
+                10
+              ],
+              [
+                9,
+                10
+              ]
+            ]
+          }
+        ],
+        "xStep": 1,
+        "yStep": 2,
+        "shadeArea": false
+      },
+      "stem": "Doğrusal yolda durgun hâlden harekete geçen bir cismin hız–zaman grafiği verilmiştir. (a) 0–5 s ve 5–9 s aralıklarındaki ivmeleri bulunuz. (b) Cismin 0–9 s aralığındaki yer değiştirmesini grafiğin altındaki alandan bulunuz.",
+      "ornekYanit": "0–5 s: eğim = (10 m/s − 0) / 5 s = 2 m/s². 5–9 s: hız sabit olduğundan ivme 0'dır. Alan: 0–5 s üçgen = 5 s · 10 m/s / 2 = 25 m; 5–9 s dikdörtgen = 4 s · 10 m/s = 40 m. Yer değiştirme 25 m + 40 m = 65 m.",
+      "puanlama": [
+        {
+          "olcut": "0–5 s aralığındaki ivmeyi eğimden 2 m/s² buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "5–9 s aralığında hız sabit olduğundan ivmeyi 0 buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "0–5 s için alanı (üçgen) 25 m buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "5–9 s için alanı (dikdörtgen) 40 m buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Toplam yer değiştirmeyi 65 m buluyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "5*10/2+(9-5)*10",
+        "expected": 65
+      }
+    },
+    {
+      "id": "g10-kuvvet-ve-hareket-bir-boyutta-sabit-ivmeli-hareket-au3",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:grafik-ve-model"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.1.3"
+      ],
+      "verified": true,
+      "stem": "Doğu yönünü (+) seçiniz. Durgun hâlden, *x* = 0 konumundan doğuya 2 m/s² sabit ivmeyle harekete geçen bir cismin hız–zaman ve konum–zaman grafiklerinin biçimini yazınız ve 3. saniyedeki hızını ile konumunu bulunuz.",
+      "ornekYanit": "Hız–zaman grafiği orijinden geçen, eğimi 2 m/s² olan eğik bir doğrudur (*v* = 2*t*). Konum–zaman grafiği orijinden başlayan, eğimi giderek artan yukarı açılan bir eğridir (*x* = ½·2·*t*²). 3. saniyede hız *v* = 2 m/s² · 3 s = 6 m/s, konum *x* = ½ · 2 m/s² · (3 s)² = 9 m.",
+      "puanlama": [
+        {
+          "olcut": "Hız–zaman grafiğini orijinden geçen eğik doğru olarak tanımlıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Konum–zaman grafiğini orijinden başlayan, eğimi artan eğri olarak tanımlıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "3. saniyedeki hızı 6 m/s buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "3. saniyedeki konumu 9 m buluyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "0.5*2*3**2",
+        "expected": 9
+      }
+    },
+    {
+      "id": "g10-kuvvet-ve-hareket-bir-boyutta-sabit-ivmeli-hareket-au4",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.10.1.3"
+      ],
+      "verified": true,
+      "stem": "Doğu yönünü (+) seçiniz. Durgun hâlden harekete geçen bir araç doğuya 2 m/s² sabit ivmeyle 6 s hızlanıyor; sonra frene basıp −3 m/s² sabit ivmeyle duruyor. (a) 6. saniyedeki hızını bulunuz. (b) Hızlanırken aldığı yolu bulunuz. (c) Frenleme süresini ve frenleme sırasında aldığı yolu bulunuz. (d) Toplam yolu bulunuz.",
+      "ornekYanit": "(a) *v* = *a*·*t* = 2 m/s² · 6 s = 12 m/s. (b) Δ*x*₁ = ½ · 2 m/s² · (6 s)² = 36 m. (c) 0 = 12 m/s − 3 m/s² · *t* → *t* = 4 s; Δ*x*₂ = 12 m/s · 4 s / 2 = 24 m. (d) Toplam yol 36 m + 24 m = 60 m.",
+      "puanlama": [
+        {
+          "olcut": "6. saniyedeki hızı 12 m/s buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Hızlanırken aldığı yolu 36 m buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Frenleme süresini 4 s buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Frenleme yolunu 24 m buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Toplam yolu 60 m buluyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "0.5*2*6**2+12*4/2",
+        "expected": 60
+      }
+    }
+  ]
+}

@@ -520,5 +520,45 @@
       "ilkSlayt": 12,
       "sonSlayt": 22
     }
+  ],
+  "g10-kuvvet-ve-hareket-sabit-hizli-hareket": [
+    {
+      "alt": "kavramlar-ve-model",
+      "ad": "Kavramlar, yol ve ortalama hız",
+      "ilkSlayt": 0,
+      "sonSlayt": 11
+    },
+    {
+      "alt": "yetisme-ve-karsilasma",
+      "ad": "Yetişme, karşılaşma ve boylu cisimler",
+      "ilkSlayt": 12,
+      "sonSlayt": 18
+    },
+    {
+      "alt": "grafikler-ve-yazili",
+      "ad": "Özet, grafik yorumu ve yazılı sorular",
+      "ilkSlayt": 19,
+      "sonSlayt": 36
+    }
+  ],
+  "g10-kuvvet-ve-hareket-bir-boyutta-sabit-ivmeli-hareket": [
+    {
+      "alt": "ivme-kavrami",
+      "ad": "İvme ve hız–ivme yönü",
+      "ilkSlayt": 0,
+      "sonSlayt": 8
+    },
+    {
+      "alt": "grafik-ve-model",
+      "ad": "Grafikler ve matematiksel model",
+      "ilkSlayt": 9,
+      "sonSlayt": 17
+    },
+    {
+      "alt": "ozet-ve-yazili",
+      "ad": "Özet, grafik yorumu ve yazılı sorular",
+      "ilkSlayt": 18,
+      "sonSlayt": 31
+    }
   ]
 }

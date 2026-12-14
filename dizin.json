@@ -761,8 +761,8 @@
 "karma": 10
 },
 "g10-kuvvet-ve-hareket": {
-"g10-kuvvet-ve-hareket-bir-boyutta-sabit-ivmeli-hareket": 16,
-"g10-kuvvet-ve-hareket-sabit-hizli-hareket": 16,
+"g10-kuvvet-ve-hareket-bir-boyutta-sabit-ivmeli-hareket": 56,
+"g10-kuvvet-ve-hareket-sabit-hizli-hareket": 63,
 "karma": 10
 },
 "g11-elektrik": {
