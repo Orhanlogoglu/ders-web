@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 831.5767664977295" width="840" height="831.5767664977295" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="840" height="831.5767664977295" fill="#FFFFFF"/>
+<ellipse cx="420" cy="345.8" rx="330.0" ry="285.8" fill="none" stroke="#151B26" stroke-width="5"/>
+<line x1="255.0" y1="345.8" x2="310.0" y2="76.3" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="585.0" y1="345.8" x2="310.0" y2="76.3" stroke="#4A5464" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 8"/>
+<circle cx="255.0" cy="345.8" r="9" fill="#151B26"/>
+<circle cx="585.0" cy="345.8" r="9" fill="#151B26"/>
+<text x="255.0" y="393.8" font-size="38" text-anchor="middle" fill="#151B26">F<tspan font-size="28" dy="8">1</tspan></text>
+<text x="585.0" y="393.8" font-size="38" text-anchor="middle" fill="#151B26">F<tspan font-size="28" dy="8">2</tspan></text>
+<circle cx="90.0" cy="345.8" r="11" fill="#151B26"/>
+<text x="70.0" y="327.8" font-size="40" text-anchor="end" fill="#151B26" font-weight="700">K</text>
+<circle cx="310.0" cy="76.3" r="11" fill="#151B26"/>
+<text x="302.0" y="54.3" font-size="40" text-anchor="end" fill="#151B26" font-weight="700">L</text>
+<text x="260.5" y="225.1" font-size="38" text-anchor="end" fill="#151B26">5</text>
+<text x="473.5" y="221.1" font-size="38" text-anchor="start" fill="#151B26">?</text>
+<line x1="90.0" y1="359.8" x2="90.0" y2="753.6" stroke="#4A5464" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 6"/>
+<line x1="255.0" y1="405.8" x2="255.0" y2="683.6" stroke="#4A5464" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 6"/>
+<line x1="585.0" y1="405.8" x2="585.0" y2="753.6" stroke="#4A5464" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 6"/>
+<line x1="90.0" y1="671.6" x2="255.0" y2="671.6" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="90.0" y1="659.6" x2="90.0" y2="683.6" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="255.0" y1="659.6" x2="255.0" y2="683.6" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<text x="172.5" y="657.6" font-size="38" text-anchor="middle" fill="#151B26">3</text>
+<line x1="90.0" y1="741.6" x2="585.0" y2="741.6" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="90.0" y1="729.6" x2="90.0" y2="753.6" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="585.0" y1="729.6" x2="585.0" y2="753.6" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<text x="337.5" y="727.6" font-size="38" text-anchor="middle" fill="#151B26">9</text>
+</svg>

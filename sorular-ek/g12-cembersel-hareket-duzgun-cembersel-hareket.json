@@ -1,0 +1,256 @@
+{
+  "konu": "g12-cembersel-hareket-duzgun-cembersel-hareket",
+  "sorular": [
+    {
+      "id": "g12-cembersel-hareket-duzgun-cembersel-hareket-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g12-cembersel-hareket-duzgun-cembersel-hareket-dy1",
+        "alt:nicelikler-ve-merkezcil-kuvvet"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.1.1.1"
+      ],
+      "verified": true,
+      "story": "Bir model tren, yarıçapı 0,5 m olan çembersel rayda düzgün hareket ediyor ve bir turu 2 s'de tamamlıyor; π = 3 alınıyor.",
+      "ifadeler": [
+        {
+          "ifade": "Trenin açısal hızı 3 rad/s'dir.",
+          "dogru": true,
+          "gerekce": "*ω* = 2π / *T* = 2 · 3 / 2 s = 3 rad/s."
+        },
+        {
+          "ifade": "Trenin çizgisel hızı 3 m/s'dir.",
+          "dogru": false,
+          "gerekce": "*v* = *ω*·*r* = 3 rad/s · 0,5 m = 1,5 m/s; 3 m/s değil, açısal hızın sayısıdır."
+        },
+        {
+          "ifade": "Trenin merkezcil ivmesi 4,5 m/s²'dir.",
+          "dogru": true,
+          "gerekce": "*a*ₘ = *ω*²·*r* = (3 rad/s)² · 0,5 m = 4,5 m/s²."
+        }
+      ]
+    },
+    {
+      "id": "g12-cembersel-hareket-duzgun-cembersel-hareket-dy2",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g12-cembersel-hareket-duzgun-cembersel-hareket-dy2",
+        "alt:yatay-ve-dusey-duzlem"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.1.1.3"
+      ],
+      "verified": true,
+      "story": "Kütlesi 0,2 kg olan bir taş, 0,4 m uzunluğundaki ipin ucunda düşey düzlemde sabit süratle döndürülüyor. Hava direnci önemsenmiyor ve *g* = 10 m/s² alınıyor.",
+      "ifadeler": [
+        {
+          "ifade": "İpin en üst noktada gevşemeden geçebilmesi için taşın sürati en az 2 m/s olmalıdır.",
+          "dogru": true,
+          "gerekce": "Sınırda *F*ᵢₚ = 0 olur: *m*·*g* = *m*·*v*² / *r* ⇒ *v* = √(*g*·*r*) = √(10 · 0,4) = 2 m/s."
+        },
+        {
+          "ifade": "Aynı süratte ipteki gerilme, en alt noktada en üst noktadakinden 2 N fazladır.",
+          "dogru": false,
+          "gerekce": "Fark 2·*m*·*g* = 2 · 0,2 kg · 10 m/s² = 4 N'dur."
+        },
+        {
+          "ifade": "Taş en üst noktadan 2 m/s süratle geçerken ipteki gerilme 2 N'dur.",
+          "dogru": false,
+          "gerekce": "2 m/s sınır süratidir; bu süratte *F*ᵢₚ + *m*·*g* = *m*·*v*² / *r* ve *m*·*v*² / *r* = *m*·*g* olduğundan gerilme 0'dır."
+        }
+      ]
+    },
+    {
+      "id": "g12-cembersel-hareket-duzgun-cembersel-hareket-dy3",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g12-cembersel-hareket-duzgun-cembersel-hareket-dy3",
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.1.1.4"
+      ],
+      "verified": true,
+      "story": "Yarıçapı 20 m olan yatay ve düz bir virajda lastik–yol statik sürtünme katsayısı 0,5'tir; *g* = 10 m/s² alınıyor.",
+      "ifadeler": [
+        {
+          "ifade": "Bir otomobil bu virajı kaymadan en çok 10 m/s süratle dönebilir.",
+          "dogru": true,
+          "gerekce": "*v*ₘₐₓ = √(*μ*ₛ·*g*·*r*) = √(0,5 · 10 · 20) = 10 m/s."
+        },
+        {
+          "ifade": "Kütlesi otomobilin 2 katı olan bir kamyon için bu sınır daha küçüktür.",
+          "dogru": false,
+          "gerekce": "Kütle *μ*ₛ·*m*·*g* = *m*·*v*² / *r* eşitliğinde sadeleşir; sınır kütleye bağlı değildir."
+        },
+        {
+          "ifade": "Yol ıslanıp statik sürtünme katsayısı küçülürse bu sınır küçülür.",
+          "dogru": true,
+          "gerekce": "*v*ₘₐₓ = √(*μ*ₛ·*g*·*r*) ifadesinde *μ*ₛ azalınca *v*ₘₐₓ azalır."
+        }
+      ]
+    },
+    {
+      "id": "g12-cembersel-hareket-duzgun-cembersel-hareket-dy4",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.1.1.4"
+      ],
+      "verified": true,
+      "ifade": "Aynı açısal hızla dönen yatay bir tablada, merkezden aynı uzaklıktaki cisimlerden kütlesi büyük olan, kütlesi küçük olandan önce kayar.",
+      "dogru": false,
+      "gerekce": "Sınırda *μ*ₛ·*m*·*g* = *m*·*ω*²·*r* eşitliğinde kütle sadeleşir; *ω*ₘₐₓ = √(*μ*ₛ·*g* / *r*) kütleye bağlı değildir, iki cisim birlikte kayar."
+    },
+    {
+      "id": "g12-cembersel-hareket-duzgun-cembersel-hareket-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:nicelikler-ve-merkezcil-kuvvet"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.1.1.1",
+        "12.1.1.2"
+      ],
+      "verified": true,
+      "stem": "Yörünge yarıçapı 0,4 m olan çembersel bir pistte kütlesi 0,5 kg olan oyuncak bir araba, bir turu 2 s'de tamamlayacak biçimde düzgün çembersel hareket yapıyor; π = 3 alınıyor. (a) Arabanın frekansını yazın. (b) Çizgisel hızının büyüklüğünü bulun. (c) Merkezcil ivmesinin büyüklüğünü bulun. (d) Arabaya etki eden merkezcil kuvvetin büyüklüğünü bulun.",
+      "ornekYanit": "(a) *f* = 1 / *T* = 1 / 2 s = 0,5 Hz. (b) *v* = 2π·*r* / *T* = 2 · 3 · 0,4 m / 2 s = 1,2 m/s. (c) *a*ₘ = *v*² / *r* = (1,2 m/s)² / 0,4 m = 3,6 m/s². (d) *F*ₘ = *m*·*a*ₘ = 0,5 kg · 3,6 m/s² = 1,8 N.",
+      "puanlama": [
+        {
+          "olcut": "Frekansı *f* = 1 / *T* ile 0,5 Hz olarak bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Çizgisel hızı 1,2 m/s olarak bulur (2π·*r* / *T* ya da *ω*·*r* ile).",
+          "puan": 1
+        },
+        {
+          "olcut": "Merkezcil ivmeyi 3,6 m/s² olarak bulur (*v*² / *r* ya da *ω*²·*r* ile).",
+          "puan": 1
+        },
+        {
+          "olcut": "Merkezcil kuvveti 1,8 N olarak bulur (*m*·*a*ₘ ya da *m*·*v*² / *r* ile).",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "0.5*(2*3*0.4/2)**2/0.4",
+        "expected": 1.8
+      }
+    },
+    {
+      "id": "g12-cembersel-hareket-duzgun-cembersel-hareket-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:yatay-ve-dusey-duzlem"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "12.1.1.3"
+      ],
+      "verified": true,
+      "stem": "Kütlesi 0,3 kg olan bir taş, 0,9 m uzunluğundaki ipin ucunda düşey düzlemde 6 m/s sabit süratle döndürülüyor; hava direnci önemsenmiyor ve *g* = 10 m/s² alınıyor. (a) Taş çemberin en üst noktasındayken ipteki gerilme kuvvetini bulun. (b) Taş en alt noktadayken ipteki gerilme kuvvetini bulun. (c) İpin en üst noktada gevşememesi için taşın o noktadaki sürati en az kaç m/s olmalıdır?",
+      "ornekYanit": "(a) En üstte *F*ᵢₚ + *m*·*g* = *m*·*v*² / *r*; *m*·*v*² / *r* = 0,3 · 36 / 0,9 = 12 N ve *m*·*g* = 3 N olduğundan *F*ᵢₚ = 9 N. (b) En altta *F*ᵢₚ − *m*·*g* = *m*·*v*² / *r*; *F*ᵢₚ = 12 N + 3 N = 15 N. (c) Sınırda *F*ᵢₚ = 0 ve *m*·*g* = *m*·*v*² / *r*; *v* = √(*g*·*r*) = √(10 · 0,9) = 3 m/s.",
+      "puanlama": [
+        {
+          "olcut": "En üst noktadaki gerilmeyi 9 N olarak bulur (*F*ᵢₚ + *m*·*g* = *m*·*v*² / *r* ile).",
+          "puan": 2
+        },
+        {
+          "olcut": "En alt noktadaki gerilmeyi 15 N olarak bulur (*F*ᵢₚ − *m*·*g* = *m*·*v*² / *r* ile).",
+          "puan": 2
+        },
+        {
+          "olcut": "İpin gevşememesi için gereken en küçük süratı 3 m/s olarak bulur (*F*ᵢₚ = 0 sınırından, *v* = √(*g*·*r*)).",
+          "puan": 2
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "0.3*6**2/0.9-0.3*10",
+        "expected": 9.0
+      }
+    },
+    {
+      "id": "g12-cembersel-hareket-duzgun-cembersel-hareket-au3",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "12.1.1.4"
+      ],
+      "verified": true,
+      "stem": "Yarıçapı 100 m olan yatay ve düz bir virajda lastik–yol statik sürtünme katsayısı kuru yolda 0,9, ıslak yolda 0,4'tür; *g* = 10 m/s² alınıyor. (a) Bir otomobilin kuru yolda virajı kaymadan dönebileceği en büyük sürati bulun. (b) Aynı otomobil için ıslak yoldaki en büyük sürati bulun. (c) Kütlesi otomobilin 3 katı olan bir kamyon için kuru yoldaki en büyük sürat kaç m/s'dir; nedenini bir cümleyle yazın.",
+      "ornekYanit": "(a) *v*ₘₐₓ = √(*μ*ₛ·*g*·*r*) = √(0,9 · 10 · 100) = 30 m/s. (b) *v*ₘₐₓ = √(0,4 · 10 · 100) = 20 m/s. (c) Kamyon için de 30 m/s'dir; kütle *μ*ₛ·*m*·*g* = *m*·*v*² / *r* eşitliğinde sadeleştiği için sınır kütleye bağlı değildir.",
+      "puanlama": [
+        {
+          "olcut": "Kuru yolda en büyük süratı 30 m/s olarak bulur.",
+          "puan": 2
+        },
+        {
+          "olcut": "Islak yolda en büyük süratı 20 m/s olarak bulur.",
+          "puan": 2
+        },
+        {
+          "olcut": "Kamyon için kuru yoldaki sınırın 30 m/s olduğunu yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Nedeni olarak kütlenin bağıntıda sadeleştiğini (kütleye bağlı olmadığını) yazar.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "sqrt(0.9*10*100)",
+        "expected": 30.0
+      }
+    },
+    {
+      "id": "g12-cembersel-hareket-duzgun-cembersel-hareket-au4",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.1.1.3"
+      ],
+      "verified": true,
+      "stem": "Bir çamaşır makinesinin kazanı düşey eksen etrafında düzgün dönerken ıslak çamaşırlar kazanın iç yüzeyine yaslanıyor; su ise kazandaki deliklerden dışarı çıkıyor. (a) Yerdeki bir gözlemciye göre çamaşırın düzgün çembersel hareketi için gereken merkezcil kuvveti ne sağlar? (b) Delikten geçen su damlasının kazanla birlikte dönmeyi sürdürememesinin nedenini yazın. (c) Su damlası kazandan hangi doğrultuda ayrılır? (d) Kazanın dönme hızı artırılırsa çamaşıra etki eden merkezcil kuvvet nasıl değişir?",
+      "ornekYanit": "(a) Kazanın duvarı çamaşırı merkeze doğru iter; bu normal kuvvet merkezcil kuvvettir. (b) Delikten geçen damlaya merkezcil kuvveti sağlayacak bir kuvvet etki etmez. (c) Damla, kazandan ayrıldığı andaki hızının doğrultusunda, yani çembere teğet doğrultuda gider. (d) *F*ₘ = *m*·*ω*²·*r* olduğundan dönme hızı arttıkça merkezcil kuvvet artar.",
+      "puanlama": [
+        {
+          "olcut": "Merkezcil kuvvetin kazan duvarının çamaşıra uyguladığı normal kuvvet olduğunu yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Su damlasına merkezcil kuvveti sağlayacak bir kuvvetin etki etmediğini yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Damlanın kazandan çembere teğet doğrultuda (hızı doğrultusunda) ayrıldığını yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Dönme hızı artınca merkezcil kuvvetin arttığını yazar (*F*ₘ = *m*·*ω*²·*r* ile).",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    }
+  ]
+}

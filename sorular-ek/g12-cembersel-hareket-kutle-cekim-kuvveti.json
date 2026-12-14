@@ -1,0 +1,278 @@
+{
+  "konu": "g12-cembersel-hareket-kutle-cekim-kuvveti",
+  "sorular": [
+    {
+      "id": "g12-cembersel-hareket-kutle-cekim-kuvveti-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g12-cembersel-hareket-kutle-cekim-kuvveti-dy1",
+        "alt:evrensel-cekim-yasasi"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.1.4.1"
+      ],
+      "verified": true,
+      "story": "Ece, kütleleri 2 kg ve 5 kg olan iki küçük kürenin merkezleri arasındaki uzaklığın 1 m olduğu bir düzenek kuruyor. Küreleri noktasal kütle sayıyor ve *G* = 6·10⁻¹¹ N·m²/kg² alıyor.",
+      "ifadeler": [
+        {
+          "ifade": "Küreler arasındaki kütle çekim kuvvetinin büyüklüğü 6·10⁻¹⁰ N'dur.",
+          "dogru": true,
+          "gerekce": "*F* = *G*·*m*₁·*m*₂ / *d*² = 6·10⁻¹¹ · 2 · 5 / 1² = 6·10⁻¹⁰ N."
+        },
+        {
+          "ifade": "2 kg'lık kürenin 5 kg'lık küreye uyguladığı çekim kuvveti, 5 kg'lık kürenin 2 kg'lık küreye uyguladığından küçüktür.",
+          "dogru": false,
+          "gerekce": "İki kuvvet etki–tepki çiftidir: eşit büyüklükte ve zıt yönlüdür. Kütlesi küçük olan kürenin ivmesi daha büyüktür, kuvveti değil."
+        },
+        {
+          "ifade": "Kürelerin merkezleri arasındaki uzaklık 2 m yapılırsa çekim kuvvetinin büyüklüğü 1,5·10⁻¹⁰ N olur.",
+          "dogru": true,
+          "gerekce": "Kuvvet uzaklığın karesiyle ters orantılıdır: uzaklık 2 katına çıkınca kuvvet dörtte birine iner, 6·10⁻¹⁰ / 4 = 1,5·10⁻¹⁰ N."
+        }
+      ]
+    },
+    {
+      "id": "g12-cembersel-hareket-kutle-cekim-kuvveti-dy2",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:cekim-alani-ve-uydular"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "12.1.4.1"
+      ],
+      "verified": true,
+      "story": "Bir yapay uydu, Dünya'nın çevresinde çembersel bir yörüngede dolanıyor ve uydunun içindeki cisimler ağırlıksız görünüyor.",
+      "ifade": "Uydunun bulunduğu yükseklikte Dünya'nın kütle çekim kuvveti sıfır olduğu için içindeki cisimler ağırlıksız görünür.",
+      "dogru": false,
+      "gerekce": "Çekim kuvveti sıfır değildir; uydu ve içindekiler birlikte serbest düştüğü için ağırlıksız görünür. Çekim kuvveti onları yörüngede tutan merkezcil kuvveti sağlar."
+    },
+    {
+      "id": "g12-cembersel-hareket-kutle-cekim-kuvveti-dy3",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:cekim-alani-ve-uydular"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "12.1.4.2"
+      ],
+      "verified": true,
+      "ifade": "Homojen bir gezegenin merkezinde kütle çekim alanı sıfırdır.",
+      "dogru": true,
+      "gerekce": "Merkezde çevreleyen katmanların çekimleri birbirini götürür; alan merkezde sıfırdır ve yüzeyde en güçlü değerine ulaşır."
+    },
+    {
+      "id": "g12-cembersel-hareket-kutle-cekim-kuvveti-dy4",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:cekim-alani-ve-uydular"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.1.4.1",
+        "12.1.4.2"
+      ],
+      "verified": true,
+      "story": "Aynı gezegenin çevresinde çembersel yörüngelerde dolanan K ve L uydularından K'nin yörünge yarıçapı L'ninkinden büyüktür; yarıçaplar gezegenin merkezinden ölçülüyor.",
+      "ifade": "K uydusunun çizgisel sürati L uydusununkinden büyüktür.",
+      "dogru": false,
+      "gerekce": "Merkezcil kuvveti çekim kuvveti sağladığından *v*² = *G*·*M* / *r* olur; yarıçapı büyük olan uydu daha yavaş dolanır, yani K'nin sürati L'ninkinden küçüktür."
+    },
+    {
+      "id": "g12-cembersel-hareket-kutle-cekim-kuvveti-dy5",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "12.1.4.3"
+      ],
+      "verified": true,
+      "ifade": "Sıfır düzeyi sonsuz uzaklık seçildiğinde kütle çekim potansiyel enerjisi her uzaklıkta negatiftir.",
+      "dogru": true,
+      "gerekce": "*E*ₚ = −*G*·*M*·*m* / *r* ifadesi her *r* değerinde negatiftir; cisim uzaklaştıkça sıfıra yaklaşır."
+    },
+    {
+      "id": "g12-cembersel-hareket-kutle-cekim-kuvveti-dy6",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.1.4.3"
+      ],
+      "verified": true,
+      "ifade": "Bir cismi Dünya yüzeyinden çekim alanının dışına çıkarmak için gereken en küçük enerji, cismin yüzeydeki potansiyel enerjisinin mutlak değerine eşittir.",
+      "dogru": true,
+      "gerekce": "Bu enerjiye bağlanma enerjisi denir: |*E*ₚ| = *G*·*M*·*m* / *R*."
+    },
+    {
+      "id": "g12-cembersel-hareket-kutle-cekim-kuvveti-dy7",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.1.4.3"
+      ],
+      "verified": true,
+      "story": "Efe, Dünya yüzeyinden fırlatılacak kütleleri farklı iki sondanın kurtulma hızlarını karşılaştırıyor.",
+      "ifade": "Kütlesi büyük olan sondanın Dünya'dan kurtulma hızı daha büyüktür.",
+      "dogru": false,
+      "gerekce": "½·*m*·*v*² = *G*·*M*·*m* / *R* eşitliğinde *m* sadeleşir; kurtulma hızı cismin kütlesine bağlı değildir. Kurtulma enerjisi ise kütleyle orantılı artar."
+    },
+    {
+      "id": "g12-cembersel-hareket-kutle-cekim-kuvveti-dy8",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.1.4.3"
+      ],
+      "verified": true,
+      "ifade": "Bir cisim Dünya yüzeyinden uzaklaştıkça kütle çekim potansiyel enerjisi azalır.",
+      "dogru": false,
+      "gerekce": "*E*ₚ negatiftir ve uzaklaştıkça sıfıra yaklaşır; yani artar. Cismi uzaklaştırmak için enerji harcanır."
+    },
+    {
+      "id": "g12-cembersel-hareket-kutle-cekim-kuvveti-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:evrensel-cekim-yasasi"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.1.4.1"
+      ],
+      "verified": true,
+      "stem": "Kütleleri 40 kg ve 90 kg olan iki öğrencinin merkezleri arasındaki uzaklık 3 m'dir. Öğrencileri noktasal kütle kabul edin ve *G* = 6·10⁻¹¹ N·m²/kg² alın. (a) Aralarındaki kütle çekim kuvvetinin büyüklüğünü bulun. (b) 90 kg'lık öğrencinin 40 kg'lık öğrenciye uyguladığı kuvvet, (a)'da bulduğunuz değerden büyük mü, küçük mü, eşit mi? Gerekçesini yazın. (c) 40 kg'lık öğrencinin bu kuvvet nedeniyle kazandığı ivmenin büyüklüğünü bulun.",
+      "ornekYanit": "(a) *F* = *G*·*m*₁·*m*₂ / *d*² = 6·10⁻¹¹ · 40 · 90 / 3² = 2,4·10⁻⁸ N. (b) Eşittir; iki kuvvet etki–tepki çiftidir, eşit büyüklükte ve zıt yönlüdür. (c) *a* = *F* / *m* = 2,4·10⁻⁸ N / 40 kg = 6·10⁻¹⁰ m/s².",
+      "puanlama": [
+        {
+          "olcut": "Çekim kuvvetinin büyüklüğünü 2,4·10⁻⁸ N olarak bulur.",
+          "puan": 2
+        },
+        {
+          "olcut": "90 kg'lık öğrencinin uyguladığı kuvvetin (a)'daki değere eşit olduğunu belirtir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Gerekçe olarak kuvvetlerin etki–tepki çifti olduğunu (eşit büyüklükte, zıt yönlü) yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "40 kg'lık öğrencinin ivmesini 6·10⁻¹⁰ m/s² bulur (kuvveti kendi kütlesine bölerek ya da *G*·*m*₂ / *d*² ile).",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "6e-11*40*90/3**2",
+        "expected": 2.4e-08
+      }
+    },
+    {
+      "id": "g12-cembersel-hareket-kutle-cekim-kuvveti-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:cekim-alani-ve-uydular"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "12.1.4.1",
+        "12.1.4.2"
+      ],
+      "verified": true,
+      "stem": "Aynı gezegenin çevresinde, merkezden ölçülen *r* ve 4*r* yarıçaplı çembersel yörüngelerde dolanan K ve L uyduları özdeştir (kütleleri eşittir). Gezegen ve uydular noktasal kütle gibi düşünülür; uyduları yörüngede tutan merkezcil kuvveti gezegenin kütle çekim kuvveti sağlar ve periyot *T* = 2π·*r* / *v* ile bulunur. (a) K'ye etki eden çekim kuvvetinin L'ye etki edene oranını bulun. (b) K'nin çizgisel süratinin L'ninkine oranını bulun. (c) L'nin periyodunun K'ninkinin kaç katı olduğunu bulun.",
+      "ornekYanit": "(a) *F* ∝ 1/*r*²: *F*ₖ / *F*ₗ = (4*r* / *r*)² = 16. (b) *m*·*v*² / *r* = *G*·*M*·*m* / *r*² olduğundan *v* ∝ 1/√*r*; *v*ₖ / *v*ₗ = √4 = 2. (c) *T*ₗ / *T*ₖ = (*r*ₗ / *r*ₖ) · (*v*ₖ / *v*ₗ) = 4 · 2 = 8.",
+      "puanlama": [
+        {
+          "olcut": "Çekim kuvvetlerinin oranını 16 bulur (kuvvetin 1/*r*² ile değiştiğini kullanarak).",
+          "puan": 1
+        },
+        {
+          "olcut": "Süratlerin oranını 2 bulur (merkezcil kuvvetin çekim kuvvetine eşitliğinden *v* ∝ 1/√*r* ile).",
+          "puan": 2
+        },
+        {
+          "olcut": "Periyotların oranını 8 bulur (*T* = 2π·*r* / *v* ile).",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "4*sqrt(4)",
+        "expected": 8
+      }
+    },
+    {
+      "id": "g12-cembersel-hareket-kutle-cekim-kuvveti-au3",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.1.4.3"
+      ],
+      "verified": true,
+      "stem": "Yüzeyinde kütle çekim ivmesi 4 m/s² ve yarıçapı 2000 km olan homojen bir gezegenin yüzeyinde kütlesi 500 kg olan bir sonda duruyor. Potansiyel enerjinin sıfır düzeyi sonsuz uzaklık seçilmiştir; kurtulma için gereken en küçük kinetik enerji yüzeydeki bağlanma enerjisine eşit alınır ve *G*·*M* = *g*·*R*² bağıntısı kullanılabilir. (a) Sondanın yüzeydeki kütle çekim potansiyel enerjisini bulun. (b) Sondanın bağlanma enerjisini yazın. (c) Sondanın kurtulma hızını bulun.",
+      "ornekYanit": "(a) *E*ₚ = −*G*·*M*·*m* / *R* = −*m*·*g*·*R* = −500 · 4 · 2·10⁶ = −4·10⁹ J. (b) Bağlanma enerjisi |*E*ₚ| = 4·10⁹ J'dür. (c) ½·*m*·*v*² = 4·10⁹ J eşitliğinden *v* = √(2 · 4·10⁹ / 500) = 4000 m/s = 4 km/s.",
+      "puanlama": [
+        {
+          "olcut": "Yüzeydeki potansiyel enerjiyi −4·10⁹ J olarak (negatif işaretiyle) bulur.",
+          "puan": 2
+        },
+        {
+          "olcut": "Bağlanma enerjisini 4·10⁹ J bulur (potansiyel enerjinin mutlak değeri).",
+          "puan": 1
+        },
+        {
+          "olcut": "Kurtulma hızını 4000 m/s (4 km/s) bulur (kinetik enerjiyi bağlanma enerjisine eşitleyerek).",
+          "puan": 2
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "sqrt(2*4*2000000)",
+        "expected": 4000
+      }
+    },
+    {
+      "id": "g12-cembersel-hareket-kutle-cekim-kuvveti-au4",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "12.1.4.3"
+      ],
+      "verified": true,
+      "stem": "Kütlesi *M* ve yarıçapı *R* olan homojen bir gezegenin yüzeyinden *m* kütleli bir cisim fırlatılıyor. Kurtulma için gereken en küçük kinetik enerji, yüzeydeki bağlanma enerjisi *G*·*M*·*m* / *R*'ye eşit alınır. (a) Kurtulma hızının cismin kütlesine bağlı olmadığını bu eşitlikten yararlanarak gösterin. (b) Kütlesi 4*M*, yarıçapı *R* olan başka bir gezegenden kurtulma hızı, *M* kütleli gezegendekinin kaç katıdır?",
+      "ornekYanit": "(a) ½·*m*·*v*² = *G*·*M*·*m* / *R* eşitliğinde *m* sadeleşir: *v* = √(2·*G*·*M* / *R*); sonuç cismin kütlesini içermez. (b) *v* ∝ √*M* olduğundan kütle 4 katına çıkınca kurtulma hızı √4 = 2 katına çıkar.",
+      "puanlama": [
+        {
+          "olcut": "Eşitlikte *m*'nin sadeleştiğini göstererek kurtulma hızının cismin kütlesinden bağımsız olduğunu sonuçlandırır.",
+          "puan": 2
+        },
+        {
+          "olcut": "Kurtulma hızı oranını 2 bulur (*v* ∝ √(*M* / *R*) ile).",
+          "puan": 2
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "sqrt(4)",
+        "expected": 2
+      }
+    }
+  ]
+}

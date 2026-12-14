@@ -1,0 +1,279 @@
+{
+  "konu": "g12-cembersel-hareket-donerek-oteleme-hareketi",
+  "sorular": [
+    {
+      "id": "g12-cembersel-hareket-donerek-oteleme-hareketi-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g12-cembersel-hareket-donerek-oteleme-hareketi-dy1",
+        "alt:oteleme-donme-iliskisi"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.1.2.1"
+      ],
+      "verified": true,
+      "story": "Yarıçapı 0,4 m olan bir tekerlek düz yolda kaymadan yuvarlanıyor ve merkezi 4 m/s süratle ilerliyor.",
+      "ifadeler": [
+        {
+          "ifade": "Tekerleğin açısal hızı 10 rad/s'dir.",
+          "dogru": true,
+          "gerekce": "*ω* = *v* / *r* = 4 m/s / 0,4 m = 10 rad/s."
+        },
+        {
+          "ifade": "Tekerleğin en üst noktasının yere göre sürati 4 m/s'dir.",
+          "dogru": false,
+          "gerekce": "En üst nokta merkezin 2 katı süratle gider: 2·*v* = 8 m/s. 4 m/s merkezin süratidir."
+        },
+        {
+          "ifade": "Yere değen nokta, o anda yere göre durgundur.",
+          "dogru": true,
+          "gerekce": "Kaymadan yuvarlanan tekerlekte yere değen noktanın hızı, merkezin ilerleme hızı ile dönmeden gelen hızın toplamı olarak sıfırdır."
+        }
+      ]
+    },
+    {
+      "id": "g12-cembersel-hareket-donerek-oteleme-hareketi-dy2",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:eylemsizlik-momenti"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.1.2.2"
+      ],
+      "verified": true,
+      "story": "Tuncay, iki cismi aynı türde sabit eksenler çevresinde döndürüp eylemsizlik momentlerini karşılaştırıyor.",
+      "ifade": "Kütlesi büyük olan cismin eylemsizlik momenti, kütle dağılımına bakılmaksızın daha büyüktür.",
+      "dogru": false,
+      "gerekce": "Eylemsizlik momenti kütleye, kütlenin eksene göre dağılımına ve eksenin yerine bağlıdır; küçük kütle eksenden uzakta toplanırsa büyük bir kütleden daha büyük eylemsizlik momentine sahip olabilir."
+    },
+    {
+      "id": "g12-cembersel-hareket-donerek-oteleme-hareketi-dy3",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:eylemsizlik-momenti"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "12.1.2.2"
+      ],
+      "verified": true,
+      "ifade": "Eylemsizlik momenti, cismin dönme ekseninin yerine bağlı olan bir niceliktir.",
+      "dogru": true,
+      "gerekce": "Aynı cisim farklı eksenler çevresinde döndürüldüğünde farklı eylemsizlik momentlerine sahiptir; kütle eksenden uzaklaştıkça eylemsizlik momenti artar."
+    },
+    {
+      "id": "g12-cembersel-hareket-donerek-oteleme-hareketi-dy4",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:eylemsizlik-momenti"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.1.2.2"
+      ],
+      "verified": true,
+      "ifade": "Bir cisim daha hızlı döndürüldüğünde eylemsizlik momenti artar.",
+      "dogru": false,
+      "gerekce": "Eylemsizlik momenti cismin kütlesine, kütlenin eksene göre dağılımına ve eksenin yerine bağlıdır; açısal hıza bağlı değildir."
+    },
+    {
+      "id": "g12-cembersel-hareket-donerek-oteleme-hareketi-dy5",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g12-cembersel-hareket-donerek-oteleme-hareketi-dy5",
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.1.2.3"
+      ],
+      "verified": true,
+      "story": "Kütleleri ve yarıçapları eşit bir halka ile dolu bir disk, düz yolda aynı öteleme süratiyle kaymadan yuvarlanıyor. Halkanın kütlesi çevresinde toplanmıştır.",
+      "ifadeler": [
+        {
+          "ifade": "Halkanın eylemsizlik momenti diskinkinden büyüktür.",
+          "dogru": true,
+          "gerekce": "Halkanın kütlesi eksenden uzakta toplanmıştır; kütle eksenden uzaklaştıkça eylemsizlik momenti artar."
+        },
+        {
+          "ifade": "Diskin dönme kinetik enerjisi halkanınkinden büyüktür.",
+          "dogru": false,
+          "gerekce": "Yarıçaplar ve süratler eşit olduğundan açısal hızlar eşittir; aynı *ω*'da ½·*I*·*ω*² büyük olan halkanın dönme kinetik enerjisi büyüktür."
+        },
+        {
+          "ifade": "Halkayı durdurmak için gereken iş, diski durdurmak için gerekenden küçüktür.",
+          "dogru": false,
+          "gerekce": "Öteleme enerjileri eşit, dönme enerjisi halkada büyüktür; toplam kinetik enerjisi büyük olan halkayı durdurmak daha çok iş gerektirir."
+        }
+      ]
+    },
+    {
+      "id": "g12-cembersel-hareket-donerek-oteleme-hareketi-dy6",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "12.1.2.3"
+      ],
+      "verified": true,
+      "story": "Pelin, kütlesi 1 kg olan bir buz küpünü sürtünmesiz bir eğik düzlemin tepesinden bırakıyor; küp dönmeden kayıyor.",
+      "ifade": "Sürtünmesiz eğik düzlemde dönmeden kayan cismin kinetik enerjisinin tamamı öteleme kinetik enerjisidir.",
+      "dogru": true,
+      "gerekce": "Başlangıçta dönmeyen cisim kayar, dönmez; dönme kinetik enerjisi sıfırdır ve potansiyel enerjinin tamamı öteleme kinetik enerjisine dönüşür."
+    },
+    {
+      "id": "g12-cembersel-hareket-donerek-oteleme-hareketi-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:oteleme-donme-iliskisi"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.1.2.1"
+      ],
+      "verified": true,
+      "stem": "Yarıçapı 0,3 m olan bir tekerlek düz yolda kaymadan ve sabit açısal hızla yuvarlanıyor; 2 s'de 10 tam tur atıyor. π = 3 alınız. (a) Tekerleğin açısal hızını bulun. (b) Tekerleğin merkezinin yere göre süratini bulun. (c) Tekerleğin en üst noktasının yere göre süratini bulun.",
+      "ornekYanit": "(a) *f* = 10 / 2 s = 5 Hz; *ω* = 2π·*f* = 2 · 3 · 5 Hz = 30 rad/s. (b) *v* = *ω*·*r* = 30 rad/s · 0,3 m = 9 m/s. (c) En üst nokta merkezin 2 katı süratle gider: 2 · 9 m/s = 18 m/s.",
+      "puanlama": [
+        {
+          "olcut": "Açısal hızı 30 rad/s olarak bulur (2π·*f* ya da 2π / *T* ile).",
+          "puan": 1
+        },
+        {
+          "olcut": "Merkezin süratini 9 m/s olarak bulur (*ω*·*r* ya da 2π·*r* / *T* ile).",
+          "puan": 1
+        },
+        {
+          "olcut": "En üst noktanın süratini 18 m/s olarak bulur (merkezin süratinin 2 katı).",
+          "puan": 2
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "2*(2*3*10/2)*0.3",
+        "expected": 18
+      }
+    },
+    {
+      "id": "g12-cembersel-hareket-donerek-oteleme-hareketi-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:eylemsizlik-momenti"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "12.1.2.2",
+        "12.1.2.3"
+      ],
+      "verified": true,
+      "stem": "Kütleleri ve yarıçapları eşit, içi dolu bir silindir ile içi boş ve ince duvarlı bir silindir, aynı eğik düzlemin tepesinden durgun hâlden bırakılıyor; ikisi de kaymadan yuvarlanıyor ve enerji kaybı yoktur. (a) Hangi silindir düzlemin altına önce varır? (b) Bunun nedenini eylemsizlik momenti ve enerjinin paylaşımı cinsinden açıklayın.",
+      "ornekYanit": "(a) İçi dolu silindir önce varır. (b) İçi boş silindirin kütlesi eksenden uzakta toplandığından eylemsizlik momenti daha büyüktür. Potansiyel enerjinin daha büyük kısmı bu silindirde dönme kinetik enerjisine gider; öteleme sürati küçük kalır ve silindir geç varır.",
+      "puanlama": [
+        {
+          "olcut": "İçi dolu silindirin önce vardığını söyler.",
+          "puan": 1
+        },
+        {
+          "olcut": "İçi boş silindirin kütlesinin eksenden uzakta toplandığını belirtir.",
+          "puan": 1
+        },
+        {
+          "olcut": "İçi boş silindirin eylemsizlik momentinin daha büyük olduğunu belirtir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Enerjinin daha büyük kısmının içi boş silindirde dönmeye gittiğini belirtir.",
+          "puan": 1
+        },
+        {
+          "olcut": "İçi boş silindirin öteleme süratinin daha küçük kaldığını belirtir.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g12-cembersel-hareket-donerek-oteleme-hareketi-au3",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "12.1.2.3"
+      ],
+      "verified": true,
+      "stem": "Kütlesi 2 kg, yarıçapı 0,1 m ve eylemsizlik momenti 0,01 kg·m² olan bir tekerlek, 1,2 m yüksekliğindeki eğik düzlemin tepesinden durgun hâlden bırakılıyor. Tekerlek kaymadan yuvarlanıyor, enerji kaybı yoktur ve *g* = 10 m/s² alınıyor. (a) Tekerleğin düzlemin altındaki toplam kinetik enerjisini bulun. (b) Tekerleğin merkezinin düzlemin altındaki süratini bulun. (c) Bu andaki dönme kinetik enerjisini bulun.",
+      "ornekYanit": "(a) Enerji korunur: *E*ₖ = *m*·*g*·*h* = 2 · 10 · 1,2 = 24 J. (b) 24 = ½·2·*v*² + ½·0,01·(*v* / 0,1)² = *v*² + 0,5·*v*² = 1,5·*v*²; *v*² = 16, *v* = 4 m/s. (c) *ω* = *v* / *r* = 40 rad/s; ½·*I*·*ω*² = ½ · 0,01 · 40² = 8 J.",
+      "puanlama": [
+        {
+          "olcut": "Toplam kinetik enerjiyi 24 J olarak bulur (potansiyel enerjideki azalmaya eşitler).",
+          "puan": 1
+        },
+        {
+          "olcut": "Merkezin süratini 4 m/s olarak bulur (toplam enerjiyi öteleme ve dönme kinetik enerjisine paylaştırarak).",
+          "puan": 2
+        },
+        {
+          "olcut": "Dönme kinetik enerjisini 8 J olarak bulur.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "sqrt(2*10*1.2/(2+0.01/0.1**2))",
+        "expected": 4
+      }
+    },
+    {
+      "id": "g12-cembersel-hareket-donerek-oteleme-hareketi-au4",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.1.2.1",
+        "12.1.2.3"
+      ],
+      "verified": true,
+      "stem": "Kütleleri ve yarıçapları eşit bir halka ile içi dolu bir disk, düz yolda aynı öteleme süratiyle kaymadan yuvarlanıyor; halkanın kütlesi çevresinde toplanmıştır. (a) Hangisinin toplam kinetik enerjisi daha büyüktür? (b) Hangisini durdurmak daha çok iş gerektirir? (c) Cevaplarınızı öteleme ve dönme kinetik enerjileri ile eylemsizlik momentini kullanarak açıklayın.",
+      "ornekYanit": "(a) Halkanın toplam kinetik enerjisi daha büyüktür. (b) Halkayı durdurmak daha çok iş gerektirir. (c) Kütleler ve süratler eşit olduğundan öteleme kinetik enerjileri eşittir. *v* = *ω*·*r* ve yarıçaplar eşit olduğundan açısal hızlar da eşittir. Halkanın kütlesi eksenden uzakta toplandığı için eylemsizlik momenti daha büyüktür; aynı *ω*'da dönme kinetik enerjisi ½·*I*·*ω*² halkada büyüktür. Toplam kinetik enerji halkada büyük olduğundan onu durdurmak daha çok iş gerektirir.",
+      "puanlama": [
+        {
+          "olcut": "Öteleme kinetik enerjilerinin eşit olduğunu belirtir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Açısal hızların eşit olduğunu belirtir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Halkanın eylemsizlik momentinin daha büyük olduğunu belirtir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Halkanın dönme kinetik enerjisinin daha büyük olduğunu belirtir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Halkanın toplam kinetik enerjisinin daha büyük olduğunu söyler.",
+          "puan": 1
+        },
+        {
+          "olcut": "Halkayı durdurmak için daha çok iş gerektiğini söyler.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    }
+  ]
+}
