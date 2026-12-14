@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-170 -88 901 434" width="901" height="434" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="-170" y="-88" width="901" height="434" fill="#FFFFFF"/>
+<polyline points="0,0 705,0" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0,320 705,320" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0,0 0,320" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="705,0 705,320" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="150,0 150,150" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="390,0 390,150" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="150,0 390,0" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="150,150 390,150" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="150" cy="0" r="8" fill="#151B26"/>
+<circle cx="390" cy="0" r="8" fill="#151B26"/>
+<rect x="215" y="-19" width="110" height="38" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<text x="270" y="-32" font-size="40" text-anchor="middle" fill="#151B26">6 Ω</text>
+<rect x="222" y="144" width="96" height="12" fill="#FFFFFF"/>
+<circle cx="225" cy="150" r="7" fill="#151B26"/><circle cx="315" cy="150" r="7" fill="#151B26"/>
+<line x1="225" y1="150" x2="308" y2="108" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<text x="265" y="90" font-size="40" text-anchor="middle" fill="#151B26">S</text>
+<rect x="495" y="-19" width="110" height="38" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<text x="550" y="-32" font-size="40" text-anchor="middle" fill="#151B26">12 Ω</text>
+<rect x="-37" y="146" width="74" height="28" fill="#FFFFFF"/>
+<line x1="-35" y1="152" x2="35" y2="152" stroke="#151B26" stroke-width="4"/>
+<line x1="-18" y1="168" x2="18" y2="168" stroke="#151B26" stroke-width="11"/>
+<text x="51" y="144" font-size="34" text-anchor="middle" fill="#151B26" font-weight="700">+</text>
+<text x="-50" y="175" font-size="40" text-anchor="end" fill="#151B26">18 V</text>
+</svg>

@@ -1,0 +1,277 @@
+{
+  "konu": "g10-elektrik-basit-elektrik-devreleri",
+  "sorular": [
+    {
+      "id": "g10-elektrik-basit-elektrik-devreleri-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:devre-ve-semboller"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.1"
+      ],
+      "verified": true,
+      "story": "Bir el feneri devresinde pil, anahtar ve lamba tek kapalı yol üzerinde art arda bağlanmıştır. Devreye ideal bir ampermetre ve ideal bir voltmetre eklenecektir.",
+      "ifadeler": [
+        {
+          "ifade": "Lambadan geçen akımı ölçmek için ampermetre lambaya seri bağlanmalıdır.",
+          "dogru": true,
+          "gerekce": "Ampermetre, akımı ölçülecek elemanın bulunduğu kola art arda bağlanır; iç direnci çok küçük olduğundan akımı değiştirmez."
+        },
+        {
+          "ifade": "Lambanın uçları arasındaki potansiyel farkı ölçmek için voltmetre lambaya paralel bağlanmalıdır.",
+          "dogru": true,
+          "gerekce": "Potansiyel fark elemanın iki ucu arasında ölçülür; voltmetre elemana paralel bağlanır ve iç direnci çok büyük olduğundan akımı değiştirmez."
+        },
+        {
+          "ifade": "Ampermetre lambaya paralel bağlanırsa lamba daha parlak yanar; çünkü devreden geçen akım artar.",
+          "dogru": false,
+          "gerekce": "Ampermetrenin iç direnci çok küçüktür; lambaya paralel bağlanınca akım lambanın yerine ampermetreden geçer (kısa devre). Lamba söner, parlaklığı artmaz."
+        }
+      ]
+    },
+    {
+      "id": "g10-elektrik-basit-elektrik-devreleri-dy2",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:surukleme-hizi"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.3.1"
+      ],
+      "verified": true,
+      "story": "Bir bakır telde elektronlar mm/s düzeyinde çok küçük bir hızla sürüklenir. Pil, anahtar ve lambadan oluşan bir devrenin anahtarı kapatılıyor.",
+      "ifade": "Teldeki serbest elektronların hepsi neredeyse aynı anda sürüklenmeye başladığı için lamba hemen yanar.",
+      "dogru": true,
+      "gerekce": "Telde serbest elektronlar önceden vardır; anahtar kapanınca etki tel boyunca hızla yayılır ve elektronların hepsi neredeyse aynı anda hareket eder."
+    },
+    {
+      "id": "g10-elektrik-basit-elektrik-devreleri-dy3",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:surukleme-hizi"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.1"
+      ],
+      "verified": true,
+      "story": "Bir bakır telde elektronlar 0,07 mm/s hızla sürükleniyor.",
+      "ifade": "Bu telde bir elektron 2 m'lik teli yaklaşık 8 dakikada geçer.",
+      "dogru": false,
+      "gerekce": "Δ*t* = Δ*x*/*v* = 2000 mm / 0,07 mm/s ≈ 28 600 s ≈ 8 saattir. 8 dakika değil, yaklaşık 8 saat sürer."
+    },
+    {
+      "id": "g10-elektrik-basit-elektrik-devreleri-dy4",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:surukleme-hizi"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.1"
+      ],
+      "verified": true,
+      "story": "Pilin artı ucundan çıkıp eksi ucuna dönen yön, akım yönü olarak kabul edilir.",
+      "ifade": "Telde elektronların sürüklenme yönü, kabul edilen akım yönüyle aynıdır.",
+      "dogru": false,
+      "gerekce": "Elektronlar eksi yüklüdür ve akım yönünün tersine, pilin eksi ucundan artı ucuna doğru sürüklenir."
+    },
+    {
+      "id": "g10-elektrik-basit-elektrik-devreleri-dy5",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.1"
+      ],
+      "verified": true,
+      "story": "Özdeş K ve L lambaları, ideal bir ampermetre ve sabit gerilimli ideal bir üreteç tek kapalı yol üzerinde art arda (seri) bağlanmıştır.",
+      "ifadeler": [
+        {
+          "ifade": "Ampermetre, lambalardan önce de sonra da bağlansa aynı akımı gösterir.",
+          "dogru": true,
+          "gerekce": "Seri bağlı elemanlardan geçen akım eşittir; akım lambalarda harcanmaz."
+        },
+        {
+          "ifade": "K lambası devreden çıkarılırsa L lambası da söner.",
+          "dogru": true,
+          "gerekce": "K'nin çıkarılmasıyla kapalı yol kesilir; devre açılır ve akım geçmez."
+        },
+        {
+          "ifade": "Lambalar özdeş olduğundan K'den geçen akım L'den geçen akımın yarısıdır.",
+          "dogru": false,
+          "gerekce": "Seri bağlı elemanlardan geçen akım eşittir; K'den ve L'den geçen akımlar birbirine eşittir. Özdeş lambalar potansiyel farkı eşit paylaşır, akımı değil."
+        }
+      ]
+    },
+    {
+      "id": "g10-elektrik-basit-elektrik-devreleri-dy6",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.3.1"
+      ],
+      "verified": true,
+      "story": "Bir lamba ile ideal bir ampermetre tek kapalı yol üzerinde art arda bağlıdır ve anahtar kapalıdır.",
+      "ifade": "Lamba akımın bir kısmını harcadığı için lambadan çıkan akım, lambaya giren akımdan küçüktür.",
+      "dogru": false,
+      "gerekce": "Akım harcanmaz; lambadan giren ve çıkan akım eşittir. Lambada harcanan şey, yüklerin taşıdığı elektrik enerjisidir (ışık ve ısıya dönüşür)."
+    },
+    {
+      "id": "g10-elektrik-basit-elektrik-devreleri-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:devre-ve-semboller"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.1"
+      ],
+      "verified": true,
+      "stem": "Bir öğrenci, pil, anahtar ve lambadan oluşan devrede ideal bir ampermetreyi lambanın uçlarına paralel bağlıyor ve anahtarı kapatıyor. Lambanın yanıp yanmayacağını nedeniyle açıklayın ve ampermetrenin doğru bağlanışını yazın.",
+      "ornekYanit": "Ampermetrenin iç direnci çok küçüktür. Lambaya paralel bağlanınca akım, lambanın yerine bu dirençsiz yoldan geçer (kısa devre); lambadan akım geçmediği için lamba yanmaz. Ampermetre, akımı ölçülecek elemana seri bağlanmalıdır.",
+      "puanlama": [
+        {
+          "olcut": "Ampermetrenin iç direncinin çok küçük olduğunu belirtir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Paralel bağlı ampermetrenin lambaya göre dirençsiz bir yol oluşturduğunu ve akımın bu yoldan geçtiğini söyler.",
+          "puan": 1
+        },
+        {
+          "olcut": "Lambadan akım geçmediği için lambanın yanmayacağını yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Ampermetrenin lambaya seri bağlanması gerektiğini yazar.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g10-elektrik-basit-elektrik-devreleri-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:surukleme-hizi"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.1"
+      ],
+      "verified": true,
+      "stem": "Bir bakır telde elektronlar 0,05 mm/s hızla sürükleniyor; anahtar ile lamba arasındaki tel 1,8 m uzunluğundadır. Anahtarın yanındaki bir elektronun bu teli kaç saatte geçeceğini bulun ve lambanın, elektron lambaya ulaşmadan neden yandığını açıklayın.",
+      "ornekYanit": "1,8 m = 1800 mm. Δ*t* = Δ*x*/*v* = 1800 mm / 0,05 mm/s = 36 000 s ve 36 000 s / 3600 = 10 sa. Lamba hemen yanar; çünkü teldeki serbest elektronların hepsi (lambanın içindekiler de) anahtar kapanınca neredeyse aynı anda sürüklenmeye başlar.",
+      "puanlama": [
+        {
+          "olcut": "Uzunluk ve hız birimlerini tutarlı kullanır (1,8 m = 1800 mm ya da hızı m/s cinsine çevirir).",
+          "puan": 1
+        },
+        {
+          "olcut": "Süreyi Δ*t* = Δ*x*/*v* bağıntısıyla kurar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Sonucu 36 000 s ya da 10 sa olarak bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Lambanın hemen yanmasını, teldeki serbest elektronların hepsinin neredeyse aynı anda sürüklenmeye başlamasıyla açıklar.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "1800/0.05/3600",
+        "expected": 10
+      }
+    },
+    {
+      "id": "g10-elektrik-basit-elektrik-devreleri-au3",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.1"
+      ],
+      "verified": true,
+      "stem": "Üretecin potansiyel farkı sabittir ve lambaların dirençleri değişmez. Bir lambaya seri bağlı ideal ampermetre 0,6 A gösteriyor ve anahtar 2 dk kapalı kalıyor. a) Bu sürede lambadan geçen yükü hesaplayın. b) Aynı üretece lambanın özdeşi ikinci bir lamba da seri eklenirse, anahtar yine 2 dk kapalı kalınca devreden geçen yük kaç C olur? Gerekçesini yazın.",
+      "ornekYanit": "a) 2 dk = 120 s; *q* = *I*·Δ*t* = 0,6 A · 120 s = 72 C. b) Özdeş iki lamba seri olunca toplam direnç 2 katına çıkar; aynı potansiyel farkta akım yarıya, 0,3 A değerine iner. *q* = 0,3 A · 120 s = 36 C.",
+      "puanlama": [
+        {
+          "olcut": "2 dk'yı 120 s'ye çevirir.",
+          "puan": 1
+        },
+        {
+          "olcut": "*q* = *I*·Δ*t* ile a şıkkında 72 C bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "İkinci özdeş lamba eklenince toplam direncin 2 katına çıktığını yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Aynı potansiyel farkta akımın yarıya (0,3 A) indiğini yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "b şıkkında kendi bulduğu akımı kullanarak yükü hesaplar; doğru sonuç 36 C'dir.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "0.6*120",
+        "expected": 72
+      }
+    },
+    {
+      "id": "g10-elektrik-basit-elektrik-devreleri-au4",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.10.3.1"
+      ],
+      "verified": true,
+      "stem": "Özdeş K ve L lambaları sabit gerilimli ideal bir üretece seri bağlıdır. K lambasının uçları dirençsiz bir telle birleştirilirse K ve L lambalarının parlaklıkları nasıl değişir? Gerekçesiyle açıklayın.",
+      "ornekYanit": "Tel bağlanmadan önce özdeş lambalar üretecin potansiyel farkını eşit paylaşır. Tel bağlanınca akım K yerine dirençsiz telden geçer; K'nin uçları arasındaki potansiyel fark sıfır olur ve K söner. L tek başına üretecin bütün potansiyel farkını alır; uçları arasındaki potansiyel fark artar ve L daha parlak yanar.",
+      "puanlama": [
+        {
+          "olcut": "Tel bağlanmadan önce özdeş lambaların üretecin potansiyel farkını eşit paylaştığını yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Telin K'nin uçlarındaki potansiyel farkı sıfırladığını, akımın telden geçtiğini ve K'nin söndüğünü yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "L'nin uçlarındaki potansiyel farkın üretecin potansiyel farkına yükseldiğini yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Buna dayanarak L'nin parlaklığının arttığı sonucunu yazar.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    }
+  ]
+}

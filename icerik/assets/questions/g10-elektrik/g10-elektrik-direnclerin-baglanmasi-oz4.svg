@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-170 -88 1090 430" width="1090" height="430" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="-170" y="-88" width="1090" height="430" fill="#FFFFFF"/>
+<polyline points="0,0 860,0" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0,310 860,310" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0,0 0,310" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="380,0 380,310" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="620,0 620,310" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="860,0 860,310" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="380" cy="0" r="8" fill="#151B26"/>
+<circle cx="380" cy="310" r="8" fill="#151B26"/>
+<circle cx="620" cy="0" r="8" fill="#151B26"/>
+<circle cx="620" cy="310" r="8" fill="#151B26"/>
+<rect x="60" y="-19" width="110" height="38" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<text x="115" y="-32" font-size="40" text-anchor="middle" fill="#151B26">5 Ω</text>
+<rect x="361" y="100" width="38" height="110" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<text x="350" y="169" font-size="40" text-anchor="end" fill="#151B26">30 Ω</text>
+<rect x="601" y="100" width="38" height="110" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<text x="590" y="169" font-size="40" text-anchor="end" fill="#151B26">X</text>
+<circle cx="860" cy="155" r="36" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<text x="860" y="168" font-size="40" text-anchor="middle" fill="#151B26">V</text>
+<rect x="-37" y="141" width="74" height="28" fill="#FFFFFF"/>
+<line x1="-35" y1="147" x2="35" y2="147" stroke="#151B26" stroke-width="4"/>
+<line x1="-18" y1="163" x2="18" y2="163" stroke="#151B26" stroke-width="11"/>
+<text x="51" y="139" font-size="34" text-anchor="middle" fill="#151B26" font-weight="700">+</text>
+<text x="-50" y="170" font-size="40" text-anchor="end" fill="#151B26">30 V</text>
+</svg>

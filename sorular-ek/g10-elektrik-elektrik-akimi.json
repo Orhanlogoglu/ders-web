@@ -1,0 +1,317 @@
+{
+  "konu": "g10-elektrik-elektrik-akimi",
+  "sorular": [
+    {
+      "id": "g10-elektrik-elektrik-akimi-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g10-elektrik-elektrik-akimi-dy1",
+        "alt:akim-kavrami"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.3.2"
+      ],
+      "verified": true,
+      "story": "Bir telin kesitinden 4 s'de 8 C yük geçiyor; akım sabittir. Akımın yönü, + yüklerin hareket yönü olarak kabul edilir.",
+      "ifadeler": [
+        {
+          "ifade": "Telden geçen akım 2 A'dir.",
+          "dogru": true,
+          "gerekce": "*I* = *q* / Δ*t* = 8 C / 4 s = 2 A."
+        },
+        {
+          "ifade": "Aynı akım 10 s boyunca sürerse kesitten 20 C yük geçer.",
+          "dogru": true,
+          "gerekce": "*q* = *I* · Δ*t* = 2 A · 10 s = 20 C."
+        },
+        {
+          "ifade": "Bu telde elektronlar, kabul edilen akım yönüyle aynı yönde sürüklenir.",
+          "dogru": false,
+          "gerekce": "Metal telde yükü taşıyan elektronlar − yüklüdür; akım yönünün tersine, − uçtan + uca doğru sürüklenir."
+        }
+      ]
+    },
+    {
+      "id": "g10-elektrik-elektrik-akimi-dy2",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:grafik-ve-iletim"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.3.2"
+      ],
+      "verified": true,
+      "story": "Bir telin yük–zaman grafiği, başlangıç noktasından geçen ve yukarı doğru eğimli bir doğrudur.",
+      "ifade": "Bu grafiğin eğimi, telden geçen akımı verir.",
+      "dogru": true,
+      "gerekce": "Yük–zaman grafiğinde eğim Δ*q* / Δ*t* olduğundan akımı verir (1 A = 1 C/s)."
+    },
+    {
+      "id": "g10-elektrik-elektrik-akimi-dy3",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:grafik-ve-iletim"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.2"
+      ],
+      "verified": true,
+      "story": "Bir iletkenin akım–zaman grafiğinde akım, 0–6 s aralığında 3 A'de sabit kalıyor.",
+      "ifade": "Bu iletkenin kesitinden 0–6 s'de geçen yük, grafiğin eğiminden bulunur.",
+      "dogru": false,
+      "gerekce": "Akım–zaman grafiğinde yük, grafiğin altındaki alandan bulunur: *q* = 3 A · 6 s = 18 C. Bu grafikte eğim sıfırdır ve yükü vermez."
+    },
+    {
+      "id": "g10-elektrik-elektrik-akimi-dy4",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:grafik-ve-iletim"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.3.2"
+      ],
+      "verified": true,
+      "story": "Tuzlu su dolu bir kaba daldırılan iki metal levha bir üretece bağlanıyor ve devreden akım geçiyor.",
+      "ifade": "Çözeltide pozitif ve negatif iyonlar zıt yönlerde hareket ederek akımı oluşturur.",
+      "dogru": true,
+      "gerekce": "Zıt cins yükler zıt levhalara doğru gider: + iyonlar − levhaya, − iyonlar + levhaya. İki hareket de akıma katkı yapar."
+    },
+    {
+      "id": "g10-elektrik-elektrik-akimi-dy5",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.2"
+      ],
+      "verified": true,
+      "story": "Bir lambadan 0,5 A akım 2 dakika boyunca geçiyor ve akım sabit kalıyor.",
+      "ifade": "Lambanın kesitinden bu sürede 1 C yük geçer.",
+      "dogru": false,
+      "gerekce": "2 dk = 120 s; *q* = *I* · Δ*t* = 0,5 A · 120 s = 60 C. 1 C, süreyi saniyeye çevirmeden (0,5 · 2) bulunan hatalı değerdir."
+    },
+    {
+      "id": "g10-elektrik-elektrik-akimi-dy6",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.3.2"
+      ],
+      "verified": true,
+      "story": "Yıldırım, havadaki gazın akım iletmesiyle oluşur.",
+      "ifade": "Hava normal koşullarda iyi bir iletkendir; bu yüzden küçük bir potansiyel farkta bile akım oluşur.",
+      "dogru": false,
+      "gerekce": "Gazlar normal koşullarda yalıtkandır. Çok büyük potansiyel farkta iyonlaşan hava elektron ve iyonlarla akımı iletir."
+    },
+    {
+      "id": "g10-elektrik-elektrik-akimi-dy7",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g10-elektrik-elektrik-akimi-dy7",
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.10.3.2"
+      ],
+      "verified": true,
+      "story": "Bir telin akım–zaman grafiğinde akım, 0–4 s aralığında 2 A'den 6 A'e doğrusal olarak artıyor.",
+      "ifadeler": [
+        {
+          "ifade": "0–4 s aralığında kesitten geçen yük 16 C'dir.",
+          "dogru": true,
+          "gerekce": "Alan yamuk: (2 A + 6 A) / 2 · 4 s = 16 C."
+        },
+        {
+          "ifade": "Bu aralıktaki ortalama akım 6 A'dir.",
+          "dogru": false,
+          "gerekce": "Ortalama akım 16 C / 4 s = 4 A'dir; 6 A son değerdir."
+        }
+      ]
+    },
+    {
+      "id": "g10-elektrik-elektrik-akimi-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:akim-kavrami"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.2"
+      ],
+      "verified": true,
+      "stem": "Bir telin kesitinden 8 dakikada 960 C yük geçiyor ve akım bu sürede sabit kalıyor. Akım yönü, + yüklerin hareket yönü olarak kabul ediliyor. Akımı bulun ve metal telde elektronların hareket yönünü akım yönüyle ilişkilendirerek yazın.",
+      "ornekYanit": "8 dk = 480 s. *I* = *q* / Δ*t* = 960 C / 480 s = 2 A. Elektronlar akım yönünün tersine hareket eder.",
+      "puanlama": [
+        {
+          "olcut": "Süre ile yük birimlerini tutarlı kullanır (8 dk = 480 s).",
+          "puan": 1
+        },
+        {
+          "olcut": "*I* = *q* / Δ*t* bağıntısını kurar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Akımı 2 A olarak bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Elektronların akım yönüne zıt yönde hareket ettiğini yazar.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "960/(8*60)",
+        "expected": 2
+      }
+    },
+    {
+      "id": "g10-elektrik-elektrik-akimi-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:grafik-ve-iletim"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.2"
+      ],
+      "verified": true,
+      "stem": "Bir iletkenin kesitinden geçen toplam yük 20 s boyunca kaydediliyor; yük–zaman grafiği şekildeki gibidir. 0–10 s aralığındaki akımı bulun, 10–20 s aralığında akım olup olmadığını nedeniyle yazın ve 0–20 s aralığındaki ortalama akımı hesaplayın.",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Zaman (s)",
+        "yLabel": "Yük (C)",
+        "series": [
+          {
+            "name": "*q*",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                10,
+                30
+              ],
+              [
+                20,
+                30
+              ]
+            ]
+          }
+        ],
+        "xStep": 5,
+        "yStep": 10,
+        "shadeArea": false
+      },
+      "ornekYanit": "Eğim akımı verir: 0–10 s aralığında *I* = 30 C / 10 s = 3 A. 10–20 s aralığında yük değişmediği için akım yoktur. Toplam yük 30 C'dur; ortalama akım 30 C / 20 s = 1,5 A.",
+      "puanlama": [
+        {
+          "olcut": "0–10 s aralığındaki akımı eğimden 3 A bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "10–20 s aralığında yük değişmediği için akımın olmadığını yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "0–20 s aralığında toplam yükü 30 C olarak okur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Ortalama akımı 30 C / 20 s = 1,5 A bulur.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "30/20",
+        "expected": 1.5
+      }
+    },
+    {
+      "id": "g10-elektrik-elektrik-akimi-au3",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.10.3.2"
+      ],
+      "verified": true,
+      "stem": "Bir telefon şarj kablosunda akım, ilk 30 saniye boyunca 0,4 A, sonraki 30 saniye boyunca 1,2 A değerinde sabit kalıyor. 60 s'de kesitten geçen toplam yükü ve bu sürenin ortalama akımını bulun.",
+      "ornekYanit": "İlk 30 s: *q*₁ = 0,4 A · 30 s = 12 C. Sonraki 30 s: *q*₂ = 1,2 A · 30 s = 36 C. Toplam yük 48 C. Ortalama akım = 48 C / 60 s = 0,8 A.",
+      "puanlama": [
+        {
+          "olcut": "İlk aralığın yükünü 0,4 A · 30 s = 12 C bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "İkinci aralığın yükünü 1,2 A · 30 s = 36 C bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Toplam yükü 48 C bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Ortalama akımı toplam yük / toplam süre ile 0,8 A bulur.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "(0.4*30+1.2*30)/60",
+        "expected": 0.8
+      }
+    },
+    {
+      "id": "g10-elektrik-elektrik-akimi-au4",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.10.3.2"
+      ],
+      "verified": true,
+      "stem": "Bir çözeltinin kesitinden 5 s'de sağa doğru 20 C pozitif iyon, aynı sürede sola doğru 10 C negatif iyon geçiyor. Akım yönü, + yüklerin hareket yönü olarak kabul ediliyor. Çözeltideki akımın yönünü ve büyüklüğünü bulun.",
+      "ornekYanit": "Pozitif iyonların sağa hareketi sağa doğru akımdır. Negatif iyonların sola hareketi de sağa doğru akım oluşturur. İki katkı toplanır: 20 C + 10 C = 30 C. *I* = 30 C / 5 s = 6 A, sağa doğru.",
+      "puanlama": [
+        {
+          "olcut": "Pozitif iyonların sağa hareketinin sağa doğru akım oluşturduğunu yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Negatif iyonların sola hareketinin sağa doğru akım oluşturduğunu yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "İki iyon türünün yüklerini toplayarak 30 C bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Akımı 30 C / 5 s = 6 A olarak bulur.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "(20+10)/5",
+        "expected": 6
+      }
+    }
+  ]
+}

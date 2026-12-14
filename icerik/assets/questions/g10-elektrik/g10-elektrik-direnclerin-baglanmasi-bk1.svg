@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-170 -88 796 468" width="796" height="468" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="-170" y="-88" width="796" height="468" fill="#FFFFFF"/>
+<polyline points="0,0 600,0" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0,320 600,320" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0,0 0,320" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="600,0 600,320" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="275,0 275,150" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="515,0 515,150" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="275,0 515,0" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="275,150 515,150" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="275" cy="0" r="8" fill="#151B26"/>
+<circle cx="515" cy="0" r="8" fill="#151B26"/>
+<rect x="60" y="-19" width="110" height="38" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<text x="115" y="-32" font-size="40" text-anchor="middle" fill="#151B26">10 Ω</text>
+<rect x="340" y="-19" width="110" height="38" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<text x="395" y="-32" font-size="40" text-anchor="middle" fill="#151B26">20 Ω</text>
+<rect x="347" y="144" width="96" height="12" fill="#FFFFFF"/>
+<circle cx="350" cy="150" r="7" fill="#151B26"/><circle cx="440" cy="150" r="7" fill="#151B26"/>
+<line x1="350" y1="150" x2="433" y2="108" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<text x="390" y="90" font-size="40" text-anchor="middle" fill="#151B26">S</text>
+<circle cx="300" cy="320" r="36" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<text x="300" y="333" font-size="40" text-anchor="middle" fill="#151B26">A</text>
+<rect x="-37" y="146" width="74" height="28" fill="#FFFFFF"/>
+<line x1="-35" y1="152" x2="35" y2="152" stroke="#151B26" stroke-width="4"/>
+<line x1="-18" y1="168" x2="18" y2="168" stroke="#151B26" stroke-width="11"/>
+<text x="51" y="144" font-size="34" text-anchor="middle" fill="#151B26" font-weight="700">+</text>
+<text x="-50" y="175" font-size="40" text-anchor="end" fill="#151B26">30 V</text>
+</svg>

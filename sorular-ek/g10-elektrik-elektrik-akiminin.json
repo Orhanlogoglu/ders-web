@@ -1,0 +1,277 @@
+{
+  "konu": "g10-elektrik-elektrik-akiminin",
+  "sorular": [
+    {
+      "id": "g10-elektrik-elektrik-akiminin-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g10-elektrik-elektrik-akiminin-dy1",
+        "alt:vucut-ve-akim"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.6"
+      ],
+      "verified": true,
+      "story": "İç direnci önemsiz 220 V'luk şebekeye dokunan bir kişinin vücut direnci, örnek değer olarak kuru deride 100 000 Ω, ıslak deride 1000 Ω alınıyor.",
+      "ifadeler": [
+        {
+          "ifade": "Kuru elle dokunulduğunda vücuttan geçen akım 2,2 mA'dir.",
+          "dogru": true,
+          "gerekce": "*I* = *V* / *R* = 220 V / 100 000 Ω = 0,0022 A = 2,2 mA."
+        },
+        {
+          "ifade": "Islak elle dokunulduğunda vücuttan geçen akım 2,2 A'dir.",
+          "dogru": false,
+          "gerekce": "*I* = 220 V / 1000 Ω = 0,22 A = 220 mA. Akım amper cinsinden 0,22 A'dir; 2,2 A değildir."
+        },
+        {
+          "ifade": "Islak deriden geçen akım, kuru deriden geçen akımın 100 katıdır.",
+          "dogru": true,
+          "gerekce": "Potansiyel fark eşit olduğunda akım dirençle ters orantılıdır; direnç 100 kat küçük olduğundan akım 100 kat büyüktür (220 mA / 2,2 mA = 100)."
+        }
+      ]
+    },
+    {
+      "id": "g10-elektrik-elektrik-akiminin-dy2",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:kablo-ve-sigorta"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.3.6"
+      ],
+      "verified": true,
+      "story": "Üç özdeş cihaz 220 V'luk bir çoklu prize paralel bağlıdır; her cihaz tek başına çalışırken 5 A akım çeker. Çoklu prizin kablosu en çok 16 A taşıyacak biçimde yapılmıştır.",
+      "ifade": "Üç cihaz birlikte çalışırken çoklu prizin kablosundan geçen akım 5 A'dir.",
+      "dogru": false,
+      "gerekce": "Paralel kollarda ana kol akımı kol akımlarının toplamıdır: 5 A + 5 A + 5 A = 15 A. Kablodan 5 A değil, 15 A geçer."
+    },
+    {
+      "id": "g10-elektrik-elektrik-akiminin-dy3",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:kablo-ve-sigorta"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.6"
+      ],
+      "verified": true,
+      "story": "Bir evde 16 A'lik sigorta ve üzerinde 30 mA yazan bir kaçak akım rölesi vardır. Hatalı bir cihaza ıslak elle dokunan bir kişinin vücudundan toprağa 40 mA akım kaçar; hattın toplam akımı 3 A'dir.",
+      "ifade": "Kaçak akım rölesi devreyi keser.",
+      "dogru": true,
+      "gerekce": "Röle giden ve dönen akım arasındaki farka bakar. Toprağa kaçan 40 mA, 30 mA sınırını aşar; röle devreyi keser. Sigorta ise toplam akım 3 A olduğundan kesmez."
+    },
+    {
+      "id": "g10-elektrik-elektrik-akiminin-dy4",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:kablo-ve-sigorta"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.3.6"
+      ],
+      "verified": true,
+      "story": "Mutfak hattındaki sigorta sık sık atıyor ve Hakan, sigortanın yerine kalın bir tel bağlamayı düşünüyor.",
+      "ifade": "Sigortanın yerine kalın tel bağlamak, aşırı akımın kablolara zarar vermesini önler.",
+      "dogru": false,
+      "gerekce": "Sigorta belirli bir akımın üzerinde devreyi keser. Yerine tel bağlanırsa koruma ortadan kalkar; aşırı akım kabloları ısıtarak yangına yol açabilir."
+    },
+    {
+      "id": "g10-elektrik-elektrik-akiminin-dy5",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g10-elektrik-elektrik-akiminin-dy5",
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.6"
+      ],
+      "verified": true,
+      "story": "Bir çoklu prize 9 A çeken su ısıtıcısı ve 9 A çeken ütü paralel takılıyor; prizin hattı 16 A'lik sigortayla korunuyor.",
+      "ifadeler": [
+        {
+          "ifade": "Çoklu prizin kablosundan geçen toplam akım 18 A'dir.",
+          "dogru": true,
+          "gerekce": "Paralel kollarda ana kol akımı toplanır: 9 A + 9 A = 18 A."
+        },
+        {
+          "ifade": "Ütü çıkarılırsa kalan su ısıtıcısının akımı bile 16 A'i aşar.",
+          "dogru": false,
+          "gerekce": "Ütü çıkarılırsa hattan yalnız su ısıtıcısının akımı, yani 9 A geçer; bu değer 16 A'in altındadır."
+        },
+        {
+          "ifade": "Toplam akım 16 A'i aştığı için sigortanın devreyi kesmesi gerekir.",
+          "dogru": true,
+          "gerekce": "18 A, sigortanın 16 A sınırından büyüktür; sigorta aşırı akımda devreyi keser."
+        }
+      ]
+    },
+    {
+      "id": "g10-elektrik-elektrik-akiminin-dy6",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.6"
+      ],
+      "verified": true,
+      "story": "Bir kuş, iki ayağı da aynı tele değecek biçimde yüksek gerilim hattının üzerinde duruyor ve çarpılmıyor.",
+      "ifade": "Kuşun telde durabilmesi, telin insan için de güvenli olduğunu gösterir.",
+      "dogru": false,
+      "gerekce": "Kuşun iki ayağı aynı teldedir; aralarında potansiyel fark yoktur ve vücudundan akım geçmez. Yere ya da başka bir tele de değen bir insanın vücudunda potansiyel fark oluşur; tel güvenli değildir."
+    },
+    {
+      "id": "g10-elektrik-elektrik-akiminin-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:vucut-ve-akim"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.6"
+      ],
+      "verified": true,
+      "stem": "İç direnci önemsiz 220 V'luk şebekeye dokunan bir kişinin vücut direnci, örnek değer olarak kuru deride 100 000 Ω, ıslak deride 1000 Ω alınıyor.\na) Kuru elle dokunulduğunda vücuttan geçen akımı mA cinsinden bulunuz.\nb) Islak elle dokunulduğunda vücuttan geçen akımı mA cinsinden bulunuz.\nc) Islak elle dokunulduğunda akımın daha büyük olmasının nedenini direnç ve Ohm yasasıyla açıklayınız.",
+      "ornekYanit": "a) *I* = *V* / *R* = 220 V / 100 000 Ω = 0,0022 A = 2,2 mA.\nb) *I* = 220 V / 1000 Ω = 0,22 A = 220 mA.\nc) Islak derinin direnci kuru derininkinden küçüktür; potansiyel fark aynı olduğunda *I* = *V* / *R* gereği direnç küçüldükçe akım büyür.",
+      "puanlama": [
+        {
+          "olcut": "Kuru elle akımı 2,2 mA (0,0022 A) olarak bulur.",
+          "puan": 2
+        },
+        {
+          "olcut": "Islak elle akımı 220 mA (0,22 A) olarak bulur.",
+          "puan": 2
+        },
+        {
+          "olcut": "Islak derinin direncinin küçük olması nedeniyle, *I* = *V* / *R* gereği akımın büyük olduğunu yazar.",
+          "puan": 2
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "220/1000*1000",
+        "expected": 220
+      }
+    },
+    {
+      "id": "g10-elektrik-elektrik-akiminin-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:kablo-ve-sigorta"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.6"
+      ],
+      "verified": true,
+      "stem": "220 V'luk bir çoklu prizin kablosu en çok 16 A akım taşıyacak biçimde yapılmıştır. Prize paralel olarak 7 A çeken bir ısıtıcı, 6 A çeken bir ütü ve 5 A çeken bir çay makinesi takılıp üçü birlikte çalıştırılıyor.\na) Kablodan geçen toplam akımı bulunuz.\nb) Bu durumda kablo için ne beklenir? Nedenini yazınız.\nc) Tehlikeyi gidermek için uygulanabilecek bir önlem yazınız.",
+      "ornekYanit": "a) Paralel kollarda ana kol akımı toplanır: 7 A + 6 A + 5 A = 18 A.\nb) 18 A, kablonun 16 A sınırından büyüktür; kablo aşırı ısınır ve yangın tehlikesi doğar.\nc) Cihazlar farklı prizlere dağıtılabilir ya da aynı anda çalıştırılmayabilir.",
+      "puanlama": [
+        {
+          "olcut": "Toplam akımı 18 A olarak bulur.",
+          "puan": 2
+        },
+        {
+          "olcut": "Toplam akımın 16 A sınırını aştığını belirtir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Kablonun aşırı ısınacağını ya da yangın tehlikesi doğacağını yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Uygun bir önlem yazar (cihazları farklı prizlere dağıtmak, aynı anda çalıştırmamak gibi).",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "7+6+5",
+        "expected": 18
+      }
+    },
+    {
+      "id": "g10-elektrik-elektrik-akiminin-au3",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.10.3.6"
+      ],
+      "verified": true,
+      "stem": "Kaynağın potansiyel farkı 36 V'tur ve akım, bir kişinin vücudundan toprağa geçmektedir. Vücut direnci örnek değer olarak kuru deride 100 000 Ω, ıslak deride 1000 Ω alınıyor. Üzerinde 30 mA yazan bir kaçak akım rölesi, akımın bir kısmı toprağa kaçtığında bu değere ulaşınca devreyi keser.\na) Islak ve kuru deri için vücuttan geçen akımları mA cinsinden bulunuz.\nb) Hangi durumda akımın röle sınırını aştığını ve bu durumda rölenin ne yapacağını yazınız.",
+      "ornekYanit": "a) Islak deride *I* = 36 V / 1000 Ω = 0,036 A = 36 mA; kuru deride *I* = 36 V / 100 000 Ω = 0,00036 A = 0,36 mA.\nb) Islak deride akım 36 mA olup 30 mA sınırını aşar; kaçak akım rölesi devreyi keser. Kuru deride 0,36 mA sınırın altındadır.",
+      "puanlama": [
+        {
+          "olcut": "Islak deride akımı 36 mA olarak bulur.",
+          "puan": 2
+        },
+        {
+          "olcut": "Kuru deride akımı 0,36 mA olarak bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Islak deride akımın 30 mA sınırını aştığını belirtir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Bu durumda kaçak akım rölesinin devreyi keseceğini yazar.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "36/1000*1000",
+        "expected": 36
+      }
+    },
+    {
+      "id": "g10-elektrik-elektrik-akiminin-au4",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.6"
+      ],
+      "verified": true,
+      "stem": "Bir evin elektrik tesisatında sigorta ve kaçak akım rölesi birlikte bulunuyor. Bu iki düzeneği neyi izledikleri ve neyi korudukları bakımından karşılaştırınız; sonra birbirinin yerine geçip geçemeyeceklerini yazınız.",
+      "ornekYanit": "Sigorta devreden geçen toplam akımı izler ve kabloları aşırı akımdan korur. Kaçak akım rölesi giden ve dönen akım arasındaki farkı izler ve insanı elektrik çarpmasına karşı korur. İki düzenek farklı büyüklükleri izlediği için birbirinin yerine geçemez; birlikte kullanılır.",
+      "puanlama": [
+        {
+          "olcut": "Sigortanın devreden geçen toplam akımı izlediğini yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Kaçak akım rölesinin giden ve dönen akım arasındaki farkı izlediğini yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Sigortanın kabloları aşırı akıma karşı koruduğunu yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Kaçak akım rölesinin insanı çarpmaya karşı koruduğunu yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "İkisinin birbirinin yerine geçemeyeceğini, birlikte kullanıldığını belirtir.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    }
+  ]
+}

@@ -1,0 +1,274 @@
+{
+  "konu": "g10-elektrik-topraklamanin-onemi",
+  "sorular": [
+    {
+      "id": "g10-elektrik-topraklamanin-onemi-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g10-elektrik-topraklamanin-onemi-dy1",
+        "alt:topraklama-nedir"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.7"
+      ],
+      "verified": true,
+      "story": "Kaçaklı bir cihazın gövdesine dokunan kişinin vücut direnci 1800 Ω, kaçağın direnci 400 Ω ve kaynağın potansiyel farkı 220 V'tur; cihaz topraklı değildir. Değerler örnek değerlerdir.",
+      "ifadeler": [
+        {
+          "ifade": "Kişiden geçen akım 100 mA'dir.",
+          "dogru": true,
+          "gerekce": "Kaçak ile kişi seri bağlıdır: *R*ₑₛ = 400 Ω + 1800 Ω = 2200 Ω; *I* = 220 V / 2200 Ω = 0,1 A = 100 mA."
+        },
+        {
+          "ifade": "Cihaz direnci 2 Ω olan bir telle topraklanırsa kişiden geçen akım artar.",
+          "dogru": false,
+          "gerekce": "Topraklama teli kaçak akıma küçük dirençli bir yol sağlar; kişiden geçen akım yaklaşık 0,6 mA'e düşer, artmaz."
+        },
+        {
+          "ifade": "Topraklanmamış durumdaki akım, yaklaşık 50 mA olan tehlikeli sınırın üstündedir.",
+          "dogru": true,
+          "gerekce": "100 mA, yaklaşık 50 mA'lik sınırdan büyüktür; ölümcül olabilir."
+        }
+      ]
+    },
+    {
+      "id": "g10-elektrik-topraklamanin-onemi-dy2",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:direnc-ve-turler"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.3.7"
+      ],
+      "verified": true,
+      "ifade": "Topraklama telinin direnci büyük seçilirse kaçak akımın daha büyük kısmı telden geçer.",
+      "dogru": false,
+      "gerekce": "Paralel kollarda akım dirençle ters orantılı paylaşılır. Telin direnci büyürse akımın daha büyük kısmı kişiye kayar; bu yüzden telin direnci çok küçük olmalıdır."
+    },
+    {
+      "id": "g10-elektrik-topraklamanin-onemi-dy3",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:direnc-ve-turler"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.7"
+      ],
+      "verified": true,
+      "story": "Kaçaklı bir cihazda gövdeden toprağa giden akım iki paralel yola ayrılıyor: direnci 4 Ω olan topraklama teli ve direnci 2000 Ω olan kişi.",
+      "ifade": "Telden geçen akım, kişiden geçen akımın 500 katıdır.",
+      "dogru": true,
+      "gerekce": "İki kolun uçları arasındaki potansiyel fark eşittir; akım dirençle ters orantılıdır: 2000 Ω / 4 Ω = 500."
+    },
+    {
+      "id": "g10-elektrik-topraklamanin-onemi-dy4",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:direnc-ve-turler"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.3.7"
+      ],
+      "verified": true,
+      "ifade": "Paratoner, yıldırımın düşmesini engeller.",
+      "dogru": false,
+      "gerekce": "Paratoner yıldırımı engellemez; yıldırımın akımını binanın dışından, küçük dirençli bir iletkenle toprağa iletir."
+    },
+    {
+      "id": "g10-elektrik-topraklamanin-onemi-dy5",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g10-elektrik-topraklamanin-onemi-dy5",
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.7"
+      ],
+      "verified": true,
+      "story": "Bir evde faz hattından giren akım 5,00 A, nötr hattından dönen akım 4,96 A'dir. Panoda 30 mA eşikli bir kaçak akım rölesi ve 16 A'lik bir sigorta bulunuyor.",
+      "ifadeler": [
+        {
+          "ifade": "Toprağa kaçan akım 40 mA'dir.",
+          "dogru": true,
+          "gerekce": "Kaçak akım, giden ve dönen akımın farkıdır: 5,00 A − 4,96 A = 0,04 A = 40 mA."
+        },
+        {
+          "ifade": "Kaçak akım rölesi devreyi keser.",
+          "dogru": true,
+          "gerekce": "Kaçak akım 40 mA'dir ve rölenin 30 mA eşiğini aşar; röle devreyi keser."
+        },
+        {
+          "ifade": "Sigorta, toplam akım 16 A'in altında olduğu hâlde devreyi keser.",
+          "dogru": false,
+          "gerekce": "Sigorta toplam akım 16 A sınırını aşınca keser. Toplam akım yaklaşık 5 A olduğundan sigorta devreyi kesmez."
+        }
+      ]
+    },
+    {
+      "id": "g10-elektrik-topraklamanin-onemi-dy6",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.7"
+      ],
+      "verified": true,
+      "ifade": "Toprak hattı, normal çalışmada da cihazın akımını taşıyan dönüş yoludur.",
+      "dogru": false,
+      "gerekce": "Normal çalışmada akımın dönüş yolu nötr hattıdır. Toprak hattı normal çalışmada akım taşımaz; gövdeye kaçak olduğunda akımı toprağa taşır."
+    },
+    {
+      "id": "g10-elektrik-topraklamanin-onemi-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:topraklama-nedir"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.7"
+      ],
+      "verified": true,
+      "stem": "Topraksız bir cihazda kaçak vardır. Kaçağın direnci 200 Ω, gövdeye dokunan ve ayakları toprakla temas eden kişinin vücut direnci 2000 Ω, kaynağın potansiyel farkı 220 V'tur. Kaçak ile kişi seri bağlı kabul edilecek: akım kaynaktan kaçak üzerinden gövdeye, oradan kişiden geçerek toprağa gider. Kaynak ideal alınacaktır.\na) Kişiden geçen akımı mA cinsinden bulun.\nb) Yaklaşık 50 mA'in üstündeki akımlar ölümcül olabilir. Bulduğunuz akımı bu sınırla karşılaştırın.",
+      "ornekYanit": "a) Kaçak ile kişi seri olduğundan *R*ₑₛ = 200 Ω + 2000 Ω = 2200 Ω. *I* = *V* / *R* = 220 V / 2200 Ω = 0,1 A = 100 mA.\nb) 100 mA, yaklaşık 50 mA'lik sınırdan büyüktür.",
+      "puanlama": [
+        {
+          "olcut": "Kaçak ile kişinin seri olduğunu belirterek dirençlerini toplar (2200 Ω).",
+          "puan": 1
+        },
+        {
+          "olcut": "Akımı *I* = *V* / *R* bağıntısıyla hesaplar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Sonucu 100 mA (0,1 A) olarak bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Akımın yaklaşık 50 mA'lik sınırdan büyük olduğunu belirtir.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "220/(200+2000)*1000",
+        "expected": 100
+      }
+    },
+    {
+      "id": "g10-elektrik-topraklamanin-onemi-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:direnc-ve-turler"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.10.3.7"
+      ],
+      "verified": true,
+      "stem": "Topraklı bir cihazda kaçak vardır. Kaçağın direnci 38 Ω, topraklama telinin direnci 6 Ω, gövdeye dokunan ve ayakları toprakla temas eden kişinin vücut direnci 2500 Ω, kaynağın potansiyel farkı 220 V'tur; kaynak ideal alınacaktır. Gövdeden toprağa giden akım, tel ile kişi arasında paylaşılır. Kişiye ayrılan akım toplam akıma göre çok küçük olduğundan toplam akım, kaçak ile telin seri toplamıyla bulunacak; kişiden geçen akım ise gövde ile toprak arasındaki potansiyel farkından hesaplanacaktır.\na) Toplam akımı bulun.\nb) Gövde ile toprak arasındaki potansiyel farkı bulun.\nc) Kişiden geçen akımı mA cinsinden bulun.\nd) Telin direnci 6 Ω'dan çok daha küçük olsaydı kişiden geçen akım nasıl değişirdi? Nedenini yazın.",
+      "ornekYanit": "a) *I*ₐₙₐ = 220 V / (38 Ω + 6 Ω) = 5 A.\nb) Gövde ile toprak arasındaki potansiyel fark, telin uçlarındaki potansiyel farktır: 5 A · 6 Ω = 30 V.\nc) Kişiden geçen akım: 30 V / 2500 Ω = 0,012 A = 12 mA.\nd) Kişiden geçen akım azalırdı; çünkü tel küçük dirençli olunca gövde ile toprak arasındaki potansiyel fark küçülür.",
+      "puanlama": [
+        {
+          "olcut": "Kaçak ile teli seri sayıp toplam akımı 5 A bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Gövde ile toprak arasındaki potansiyel farkı 30 V bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Kişiden geçen akımı 30 V / 2500 Ω ile 12 mA bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Telin direnci çok küçülürse kişiden geçen akımın azalacağını, gövde ile toprak arasındaki potansiyel farkın küçülmesiyle gerekçelendirir.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "220/(38+6)*6/2500*1000",
+        "expected": 12
+      }
+    },
+    {
+      "id": "g10-elektrik-topraklamanin-onemi-au3",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.7"
+      ],
+      "verified": true,
+      "stem": "Bir evin panosunda 30 mA eşikli kaçak akım rölesi ve 16 A'lik sigorta vardır. Bir cihaz çalışırken faz hattından giren akım 7,20 A, nötr hattından dönen akım 7,14 A ölçülüyor; aradaki fark toprağa kaçıyor. Röle, giden ve dönen akımın farkı eşiği aşınca devreyi keser; sigorta ise toplam akım 16 A'i aşınca keser.\na) Toprağa kaçan akım kaç mA'dir?\nb) Röle devreyi keser mi? Nedenini yazın.\nc) Sigorta devreyi keser mi? Nedenini yazın.",
+      "ornekYanit": "a) Kaçak akım giden ve dönen akımın farkıdır: 7,20 A − 7,14 A = 0,06 A = 60 mA.\nb) 60 mA, rölenin 30 mA eşiğini aştığından röle devreyi keser.\nc) Toplam akım yaklaşık 7,2 A'dir ve sigortanın 16 A sınırının altındadır; sigorta devreyi kesmez.",
+      "puanlama": [
+        {
+          "olcut": "Kaçak akımı giden ve dönen akımın farkı olarak ele alır.",
+          "puan": 1
+        },
+        {
+          "olcut": "Farkı 0,06 A = 60 mA olarak bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "60 mA'in 30 mA eşiğini aştığını belirterek rölenin devreyi keseceğini söyler.",
+          "puan": 1
+        },
+        {
+          "olcut": "Toplam akımın 16 A'in altında olduğunu belirterek sigortanın devreyi kesmeyeceğini söyler.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "(7.20-7.14)*1000",
+        "expected": 60
+      }
+    },
+    {
+      "id": "g10-elektrik-topraklamanin-onemi-au4",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.7"
+      ],
+      "verified": true,
+      "stem": "Bir öğrenci, “Nötr hattı zaten devreyi tamamlıyor; toprak hattı gereksizdir” diyor.\na) Normal çalışmada ve gövdeye kaçak olduğunda nötr hattı ile toprak hattının görevlerini karşılaştırın.\nb) Topraklama hattı olmayan bir prize metal gövdeli bir fırın takılıyor ve içindeki faz teli gövdeye değiyor. Ayakları toprakla temas eden bir kişi gövdeye dokunursa ne olur?",
+      "ornekYanit": "a) Nötr hattı, normal çalışmada akımın dönüş yoludur. Toprak hattı normal çalışmada akım taşımaz; gövdeye kaçak olduğunda akımı toprağa taşır.\nb) Topraklama olmadığı için gövde şebeke geriliminde kalır. Dokunan kişi akımın toprağa gittiği yol olur ve vücudundan tehlikeli bir akım geçebilir.",
+      "puanlama": [
+        {
+          "olcut": "Nötr hattının normal çalışmada akımın dönüş yolu olduğunu belirtir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Toprak hattının normal çalışmada akım taşımadığını, kaçak olduğunda akımı toprağa taşıdığını belirtir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Topraklama olmadığında gövdenin şebeke geriliminde kaldığını belirtir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Dokunan kişinin vücudundan toprağa akım geçebileceğini belirtir.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    }
+  ]
+}

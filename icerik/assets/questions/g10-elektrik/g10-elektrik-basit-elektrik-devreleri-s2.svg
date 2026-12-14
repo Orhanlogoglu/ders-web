@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 465" width="900" height="465" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="465" fill="#FFFFFF"/>
+<polyline points="150,100 740,100 740,380 150,380 150,100" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="147" y="233" width="6" height="10.5" fill="#FFFFFF"/>
+<line x1="116" y1="231" x2="184" y2="231" stroke="#151B26" stroke-width="4" stroke-linecap="butt"/>
+<line x1="132" y1="249" x2="168" y2="249" stroke="#151B26" stroke-width="11" stroke-linecap="butt"/>
+<text x="202" y="228" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">+</text>
+<circle cx="740" cy="260" r="32" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<line x1="717.37" y1="237.37" x2="762.63" y2="282.63" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<line x1="717.37" y1="282.63" x2="762.63" y2="237.37" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<circle cx="445" cy="100" r="7" fill="#151B26"/>
+<circle cx="740" cy="170" r="7" fill="#151B26"/>
+<circle cx="445" cy="380" r="7" fill="#151B26"/>
+<text x="445" y="62" font-size="38" text-anchor="middle" fill="#151B26">K</text>
+<text x="778" y="182" font-size="38" text-anchor="start" fill="#151B26">L</text>
+<text x="445" y="440" font-size="38" text-anchor="middle" fill="#151B26">M</text>
+<text x="110" y="255" font-size="38" text-anchor="end" fill="#151B26">Pil</text>
+<text x="690" y="272" font-size="38" text-anchor="end" fill="#151B26">Lamba</text>
+</svg>

@@ -1,0 +1,259 @@
+{
+  "konu": "g10-elektrik-direnclerin-baglanmasi",
+  "sorular": [
+    {
+      "id": "g10-elektrik-direnclerin-baglanmasi-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g10-elektrik-direnclerin-baglanmasi-dy1",
+        "alt:seri-ve-paralel"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.3.4"
+      ],
+      "verified": true,
+      "story": "İç direnci önemsiz, potansiyel farkı 18 V olan bir üretece 6 Ω ve 12 Ω'luk iki direnç seri bağlanıyor.",
+      "ifadeler": [
+        {
+          "ifade": "Devrenin eşdeğer direnci 18 Ω'dur.",
+          "dogru": true,
+          "gerekce": "Seri bağlamada eşdeğer direnç dirençlerin toplamıdır: 6 Ω + 12 Ω = 18 Ω."
+        },
+        {
+          "ifade": "Devreden geçen akım 1 A'dir.",
+          "dogru": true,
+          "gerekce": "*I* = *V* / *R*ₑₛ = 18 V / 18 Ω = 1 A."
+        },
+        {
+          "ifade": "12 Ω'luk direncin uçları arasındaki potansiyel fark 9 V'tur.",
+          "dogru": false,
+          "gerekce": "Seride potansiyel fark dirençlerle orantılı paylaşılır: *V* = *I*·*R* = 1 A · 12 Ω = 12 V. Potansiyel fark iki dirençte eşit paylaşılmaz."
+        }
+      ]
+    },
+    {
+      "id": "g10-elektrik-direnclerin-baglanmasi-dy2",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:birlesik-ve-kisa-devre"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.4"
+      ],
+      "verified": true,
+      "story": "Özdeş K ve L lambaları iç direnci önemsiz bir üretece seri bağlıdır; lambaların dirençleri sabittir ve bir lambanın parlaklığı, üzerinden geçen akım arttıkça artar. L'nin iki ucu direnci önemsiz bir telle birleştiriliyor.",
+      "ifade": "K lambasının parlaklığı artar.",
+      "dogru": true,
+      "gerekce": "L kısa devre olur ve söner. Eşdeğer direnç 2*R*'den *R*'ye iner, ana kol akımı 2 katına çıkar; K daha parlak yanar."
+    },
+    {
+      "id": "g10-elektrik-direnclerin-baglanmasi-dy3",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:birlesik-ve-kisa-devre"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.4"
+      ],
+      "verified": true,
+      "story": "İç direnci önemsiz 20 V'luk bir üretece 4 Ω'luk bir direnç ana kolda olacak biçimde, birbirine paralel iki özdeş 12 Ω'luk direnç bağlanıyor.",
+      "ifade": "12 Ω'luk dirençlerin her birinden 2 A akım geçer.",
+      "dogru": false,
+      "gerekce": "Paralel kısmın eşdeğer direnci 6 Ω'dur; *R*ₑₛ = 4 Ω + 6 Ω = 10 Ω ve ana kol akımı 2 A'dir. Bu akım iki özdeş kola eşit bölünür; her birinden 1 A geçer."
+    },
+    {
+      "id": "g10-elektrik-direnclerin-baglanmasi-dy4",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:birlesik-ve-kisa-devre"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.4"
+      ],
+      "verified": true,
+      "story": "İç direnci önemsiz bir üretece 5 Ω ve 10 Ω'luk iki direnç seri bağlıdır. İdeal bir ampermetre 5 Ω'luk dirence paralel bağlanıyor.",
+      "ifade": "5 Ω'luk dirençten geçen akım artar.",
+      "dogru": false,
+      "gerekce": "İdeal ampermetrenin direnci sıfırdır; 5 Ω'luk direnç kısa devre olur, uçları arasında potansiyel fark kalmaz ve ondan akım geçmez. Akımın tamamı ampermetreden geçer."
+    },
+    {
+      "id": "g10-elektrik-direnclerin-baglanmasi-dy5",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g10-elektrik-direnclerin-baglanmasi-dy5",
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.4"
+      ],
+      "verified": true,
+      "story": "Bir evde ütü, su ısıtıcısı ve çay makinesi aynı prize paralel bağlıdır. Şebekenin potansiyel farkı 220 V'ta sabit kabul ediliyor.",
+      "ifadeler": [
+        {
+          "ifade": "Her cihazın uçları arasındaki potansiyel fark 220 V'tur.",
+          "dogru": true,
+          "gerekce": "Paralel bağlı kolların uçları aynı iki noktaya bağlıdır; her koldaki potansiyel fark şebekenin potansiyel farkına eşittir."
+        },
+        {
+          "ifade": "Çay makinesi prizden çıkarılırsa ütüden geçen akım azalır.",
+          "dogru": false,
+          "gerekce": "Ütünün kolunun uçları arasındaki potansiyel fark yine 220 V'tur; ütüden geçen akım *V* / *R* ile bulunur ve çay makinesinin kolundan bağımsızdır. Yalnız ana kol akımı azalır."
+        },
+        {
+          "ifade": "Prize yeni bir cihaz paralel eklenirse ana koldan geçen akım artar.",
+          "dogru": true,
+          "gerekce": "Yeni kol akıma ek bir yol açar; eşdeğer direnç küçülür ve potansiyel fark sabit olduğundan ana kol akımı artar."
+        }
+      ]
+    },
+    {
+      "id": "g10-elektrik-direnclerin-baglanmasi-dy6",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.3.4"
+      ],
+      "verified": true,
+      "story": "Bir devrede 8 Ω ve 24 Ω'luk iki direnç birbirine paralel bağlanıyor.",
+      "ifade": "Paralel bağlı bu iki direncin eşdeğer direnci 16 Ω'dur.",
+      "dogru": false,
+      "gerekce": "*R*ₑₛ = 8 Ω · 24 Ω / (8 Ω + 24 Ω) = 6 Ω. 16 Ω iki direncin ortalamasıdır; paralel eşdeğer direnç en küçük dirençten (8 Ω) de küçüktür."
+    },
+    {
+      "id": "g10-elektrik-direnclerin-baglanmasi-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:seri-ve-paralel"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.4"
+      ],
+      "verified": true,
+      "stem": "İç direnci önemsiz 24 V'luk bir üretece 4 Ω ve 8 Ω'luk iki direnç birbirine seri bağlanıyor.\na) Devrenin eşdeğer direncini bulunuz.\nb) Ana koldan geçen akımı bulunuz.\nc) 8 Ω'luk direncin uçları arasındaki potansiyel farkı bulunuz.",
+      "ornekYanit": "a) *R*ₑₛ = 4 Ω + 8 Ω = 12 Ω.\nb) *I* = *V* / *R*ₑₛ = 24 V / 12 Ω = 2 A.\nc) *V* = *I*·*R* = 2 A · 8 Ω = 16 V.",
+      "puanlama": [
+        {
+          "olcut": "Eşdeğer direnci 12 Ω olarak bulur.",
+          "puan": 2
+        },
+        {
+          "olcut": "Ana kol akımını 2 A olarak bulur.",
+          "puan": 2
+        },
+        {
+          "olcut": "8 Ω'luk direncin uçları arasındaki potansiyel farkı 16 V olarak bulur.",
+          "puan": 2
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "24/(4+8)*8",
+        "expected": 16
+      }
+    },
+    {
+      "id": "g10-elektrik-direnclerin-baglanmasi-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:birlesik-ve-kisa-devre"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.10.3.4"
+      ],
+      "verified": true,
+      "stem": "Özdeş K, L ve M lambalarından K ana koldadır; L ve M birbirine paraleldir ve bu düzenek iç direnci önemsiz bir üretece bağlıdır. Lambaların dirençleri sabittir ve bir lambanın parlaklığı, üzerinden geçen akım arttıkça artar. M lambası yuvasından çıkarılıyor (kolu açık devre oluyor). K ve L lambalarının parlaklıkları nasıl değişir? Gerekçenizi yazınız.",
+      "ornekYanit": "M çıkarılınca K ve L seri hâle gelir; eşdeğer direnç 1,5*R*'den 2*R*'ye çıkar ve ana kol akımı azalır, bu yüzden K sönükleşir. L'den önce ana kol akımının yarısı (*V* / 3*R*) geçerdi; şimdi ana kol akımının tamamı (*V* / 2*R*) geçer, bu yüzden L parlaklaşır.",
+      "puanlama": [
+        {
+          "olcut": "Eşdeğer direncin arttığını (1,5*R*'den 2*R*'ye) belirtir.",
+          "puan": 2
+        },
+        {
+          "olcut": "K'nin parlaklığının azaldığını, ana kol akımının azalmasına dayandırarak belirtir.",
+          "puan": 2
+        },
+        {
+          "olcut": "L'nin parlaklığının arttığını, L'den geçen akımın ya da uçlarındaki potansiyel farkın artmasına dayandırarak belirtir.",
+          "puan": 2
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g10-elektrik-direnclerin-baglanmasi-au3",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.10.3.4"
+      ],
+      "verified": true,
+      "stem": "İç direnci önemsiz 48 V'luk bir üretece 6 Ω'luk bir direnç ana kolda olacak biçimde, birbirine paralel 15 Ω ve 30 Ω'luk dirençler bağlanıyor.\na) Devrenin eşdeğer direncini bulunuz.\nb) Ana koldan geçen akımı bulunuz.\nc) 15 Ω'luk dirençten geçen akımı bulunuz.",
+      "ornekYanit": "a) Paralel kısım: 15 Ω · 30 Ω / (15 Ω + 30 Ω) = 10 Ω; *R*ₑₛ = 6 Ω + 10 Ω = 16 Ω.\nb) *I* = 48 V / 16 Ω = 3 A.\nc) Paralel kısmın uçları arasında 3 A · 10 Ω = 30 V vardır; 15 Ω'luk dirençten 30 V / 15 Ω = 2 A geçer.",
+      "puanlama": [
+        {
+          "olcut": "Devrenin eşdeğer direncini 16 Ω olarak bulur.",
+          "puan": 2
+        },
+        {
+          "olcut": "Ana kol akımını 3 A olarak bulur.",
+          "puan": 2
+        },
+        {
+          "olcut": "15 Ω'luk dirençten geçen akımı 2 A olarak bulur.",
+          "puan": 2
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "(48/(6+15*30/(15+30)))*(15*30/(15+30))/15",
+        "expected": 2
+      }
+    },
+    {
+      "id": "g10-elektrik-direnclerin-baglanmasi-au4",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.4"
+      ],
+      "verified": true,
+      "stem": "Evdeki bir prize paralel bağlı birkaç cihaz çalışmaktadır. Şebekenin potansiyel farkı sabit kabul ediliyor. Aynı prize bir cihaz daha paralel bağlanınca eşdeğer direnç ve ana koldan geçen akım nasıl değişir, ana sigorta neden atabilir? Açıklayınız.",
+      "ornekYanit": "Paralel kol eklenince akıma yeni bir yol açılır ve eşdeğer direnç küçülür. Şebekenin potansiyel farkı sabit olduğundan ana kol akımı (*V* / *R*ₑₛ) artar. Akım sigortanın sınırını aşarsa sigorta devreyi açar.",
+      "puanlama": [
+        {
+          "olcut": "Eşdeğer direncin küçüldüğünü belirtir.",
+          "puan": 2
+        },
+        {
+          "olcut": "Potansiyel fark sabit olduğundan ana kol akımının arttığını belirtir.",
+          "puan": 2
+        },
+        {
+          "olcut": "Akım sigortanın sınırını aşınca sigortanın devreyi açtığını belirtir.",
+          "puan": 2
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 916 296" width="916" height="296" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="916" height="296" fill="#FFFFFF"/>
+<rect x="8" y="8" width="900" height="70" fill="#E8EDF5" stroke="#151B26" stroke-width="3"/>
+<rect x="8" y="78" width="900" height="70" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<rect x="8" y="148" width="900" height="70" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<rect x="8" y="218" width="900" height="70" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<line x1="208" y1="8" x2="208" y2="288" stroke="#151B26" stroke-width="3"/>
+<line x1="608" y1="8" x2="608" y2="288" stroke="#151B26" stroke-width="3"/>
+<text x="108" y="56" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">Düzenek</text>
+<text x="408" y="56" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">Pil bağlama</text>
+<text x="758" y="56" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">Akım (A)</text>
+<text x="108" y="126" font-size="36" text-anchor="middle" fill="#151B26">K</text>
+<text x="408" y="126" font-size="36" text-anchor="middle" fill="#151B26">1 pil</text>
+<text x="758" y="126" font-size="36" text-anchor="middle" fill="#151B26">0,2</text>
+<text x="108" y="196" font-size="36" text-anchor="middle" fill="#151B26">L</text>
+<text x="408" y="196" font-size="36" text-anchor="middle" fill="#151B26">2 pil, seri</text>
+<text x="758" y="196" font-size="36" text-anchor="middle" fill="#151B26">0,4</text>
+<text x="108" y="266" font-size="36" text-anchor="middle" fill="#151B26">M</text>
+<text x="408" y="266" font-size="36" text-anchor="middle" fill="#151B26">3 pil, seri</text>
+<text x="758" y="266" font-size="36" text-anchor="middle" fill="#151B26">?</text>
+</svg>

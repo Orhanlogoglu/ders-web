@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="800" height="500" fill="#FFFFFF"/>
+<polyline points="700,70 100,70 100,450 700,450" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="330,70 330,450" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="700,70 700,450" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="330,290 480,290 480,410 330,410" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="97" y="253" width="6" height="10.5" fill="#FFFFFF"/>
+<line x1="66" y1="251" x2="134" y2="251" stroke="#151B26" stroke-width="4" stroke-linecap="butt"/>
+<line x1="82" y1="269" x2="118" y2="269" stroke="#151B26" stroke-width="11" stroke-linecap="butt"/>
+<text x="152" y="248" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">+</text>
+<circle cx="330" cy="170" r="32" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<line x1="307.37" y1="147.37" x2="352.63" y2="192.63" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<line x1="307.37" y1="192.63" x2="352.63" y2="147.37" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<circle cx="330" cy="350" r="32" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<line x1="307.37" y1="327.37" x2="352.63" y2="372.63" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<line x1="307.37" y1="372.63" x2="352.63" y2="327.37" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<circle cx="700" cy="260" r="32" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<line x1="677.37" y1="237.37" x2="722.63" y2="282.63" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<line x1="677.37" y1="282.63" x2="722.63" y2="237.37" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<g transform="rotate(90 480 350)">
+<rect x="440" y="342" width="80" height="16" fill="#FFFFFF"/>
+<circle cx="440" cy="350" r="7" fill="#151B26"/>
+<circle cx="520" cy="350" r="7" fill="#151B26"/>
+<line x1="440" y1="350" x2="510" y2="316" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+</g>
+<circle cx="330" cy="70" r="7" fill="#151B26"/>
+<circle cx="700" cy="70" r="7" fill="#151B26"/>
+<circle cx="330" cy="450" r="7" fill="#151B26"/>
+<circle cx="700" cy="450" r="7" fill="#151B26"/>
+<circle cx="330" cy="290" r="7" fill="#151B26"/>
+<circle cx="330" cy="410" r="7" fill="#151B26"/>
+<text x="375" y="183" font-size="38" text-anchor="start" fill="#151B26">K</text>
+<text x="285" y="363" font-size="38" text-anchor="end" fill="#151B26">L</text>
+<text x="745" y="273" font-size="38" text-anchor="start" fill="#151B26">M</text>
+<text x="535" y="363" font-size="38" text-anchor="start" fill="#151B26">S</text>
+</svg>

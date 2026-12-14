@@ -1,0 +1,285 @@
+{
+  "konu": "g10-elektrik-ureteclerin-baglanmasi",
+  "sorular": [
+    {
+      "id": "g10-elektrik-ureteclerin-baglanmasi-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g10-elektrik-ureteclerin-baglanmasi-dy1",
+        "alt:baglama-turleri"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.3.5"
+      ],
+      "verified": true,
+      "story": "İç dirençleri önemsiz, özdeş üç 1,5 V'luk pil seri bağlanıp 9 Ω'luk bir dirence bağlanıyor.",
+      "ifadeler": [
+        {
+          "ifade": "Direncin uçları arasındaki potansiyel fark 4,5 V'tur.",
+          "dogru": true,
+          "gerekce": "Seri bağlı pillerin potansiyel farkları toplanır: 3 · 1,5 V = 4,5 V."
+        },
+        {
+          "ifade": "Pillerin her birinden geçen akım, ana kol akımının üçte biri kadardır.",
+          "dogru": false,
+          "gerekce": "Seri bağlı pillerin hepsi aynı koldadır; her pilden ana kol akımı (4,5 V / 9 Ω = 0,5 A) geçer. Akım paylaşımı paralel bağlamaya özgüdür."
+        },
+        {
+          "ifade": "Piller paralel bağlansaydı direncin uçları arasındaki potansiyel fark 1,5 V olurdu.",
+          "dogru": true,
+          "gerekce": "Paralel bağlı özdeş pillerin potansiyel farkı tek pilinkine eşittir: 1,5 V."
+        }
+      ]
+    },
+    {
+      "id": "g10-elektrik-ureteclerin-baglanmasi-dy2",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ters-pil-ve-ic-direnc"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.3.5"
+      ],
+      "verified": true,
+      "story": "Özdeş dört 2 V'luk pil seri bağlanıyor; pillerin iç dirençleri önemsizdir ve pillerden biri ters takılıyor.",
+      "ifade": "Pil grubunun uçları arasındaki potansiyel fark 6 V'tur.",
+      "dogru": false,
+      "gerekce": "Ters pil, düz pillerden birinin katkısını da götürür: 3 · 2 V − 2 V = 4 V. Ters pili hiç saymayıp üç pilin toplamını (6 V) almak yaygın bir hatadır."
+    },
+    {
+      "id": "g10-elektrik-ureteclerin-baglanmasi-dy3",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ters-pil-ve-ic-direnc"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.5"
+      ],
+      "verified": true,
+      "story": "Elektromotor kuvveti 10 V, iç direnci 1 Ω olan bir üreteç 4 Ω'luk bir dirence bağlanıyor.",
+      "ifade": "Üretecin uçları arasındaki potansiyel fark 8 V'tur.",
+      "dogru": true,
+      "gerekce": "*I* = *ε* / (*R* + *r*) = 10 V / 5 Ω = 2 A; *V* = *ε* − *I*·*r* = 10 V − 2 A · 1 Ω = 8 V. Dış dirençte de *V* = 2 A · 4 Ω = 8 V bulunur."
+    },
+    {
+      "id": "g10-elektrik-ureteclerin-baglanmasi-dy4",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ters-pil-ve-ic-direnc"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.5"
+      ],
+      "verified": true,
+      "story": "Elektromotor kuvveti 6 V olan bir pil bir lambaya bağlı; pilin iç direnci önemsiz değildir ve lamba yanıyor.",
+      "ifade": "Pilin uçları arasındaki potansiyel fark 6 V'tan büyüktür.",
+      "dogru": false,
+      "gerekce": "*V* = *ε* − *I*·*r* olduğundan akım çekilirken uçlar arasındaki potansiyel fark *ε*'dan küçüktür; iç dirençteki potansiyel düşmesi kadar azalır."
+    },
+    {
+      "id": "g10-elektrik-ureteclerin-baglanmasi-dy5",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g10-elektrik-ureteclerin-baglanmasi-dy5",
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.5"
+      ],
+      "verified": true,
+      "story": "İç dirençleri önemsiz, özdeş iki 4 V'luk pil paralel bağlanıp 2 Ω'luk bir dirence bağlanıyor.",
+      "ifadeler": [
+        {
+          "ifade": "Dirençten geçen akım 2 A'dir.",
+          "dogru": true,
+          "gerekce": "Paralel bağlı özdeş pillerin potansiyel farkı 4 V'tur: *I* = 4 V / 2 Ω = 2 A."
+        },
+        {
+          "ifade": "Pillerin her birinden 2 A akım geçer.",
+          "dogru": false,
+          "gerekce": "Ana kol akımı özdeş iki pile eşit paylaşılır; her pilden 2 A / 2 = 1 A geçer."
+        },
+        {
+          "ifade": "Pillerden biri devreden çıkarılırsa dirençten geçen akım yarıya düşer.",
+          "dogru": false,
+          "gerekce": "Kalan tek pil de 4 V sağlar; direncin uçlarındaki potansiyel fark yine 4 V'tur ve akım 2 A olur. Değişen, kalan pilden geçen akımın 2 katına çıkmasıdır."
+        }
+      ]
+    },
+    {
+      "id": "g10-elektrik-ureteclerin-baglanmasi-dy6",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.5"
+      ],
+      "verified": true,
+      "story": "Özdeş dört 1,5 V'luk pil seri bağlanıyor ve pillerden biri ters takılıyor; pil grubu 3 Ω'luk bir dirence bağlanıyor ve pillerin iç dirençleri önemsizdir.",
+      "ifade": "Dirençten geçen akım 1 A'dir.",
+      "dogru": true,
+      "gerekce": "Net potansiyel fark: 3 · 1,5 V − 1,5 V = 3 V. *I* = *V* / *R* = 3 V / 3 Ω = 1 A."
+    },
+    {
+      "id": "g10-elektrik-ureteclerin-baglanmasi-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:baglama-turleri"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.5"
+      ],
+      "verified": true,
+      "stem": "İç direnci önemsiz, özdeş iki 3 V'luk pil paralel bağlanıp 6 Ω'luk bir dirence bağlanıyor.\na) Direncin uçları arasındaki potansiyel farkı bulunuz.\nb) Ana koldan geçen akımı bulunuz.\nc) Pillerden birinden geçen akımı bulunuz.\nd) Aynı direnç tek pille beslenseydi pilden geçen akımın, paralel bağlamadaki pil akımının kaç katı olacağını, tükenme süresi ile ilişkisini kurarak belirtiniz.",
+      "ornekYanit": "a) Paralel bağlı özdeş pillerin potansiyel farkı tek pilinkine eşittir: 3 V.\nb) *I* = *V* / *R* = 3 V / 6 Ω = 0,5 A.\nc) Akım iki özdeş pile eşit paylaşılır: 0,5 A / 2 = 0,25 A.\nd) Tek pilde pilden 0,5 A geçer; bu, paralel bağlamadaki pil akımının 2 katıdır. Tükenme süresi akımla ters orantılı olduğundan paralel bağlı piller tek pilin 2 katı süre dayanır.",
+      "puanlama": [
+        {
+          "olcut": "Potansiyel farkı 3 V olarak bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Ana kol akımını 0,5 A olarak bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Pillerden birinden geçen akımı 0,25 A olarak bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Tek pildeki akımın paralel bağlamadaki pil akımının 2 katı olduğunu belirtir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Tükenme süresinin akımla ters orantılı olduğunu belirtir.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "3/6/2",
+        "expected": 0.25
+      }
+    },
+    {
+      "id": "g10-elektrik-ureteclerin-baglanmasi-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ters-pil-ve-ic-direnc"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.5"
+      ],
+      "verified": true,
+      "stem": "İç dirençleri önemsiz, özdeş altı 1,5 V'luk pil seri bağlanıyor; pillerden ikisi ters takılıyor. Pil grubu 6 Ω'luk bir dirence bağlanıyor.\na) Ters pillerin potansiyel farka etkisini açıklayınız.\nb) Pil grubunun net potansiyel farkını bulunuz.\nc) Dirençten geçen akımı bulunuz.\nd) İki ters pil düz çevrilirse dirençten geçen akımı bulunuz.",
+      "ornekYanit": "a) Ters bağlı pillerin potansiyel farkı toplamdan çıkarılır; her ters pil, bir düz pilin katkısını da götürür.\nb) Dört pil düz, iki pil ters: 4 · 1,5 V − 2 · 1,5 V = 3 V.\nc) *I* = 3 V / 6 Ω = 0,5 A.\nd) Altı pil de düz olunca *V* = 9 V ve *I* = 9 V / 6 Ω = 1,5 A.",
+      "puanlama": [
+        {
+          "olcut": "Ters pillerin potansiyel farkının toplamdan çıkarıldığını belirtir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Net potansiyel farkı 3 V olarak bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Akımı 0,5 A olarak bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Düz çevirme sonrası akımı 1,5 A olarak bulur.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "6*1.5/6",
+        "expected": 1.5
+      }
+    },
+    {
+      "id": "g10-elektrik-ureteclerin-baglanmasi-au3",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.10.3.5"
+      ],
+      "verified": true,
+      "stem": "İç dirençleri önemsiz, özdeş altı 2 V'luk pil üçerli iki seri grup olacak biçimde kuruluyor ve bu gruplar birbirine paralel bağlanıp 12 Ω'luk bir dirence bağlanıyor. Tek pilden 0,5 A akım çekilen bir devrede pilin 6 saat dayandığı biliniyor; tükenme süresi pilden geçen akımla ters orantılıdır.\na) Pil düzeneğinin potansiyel farkını bulunuz.\nb) Ana kol akımını bulunuz.\nc) Pillerden birinden geçen akımı bulunuz.\nd) Bu düzenekte pillerin tükenme süresini bulunuz.",
+      "ornekYanit": "a) Her seri grup 3 · 2 V = 6 V sağlar; paralel bağlı özdeş gruplar aynı potansiyel farkı verir: 6 V.\nb) *I* = 6 V / 12 Ω = 0,5 A.\nc) Akım iki özdeş kola paylaşılır: 0,5 A / 2 = 0,25 A; her pilden bu akım geçer.\nd) Akım 0,5 A'in yarısıdır; süre ters orantılı olarak 2 katına çıkar: 2 · 6 sa = 12 sa.",
+      "puanlama": [
+        {
+          "olcut": "Pil düzeneğinin potansiyel farkını 6 V olarak bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Ana kol akımını 0,5 A olarak bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Pillerden birinden geçen akımı 0,25 A olarak bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Tükenme süresinin akımla ters orantılı olduğunu belirtir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Tükenme süresini 12 saat olarak bulur.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "6*0.5/0.25",
+        "expected": 12
+      }
+    },
+    {
+      "id": "g10-elektrik-ureteclerin-baglanmasi-au4",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.5"
+      ],
+      "verified": true,
+      "stem": "Bir öğrenci, “Pilleri paralel bağlarsam potansiyel fark artar, lambam daha parlak yanar” diyor. Özdeş piller, aynı lamba ve önemsiz iç dirençler varsayılıyor. İki özdeş pil için seri ve paralel bağlamayı karşılaştırarak öğrencinin yargısını değerlendiriniz. Paralel bağlamanın pillerin tükenme süresi bakımından sonucunu da belirtiniz.",
+      "ornekYanit": "Yargı yanlıştır. Paralel bağlı özdeş piller tek pilin potansiyel farkını sağlar, potansiyel fark artmaz; lamba tek pildeki gibi yanar. Potansiyel farkı artıran seri bağlamadır: potansiyel farklar toplanır (2 pil için 2 katı) ve lamba daha parlak yanar. Paralel bağlamanın yararı, akımın pillere paylaşılması nedeniyle pillerin daha geç tükenmesidir.",
+      "puanlama": [
+        {
+          "olcut": "Paralel bağlamanın potansiyel farkı artırmadığını belirtir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Lamba parlaklığının potansiyel farka bağlı olduğunu belirtir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Seri bağlamada potansiyel farkların toplandığını belirtir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Paralel bağlamada akımın pillere paylaşıldığını, bu yüzden pillerin daha geç tükendiğini belirtir.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    }
+  ]
+}

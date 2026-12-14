@@ -1,0 +1,341 @@
+{
+  "konu": "g10-elektrik-ohm-yasasi",
+  "sorular": [
+    {
+      "id": "g10-elektrik-ohm-yasasi-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g10-elektrik-ohm-yasasi-dy1",
+        "alt:deney-ve-grafik"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.3"
+      ],
+      "verified": true,
+      "story": "Bir direncin sıcaklığı sabit tutuluyor. Potansiyel fark 2 V, 4 V ve 6 V iken ideal ampermetre sırasıyla 0,5 A, 1 A ve 1,5 A gösteriyor.",
+      "ifadeler": [
+        {
+          "ifade": "Direncin değeri 4 Ω'dur.",
+          "dogru": true,
+          "gerekce": "*R* = *V* / *I* = 2 V / 0,5 A = 4 Ω; diğer ölçümlerde de oran 4 Ω'dur."
+        },
+        {
+          "ifade": "Bu ölçümlerin potansiyel fark–akım grafiği (potansiyel fark düşey eksende), başlangıç noktasından geçen bir doğrudur.",
+          "dogru": true,
+          "gerekce": "*V* ile *I* orantılı olduğundan (*V* / *I* = 4 Ω sabit) grafik başlangıç noktasından geçen bir doğrudur."
+        },
+        {
+          "ifade": "Potansiyel fark 8 V yapılırsa akım 1,5 A'den küçük olur.",
+          "dogru": false,
+          "gerekce": "Direnç 4 Ω'dur: *I* = 8 V / 4 Ω = 2 A. Potansiyel fark arttıkça akım artar, 1,5 A'den büyük olur."
+        }
+      ]
+    },
+    {
+      "id": "g10-elektrik-ohm-yasasi-dy2",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:deney-ve-grafik"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.3"
+      ],
+      "verified": true,
+      "story": "Bir direncin potansiyel fark–akım grafiğinde potansiyel fark düşey eksende, akım yatay eksendedir; grafik başlangıç noktasından geçen bir doğrudur.",
+      "ifade": "Doğrunun eğimi, direncin değerini verir.",
+      "dogru": true,
+      "gerekce": "Eğim Δ*V* / Δ*I* olduğundan *V* / *I* oranına, yani dirence eşittir."
+    },
+    {
+      "id": "g10-elektrik-ohm-yasasi-dy3",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:deney-ve-grafik"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.3"
+      ],
+      "verified": true,
+      "story": "Bir ampulün potansiyel fark–akım grafiği (potansiyel fark düşey eksende), akım arttıkça dikleşen bir eğridir.",
+      "ifade": "Bu ampulün direnci, akım arttıkça küçülür.",
+      "dogru": false,
+      "gerekce": "Eğri dikleştikçe *V* / *I* oranı büyür: ampulün direnci artar (akım arttıkça tel ısınır ve direnci büyür)."
+    },
+    {
+      "id": "g10-elektrik-ohm-yasasi-dy4",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g10-elektrik-ohm-yasasi-dy4",
+        "alt:direnc-ve-reosta"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.3"
+      ],
+      "verified": true,
+      "story": "Aynı maddeden yapılmış, aynı sıcaklıktaki K ve M tellerinden M'nin boyu K'ninkinin 2 katı, kesit alanı ise K'ninkinin 4 katıdır.",
+      "ifadeler": [
+        {
+          "ifade": "M'nin direnci K'ninkinin yarısıdır.",
+          "dogru": true,
+          "gerekce": "Boy 2 katına çıkınca direnç ×2, kesit alanı 4 katına çıkınca ×1/4: *R*(M) = *R*(K) · 2 / 4 = *R*(K) / 2."
+        },
+        {
+          "ifade": "Aynı potansiyel farkta K'den geçen akım M'den geçenden büyüktür.",
+          "dogru": false,
+          "gerekce": "M'nin direnci K'ninkinin yarısı olduğundan aynı potansiyel farkta M'den daha büyük akım geçer."
+        },
+        {
+          "ifade": "M'nin direnci K'ninkinin 8 katıdır.",
+          "dogru": false,
+          "gerekce": "Kesit alanının büyümesi direnci azaltır; doğru oran *R*(M) = *R*(K) / 2'dir, 8 katı değildir."
+        }
+      ]
+    },
+    {
+      "id": "g10-elektrik-ohm-yasasi-dy5",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:direnc-ve-reosta"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.3.3"
+      ],
+      "verified": true,
+      "story": "Sıcaklığı sabit tutulan metal bir telin uçlarına uygulanan potansiyel fark 2 katına çıkarılıyor.",
+      "ifade": "Telin direnci de 2 katına çıkar.",
+      "dogru": false,
+      "gerekce": "Potansiyel fark 2 katına çıkınca akım da 2 katına çıkar; *V* / *I* oranı, yani direnç değişmez."
+    },
+    {
+      "id": "g10-elektrik-ohm-yasasi-dy6",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:direnc-ve-reosta"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.3.3"
+      ],
+      "verified": true,
+      "story": "Bir reosta, iç direnci önemsiz bir üretece bağlıdır ve devrede ideal bir ampermetre vardır.",
+      "ifade": "Sürgü, devreye giren tel boyunu uzatacak yönde kaydırılırsa ampermetrenin gösterdiği akım azalır.",
+      "dogru": true,
+      "gerekce": "Tel boyu uzayınca reostanın direnci artar; potansiyel fark sabit olduğundan *I* = *V* / *R* azalır."
+    },
+    {
+      "id": "g10-elektrik-ohm-yasasi-dy7",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.3.3"
+      ],
+      "verified": true,
+      "story": "Direnci 5 Ω olan bir dirençten 3 A akım geçiyor.",
+      "ifade": "Direncin uçları arasındaki potansiyel fark 15 V'tur.",
+      "dogru": true,
+      "gerekce": "*V* = *I*·*R* = 3 A · 5 Ω = 15 V."
+    },
+    {
+      "id": "g10-elektrik-ohm-yasasi-dy8",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.3.3"
+      ],
+      "verified": true,
+      "story": "12 V'luk ideal bir üretece 4 Ω'luk bir direnç bağlanıyor.",
+      "ifade": "Dirençten geçen akım 48 A'dir.",
+      "dogru": false,
+      "gerekce": "*I* = *V* / *R* = 12 V / 4 Ω = 3 A. 48 değeri, potansiyel fark ile direncin çarpılmasıyla bulunan hatalı sonuçtur."
+    },
+    {
+      "id": "g10-elektrik-ohm-yasasi-dy9",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.3"
+      ],
+      "verified": true,
+      "story": "Aynı ideal üretece bağlı, sıcaklığı sabit tutulan bir direncin değeri 2 katına çıkarılıyor.",
+      "ifade": "Devreden geçen akım yarıya iner.",
+      "dogru": true,
+      "gerekce": "Potansiyel fark sabitken akım dirençle ters orantılıdır: *R* 2 katına çıkınca *I* = *V* / *R* yarıya iner."
+    },
+    {
+      "id": "g10-elektrik-ohm-yasasi-dy10",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.3.3"
+      ],
+      "verified": true,
+      "story": "Bir direncin uçları arasındaki potansiyel farkı ölçmek için ideal bir voltmetre kullanılacaktır.",
+      "ifade": "Voltmetre, direncin uçlarına seri bağlanır.",
+      "dogru": false,
+      "gerekce": "Voltmetre potansiyel farkını ölçeceği elemanın iki ucuna paralel bağlanır; seri bağlanan alet ampermetredir."
+    },
+    {
+      "id": "g10-elektrik-ohm-yasasi-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:deney-ve-grafik"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.3"
+      ],
+      "verified": true,
+      "stem": "Sıcaklığı sabit tutulan bir direnç için ideal ampermetre ve voltmetreyle şu ölçümler alınıyor: 4 V'ta 0,2 A, 8 V'ta 0,4 A ve 12 V'ta 0,6 A. Potansiyel farkı düşey eksende alarak çizilecek potansiyel fark–akım grafiğinin biçimini yazın, direncin değerini bulun ve potansiyel fark 18 V yapıldığında akımın kaç amper olacağını hesaplayın.",
+      "ornekYanit": "Grafik, başlangıç noktasından geçen bir doğrudur. Eğim Δ*V* / Δ*I* direnci verir: *R* = 4 V / 0,2 A = 20 Ω. 18 V için *I* = *V* / *R* = 18 V / 20 Ω = 0,9 A.",
+      "puanlama": [
+        {
+          "olcut": "Grafiğin başlangıç noktasından geçen bir doğru olduğunu yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Direnci *V* / *I* = 4 V / 0,2 A = 20 Ω olarak bulur (herhangi bir ölçümle).",
+          "puan": 1
+        },
+        {
+          "olcut": "Grafiğin eğiminin (Δ*V* / Δ*I*) direnci verdiğini belirtir.",
+          "puan": 1
+        },
+        {
+          "olcut": "18 V için akımı *I* = *V* / *R* = 0,9 A olarak bulur.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "18/(4/0.2)",
+        "expected": 0.9
+      }
+    },
+    {
+      "id": "g10-elektrik-ohm-yasasi-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:direnc-ve-reosta"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.10.3.3"
+      ],
+      "verified": true,
+      "stem": "Aynı maddeden yapılmış ve aynı sıcaklıktaki K ve L tellerinden K'nin boyu 2 m, kesit alanı 1 mm² ve direnci 3 Ω'dur. L telinin boyu 6 m, kesit alanı 2 mm²'dir. L telinin direncini bulun, ardından L telinin uçlarına iç direnci önemsiz 9 V'luk bir üreteç bağlandığında telden geçen akımı hesaplayın.",
+      "ornekYanit": "Boy 3 katına çıktığı için direnç 3 katına çıkar; kesit alanı 2 katına çıktığı için direnç yarıya iner: *R*(L) = 3 Ω · 3 / 2 = 4,5 Ω. *I* = *V* / *R* = 9 V / 4,5 Ω = 2 A.",
+      "puanlama": [
+        {
+          "olcut": "Direncin boyla doğru orantılı olduğunu kullanır (boy 3 katı, direnç ×3).",
+          "puan": 1
+        },
+        {
+          "olcut": "Direncin kesit alanıyla ters orantılı olduğunu kullanır (kesit alanı 2 katı, direnç ×1/2).",
+          "puan": 1
+        },
+        {
+          "olcut": "L telinin direncini 4,5 Ω olarak bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Akımı *I* = 9 V / 4,5 Ω = 2 A olarak bulur.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "9/(3*(6/2)/(2/1))",
+        "expected": 2
+      }
+    },
+    {
+      "id": "g10-elektrik-ohm-yasasi-au3",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.10.3.3"
+      ],
+      "verified": true,
+      "stem": "Bir elektrik ocağının direnç teli, iç direnci önemsiz 40 V'luk bir üretece bağlandığında 5 A akım geçiriyor. Aynı maddeden yapılmış, aynı kesit alanlı ve aynı sıcaklıktaki, boyu 2 katı olan bir tel aynı üretece bağlanıyor. Yeni telin direncini ve geçen akımı bulun; akımın neden değiştiğini bir cümleyle açıklayın.",
+      "ornekYanit": "İlk telin direnci *R* = 40 V / 5 A = 8 Ω'dur. Boy 2 katına çıkınca direnç 16 Ω olur. *I* = 40 V / 16 Ω = 2,5 A. Direnç arttığı için aynı potansiyel farkta akım azalmıştır.",
+      "puanlama": [
+        {
+          "olcut": "İlk telin direncini *V* / *I* = 8 Ω olarak bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Boy 2 katına çıktığı için yeni direnci 16 Ω bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Yeni akımı *I* = 40 V / 16 Ω = 2,5 A olarak bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Direnç arttığı için aynı potansiyel farkta akımın azaldığını yazar.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "40/(40/5*2)",
+        "expected": 2.5
+      }
+    },
+    {
+      "id": "g10-elektrik-ohm-yasasi-au4",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.3"
+      ],
+      "verified": true,
+      "stem": "Bir öğrenci, *R* = *V* / *I* bağıntısına bakarak “Potansiyel fark artarsa direnç de artar.” diyor. Sıcaklığı sabit tutulan bir metal dirençte 3 V'ta 0,3 A ve 6 V'ta 0,6 A ölçülmüştür. Bu ölçümleri kullanarak öğrencinin görüşünü değerlendirin.",
+      "ornekYanit": "İki ölçümde de *V* / *I* = 10 Ω bulunur. Potansiyel fark 2 katına çıkınca akım da 2 katına çıkmıştır. Oran, yani direnç değişmemiştir; öğrencinin görüşü yanlıştır.",
+      "puanlama": [
+        {
+          "olcut": "Her iki ölçümde de *V* / *I* oranını 10 Ω olarak hesaplar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Potansiyel fark 2 katına çıkarken akımın da 2 katına çıktığını belirtir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Oranın (direncin) iki ölçümde de değişmediğini yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Öğrencinin görüşünün yanlış olduğunu açıkça belirtir.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    }
+  ]
+}

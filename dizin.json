@@ -744,13 +744,13 @@
 "karma": 10
 },
 "g10-elektrik": {
-"g10-elektrik-basit-elektrik-devreleri": 12,
-"g10-elektrik-direnclerin-baglanmasi": 16,
-"g10-elektrik-elektrik-akimi": 12,
-"g10-elektrik-elektrik-akiminin": 12,
-"g10-elektrik-ohm-yasasi": 14,
-"g10-elektrik-topraklamanin-onemi": 12,
-"g10-elektrik-ureteclerin-baglanmasi": 12,
+"g10-elektrik-basit-elektrik-devreleri": 52,
+"g10-elektrik-direnclerin-baglanmasi": 56,
+"g10-elektrik-elektrik-akimi": 52,
+"g10-elektrik-elektrik-akiminin": 52,
+"g10-elektrik-ohm-yasasi": 54,
+"g10-elektrik-topraklamanin-onemi": 52,
+"g10-elektrik-ureteclerin-baglanmasi": 46,
 "karma": 10
 },
 "g10-enerji": {

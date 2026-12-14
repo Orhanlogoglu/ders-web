@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 435" width="860" height="435" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="860" height="435" fill="#FFFFFF"/>
+<polyline points="150,90 600,90 600,390 150,390 150,90" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="600,165 780,165 780,315 600,315" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="147" y="233" width="6" height="10.5" fill="#FFFFFF"/>
+<line x1="116" y1="231" x2="184" y2="231" stroke="#151B26" stroke-width="4" stroke-linecap="butt"/>
+<line x1="132" y1="249" x2="168" y2="249" stroke="#151B26" stroke-width="11" stroke-linecap="butt"/>
+<text x="202" y="228" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">+</text>
+<circle cx="330" cy="90" r="40" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<text x="330" y="102" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">A</text>
+<rect x="290" y="382" width="80" height="16" fill="#FFFFFF"/>
+<circle cx="290" cy="390" r="7" fill="#151B26"/>
+<circle cx="370" cy="390" r="7" fill="#151B26"/>
+<line x1="290" y1="390" x2="370" y2="390" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<circle cx="600" cy="240" r="32" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<line x1="577.37" y1="217.37" x2="622.63" y2="262.63" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<line x1="577.37" y1="262.63" x2="622.63" y2="217.37" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<circle cx="780" cy="240" r="40" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<text x="780" y="252" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">V</text>
+<circle cx="600" cy="165" r="7" fill="#151B26"/>
+<circle cx="600" cy="315" r="7" fill="#151B26"/>
+<text x="548" y="252" font-size="38" text-anchor="end" fill="#151B26">Lamba</text>
+<text x="110" y="255" font-size="38" text-anchor="end" fill="#151B26">Pil</text>
+</svg>
