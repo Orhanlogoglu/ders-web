@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 904 582" width="904" height="582" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="904" height="582" fill="#FFFFFF"/>
+<rect x="2" y="4" width="900" height="574" fill="none" stroke="#151B26" stroke-width="3"/>
+<text x="37.0" y="50" font-size="36" text-anchor="middle" fill="#151B26" font-weight="bold"></text>
+<text x="257.0" y="50" font-size="36" text-anchor="middle" fill="#151B26" font-weight="bold">Olay</text>
+<text x="672.0" y="50" font-size="36" text-anchor="middle" fill="#151B26" font-weight="bold">Tablodaki ifade</text>
+<line x1="2" y1="82" x2="902" y2="82" stroke="#151B26" stroke-width="3" stroke-linecap="butt"/>
+<text x="37.0" y="128" font-size="36" text-anchor="middle" fill="#151B26">K</text>
+<text x="257.0" y="128" font-size="36" text-anchor="middle" fill="#151B26">Güneş: hidrojen</text>
+<text x="257.0" y="174" font-size="36" text-anchor="middle" fill="#151B26">→ helyum</text>
+<text x="672.0" y="128" font-size="36" text-anchor="middle" fill="#151B26">Ürünlerin kütlesi</text>
+<text x="672.0" y="174" font-size="36" text-anchor="middle" fill="#151B26">girenlerden azdır</text>
+<line x1="2" y1="206" x2="902" y2="206" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<text x="37.0" y="252" font-size="36" text-anchor="middle" fill="#151B26">L</text>
+<text x="257.0" y="252" font-size="36" text-anchor="middle" fill="#151B26">Uranyum</text>
+<text x="257.0" y="298" font-size="36" text-anchor="middle" fill="#151B26">bölünmesi</text>
+<text x="672.0" y="252" font-size="36" text-anchor="middle" fill="#151B26">Kütle azalması</text>
+<text x="672.0" y="298" font-size="36" text-anchor="middle" fill="#151B26">ısıya dönüşür</text>
+<line x1="2" y1="330" x2="902" y2="330" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<text x="37.0" y="376" font-size="36" text-anchor="middle" fill="#151B26">M</text>
+<text x="257.0" y="376" font-size="36" text-anchor="middle" fill="#151B26">Elektron–pozitron</text>
+<text x="257.0" y="422" font-size="36" text-anchor="middle" fill="#151B26">karşılaşması</text>
+<text x="672.0" y="376" font-size="36" text-anchor="middle" fill="#151B26">Kütleler gama</text>
+<text x="672.0" y="422" font-size="36" text-anchor="middle" fill="#151B26">ışınlarına dönüşür</text>
+<line x1="2" y1="454" x2="902" y2="454" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<text x="37.0" y="500" font-size="36" text-anchor="middle" fill="#151B26">N</text>
+<text x="257.0" y="500" font-size="36" text-anchor="middle" fill="#151B26">Kömürün yanması</text>
+<text x="672.0" y="500" font-size="36" text-anchor="middle" fill="#151B26">Kütle azalması terazide</text>
+<text x="672.0" y="546" font-size="36" text-anchor="middle" fill="#151B26">belirgin görülür</text>
+<line x1="2" y1="578" x2="902" y2="578" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="72" y1="4" x2="72" y2="578" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="442" y1="4" x2="442" y2="578" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+</svg>

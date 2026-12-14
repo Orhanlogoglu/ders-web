@@ -1,0 +1,285 @@
+{
+  "konu": "g12-modern-fizik-compton-sacilmasi-ve-de-broglie",
+  "sorular": [
+    {
+      "id": "g12-modern-fizik-compton-sacilmasi-ve-de-broglie-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g12-modern-fizik-compton-sacilmasi-ve-de-broglie-dy1",
+        "alt:compton-sacilmasi"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.5.4.1"
+      ],
+      "verified": true,
+      "story": "Bir X-ışını fotonu durgun bir elektrona çarpıp yön değiştiriyor ve elektron hareket etmeye başlıyor.",
+      "ifadeler": [
+        {
+          "ifade": "Saçılan fotonun dalga boyu, gelen fotonunkinden uzundur.",
+          "dogru": true,
+          "gerekce": "Foton enerjisinin bir kısmını elektrona verir; *E* = *h*·*c*/*λ* olduğundan enerjisi azalan fotonun dalga boyu uzar."
+        },
+        {
+          "ifade": "Foton enerjisini elektrona aktardığı için saçılan fotonun sürati ışık süratinden küçüktür.",
+          "dogru": false,
+          "gerekce": "Foton boşlukta *c* süratiyle gider; enerjisi azalınca frekansı küçülür ve dalga boyu uzar, sürati değişmez."
+        },
+        {
+          "ifade": "Çarpışmada momentum korunur ama enerji korunmaz.",
+          "dogru": false,
+          "gerekce": "Çarpışmada hem enerji hem momentum korunur; fotonun kaybettiği enerji elektronun kinetik enerjisine geçer."
+        }
+      ]
+    },
+    {
+      "id": "g12-modern-fizik-compton-sacilmasi-ve-de-broglie-dy2",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g12-modern-fizik-compton-sacilmasi-ve-de-broglie-dy2",
+        "alt:ikili-dogasi-ve-de-broglie"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.5.4.4"
+      ],
+      "verified": true,
+      "story": "Bir elektron demeti ince bir metal folyodan geçirilirken floresan ekranda iç içe parlak halkalar oluşuyor.",
+      "ifadeler": [
+        {
+          "ifade": "Kütlesi olan elektronların dalga boyu yoktur; halkalar tanecik modeliyle açıklanır.",
+          "dogru": false,
+          "gerekce": "Hareket eden her taneciğin bir de Broglie dalga boyu vardır; halkalar elektronların kırınıma uğradığını, yani dalga özelliği gösterdiğini kanıtlar."
+        },
+        {
+          "ifade": "Elektronların sürati artırılırsa de Broglie dalga boyları kısalır.",
+          "dogru": true,
+          "gerekce": "*λ* = *h*/(*m*·*v*) olduğundan sürat arttıkça momentum artar ve dalga boyu kısalır."
+        },
+        {
+          "ifade": "Elektron kırınımı, madde taneciklerinin de dalga özelliği gösterebildiğini destekler.",
+          "dogru": true,
+          "gerekce": "De Broglie'nin öngördüğü madde dalgaları, Davisson–Germer ve Thomson deneylerindeki elektron kırınımıyla doğrulanmıştır."
+        }
+      ]
+    },
+    {
+      "id": "g12-modern-fizik-compton-sacilmasi-ve-de-broglie-dy3",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ikili-dogasi-ve-de-broglie"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.5.4.4"
+      ],
+      "verified": true,
+      "ifade": "Dalga boyları eşit olan bir foton ile bir elektronun momentumları eşittir.",
+      "dogru": true,
+      "gerekce": "Foton için *p* = *h*/*λ*, elektron için de Broglie bağıntısı *λ* = *h*/*p* yani yine *p* = *h*/*λ* geçerlidir; dalga boyları eşitse momentumları da eşittir."
+    },
+    {
+      "id": "g12-modern-fizik-compton-sacilmasi-ve-de-broglie-dy4",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:compton-sacilmasi"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.5.4.1"
+      ],
+      "verified": true,
+      "ifade": "Geri saçılan bir fotonun elektrona aktardığı enerji, hafifçe sapan bir fotonun aktardığından azdır.",
+      "dogru": false,
+      "gerekce": "Foton ne kadar geri saçılırsa elektrona o kadar çok enerji verir; geri saçılmada aktarılan enerji ve dalga boyundaki uzama en büyüktür."
+    },
+    {
+      "id": "g12-modern-fizik-compton-sacilmasi-ve-de-broglie-dy5",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ikili-dogasi-ve-de-broglie"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.5.4.4"
+      ],
+      "verified": true,
+      "ifade": "Aynı süratle giden bir elektron ile bir protondan, elektronun de Broglie dalga boyu daha büyüktür.",
+      "dogru": true,
+      "gerekce": "Sürat aynıyken kütlesi küçük olanın momentumu küçüktür; *λ* = *h*/*p* olduğundan elektronun dalga boyu protonunkinden büyüktür."
+    },
+    {
+      "id": "g12-modern-fizik-compton-sacilmasi-ve-de-broglie-dy6",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ikili-dogasi-ve-de-broglie"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "12.5.4.4"
+      ],
+      "verified": true,
+      "ifade": "Bir futbol topunun de Broglie dalga boyu yoktur.",
+      "dogru": false,
+      "gerekce": "Hareket eden her taneciğin dalga boyu vardır; futbol topunun dalga boyu ölçülemeyecek kadar küçüktür, bu yüzden topta dalga davranışı gözlenmez."
+    },
+    {
+      "id": "g12-modern-fizik-compton-sacilmasi-ve-de-broglie-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:compton-sacilmasi"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.5.4.1"
+      ],
+      "verified": true,
+      "stem": "Compton, X-ışınlarını grafit bir bloğa gönderip saçılan ışınları inceledi. (a) Dalga modeline göre saçılan ışının dalga boyunun nasıl olması beklenirdi? (b) Compton'ın gözlemi neydi? (c) Foton modeline göre bu gözlemin nedenini, fotonun enerjisi cinsinden açıklayın. (d) Çarpışmada hangi iki nicelik korunur?",
+      "ornekYanit": "(a) Saçılan ışının dalga boyunun gelen ışınınkiyle eşit olması beklenirdi. (b) Saçılan ışınların bir kısmının dalga boyu gelen ışınlarınkinden uzundu. (c) Foton, elektronla çarpışıp enerjisinin bir kısmını elektrona verir; enerjisi azalan fotonun dalga boyu *E* = *h*·*c*/*λ* gereği uzar. (d) Enerji ve momentum korunur.",
+      "puanlama": [
+        {
+          "olcut": "(a) Dalga modeline göre dalga boyunun değişmemesi (gelenle eşit olması) gerektiğini yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(b) Saçılan ışınların bir kısmının dalga boyunun gelen ışınlarınkinden uzun olduğunu yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(c) Fotonun enerjisinin bir kısmını elektrona aktardığını yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(c) Enerjisi azalan fotonun dalga boyunun uzadığını yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(d) Enerjinin korunduğunu yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(d) Momentumun korunduğunu yazar.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g12-modern-fizik-compton-sacilmasi-ve-de-broglie-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ikili-dogasi-ve-de-broglie"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.5.4.4"
+      ],
+      "verified": true,
+      "stem": "Bir elektronun sürati 3,0·10⁶ m/s'dir. Hesaplarda elektronun kütlesi 9,1·10⁻³¹ kg ve Planck sabiti 6,6·10⁻³⁴ J·s alınacaktır; sonuçları iki anlamlı basamakla yazın. (a) Elektronun momentumu yaklaşık kaç kg·m/s'dir? (b) Elektronun de Broglie dalga boyu yaklaşık kaç m'dir? (c) Elektronun sürati iki katına çıkarılırsa dalga boyu nasıl değişir ve neden?",
+      "ornekYanit": "(a) *p* = *m*·*v* = 9,1·10⁻³¹·3,0·10⁶ ≈ 2,7·10⁻²⁴ kg·m/s. (b) *λ* = *h*/*p* = 6,6·10⁻³⁴ / 2,73·10⁻²⁴ ≈ 2,4·10⁻¹⁰ m. (c) Sürat iki katına çıkınca momentum iki katına çıkar; *λ* momentumla ters orantılı olduğundan dalga boyu yarıya iner (yaklaşık 1,2·10⁻¹⁰ m).",
+      "puanlama": [
+        {
+          "olcut": "(a) Momentumu yaklaşık 2,7·10⁻²⁴ kg·m/s olarak bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "(b) *λ* = *h*/*p* ile dalga boyunu yaklaşık 2,4·10⁻¹⁰ m olarak bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "(c) Dalga boyunun yarıya indiğini yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(c) Nedenini, momentumun iki katına çıkması ve dalga boyunun momentumla ters orantılı olması olarak açıklar.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "6.6e-34/(9.1e-31*3.0e6)",
+        "expected": 2.418e-10
+      }
+    },
+    {
+      "id": "g12-modern-fizik-compton-sacilmasi-ve-de-broglie-au3",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:compton-sacilmasi"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.5.4.1"
+      ],
+      "verified": true,
+      "stem": "Bir X-ışını fotonu durgun bir elektrona çarpıp geldiği yöne geri saçılıyor. (a) Saçılan fotonun enerjisi nasıl değişir? (b) Saçılan fotonun frekansı ve dalga boyu nasıl değişir? (c) Saçılan fotonun sürati nasıl değişir? (d) Elektron hangi yönde gider? Gerekçesini yazın.",
+      "ornekYanit": "(a) Foton elektrona enerji verdiği için enerjisi azalır. (b) *E* = *h*·*f* olduğundan frekansı küçülür; *c* = *λ*·*f* olduğundan dalga boyu uzar. (c) Foton boşlukta *c* süratiyle gider; sürati değişmez. (d) Toplam momentum korunur; foton geriye saçıldığı için elektron, fotonun çarpmadan önceki ilk gidiş yönünde hareket eder.",
+      "puanlama": [
+        {
+          "olcut": "(a) Saçılan fotonun enerjisinin azaldığını yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(b) Frekansın küçüldüğünü yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(b) Dalga boyunun uzadığını yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(c) Fotonun süratinin değişmediğini (*c*) yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(d) Elektronun fotonun çarpmadan önceki ilk gidiş yönünde hareket ettiğini yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(d) Gerekçe olarak momentum korunumunu yazar.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g12-modern-fizik-compton-sacilmasi-ve-de-broglie-au4",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.5.4.3"
+      ],
+      "verified": true,
+      "stem": "Işığın ikili doğasını örneklerle açıklayın. (a) Işığın dalga gibi davrandığı bir olay yazın. (b) Işığın tanecik gibi davrandığı bir olay yazın. (c) İki modelle de açıklanabilen bir olay yazın. (d) Bir deneyde dalga ve tanecik yönü arasındaki ilişkiyi belirtin.",
+      "ornekYanit": "(a) Girişim (ya da kırınım, kutuplanma) ışığın dalga gibi davrandığını gösterir. (b) Fotoelektrik olay (ya da Compton saçılması) ışığın tanecik gibi davrandığını gösterir. (c) Yansıma ve kırılma iki modelle de açıklanabilir. (d) Bir deneyde ya dalga ya tanecik yönü öne çıkar; iki model birbirini tamamlar.",
+      "puanlama": [
+        {
+          "olcut": "(a) Dalga doğasını gösteren bir olay yazar (girişim, kırınım ya da kutuplanma).",
+          "puan": 1
+        },
+        {
+          "olcut": "(b) Tanecik doğasını gösteren bir olay yazar (fotoelektrik olay, Compton saçılması ya da siyah cisim ışıması).",
+          "puan": 1
+        },
+        {
+          "olcut": "(c) Yansıma ya da kırılmanın iki modelle de açıklanabildiğini yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(d) Bir deneyde dalga ya da tanecik yönünün öne çıktığını, iki modelin birbirini tamamladığını yazar.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 276" width="720" height="276" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="720" height="276" fill="#FFFFFF"/>
+<rect x="10" y="10" width="700" height="64" fill="#EEF2F6"/>
+<text x="110.0" y="54.6" font-size="36" text-anchor="middle" fill="#151B26" font-weight="bold">Foton</text>
+<text x="460.0" y="54.6" font-size="36" text-anchor="middle" fill="#151B26" font-weight="bold">Momentum (kg·m/s)</text>
+<text x="110.0" y="118.6" font-size="36" text-anchor="middle" fill="#151B26">K</text>
+<text x="460.0" y="118.6" font-size="36" text-anchor="middle" fill="#151B26">6,6·10⁻²⁴</text>
+<text x="110.0" y="182.6" font-size="36" text-anchor="middle" fill="#151B26">L</text>
+<text x="460.0" y="182.6" font-size="36" text-anchor="middle" fill="#151B26">3,3·10⁻²⁴</text>
+<text x="110.0" y="246.6" font-size="36" text-anchor="middle" fill="#151B26">M</text>
+<text x="460.0" y="246.6" font-size="36" text-anchor="middle" fill="#151B26">2,2·10⁻²⁴</text>
+<line x1="10.0" y1="10.0" x2="710.0" y2="10.0" stroke="#151B26" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="10.0" y1="74.0" x2="710.0" y2="74.0" stroke="#151B26" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="10.0" y1="138.0" x2="710.0" y2="138.0" stroke="#151B26" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="10.0" y1="202.0" x2="710.0" y2="202.0" stroke="#151B26" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="10.0" y1="266.0" x2="710.0" y2="266.0" stroke="#151B26" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="10.0" y1="10.0" x2="10.0" y2="266.0" stroke="#151B26" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="210.0" y1="10.0" x2="210.0" y2="266.0" stroke="#151B26" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="710.0" y1="10.0" x2="710.0" y2="266.0" stroke="#151B26" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

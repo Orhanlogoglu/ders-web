@@ -1460,5 +1460,85 @@
       "ilkSlayt": 17,
       "sonSlayt": 22
     }
+  ],
+  "g12-modern-fizik-ozel-gorelilik": [
+    {
+      "alt": "esir-ve-michelson-morley",
+      "ad": "Klasik fizikte ışık ve esir, Michelson–Morley deneyi ve sonuçları",
+      "ilkSlayt": 0,
+      "sonSlayt": 6
+    },
+    {
+      "alt": "postulatlar-ve-goreli-zaman",
+      "ad": "Einstein'ın çözümü, iki postülat, ışık saati, göreli zaman ve uzunluk",
+      "ilkSlayt": 7,
+      "sonSlayt": 14
+    },
+    {
+      "alt": "ozet-ve-yazili",
+      "ad": "Kütle–enerji eşdeğerliği, örnekler, özet ve yazılı sorular",
+      "ilkSlayt": 15,
+      "sonSlayt": 18
+    }
+  ],
+  "g12-modern-fizik-kuantum-fizigine-giris": [
+    {
+      "alt": "siyah-cisim-isimasi",
+      "ad": "Isıtılan cismin rengi, ışımayla ilgili kavramlar ve siyah cisim ışıma eğrileri",
+      "ilkSlayt": 0,
+      "sonSlayt": 5
+    },
+    {
+      "alt": "morotesi-felaketi-ve-planck",
+      "ad": "Klasik fiziğin çelişkisi, morötesi felaketi, Planck hipotezi ve çözümü",
+      "ilkSlayt": 6,
+      "sonSlayt": 11
+    },
+    {
+      "alt": "ozet-ve-yazili",
+      "ad": "Yeni fiziğe geçiş, örnek, özet ve yazılı sorular",
+      "ilkSlayt": 12,
+      "sonSlayt": 14
+    }
+  ],
+  "g12-modern-fizik-fotoelektrik-olayi": [
+    {
+      "alt": "foton-ve-fotosel",
+      "ad": "Hertz'in gözlemi, foton ve enerjisi, fotosel düzeneği, kavramlar ve deney sonuçları",
+      "ilkSlayt": 0,
+      "sonSlayt": 8
+    },
+    {
+      "alt": "einstein-denklemi-ve-grafikler",
+      "ad": "Einstein'ın açıklaması, fotoelektrik denklemi, grafikler, simülasyon ve deney",
+      "ilkSlayt": 9,
+      "sonSlayt": 16
+    },
+    {
+      "alt": "ozet-ve-yazili",
+      "ad": "Günlük hayatta fotoelektrik olay, örnekler, özet ve yazılı sorular",
+      "ilkSlayt": 17,
+      "sonSlayt": 21
+    }
+  ],
+  "g12-modern-fizik-compton-sacilmasi-ve-de-broglie": [
+    {
+      "alt": "compton-sacilmasi",
+      "ad": "Foton momentumu, Compton'ın deneyi, foton–elektron çarpışması ve kavramları",
+      "ilkSlayt": 0,
+      "sonSlayt": 7
+    },
+    {
+      "alt": "ikili-dogasi-ve-de-broglie",
+      "ad": "Işığın ikili doğası, simülasyonlar, De Broglie hipotezi ve dalga boyu",
+      "ilkSlayt": 8,
+      "sonSlayt": 14
+    },
+    {
+      "alt": "ozet-ve-yazili",
+      "ad": "Örnekler, özet ve yazılı sorular",
+      "ilkSlayt": 15,
+      "sonSlayt": 17
+    }
   ]
 }
