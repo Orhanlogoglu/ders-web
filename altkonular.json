@@ -1340,5 +1340,25 @@
       "ilkSlayt": 10,
       "sonSlayt": 14
     }
+  ],
+  "g12-basit-harmonik-basit-harmonik-hareket": [
+    {
+      "alt": "salinim-ve-cembersel-hareket",
+      "ad": "Salınım kavramları, yay sarkacı, basit sarkaç ve çembersel hareketle ilişki",
+      "ilkSlayt": 0,
+      "sonSlayt": 7
+    },
+    {
+      "alt": "bagintilar-ve-periyot",
+      "ad": "İvme, hız ve konum bağıntıları, periyodun bağlı olduğu nicelikler",
+      "ilkSlayt": 8,
+      "sonSlayt": 17
+    },
+    {
+      "alt": "ozet-ve-yazili",
+      "ad": "Seri-paralel yaylar, sarkaçlı saat, özet ve yazılı sorular",
+      "ilkSlayt": 18,
+      "sonSlayt": 21
+    }
   ]
 }

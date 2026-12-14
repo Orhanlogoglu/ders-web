@@ -1,0 +1,289 @@
+{
+  "konu": "g12-basit-harmonik-basit-harmonik-hareket",
+  "sorular": [
+    {
+      "id": "g12-basit-harmonik-basit-harmonik-hareket-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g12-basit-harmonik-basit-harmonik-hareket-dy1",
+        "alt:salinim-ve-cembersel-hareket"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "12.2.1.1",
+        "12.2.1.3"
+      ],
+      "verified": true,
+      "story": "Deniz, sürtünmesiz yatay bir masada yaya bağlı bir bloğu K ve M uç noktaları arasında salındırıyor; O denge noktasıdır ve K ile M arası 20 cm'dir.",
+      "ifadeler": [
+        {
+          "ifade": "Bloğun genliği 20 cm'dir.",
+          "dogru": false,
+          "gerekce": "Genlik, denge noktasından uç noktaya olan uzaklıktır. K ile M arası 20 cm ise genlik bunun yarısı, yani 10 cm'dir; 20 cm iki uç nokta arasındaki uzaklıktır."
+        },
+        {
+          "ifade": "Blok O noktasından geçerken geri çağırıcı kuvvet sıfırdır.",
+          "dogru": true,
+          "gerekce": "O denge noktasıdır: yay ne uzamış ne sıkışmıştır. Geri çağırıcı kuvvet *F* = −*k*·*x* ve uzanım *x* = 0 olduğundan kuvvet sıfırdır."
+        },
+        {
+          "ifade": "Blok M noktasından O noktasına giderken sürati artar.",
+          "dogru": true,
+          "gerekce": "M uç noktasında sürat sıfırdır. Dengeye yaklaşırken geri çağırıcı kuvvet hareketle aynı yöndedir, bu yüzden sürat artar ve O'da en büyük değerine (*v*ₘₐₓ = *ω*·*A*) ulaşır."
+        }
+      ]
+    },
+    {
+      "id": "g12-basit-harmonik-basit-harmonik-hareket-dy2",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:bagintilar-ve-periyot"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.2.1.4"
+      ],
+      "verified": true,
+      "ifade": "Sürtünmesiz yatay düzlemdeki ideal yay sarkacında bloğu denge noktasından daha uzağa çekip bırakmak periyodu uzatır.",
+      "dogru": false,
+      "gerekce": "Yay sarkacının periyodu *T* = 2π·√(*m* / *k*) bağıntısına göre yalnızca kütleye ve yay sabitine bağlıdır; genlik bu bağıntıda yoktur. Daha uzağa çekilen blok daha büyük sürat kazanır, bir salınım yine aynı sürede tamamlanır."
+    },
+    {
+      "id": "g12-basit-harmonik-basit-harmonik-hareket-dy3",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:bagintilar-ve-periyot"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "12.2.1.5"
+      ],
+      "verified": true,
+      "ifade": "Basit sarkacın ip boyu 4 katına çıkarılırsa (küçük açılarda) periyodu 2 katına çıkar.",
+      "dogru": true,
+      "gerekce": "*T* = 2π·√(*L* / *g*) olduğundan periyot ip boyunun karekökü ile orantılıdır; boy 4 katına çıkınca periyot √4 = 2 katına çıkar."
+    },
+    {
+      "id": "g12-basit-harmonik-basit-harmonik-hareket-dy4",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:bagintilar-ve-periyot"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.2.1.3"
+      ],
+      "verified": true,
+      "ifade": "Basit harmonik hareket yapan bir cismin sürati, uzanımının büyüklüğü arttıkça artar.",
+      "dogru": false,
+      "gerekce": "*v* = *ω*·√(*A*² − *x*²) bağıntısına göre uzanımın büyüklüğü arttıkça sürat azalır: uç noktalarda (|*x*| = *A*) sıfır, denge noktasında (*x* = 0) en büyüktür."
+    },
+    {
+      "id": "g12-basit-harmonik-basit-harmonik-hareket-dy5",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.2.1.5"
+      ],
+      "verified": true,
+      "ifade": "İdeal, yay sabitleri eşit olan iki yay uç uca (seri) bağlanırsa eş değer yay sabiti, yaylardan birinin sabitinin yarısı olur.",
+      "dogru": true,
+      "gerekce": "Seri bağlamada 1 / *k*ₑ = 1 / *k* + 1 / *k* = 2 / *k* olduğundan *k*ₑ = *k* / 2'dir."
+    },
+    {
+      "id": "g12-basit-harmonik-basit-harmonik-hareket-dy6",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "12.2.1.4"
+      ],
+      "verified": true,
+      "ifade": "Sarkaçlı saat geri kalıyorsa sarkacın boyu uzatılmalıdır.",
+      "dogru": false,
+      "gerekce": "Saatin geri kalması, sarkacın periyodunun gereğinden uzun olduğunu gösterir. *T* = 2π·√(*L* / *g*) olduğundan periyodu kısaltmak için sarkacın boyu kısaltılmalıdır; boyu uzatmak saati daha da geri bırakır."
+    },
+    {
+      "id": "g12-basit-harmonik-basit-harmonik-hareket-dy7",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.2.1.5"
+      ],
+      "verified": true,
+      "ifade": "Paralel bağlı iki yayın eş değer yay sabiti, yaylardan her birinin sabitinden küçüktür.",
+      "dogru": false,
+      "gerekce": "Paralel bağlamada *k*ₑ = *k*₁ + *k*₂ olduğundan eş değer sabit her iki yaydan da büyüktür. Her iki yaydan da küçük çıkan seri bağlamadır (1 / *k*ₑ = 1 / *k*₁ + 1 / *k*₂)."
+    },
+    {
+      "id": "g12-basit-harmonik-basit-harmonik-hareket-dy8",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "12.2.1.4"
+      ],
+      "verified": true,
+      "ifade": "Yay sarkacında cismin kütlesi 4 katına çıkarılırsa periyot 2 katına çıkar.",
+      "dogru": true,
+      "gerekce": "*T* = 2π·√(*m* / *k*) olduğundan periyot kütlenin karekökü ile orantılıdır; kütle 4 katına çıkınca periyot √4 = 2 katına çıkar."
+    },
+    {
+      "id": "g12-basit-harmonik-basit-harmonik-hareket-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:salinim-ve-cembersel-hareket"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.2.1.1"
+      ],
+      "verified": true,
+      "stem": "Yarıçapı 0,25 m olan bir pikap tablasının kenarındaki küçük bir boncuk, tabla 2 s periyotla düzgün döndüğünde bir çap doğrultusunda gölge düşürüyor. Gölge, tablanın merkezi O çevresinde basit harmonik hareket yapıyor. Sürtünme önemsenmiyor; π = 3 alınız. (a) Gölgenin genliğini bulun. (b) Tablanın açısal hızını bulun. (c) Gölgenin en büyük sürati kaç m/s'dir?",
+      "ornekYanit": "(a) Gölgenin genliği çemberin yarıçapına eşittir: *A* = 0,25 m. (b) *ω* = 2π / *T* = 2 · 3 / 2 s = 3 rad/s. (c) Gölgenin sürati denge noktasında en büyüktür: *v*ₘₐₓ = *ω*·*A* = 3 rad/s · 0,25 m = 0,75 m/s.",
+      "puanlama": [
+        {
+          "olcut": "Gölgenin genliğini çemberin yarıçapına eşit alarak 0,25 m bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Açısal hızı *ω* = 2π / *T* ile 3 rad/s bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "En büyük süratin denge noktasında olduğunu ve *ω*·*A* ile (ya da eşdeğer olarak çemberdeki çizgisel sürat *ω*·*r* ile) hesaplanacağını yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "En büyük sürati 0,75 m/s bulur.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "2*3/2*0.25",
+        "expected": 0.75
+      }
+    },
+    {
+      "id": "g12-basit-harmonik-basit-harmonik-hareket-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:bagintilar-ve-periyot"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "12.2.1.3",
+        "12.2.1.5"
+      ],
+      "verified": true,
+      "stem": "Sürtünmesiz yatay bir düzlemde, yay sabiti 100 N/m olan hafif bir yaya bağlı kütlesi 0,25 kg olan bir blok, denge noktasından 4 cm çekilip serbest bırakılıyor ve basit harmonik hareket yapıyor; π = 3 alınız. (a) Bloğun periyodunu bulun. (b) Bloğun en büyük sürati kaç m/s'dir? (c) Bloğun uç noktadaki ivmesinin büyüklüğü kaç m/s²'dir?",
+      "ornekYanit": "(a) *T* = 2π·√(*m* / *k*) = 2 · 3 · √(0,25 / 100) = 6 · 0,05 = 0,3 s. (b) *ω* = 2π / *T* = 6 / 0,3 s = 20 rad/s; *v*ₘₐₓ = *ω*·*A* = 20 · 0,04 m = 0,8 m/s. (c) Uç noktada *a* = *ω*²·*A* = 400 · 0,04 m = 16 m/s²; aynı sonuç *F* = *k*·*A* = 4 N ve *a* = *F* / *m* ile de bulunur.",
+      "puanlama": [
+        {
+          "olcut": "Periyodu *T* = 2π·√(*m* / *k*) ile 0,3 s bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Açısal hızı 20 rad/s bulur (*ω* = 2π / *T* ya da √(*k* / *m*)).",
+          "puan": 1
+        },
+        {
+          "olcut": "En büyük sürati *ω*·*A* ile 0,8 m/s bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Uç noktadaki ivmenin büyüklüğünü (ω²·A ya da k·A / m ile) 16 m/s² bulur.",
+          "puan": 2
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "2*3*sqrt(0.25/100)",
+        "expected": 0.3
+      }
+    },
+    {
+      "id": "g12-basit-harmonik-basit-harmonik-hareket-au3",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "12.2.1.5"
+      ],
+      "verified": true,
+      "stem": "Sürtünmesiz yatay bir düzlemde kütlesi 0,64 kg olan bir blok, yay sabitleri 20 N/m ve 80 N/m olan iki hafif yaya (a) uç uca (seri), (b) yan yana (paralel) bağlanarak ayrı ayrı salındırılıyor; π = 3 alınız. Her iki düzenek için eş değer yay sabitini ve salınım periyodunu bulun.",
+      "ornekYanit": "Seri: 1 / *k*ₑ = 1 / 20 + 1 / 80 = 5 / 80, yani *k*ₑ = 16 N/m; *T* = 2π·√(*m* / *k*ₑ) = 6 · √(0,64 / 16) = 6 · 0,2 = 1,2 s. Paralel: *k*ₑ = 20 + 80 = 100 N/m; *T* = 6 · √(0,64 / 100) = 6 · 0,08 = 0,48 s.",
+      "puanlama": [
+        {
+          "olcut": "Seri bağlı yayların eş değer sabitini 16 N/m bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Paralel bağlı yayların eş değer sabitini 100 N/m bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Seri düzenek için kendi eş değer sabitiyle periyodu 1,2 s bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Paralel düzenek için kendi eş değer sabitiyle periyodu 0,48 s bulur.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "2*3*sqrt(0.64/16)",
+        "expected": 1.2
+      }
+    },
+    {
+      "id": "g12-basit-harmonik-basit-harmonik-hareket-au4",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.2.1.4"
+      ],
+      "verified": true,
+      "stem": "Duvarda asılı sarkaçlı bir saatin sarkacı, küçük açıyla salınan bir basit sarkaç gibi davranır ve dişliler sarkacın her salınımında bir adım ilerler. Çekim ivmesi, sürtünme ve hava direnci sabit kabul edilsin. Saat her gün gerçek zamandan geri kalıyorsa bunun nedenini sarkacın periyodu cinsinden açıklayın; saatin doğru çalışması için sarkaçta yapılması gereken değişikliği ve bu değişikliğin periyodu nasıl etkilediğini yazın.",
+      "ornekYanit": "Dişliler her salınımda bir adım ilerlediği için saat geri kalıyorsa salınımlar gereğinden yavaştır; yani sarkacın periyodu gereğinden uzundur. Basit sarkacın periyodu *T* = 2π·√(*L* / *g*) olduğundan periyodu ip boyu belirler. Periyodu küçültmek için sarkacın boyu kısaltılmalıdır; boy kısalınca periyot küçülür, salınımlar sıklaşır ve saat hızlanır.",
+      "puanlama": [
+        {
+          "olcut": "Saatin geri kalma nedenini yazar: sarkacın periyodu gereğinden uzundur (salınımlar yavaştır).",
+          "puan": 1
+        },
+        {
+          "olcut": "Periyodun *T* = 2π·√(*L* / *g*) ile sarkaç boyuna bağlı olduğunu belirtir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Saatin doğru çalışması için sarkacın boyunun kısaltılması gerektiğini yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Boy kısalınca periyodun küçüldüğünü (saatin hızlandığını) belirtir.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    }
+  ]
+}
