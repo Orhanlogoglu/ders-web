@@ -773,12 +773,12 @@
 "karma": 32
 },
 "g11-kuvvet-ve-hareket": {
-"g11-kuvvet-ve-hareket-duzgun-cembersel-hareket": 19,
+"g11-kuvvet-ve-hareket-duzgun-cembersel-hareket": 59,
 "g11-kuvvet-ve-hareket-iki-boyutta-sabit-ivmeli-hareket": 59,
-"g11-kuvvet-ve-hareket-limit-hiz": 12,
-"g11-kuvvet-ve-hareket-newton-in-hareket-yasalari": 26,
-"g11-kuvvet-ve-hareket-serbest-dusme": 15,
-"g11-kuvvet-ve-hareket-surtunme-kuvveti": 16,
+"g11-kuvvet-ve-hareket-limit-hiz": 52,
+"g11-kuvvet-ve-hareket-newton-in-hareket-yasalari": 65,
+"g11-kuvvet-ve-hareket-serbest-dusme": 51,
+"g11-kuvvet-ve-hareket-surtunme-kuvveti": 54,
 "karma": 10
 },
 "g11-optik": {

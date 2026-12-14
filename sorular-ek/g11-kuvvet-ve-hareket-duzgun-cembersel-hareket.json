@@ -1,0 +1,295 @@
+{
+  "konu": "g11-kuvvet-ve-hareket-duzgun-cembersel-hareket",
+  "sorular": [
+    {
+      "id": "g11-kuvvet-ve-hareket-duzgun-cembersel-hareket-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g11-kuvvet-ve-hareket-duzgun-cembersel-hareket-dy1",
+        "alt:kavramlar"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.11.1.10"
+      ],
+      "verified": true,
+      "story": "Bir cisim yatay düzlemde 0,5 m yarıçaplı çember üzerinde düzgün hareket ediyor ve bir turu 2 s'de tamamlıyor. π = 3 alınıyor.",
+      "ifadeler": [
+        {
+          "ifade": "Cismin frekansı 0,5 Hz'dir.",
+          "dogru": true,
+          "gerekce": "*f* = 1 / *T* = 1 / 2 s = 0,5 Hz."
+        },
+        {
+          "ifade": "Cismin çizgisel sürati 3 m/s'dir.",
+          "dogru": false,
+          "gerekce": "*v* = 2π·*r* / *T* = 2 · 3 · 0,5 m / 2 s = 1,5 m/s."
+        },
+        {
+          "ifade": "Cismin sürati sabit olduğundan ivmesi sıfırdır.",
+          "dogru": false,
+          "gerekce": "Sürat sabit olsa da hızın yönü sürekli değişir; hareket ivmelidir. Merkezcil ivme *a*ₘ = *v*² / *r* = (1,5 m/s)² / 0,5 m = 4,5 m/s²'dir."
+        }
+      ]
+    },
+    {
+      "id": "g11-kuvvet-ve-hareket-duzgun-cembersel-hareket-dy2",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:merkezcil-kuvvet"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.11.1.10"
+      ],
+      "verified": true,
+      "story": "Sürtünmesiz yatay bir masada, ipin ucuna bağlı bir disk düzgün çembersel hareket yapıyor.",
+      "ifade": "Diskin merkezcil kuvvetini ipteki gerilme kuvveti sağlar.",
+      "dogru": true,
+      "gerekce": "Yatay düzlemde diske etki eden tek kuvvet ipteki gerilmedir; *N* ile ağırlık düşeyde dengelenir. Gerilme merkeze doğrudur ve merkezcil kuvvet görevini görür."
+    },
+    {
+      "id": "g11-kuvvet-ve-hareket-duzgun-cembersel-hareket-dy3",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:merkezcil-kuvvet"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.11.1.10"
+      ],
+      "verified": true,
+      "story": "Yatay ve düz bir virajda bir otomobil ile bir kamyon dönüyor. Lastiklerle yol arasındaki statik sürtünme katsayısı ikisi için de aynıdır.",
+      "ifade": "Kütlesi otomobilin 2 katı olan kamyon için kaymadan dönülebilen en büyük sürat, otomobilinkinin yarısıdır.",
+      "dogru": false,
+      "gerekce": "Kaymanın sınırında *μ*ₛ·*m*·*g* = *m*·*v*² / *r* olur; kütle sadeleşir ve *v*ₘₐₓ = √(*μ*ₛ·*g*·*r*) kütleye bağlı değildir. İki araç için sınır sürat aynıdır."
+    },
+    {
+      "id": "g11-kuvvet-ve-hareket-duzgun-cembersel-hareket-dy4",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:merkezcil-kuvvet"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.11.1.10"
+      ],
+      "verified": true,
+      "story": "Bir cisim, yarıçapı değişmeyen bir çember üzerinde düzgün dönüyor; kütlesi de değişmiyor.",
+      "ifade": "Cismin sürati 3 katına çıkarsa merkezcil kuvvet 9 katına çıkar.",
+      "dogru": true,
+      "gerekce": "*F*ₘ = *m*·*v*² / *r* bağıntısında *F*ₘ ∝ *v*²'dir; sürat 3 katına çıkınca kuvvet 3² = 9 katına çıkar."
+    },
+    {
+      "id": "g11-kuvvet-ve-hareket-duzgun-cembersel-hareket-dy5",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g11-kuvvet-ve-hareket-duzgun-cembersel-hareket-dy5",
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.11.1.10"
+      ],
+      "verified": true,
+      "story": "Yarıçapı 2 m olan bir platform düzgün dönüyor ve bir turunu 4 s'de tamamlıyor. Kenardaki 30 kg kütleli Mert kaymadan dönüyor; π = 3 alınıyor.",
+      "ifadeler": [
+        {
+          "ifade": "Mert'in çizgisel sürati 3 m/s'dir.",
+          "dogru": true,
+          "gerekce": "*v* = 2π·*r* / *T* = 2 · 3 · 2 m / 4 s = 3 m/s."
+        },
+        {
+          "ifade": "Mert'e etki eden merkezcil kuvvet 90 N'dur.",
+          "dogru": false,
+          "gerekce": "*F*ₘ = *m*·*v*² / *r* = 30 kg · (3 m/s)² / 2 m = 135 N'dur."
+        },
+        {
+          "ifade": "Mert'in merkezcil ivmesi 4,5 m/s²'dir.",
+          "dogru": true,
+          "gerekce": "*a*ₘ = *v*² / *r* = (3 m/s)² / 2 m = 4,5 m/s²."
+        }
+      ]
+    },
+    {
+      "id": "g11-kuvvet-ve-hareket-duzgun-cembersel-hareket-dy6",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.11.1.10"
+      ],
+      "verified": true,
+      "story": "Bir cisim, ipin ucunda konik sarkaç oluşturacak biçimde yatay çemberde düzgün dönüyor; ip düşeyle *θ* açısı yapıyor.",
+      "ifade": "İpteki gerilme kuvveti merkezcil kuvvete eşittir.",
+      "dogru": false,
+      "gerekce": "Gerilme eğiktir: düşey bileşeni ağırlığı dengeler, yatay bileşeni (*F*ᵢₚ·sin *θ*) merkezcil kuvvettir. Gerilmenin kendisi merkezcil kuvvetten büyüktür."
+    },
+    {
+      "id": "g11-kuvvet-ve-hareket-duzgun-cembersel-hareket-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:kavramlar"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.11.1.10"
+      ],
+      "verified": true,
+      "stem": "Yatay düzlemde düzgün çembersel hareket yapan bir cisim, 0,5 m yarıçaplı çember üzerinde 3 turu 12 s'de tamamlıyor. π = 3 alınıyor. (a) Periyodu ve frekansı bulun. (b) Çizgisel sürati bulun. (c) Cismin hız vektörünün yönü hakkında ne söylenebilir?",
+      "ornekYanit": "(a) 3 tur 12 s sürdüğüne göre bir tur *T* = 12 s / 3 = 4 s'dir; frekans *f* = 1 / *T* = 0,25 Hz. (b) *v* = 2π·*r* / *T* = 2 · 3 · 0,5 m / 4 s = 0,75 m/s. (c) Hız vektörü her an çembere teğettir, yarıçapa diktir; büyüklüğü sabit, yönü sürekli değişir.",
+      "puanlama": [
+        {
+          "olcut": "Periyodu 12 s / 3 = 4 s bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Frekansı 1 / *T* = 0,25 Hz bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Çizgisel sürat için *v* = 2π·*r* / *T* bağıntısını (ya da *v* = *ω*·*r*) kullanır.",
+          "puan": 1
+        },
+        {
+          "olcut": "Çizgisel sürati 0,75 m/s bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Hız vektörünün çembere teğet olduğunu ve yönünün sürekli değiştiğini belirtir.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "2*3*0.5/(12/3)",
+        "expected": 0.75
+      }
+    },
+    {
+      "id": "g11-kuvvet-ve-hareket-duzgun-cembersel-hareket-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:merkezcil-kuvvet"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.11.1.10"
+      ],
+      "verified": true,
+      "stem": "Kütlesi 1200 kg olan bir otomobil, yatay ve düz bir yolda yarıçapı 60 m olan bir virajı 12 m/s süratle kaymadan dönüyor. Yolun eğimi yoktur, hava direnci önemsenmiyor ve *g* = 10 m/s² alınıyor. (a) Otomobile etki eden merkezcil kuvveti bulun. (b) Bu kuvveti hangi kuvvetin sağladığını yazın. (c) Lastik–yol statik sürtünme katsayısının alabileceği en küçük değeri bulun.",
+      "ornekYanit": "(a) *F*ₘ = *m*·*v*² / *r* = 1200 kg · (12 m/s)² / 60 m = 2880 N. (b) Yatay düzlemde merkeze doğru tek yatay kuvvet olan lastiklerle yol arasındaki statik sürtünme bu kuvveti sağlar. (c) Yatay yolda *N* = *m*·*g* = 12 000 N; *μ*ₛ ≥ *F*ₘ / *N* = 2880 / 12 000 = 0,24 (ya da *μ*ₛ ≥ *v*² / (*g*·*r*) = 0,24).",
+      "puanlama": [
+        {
+          "olcut": "Merkezcil kuvvet için *F*ₘ = *m*·*v*² / *r* bağıntısını kurar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Merkezcil kuvveti 2880 N bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Merkezcil kuvveti statik sürtünmenin sağladığını belirtir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Gereken en küçük statik sürtünme katsayısı için *μ*ₛ·*N* ≥ *F*ₘ bağıntısını ya da buna denk *μ*ₛ ≥ *v*² / (*g*·*r*) bağıntısını kurar.",
+          "puan": 1
+        },
+        {
+          "olcut": "En küçük statik sürtünme katsayısını 0,24 bulur.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "12**2/(10*60)",
+        "expected": 0.24
+      }
+    },
+    {
+      "id": "g11-kuvvet-ve-hareket-duzgun-cembersel-hareket-au3",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.11.1.10"
+      ],
+      "verified": true,
+      "stem": "Sürtünmesiz yatay bir hava masasında 0,3 kg kütleli bir disk, 0,5 m uzunluğundaki iple pime bağlıdır ve her turu 1 s'de tamamlayacak biçimde düzgün dönüyor. π = 3 alınıyor. (a) Diskin çizgisel sürati ve merkezcil ivmesi nedir? (b) İpteki gerilme kuvvetini bulun. (c) İp koparsa disk koptuğu andan sonra nasıl hareket eder?",
+      "ornekYanit": "(a) *v* = 2π·*r* / *T* = 2 · 3 · 0,5 m / 1 s = 3 m/s; *a*ₘ = *v*² / *r* = (3 m/s)² / 0,5 m = 18 m/s². (b) Yatay düzlemde tek kuvvet gerilmedir: *F*ᵢₚ = *m*·*a*ₘ = 0,3 kg · 18 m/s² = 5,4 N. (c) İp koparsa merkezcil kuvvet kalmaz; disk koptuğu andaki hız doğrultusunda, çembere teğet bir doğru boyunca sabit hızla gider.",
+      "puanlama": [
+        {
+          "olcut": "Çizgisel sürati 3 m/s bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Merkezcil ivmeyi 18 m/s² bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "İpteki gerilmenin merkezcil kuvvet olduğunu belirtir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Gerilmeyi 5,4 N bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "İp koparsa diskin çembere teğet doğrultuda gittiğini belirtir.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "0.3*(2*3*0.5/1)**2/0.5",
+        "expected": 5.4
+      }
+    },
+    {
+      "id": "g11-kuvvet-ve-hareket-duzgun-cembersel-hareket-au4",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.11.1.10"
+      ],
+      "verified": true,
+      "stem": "Yarıçapı 100 m olan yatay ve düz bir virajda otomobil lastikleriyle yol arasındaki statik sürtünme katsayısı kuru yolda 0,9, ıslak yolda 0,4'tür. Yol eğimsizdir ve *g* = 10 m/s² alınıyor. (a) Kuru yolda kaymadan dönülebilen en büyük sürati bulun. (b) Islak yolda aynı sürati bulun. (c) Kütlesi iki katı olan bir araç için bu sınır değerin neden değişmediğini bağıntıyla açıklayın.",
+      "ornekYanit": "Kayma sınırında merkezcil kuvveti statik sürtünme sağlar: *μ*ₛ·*m*·*g* = *m*·*v*² / *r*, buradan *v*² = *μ*ₛ·*g*·*r*. (a) Kuru yol: *v*² = 0,9 · 10 · 100 = 900, *v* = 30 m/s. (b) Islak yol: *v*² = 0,4 · 10 · 100 = 400, *v* = 20 m/s. (c) Kütle iki yanda da bulunduğundan sadeleşir; *v*ₘₐₓ = √(*μ*ₛ·*g*·*r*) kütleye bağlı değildir.",
+      "puanlama": [
+        {
+          "olcut": "Kayma sınırında *μ*ₛ·*m*·*g* = *m*·*v*² / *r* ilişkisini kurar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Kuru yolda en büyük sürati 30 m/s bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Islak yolda en büyük sürati 20 m/s bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Bağıntıda kütlenin iki yanda da bulunduğunu ve sadeleştiğini belirtir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Sonuç olarak kütle iki katına çıksa da en büyük sürat değerinin değişmediğini yazar.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "(0.9*10*100)**0.5",
+        "expected": 30
+      }
+    }
+  ]
+}

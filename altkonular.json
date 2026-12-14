@@ -900,5 +900,185 @@
       "ilkSlayt": 33,
       "sonSlayt": 40
     }
+  ],
+  "g11-kuvvet-ve-hareket-serbest-dusme": [
+    {
+      "alt": "ilk-hizsiz-dusus",
+      "ad": "Serbest düşme ve ilk hızsız düşüş",
+      "ilkSlayt": 0,
+      "sonSlayt": 11
+    },
+    {
+      "alt": "ilk-hizli-dusus",
+      "ad": "İlk hızlı düşüşler",
+      "ilkSlayt": 12,
+      "sonSlayt": 16
+    },
+    {
+      "alt": "ozet-ve-yazili",
+      "ad": "Örnekler, gök cisimleri, özet ve yazılı sorular",
+      "ilkSlayt": 17,
+      "sonSlayt": 23
+    }
+  ],
+  "g11-kuvvet-ve-hareket-newton-in-hareket-yasalari": [
+    {
+      "alt": "eylemsizlik",
+      "ad": "Kuvvet, bileşke ve eylemsizlik",
+      "ilkSlayt": 0,
+      "sonSlayt": 7
+    },
+    {
+      "alt": "net-kuvvet-ve-ivme",
+      "ad": "Net kuvvet, kütle, ivme ve serbest cisim diyagramı",
+      "ilkSlayt": 8,
+      "sonSlayt": 15
+    },
+    {
+      "alt": "ozet-ve-yazili",
+      "ad": "Etki–tepki, örnekler, özet ve yazılı sorular",
+      "ilkSlayt": 16,
+      "sonSlayt": 21
+    }
+  ],
+  "g11-kuvvet-ve-hareket-surtunme-kuvveti": [
+    {
+      "alt": "statik-ve-kinetik",
+      "ad": "Statik ve kinetik sürtünme, ölçüm",
+      "ilkSlayt": 0,
+      "sonSlayt": 8
+    },
+    {
+      "alt": "buyukluk-ve-yon",
+      "ad": "Sürtünme kuvvetinin büyüklüğü ve yönü",
+      "ilkSlayt": 9,
+      "sonSlayt": 12
+    },
+    {
+      "alt": "ozet-ve-yazili",
+      "ad": "Örnekler, ABS, özet ve yazılı sorular",
+      "ilkSlayt": 13,
+      "sonSlayt": 18
+    }
+  ],
+  "g11-kuvvet-ve-hareket-limit-hiz": [
+    {
+      "alt": "limit-hiz-nedir",
+      "ad": "Hava direnci ve limit hıza giden an",
+      "ilkSlayt": 0,
+      "sonSlayt": 6
+    },
+    {
+      "alt": "direnc-ve-denge",
+      "ad": "Hız–zaman grafiği, direnç modeli ve denge",
+      "ilkSlayt": 7,
+      "sonSlayt": 12
+    },
+    {
+      "alt": "ozet-ve-yazili",
+      "ad": "Örnekler, özet ve yazılı sorular",
+      "ilkSlayt": 13,
+      "sonSlayt": 15
+    }
+  ],
+  "g11-kuvvet-ve-hareket-duzgun-cembersel-hareket": [
+    {
+      "alt": "kavramlar",
+      "ad": "Çembersel hareketin kavramları ve nicelikleri",
+      "ilkSlayt": 0,
+      "sonSlayt": 11
+    },
+    {
+      "alt": "merkezcil-kuvvet",
+      "ad": "Merkezcil kuvvet ve uygulamaları",
+      "ilkSlayt": 12,
+      "sonSlayt": 23
+    },
+    {
+      "alt": "ozet-ve-yazili",
+      "ad": "Örnekler, viraj tasarımı, özet ve yazılı sorular",
+      "ilkSlayt": 24,
+      "sonSlayt": 31
+    }
+  ],
+  "g11-elektrik-elektriksel-kuvvet": [
+    {
+      "alt": "yukleme-ve-coulomb",
+      "ad": "Elektrik yükü, yükleme yolları ve Coulomb yasası",
+      "ilkSlayt": 0,
+      "sonSlayt": 15
+    },
+    {
+      "alt": "elektriksel-alan",
+      "ad": "Elektriksel alan ve alan çizgileri",
+      "ilkSlayt": 16,
+      "sonSlayt": 25
+    },
+    {
+      "alt": "ozet-ve-yazili",
+      "ad": "Faraday kafesi, osiloskop, özet ve yazılı sorular",
+      "ilkSlayt": 26,
+      "sonSlayt": 29
+    }
+  ],
+  "g11-elektrik-manyetik-alan-ve-manyetik-kuvvet": [
+    {
+      "alt": "miknatis-ve-akimin-manyetik-alani",
+      "ad": "Mıknatıslar ve akımın oluşturduğu manyetik alan",
+      "ilkSlayt": 0,
+      "sonSlayt": 17
+    },
+    {
+      "alt": "manyetik-kuvvet-ve-motor",
+      "ad": "Akımlı tele etki eden kuvvet ve elektrik motoru",
+      "ilkSlayt": 18,
+      "sonSlayt": 26
+    },
+    {
+      "alt": "ozet-ve-yazili",
+      "ad": "Maddelerin manyetik özellikleri, özet ve yazılı sorular",
+      "ilkSlayt": 27,
+      "sonSlayt": 29
+    }
+  ],
+  "g11-elektrik-induksiyon-akimi": [
+    {
+      "alt": "manyetik-aki-ve-induksiyon",
+      "ad": "Manyetik akı, indüksiyon akımı ve gerilimi",
+      "ilkSlayt": 0,
+      "sonSlayt": 13
+    },
+    {
+      "alt": "alternatif-akim-ve-jenerator",
+      "ad": "Dönen çerçeve, alternatif akım ve jeneratör",
+      "ilkSlayt": 14,
+      "sonSlayt": 17
+    },
+    {
+      "alt": "ozet-ve-yazili",
+      "ad": "Komütatör, uygulamalar, özet ve yazılı sorular",
+      "ilkSlayt": 18,
+      "sonSlayt": 21
+    }
+  ],
+  "g11-elektrik-transformatorler": [
+    {
+      "alt": "calisma-ilkesi",
+      "ad": "Transformatörün çalışma ilkesi",
+      "ilkSlayt": 0,
+      "sonSlayt": 5
+    },
+    {
+      "alt": "nitelikler-ve-kullanim",
+      "ad": "Nitelikler, kullanım alanları ve örnekler",
+      "ilkSlayt": 6,
+      "sonSlayt": 11
+    },
+    {
+      "alt": "ozet-ve-yazili",
+      "ad": "STEM, özet ve yazılı sorular",
+      "ilkSlayt": 12,
+      "sonSlayt": 14
+    }
   ]
 }

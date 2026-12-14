@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 428" width="900" height="428" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="428" fill="#FFFFFF"/>
+<rect x="15" y="20" width="870" height="96" fill="#F3F1EC" stroke="none"/>
+<text x="232.5" y="81.3" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">Kâğıt sayısı</text>
+<text x="667.5" y="81.3" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">Limit hız (m/s)</text>
+<text x="232.5" y="177.3" font-size="38" text-anchor="middle" fill="#151B26">1</text>
+<text x="667.5" y="177.3" font-size="38" text-anchor="middle" fill="#151B26">1,2</text>
+<text x="232.5" y="273.3" font-size="38" text-anchor="middle" fill="#151B26">4</text>
+<text x="667.5" y="273.3" font-size="38" text-anchor="middle" fill="#151B26">2,4</text>
+<text x="232.5" y="369.3" font-size="38" text-anchor="middle" fill="#151B26">9</text>
+<text x="667.5" y="369.3" font-size="38" text-anchor="middle" fill="#151B26">3,6</text>
+<line x1="15" y1="116" x2="885" y2="116" stroke="#151B26" stroke-width="3"/>
+<line x1="15" y1="212" x2="885" y2="212" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="15" y1="308" x2="885" y2="308" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="450" y1="20" x2="450" y2="404" stroke="#4A5464" stroke-width="1.5"/>
+<rect x="15" y="20" width="870" height="384" fill="none" stroke="#151B26" stroke-width="3"/>
+</svg>

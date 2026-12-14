@@ -1,0 +1,283 @@
+{
+  "konu": "g11-elektrik-manyetik-alan-ve-manyetik-kuvvet",
+  "sorular": [
+    {
+      "id": "g11-elektrik-manyetik-alan-ve-manyetik-kuvvet-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g11-elektrik-manyetik-alan-ve-manyetik-kuvvet-dy1",
+        "alt:miknatis-ve-akimin-manyetik-alani"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.11.2.5"
+      ],
+      "verified": true,
+      "story": "Uzun, düz bir telden 5 A akım geçiyor. Telden 0,1 m uzaktaki K noktasındaki manyetik alan hesaplanacaktır; manyetik alan katsayısı *k* = 10⁻⁷ N/A² alınıyor ve ortam havadır.",
+      "ifadeler": [
+        {
+          "ifade": "K noktasındaki manyetik alanın büyüklüğü 10⁻⁵ T'dır.",
+          "dogru": true,
+          "gerekce": "*B* = 2*k*·*I* / *d* = 2 · 10⁻⁷ · 5 / 0,1 = 10⁻⁵ T."
+        },
+        {
+          "ifade": "K noktası telden 0,2 m uzağa alınırsa alan 2,5·10⁻⁶ T olur.",
+          "dogru": false,
+          "gerekce": "Düz telin alanı uzaklıkla ters orantılıdır (uzaklığın karesi yoktur): uzaklık 2 katına çıkınca alan yarıya, yani 5·10⁻⁶ T'ya iner. 2,5·10⁻⁶ T karesel ters orantı yanılgısıdır."
+        },
+        {
+          "ifade": "Akım 10 A yapılırsa K noktasındaki alan 2·10⁻⁵ T olur.",
+          "dogru": true,
+          "gerekce": "Alan akımla doğru orantılıdır: akım 2 katına çıkınca alan da 2 katına çıkar."
+        }
+      ]
+    },
+    {
+      "id": "g11-elektrik-manyetik-alan-ve-manyetik-kuvvet-dy2",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:miknatis-ve-akimin-manyetik-alani"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.11.2.4"
+      ],
+      "verified": true,
+      "ifade": "Dünya'nın coğrafi kuzeye yakın ucu, mıknatıs olarak düşünüldüğünde N kutbudur; pusulanın N ucu bu yüzden oraya yönelir.",
+      "dogru": false,
+      "gerekce": "Zıt kutuplar çeker. Pusulanın N ucu kuzeye döndüğüne göre coğrafi kuzeye yakın uç Dünya mıknatısının S kutbudur."
+    },
+    {
+      "id": "g11-elektrik-manyetik-alan-ve-manyetik-kuvvet-dy3",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g11-elektrik-manyetik-alan-ve-manyetik-kuvvet-dy3",
+        "alt:manyetik-kuvvet-ve-motor"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.11.2.8"
+      ],
+      "verified": true,
+      "story": "Düzgün 0,4 T'lık manyetik alan sayfa düzleminden içeri doğrudur (⊗). Alana dik yerleştirilmiş, alan içindeki boyu 0,5 m olan düz telden sağa doğru 2 A akım geçiyor.",
+      "ifadeler": [
+        {
+          "ifade": "Tele etki eden kuvvetin büyüklüğü 0,4 N'dur.",
+          "dogru": true,
+          "gerekce": "*F* = *B*·*I*·ℓ = 0,4 · 2 · 0,5 = 0,4 N."
+        },
+        {
+          "ifade": "Tele etki eden kuvvet aşağı yönlüdür.",
+          "dogru": false,
+          "gerekce": "Sağ el kuralı: başparmak sağa (akım), parmaklar sayfanın içine (alan) tutulunca kuvvet yukarı yönlü çıkar."
+        },
+        {
+          "ifade": "Akım ters çevrilirse kuvvetin büyüklüğü 0,8 N olur.",
+          "dogru": false,
+          "gerekce": "Akımın yönü ters çevrilince kuvvetin yönü ters döner; büyüklüğü *B*·*I*·ℓ = 0,4 N olarak kalır, akımın büyüklüğü değişmediği için 2 katına çıkmaz."
+        }
+      ]
+    },
+    {
+      "id": "g11-elektrik-manyetik-alan-ve-manyetik-kuvvet-dy4",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:manyetik-kuvvet-ve-motor"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.11.2.8"
+      ],
+      "verified": true,
+      "ifade": "Düzgün manyetik alanda alana paralel yerleştirilmiş akımlı tele manyetik kuvvet etki etmez.",
+      "dogru": true,
+      "gerekce": "Kuvvet *F* = *B*·*I*·ℓ·sin α ile verilir; paralelken α = 0° olduğundan kuvvet sıfırdır."
+    },
+    {
+      "id": "g11-elektrik-manyetik-alan-ve-manyetik-kuvvet-dy5",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.11.2.8"
+      ],
+      "verified": true,
+      "ifade": "Demir, nikel ve kobalt gibi ferromanyetik maddeler dış alan kalktığında hiçbir biçimde mıknatıslık özelliği taşımaz.",
+      "dogru": false,
+      "gerekce": "Alan kalkınca ferromanyetik madde kısmen hizalı kalır; bu kalıcı mıknatısların oluşma nedenidir."
+    },
+    {
+      "id": "g11-elektrik-manyetik-alan-ve-manyetik-kuvvet-dy6",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.11.2.8"
+      ],
+      "verified": true,
+      "ifade": "Demir, nikel ve kobalt manyetik alan tarafından güçlü biçimde çekilir.",
+      "dogru": true,
+      "gerekce": "Bu üç madde ferromanyetiktir; dış alana güçlü çekilir. Alüminyum ve platin zayıf çekilir, bizmut, bakır ve su zayıf itilir."
+    },
+    {
+      "id": "g11-elektrik-manyetik-alan-ve-manyetik-kuvvet-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:miknatis-ve-akimin-manyetik-alani"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.11.2.5"
+      ],
+      "verified": true,
+      "stem": "Havada bulunan uzun, düz bir telden 8 A akım geçiyor. Manyetik alan katsayısı *k* = 10⁻⁷ N/A² alınıyor; başka alan kaynağı yoktur. (a) Telden 0,2 m uzaktaki bir noktada alanın büyüklüğünü bulun. (b) Akım değişmeden nokta telden 0,4 m uzağa alınırsa alan kaç tesla olur? Nedenini yazın.",
+      "ornekYanit": "(a) *B* = 2*k*·*I* / *d* = 2 · 10⁻⁷ · 8 / 0,2 = 8·10⁻⁶ T. (b) Alan uzaklıkla ters orantılıdır; uzaklık 2 katına çıkınca alan yarıya iner: 4·10⁻⁶ T.",
+      "puanlama": [
+        {
+          "olcut": "*B* = 2*k*·*I* / *d* bağıntısını yazıp değerleri yerine koyar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(a) için alanı 8·10⁻⁶ T bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "(b) için alanın uzaklıkla ters orantılı olduğunu belirtir.",
+          "puan": 1
+        },
+        {
+          "olcut": "(b) için alanı 4·10⁻⁶ T bulur.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "2*1e-7*8/0.2",
+        "expected": 8e-06
+      }
+    },
+    {
+      "id": "g11-elektrik-manyetik-alan-ve-manyetik-kuvvet-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:manyetik-kuvvet-ve-motor"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.11.2.8"
+      ],
+      "verified": true,
+      "stem": "Sayfa düzleminden içeri doğru (⊗) 0,25 T'lık düzgün bir manyetik alan vardır. Alana dik yerleştirilmiş, alan içindeki boyu 0,4 m olan düz telden 5 A akım geçiyor. (a) Tele etki eden kuvvetin büyüklüğünü bulun. (b) Tel alana paralel çevrilirse kuvvet kaç N olur? (c) Tel yeniden alana dik iken akım 3 katına, alan içindeki tel boyu yarıya indirilirse kuvvet kaç N olur?",
+      "ornekYanit": "(a) *F* = *B*·*I*·ℓ = 0,25 · 5 · 0,4 = 0,5 N. (b) Tel alana paralel olunca kuvvet sıfırdır: 0 N. (c) Kuvvet akımla ve boyla doğru orantılıdır: 0,5 N · 3 · 1/2 = 0,75 N.",
+      "puanlama": [
+        {
+          "olcut": "*F* = *B*·*I*·ℓ bağıntısını yazıp değerleri yerine koyar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(a) için kuvveti 0,5 N bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "(b) için paralel telde kuvvetin sıfır olduğunu yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(c) için kuvveti 0,75 N bulur (oranla ya da doğrudan hesapla).",
+          "puan": 2
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "0.25*5*0.4",
+        "expected": 0.5
+      }
+    },
+    {
+      "id": "g11-elektrik-manyetik-alan-ve-manyetik-kuvvet-au3",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:manyetik-kuvvet-ve-motor"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.11.2.9"
+      ],
+      "verified": true,
+      "stem": "Elektrik motorunda akım geçen çerçevenin neden döndüğünü ve komütatörün (yarık halka) görevini açıklayın.",
+      "ornekYanit": "Manyetik alandaki çerçevenin karşılıklı kenarlarından zıt yönde akım geçer. Bu kenarlara zıt yönde manyetik kuvvet etki eder ve kuvvetler çerçeveyi döndürür. Komütatör her yarım turda çerçevedeki akımın yönünü çevirir; çerçeve böylece hep aynı yönde döner.",
+      "puanlama": [
+        {
+          "olcut": "Çerçevenin karşılıklı kenarlarından zıt yönde akım geçtiğini belirtir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Bu kenarlara zıt yönde manyetik kuvvet etki ettiğini belirtir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Kuvvetlerin çerçeveyi döndürdüğünü yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Komütatörün her yarım turda akımın yönünü çevirdiğini belirtir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Komütatör sayesinde çerçevenin hep aynı yönde döndüğünü yazar.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g11-elektrik-manyetik-alan-ve-manyetik-kuvvet-au4",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.11.2.8"
+      ],
+      "verified": true,
+      "stem": "Maddeler manyetik özelliklerine göre ferromanyetik, paramanyetik ve diyamanyetik olarak sınıflanır. Her sınıf için dış manyetik alana tepkisini yazın ve birer örnek verin.",
+      "ornekYanit": "Ferromanyetik maddeler (ör. demir) dış alana güçlü çekilir. Paramanyetik maddeler (ör. alüminyum) zayıf çekilir. Diyamanyetik maddeler (ör. bizmut) alana zıt yönde zayıf biçimde itilir.",
+      "puanlama": [
+        {
+          "olcut": "Ferromanyetik maddelerin dış alana güçlü çekildiğini yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Ferromanyetik madde için demir, nikel ya da kobalt örneğini verir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Paramanyetik maddelerin zayıf çekildiğini yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Paramanyetik madde için alüminyum ya da platin örneğini verir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Diyamanyetik maddelerin zayıf biçimde itildiğini yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Diyamanyetik madde için bizmut, bakır ya da su örneğini verir.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    }
+  ]
+}
