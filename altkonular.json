@@ -1360,5 +1360,45 @@
       "ilkSlayt": 18,
       "sonSlayt": 21
     }
+  ],
+  "g12-dalga-mekanigi-dalgalarda-kirinim-girisim": [
+    {
+      "alt": "kirinim",
+      "ad": "Dalgalarda kırınım ve dalga leğeni deneyleri",
+      "ilkSlayt": 0,
+      "sonSlayt": 6
+    },
+    {
+      "alt": "girisim-ve-cift-yarik",
+      "ad": "İki kaynaktan girişim, Young'ın çift yarık ve tek yarık deneyleri, saçak aralığı",
+      "ilkSlayt": 7,
+      "sonSlayt": 16
+    },
+    {
+      "alt": "ozet-ve-yazili",
+      "ad": "Örnekler, ışığın dalga doğası, Doppler olayı, özet ve yazılı sorular",
+      "ilkSlayt": 17,
+      "sonSlayt": 21
+    }
+  ],
+  "g12-dalga-mekanigi-elektromanyetik-dalgalar": [
+    {
+      "alt": "elektromanyetik-kuram",
+      "ad": "Maxwell, elektromanyetik dalganın oluşumu ve ortak özellikleri",
+      "ilkSlayt": 0,
+      "sonSlayt": 8
+    },
+    {
+      "alt": "spektrum-ve-dalga-turleri",
+      "ad": "Elektromanyetik spektrum ve dalga türleri, kızılötesi deneyi",
+      "ilkSlayt": 9,
+      "sonSlayt": 14
+    },
+    {
+      "alt": "ozet-ve-yazili",
+      "ad": "Dalga boyu-frekans bağıntısı, örnekler, özet ve yazılı sorular",
+      "ilkSlayt": 15,
+      "sonSlayt": 19
+    }
   ]
 }
