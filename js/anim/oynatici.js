@@ -6,6 +6,7 @@
 //   kare.fazlar        → [{name, duration}];   kare.indeks → oynayan evrenin sırası;  kare.oynayanIlerleme → oynayan evrenin 0…1'i
 //   alan (7. parametre) → slaytın alan rengi "#rrggbb" (Swift Theme.Palette.field)
 //   ortam              → sahnenin kendi saati (saniye) ya da null ("hareketi azalt": sürekli titreşim yok)
+import { kesifKur } from "./kesif.js";
 import { satirIci, kac } from "../richtext.js";
 
 export const AN_W = 585, AN_H = 395; // sahnelerin tasarım boyutu
@@ -36,6 +37,8 @@ export function animasyonBaglan(kok, s, bilgi = {}) {
   tuval.width = AN_W * dpr; tuval.height = AN_H * dpr;
   const adimlar = [...kok.querySelectorAll(".anim-adimlar li")];
   let hata = false, modul = null, fazlar = null, adim = 0, t0 = performance.now(), basla = performance.now(), ham = null;
+  const fizik = bilgi.konuId?.startsWith("g9-fizik-bilimi-");
+  const kesif = fizik ? kesifKur(kok,s.scene) : null;
   const az = azHareket();
   let ekSahne = null, kapali = false;
   function temizle() {
@@ -46,18 +49,25 @@ export function animasyonBaglan(kok, s, bilgi = {}) {
   }
 
   const goster = () => adimlar.forEach((li, i) => { li.classList.toggle("simdi", i === adim); li.classList.toggle("gecti", i < adim); });
-  const git = (i) => { adim = Math.max(0, Math.min(s.beats.length - 1, i)); t0 = performance.now(); goster(); };
+  const git = (i) => { kesif?.kapat(); adim = Math.max(0, Math.min(s.beats.length - 1, i)); t0 = performance.now(); goster(); };
 
+  if (fizik) adimlar.forEach((li,i)=>{
+    const b=document.createElement("button");
+    b.className="fb-adim";
+    b.append(...li.childNodes);
+    b.onclick=()=>git(i);
+    li.append(b);
+  });
   const ciz = (simdi) => {
     if (kapali || !kok.isConnected) return temizle(); // slayt değişti
-    if (modul && fazlar) {
+    if (modul && fazlar && (!kesif?.aktif || kesif.kirli)) {
       const f = fazlar.findIndex((x) => x.name === s.beats[adim].phase);
       const gecen = az ? 1e9 : (simdi - t0) / 1000;
       const kare = kareYap(fazlar, Math.max(0, f), Math.min(gecen, 1e6));
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
       ctx.clearRect(0, 0, AN_W, AN_H);
       ctx.save();
-      if (!hata) try { modul.ciz(ctx, AN_W, AN_H, kare, s.start ?? {}, az ? null : (simdi - basla) / 1000, bilgi.alan, ekSahne); }
+      if (!hata) try { if (kesif?.aktif) kesif.ciz(ctx,ekSahne,modul); else modul.ciz(ctx, AN_W, AN_H, kare, s.start ?? {}, az ? null : (simdi - basla) / 1000, bilgi.alan, ekSahne); }
       catch (e) { hata = true; console.error(`sahne ${s.scene}:`, e); } // ilk hatadan sonra durur
       ctx.restore(); // çizim durumu (kesik çizgi, saydamlık…) sahneler arasında sızmasın
     }
@@ -67,9 +77,9 @@ export function animasyonBaglan(kok, s, bilgi = {}) {
   Promise.all([import(`../sahneler/${s.scene}.js`), fazlarOnbellek]).then(([m, fz]) => {
     if (kapali || !kok.isConnected) return;
     if (m.ekSahneKur) {
-      m.ekSahneKur(tuval).then((sahne) => {
+      m.ekSahneKur(tuval,kesif ? {yenile:kesif.yenile} : undefined).then((sahne) => {
         if (kapali) sahne?.temizle();
-        else ekSahne = sahne;
+        else { ekSahne = sahne; kesif?.yenile(); }
       }).catch((e) => console.warn("2B çizim kullanılacak.", e));
     }
     modul = m; fazlar = m.fazlar ?? fz[s.scene]?.phases ?? []; // yalnız-web sahne evrelerini kendi modülünde tanımlar (`export const fazlar`)
@@ -85,8 +95,8 @@ export function animasyonBaglan(kok, s, bilgi = {}) {
   goster();
   // Konu sayfası: ileri/geri önce adımlara gider; son adımdan sonra slayt değişir.
   return {
-    ileri() { if (adim < s.beats.length - 1) { git(adim + 1); return true; } return false; },
-    geri() { if (adim > 0) { git(adim - 1); return true; } return false; },
+    ileri() { if (kesif?.aktif) { kesif.kapat(); return true; } if (adim < s.beats.length - 1) { git(adim + 1); return true; } return false; },
+    geri() { if (kesif?.aktif) { kesif.kapat(); return true; } if (adim > 0) { git(adim - 1); return true; } return false; },
     temizle,
   };
 }

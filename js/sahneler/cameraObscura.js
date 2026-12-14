@@ -48,7 +48,14 @@ export function durum(kare) {
 function kutu(o, x, y, w, h, c, a = 1, d = 40) { o.ops.push({ x, y, w, h, c, a, d }); }
 
 function cisimler(ctx, o, lab) {
-  const boyutlu = lab?.ciz(ctx, g => { for (const q of o.ops) g.kutu(q.x, q.y, 0, q.w, q.h, q.d, q.c, q.a, .3); });
+  const boyutlu = lab?.ciz(ctx, g => {
+    for (const q of o.ops) g.kutu(q.x,q.y,0,q.w,q.h,q.d,q.c,q.a,.3);
+    const a=o.ops[0].a;
+    for(const x of [X_DELIK+15,X_PERDE-15]) {
+      g.kutu(x,KUTU_ALT+8,0,24,16,54,0x795745,a);
+      for(const y of [KUTU_UST+4,KUTU_ALT-4]) g.top(x,y,31,3,g.celik,a,.7);
+    }
+  });
   if (boyutlu) return;
   for (const q of o.ops) {
     ctx.save(); ctx.globalAlpha = q.a;

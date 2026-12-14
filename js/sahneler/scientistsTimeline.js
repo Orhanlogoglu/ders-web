@@ -3,8 +3,10 @@
 // dönemi eksende büyür, üstte sade bir sembol (göz ve ışık, terazi, teleskop, prizma, eğrilen ışık) ve ad, yıl, katkı satırı
 // belirir; biten kişiler şeritte adıyla kalır, geçerli olan vurgulanır. Sabit görselin (zaman şeridi) içeriği korunur:
 // İbnülheysem: Optik Kitabı; Hazini: Hikmet Terazisi; Galileo: teleskop, eğik düzlem; Newton: Principia (1687);
-// Einstein: görelilik (1905, 1915). Tümü 2B (sembol ve çizgiler), her şey evre ilerlemesinin saf işlevidir; deterministik.
+// Einstein: görelilik (1905, 1915). Araçlar 3B, her şey evre ilerlemesinin saf işlevidir; deterministik.
 import { yazi, yumusat, sinirla, pencere, karistir, alfaRenk } from "../anim/cizim.js";
+export { ekSahneKur } from "../anim/enerji3d.js";
+import { prizma as prizma3B } from "../anim/elektrik3d.js";
 import { tema } from "../anim/enerjiTema.js";
 
 export const fazlar = [
@@ -113,6 +115,42 @@ function kisiSerit(ctx, i, a, vurgu, tp) {
   ctx.restore(); void sol;
 }
 
+function arac(g,i) {
+  const altin=0xd6a254;
+  if(i===0) {
+    g.nesne("top",107,100,0,38,27,25,0xfff8df);
+    g.nesne("top",78,100,16,12,21,14,0x6cb3af);
+    g.top(72,100,25,9,g.koyu);
+    for(const d of [-1,0,1]) g.boru(40,100+d*27,66,100+d*7,0,2,altin);
+  } else if(i===1) {
+    g.sil(95,141,0,22,8,g.koyu);
+    g.sil(95,105,0,4,67,altin);
+    g.boru(53,78,137,78,0,3,g.koyu);
+    g.top(95,78,6,6,altin);
+    for(const x of [54,136]) {
+      for(const d of [-1,1]) g.boru(x,78,x+d*16,115,0,1,altin);
+      g.nesne("kase",x,117,0,18,10,18,altin,1,.7);
+    }
+  } else if(i===2) {
+    for(const u of [65,95,125]) g.boru(95,99,u,144,0,3,g.koyu);
+    g.boru(54,115,132,73,0,11,altin,1,.65);
+    g.boru(123,78,137,70,0,15,g.koyu);
+    g.boru(137,70,140,68,0,12,0x94d4dd,1,.75);
+  } else if(i===3) {
+    prizma3B(g,95,100,[[0,-44],[-32,30],[32,30]],30,0x94cce2,{a:.8});
+    g.boru(42,100,79,100,14,2,g.koyu);
+    g.boru(79,100,115,104,14,2,0xffffff);
+    [0xf98665,0xfaca6a,0x75c3b6,0x9376c7].forEach((c,j)=>g.boru(115,104,147,100+8*j,14,2,c));
+  } else {
+    g.top(95,105,0,24,0x708bb1,1,.55);
+    for(const d of [-1,1]) for(let j=0;j<12;j++) {
+      const y=u=>105+d*(26+u*u*.006);
+      const x=j*9-54;
+      g.boru(95+x,y(x),104+x,y(x+9),0,1.8,altin);
+    }
+  }
+}
+
 export function ciz(ctx, w, h, kare, baslangic, ortam, alan, lab) {
   const d = durum(kare);
   ctx.save();
@@ -137,7 +175,8 @@ export function ciz(ctx, w, h, kare, baslangic, ortam, alan, lab) {
     ctx.save(); ctx.globalAlpha = a;
     ctx.beginPath(); ctx.arc(95, 100, 66, 0, 2 * Math.PI); ctx.fillStyle = alfaRenk(k.renk, 0.1); ctx.fill(); ctx.lineWidth = 2.5; ctx.strokeStyle = alfaRenk(k.renk, 0.6); ctx.stroke();
     ctx.save(); ctx.beginPath(); ctx.arc(95, 100, 64, 0, 2 * Math.PI); ctx.clip();
-    SEMBOL[d.kisi](ctx, 95, 100, d.p, k.renk); ctx.restore();
+    if (!lab?.ciz(ctx,g=>arac(g,d.kisi))) SEMBOL[d.kisi](ctx,95,100,d.p,k.renk);
+    ctx.restore();
     yazi(ctx, k.ad, 185, 72, { boyut: 28, kalin: true, renk: k.renk, hiza: "left" });
     yazi(ctx, k.yil, 185, 106, { boyut: 22, kalin: true, renk: INK, hiza: "left" });
     yazi(ctx, k.katki, 185, 140, { boyut: 22, renk: INK, hiza: "left" });

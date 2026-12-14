@@ -1080,5 +1080,165 @@
       "ilkSlayt": 12,
       "sonSlayt": 14
     }
+  ],
+  "g11-optik-isik-siddeti-isik-akisi": [
+    {
+      "alt": "nicelikler",
+      "ad": "Işık şiddeti, akı ve aydınlanma kavramları",
+      "ilkSlayt": 0,
+      "sonSlayt": 5
+    },
+    {
+      "alt": "aydinlanma-ve-uzaklik",
+      "ad": "Aydınlanma ve uzaklık ilişkisi",
+      "ilkSlayt": 6,
+      "sonSlayt": 11
+    },
+    {
+      "alt": "ozet-ve-yazili",
+      "ad": "Eğik gelme, örnekler, özet ve yazılı sorular",
+      "ilkSlayt": 12,
+      "sonSlayt": 15
+    }
+  ],
+  "g11-optik-duzlem-aynalar": [
+    {
+      "alt": "yansima-yasalari",
+      "ad": "Yansıma ve yansıma yasaları",
+      "ilkSlayt": 0,
+      "sonSlayt": 7
+    },
+    {
+      "alt": "duzlem-aynada-goruntu",
+      "ad": "Düzlem aynada görüntü",
+      "ilkSlayt": 8,
+      "sonSlayt": 11
+    },
+    {
+      "alt": "ozet-ve-yazili",
+      "ad": "Açılı aynalar, örnekler, özet ve yazılı sorular",
+      "ilkSlayt": 12,
+      "sonSlayt": 16
+    }
+  ],
+  "g11-optik-kuresel-aynalar": [
+    {
+      "alt": "kavramlar-ve-ozel-isinlar",
+      "ad": "Küresel ayna kavramları ve özel ışınlar",
+      "ilkSlayt": 0,
+      "sonSlayt": 7
+    },
+    {
+      "alt": "goruntu-olusumu",
+      "ad": "Görüntü oluşumu ve çizim",
+      "ilkSlayt": 8,
+      "sonSlayt": 12
+    },
+    {
+      "alt": "ozet-ve-yazili",
+      "ad": "Ayna denklemi örnekleri, özet ve yazılı sorular",
+      "ilkSlayt": 13,
+      "sonSlayt": 16
+    }
+  ],
+  "g11-optik-kirilma": [
+    {
+      "alt": "kirilma-ve-kirma-indisi",
+      "ad": "Kırılma ve kırma indisi",
+      "ilkSlayt": 0,
+      "sonSlayt": 5
+    },
+    {
+      "alt": "snell-yasasi",
+      "ad": "Deney ve Snell yasası",
+      "ilkSlayt": 6,
+      "sonSlayt": 11
+    },
+    {
+      "alt": "ozet-ve-yazili",
+      "ad": "Sınır açısı, serap, özet ve yazılı sorular",
+      "ilkSlayt": 12,
+      "sonSlayt": 19
+    }
+  ],
+  "g11-optik-gorunur-derinlik": [
+    {
+      "alt": "kavramlar",
+      "ad": "Görünür derinlik kavramı",
+      "ilkSlayt": 0,
+      "sonSlayt": 4
+    },
+    {
+      "alt": "baginti-ve-gozlem",
+      "ad": "Görünür derinlik bağıntısı ve gözlemler",
+      "ilkSlayt": 5,
+      "sonSlayt": 8
+    },
+    {
+      "alt": "ozet-ve-yazili",
+      "ad": "Günlük hayat, örnekler, özet ve yazılı sorular",
+      "ilkSlayt": 9,
+      "sonSlayt": 13
+    }
+  ],
+  "g11-optik-fiber-optik": [
+    {
+      "alt": "yapi-ve-calisma",
+      "ad": "Fiber kablonun yapısı ve çalışma ilkesi",
+      "ilkSlayt": 0,
+      "sonSlayt": 6
+    },
+    {
+      "alt": "kullanim-ve-karsilastirma",
+      "ad": "Kullanım alanları ve kablo karşılaştırması",
+      "ilkSlayt": 7,
+      "sonSlayt": 11
+    },
+    {
+      "alt": "ozet-ve-yazili",
+      "ad": "Örnekler, sorunlar, özet ve yazılı sorular",
+      "ilkSlayt": 12,
+      "sonSlayt": 16
+    }
+  ],
+  "g11-optik-prizmalar": [
+    {
+      "alt": "prizmada-isik-yolu",
+      "ad": "Işığın prizmadaki yolu ve bağıntılar",
+      "ilkSlayt": 0,
+      "sonSlayt": 6
+    },
+    {
+      "alt": "ozel-durumlar-ve-tam-yansima",
+      "ad": "Özel durumlar ve tam yansımalı prizmalar",
+      "ilkSlayt": 7,
+      "sonSlayt": 10
+    },
+    {
+      "alt": "ozet-ve-yazili",
+      "ad": "Prizma sistemleri, örnekler, özet ve yazılı sorular",
+      "ilkSlayt": 11,
+      "sonSlayt": 16
+    }
+  ],
+  "g11-optik-mercekler": [
+    {
+      "alt": "mercek-turleri-ve-isinlar",
+      "ad": "Mercek türleri ve özel ışınlar",
+      "ilkSlayt": 0,
+      "sonSlayt": 6
+    },
+    {
+      "alt": "goruntu-olusumu",
+      "ad": "Görüntü oluşumu ve mercek denklemi",
+      "ilkSlayt": 7,
+      "sonSlayt": 12
+    },
+    {
+      "alt": "ozet-ve-yazili",
+      "ad": "Örnekler, ayna-mercek sistemleri, özet ve yazılı sorular",
+      "ilkSlayt": 13,
+      "sonSlayt": 19
+    }
   ]
 }

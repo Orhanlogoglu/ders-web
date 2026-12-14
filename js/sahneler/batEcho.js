@@ -4,6 +4,7 @@
 // Yol iki katı olunca süre de iki katıdır (t = 2d/v; formül ekranda yok, yalnız oran). Yarasa ve duvarlar 3B laboratuvarda
 // (enerji3d.js), halkalar/oklar/yazılar 2B üst katmanda. Her şey evre ilerlemesinin saf işlevidir; `ortam === null` iken kanat çırpma yok.
 import { yazi, yaziGenisligi, yumusat, sinirla, pencere, yuvarlakDikdortgen, alfaRenk, ok as okCiz } from "../anim/cizim.js";
+import { prizma } from "../anim/elektrik3d.js";
 import { tema } from "../anim/enerjiTema.js";
 export { ekSahneKur } from "../anim/enerji3d.js";
 
@@ -46,6 +47,21 @@ function cisimler(ctx, o, lab) {
     else { ctx.beginPath(); ctx.arc(q.x, q.y, q.r, 0, 2 * Math.PI); ctx.fill(); ctx.stroke(); }
     ctx.restore();
   }
+}
+
+export function yarasa3B(g,x,y,f,a) {
+  const mor=0x635676;
+  for(const z of [-6,6]) {
+    const kanat=prizma(g,x,y,[[-5,2],[-17,-24],[-41,-29],[-34,-17],[-34,-8],[-23,-10],[-16,0]],4,mor,{z,a});
+    if(kanat) kanat.rotation.x=.42+f*.56+z*.06;
+  }
+  g.nesne("top",x-4,y,0,15,11,10,mor,a);
+  g.top(x+10,y-4,5,10,0x88789b,a);
+  for(const d of [-1,1]) {
+    g.nesne("top",x+10+d*6,y-13,5,4,8,3,mor,a).rotation.z=-d*.32;
+    g.top(x+12+d*4,y-5,14,2,g.koyu,a);
+  }
+  g.top(x+17,y,12,3,0xf2ae96,a);
 }
 
 function yarasa(o, x, y, cirp, a) {
@@ -98,7 +114,13 @@ export function ciz(ctx, w, h, kare, baslangic, ortam, alan, lab) {
   // 3B: yarasalar ve duvarlar
   const o = [];
   for (const S of SERITLER) { yarasa(o, XB, S.yc, cirp, set); kutu(o, XB + S.d, S.yc, 12, SERIT_H - 2, 0x9AA3AD, set, 40); }
-  cisimler(ctx, o, lab);
+  if(!lab?.ciz(ctx,g=>{
+    for(const S of SERITLER) {
+      yarasa3B(g,XB,S.yc,cirp,set);
+      g.kutu(XB+S.d,S.yc,0,13,SERIT_H-3,34,0x887e90,set);
+      for(let j=0;j<6;j++) g.kutu(XB+S.d+4,S.ust+13+j*24,10,12+j%3*3,22,18,j%2?0xa498ac:0x958fa5,set);
+    }
+  })) cisimler(ctx,o,null);
 
   // halkalar ve oklar
   for (const S of SERITLER) serit(ctx, S, tv, idx);

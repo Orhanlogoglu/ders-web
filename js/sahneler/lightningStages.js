@@ -72,9 +72,19 @@ export function ciz(ctx, w, h, kare, baslangic, ortam, alan, lab) {
   const bg = ctx.createLinearGradient(w / 2, 0, w / 2, h); bg.addColorStop(0, tema.ust); bg.addColorStop(1, tema.alt);
   ctx.fillStyle = bg; ctx.fillRect(0, 0, w, h);
 
+  const gok=ctx.createLinearGradient(0,61,0,YER_Y);
+  gok.addColorStop(0,"#c9d6e9"); gok.addColorStop(1,"#879cb9");
+  ctx.fillStyle=gok;ctx.fillRect(0,62,w,YER_Y-62);
+  ctx.save();ctx.beginPath();ctx.rect(0,62,w,YER_Y-62);ctx.clip();
+  for (const [dx,dy,r] of [[337,82,103],[399,86,82],[64,87,89]]) {
+    ctx.beginPath();ctx.ellipse(dx,YER_Y+dy-53,r,88,0,0,Math.PI*2);
+    ctx.fillStyle="#769a98";ctx.fill();
+  }
+  ctx.restore();
   // 3B: bulut, zemin, gözlemci
   const o = [];
-  for (const [dx, dy, r] of [[-70, 8, 30], [-30, -8, 38], [20, -4, 40], [64, 8, 32], [0, 12, 38]]) top(o, CX + dx, BULUT_Y + dy, r, 0xD2DAE2, 1);
+  for (const [dx, dy, r] of [[-70, 8, 30], [-30, -8, 38], [20, -4, 40], [64, 8, 32], [0, 12, 38]]) top(o, CX + dx, BULUT_Y + dy, r, 0xdce3ee, 1);
+  for(let i=0;i<8;i++) top(o,CX-90+i*25,BULUT_Y+22+6*Math.sin(i*2),19+i%3*3,0xa2b4d0,1);
   kutu(o, w / 2, YER_Y + 20, w - 6, 40, 0xC4B596, 1, 40);
   kutu(o, GOZ_X, YER_Y - 14, 14, 26, 0x4A4458, 1, 10); top(o, GOZ_X, YER_Y - 34, 8, 0xD9B594, 1);
   cisimler(ctx, o, lab);
@@ -112,6 +122,13 @@ export function ciz(ctx, w, h, kare, baslangic, ortam, alan, lab) {
   if (idx >= 1) {
     const q = idx === 1 ? yumusat(pencere(pK, 0, 0.8)) : 1, nok = kanal(q);
     const par = idx === 5 ? 0.9 - 0.6 * pencere(pD, 0, 0.3) : idx === 4 ? 1 : 0.9;
+    ctx.save();ctx.shadowBlur=14;ctx.shadowColor="#fff2aa";
+    for(let j=1;j<nok.length-1;j++) {
+      const [x,y]=nok[j], d=j%2?-1:1;
+      ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(x+27*d,y+13);ctx.lineTo(x+23*d,y+22);ctx.lineTo(x+48*d,y+33);
+      ctx.strokeStyle=alfaRenk("#fff5ce",par);ctx.lineWidth=2;ctx.stroke();
+    }
+    ctx.restore();
     for (const [lw, c] of [[14, `rgba(255,240,140,${0.35 * par})`], [4.5, `rgba(255,255,255,${par})`]]) {
       ctx.beginPath(); nok.forEach(([x, y], i) => i ? ctx.lineTo(x, y) : ctx.moveTo(x, y)); ctx.strokeStyle = c; ctx.lineWidth = lw; ctx.lineJoin = "round"; ctx.stroke();
     }

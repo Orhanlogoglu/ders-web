@@ -262,12 +262,16 @@ const modeller={
   "gunes-isitici":isitici, termometre, soba, buzul:g=>deniz(g,true), kumsal:g=>deniz(g,false)
 };
 
-export function kur(tuval,ad) {
+export function kur(tuval,ad,model=modeller[ad]) {
   const gl=tuval.getContext("webgl2",{alpha:true,antialias:true});
   if(!gl) return null;
   const renderer=new T.WebGLRenderer({canvas:tuval,context:gl,alpha:true});
   renderer.setSize(1200,1080,false);
   const sahne=new T.Scene(), kamera=new T.OrthographicCamera(-5.25,5.25,4.725,-4.725,.1,90);
+  if(ad==="hubble") {
+    kamera.zoom=.89;
+    kamera.updateProjectionMatrix();
+  }
   const g=atolye(sahne);
   function temizle() {
     g.temizle();
@@ -292,7 +296,7 @@ export function kur(tuval,ad) {
     kamera.lookAt(0,3,0);
     renderer.render(sahne,kamera);
   }
-  try { modeller[ad](g); ciz(); } catch(e) { temizle(); throw e; }
+  try { model(g); ciz(); } catch(e) { temizle(); throw e; }
   renderer.shadowMap.autoUpdate=false;
   tuval.onpointerdown=e=>{
     tuval.setPointerCapture(e.pointerId);

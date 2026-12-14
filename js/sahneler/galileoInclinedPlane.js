@@ -43,6 +43,10 @@ export function durum(kare) {
 
 function cisimler(ctx, o, lab) {
   const boyutlu = lab?.ciz(ctx, g => {
+    if(o.rampa) {
+      for(let i=0;i<4;i++) g.boru(56,AY+10+i*4,450-i*25,AY+10+i*4+(394-i*25)*DROP/RUN,29,.9,0xb88760,o.rampa*.7);
+      for(const x of [67,179,291,403]) g.top(x,342,30,4,g.koyu,o.rampa,.72);
+    }
     for (const q of o) {
       if (q.t === "p") prizma(g, q.x ?? 0, q.y ?? 0, q.pts, q.d, q.c, { a: q.a, ad: q.ad, parlak: q.p ?? .3 });
       else g.top(q.x, q.y, 0, q.r, q.c, q.a, q.p ?? .3);
@@ -93,10 +97,11 @@ export function ciz(ctx, w, h, kare, baslangic, ortam, alan, lab) {
 
   // ---- 2) eğik düzlem ve top ----
   const ra = yumusat(pencere(d.roll, 0, 0.25));
+  o.rampa=ra;
   if (ra > 0.01) {
     o.push({ t: "p", x: 0, y: 0, pts: [[AX, ZEMIN], [AX, AY], [AX + RUN, ZEMIN]], d: 56, c: 0xD1B488, a: ra, ad: "galDuzlem", p: .2 });
     const [bx, by] = topKonum(d.s);
-    o.push({ t: "t", x: bx, y: by, r: R_TOP, c: 0xB5503A, a: ra, p: .6 });
+    o.push({ t: "t", x: bx, y: by, r: R_TOP, c: 0xb47354, a: ra, p: .96 });
   }
   cisimler(ctx, o, lab);
 

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 630" width="900" height="630" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="630" fill="#FFFFFF"/>
+<g transform="translate(0,70)">
+<rect x="130" y="260" width="300" height="240" fill="#D3E6F7"/>
+<line x1="130.0" y1="260.0" x2="430.0" y2="260.0" stroke="#4F7FAF" stroke-width="3" stroke-linecap="round"/>
+<polyline points="130,220 130,500 430,500 430,220" fill="none" stroke="#151B26" stroke-width="5" stroke-linejoin="round"/>
+<line x1="560.0" y1="40.0" x2="430.0" y2="220.0" stroke="#4A5464" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="10 8"/>
+<line x1="264.0" y1="478.0" x2="381.3" y2="260.0" stroke="#CC1F3A" stroke-width="4" stroke-linecap="round"/>
+<polygon points="328.4,358.4 325.8,384.3 308.2,374.8" fill="#CC1F3A"/>
+<line x1="381.3" y1="260.0" x2="560.0" y2="40.0" stroke="#CC1F3A" stroke-width="4" stroke-linecap="round"/>
+<polygon points="478.2,140.7 470.9,165.6 455.3,153.0" fill="#CC1F3A"/>
+<g transform="rotate(-50.9 581.4 13.6)"><path d="M615.4,13.6 Q581.4,-22.4 547.4,13.6 Q581.4,49.6 615.4,13.6 Z" fill="#FFFFFF" stroke="#151B26" stroke-width="3" stroke-linejoin="round"/><circle cx="573.4" cy="13.6" r="9" fill="#151B26"/></g>
+<ellipse cx="264" cy="478" rx="26" ry="9" fill="#D9A441" stroke="#151B26" stroke-width="3"/>
+<circle cx="381.3" cy="260.0" r="6" fill="#151B26"/>
+<text x="264.0" y="544.0" font-size="36" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round" paint-order="stroke">para</text>
+<text x="357.3" y="246.0" font-size="38" text-anchor="end" fill="#151B26" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round" paint-order="stroke">P</text>
+<text x="631.4" y="23.6" font-size="36" text-anchor="start" fill="#151B26" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round" paint-order="stroke">göz</text>
+<text x="190.0" y="365.0" font-size="40" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round" paint-order="stroke">su</text>
+</g>
+</svg>

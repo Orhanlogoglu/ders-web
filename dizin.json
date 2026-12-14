@@ -782,14 +782,14 @@
 "karma": 10
 },
 "g11-optik": {
-"g11-optik-duzlem-aynalar": 14,
-"g11-optik-fiber-optik": 12,
-"g11-optik-gorunur-derinlik": 13,
-"g11-optik-isik-siddeti-isik-akisi": 17,
-"g11-optik-kirilma": 15,
-"g11-optik-kuresel-aynalar": 16,
-"g11-optik-mercekler": 16,
-"g11-optik-prizmalar": 12,
+"g11-optik-duzlem-aynalar": 52,
+"g11-optik-fiber-optik": 49,
+"g11-optik-gorunur-derinlik": 53,
+"g11-optik-isik-siddeti-isik-akisi": 57,
+"g11-optik-kirilma": 55,
+"g11-optik-kuresel-aynalar": 56,
+"g11-optik-mercekler": 56,
+"g11-optik-prizmalar": 50,
 "karma": 10
 },
 "g12-atom-fizigine-giris": {

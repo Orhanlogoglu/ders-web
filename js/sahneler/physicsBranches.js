@@ -141,7 +141,7 @@ function elektromanyetizma(ctx, p, o) {
 }
 
 function termodinamik(ctx, p, o) {
-  const bx = 180, by = 150, bw = 225, bh = 130, kaynama = yumusat(pencere(p, 0.35, 0.7)), erime = pencere(p, 0.05, 0.8);
+  const bx = 180, by = 150, bw = 225, bh = 130, kaynama = yumusat(pencere(p, 0.68, 0.88)), erime = pencere(p, 0.05, 0.54);
   // alev
   const al = yumusat(pencere(p, 0.05, 0.2));
   for (const dx of [-60, -20, 20, 60]) {
@@ -154,8 +154,9 @@ function termodinamik(ctx, p, o) {
   ctx.fillStyle = alfaRenk("#75C7D0", 0.55); ctx.fillRect(bx + 3, by + 22, bw - 6, bh - 25);
   ctx.strokeStyle = "#6F8FA0"; ctx.lineWidth = 4; ctx.beginPath(); ctx.moveTo(bx, by); ctx.lineTo(bx, by + bh); ctx.lineTo(bx + bw, by + bh); ctx.lineTo(bx + bw, by); ctx.stroke();
   // buz
-  const k = 52 * (1 - 0.85 * erime);
-  kutu(o, bx + 55, by + 22 - k * 0.3 + k / 2 - 2, k, k, 0xDDF3FF, 0.92);
+  o.kap=true;
+  const k = 52 * (1 - erime);
+  if(k>0) kutu(o, bx + 55, by + 22 - k * 0.3 + k / 2 - 2, k, k, 0xDDF3FF, 0.92);
   // kabarcıklar
   if (kaynama > 0) for (let i = 0; i < 7; i++) {
     const f = (p * 2.2 + i * 0.37) % 1, x = bx + 80 + (i * 29) % 130, y = by + bh - 12 - f * (bh - 36);
@@ -291,6 +292,10 @@ const SAHNELER = [mekanik, elektromanyetizma, termodinamik, optik, katiHal, atom
 // ---------- Çizim ----------
 function cisimler(ctx, o, lab) {
   const boyutlu = lab?.ciz(ctx, g => {
+    if(o.kap) {
+      g.beher(MX,113,150,280,172,.65);
+      g.sil(MX,335,0,133,10,g.koyu);
+    }
     for (const q of o.ops) {
       if (q.t === "top") g.top(q.x, q.y, 0, q.r, q.c, q.a);
       else g.kutu(q.x, q.y, 0, q.w, q.h, Math.min(q.w, q.h), q.c, q.a);

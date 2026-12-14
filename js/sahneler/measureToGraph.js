@@ -46,6 +46,11 @@ function duzenek(ctx, lab, d, ortam) {
     g.ocak(x, r * 1.16, alt + 2, alt + 18, d.isi ? 1 : 0);
     g.beher(x, r, ust, alt, seviye, 1, 0x75c7d0, 1);
     g.olcer(x + r * 0.55, tY, alt - 10, termSev, 1, 0, 0xd85948, 4.5);
+    if (d.isi) g.tasinim(x,r,seviye,alt,ortam??0,1);
+    if(kayn) for(let i=0;i<7;i++) {
+      const f=((ortam??0)*.56+i*.43)%1;
+      g.top(x+21*Math.sin(i*7+f),ust-5-f*47,1,2+4*f,0x8eafc8,.5*(1-f));
+    }
     if (kayn) for (let i = 0; i < 12; i++) {
       const f = ortam === null ? (i * 0.618) % 1 : (ortam * 0.8 + i * 0.618) % 1, dx = Math.sin(i * 7.3) * r * 0.62;
       g.top(x + dx, alt - 6 - f * (alt - seviye - 10), r * 0.3, 1.5 + f * 3, 0xe5fbff, 0.85);

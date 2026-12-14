@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 370" width="900" height="370" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="370" fill="#FFFFFF"/>
+<line x1="60" y1="150" x2="860" y2="150" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<line x1="786" y1="40" x2="800" y2="52" stroke="#4A5464" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="790.3" y1="58.3" x2="804.3" y2="70.3" stroke="#4A5464" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="793.8" y1="76.7" x2="807.8" y2="88.7" stroke="#4A5464" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="796.5" y1="95" x2="810.5" y2="107" stroke="#4A5464" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="798.4" y1="113.3" x2="812.4" y2="125.3" stroke="#4A5464" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="799.6" y1="131.7" x2="813.6" y2="143.7" stroke="#4A5464" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="800" y1="150" x2="814" y2="162" stroke="#4A5464" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="799.6" y1="168.3" x2="813.6" y2="180.3" stroke="#4A5464" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="798.4" y1="186.7" x2="812.4" y2="198.7" stroke="#4A5464" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="796.5" y1="205" x2="810.5" y2="217" stroke="#4A5464" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="793.8" y1="223.3" x2="807.8" y2="235.3" stroke="#4A5464" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="790.3" y1="241.7" x2="804.3" y2="253.7" stroke="#4A5464" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="786" y1="260" x2="800" y2="272" stroke="#4A5464" stroke-width="2.5" stroke-linecap="round"/>
+<polyline points="786,40 787.4,45.5 788.7,51 789.9,56.5 791,62 792.1,67.5 793.1,73 794.1,78.5 795,84 795.8,89.5 796.5,95 797.2,100.5 797.8,106 798.3,111.5 798.7,117 799.1,122.5 799.4,128 799.7,133.5 799.9,139 800,144.5 800,150 800,155.5 799.9,161 799.7,166.5 799.4,172 799.1,177.5 798.7,183 798.3,188.5 797.8,194 797.2,199.5 796.5,205 795.8,210.5 795,216 794.1,221.5 793.1,227 792.1,232.5 791,238 789.9,243.5 788.7,249 787.4,254.5 786,260" fill="none" stroke="#151B26" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="600" cy="150" r="7" fill="#151B26"/>
+<text x="588" y="138" font-size="36" text-anchor="end" fill="#151B26" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round" paint-order="stroke">F</text>
+<circle cx="400" cy="150" r="7" fill="#151B26"/>
+<text x="388" y="138" font-size="36" text-anchor="end" fill="#151B26" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round" paint-order="stroke">M</text>
+<text x="782" y="138" font-size="36" text-anchor="end" fill="#151B26" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round" paint-order="stroke">T</text>
+<line x1="400" y1="275" x2="400" y2="295" stroke="#4A5464" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="600" y1="275" x2="600" y2="295" stroke="#4A5464" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="800" y1="275" x2="800" y2="295" stroke="#4A5464" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="400" y1="285" x2="800" y2="285" stroke="#4A5464" stroke-width="2.5" stroke-linecap="round"/>
+<text x="500" y="331" font-size="34" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round" paint-order="stroke">10 cm</text>
+<text x="700" y="331" font-size="34" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round" paint-order="stroke">10 cm</text>
+</svg>

@@ -58,7 +58,9 @@ export function simulasyonBaglan(kok, s) {
     const kap = kok.querySelector(".sim-denetimler");
     kap.innerHTML = (m.ayarlar ?? []).map(denetimHtml).join("");
     const okumaKap = kok.querySelector(".sim-okumalar");
+    if (m.ilkMod) kok.querySelector('[data-mod="serbest"]').textContent=m.ilkMod(deger);
     yenile = () => {
+      if (m.formulleriGoster) kok.querySelector(".sim-formuller").hidden=!m.formulleriGoster(deger);
       kap.querySelectorAll("[data-id]").forEach((e) => {
         const a = m.ayarlar.find((x) => x.id === e.dataset.id), v = deger[a.id];
         e.hidden = a.gorunurmu ? !a.gorunurmu(deger) : false;
@@ -80,6 +82,16 @@ export function simulasyonBaglan(kok, s) {
       deger[b.closest("[data-id]").dataset.id] = +b.dataset.v; surum++; yenile();
     });
     if (m.zamanli) zamanKur();
+    if (az && m.adimla?.(deger)) {
+      const z = kok.querySelector(".sim-zaman");
+      z.querySelector('[data-z="oynat"]').hidden=true;
+      z.querySelector(".hizlar").hidden=true;
+      const adim=document.createElement("button");
+      adim.className="dugme ikincil";
+      adim.textContent="0,5 s ilerlet";
+      adim.onclick=()=>{ t+=.5; };
+      z.prepend(adim);
+    }
     if (m.baslangicDuraklat) durum.calisiyor = false; // Swift'te duraklı açılan simülasyonlar
     if (m.isaretci) isaretciKur(m);
     modKur(m.deneyId ?? s.simulation);

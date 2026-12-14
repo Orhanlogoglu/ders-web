@@ -11,12 +11,16 @@ export { ekSahneKur } from "../anim/elektrik3d.js";
 export const ayarlar = [
   { id: "releaseHeight", ad: "Bırakma yüksekliği *h*₀", min: 5, max: 20, adim: 1, varsayilan: 20, birim: "m", ondalik: 0 },
   { id: "friction", ad: "Sürtünme", tur: "anahtar", varsayilan: false },
+  { id: "showNumbers", ad: "Sayısal göstergeler", tur: "anahtar", varsayilan: false, gorunurmu: d => d.subBranchLabels },
   // Slayt `webSim.start: { subBranchLabels: true }` ile açar; ayarlar listesinde görünmez (varsayılan kapalı).
   { id: "subBranchLabels", ad: "Alt dal etiketleri", tur: "anahtar", varsayilan: false, gorunurmu: () => false },
 ];
 export const zamanli = true;
 export const formuller = ["m = 40 kg · g = 10 m/s²"];
-export const aciklama = () => "Çanak biçimli pistte kızak ve enerji çubukları";
+export const adimla = d => d.subBranchLabels;
+export const ilkMod = d => d.subBranchLabels ? "Gözlem" : "Serbest";
+export const formulleriGoster = d => !d.subBranchLabels || d.showNumbers;
+export const aciklama = d => !formulleriGoster(d) ? "Kızakta hareket ve sürtünmeyi gözlemle" : "Çanak biçimli pistte kızak ve enerji çubukları";
 
 const SURTUNME_KUVVETI = 60;   // N (EnergyConservationSimulation.frictionForce)
 const sinir = (x, a, b) => Math.min(Math.max(x, a), b);
@@ -92,8 +96,8 @@ class Pist {
 
 function pistAl(durum) {
   const y = durum.yerel;
-  if (!y.pist || y.surum !== durum.ayarSurumu) {
-    y.surum = durum.ayarSurumu;
+  if (!y.pist || y.h0 !== durum.deger.releaseHeight || y.surtunme !== durum.deger.friction) {
+    y.h0 = durum.deger.releaseHeight; y.surtunme = durum.deger.friction;
     y.pist = new Pist(durum.deger.releaseHeight, durum.deger.friction ? SURTUNME_KUVVETI : 0);
     y.sonT = durum.t; y.tutuyor = false;
   }
@@ -102,27 +106,28 @@ function pistAl(durum) {
 
 // ---- Yerleşim ----
 const IZ = { x: 62, y: 12, w: 350, h: 384 };   // pist alanı (Swift: x 96, y 12, genişlik − 116, yükseklik − 24)
-function esleme(p) {
-  const w = 2 * p.L, h = p.H + 3, olcek = Math.min(IZ.w / w, IZ.h / h);
-  const gw = w * olcek, gh = h * olcek, ox = IZ.x + IZ.w / 2 - gw / 2, oy = IZ.y + IZ.h / 2 - gh / 2;
+function esleme(p, gozlem) {
+  const alan = gozlem ? {x:40,y:87,w:560,h:316} : IZ;
+  const w = 2 * p.L, h = p.H + 3, olcek = Math.min(alan.w / w, alan.h / h);
+  const gw = w * olcek, gh = h * olcek, ox = alan.x + alan.w / 2 - gw / 2, oy = alan.y + alan.h / 2 - gh / 2;
   return { sx: (x) => ox + gw * (x + p.L) / w, sy: (y) => oy + gh - gh * (y + 1) / h, dx: (px) => -p.L + (px - ox) / gw * w, olcek: gw / w, sol: ox };
 }
 
 export function isaretci(tur, x, y, durum) {
-  const p = pistAl(durum), e = esleme(p), y_ = durum.yerel;
+  const p = pistAl(durum), e = esleme(p,!formulleriGoster(durum.deger)), y_ = durum.yerel;
   if (tur === "birak") { y_.tutuyor = false; y_.sonT = durum.t; return; }
   y_.tutuyor = true;
   p.yerlestir(e.dx(x));
 }
 
 // ---- Çizim ----
-function sahne(ctx, p, lab, etiketler) {
-  const e = esleme(p), L = p.L;
+function sahne(ctx, p, lab, etiketler, gozlem) {
+  const e = esleme(p,gozlem), L = p.L;
   const yaziRenk = RENK.yazi, ikincil = RENK.ikincil, izgara = RENK.izgara, potansiyel = RENK.uyari, hizRenk = RENK.hiz;
 
   arkaPlan(ctx, 640, 420);
   // Yükseklik çizgileri ve etiketleri
-  for (let h = 0; h <= p.H; h += 5) {
+  if (!gozlem) for (let h = 0; h <= p.H; h += 5) {
     ctx.save();
     ctx.setLineDash(h === 0 ? [] : [6, 6]); ctx.strokeStyle = izgara; ctx.lineWidth = h === 0 ? 2 : 1;
     ctx.beginPath(); ctx.moveTo(e.sx(-L), e.sy(h)); ctx.lineTo(e.sx(L), e.sy(h)); ctx.stroke(); ctx.restore();
@@ -149,7 +154,7 @@ function sahne(ctx, p, lab, etiketler) {
   // Bırakma yüksekliği
   ctx.save(); ctx.setLineDash([10, 8]); ctx.strokeStyle = alfaRenk(potansiyel, 0.8); ctx.lineWidth = 2;
   ctx.beginPath(); ctx.moveTo(e.sx(-L), e.sy(p.h0)); ctx.lineTo(e.sx(L), e.sy(p.h0)); ctx.stroke(); ctx.restore();
-  zenginYazi(ctx, "*h*₀", e.sx(L) - 6, e.sy(p.h0) - 6, { boyut: 20, renk: potansiyel, hiza: "right", taban: "bottom", kalin: true });
+  if (!gozlem) zenginYazi(ctx, "*h*₀", e.sx(L) - 6, e.sy(p.h0) - 6, { boyut: 20, renk: potansiyel, hiza: "right", taban: "bottom", kalin: true });
 
   // Kızak (2B yedek): pistin teğetine göre döndürülmüş
   if (!boyutlu) {
@@ -162,7 +167,7 @@ function sahne(ctx, p, lab, etiketler) {
 
   // Yükseklik ölçüsü
   const yuk = p.yuk(x);
-  if (yuk > 0.3) {
+  if (!gozlem && yuk > 0.3) {
     ctx.save(); ctx.setLineDash([6, 5]); ctx.strokeStyle = potansiyel; ctx.lineWidth = 2.5; ctx.lineCap = "butt";
     ctx.beginPath(); ctx.moveTo(e.sx(x), e.sy(0)); ctx.lineTo(temas[0], temas[1]); ctx.stroke(); ctx.restore();
     yazi(ctx, "h = " + nicelikTR(yuk, "m", 1), temas[0] + (x < 0 ? 16 : -16), (e.sy(0) + temas[1]) / 2,
@@ -178,6 +183,24 @@ function sahne(ctx, p, lab, etiketler) {
     ok(ctx, mx, my, mx + yon * Math.cos(aci) * uz, my + yon * Math.sin(aci) * uz, { renk: hizRenk, kalinlik: 4, hale: false });
   }
 
+  if (gozlem) {
+    const isinma = p.isi / Math.max(1,p.toplam);
+    if (isinma > 0) {
+      const hale = ctx.createRadialGradient(...temas,0,...temas,52);
+      hale.addColorStop(0,alfaRenk("#ef7950", Math.min(.78,isinma*2)));
+      hale.addColorStop(1,"transparent");
+      ctx.fillStyle=hale;
+      ctx.fillRect(temas[0]-52,temas[1]-52,104,104);
+    }
+    for(const [i,[baslik,alt]] of etiketler.entries()) {
+      const cx=etiketler.length===1?320:163+i*314;
+      yuvarlakDikdortgen(ctx,cx-150,12,300,81,16);
+      ctx.fillStyle=i?"#ffe4cf":"#d9eeeb"; ctx.fill();
+      yazi(ctx,baslik,cx,43,{boyut:25,kalin:true,renk:i?"#994633":"#276862",hiza:"center"});
+      yazi(ctx,alt,cx,74,{boyut:22,renk:"#34455b",hiza:"center"});
+    }
+    return;
+  }
   // Alt dal etiketleri (isteğe bağlı): Mekanik hep, Termodinamik yalnız sürtünme açıkken
   etiketler.forEach(([ust, alt], i) => {
     const y = 62 + i * 70;
@@ -222,15 +245,17 @@ function cubuklar(ctx, p, sx, sy, sw, sh) {
 export function ciz(ctx, w, h, durum) {
   const p = pistAl(durum), y = durum.yerel;
   const dt = durum.t - y.sonT;
-  if (dt > 0 && !y.tutuyor && !durum.azHareket) p.adim(dt);
+  if (dt > 0 && !y.tutuyor && (!durum.azHareket || adimla(durum.deger))) p.adim(dt);
   y.sonT = durum.t;
 
   const etiketler = [];
   if (durum.deger.subBranchLabels) {
-    etiketler.push(["Mekanik:", "kuvvet ve hareket"]);
-    if (p.f > 0) etiketler.push(["Termodinamik:", "sürtünme ısıya dönüşüyor"]);
+    etiketler.push(["Mekanik", "kuvvet ve hareket"]);
+    if (p.f > 0) etiketler.push(["Termodinamik", "sürtünmeyle ısınma"]);
   }
-  sahne(ctx, p, durum.lab, etiketler);
+  const gozlem = !formulleriGoster(durum.deger);
+  sahne(ctx, p, durum.lab, etiketler, gozlem);
+  if (gozlem) return;
   const bx = 430, bw = w - bx - 4;
   cubuklar(ctx, p, bx, 8, bw, 290);
   // h ve v göstergeleri (sağ sütun altı)

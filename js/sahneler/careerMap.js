@@ -1,9 +1,10 @@
 // `careerMap` sahnesi (9. sınıf Fizik Bilimi: "Fizik Bilimi İle İlgili Kariyer"; program içi, hesap yok).
-// Yalnızca web, tümü 2B. Çok kanallı harita: solda kurumlar, ortada alt dallar, sağda meslekler. Her evre bir kurumdan
+// Yalnızca web. Çok kanallı harita: solda kurumlar, ortada alt dallar, sağda meslekler. Her evre bir kurumdan
 // başlayıp zinciri (kurum → çalışma alanı → alt dal → meslek) çizgiyle yakar; öncekiler soluk kalır. Beşinci evrede
 // tüm zincirler birlikte ve ortak ilişki vurgulanır. Altıncı evre sabit görselin içeriğini korur: kariyer yol haritası
 // (1 Merak, 2 Lise, 3 Üniversite, 4 Deneyim, 5 Meslek). Zincirler konudaki "Kurumdan mesleğe" slaydından alınmıştır.
 import { yazi, yumusat, sinirla, pencere, karistir, alfaRenk, yuvarlakDikdortgen } from "../anim/cizim.js";
+export { ekSahneKur } from "../anim/enerji3d.js";
 import { tema } from "../anim/enerjiTema.js";
 
 export const fazlar = [
@@ -87,7 +88,7 @@ function harita(ctx, w, d) {
 
 // Kariyer yol haritası: dalgalı yol üzerinde beş numaralı durak (sabit görselle aynı içerik).
 export const DURAK = YOL.map((_, i) => ({ x: 55 + i * 119, y: i % 2 === 0 ? 235 : 155 }));
-function yolCiz(ctx, w, p) {
+function yolCiz(ctx, w, p, lab) {
   const t = pencere(p, 0, 0.8), n = 80, pts = [];
   for (let i = 0; i <= n; i++) { const u = i / n * 4, k = Math.floor(Math.min(u, 3.9999)), f = u - k, v = f * f * (3 - 2 * f); pts.push([karistir(DURAK[k].x, DURAK[k + 1].x, f), karistir(DURAK[k].y, DURAK[k + 1].y, v)]); }
   const kes = Math.floor(n * t);
@@ -95,14 +96,21 @@ function yolCiz(ctx, w, p) {
   for (const [kal, renk, ds] of [[26, "#9AA5B1", []], [3, "#FFFFFF", [12, 10]]]) {
     ctx.save(); ctx.setLineDash(ds); ctx.beginPath(); pts.slice(0, kes + 1).forEach(([x, y], i) => i ? ctx.lineTo(x, y) : ctx.moveTo(x, y)); ctx.strokeStyle = renk; ctx.lineWidth = kal; ctx.stroke(); ctx.restore();
   }
+  const boyutlu=lab?.ciz(ctx,g=>{
+    DURAK.forEach(({x,y},i)=>{
+      const a=yumusat(pencere(p,i*.16,i*.16+.2));
+      g.sil(x,y+16,0,23,11,0x84b4ae,a);
+      g.top(x,y,0,22,0x397e7c,a,.36);
+    });
+  });
   DURAK.forEach((c, i) => {
     const a = yumusat(pencere(p, i / 5 * 0.8, i / 5 * 0.8 + 0.2));
     if (a <= 0) return;
     ctx.save(); ctx.globalAlpha = a;
-    ctx.beginPath(); ctx.arc(c.x, c.y, 20, 0, 2 * Math.PI); ctx.fillStyle = "#1B6FE0"; ctx.fill(); ctx.lineWidth = 3; ctx.strokeStyle = "#FFFFFF"; ctx.stroke();
+    if (!boyutlu) { ctx.beginPath(); ctx.arc(c.x, c.y, 20, 0, 2 * Math.PI); ctx.fillStyle = "#286b66"; ctx.fill(); ctx.lineWidth = 3; ctx.strokeStyle = "#FFFFFF"; ctx.stroke(); }
     yazi(ctx, String(i + 1), c.x, c.y + 7, { boyut: 20, kalin: true, renk: "#FFFFFF", hiza: "center" });
     const ust = i % 2 === 1;
-    yazi(ctx, YOL[i], c.x, ust ? c.y - 34 : c.y + 50, { boyut: 22, kalin: true, renk: "#1B6FE0", hiza: "center" });
+    yazi(ctx, YOL[i], c.x, ust ? c.y - 34 : c.y + 50, { boyut: 22, kalin: true, renk: "#286b66", hiza: "center" });
     ctx.restore();
   });
   const a = yumusat(pencere(p, 0.8, 1));
@@ -120,7 +128,7 @@ export function ciz(ctx, w, h, kare, baslangic, ortam, alan, lab) {
   if (d.idx === 5) {
     ctx.save(); ctx.globalAlpha = d.yol > 0 ? 1 : 0;
     yazi(ctx, "Kariyer yol haritası", w / 2, 50, { boyut: 26, kalin: true, renk: INK, hiza: "center" });
-    yolCiz(ctx, w, sinirla((d.p - 0.2) / 0.8));
+    yolCiz(ctx, w, sinirla((d.p - 0.2) / 0.8),lab);
     ctx.restore();
   }
   ctx.restore();

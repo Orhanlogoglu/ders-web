@@ -1,0 +1,254 @@
+{
+  "konu": "g11-optik-duzlem-aynalar",
+  "sorular": [
+    {
+      "id": "g11-optik-duzlem-aynalar-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g11-optik-duzlem-aynalar-dy1",
+        "alt:yansima-yasalari"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.11.3.2"
+      ],
+      "verified": true,
+      "story": "Bir öğrenci, düzlem aynaya gönderdiği lazer ışınının yolunu açıölçerle ölçüyor. Gelen ışın normalle 40° açı yapıyor; açılar normalle ölçülmüştür.",
+      "ifadeler": [
+        {
+          "ifade": "Yansıyan ışın da normalle 40° açı yapar.",
+          "dogru": true,
+          "gerekce": "Yansıma açısı gelme açısına eşittir; ikisi de normalle ölçülür, bu yüzden yansıma açısı 40°'dir."
+        },
+        {
+          "ifade": "Yansıyan ışının ayna yüzeyiyle yaptığı açı 40°'dir.",
+          "dogru": false,
+          "gerekce": "40°, normalle yapılan açıdır. Yüzeyle yapılan açı 90° − 40° = 50°'dir."
+        },
+        {
+          "ifade": "Gelen ışın ile yansıyan ışın arasındaki açı 80°'dir.",
+          "dogru": true,
+          "gerekce": "İki ışın arasındaki açı gelme ve yansıma açılarının toplamıdır: 40° + 40° = 80°."
+        }
+      ]
+    },
+    {
+      "id": "g11-optik-duzlem-aynalar-dy2",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g11-optik-duzlem-aynalar-dy2",
+        "alt:duzlem-aynada-goruntu"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.11.3.2"
+      ],
+      "verified": true,
+      "story": "Bir öğrenci düşey bir düzlem aynanın önünde, aynadan 2 m uzakta duruyor. Öğrenci aynaya dik doğrultuda yürüyebiliyor.",
+      "ifadeler": [
+        {
+          "ifade": "Öğrencinin görüntüsü aynanın arkasında, aynadan 2 m uzaktadır.",
+          "dogru": true,
+          "gerekce": "Düzlem aynada görüntü, aynanın arkasında cisimle aynı uzaklıktadır; görüntü aynadan 2 m uzaktadır."
+        },
+        {
+          "ifade": "Öğrenci ile görüntüsü arasındaki uzaklık 2 m'dir.",
+          "dogru": false,
+          "gerekce": "Öğrenci aynanın 2 m önünde, görüntü 2 m arkasındadır; aralarındaki uzaklık 2 m + 2 m = 4 m'dir."
+        },
+        {
+          "ifade": "Öğrenci aynaya doğru 1 m yürürse öğrenci ile görüntüsü arasındaki uzaklık 1 m azalır.",
+          "dogru": false,
+          "gerekce": "Hem öğrenci hem görüntüsü aynaya 1 m yaklaşır; aralarındaki uzaklık 4 m'den 2 m'ye, yani 2 m azalır."
+        }
+      ]
+    },
+    {
+      "id": "g11-optik-duzlem-aynalar-dy3",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g11-optik-duzlem-aynalar-dy3",
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.11.3.2"
+      ],
+      "verified": true,
+      "story": "İki düzlem ayna aralarındaki açı 60° olacak biçimde birleştirilmiştir. Cisim, iki aynanın açıortayı üzerindedir ve *n* = 360° / *α* − 1 bağıntısı kullanılmaktadır.",
+      "ifadeler": [
+        {
+          "ifade": "Cismin 5 görüntüsü oluşur.",
+          "dogru": true,
+          "gerekce": "360° / 60° − 1 = 6 − 1 = 5 görüntü oluşur."
+        },
+        {
+          "ifade": "Aradaki açı 30°'ye indirilirse görüntü sayısı 2 katına çıkar.",
+          "dogru": false,
+          "gerekce": "30° için 360° / 30° − 1 = 11 görüntü oluşur; 5'in 2 katı olan 10 değildir, çünkü her durumda 1 çıkarılır."
+        },
+        {
+          "ifade": "Aradaki açı 120° olsaydı 2 görüntü oluşurdu.",
+          "dogru": true,
+          "gerekce": "360° / 120° − 1 = 3 − 1 = 2 görüntü oluşur."
+        }
+      ]
+    },
+    {
+      "id": "g11-optik-duzlem-aynalar-dy4",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.11.3.2"
+      ],
+      "verified": true,
+      "enrichment": true,
+      "ifade": "İbnülheysem'in top benzetmesinde, çarpışma esnek olmadığında top duvardan geldiği açıyla ayrılır.",
+      "dogru": false,
+      "gerekce": "Esnek olmayan çarpışmada duvara dik hız bileşeni küçülür, paralel bileşen korunur; top geldiği açıyla ayrılmaz, normalle yaptığı açı büyür. Işıkta ise *i* = *r* tam olarak geçerlidir."
+    },
+    {
+      "id": "g11-optik-duzlem-aynalar-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:yansima-yasalari"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.11.3.2"
+      ],
+      "verified": true,
+      "stem": "Düzlemsel bir çizim düzleminde, ideal bir düzlem aynaya bir ışın, ayna yüzeyiyle 24° açı yapacak biçimde geliyor. Açıları derece cinsinden yazın. (a) Gelme açısını normalle ölçülen açı olarak bulun. (b) Gelen ışın ile yansıyan ışın arasındaki açıyı bulun. (c) Yansıyan ışının ayna yüzeyiyle yaptığı açıyı bulun.",
+      "ornekYanit": "(a) Gelme açısı normalle ölçülür: *i* = 90° − 24° = 66°. (b) Yansıma açısı da 66°'dir; iki ışın arasındaki açı 66° + 66° = 132°'dir. (c) Yansıyan ışının yüzeyle açısı 90° − 66° = 24°'dir.",
+      "puanlama": [
+        {
+          "olcut": "Gelme açısını 66° bulur (90° − 24°).",
+          "puan": 2
+        },
+        {
+          "olcut": "Gelen ve yansıyan ışın arasındaki açıyı 132° bulur.",
+          "puan": 2
+        },
+        {
+          "olcut": "Yansıyan ışının yüzeyle açısını 24° bulur.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "2*(90-24)",
+        "expected": 132
+      }
+    },
+    {
+      "id": "g11-optik-duzlem-aynalar-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:duzlem-aynada-goruntu"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.11.3.2"
+      ],
+      "verified": true,
+      "stem": "Düşey bir düzlem aynanın önünde, aynaya dik bir doğru üzerinde nokta biçimli bir cisim aynadan 1,2 m uzaktadır; ortam havadır. (a) Görüntü aynanın neresinde ve aynadan kaç m uzaktadır? (b) Cisim ile görüntü arasındaki uzaklık kaç m'dir? (c) Cisim aynaya doğru 0,4 m yaklaştırılırsa cisim ile görüntü arasındaki uzaklık kaç m olur? (d) Görüntü gerçek midir, sanal mı? Gerekçesini yazın.",
+      "ornekYanit": "(a) Görüntü aynanın arkasında, aynadan 1,2 m uzaktadır. (b) Cisim ile görüntü arası 2 · 1,2 m = 2,4 m'dir. (c) Yeni uzaklık 1,2 m − 0,4 m = 0,8 m; cisim ile görüntü arası 2 · 0,8 m = 1,6 m. (d) Görüntü sanaldır; yansıyan ışınların kendisi değil uzantıları kesişir ve görüntü perdeye düşmez.",
+      "puanlama": [
+        {
+          "olcut": "Görüntünün aynanın arkasında 1,2 m uzakta olduğunu yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Cisim ile görüntü arasındaki uzaklığı 2,4 m bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Yeni durumda cisim ile görüntü arasındaki uzaklığı 1,6 m bulur.",
+          "puan": 2
+        },
+        {
+          "olcut": "Görüntünün sanal olduğunu yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Gerekçe olarak ışınların uzantılarının kesiştiğini ya da görüntünün perdeye düşmediğini belirtir.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "2*(1.2-0.4)",
+        "expected": 1.6
+      }
+    },
+    {
+      "id": "g11-optik-duzlem-aynalar-au3",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.11.3.2"
+      ],
+      "verified": true,
+      "stem": "İki ideal düzlem ayna bir kenarlarından birleştirilmiştir ve aralarındaki açı 45°'dir. Nokta biçimli bir cisim iki aynanın açıortayı üzerindedir; ortam havadır. Görüntü sayısı *n* = 360° / *α* − 1 bağıntısıyla bulunacaktır. (a) Cismin kaç görüntüsü oluşur? (b) Aradaki açı 36° yapılırsa görüntü sayısı kaç olur? (c) Açı 36°'den 90°'ye çıkarılırsa görüntü sayısı kaç azalır?",
+      "ornekYanit": "(a) 360° / 45° − 1 = 8 − 1 = 7 görüntü. (b) 360° / 36° − 1 = 10 − 1 = 9 görüntü. (c) 90° için 360° / 90° − 1 = 3 görüntü oluşur; azalma 9 − 3 = 6'dır.",
+      "puanlama": [
+        {
+          "olcut": "45° için görüntü sayısını 7 bulur.",
+          "puan": 2
+        },
+        {
+          "olcut": "36° için görüntü sayısını 9 bulur.",
+          "puan": 2
+        },
+        {
+          "olcut": "Görüntü sayısındaki azalmayı 6 bulur.",
+          "puan": 2
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "(360/36-1)-(360/90-1)",
+        "expected": 6
+      }
+    },
+    {
+      "id": "g11-optik-duzlem-aynalar-au4",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.11.3.2"
+      ],
+      "verified": true,
+      "stem": "Bir kuaförde birbirine paralel A ve B düzlem aynaları arasındaki uzaklık 5 m'dir. Koltuk, aynalara dik aynı doğru üzerinde olup A aynasına 2 m, B aynasına 3 m uzaklıktadır; koltuk nokta cisim kabul edilsin. (a) A'daki ilk görüntü koltuğa kaç m uzaktadır? (b) B'deki ilk görüntü koltuğa kaç m uzaktadır? (c) A aynası, B'deki ilk görüntüyü de görüntülerse bu yeni görüntü A aynasının arkasında A'ya kaç m uzaktadır?",
+      "ornekYanit": "(a) A'daki ilk görüntü A'nın 2 m arkasındadır; koltuğa 2 m + 2 m = 4 m uzaktadır. (b) B'deki ilk görüntü B'nin 3 m arkasındadır; koltuğa 3 m + 3 m = 6 m uzaktadır. (c) B'deki ilk görüntü A'ya 5 m + 3 m = 8 m uzaktadır; A aynası bunun görüntüsünü A'nın arkasında 8 m uzaklıkta oluşturur.",
+      "puanlama": [
+        {
+          "olcut": "A'daki ilk görüntünün koltuğa uzaklığını 4 m bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "B'deki ilk görüntünün koltuğa uzaklığını 6 m bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "A'daki ikinci görüntünün A'ya uzaklığını 8 m bulur.",
+          "puan": 2
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "5+3",
+        "expected": 8
+      }
+    }
+  ]
+}

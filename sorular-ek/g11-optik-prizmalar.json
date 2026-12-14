@@ -1,0 +1,273 @@
+{
+  "konu": "g11-optik-prizmalar",
+  "sorular": [
+    {
+      "id": "g11-optik-prizmalar-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g11-optik-prizmalar-dy1",
+        "alt:prizmada-isik-yolu"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.11.3.8"
+      ],
+      "verified": true,
+      "story": "Havadaki bir cam prizmada ışık birinci yüzeye eğik olarak geliyor. Tepe açısı A, birinci yüzeydeki kırılma açısı r₁, ikinci yüzeye gelme açısı i₂ ile gösterilir; açılar yüzeylerin normaline göre ölçülür.",
+      "ifadeler": [
+        {
+          "ifade": "Birinci yüzeydeki kırılma açısı ile ikinci yüzeye gelme açısının toplamı tepe açısına eşittir.",
+          "dogru": true,
+          "gerekce": "Prizmada r₁ + i₂ = A bağıntısı geçerlidir; iki yüzeyin normalleri arasındaki açı tepe açısına eşittir."
+        },
+        {
+          "ifade": "Havadan cama geçen ışık birinci yüzeyde normalden uzaklaşır.",
+          "dogru": false,
+          "gerekce": "Az kırıcı ortamdan çok kırıcı ortama geçen ışık normale yaklaşır; kırılma açısı gelme açısından küçük olur."
+        },
+        {
+          "ifade": "Havadaki cam prizmada ışık, tam yansıma olmadan prizmadan çıkarsa gelen doğrultusuna göre tabana doğru sapar.",
+          "dogru": true,
+          "gerekce": "İki yüzeydeki kırılmanın etkisi toplanır ve ışık prizmanın tabanına doğru sapar."
+        }
+      ]
+    },
+    {
+      "id": "g11-optik-prizmalar-dy2",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozel-durumlar-ve-tam-yansima"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.11.3.8"
+      ],
+      "verified": true,
+      "ifade": "Prizmanın birinci yüzeyine dik gelen ışık bu yüzeyde kırılmadan prizmaya girer.",
+      "dogru": true,
+      "gerekce": "Yüzeye dik gelen ışın normal boyunca ilerler; gelme açısı 0° olduğundan kırılma açısı da 0° olur ve ışın doğrultusunu değiştirmez."
+    },
+    {
+      "id": "g11-optik-prizmalar-dy3",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozel-durumlar-ve-tam-yansima"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.11.3.8"
+      ],
+      "verified": true,
+      "ifade": "Cam prizma, kırma indisi camınkinden büyük bir sıvıya batırılırsa ışık prizmanın tabanına doğru sapar.",
+      "dogru": false,
+      "gerekce": "Prizmanın kırma indisi ortamınkinden küçükse ışık tepeye doğru sapar; tabana doğru sapma, indisi ortamdan büyük prizmada olur."
+    },
+    {
+      "id": "g11-optik-prizmalar-dy4",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozel-durumlar-ve-tam-yansima"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.11.3.8"
+      ],
+      "verified": true,
+      "ifade": "Havadaki bir prizmada ışık ikinci yüzeye sınır açısından büyük bir açıyla gelirse o yüzeyden çıkamaz.",
+      "dogru": true,
+      "gerekce": "Gelme açısı sınır açısından büyükse ışık ikinci yüzeyde tam yansır ve havaya geçemez."
+    },
+    {
+      "id": "g11-optik-prizmalar-dy5",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g11-optik-prizmalar-dy5",
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.11.3.8"
+      ],
+      "verified": true,
+      "story": "Bir periskopta iki özdeş 45°–45°–90° cam prizma, hipotenüs yüzeyleri ışığı yansıtacak biçimde yerleştirilmiştir. Camın havaya göre sınır açısı yaklaşık 42°'dir; ışık prizmalara dik yüzeylerinden dik girip dik yüzeylerinden çıkar.",
+      "ifadeler": [
+        {
+          "ifade": "Her prizmanın hipotenüs yüzeyinde ışık tam yansır.",
+          "dogru": true,
+          "gerekce": "Hipotenüse gelme açısı 45°'dir ve sınır açısı olan 42°'den büyüktür; bu yüzden ışık her iki hipotenüste de tam yansır."
+        },
+        {
+          "ifade": "Işık prizmalara dik girdiği için giriş yüzeylerinde de tam yansır.",
+          "dogru": false,
+          "gerekce": "Dik gelen ışın giriş yüzeyinde kırılmadan geçer; tam yansıma hipotenüs yüzeylerinde olur."
+        },
+        {
+          "ifade": "Periskoptan çıkan ışın, gelen ışına diktir.",
+          "dogru": false,
+          "gerekce": "İki prizma ışığı iki kez 90° saptırır; çıkan ışın gelen ışına paraleldir."
+        }
+      ]
+    },
+    {
+      "id": "g11-optik-prizmalar-dy6",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.11.3.8"
+      ],
+      "verified": true,
+      "ifade": "Işık, tepeleri zıt yöne bakan iki özdeş prizmadan (aralarında hava boşluğu var) art arda geçerse ikinci prizma birincinin sapmasını iki katına çıkarır.",
+      "dogru": false,
+      "gerekce": "Ters yerleştirilmiş ikinci prizma birincinin sapmasını geri alır; ışın yana kayarak, gelen doğrultuya paralel çıkar."
+    },
+    {
+      "id": "g11-optik-prizmalar-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:prizmada-isik-yolu"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.11.3.8"
+      ],
+      "verified": true,
+      "stem": "Kırma indisi 1,6 olan eşkenar (tepe açısı 60°) bir cam prizma havadadır. Tek renkli bir ışın birinci yüzeye, yüzeyin normaline göre 53° ile geliyor (sin 53° = 0,8; sin 30° = 0,5). Açılar yüzeylerin normaline göre ölçülür. (a) Birinci yüzeydeki kırılma açısını bulun. (b) İkinci yüzeye gelme açısını bulun. (c) Işığın prizmadan çıkış açısını ve toplam sapma açısını bulun.",
+      "ornekYanit": "(a) sin 53° = 1,6 · sin r₁ olduğundan sin r₁ = 0,5 ve r₁ = 30°. (b) i₂ = A − r₁ = 60° − 30° = 30°. (c) 1,6 · sin 30° = sin e olduğundan sin e = 0,8 ve e = 53°; δ = i₁ + e − A = 53° + 53° − 60° = 46°.",
+      "puanlama": [
+        {
+          "olcut": "Birinci yüzeyde Snell yasasını kurar ve kırılma açısını 30° bulur.",
+          "puan": 2
+        },
+        {
+          "olcut": "r₁ + i₂ = A bağıntısıyla ikinci yüzeye gelme açısını 30° bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "İkinci yüzeyde Snell yasasıyla çıkış açısını 53° bulur.",
+          "puan": 2
+        },
+        {
+          "olcut": "Toplam sapma açısını 46° bulur (δ = i₁ + e − A).",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "2*asind(0.8) - 60",
+        "expected": 46.26020470831196
+      }
+    },
+    {
+      "id": "g11-optik-prizmalar-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozel-durumlar-ve-tam-yansima"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.11.3.8"
+      ],
+      "verified": true,
+      "stem": "Kırma indisi 2,0 olan camdan yapılmış, tepe açısı 45° olan bir prizmanın birinci yüzeyine tek renkli ışık dik olarak gönderiliyor. Prizma önce havadadır (sin 45° ≈ 0,71). Gelme açıları yüzeylerin normaline göre ölçülür. (a) Işığın ikinci yüzeye gelme açısını yazın. (b) Camın havaya göre sınır açısını bulun. (c) Işığa ikinci yüzeyde ne olduğunu gerekçesiyle yazın. (d) Prizma kırma indisi 1,8 olan bir sıvıya batırılırsa (c)'deki sonuç değişir mi? Nedenini yazın.",
+      "ornekYanit": "(a) Dik girişte r₁ = 0° olduğundan i₂ = A = 45°. (b) sin c = 1 / 2,0 = 0,5 olduğundan c = 30°. (c) 45°, 30°'den büyüktür; ışık ikinci yüzeyde tam yansır. (d) Sıvıda sin c = 1,8 / 2,0 = 0,9 olur; sin 45° ≈ 0,71 < 0,9 olduğundan gelme açısı sınır açısından küçük kalır, ışık kırılarak sıvıya geçer; sonuç değişir.",
+      "puanlama": [
+        {
+          "olcut": "Dik girişte ikinci yüzeye gelme açısının 45° olduğunu yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Havadaki sınır açısını 30° bulur (sin c = 1 / 2,0).",
+          "puan": 2
+        },
+        {
+          "olcut": "45° > 30° karşılaştırmasıyla ışığın tam yansıdığını yazar.",
+          "puan": 2
+        },
+        {
+          "olcut": "Sıvıdaki sınır açısının sinüsünü 0,9 bulup ışığın artık tam yansımadığını yazar.",
+          "puan": 2
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "asind(1/2.0)",
+        "expected": 30.000000000000004
+      }
+    },
+    {
+      "id": "g11-optik-prizmalar-au3",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.11.3.8"
+      ],
+      "verified": true,
+      "stem": "İki özdeş 45°–45°–90° cam prizmadan oluşan bir periskopta ışık, üst prizmanın dik yüzeyine dik girip hipotenüs yüzeyine ulaşıyor. Camın havaya göre sınır açısı yaklaşık 42°'dir ve prizmalar havadadır. Işığın üst prizmadaki yolunu açıklayın: (a) giriş yüzeyinde ne olur, (b) hipotenüs yüzeyinde ne olur ve nedeni nedir, (c) ışık yönünü kaç derece değiştirir?",
+      "ornekYanit": "(a) Işık yüzeye dik geldiği için kırılmadan prizmaya girer. (b) Hipotenüse 45° ile gelir; 45°, sınır açısı olan 42°'den büyük olduğundan tam yansır. (c) Yansıyan ışın, gelen doğrultuya göre 90° döner.",
+      "puanlama": [
+        {
+          "olcut": "Dik gelen ışının giriş yüzeyinde kırılmadan geçtiğini yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Hipotenüse gelme açısının 45° olduğunu yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "45° > 42° karşılaştırmasıyla tam yansıma gerekçesini yazar.",
+          "puan": 2
+        },
+        {
+          "olcut": "Yön değişiminin 90° olduğunu yazar.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g11-optik-prizmalar-au4",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozel-durumlar-ve-tam-yansima"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.11.3.8"
+      ],
+      "verified": true,
+      "stem": "Kırma indisi 1,5 olan camdan yapılmış 45°–45°–90° bir prizmanın hipotenüs yüzeyine, bir bisiklet reflektöründe olduğu gibi ışık dik gönderiliyor. Prizma havadadır (sin 45° ≈ 0,71). Işık dik yüzeylere ulaşıyor. (a) Işığın dik yüzeylere gelme açısını yazın. (b) Havaya göre sınır açısının sinüsünü bulup tam yansıma olup olmadığını gerekçesiyle yazın. (c) Işığın prizmadan çıkış doğrultusunu gelen ışına göre yazın.",
+      "ornekYanit": "(a) Işık hipotenüse dik girip kırılmadan ilerler ve dik yüzeylere 45° ile gelir. (b) sin c = 1 / 1,5 ≈ 0,67 olur; sin 45° ≈ 0,71 > 0,67 olduğundan gelme açısı sınır açısından büyüktür ve ışık iki dik yüzeyde de tam yansır. (c) İki yansımadan sonra ışık hipotenüsten geldiği doğrultuya paralel ve ters yönde çıkar (toplam 180° sapma).",
+      "puanlama": [
+        {
+          "olcut": "Işığın dik yüzeylere gelme açısını 45° bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Sınır açısının sinüsünü yaklaşık 0,67 bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "45° için sin 45° ≈ 0,71 > 0,67 karşılaştırmasıyla tam yansımayı gerekçelendirir.",
+          "puan": 2
+        },
+        {
+          "olcut": "Işığın geldiği doğrultuya paralel ve ters yönde (180°) çıktığını yazar.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "asind(1/1.5)",
+        "expected": 41.8103148957786
+      }
+    }
+  ]
+}

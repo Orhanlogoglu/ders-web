@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="430" fill="#FFFFFF"/>
+<line x1="20.0" y1="250.0" x2="880.0" y2="250.0" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<path d="M490,100 Q516,250 490,400 Q464,250 490,100 Z" fill="#E4EEF4" stroke="#151B26" stroke-width="3.5" stroke-linejoin="round"/>
+<polygon points="490.0,88.0 479.0,108.0 501.0,108.0" fill="#151B26"/>
+<polygon points="490.0,412.0 479.0,392.0 501.0,392.0" fill="#151B26"/>
+<circle cx="358.0" cy="250.0" r="7" fill="#151B26"/>
+<text x="358.0" y="234.0" font-size="40" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round" paint-order="stroke">F</text>
+<circle cx="622.0" cy="250.0" r="7" fill="#151B26"/>
+<text x="622.0" y="300.0" font-size="40" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round" paint-order="stroke">F′</text>
+<line x1="94.0" y1="250.0" x2="94.0" y2="208.0" stroke="#1B7A3A" stroke-width="6"/>
+<polygon points="94.0,190.0 85.0,208.0 103.0,208.0" fill="#1B7A3A"/>
+<text x="94.0" y="174.0" font-size="40" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round" paint-order="stroke">K</text>
+<text x="94.0" y="304.0" font-size="36" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round" paint-order="stroke">36 cm</text>
+<line x1="292.0" y1="250.0" x2="292.0" y2="208.0" stroke="#1B7A3A" stroke-width="6"/>
+<polygon points="292.0,190.0 283.0,208.0 301.0,208.0" fill="#1B7A3A"/>
+<text x="292.0" y="174.0" font-size="40" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round" paint-order="stroke">L</text>
+<text x="292.0" y="304.0" font-size="36" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round" paint-order="stroke">18 cm</text>
+<line x1="402.0" y1="250.0" x2="402.0" y2="208.0" stroke="#1B7A3A" stroke-width="6"/>
+<polygon points="402.0,190.0 393.0,208.0 411.0,208.0" fill="#1B7A3A"/>
+<text x="402.0" y="174.0" font-size="40" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round" paint-order="stroke">M</text>
+<text x="402.0" y="304.0" font-size="36" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round" paint-order="stroke">8 cm</text>
+</svg>

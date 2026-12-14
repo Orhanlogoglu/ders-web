@@ -98,7 +98,7 @@ function cisimler(ctx, o, lab) {
   const boyutlu = lab?.ciz(ctx, g => {
     for (const q of o) {
       if (q.t === "p") prizma(g, q.x, q.y, q.pts, q.d, q.c, { a: q.a, ad: q.ad, parlak: q.p ?? .5 });
-      else if (q.t === "t") g.top(q.x, q.y, 0, q.r, q.c, q.a, q.p ?? .3);
+      else if (q.t === "t") g.gunes(q.x,q.y,q.r*1.1,q.a);
       else g.kutu(q.x, q.y, 0, q.w, q.h, q.d, q.c, q.a, .3);
     }
   });
@@ -137,6 +137,12 @@ export function ciz(ctx, w, h, kare, baslangic, ortam, alan, lab) {
   const cx2 = 2 * M[0] - cx1, cy2 = 2 * M[1] - cy1;
   if (p2a > 0.01) o.push({ t: "p", x: cx2, y: cy2 + kay, pts: PRIZMA1.map(([u, v]) => [-(u - cx1), -(v - cy1)]), d: 44, c: 0xCFE8F5, a: 0.55 * p2a, ad: "newtonP2", p: .6 });
   cisimler(ctx, o, lab);
+  for(const q of o.filter(q=>q.t==="p")) {
+    ctx.save();ctx.globalAlpha=q.a;
+    const pts=q.pts.map(([x,y])=>[x+q.x,y+q.y]);
+    parcaCiz(ctx,[...pts,pts[0]],1,"#dffcff",2);
+    ctx.restore();
+  }
 
   // ---- 2B: Güneş çevresi, ışınlar ----
   ctx.save(); ctx.globalAlpha = gu; ctx.strokeStyle = "#F2B93B"; ctx.lineWidth = 3;
@@ -197,7 +203,7 @@ export function ciz(ctx, w, h, kare, baslangic, ortam, alan, lab) {
   const ea = yumusat(pencere(d.beam, 0.35, 0.8));
   if (ea > 0.01) {
     ctx.save(); ctx.globalAlpha = ea;
-    yazi(ctx, "Beyaz ışık", 44, 114, { boyut: 20, kalin: true, renk: INK, hiza: "center" });
+    yazi(ctx, "Beyaz ışık", 50, 114, { boyut: 18, kalin: true, renk: INK, hiza: "center" });
     yazi(ctx, "Delik", X_DUVAR + 12, 90, { boyut: 20, kalin: true, renk: LB, hiza: "left" });
     yazi(ctx, "Prizma", 214, 80, { boyut: 20, kalin: true, renk: LB, hiza: "center" });
     yazi(ctx, "Perde", X_PERDE, 98, { boyut: 20, kalin: true, renk: LB, hiza: "center" });
@@ -215,7 +221,7 @@ export function ciz(ctx, w, h, kare, baslangic, ortam, alan, lab) {
   if (d.idx >= 2) {
     const m = yumusat(pencere(d.rec, 0.7, 1));
     ctx.save(); ctx.globalAlpha = m; yazi(ctx, "Beyaz", X_PERDE + 14, perdeY(izler2[2]) + 7, { boyut: 20, kalin: true, renk: "#FFFBEA", hiza: "left" });
-    yazi(ctx, "Ters prizma", 380, 76, { boyut: 20, kalin: true, renk: LB, hiza: "center" }); ctx.restore();
+    yazi(ctx, "Ters prizma", 389, 85, { boyut: 20, kalin: true, renk: LB, hiza: "center" }); ctx.restore();
   }
   // sonuç kutusu
   if (d.idx >= 3) {

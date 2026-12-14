@@ -57,6 +57,11 @@ function boru(o, x, y, u, v, r, c, a = 1) { o.ops.push({ t: "boru", x, y, u, v, 
 
 function cisimler(ctx, o, lab) {
   const boyutlu = lab?.ciz(ctx, g => {
+    if(o.cay) {
+      for(const y of [177,254]) g.halka(270,y,50,g.celik);
+      g.sil(270,284,0,74,16,g.koyu,1,.7);
+      g.top(213,287,36,6,0xf29d73);
+    }
     for (const q of o.ops) {
       if (q.t === "top") g.top(q.x, q.y, 0, q.r, q.c, q.a);
       else if (q.t === "sil") g.sil(q.x, q.y, 0, q.r, q.h, q.c, q.a);
@@ -88,6 +93,7 @@ function etiketKapsul(ctx, dal, renk, y) {
 
 // ---------- Evre 1: çaydanlık ----------
 function cay(ctx, p, o, ortam) {
+  o.cay=true;
   const cx = 270, ort = ortam ?? 1.3;
   const isi = yumusat(pencere(p, 0, 0.3)), buhar = yumusat(pencere(p, 0.25, 0.6)), kapak = yumusat(pencere(p, 0.4, 0.65));
   const sallan = ortam === null ? 4 : Math.abs(Math.sin(ortam * 16)) * 6;

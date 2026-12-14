@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 276" width="900" height="276" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="276" fill="#FFFFFF"/>
+<rect x="45.0" y="10" width="230" height="64" fill="#D3E6F7" stroke="#4A5464" stroke-width="2"/>
+<text x="160.0" y="53.0" font-size="32" text-anchor="middle" fill="#151B26" >Gelme açısı</text>
+<rect x="275.0" y="10" width="160" height="64" fill="#D3E6F7" stroke="#4A5464" stroke-width="2"/>
+<text x="355.0" y="53.0" font-size="32" text-anchor="middle" fill="#151B26" >sin i</text>
+<rect x="435.0" y="10" width="260" height="64" fill="#D3E6F7" stroke="#4A5464" stroke-width="2"/>
+<text x="565.0" y="53.0" font-size="32" text-anchor="middle" fill="#151B26" >Kırılma açısı</text>
+<rect x="695.0" y="10" width="160" height="64" fill="#D3E6F7" stroke="#4A5464" stroke-width="2"/>
+<text x="775.0" y="53.0" font-size="32" text-anchor="middle" fill="#151B26" >sin r</text>
+<rect x="45.0" y="74" width="230" height="64" fill="#FFFFFF" stroke="#4A5464" stroke-width="2"/>
+<text x="160.0" y="117.0" font-size="32" text-anchor="middle" fill="#151B26" >30°</text>
+<rect x="275.0" y="74" width="160" height="64" fill="#FFFFFF" stroke="#4A5464" stroke-width="2"/>
+<text x="355.0" y="117.0" font-size="32" text-anchor="middle" fill="#151B26" >0,50</text>
+<rect x="435.0" y="74" width="260" height="64" fill="#FFFFFF" stroke="#4A5464" stroke-width="2"/>
+<text x="565.0" y="117.0" font-size="32" text-anchor="middle" fill="#151B26" >19°</text>
+<rect x="695.0" y="74" width="160" height="64" fill="#FFFFFF" stroke="#4A5464" stroke-width="2"/>
+<text x="775.0" y="117.0" font-size="32" text-anchor="middle" fill="#151B26" >0,33</text>
+<rect x="45.0" y="138" width="230" height="64" fill="#FFFFFF" stroke="#4A5464" stroke-width="2"/>
+<text x="160.0" y="181.0" font-size="32" text-anchor="middle" fill="#151B26" >45°</text>
+<rect x="275.0" y="138" width="160" height="64" fill="#FFFFFF" stroke="#4A5464" stroke-width="2"/>
+<text x="355.0" y="181.0" font-size="32" text-anchor="middle" fill="#151B26" >0,71</text>
+<rect x="435.0" y="138" width="260" height="64" fill="#FFFFFF" stroke="#4A5464" stroke-width="2"/>
+<text x="565.0" y="181.0" font-size="32" text-anchor="middle" fill="#151B26" >28°</text>
+<rect x="695.0" y="138" width="160" height="64" fill="#FFFFFF" stroke="#4A5464" stroke-width="2"/>
+<text x="775.0" y="181.0" font-size="32" text-anchor="middle" fill="#151B26" >0,47</text>
+<rect x="45.0" y="202" width="230" height="64" fill="#FFFFFF" stroke="#4A5464" stroke-width="2"/>
+<text x="160.0" y="245.0" font-size="32" text-anchor="middle" fill="#151B26" >53°</text>
+<rect x="275.0" y="202" width="160" height="64" fill="#FFFFFF" stroke="#4A5464" stroke-width="2"/>
+<text x="355.0" y="245.0" font-size="32" text-anchor="middle" fill="#151B26" >0,80</text>
+<rect x="435.0" y="202" width="260" height="64" fill="#FFFFFF" stroke="#4A5464" stroke-width="2"/>
+<text x="565.0" y="245.0" font-size="32" text-anchor="middle" fill="#151B26" >32°</text>
+<rect x="695.0" y="202" width="160" height="64" fill="#FFFFFF" stroke="#4A5464" stroke-width="2"/>
+<text x="775.0" y="245.0" font-size="32" text-anchor="middle" fill="#151B26" >0,53</text>
+</svg>

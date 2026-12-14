@@ -1,3 +1,5 @@
+import { kartEtkinligi } from "./fizikKartlari.js";
+import { zihinHaritasi, suGrafigi } from "./fizikBilimi.js";
 import { iletimGrafigi } from "./iletimGrafigi.js";
 import { fotografBaglan } from "./fotograf.js";
 import { enerjiSekli, sekilBaglan } from "./enerjiSekilleri.js";
@@ -75,6 +77,9 @@ const cizicilar = {
   title: (s) => ({ baglan: kok => fotografBaglan(kok.querySelector(".kapak img"),s.image), html: `<section class="kapak"><div class="kapak-metin">${alanSimgesi("kapak-simge")}<h1>${satirIci(s.title)}</h1><i class="alt-cizgi uzun"></i>${s.subtitle ? `<p class="kapak-alt">${satirIci(s.subtitle)}</p>` : ""}</div>${resim(s.image, s.title, true)}</section>` }),
 
   imageText: (s) => {
+    if (s.image === "g9-fizik-bilimi-alt-dallar-1.png") return kartEtkinligi(false);
+    if (s.image === "g9-fizik-bilimi-alt-dallar-2.png") return kartEtkinligi(true);
+    if (s.image === "g9-fizik-bilimi-zihin-haritasi.png") return zihinHaritasi();
     const paragraf = paragrafKartlari(s.body ?? "");
     if (!s.image) {
       const [ilk, ...geri] = paragraf;
@@ -110,7 +115,8 @@ const cizicilar = {
       ${sozler.map((e) => `<div class="sk ton soz">${simge("lightbulb.fill")}<span>${satirIci(e.metin)}</span></div>`).join("")}</div>` };
   },
 
-  graph: (s, bilgi) => bilgi.konuId === "g9-enerji-isi-iletim-hizi" && s.graph.series[0]?.name === "Strafor levha"
+  graph: (s, bilgi) => bilgi.konuId === "g9-fizik-bilimi-fizik-bilimi" ? suGrafigi(s.graph,baslik(s))
+    : bilgi.konuId === "g9-enerji-isi-iletim-hizi" && s.graph.series[0]?.name === "Strafor levha"
     ? iletimGrafigi(s.graph, baslik(s))
     : ({ html: `${baslik(s)}<div class="sk grafik-kart">${grafikHtml(s.graph)}</div>` }),
 
