@@ -1,0 +1,256 @@
+{
+  "konu": "g9-enerji-isi-iletim-hizi",
+  "sorular": [
+    {
+      "id": "g9-enerji-isi-iletim-hizi-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:iletim-hizi"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.4.6"
+      ],
+      "verified": true,
+      "story": "Kübra, sıcak çorbaya aynı anda bir metal bir de tahta kaşık bırakıyor. İki kaşığın uzunlukları ve kalınlıkları aynıdır. Bir süre sonra metal kaşığın sapı, tahta kaşığınkinden çok daha sıcak oluyor.",
+      "ifadeler": [
+        {
+          "ifade": "Metal kaşıkta ısı iletim hızı tahta kaşıktakinden büyüktür; bu yüzden metal kaşığın sapı daha çabuk ısınır.",
+          "dogru": true,
+          "gerekce": "Metalin ısı iletim katsayısı tahtanınkinden çok büyüktür; boyutlar aynı olduğundan ısı metalde daha hızlı iletilir."
+        },
+        {
+          "ifade": "Kaşıkların boyutları aynı olduğundan iki kaşıkta da ısı iletim hızı eşittir.",
+          "dogru": false,
+          "gerekce": "Boyutlar aynı olsa da maddeler farklıdır; ısı iletim hızı maddenin cinsine de bağlıdır. Metalde hız daha büyüktür."
+        },
+        {
+          "ifade": "Isı iletim hızının birimi cal'dir.",
+          "dogru": false,
+          "gerekce": "Isı iletim hızı birim zamanda iletilen ısıdır; birimi cal/s'dir. Cal, ısının birimidir (1 cal = 4,2 J)."
+        }
+      ]
+    },
+    {
+      "id": "g9-enerji-isi-iletim-hizi-dy2",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:etmenler"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.4.6"
+      ],
+      "verified": true,
+      "story": "Bir levhayla yapılan deneyde levhanın ısı iletim hızı 12 cal/s ölçülüyor. Sonraki her denemede bir etmen değiştiriliyor, ötekiler sabit tutuluyor.",
+      "ifadeler": [
+        {
+          "ifade": "Levhanın kesit alanı 3 katına çıkarılırsa ısı iletim hızı 36 cal/s olur.",
+          "dogru": true,
+          "gerekce": "Kesit alanı ile ısı iletim hızı doğru orantılıdır: 12 cal/s · 3 = 36 cal/s."
+        },
+        {
+          "ifade": "Levhanın kalınlığı 2 katına çıkarılırsa ısı iletim hızı 24 cal/s olur.",
+          "dogru": false,
+          "gerekce": "Kalınlık ile ısı iletim hızı ters orantılıdır; kalınlık 2 katına çıkınca hız yarıya, yani 6 cal/s'ye iner."
+        },
+        {
+          "ifade": "Levhanın iki yüzü arasındaki sıcaklık farkı yarıya indirilirse ısı iletim hızı 6 cal/s olur.",
+          "dogru": true,
+          "gerekce": "Sıcaklık farkı ile ısı iletim hızı doğru orantılıdır: 12 cal/s / 2 = 6 cal/s."
+        }
+      ]
+    },
+    {
+      "id": "g9-enerji-isi-iletim-hizi-dy3",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:yalitim"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.4.6"
+      ],
+      "verified": true,
+      "story": "Bir soğuk hava deposunun içi −18 °C, dışarısı 24 °C'dir. Duvarlara aynı maddeden yalıtım levhası kaplanıyor ve levha kalınlığı 5 cm'den 10 cm'e çıkarılıyor. Alan ve sıcaklık farkı değişmiyor.",
+      "ifadeler": [
+        {
+          "ifade": "Levha kalınlaşınca depoya giren ısının hızı yarıya iner.",
+          "dogru": true,
+          "gerekce": "Kalınlık ile ısı iletim hızı ters orantılıdır; kalınlık 2 katına çıkınca hız yarıya iner."
+        },
+        {
+          "ifade": "Levha kalınlaşınca levha maddesinin ısı iletim katsayısı küçülür; ısı bu yüzden daha yavaş iletilir.",
+          "dogru": false,
+          "gerekce": "Isı iletim katsayısı maddeye özgüdür, kalınlıkla değişmez. Hızın azalması, ısının geçeceği yolun uzamasından kaynaklanır."
+        },
+        {
+          "ifade": "Duvarlarda ısı, depo içinden dışarıya doğru iletilir.",
+          "dogru": false,
+          "gerekce": "Isı sıcaktan soğuğa iletilir; dışarısı (24 °C) depo içinden (−18 °C) sıcak olduğundan ısı dışarıdan içeriye doğru iletilir."
+        }
+      ]
+    },
+    {
+      "id": "g9-enerji-isi-iletim-hizi-dy4",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:yalitim"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.4.6"
+      ],
+      "verified": true,
+      "ifade": "Çift cidarlı bir termosta cidarlar arasındaki havası boşaltılmış boşluk, iletim ve konveksiyonla olan ısı aktarımını engeller.",
+      "dogru": true,
+      "gerekce": "İletim ve konveksiyon maddesel ortam gerektirir; hava boşaltılınca bu iki yolla ısı aktarılamaz. Işıma ortam gerektirmediğinden boşlukta sürer."
+    },
+    {
+      "id": "g9-enerji-isi-iletim-hizi-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:iletim-hizi"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.4.6"
+      ],
+      "verified": true,
+      "stem": "Bir bakır çubuğun bir ucundan öteki ucuna 25 s'de 1500 cal ısı iletiliyor ve iletim bu süre boyunca düzgün sürüyor. (a) Çubuğun ısı iletim hızını, kullandığınız bağıntıyı yazarak bulunuz. (b) Aynı hızla 2 dakikada kaç cal ısı iletilir? (1 cal = 4,2 J)",
+      "ornekYanit": "Isı iletim hızı, birim zamanda iletilen ısıdır: *Q* / *t* = 1500 cal / 25 s = 60 cal/s. 2 dakika = 120 s olduğundan *Q* = 60 cal/s · 120 s = 7200 cal.",
+      "puanlama": [
+        {
+          "olcut": "Isı iletim hızını birim zamanda iletilen ısı (*Q* / *t*) olarak yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Isı iletim hızını 60 cal/s (ya da 252 J/s) buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "2 dakikayı 120 s'ye çeviriyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "2 dakikada iletilen ısıyı 7200 cal (ya da 30 240 J) buluyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "1500/25*120",
+        "expected": 7200
+      }
+    },
+    {
+      "id": "g9-enerji-isi-iletim-hizi-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:etmenler"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.9.4.6"
+      ],
+      "verified": true,
+      "stem": "Bir levhanın ısı iletim hızı 40 cal/s'dir. Aynı maddeden yapılmış yeni bir levhanın kesit alanı 3 katı, kalınlığı 2 katı, iki yüzü arasındaki sıcaklık farkı ise yarısı kadardır. (a) Her etmenin ısı iletim hızını nasıl değiştirdiğini yazınız. (b) Yeni levhanın ısı iletim hızını bulunuz.",
+      "ornekYanit": "Kesit alanı 3 katına çıkınca hız 3 katına çıkar. Kalınlık 2 katına çıkınca hız yarıya iner. Sıcaklık farkı yarıya inince hız yarıya iner. Yeni hız: 40 cal/s · 3 · (1/2) · (1/2) = 30 cal/s.",
+      "puanlama": [
+        {
+          "olcut": "Kesit alanının 3 katına çıkmasının ısı iletim hızını 3 katına çıkardığını yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Kalınlığın 2 katına çıkmasının ısı iletim hızını yarıya indirdiğini yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Sıcaklık farkının yarıya inmesinin ısı iletim hızını yarıya indirdiğini yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Yeni ısı iletim hızını 30 cal/s (ya da 126 J/s) buluyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "40*3/2/2",
+        "expected": 30
+      }
+    },
+    {
+      "id": "g9-enerji-isi-iletim-hizi-au3",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:yalitim"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.4.6"
+      ],
+      "verified": true,
+      "stem": "Bir soğuk hava deposunun içi −18 °C, dışarısı 24 °C'dir ve duvarlarına strafor levha kaplanmıştır. (a) Duvarlarda ısının hangi yönde iletildiğini yazınız. (b) Levha kalınlığı 2 katına çıkarılırsa ısı iletim hızı nasıl değişir? (c) Strafor yerine aynı kalınlıkta cam levha kullanılsaydı ısı iletim hızı nasıl değişirdi? Isı iletim katsayıları: strafor 0,0083 cal/(s·m·°C), cam 0,24 cal/(s·m·°C).",
+      "ornekYanit": "Isı sıcaktan soğuğa, yani dışarıdan (24 °C) depo içine (−18 °C) doğru iletilir. Kalınlık 2 katına çıkarsa ısı iletim hızı yarıya iner. Camın ısı iletim katsayısı strafordan çok büyük olduğundan cam kullanılsaydı ısı iletim hızı çok artardı.",
+      "puanlama": [
+        {
+          "olcut": "Isının dışarıdan içeriye doğru iletildiğini yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Kalınlık 2 katına çıkınca ısı iletim hızının yarıya indiğini yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Cam kullanılsaydı ısı iletim hızının artacağını yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Artışın nedenini camın ısı iletim katsayısının strafordan büyük olmasına bağlıyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g9-enerji-isi-iletim-hizi-au4",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:yalitim"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.9.4.6"
+      ],
+      "verified": true,
+      "stem": "Bir evin duvarından, içerisi 20 °C ve dışarısı 0 °C iken 150 cal/s ısı iletiliyor. Duvara ek yalıtım yapılarak duvar kalınlığı 3 katına çıkarılıyor. Bir gece dışarısı −10 °C'ye düşüyor, içerisi 20 °C'de kalıyor. Isı iletim hızı sıcaklık farkıyla doğru, kalınlıkla ters orantılıdır. (a) Yeni sıcaklık farkını bulunuz. (b) Gece duvardan iletilen ısının hızını bulunuz. (1 cal = 4,2 J)",
+      "ornekYanit": "Yeni sıcaklık farkı 20 °C − (−10 °C) = 30 °C'dir; fark 1,5 katına çıkar ve hız 1,5 katına çıkar. Kalınlık 3 katına çıkınca hız üçte birine iner. Yeni hız: 150 cal/s · 1,5 / 3 = 75 cal/s.",
+      "puanlama": [
+        {
+          "olcut": "Yeni sıcaklık farkını 30 °C buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Sıcaklık farkının 1,5 katına çıkmasının hızı 1,5 katına çıkardığını yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Kalınlığın 3 katına çıkmasının hızı üçte birine indirdiğini yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Yeni ısı iletim hızını 75 cal/s (ya da 315 J/s) buluyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "150*1.5/3",
+        "expected": 75
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="520" fill="#FFFFFF"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#151B26"/></marker></defs>
+<rect x="40" y="200" width="170" height="100" fill="#EAF4FC" stroke="#151B26" stroke-width="3" rx="8"/>
+<text x="125" y="264" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">Katı</text>
+<rect x="365" y="200" width="170" height="100" fill="#EAF4FC" stroke="#151B26" stroke-width="3" rx="8"/>
+<text x="450" y="264" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">Sıvı</text>
+<rect x="690" y="200" width="170" height="100" fill="#EAF4FC" stroke="#151B26" stroke-width="3" rx="8"/>
+<text x="775" y="264" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">Gaz</text>
+<line x1="214" y1="232" x2="361" y2="232" stroke="#151B26" stroke-width="3" stroke-linecap="round" marker-end="url(#a)"/>
+<line x1="361" y1="270" x2="214" y2="270" stroke="#151B26" stroke-width="3" stroke-linecap="round" marker-end="url(#a)"/>
+<text x="287" y="212" font-size="40" text-anchor="middle" fill="#151B26">K</text>
+<text x="287" y="318" font-size="40" text-anchor="middle" fill="#151B26">N</text>
+<line x1="539" y1="232" x2="686" y2="232" stroke="#151B26" stroke-width="3" stroke-linecap="round" marker-end="url(#a)"/>
+<line x1="686" y1="270" x2="539" y2="270" stroke="#151B26" stroke-width="3" stroke-linecap="round" marker-end="url(#a)"/>
+<text x="612" y="212" font-size="40" text-anchor="middle" fill="#151B26">L</text>
+<text x="612" y="318" font-size="40" text-anchor="middle" fill="#151B26">P</text>
+<path d="M125,198 C125,30 775,30 775,198" fill="none" stroke="#151B26" stroke-width="3" marker-end="url(#a)"/>
+<text x="450" y="56" font-size="40" text-anchor="middle" fill="#151B26">R</text>
+<path d="M775,302 C775,470 125,470 125,302" fill="none" stroke="#151B26" stroke-width="3" marker-end="url(#a)"/>
+<text x="450" y="500" font-size="40" text-anchor="middle" fill="#151B26">M</text>
+</svg>

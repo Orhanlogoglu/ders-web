@@ -1,0 +1,276 @@
+{
+  "konu": "g9-enerji-isi-aktarim-yollari",
+  "sorular": [
+    {
+      "id": "g9-enerji-isi-aktarim-yollari-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:yollar"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.4.5"
+      ],
+      "verified": true,
+      "story": "Mert, ocaktaki tencerede kaşıkla çorba karıştırırken kaşığın sapının ısındığını fark ediyor. Tencerenin yanına tuttuğu elinin de, tencereye değmediği hâlde ısındığını görüyor.",
+      "ifadeler": [
+        {
+          "ifade": "Kaşığın sapının ısınması iletimle olur; ısı, kaşık boyunca taneciklerin çarpışmalarıyla madde akmadan aktarılır.",
+          "dogru": true,
+          "gerekce": "Katı kaşıkta madde akmaz; ısı tanecikten taneciğe çarpışmalarla ilerler, bu iletimdir."
+        },
+        {
+          "ifade": "Tencerenin yanındaki elin ısınmasında baskın yol ışımadır ve ışıma için araya madde girmesi gerekir.",
+          "dogru": false,
+          "gerekce": "Işıma maddesel ortam gerektirmez; ışınlar boşlukta da ilerler. Değmeden ısınan el için baskın yol ışımadır, ama ortam gerekmez."
+        },
+        {
+          "ifade": "Çorbada dipte ısınan sıvının yükselmesiyle olan ısı aktarımı konveksiyondur ve konveksiyon katılarda da gerçekleşir.",
+          "dogru": false,
+          "gerekce": "Konveksiyon, ısınan akışkanın yer değiştirerek ısıyı taşımasıdır; yalnız sıvılarda ve gazlarda olur, katılarda akış olmaz."
+        }
+      ]
+    },
+    {
+      "id": "g9-enerji-isi-aktarim-yollari-dy2",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:isima-sera"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.9.4.5"
+      ],
+      "verified": true,
+      "ifade": "Aynı koşullarda güneşte bırakılan mat siyah bir yüzey, parlak bir yüzeyden daha çok ışıma soğurur.",
+      "dogru": true,
+      "gerekce": "Mat siyah yüzey gelen ışımanın çoğunu soğurur; parlak yüzey büyük bölümünü yansıtır."
+    },
+    {
+      "id": "g9-enerji-isi-aktarim-yollari-dy3",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:isima-sera"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.4.5"
+      ],
+      "verified": true,
+      "ifade": "Güneşte aynı süre bırakılan iki özdeş kutudan parlak olanın suyunun, mat siyah olanınkinden daha çok ısınması beklenir.",
+      "dogru": false,
+      "gerekce": "Parlak yüzey ışımayı yansıttığından daha az enerji soğurur; mat siyah kutudaki su daha çok ısınır."
+    },
+    {
+      "id": "g9-enerji-isi-aktarim-yollari-dy4",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:isima-sera"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.4.5"
+      ],
+      "verified": true,
+      "ifade": "Sera gazları, yeryüzünün yaydığı ışımanın tamamını uzaya geçirdiği için yeryüzü soğur.",
+      "dogru": false,
+      "gerekce": "Sera gazları yeryüzünün ışımasının bir bölümünü yeryüzüne geri yansıtır; gaz artınca geri dönen ışıma artar ve yüzey daha çok ısınır."
+    },
+    {
+      "id": "g9-enerji-isi-aktarim-yollari-dy5",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:uygulamalar"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.9.4.5"
+      ],
+      "verified": true,
+      "ifade": "Havası boşaltılmış bir odada, teli kızaran bir elektrikli ısıtıcı odadaki eşyaları ışımayla ısıtabilir.",
+      "dogru": true,
+      "gerekce": "Işıma maddesel ortam gerektirmez; hava olmasa da ışınlar eşyalara ulaşır."
+    },
+    {
+      "id": "g9-enerji-isi-aktarim-yollari-dy6",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:uygulamalar"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.4.5"
+      ],
+      "verified": true,
+      "ifade": "Güneş enerjili su ısıtıcısında tüpte ısınan suyun yükselip depodaki soğuk suyun tüpe inmesiyle olan ısı aktarımı konveksiyondur.",
+      "dogru": true,
+      "gerekce": "Isınan su yer değiştirerek ısıyı kendisiyle taşır; akışkanlarda madde akışıyla olan bu aktarım konveksiyondur."
+    },
+    {
+      "id": "g9-enerji-isi-aktarim-yollari-dy7",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:uygulamalar"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.9.4.5"
+      ],
+      "verified": true,
+      "ifade": "Tüplerin iki cam katmanı arasındaki havası boşaltılmış aralık, ısı kaybını ışımayla da tamamen ortadan kaldırır.",
+      "dogru": false,
+      "gerekce": "Boşluk iletim ve konveksiyonla ısı kaybını büyük ölçüde azaltır; ışıma ise maddesel ortam gerektirmediğinden boşlukta da gerçekleşir."
+    },
+    {
+      "id": "g9-enerji-isi-aktarim-yollari-dy8",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:uygulamalar"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.4.5"
+      ],
+      "verified": true,
+      "ifade": "Güneş fırınında içi mat siyah olan yüzey, parlak bir iç yüzeye göre ışımayı daha çok soğurur.",
+      "dogru": true,
+      "gerekce": "Mat siyah yüzey ışımayı çok soğurur; bu yüzden fırının içi daha çok ısınır."
+    },
+    {
+      "id": "g9-enerji-isi-aktarim-yollari-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:yollar"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.4.5"
+      ],
+      "verified": true,
+      "stem": "Ocaktaki tencerede su ve içinde bir kaşık var. (a) Kaşığın sapının ısınmasında, (b) suyun dipten yüzeye doğru akmasında ve (c) ocağın yanına tutulan, tencereye değmeyen elin ısınmasında baskın ısı aktarım yollarını yazınız. (d) Isının bu olaylarda hangi yönde aktarıldığını belirtiniz.",
+      "ornekYanit": "Kaşığın sapı iletimle ısınır. Suyun dipten yüzeye akmasında konveksiyon baskındır. Değmeden ısınan el ışımayla ısınır. Isı her olayda yüksek sıcaklıktan düşük sıcaklığa aktarılır.",
+      "puanlama": [
+        {
+          "olcut": "Kaşığın sapının ısınmasını iletim olarak adlandırıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Suyun dipten yüzeye akışını konveksiyon olarak adlandırıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Tencereye değmeyen elin ısınmasını ışıma olarak adlandırıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Isının yüksek sıcaklıktan düşük sıcaklığa aktarıldığını yazıyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g9-enerji-isi-aktarim-yollari-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:isima-sera"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.4.5"
+      ],
+      "verified": true,
+      "stem": "Özdeş iki metal kutuya eşit miktarda ve aynı sıcaklıkta su konuyor; biri mat siyah, öteki parlak. İkisi aynı anda güneşe bırakılıyor. (a) Hangi kutudaki suyun daha çok ısınacağını, (b) bunun nedenini yazınız. (c) Karşılaştırmanın adil olması için sabit tutulacak bir değişken belirtiniz.",
+      "ornekYanit": "Mat siyah kutudaki su daha çok ısınır. Mat siyah yüzey ışımayı çok soğurur, parlak yüzey ise yansıtır. Su miktarı sabit tutulur.",
+      "puanlama": [
+        {
+          "olcut": "Mat siyah kutudaki suyun daha çok ısınacağını yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Mat siyah yüzeyin ışımayı çok soğurduğunu yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Parlak yüzeyin ışımayı yansıttığını yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Sabit tutulacak bir değişken (su miktarı, başlangıç sıcaklığı ya da güneşte kalma süresi) belirtiyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g9-enerji-isi-aktarim-yollari-au3",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:uygulamalar"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.4.5"
+      ],
+      "verified": true,
+      "stem": "Çatıdaki güneş enerjili su ısıtıcısında Güneş'in enerjisi depodaki suya ulaşıyor. (a) Güneş'ten tüpün koyu yüzeyine, (b) koyu yüzeyden tüpteki suya (cam duvardan) ve (c) tüpten depoya olan ısı aktarımının yollarını yazınız. (d) Tüplerin iki cam katmanı arasındaki aralığın havasının boşaltılmasının amacını belirtiniz.",
+      "ornekYanit": "Güneş'ten koyu yüzeye ışımayla, koyu yüzeyden suya iletimle, tüpten depoya konveksiyonla aktarılır. Aralığın havası boşaltılınca iletim ve konveksiyonla ısı kaybı büyük ölçüde azalır.",
+      "puanlama": [
+        {
+          "olcut": "Güneş'ten koyu yüzeye aktarımın ışıma olduğunu yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Koyu yüzeyden suya aktarımın iletim olduğunu yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Tüpten depoya aktarımın konveksiyon olduğunu yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Havası boşaltılmış aralığın iletim ve konveksiyonla ısı kaybını azalttığını yazıyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g9-enerji-isi-aktarim-yollari-au4",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:uygulamalar"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.9.4.5"
+      ],
+      "verified": true,
+      "stem": "Havası boşaltılmış bir odada, eşyalardan aynı uzaklıkta ve yüzey alanları eşit olan iki ısıtıcı çalışıyor: teli kızaran bir elektrikli ısıtıcı (800 °C) ve içinden sıcak su geçen bir kalorifer peteği (70 °C) (sayılar örnek amaçlıdır). (a) Eşyaların ısınıp ısınmayacağını, (b) hangi yolla ısınacağını, (c) hangi ısıtıcının eşyaları daha çok ısıtacağını ve nedenini yazınız.",
+      "ornekYanit": "Eşyalar ısınır. Isı ışımayla aktarılır. Teli kızaran ısıtıcı daha çok ısıtır; çünkü çok daha sıcaktır.",
+      "puanlama": [
+        {
+          "olcut": "Eşyaların ısınabileceğini yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Isı aktarımının ışımayla olduğunu yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Teli kızaran ısıtıcının eşyaları daha çok ısıttığını ve nedenini (sıcaklığının çok daha yüksek olması) yazıyor.",
+          "puan": 2
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    }
+  ]
+}

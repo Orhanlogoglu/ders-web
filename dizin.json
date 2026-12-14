@@ -839,12 +839,12 @@
 "karma": 10
 },
 "g9-enerji": {
-"g9-enerji-hal-degisimi": 14,
-"g9-enerji-ic-enerji-isi-ve-sicaklik": 12,
-"g9-enerji-isi-aktarim-yollari": 13,
-"g9-enerji-isi-iletim-hizi": 16,
-"g9-enerji-isi-oz-isi-isi-sigasi": 16,
-"g9-enerji-isil-denge": 20,
+"g9-enerji-hal-degisimi": 54,
+"g9-enerji-ic-enerji-isi-ve-sicaklik": 52,
+"g9-enerji-isi-aktarim-yollari": 53,
+"g9-enerji-isi-iletim-hizi": 56,
+"g9-enerji-isi-oz-isi-isi-sigasi": 56,
+"g9-enerji-isil-denge": 60,
 "karma": 10
 },
 "g9-fizik-bilimi": {
