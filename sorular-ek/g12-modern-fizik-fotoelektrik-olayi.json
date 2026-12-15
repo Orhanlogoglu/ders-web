@@ -239,7 +239,7 @@
         "12.5.3.5"
       ],
       "verified": true,
-      "stem": "Koyu camı görünür ışığı azaltan ama morötesi ışığı süzmeyen sahte bir güneş gözlüğü takan kişi karanlık bir ortama giriyor. (a) Kişinin göz bebeğine ne olur? (b) Bu durum göze giren morötesi fotonların sayısını, aydınlık ortamdaki duruma göre nasıl etkiler? (c) Morötesi fotonların göz hücrelerine zarar verebilmesinin nedeni, fotonun enerjisi bakımından nedir?",
+      "stem": "Koyu camı görünür ışığı azaltan ama morötesi ışığı süzmeyen sahte bir güneş gözlüğü takan kişi karanlık bir ortama giriyor. (a) Kişinin göz bebeğine ne olur? (b) Bu durum göze giren morötesi fotonların sayısını, aydınlık ortamdaki duruma göre (ortamdaki morötesi ışık şiddetinin aynı olduğunu varsayın) nasıl etkiler? (c) Morötesi fotonların göz hücrelerine zarar verebilmesinin nedeni, fotonun enerjisi bakımından nedir?",
       "ornekYanit": "(a) Karanlıkta göz bebeği büyür. (b) Büyüyen göz bebeğinden, aydınlık ortama göre göze daha çok morötesi foton girer. (c) Morötesi fotonların enerjisi görünür ışığınkinden büyüktür; bu yüzden göz hücrelerindeki moleküllere zarar verebilir.",
       "puanlama": [
         {

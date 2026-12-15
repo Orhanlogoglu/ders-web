@@ -208,7 +208,7 @@
         "12.4.1.2"
       ],
       "verified": true,
-      "stem": "Kurgusal bir atomda elektron 4,0 eV'luk seviyeden 1,5 eV'luk seviyeye geçerken foton yayıyor. Atomun iyonlaşma enerjisi 5,6 eV'tur ve 1 eV = 1,6·10⁻¹⁹ J alınacak. (a) Yayılan fotonun enerjisini eV cinsinden bulun. (b) Bu enerjiyi J cinsinden yazın. (c) Temel hâldeki aynı atom, enerjisi 7,0 eV olan bir fotonu soğurup iyonlaşırsa kopan elektronun kinetik enerjisini eV cinsinden bulun.",
+      "stem": "Kurgusal bir atomda elektron 4,0 eV'luk seviyeden 1,5 eV'luk seviyeye geçerken foton yayıyor. Seviye enerjileri temel hâle göre verilmiştir; atomun iyonlaşma enerjisi 5,6 eV'tur ve 1 eV = 1,6·10⁻¹⁹ J alınacak. (a) Yayılan fotonun enerjisini eV cinsinden bulun. (b) Bu enerjiyi J cinsinden yazın. (c) Temel hâldeki aynı atom, enerjisi 7,0 eV olan bir fotonu soğurup iyonlaşırsa kopan elektronun kinetik enerjisini eV cinsinden bulun.",
       "ornekYanit": "(a) Foton enerjisi seviye farkına eşittir: 4,0 eV − 1,5 eV = 2,5 eV. (b) 2,5 eV = 2,5 · 1,6·10⁻¹⁹ J = 4,0·10⁻¹⁹ J. (c) Kinetik enerji, foton enerjisi ile iyonlaşma enerjisinin farkıdır: 7,0 eV − 5,6 eV = 1,4 eV.",
       "puanlama": [
         {
