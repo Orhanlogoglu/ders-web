@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 522" width="1060" height="522" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="1060" height="522" fill="#FFFFFF"/>
+<text x="145.0" y="75.3" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">Cihaz</text>
+<text x="435.0" y="75.3" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">Kullandığı</text>
+<text x="820.0" y="75.3" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">Işımanın kaynağı</text>
+<line x1="30" y1="96" x2="1030" y2="96" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<text x="145.0" y="141.3" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">Röntgen</text>
+<text x="435.0" y="141.3" font-size="36" text-anchor="middle" fill="#151B26">X ışını</text>
+<text x="820.0" y="141.3" font-size="36" text-anchor="middle" fill="#151B26">Cihazdaki tüp</text>
+<line x1="30" y1="162" x2="1030" y2="162" stroke="#4A5464" stroke-width="1.5" stroke-linecap="round"/>
+<text x="145.0" y="229.3" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">Tomografi</text>
+<text x="435.0" y="229.3" font-size="36" text-anchor="middle" fill="#151B26">X ışını</text>
+<text x="820.0" y="207.3" font-size="36" text-anchor="middle" fill="#151B26">Hastanın çevresinde</text>
+<text x="820.0" y="251.3" font-size="36" text-anchor="middle" fill="#151B26">dönen tüp</text>
+<line x1="30" y1="272" x2="1030" y2="272" stroke="#4A5464" stroke-width="1.5" stroke-linecap="round"/>
+<text x="145.0" y="339.3" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">MR</text>
+<text x="435.0" y="317.3" font-size="36" text-anchor="middle" fill="#151B26">Manyetik alan ve</text>
+<text x="435.0" y="361.3" font-size="36" text-anchor="middle" fill="#151B26">radyo dalgası</text>
+<text x="820.0" y="317.3" font-size="36" text-anchor="middle" fill="#151B26">Cihazın mıknatısı</text>
+<text x="820.0" y="361.3" font-size="36" text-anchor="middle" fill="#151B26">ve radyo vericisi</text>
+<line x1="30" y1="382" x2="1030" y2="382" stroke="#4A5464" stroke-width="1.5" stroke-linecap="round"/>
+<text x="145.0" y="449.3" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">PET</text>
+<text x="435.0" y="449.3" font-size="36" text-anchor="middle" fill="#151B26">Gama ışını</text>
+<text x="820.0" y="427.3" font-size="36" text-anchor="middle" fill="#151B26">Hastaya verilen</text>
+<text x="820.0" y="471.3" font-size="36" text-anchor="middle" fill="#151B26">işaretli madde</text>
+<line x1="260" y1="30" x2="260" y2="492" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="610" y1="30" x2="610" y2="492" stroke="#4A5464" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="30" y="30" width="1000" height="462" rx="0" fill="none" stroke="#151B26" stroke-width="3"/>
+</svg>

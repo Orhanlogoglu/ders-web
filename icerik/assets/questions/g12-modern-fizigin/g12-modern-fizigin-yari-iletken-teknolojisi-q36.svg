@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" width="720" height="280" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="720" height="280" fill="#FFFFFF"/>
+<text x="20" y="82" font-size="36" text-anchor="start" fill="#151B26">Elektrik enerjisi</text>
+<line x1="330" y1="70" x2="390" y2="70" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<polygon points="406,70 386,59 386,81" fill="#151B26"/>
+<rect x="420" y="34" width="72" height="72" fill="#F7F3C6" stroke="#151B26" stroke-width="3"/>
+<text x="456" y="83" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">X</text>
+<line x1="512" y1="70" x2="572" y2="70" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<polygon points="588,70 568,59 568,81" fill="#151B26"/>
+<text x="608" y="82" font-size="36" text-anchor="start" fill="#151B26">Işık</text>
+<text x="20" y="222" font-size="36" text-anchor="start" fill="#151B26">Işık</text>
+<line x1="120" y1="210" x2="180" y2="210" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<polygon points="196,210 176,199 176,221" fill="#151B26"/>
+<rect x="210" y="174" width="72" height="72" fill="#F7F3C6" stroke="#151B26" stroke-width="3"/>
+<text x="246" y="223" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">Y</text>
+<line x1="302" y1="210" x2="362" y2="210" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<polygon points="378,210 358,199 358,221" fill="#151B26"/>
+<text x="398" y="222" font-size="36" text-anchor="start" fill="#151B26">Elektrik enerjisi</text>
+</svg>

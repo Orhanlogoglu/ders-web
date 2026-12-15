@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 490" width="800" height="490" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="800" height="490" fill="#FFFFFF"/>
+<rect x="100" y="150" width="300" height="150" fill="#FDEBD0" stroke="#151B26" stroke-width="3"/>
+<rect x="400" y="150" width="300" height="150" fill="#DCEAF7" stroke="#151B26" stroke-width="3"/>
+<text x="250" y="238" font-size="36" text-anchor="middle" fill="#151B26">p tipi</text>
+<text x="550" y="238" font-size="36" text-anchor="middle" fill="#151B26">n tipi</text>
+<circle cx="150" cy="185" r="17" fill="#FADBD8" stroke="#C62828" stroke-width="3"/>
+<line x1="141" y1="185" x2="159" y2="185" stroke="#C62828" stroke-width="3" stroke-linecap="butt"/>
+<line x1="150" y1="176" x2="150" y2="194" stroke="#C62828" stroke-width="3" stroke-linecap="butt"/>
+<circle cx="150" cy="270" r="17" fill="#FADBD8" stroke="#C62828" stroke-width="3"/>
+<line x1="141" y1="270" x2="159" y2="270" stroke="#C62828" stroke-width="3" stroke-linecap="butt"/>
+<line x1="150" y1="261" x2="150" y2="279" stroke="#C62828" stroke-width="3" stroke-linecap="butt"/>
+<circle cx="220" cy="185" r="17" fill="#FADBD8" stroke="#C62828" stroke-width="3"/>
+<line x1="211" y1="185" x2="229" y2="185" stroke="#C62828" stroke-width="3" stroke-linecap="butt"/>
+<line x1="220" y1="176" x2="220" y2="194" stroke="#C62828" stroke-width="3" stroke-linecap="butt"/>
+<circle cx="220" cy="270" r="17" fill="#FADBD8" stroke="#C62828" stroke-width="3"/>
+<line x1="211" y1="270" x2="229" y2="270" stroke="#C62828" stroke-width="3" stroke-linecap="butt"/>
+<line x1="220" y1="261" x2="220" y2="279" stroke="#C62828" stroke-width="3" stroke-linecap="butt"/>
+<circle cx="290" cy="185" r="17" fill="#FADBD8" stroke="#C62828" stroke-width="3"/>
+<line x1="281" y1="185" x2="299" y2="185" stroke="#C62828" stroke-width="3" stroke-linecap="butt"/>
+<line x1="290" y1="176" x2="290" y2="194" stroke="#C62828" stroke-width="3" stroke-linecap="butt"/>
+<circle cx="290" cy="270" r="17" fill="#FADBD8" stroke="#C62828" stroke-width="3"/>
+<line x1="281" y1="270" x2="299" y2="270" stroke="#C62828" stroke-width="3" stroke-linecap="butt"/>
+<line x1="290" y1="261" x2="290" y2="279" stroke="#C62828" stroke-width="3" stroke-linecap="butt"/>
+<circle cx="350" cy="185" r="17" fill="#FADBD8" stroke="#C62828" stroke-width="3"/>
+<line x1="341" y1="185" x2="359" y2="185" stroke="#C62828" stroke-width="3" stroke-linecap="butt"/>
+<line x1="350" y1="176" x2="350" y2="194" stroke="#C62828" stroke-width="3" stroke-linecap="butt"/>
+<circle cx="350" cy="270" r="17" fill="#FADBD8" stroke="#C62828" stroke-width="3"/>
+<line x1="341" y1="270" x2="359" y2="270" stroke="#C62828" stroke-width="3" stroke-linecap="butt"/>
+<line x1="350" y1="261" x2="350" y2="279" stroke="#C62828" stroke-width="3" stroke-linecap="butt"/>
+<circle cx="450" cy="185" r="17" fill="#D6E6F7" stroke="#1565C0" stroke-width="3"/>
+<line x1="441" y1="185" x2="459" y2="185" stroke="#1565C0" stroke-width="3" stroke-linecap="butt"/>
+<circle cx="450" cy="270" r="17" fill="#D6E6F7" stroke="#1565C0" stroke-width="3"/>
+<line x1="441" y1="270" x2="459" y2="270" stroke="#1565C0" stroke-width="3" stroke-linecap="butt"/>
+<circle cx="520" cy="185" r="17" fill="#D6E6F7" stroke="#1565C0" stroke-width="3"/>
+<line x1="511" y1="185" x2="529" y2="185" stroke="#1565C0" stroke-width="3" stroke-linecap="butt"/>
+<circle cx="520" cy="270" r="17" fill="#D6E6F7" stroke="#1565C0" stroke-width="3"/>
+<line x1="511" y1="270" x2="529" y2="270" stroke="#1565C0" stroke-width="3" stroke-linecap="butt"/>
+<circle cx="590" cy="185" r="17" fill="#D6E6F7" stroke="#1565C0" stroke-width="3"/>
+<line x1="581" y1="185" x2="599" y2="185" stroke="#1565C0" stroke-width="3" stroke-linecap="butt"/>
+<circle cx="590" cy="270" r="17" fill="#D6E6F7" stroke="#1565C0" stroke-width="3"/>
+<line x1="581" y1="270" x2="599" y2="270" stroke="#1565C0" stroke-width="3" stroke-linecap="butt"/>
+<circle cx="650" cy="185" r="17" fill="#D6E6F7" stroke="#1565C0" stroke-width="3"/>
+<line x1="641" y1="185" x2="659" y2="185" stroke="#1565C0" stroke-width="3" stroke-linecap="butt"/>
+<circle cx="650" cy="270" r="17" fill="#D6E6F7" stroke="#1565C0" stroke-width="3"/>
+<line x1="641" y1="270" x2="659" y2="270" stroke="#1565C0" stroke-width="3" stroke-linecap="butt"/>
+<text x="400" y="44" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">Işık</text>
+<line x1="320" y1="70" x2="320" y2="128" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<polygon points="320,146 310,126 330,126" fill="#151B26"/>
+<line x1="400" y1="70" x2="400" y2="128" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<polygon points="400,146 390,126 410,126" fill="#151B26"/>
+<line x1="480" y1="70" x2="480" y2="128" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<polygon points="480,146 470,126 490,126" fill="#151B26"/>
+<line x1="250" y1="300" x2="250" y2="420" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="250" y1="420" x2="374" y2="420" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="426" y1="420" x2="550" y2="420" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="550" y1="420" x2="550" y2="300" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<circle cx="400" cy="420" r="26" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<line x1="381.6" y1="401.6" x2="418.4" y2="438.4" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="381.6" y1="438.4" x2="418.4" y2="401.6" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<text x="400" y="474" font-size="36" text-anchor="middle" fill="#151B26">Lamba</text>
+</svg>

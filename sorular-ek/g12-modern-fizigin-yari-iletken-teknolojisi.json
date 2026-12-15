@@ -1,0 +1,264 @@
+{
+  "konu": "g12-modern-fizigin-yari-iletken-teknolojisi",
+  "sorular": [
+    {
+      "id": "g12-modern-fizigin-yari-iletken-teknolojisi-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g12-modern-fizigin-yari-iletken-teknolojisi-dy1",
+        "alt:yari-iletken-diyot-transistor"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.6.2.1",
+        "12.6.2.2"
+      ],
+      "verified": true,
+      "story": "Kaan, yarı iletkenler ve diyotla ilgili ders notlarını gözden geçiriyor. Defterindeki üç ifadeyi doğru ya da yanlış olarak değerlendirecek.",
+      "ifadeler": [
+        {
+          "ifade": "Saf silisyum ısıtıldığında bağlarından kopan elektron sayısı artar ve direnci azalır.",
+          "dogru": true,
+          "gerekce": "Isınan yarı iletkende bağlardan kopan elektron sayısı, yani yük taşıyıcı sayısı artar; bu yüzden direnç azalır (metalde ise artar)."
+        },
+        {
+          "ifade": "n tipi yarı iletkende elektron fazlası olduğu için malzeme bir bütün olarak negatif yüklüdür.",
+          "dogru": false,
+          "gerekce": "Katkılı yarı iletken bir bütün olarak nötrdür; fosfor atomunun fazladan elektronu serbest kalır ama atom çekirdeğindeki pozitif yük de aynı oranda fazladır. n adı çoğunluk taşıyıcısının elektron olmasından gelir."
+        },
+        {
+          "ifade": "Diyodun p ucu üretecin eksi (−) kutbuna bağlanırsa devreden akım geçer.",
+          "dogru": false,
+          "gerekce": "Akımın geçmesi için p ucu üretecin artı (+) kutbuna bağlanmalıdır (doğru yön); p ucu eksi kutba bağlanırsa diyot ters yöndedir ve hemen hemen hiç akım geçmez."
+        }
+      ]
+    },
+    {
+      "id": "g12-modern-fizigin-yari-iletken-teknolojisi-dy2",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g12-modern-fizigin-yari-iletken-teknolojisi-dy2",
+        "alt:led-ve-gunes-pili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.6.2.3",
+        "12.6.2.4"
+      ],
+      "verified": true,
+      "story": "Defne, LED ve güneş pili üzerine bir sunum hazırlıyor ve sunumdaki üç cümleyi sınıfa doğru–yanlış olarak soruyor.",
+      "ifadeler": [
+        {
+          "ifade": "LED'in verdiği ışığın rengini plastik kılıfın rengi belirler.",
+          "dogru": false,
+          "gerekce": "Işığın rengi yarı iletken malzemenin cinsine bağlıdır; plastik kılıfın rengine bağlı değildir."
+        },
+        {
+          "ifade": "Güneş pilinde ışık, eklemin çevresinde bağlardaki elektronları serbest bırakır ve elektron–boşluk çiftleri oluşur.",
+          "dogru": true,
+          "gerekce": "Güneş pili geniş yüzeyli bir p–n eklemidir; ışık eklemin çevresinde elektron–boşluk çiftleri oluşturur, eklemdeki elektrik alan elektronları n, boşlukları p tarafına sürükler."
+        },
+        {
+          "ifade": "Seri bağlı güneş hücrelerinin potansiyel farkları toplanır.",
+          "dogru": true,
+          "gerekce": "Seri bağlamada potansiyel farklar toplanır; örneğin 0,5 V'luk 36 hücre seri bağlanınca panelin potansiyel farkı 18 V olur."
+        }
+      ]
+    },
+    {
+      "id": "g12-modern-fizigin-yari-iletken-teknolojisi-dy3",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g12-modern-fizigin-yari-iletken-teknolojisi-dy3",
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.6.2.5",
+        "12.6.2.4"
+      ],
+      "verified": true,
+      "story": "Bir okulda öğrenciler güneş pilli bir bahçe lambası tasarlıyor. Lamba geceleri yanacak ve sistemde panel, akü ve LED bulunacak. Öğretmen tasarımla ilgili üç ifadeyi doğru–yanlış olarak değerlendirmelerini istiyor.",
+      "ifadeler": [
+        {
+          "ifade": "Geceleri yanacak lambanın ihtiyaç duyduğu enerji gündüz üretilip aküde depolanmalıdır.",
+          "dogru": true,
+          "gerekce": "Güneş pili ışık yokken elektrik üretmez; gece için gereken enerji gündüz üretilip aküde depolanır."
+        },
+        {
+          "ifade": "Aynı ışık koşullarında paneli iki kat güçlü bir panelle değiştirmek, aynı enerjinin yarı sürede üretilmesini sağlar.",
+          "dogru": true,
+          "gerekce": "E = P·t olduğundan gücü iki kat olan panel aynı enerjiyi yarı sürede üretir."
+        },
+        {
+          "ifade": "Panelin yüzeyinde toz birikmesi panelin ürettiği elektriği artırır.",
+          "dogru": false,
+          "gerekce": "Toz panele ulaşan ışığı azaltır; ışık azalınca panelin ürettiği elektrik de azalır."
+        }
+      ]
+    },
+    {
+      "id": "g12-modern-fizigin-yari-iletken-teknolojisi-dy4",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.6.2.4"
+      ],
+      "verified": true,
+      "ifade": "Her biri 0,5 V potansiyel fark veren 20 özdeş güneş hücresi seri bağlanırsa panelin potansiyel farkı 0,5 V olur.",
+      "dogru": false,
+      "gerekce": "Seri bağlı hücrelerin potansiyel farkları toplanır: 20 · 0,5 V = 10 V olur."
+    },
+    {
+      "id": "g12-modern-fizigin-yari-iletken-teknolojisi-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:yari-iletken-diyot-transistor"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.6.2.1"
+      ],
+      "verified": true,
+      "stem": "Saf silisyumun iletkenliği, çok az miktarda başka element katılarak artırılıyor. (a) Silisyuma fosfor katılırsa hangi tip yarı iletken elde edilir? (b) Bu tip yarı iletkende çoğunluk yük taşıyıcısı nedir? (c) Elde edilen katkılı malzeme bir bütün olarak yüklü müdür? (d) Silisyuma bor katılırsa hangi tip yarı iletken elde edilir? (e) Bu tipte çoğunluk yük taşıyıcısı nedir?",
+      "ornekYanit": "(a) n tipi. (b) Elektron. (c) Hayır; malzeme bir bütün olarak nötrdür. (d) p tipi. (e) Boşluk (pozitif yük gibi davranan eksik bağ).",
+      "puanlama": [
+        {
+          "olcut": "(a) Fosforla n tipi yarı iletken elde edildiğini yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(b) n tipinde çoğunluk yük taşıyıcısının elektron olduğunu yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(c) Katkılı malzemenin bir bütün olarak nötr olduğunu yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(d) Borla p tipi yarı iletken elde edildiğini yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(e) p tipinde çoğunluk yük taşıyıcısının boşluk olduğunu yazar.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g12-modern-fizigin-yari-iletken-teknolojisi-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:led-ve-gunes-pili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.6.2.3",
+        "12.6.2.4"
+      ],
+      "verified": true,
+      "stem": "LED ve güneş pilini karşılaştırınız. (a) LED hangi enerji dönüşümünü yapar? (b) Güneş pili hangi enerji dönüşümünü yapar? (c) LED'in ışık vermesi için p ucu üretecin hangi kutbuna bağlanmalıdır? (d) Güneş pili ışık almazsa dış devreden geçen akıma ne olur?",
+      "ornekYanit": "(a) LED elektrik enerjisini ışığa çevirir. (b) Güneş pili ışık enerjisini elektrik enerjisine çevirir. (c) p ucu üretecin artı (+) kutbuna bağlanmalıdır. (d) Işık yoksa akım da yoktur; devreden akım geçmez.",
+      "puanlama": [
+        {
+          "olcut": "(a) LED'in elektrik enerjisini ışığa çevirdiğini yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(b) Güneş pilinin ışık enerjisini elektrik enerjisine çevirdiğini yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(c) LED'in p ucunun üretecin artı (+) kutbuna bağlanması gerektiğini yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(d) Işık alınmayınca dış devreden akım geçmediğini yazar.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g12-modern-fizigin-yari-iletken-teknolojisi-au3",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "12.6.2.5",
+        "12.6.2.4"
+      ],
+      "verified": true,
+      "stem": "Bir sokak lambasının LED'i 6 W güç çekmekte ve her gece 4 saat yanmaktadır. Güneş paneli gündüz ortalama 3 saat tam güçle üretim yapacaktır. Kayıplar yok sayılacak ve panelin tam güçteki potansiyel farkı 16 V alınacaktır. (a) Lambanın bir gecede harcadığı enerjiyi Wh cinsinden bulunuz. (b) Panelin gücü en az kaç watt olmalıdır? (c) Bu güçte panelden geçen akım kaç amperdir? (d) Panel tam güçte 6 saat üretim yapsaydı gereken en az güç kaç watt olurdu?",
+      "ornekYanit": "(a) E = P·t = 6 W · 4 h = 24 Wh. (b) Bu enerji 3 saatte üretilmelidir: P = 24 Wh / 3 h = 8 W. (c) P = V·I olduğundan I = 8 W / 16 V = 0,5 A. (d) P = 24 Wh / 6 h = 4 W.",
+      "puanlama": [
+        {
+          "olcut": "(a) Gecelik enerjiyi E = P·t ile 24 Wh bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "(b) Panelin en az gücünü 24 Wh / 3 h = 8 W bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "(c) P = V·I bağıntısından akımı 0,5 A bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "(d) 6 saatlik üretim için gereken en az gücü 4 W bulur.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "6*4/3",
+        "expected": 8
+      }
+    },
+    {
+      "id": "g12-modern-fizigin-yari-iletken-teknolojisi-au4",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.6.2.5"
+      ],
+      "verified": true,
+      "stem": "Bir öğrenci, elektrik şebekesinden uzak bir bahçe için güneş pilli bir sulama sistemi tasarlıyor ve sistemin geceleri de çalışmasını istiyor. (a) Sistemin gece de çalışabilmesi için panele ek olarak hangi bileşen gerekir? (b) Güneş pili kullanmanın bir üstünlüğünü yazınız. (c) Güneş pilli sistemin bir sınırlılığını yazınız. (d) Panelin akımını en büyük yapmak için ışınlar panele göre nasıl gelmelidir?",
+      "ornekYanit": "(a) Gündüz üretilen enerjiyi depolayacak bir akü gerekir. (b) Yakıt gerektirmez ve çalışırken sera gazı salmaz. (c) Gece üretim yapmaz. (d) Işınlar panele dik gelmelidir.",
+      "puanlama": [
+        {
+          "olcut": "(a) Enerjiyi depolamak için akü gerektiğini yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(b) Yakıt gerektirmemesi, sera gazı salmaması ya da sessiz çalışması gibi bir üstünlük yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(c) Gece üretmemesi, bulut ve tozdan etkilenmesi, akü gerektirmesi ya da geniş alan istemesi gibi bir sınırlılık yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(d) Işınların panele dik gelmesi gerektiğini yazar.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    }
+  ]
+}

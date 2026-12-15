@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="1200" height="420" fill="#FFFFFF"/>
+<text x="220" y="60" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">K</text>
+<line x1="80" y1="140" x2="194" y2="140" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="246" y1="140" x2="360" y2="140" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="80" y1="360" x2="360" y2="360" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="80" y1="140" x2="80" y2="241" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="80" y1="259" x2="80" y2="360" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="46" y1="241" x2="114" y2="241" stroke="#151B26" stroke-width="4" stroke-linecap="butt"/>
+<line x1="63" y1="259" x2="97" y2="259" stroke="#151B26" stroke-width="10" stroke-linecap="butt"/>
+<text x="28" y="237" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">+</text>
+<text x="130" y="262" font-size="36" text-anchor="start" fill="#151B26">Pil</text>
+<line x1="360" y1="140" x2="360" y2="224" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="360" y1="276" x2="360" y2="360" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<circle cx="360" cy="250" r="26" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<line x1="341.6" y1="231.6" x2="378.4" y2="268.4" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="341.6" y1="268.4" x2="378.4" y2="231.6" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<text x="316" y="262" font-size="36" text-anchor="end" fill="#151B26">Lamba</text>
+<polygon points="194,114 194,166 246,140" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<line x1="246" y1="114" x2="246" y2="166" stroke="#151B26" stroke-width="5" stroke-linecap="butt"/>
+<text x="190" y="204" font-size="36" text-anchor="middle" fill="#151B26">p</text>
+<text x="250" y="204" font-size="36" text-anchor="middle" fill="#151B26">n</text>
+<text x="220" y="102" font-size="36" text-anchor="middle" fill="#151B26">Diyot</text>
+<text x="620" y="60" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">L</text>
+<line x1="480" y1="140" x2="594" y2="140" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="646" y1="140" x2="760" y2="140" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="480" y1="360" x2="760" y2="360" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="480" y1="140" x2="480" y2="241" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="480" y1="259" x2="480" y2="360" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="446" y1="241" x2="514" y2="241" stroke="#151B26" stroke-width="4" stroke-linecap="butt"/>
+<line x1="463" y1="259" x2="497" y2="259" stroke="#151B26" stroke-width="10" stroke-linecap="butt"/>
+<text x="428" y="237" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">+</text>
+<text x="530" y="262" font-size="36" text-anchor="start" fill="#151B26">Pil</text>
+<line x1="760" y1="140" x2="760" y2="224" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="760" y1="276" x2="760" y2="360" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<circle cx="760" cy="250" r="26" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<line x1="741.6" y1="231.6" x2="778.4" y2="268.4" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="741.6" y1="268.4" x2="778.4" y2="231.6" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<text x="716" y="262" font-size="36" text-anchor="end" fill="#151B26">Lamba</text>
+<polygon points="646,114 646,166 594,140" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<line x1="594" y1="114" x2="594" y2="166" stroke="#151B26" stroke-width="5" stroke-linecap="butt"/>
+<text x="650" y="204" font-size="36" text-anchor="middle" fill="#151B26">p</text>
+<text x="590" y="204" font-size="36" text-anchor="middle" fill="#151B26">n</text>
+<text x="620" y="102" font-size="36" text-anchor="middle" fill="#151B26">Diyot</text>
+<text x="1020" y="60" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">M</text>
+<line x1="880" y1="140" x2="994" y2="140" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="1046" y1="140" x2="1160" y2="140" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="880" y1="360" x2="1160" y2="360" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="880" y1="140" x2="880" y2="241" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="880" y1="259" x2="880" y2="360" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="863" y1="241" x2="897" y2="241" stroke="#151B26" stroke-width="10" stroke-linecap="butt"/>
+<line x1="846" y1="259" x2="914" y2="259" stroke="#151B26" stroke-width="4" stroke-linecap="butt"/>
+<text x="828" y="289" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">+</text>
+<text x="930" y="262" font-size="36" text-anchor="start" fill="#151B26">Pil</text>
+<line x1="1160" y1="140" x2="1160" y2="224" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="1160" y1="276" x2="1160" y2="360" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<circle cx="1160" cy="250" r="26" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<line x1="1141.6" y1="231.6" x2="1178.4" y2="268.4" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="1141.6" y1="268.4" x2="1178.4" y2="231.6" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<text x="1116" y="262" font-size="36" text-anchor="end" fill="#151B26">Lamba</text>
+<polygon points="1046,114 1046,166 994,140" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<line x1="994" y1="114" x2="994" y2="166" stroke="#151B26" stroke-width="5" stroke-linecap="butt"/>
+<text x="1050" y="204" font-size="36" text-anchor="middle" fill="#151B26">p</text>
+<text x="990" y="204" font-size="36" text-anchor="middle" fill="#151B26">n</text>
+<text x="1020" y="102" font-size="36" text-anchor="middle" fill="#151B26">Diyot</text>
+<line x1="400" y1="20" x2="400" y2="410" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="800" y1="20" x2="800" y2="410" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+</svg>

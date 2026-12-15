@@ -1,0 +1,257 @@
+{
+  "konu": "g12-modern-fizigin-super-iletkenler",
+  "sorular": [
+    {
+      "id": "g12-modern-fizigin-super-iletkenler-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g12-modern-fizigin-super-iletkenler-dy1",
+        "alt:super-iletkenlik"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.6.3.1"
+      ],
+      "verified": true,
+      "story": "Pınar, süper iletkenlik konusunu tekrar ederken defterine üç ifade yazıyor ve bunların doğru ya da yanlış olduğuna karar vermeye çalışıyor.",
+      "ifadeler": [
+        {
+          "ifade": "Süper iletken bir telin direnci, kritik sıcaklığın altında sıcaklık düştükçe sıfıra doğru yavaş yavaş azalır.",
+          "dogru": false,
+          "gerekce": "Süper iletkenin direnci kritik sıcaklıkta birden sıfıra düşer ve bu sıcaklığın altında tam sıfır kalır; yavaş yavaş azalma metallerin davranışıdır."
+        },
+        {
+          "ifade": "Kritik sıcaklığı 100 K olan bir madde, sıcaklığı 77 K olan sıvı azotla süper iletken hâle getirilebilir.",
+          "dogru": true,
+          "gerekce": "Süper iletken olması için maddenin kritik sıcaklığın altına soğutulması gerekir; 77 K, 100 K'den küçük olduğu için sıvı azot yeter."
+        },
+        {
+          "ifade": "−196 °C sıcaklığı kelvin ölçeğinde 77 K'dir.",
+          "dogru": true,
+          "gerekce": "T = t + 273 bağıntısından T = −196 + 273 = 77 K bulunur."
+        }
+      ]
+    },
+    {
+      "id": "g12-modern-fizigin-super-iletkenler-dy2",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g12-modern-fizigin-super-iletkenler-dy2",
+        "alt:meissner-ve-uygulamalar"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.6.3.1"
+      ],
+      "verified": true,
+      "story": "Hakan, süper iletkenlerin manyetik özellikleri ve uygulamaları üzerine bir ödev hazırlıyor ve üç cümle yazıyor.",
+      "ifadeler": [
+        {
+          "ifade": "Sıvı azotla soğutulmuş süper iletken diskin üstünde mıknatısın havada asılı kalması, süper iletkenin manyetik alanı içinden dışlamasıyla ilgilidir.",
+          "dogru": true,
+          "gerekce": "Süper iletken manyetik alanı dışladığı için mıknatısı iter; bu itme mıknatısın ağırlığını dengelediğinde mıknatıs havada asılı kalır (Meissner olayı)."
+        },
+        {
+          "ifade": "Disk ısınıp kritik sıcaklığın üstüne çıkınca mıknatıs havada asılı kalmayı sürdürür.",
+          "dogru": false,
+          "gerekce": "Kritik sıcaklığın üstünde disk süper iletken olmaz ve manyetik alanı dışlamaz; mıknatıs diske düşer."
+        },
+        {
+          "ifade": "Hızlı trenlerde süper iletken mıknatıslar, tekerlekler ile yol arasındaki sürtünmeyi artırarak treni durdurur.",
+          "dogru": false,
+          "gerekce": "Hızlı trende manyetik kuvvetler belli bir süratten sonra treni yoldan yukarıda tutar; tekerlek sürtünmesi kalkar, sürtünme artmaz."
+        }
+      ]
+    },
+    {
+      "id": "g12-modern-fizigin-super-iletkenler-dy3",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g12-modern-fizigin-super-iletkenler-dy3",
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.6.3.2"
+      ],
+      "verified": true,
+      "story": "Bir şehirde 0,5 Ω dirençli metal bir kablo, aynı akımı taşıyan ve kritik sıcaklığın altında soğutulan süper iletken bir kabloyla değiştirilmek isteniyor. Soğutma sistemi de enerji harcıyor. Öğrenciler üç ifadeyi değerlendiriyor.",
+      "ifadeler": [
+        {
+          "ifade": "Süper iletken kablonun kendisinde ısıya dönüşen güç sıfırdır.",
+          "dogru": true,
+          "gerekce": "Kritik sıcaklığın altında süper iletkenin direnci sıfırdır; P = I²·R olduğundan kabloda ısıya dönüşen güç sıfırdır."
+        },
+        {
+          "ifade": "Süper iletken kablo kullanılınca, soğutma sisteminin harcadığı enerji dikkate alınsa bile toplam enerji harcaması sıfır olur.",
+          "dogru": false,
+          "gerekce": "Kablo ısı kaybı yapmaz ama kabloyu kritik sıcaklığın altında tutan soğutma sistemi de enerji harcar; toplam harcama sıfır olmaz."
+        },
+        {
+          "ifade": "Metal kablodan geçen akım iki katına çıkarılırsa kabloda ısıya dönüşen güç iki katına çıkar.",
+          "dogru": false,
+          "gerekce": "P = I²·R olduğundan, direnç değişmiyorsa akım iki katına çıkınca güç dört katına çıkar."
+        }
+      ]
+    },
+    {
+      "id": "g12-modern-fizigin-super-iletkenler-dy4",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.6.3.2"
+      ],
+      "verified": true,
+      "ifade": "Oda sıcaklığında ve normal basınçta çalışan bir süper iletken bulunsaydı, bu malzemeyle ucuz manyetik kaldırma mümkün olurdu.",
+      "dogru": true,
+      "gerekce": "Bugünkü süper iletkenlerin çalışması için çok düşük sıcaklık gerekir ve soğutma pahalıdır; oda sıcaklığında çalışan bir malzeme kayıpsız enerji iletimini ve ucuz manyetik kaldırmayı mümkün kılardı."
+    },
+    {
+      "id": "g12-modern-fizigin-super-iletkenler-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:super-iletkenlik"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.6.3.1"
+      ],
+      "verified": true,
+      "stem": "Kritik sıcaklığı 90 K olan bir tel, sıvı azotla (77 K) soğutuluyor ve telden bir akım geçiriliyor. (a) Telin 77 K'deki direncini yazın. (b) Bu sonucu kritik sıcaklıkla ilişkilendirerek açıklayın. (c) Telde bu durumda ısıya dönüşen gücün değerini yazın. (d) 77 K sıcaklığı Celsius cinsinden kaç °C'dir? (T = t + 273)",
+      "ornekYanit": "(a) Telin direnci sıfırdır. (b) 77 K, kritik sıcaklık olan 90 K'den küçüktür; tel süper iletken olmuştur. (c) P = I²·R = 0; ısıya dönüşen güç sıfırdır. (d) t = T − 273 = 77 − 273 = −196 °C.",
+      "puanlama": [
+        {
+          "olcut": "(a) 77 K'de telin direncinin sıfır olduğunu yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(b) Nedenini 77 K'in kritik sıcaklıktan (90 K) küçük olmasıyla açıklar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(c) Isıya dönüşen gücün sıfır olduğunu yazar (P = I²·R, R = 0).",
+          "puan": 1
+        },
+        {
+          "olcut": "(d) 77 K'i t = T − 273 ile −196 °C olarak bulur.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g12-modern-fizigin-super-iletkenler-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:meissner-ve-uygulamalar"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "12.6.3.1"
+      ],
+      "verified": true,
+      "stem": "Sıvı azotla soğutulmuş süper iletken bir diskin üstünde bir mıknatıs havada asılı duruyor. (a) Diskin mıknatısa uyguladığı kuvvet çeker mi iter mi? (b) Bu kuvvet hangi olaydan kaynaklanır? (c) Mıknatıs havada durgunken diskin kuvveti ile mıknatısın ağırlığı arasındaki ilişkiyi yazın. (d) Disk ısınıp kritik sıcaklığın üstüne çıkarsa mıknatısa ne olur? (e) (d)'deki sonucun nedenini yazın.",
+      "ornekYanit": "(a) İter. (b) Süper iletkenin manyetik alanı içinden dışlaması (Meissner olayı). (c) Diskin itme kuvveti mıknatısın ağırlığına eşittir; ikisi dengelenir. (d) Mıknatıs diske düşer. (e) Disk kritik sıcaklığın üstünde süper iletken olmaz ve manyetik alanı dışlamaz.",
+      "puanlama": [
+        {
+          "olcut": "(a) Diskin mıknatısı ittiğini yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(b) Kuvvetin kaynağının manyetik alanın dışlanması (Meissner olayı) olduğunu yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(c) İtme kuvvetinin mıknatısın ağırlığına eşit olduğunu (dengelediğini) yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(d) Mıknatısın diske düştüğünü yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(e) Nedenini, diskin kritik sıcaklığın üstünde süper iletkenliği kaybedip alanı dışlamaması olarak yazar.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g12-modern-fizigin-super-iletkenler-au3",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "12.6.3.2"
+      ],
+      "verified": true,
+      "stem": "Bir şehirde iki trafo merkezi arasındaki bakır kablonun direnci 0,04 Ω ve kablodan 500 A akım geçiyor. Kablo, aynı akımı taşıyan süper iletken bir kabloyla değiştiriliyor; yeni kablonun soğutma sistemi 6 kW güç harcıyor. (a) Bakır kabloda ısıya dönüşen gücü P = I²·R bağıntısını kullanarak bulun. (b) Süper iletken kabloda ısıya dönüşen güç ne kadardır? (c) Değişiklikle toplam harcanan güçte kaç kW azalma olur?",
+      "ornekYanit": "(a) P = I²·R = (500 A)² · 0,04 Ω = 10 000 W = 10 kW. (b) Süper iletken kabloda direnç sıfırdır; ısıya dönüşen güç sıfırdır. (c) Soğutma 6 kW harcadığı için azalma 10 kW − 6 kW = 4 kW'tır.",
+      "puanlama": [
+        {
+          "olcut": "(a) P = I²·R bağıntısını kullanır.",
+          "puan": 1
+        },
+        {
+          "olcut": "(a) Bakır kabloda ısıya dönüşen gücü 10 kW bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "(b) Süper iletken kabloda ısıya dönüşen gücün sıfır olduğunu yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(c) Soğutmanın 6 kW harcadığını hesaba katarak azalmayı 4 kW bulur.",
+          "puan": 2
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g12-modern-fizigin-super-iletkenler-au4",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.6.3.2"
+      ],
+      "verified": true,
+      "stem": "Süper iletkenlerin yaygın kullanımıyla ilgili şunları yazın: (a) Soğutmayla ilgili bir engeli. (b) Seramik süper iletkenlerin malzeme özelliğiyle ilgili bir engeli. (c) Oda sıcaklığında ve normal basınçta çalışan bir süper iletken bulunsaydı mümkün olacak iki şeyi.",
+      "ornekYanit": "(a) Süper iletkenler çok düşük sıcaklıkta çalışır; soğutma pahalıdır ve enerji ister. (b) Seramik süper iletkenler kırılgandır; bunlardan uzun ve esnek tel yapmak zordur. (c) Kayıpsız enerji iletimi ve ucuz manyetik kaldırma.",
+      "puanlama": [
+        {
+          "olcut": "(a) Çok düşük sıcaklık gerektiği için soğutmanın pahalı olduğunu ya da enerji istediğini yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(b) Seramik süper iletkenlerin kırılgan olup uzun ve esnek tel yapmanın zor olduğunu yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(c) Kayıpsız enerji iletiminin mümkün olacağını yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(c) Ucuz manyetik kaldırmanın mümkün olacağını yazar.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    }
+  ]
+}

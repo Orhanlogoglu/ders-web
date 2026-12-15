@@ -1540,5 +1540,105 @@
       "ilkSlayt": 15,
       "sonSlayt": 17
     }
+  ],
+  "g12-modern-fizigin-goruntuleme-teknolojileri": [
+    {
+      "alt": "rontgen-mr-ve-pet",
+      "ad": "Görüntülemenin öğeleri, elektromanyetik spektrum, röntgen, bilgisayarlı tomografi, MR ve PET",
+      "ilkSlayt": 0,
+      "sonSlayt": 7
+    },
+    {
+      "alt": "ultrason-sonar-ve-termal",
+      "ad": "Yankı ile uzaklık, ultrason, sonar, radar ve termal kamera",
+      "ilkSlayt": 8,
+      "sonSlayt": 13
+    },
+    {
+      "alt": "ozet-ve-yazili",
+      "ad": "LCD ve plazma ekran, deney, araştırma, özet ve yazılı sorular",
+      "ilkSlayt": 14,
+      "sonSlayt": 18
+    }
+  ],
+  "g12-modern-fizigin-yari-iletken-teknolojisi": [
+    {
+      "alt": "yari-iletken-diyot-transistor",
+      "ad": "İletken, yalıtkan ve yarı iletken, katkılama, diyot ve transistör",
+      "ilkSlayt": 0,
+      "sonSlayt": 8
+    },
+    {
+      "alt": "led-ve-gunes-pili",
+      "ad": "LED, kullanım alanları, güneş pili ve güneş panelinin gücü",
+      "ilkSlayt": 9,
+      "sonSlayt": 13
+    },
+    {
+      "alt": "ozet-ve-yazili",
+      "ad": "Güneş pili örnekleri, tasarım, güncel durum, özet ve yazılı sorular",
+      "ilkSlayt": 14,
+      "sonSlayt": 18
+    }
+  ],
+  "g12-modern-fizigin-super-iletkenler": [
+    {
+      "alt": "super-iletkenlik",
+      "ad": "Direnç ve sıcaklık, buluşun öyküsü, kritik sıcaklık, direncin sıfıra düşmesi ve sıcaklık ölçekleri",
+      "ilkSlayt": 0,
+      "sonSlayt": 6
+    },
+    {
+      "alt": "meissner-ve-uygulamalar",
+      "ad": "Meissner olayı, mıknatıs deneyi, manyetik kaldırmalı tren ve parçacık hızlandırıcıları",
+      "ilkSlayt": 7,
+      "sonSlayt": 12
+    },
+    {
+      "alt": "ozet-ve-yazili",
+      "ad": "Örnekler, sınırlar ve gelecek, özet ve yazılı sorular",
+      "ilkSlayt": 13,
+      "sonSlayt": 16
+    }
+  ],
+  "g12-modern-fizigin-nanoteknoloji": [
+    {
+      "alt": "nano-olcek-ve-nanoyapilar",
+      "ad": "SI ön ekleri, nano ölçek, nanobilim ve nanoteknoloji, doğal ve tasarlanmış nanoyapılar",
+      "ilkSlayt": 0,
+      "sonSlayt": 7
+    },
+    {
+      "alt": "yeni-ozellikler-ve-yuzey",
+      "ad": "Nano boyutta yeni özellikler, yüzey/hacim oranı ve örnekler",
+      "ilkSlayt": 8,
+      "sonSlayt": 12
+    },
+    {
+      "alt": "ozet-ve-yazili",
+      "ad": "Deney, nanomalzemelerin kullanımı, etkileri, özet ve yazılı sorular",
+      "ilkSlayt": 13,
+      "sonSlayt": 16
+    }
+  ],
+  "g12-modern-fizigin-laser-isinlari": [
+    {
+      "alt": "uyarilmis-isima",
+      "ad": "Soğurma, kendiliğinden ve uyarılmış ışıma, kısa tarih, foton enerjisi",
+      "ilkSlayt": 0,
+      "sonSlayt": 6
+    },
+    {
+      "alt": "laser-yapisi-ve-ozellikleri",
+      "ad": "Nüfus terslenmesi, LASER'in yapısı, simülasyon, özellikleri ve grafikler",
+      "ilkSlayt": 7,
+      "sonSlayt": 12
+    },
+    {
+      "alt": "ozet-ve-yazili",
+      "ad": "Uygulamalar, örnekler, özet ve yazılı sorular",
+      "ilkSlayt": 13,
+      "sonSlayt": 17
+    }
   ]
 }

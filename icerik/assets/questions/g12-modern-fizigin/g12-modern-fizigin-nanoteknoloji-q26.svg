@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 372" width="900" height="372" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="372" fill="#FFFFFF"/>
+<text x="230.0" y="78.6" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">Parçacık</text>
+<text x="660.0" y="78.6" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">Küp kenarı (nm)</text>
+<line x1="20" y1="108" x2="880" y2="108" stroke="#151B26" stroke-width="3"/>
+<text x="230.0" y="160.6" font-size="38" text-anchor="middle" fill="#151B26">A</text>
+<text x="660.0" y="160.6" font-size="38" text-anchor="middle" fill="#151B26">16</text>
+<line x1="20" y1="188" x2="880" y2="188" stroke="#4A5464" stroke-width="1.5"/>
+<text x="230.0" y="240.6" font-size="38" text-anchor="middle" fill="#151B26">B</text>
+<text x="660.0" y="240.6" font-size="38" text-anchor="middle" fill="#151B26">2</text>
+<line x1="20" y1="268" x2="880" y2="268" stroke="#4A5464" stroke-width="1.5"/>
+<text x="230.0" y="320.6" font-size="38" text-anchor="middle" fill="#151B26">C</text>
+<text x="660.0" y="320.6" font-size="38" text-anchor="middle" fill="#151B26">8</text>
+<line x1="440" y1="24" x2="440" y2="348" stroke="#4A5464" stroke-width="1.5"/>
+<rect x="20" y="24" width="860" height="324" fill="none" stroke="#151B26" stroke-width="3"/>
+</svg>

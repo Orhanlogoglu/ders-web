@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 502" width="1100" height="502" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="1100" height="502" fill="#FFFFFF"/>
+<text x="155.0" y="69.0" font-size="30" text-anchor="middle" fill="#151B26" font-weight="700">Doğal yapı</text>
+<text x="440.0" y="69.0" font-size="30" text-anchor="middle" fill="#151B26" font-weight="700">Nano özellik</text>
+<text x="840.0" y="69.0" font-size="30" text-anchor="middle" fill="#151B26" font-weight="700">Sonuç</text>
+<line x1="20" y1="94" x2="1090" y2="94" stroke="#151B26" stroke-width="3"/>
+<text x="155.0" y="152.0" font-size="30" text-anchor="middle" fill="#151B26">Nilüfer yaprağı</text>
+<text x="440.0" y="133.5" font-size="30" text-anchor="middle" fill="#151B26">Nano mum</text>
+<text x="440.0" y="170.5" font-size="30" text-anchor="middle" fill="#151B26">kristalleri</text>
+<text x="840.0" y="133.5" font-size="30" text-anchor="middle" fill="#151B26">Damla yuvarlanır,</text>
+<text x="840.0" y="170.5" font-size="30" text-anchor="middle" fill="#151B26">tozu alır</text>
+<line x1="20" y1="190" x2="1090" y2="190" stroke="#4A5464" stroke-width="1.5"/>
+<text x="155.0" y="248.0" font-size="30" text-anchor="middle" fill="#151B26">Geko ayağı</text>
+<text x="440.0" y="248.0" font-size="30" text-anchor="middle" fill="#151B26">Nano katmanlar</text>
+<text x="840.0" y="229.5" font-size="30" text-anchor="middle" fill="#151B26">Işığı belirli renkleri</text>
+<text x="840.0" y="266.5" font-size="30" text-anchor="middle" fill="#151B26">güçlendirecek yansıtır</text>
+<line x1="20" y1="286" x2="1090" y2="286" stroke="#4A5464" stroke-width="1.5"/>
+<text x="155.0" y="344.0" font-size="30" text-anchor="middle" fill="#151B26">Kelebek kanadı</text>
+<text x="440.0" y="344.0" font-size="30" text-anchor="middle" fill="#151B26">Nano katmanlar</text>
+<text x="840.0" y="325.5" font-size="30" text-anchor="middle" fill="#151B26">Işığı belirli renkleri</text>
+<text x="840.0" y="362.5" font-size="30" text-anchor="middle" fill="#151B26">güçlendirecek yansıtır</text>
+<line x1="20" y1="382" x2="1090" y2="382" stroke="#4A5464" stroke-width="1.5"/>
+<text x="155.0" y="440.0" font-size="30" text-anchor="middle" fill="#151B26">Örümcek ipeği</text>
+<text x="440.0" y="421.5" font-size="30" text-anchor="middle" fill="#151B26">Nano boyutlu</text>
+<text x="440.0" y="458.5" font-size="30" text-anchor="middle" fill="#151B26">yapı</text>
+<text x="840.0" y="421.5" font-size="30" text-anchor="middle" fill="#151B26">Ağırlığına göre çok</text>
+<text x="840.0" y="458.5" font-size="30" text-anchor="middle" fill="#151B26">sağlam ve esnek</text>
+<line x1="290" y1="24" x2="290" y2="478" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="590" y1="24" x2="590" y2="478" stroke="#4A5464" stroke-width="1.5"/>
+<rect x="20" y="24" width="1070" height="454" fill="none" stroke="#151B26" stroke-width="3"/>
+</svg>

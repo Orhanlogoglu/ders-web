@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="420" fill="#FFFFFF"/>
+<polygon points="70,130 94.5,105.5 164.5,105.5 140,130" fill="#CFE0FB" stroke="#151B26" stroke-width="3"/>
+<polygon points="140,130 164.5,105.5 164.5,175.5 140,200" fill="#A9C6F5" stroke="#151B26" stroke-width="3"/>
+<rect x="70" y="130" width="70" height="70" fill="#E8EFFC" stroke="#151B26" stroke-width="3"/>
+<text x="117.25" y="252" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">A</text>
+<text x="117.25" y="300" font-size="34" text-anchor="middle" fill="#151B26">a = 4 nm</text>
+<polygon points="360,110 402.0,68.0 522.0,68.0 480,110" fill="#CFE0FB" stroke="#151B26" stroke-width="3"/>
+<polygon points="480,110 522.0,68.0 522.0,188.0 480,230" fill="#A9C6F5" stroke="#151B26" stroke-width="3"/>
+<rect x="360" y="110" width="120" height="120" fill="#E8EFFC" stroke="#151B26" stroke-width="3"/>
+<text x="441.0" y="282" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">B</text>
+<text x="441.0" y="330" font-size="34" text-anchor="middle" fill="#151B26">a = 10 nm</text>
+<polygon points="660,92 719.5,32.50000000000001 889.5,32.50000000000001 830,92" fill="#CFE0FB" stroke="#151B26" stroke-width="3"/>
+<polygon points="830,92 889.5,32.50000000000001 889.5,202.5 830,262" fill="#A9C6F5" stroke="#151B26" stroke-width="3"/>
+<rect x="660" y="92" width="170" height="170" fill="#E8EFFC" stroke="#151B26" stroke-width="3"/>
+<text x="774.75" y="314" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">C</text>
+<text x="774.75" y="362" font-size="34" text-anchor="middle" fill="#151B26">a = 40 nm</text>
+<text x="450" y="402" font-size="26" text-anchor="middle" fill="#4A5464">Şekil ölçekli değildir.</text>
+</svg>

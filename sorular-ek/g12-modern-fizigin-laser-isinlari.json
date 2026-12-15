@@ -1,0 +1,262 @@
+{
+  "konu": "g12-modern-fizigin-laser-isinlari",
+  "sorular": [
+    {
+      "id": "g12-modern-fizigin-laser-isinlari-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g12-modern-fizigin-laser-isinlari-dy1",
+        "alt:uyarilmis-isima"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "12.6.5.1"
+      ],
+      "verified": true,
+      "story": "Deniz, soğurma, kendiliğinden ışıma ve uyarılmış ışıma konusunu çalışırken üç cümle yazıyor.",
+      "ifadeler": [
+        {
+          "ifade": "Uyarılmış ışımada bir foton girer, iki özdeş foton çıkar.",
+          "dogru": true,
+          "gerekce": "Uygun enerjili bir foton uyarılmış atomu tetikler; atom, gelen fotonla aynı enerji, yön ve fazda bir foton daha salar. Sonuçta iki özdeş foton ortaya çıkar."
+        },
+        {
+          "ifade": "Kendiliğinden ışımada salınan foton, uyarılmış atomu tetikleyen bir fotonla aynı yönde ve aynı fazda ilerler.",
+          "dogru": false,
+          "gerekce": "Kendiliğinden ışımada atomu tetikleyen bir foton yoktur; uyarılmış atom kendiliğinden alt seviyeye iner ve foton rastgele bir yönde ve zamanda çıkar. Aynı yön ve fazda foton salınması uyarılmış ışımanın özelliğidir."
+        },
+        {
+          "ifade": "Atomun yaydığı ya da soğurduğu fotonun enerjisi, atomun iki seviyesi arasındaki enerji farkına eşittir.",
+          "dogru": true,
+          "gerekce": "Foton enerjisi E(foton) = E(üst) − E(alt) bağıntısıyla seviye farkına eşittir; soğurmada da gelen fotonun enerjisi bu farka eşit olmalıdır."
+        }
+      ]
+    },
+    {
+      "id": "g12-modern-fizigin-laser-isinlari-dy2",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g12-modern-fizigin-laser-isinlari-dy2",
+        "alt:laser-yapisi-ve-ozellikleri"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.6.5.1",
+        "12.6.5.2"
+      ],
+      "verified": true,
+      "story": "Eda, bir LASER düzeneğinin parçalarını ve ışığın özelliklerini inceleyip üç yargı yazıyor.",
+      "ifadeler": [
+        {
+          "ifade": "Pompalama ile etkin ortamdaki atomların çoğu üst seviyeye çıkarılırsa nüfus terslenmesi oluşur.",
+          "dogru": true,
+          "gerekce": "Pompa ortama dışarıdan enerji verir; üst seviyedeki atom sayısı alttakinden fazla olunca buna nüfus terslenmesi denir."
+        },
+        {
+          "ifade": "LASER düzeneğindeki iki aynanın ikisi de tam yansıtıcıdır; ışın bu sayede dışarı çıkar.",
+          "dogru": false,
+          "gerekce": "Aynalardan biri tam yansıtıcı, öbürü yarı geçirgendir. Işın, yarı geçirgen aynadan geçen kısımdır; iki ayna da tam yansıtıcı olsaydı ışın dışarı çıkamazdı."
+        },
+        {
+          "ifade": "LASER ışını uzaklaştıkça el fenerinin ışığı gibi hızla genişler.",
+          "dogru": false,
+          "gerekce": "LASER ışını yönlü ve paraleldir; çok az açılır ve uzak bir yere küçük bir nokta olarak ulaşır. Hızla genişleyen, el fenerinin ışığıdır."
+        }
+      ]
+    },
+    {
+      "id": "g12-modern-fizigin-laser-isinlari-dy3",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g12-modern-fizigin-laser-isinlari-dy3",
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.6.5.2"
+      ],
+      "verified": true,
+      "story": "Bir okulun bilim fuarında LASER panosuna üç cümle yazılıyor.",
+      "ifadeler": [
+        {
+          "ifade": "Fiber optik kablolarda veri, LASER ışığı atmalarıyla taşınabilir.",
+          "dogru": true,
+          "gerekce": "LASER ışığı tek renkli ve yönlü olduğundan lif içinde az dağılarak uzaklara gider; veri ışık atmalarıyla taşınır."
+        },
+        {
+          "ifade": "LASER ile kesmede bıçak gibi kesici uç aşınır; bu yüzden kesici uç sık sık değiştirilmelidir.",
+          "dogru": false,
+          "gerekce": "LASER ile kesmede ışın parçaya dokunmaz; bu yüzden bıçak gibi aşınma olmaz. Aşınan kesici uç, mekanik kesmenin sorunudur."
+        },
+        {
+          "ifade": "Barkod okuyucu, inşaatta uzaklık ölçen cihaz ve metal kesme makinesi LASER ışığından yararlanır.",
+          "dogru": true,
+          "gerekce": "Slaytlarda sayılan günlük hayat, ölçme ve sanayi uygulamalarının üçü de LASER ışığı kullanır."
+        }
+      ]
+    },
+    {
+      "id": "g12-modern-fizigin-laser-isinlari-dy4",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "12.6.5.1",
+        "12.6.5.2"
+      ],
+      "verified": true,
+      "ifade": "Akkor lambanın ışığı da LASER ışığı gibi tek renklidir; çünkü sıcak telin atomları hep aynı iki seviye arasında geçiş yapar.",
+      "dogru": false,
+      "gerekce": "Akkor lambada sıcak teldeki sayısız atom çok farklı enerjilerde, rastgele ışık yayar; bu yüzden ışık geniş spektrumlu, beyazdır. Fotonların hep aynı iki seviye arasındaki geçişten doğması LASER'in özelliğidir."
+    },
+    {
+      "id": "g12-modern-fizigin-laser-isinlari-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:uyarilmis-isima"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.6.5.1"
+      ],
+      "verified": true,
+      "stem": "Bir etkin ortamdaki atomun üst düzeyinin enerjisi 2,4 eV, alt düzeyinin enerjisi 1,2 eV'tur. Üst düzeydeki atom, enerjisi bu düzeyler arasındaki farka eşit bir fotonla tetiklenerek uyarılmış ışıma yapıyor. (a) Salınan fotonun enerjisi kaç eV'tur? (b) Atomu tetikleyen fotonun enerjisi kaç eV'tur? (c) Atom tek bir fotonla tetiklendiğine göre olaydan sonra ortamda kaç foton bulunur? (d) Bu fotonlar enerjinin dışında hangi iki bakımdan daha özdeştir?",
+      "ornekYanit": "(a) E(foton) = 2,4 − 1,2 = 1,2 eV. (b) Tetikleyen foton da seviye farkına eşit olmalıdır: 1,2 eV. (c) Bir foton girer, iki özdeş foton çıkar; ortamda 2 foton bulunur. (d) İki foton aynı yönde ve aynı fazda ilerler.",
+      "puanlama": [
+        {
+          "olcut": "(a) Salınan fotonun enerjisini seviye farkından 1,2 eV olarak bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "(b) Tetikleyen fotonun enerjisinin de 1,2 eV olduğunu yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(c) Olaydan sonra ortamda 2 foton bulunduğunu yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(d) Fotonların aynı yönde ve aynı fazda olduğunu yazar.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "2.4-1.2",
+        "expected": 1.2
+      }
+    },
+    {
+      "id": "g12-modern-fizigin-laser-isinlari-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:laser-yapisi-ve-ozellikleri"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.6.5.1"
+      ],
+      "verified": true,
+      "stem": "Bir LASER düzeneğinde etkin ortamın iki yanında aynalar bulunuyor; aynalardan biri tam yansıtıcı, öbürü yarı geçirgendir. Pompa çok zayıf çalıştırılırsa atomların çoğu temel hâlde kalır. (a) Bu durumda ortama giren uygun enerjili fotonlara ne olur? (b) LASER ışını oluşur mu? (c) Pompa yeterince güçlendirilirse ortamda hangi durum oluşur ve bu durumda üst ve alt seviyedeki atom sayıları nasıl karşılaştırılır? (d) Bu durumda ortamdaki foton sayısına ne olur?",
+      "ornekYanit": "(a) Atomların çoğu temel hâlde olduğundan fotonlar çoğunlukla soğurulur. (b) LASER ışını oluşmaz. (c) Nüfus terslenmesi oluşur: üst seviyedeki atom sayısı alt seviyedekinden fazladır. (d) Fotonlar uyarılmış ışımaya yol açar; foton sayısı çığ gibi artar.",
+      "puanlama": [
+        {
+          "olcut": "(a) Fotonların çoğunlukla soğurulduğunu yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(b) LASER ışınının oluşmadığını yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(c) Oluşan durumun nüfus terslenmesi, yani üst seviyedeki atom sayısının alttakinden fazla olması olduğunu yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(d) Foton sayısının uyarılmış ışıma ile çığ gibi arttığını yazar.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g12-modern-fizigin-laser-isinlari-au3",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.6.5.2"
+      ],
+      "verified": true,
+      "stem": "LASER ışığı metal levha kesmede, LASER metreyle uzaklık ölçmede ve fiber optik iletişimde kullanılır. (a) Metal kesmede ışığın hangi özelliğinden yararlanılır? (b) LASER metrede ışığın hangi özelliğinden yararlanılır? (c) Fiber optik iletişimde ışığın lif içinde az dağılması için ışığın hangi iki özelliği gerekir? (d) Bu özelliklerin hepsinin ortak kaynağı hangi olaydır?",
+      "ornekYanit": "(a) Işığın yoğun olması: enerji küçük bir alanda toplanır. (b) Işığın yönlü ve paralel olması. (c) Işığın tek renkli ve yönlü olması. (d) Uyarılmış ışımanın ürettiği özdeş fotonlar.",
+      "puanlama": [
+        {
+          "olcut": "(a) Metal kesmede ışığın yoğun olduğunu yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(b) LASER metrede ışığın yönlü ve paralel olduğunu yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(c) Fiber optik iletişimde ışığın tek renkli olması gerektiğini yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(c) Fiber optik iletişimde ışığın yönlü olması gerektiğini yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(d) Ortak kaynağı uyarılmış ışımanın ürettiği özdeş fotonlar olarak yazar.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g12-modern-fizigin-laser-isinlari-au4",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "12.6.5.1",
+        "12.6.5.2"
+      ],
+      "verified": true,
+      "stem": "Akkor lamba beyaz ışık verir; helyum–neon LASER'i çoğunlukla tek renkli ışık verir. (a) Akkor lambanın ışığı neden birçok rengin karışımıdır? (b) LASER ışığı neden tek renklidir? Bu LASER'in etkin ortamı, iki seviyesi arasındaki fark daha küçük olan başka bir maddeyle değiştiriliyor; düzeneğin diğer parçaları değiştirilmiyor. (c) Salınan fotonların enerjisi nasıl değişir? (d) Bu değişiklikten sonra LASER ışığının rengi için ne söylenebilir?",
+      "ornekYanit": "(a) Sıcak teldeki sayısız atom çok farklı enerjilerde, rastgele ışık yayar. (b) Fotonların hepsi aynı iki seviye arasındaki geçişten doğar; E(foton) = E(üst) − E(alt) hep aynıdır. (c) Seviye farkı küçüldüğünden foton enerjisi azalır. (d) Foton enerjisi değiştiği için ışığın rengi de değişir.",
+      "puanlama": [
+        {
+          "olcut": "(a) Lambada sıcak teldeki sayısız atomun çok farklı enerjilerde, rastgele ışık yaydığını yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(b) LASER fotonlarının hep aynı iki seviye arasındaki geçişten doğduğunu, bu yüzden enerjilerinin aynı olduğunu yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(c) Foton enerjisinin azaldığını yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(d) Işığın renginin değiştiğini yazar.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    }
+  ]
+}

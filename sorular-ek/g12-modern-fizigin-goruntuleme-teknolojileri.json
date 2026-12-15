@@ -1,0 +1,267 @@
+{
+  "konu": "g12-modern-fizigin-goruntuleme-teknolojileri",
+  "sorular": [
+    {
+      "id": "g12-modern-fizigin-goruntuleme-teknolojileri-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g12-modern-fizigin-goruntuleme-teknolojileri-dy1",
+        "alt:rontgen-mr-ve-pet"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.6.1.1"
+      ],
+      "verified": true,
+      "story": "Gökhan, bir tıp dergisinde MR, bilgisayarlı tomografi ve PET cihazlarını karşılaştıran bir yazı okuyor ve yazıdaki cümleleri sınıfa soruyor.",
+      "ifadeler": [
+        {
+          "ifade": "MR çekimi sırasında hasta iyonlaştırıcı X ışınlarına maruz kalır.",
+          "dogru": false,
+          "gerekce": "MR güçlü manyetik alan ve radyo dalgaları kullanır ve iyonlaştırıcı değildir; X ışınını röntgen ve bilgisayarlı tomografi kullanır."
+        },
+        {
+          "ifade": "Bilgisayarlı tomografide kaynak ve dedektörler hastanın çevresinde döner; bilgisayar birçok yönden alınan ölçümlerle kesit görüntüleri oluşturur.",
+          "dogru": true,
+          "gerekce": "Tomografide ölçümler birçok yönden alınır ve bilgisayar bunları birleştirerek vücudun kesit (dilim) görüntülerini oluşturur."
+        },
+        {
+          "ifade": "PET görüntüsünde, hastaya verilen işaretli maddeden çıkan pozitron bir elektronla yok olurken oluşan gama ışınları algılanır.",
+          "dogru": true,
+          "gerekce": "İşaretli maddedeki radyoaktif çekirdek pozitron yayar; pozitron elektronla karşılaşınca ikisi yok olur ve zıt yönlere giden iki gama ışını çıkar, halka biçimli dedektörler bunları algılar."
+        }
+      ]
+    },
+    {
+      "id": "g12-modern-fizigin-goruntuleme-teknolojileri-dy2",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g12-modern-fizigin-goruntuleme-teknolojileri-dy2",
+        "alt:ultrason-sonar-ve-termal"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.6.1.1"
+      ],
+      "verified": true,
+      "story": "Ayşe, yankıdan yararlanan cihazları inceliyor. Bu cihazlarda dalganın ortamdaki sürati her yerde aynı kabul ediliyor ve sınıf arkadaşlarına üç ifade okuyor.",
+      "ifadeler": [
+        {
+          "ifade": "Ultrasonda yankısı daha geç dönen doku sınırı, proba daha uzaktır.",
+          "dogru": true,
+          "gerekce": "Sürat aynı olduğundan yankının dönme süresi gidip gelinen yolla orantılıdır; geç dönen yankı daha uzaktaki sınırdan gelir."
+        },
+        {
+          "ifade": "Radar da ultrason gibi mekanik dalga kullanır.",
+          "dogru": false,
+          "gerekce": "Radar radyo dalgası (mikrodalga) kullanır ve bu dalga elektromanyetiktir; ultrason ise mekanik bir dalga olan ses dalgasını kullanır."
+        },
+        {
+          "ifade": "Sonarda bir yüzeyin yankısı başka bir yüzeyin yankısından iki kat geç dönüyorsa o yüzey iki kat uzaktadır.",
+          "dogru": true,
+          "gerekce": "Süre yolla orantılı olduğundan (*d* = *v*·*t* / 2) iki kat geç dönen yankı iki kat uzaktaki yüzeyden gelir."
+        }
+      ]
+    },
+    {
+      "id": "g12-modern-fizigin-goruntuleme-teknolojileri-dy3",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g12-modern-fizigin-goruntuleme-teknolojileri-dy3",
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.6.1.2"
+      ],
+      "verified": true,
+      "story": "Mert, LCD ve plazma ekranları karşılaştıran bir etkinlik yürütüyor ve öğrencilerden aşağıdaki ifadeleri değerlendirmelerini istiyor.",
+      "ifadeler": [
+        {
+          "ifade": "LCD ekranda her piksel kendi ışığını üretir; bu yüzden arka aydınlatma gerekmez.",
+          "dogru": false,
+          "gerekce": "LCD'de ışığı arka aydınlatma verir; sıvı kristaller ışık üretmez, yalnızca süzer. Her hücresi kendi ışığını üreten ekran plazma ekrandır."
+        },
+        {
+          "ifade": "Plazma ekranda gazın yaydığı morötesi ışık, hücrenin iç yüzeyindeki fosfora çarpınca fosfor görünür ışık yayar.",
+          "dogru": true,
+          "gerekce": "Gerilimle iyonlaşan gazdaki uyarılmış atomlar morötesi ışık yayar; bu ışık fosfor kaplamaya çarpınca fosfor kırmızı, yeşil ya da mavi ışık yayar."
+        },
+        {
+          "ifade": "LCD'de gerilim uygulanan pikselde sıvı kristaller ışığın titreşim doğrultusunu 90° döndürür ve piksel aydınlık olur.",
+          "dogru": false,
+          "gerekce": "Gerilim yokken moleküller ışığın doğrultusunu 90° döndürür ve piksel aydınlıktır; gerilim uygulanınca moleküller ışığı döndürmez, ışık ikinci kutuplayıcıdan geçemez ve piksel karanlık olur."
+        }
+      ]
+    },
+    {
+      "id": "g12-modern-fizigin-goruntuleme-teknolojileri-dy4",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.6.1.1"
+      ],
+      "verified": true,
+      "ifade": "Röntgen, MR ve ultrasonun üçü de iyonlaştırıcı olmayan ışıma ya da dalga kullanır.",
+      "dogru": false,
+      "gerekce": "MR (manyetik alan ve radyo dalgası) ve ultrason (ses dalgası) iyonlaştırıcı değildir; ama röntgen iyonlaştırıcı olan X ışınlarını kullanır."
+    },
+    {
+      "id": "g12-modern-fizigin-goruntuleme-teknolojileri-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:rontgen-mr-ve-pet"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.6.1.1"
+      ],
+      "verified": true,
+      "stem": "Bilgisayarlı tomografi ve MR görüntülemeyi karşılaştırınız. (a) Tomografide görüntü hangi ışınla oluşturulur? (b) MR'da hangi alan ve hangi dalga kullanılır? (c) MR görüntüsünde sinyali ağırlıklı olarak hangi atomun çekirdekleri verir? (d) İki yöntemden hangisi iyonlaştırıcı ışıma kullanır?",
+      "ornekYanit": "(a) X ışınıyla. (b) Güçlü bir manyetik alan ve radyo dalgası kullanılır. (c) Vücuttaki sudaki hidrojen atomlarının çekirdekleri sinyali verir. (d) Tomografi iyonlaştırıcı ışıma (X ışını) kullanır; MR kullanmaz.",
+      "puanlama": [
+        {
+          "olcut": "(a) Tomografide görüntünün X ışınıyla oluşturulduğunu yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(b) MR'da güçlü bir manyetik alan kullanıldığını yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(b) MR'da radyo dalgası kullanıldığını yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(c) Sinyali hidrojen çekirdeklerinin verdiğini yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(d) İyonlaştırıcı ışıma kullanan yöntemin tomografi olduğunu yazar.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g12-modern-fizigin-goruntuleme-teknolojileri-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ultrason-sonar-ve-termal"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "12.6.1.1"
+      ],
+      "verified": true,
+      "stem": "Bir araştırma gemisinin sonarı deniz dibine kısa bir ses atması gönderiyor; ses suda her yerde aynı süratle yayılıyor kabul edilsin. Birinci ölçümde yankı 50 ms'de, gemi başka bir noktaya geçtikten sonraki ikinci ölçümde 150 ms'de geri dönüyor. (a) İkinci ölçümde dip, birinci ölçümdekine göre kaç kat daha uzaktır? (b) Bu sonucun dayandığı ilişkiyi *d* = *v*·*t* / 2 bağıntısı ile açıklayınız. (c) Aynı uzaklıkta sesin sürati daha büyük olan bir ortamda yankı süresi nasıl olur ve nedeni nedir?",
+      "ornekYanit": "(a) Süre 150 ms / 50 ms = 3 kat arttığından dip 3 kat daha uzaktır. (b) *v* sabit olduğundan *d* = *v*·*t* / 2 bağıntısına göre uzaklık yankı süresiyle doğru orantılıdır. (c) *t* = 2*d* / *v* olduğundan sürat büyükse yankı süresi kısalır.",
+      "puanlama": [
+        {
+          "olcut": "(a) İkinci ölçümde dibin 3 kat daha uzak olduğunu bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "(b) Sürat sabit olduğundan uzaklığın yankı süresiyle doğru orantılı olduğunu yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(c) Sürat daha büyük ortamda yankı süresinin kısaldığını yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(c) Nedenini, aynı yolun daha büyük süratle daha kısa sürede alınması ya da *t* = 2*d* / *v* ile açıklar.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "150/50",
+        "expected": 3
+      }
+    },
+    {
+      "id": "g12-modern-fizigin-goruntuleme-teknolojileri-au3",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "12.6.1.2"
+      ],
+      "verified": true,
+      "stem": "Bir LCD pikselinde arka aydınlatmanın ışığı birinci kutuplayıcıdan, sıvı kristal katmanından ve birinciye dik olan ikinci kutuplayıcıdan geçer. (a) Gerilim uygulanmadığında piksel neden aydınlık görünür? (b) Gerilim uygulandığında piksel neden karanlık görünür? (c) Plazma ekranın, görüntüyü oluşturan ışığı elde etme bakımından LCD'den farkı nedir?",
+      "ornekYanit": "(a) Gerilim yokken sıvı kristal molekülleri ışığın titreşim doğrultusunu 90° döndürür; bu yüzden ışık ikinci kutuplayıcıdan geçer. (b) Gerilim uygulanınca moleküller elektrik alan doğrultusunda dizilir ve ışığın doğrultusunu döndürmez; ışık ikinci kutuplayıcıdan geçemez. (c) Plazma ekranda her hücre kendi ışığını üretir; LCD'de ışığı arka aydınlatma verir.",
+      "puanlama": [
+        {
+          "olcut": "(a) Sıvı kristal moleküllerinin ışığın titreşim doğrultusunu 90° döndürdüğünü yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(a) Bu yüzden ışığın ikinci kutuplayıcıdan geçtiğini yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(b) Moleküllerin elektrik alan doğrultusunda dizilip ışığın doğrultusunu döndürmediğini yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(b) Işığın ikinci kutuplayıcıdan geçemediğini yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(c) Plazma ekranda her hücrenin kendi ışığını ürettiğini yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(c) LCD'de ışığı arka aydınlatmanın verdiğini yazar.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g12-modern-fizigin-goruntuleme-teknolojileri-au4",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "12.6.1.1"
+      ],
+      "verified": true,
+      "stem": "Bir sağlık merkezinde tümörlerin etkin bölgelerini görmek için PET, hamile bir hastada bebeği izlemek için ultrason kullanılıyor. (a) PET'te hastaya verilen işaretli madde vücutta hangi hücrelerde toplanır? (b) PET cihazının algıladığı ışıma nedir? (c) PET görüntüsü organın yapısını mı, işleyişini mi gösterir? (d) Ultrasonun hamilelikte uygun bir yöntem olmasının nedenini yazınız.",
+      "ornekYanit": "(a) En çok glikoz kullanan, yani en etkin hücrelerde (ör. tümörlerde). (b) Pozitron–elektron yok olmasıyla çıkan gama ışınları. (c) Organın işleyişini gösterir. (d) Ultrason iyonlaştırıcı olmayan ses dalgası kullanır.",
+      "puanlama": [
+        {
+          "olcut": "(a) İşaretli maddenin en çok glikoz kullanan (en etkin) hücrelerde toplandığını yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(b) PET'in gama ışınını algıladığını yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(c) PET görüntüsünün organın işleyişini gösterdiğini yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(d) Ultrasonun iyonlaştırıcı olmayan bir dalga (ses dalgası) kullandığını yazar.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    }
+  ]
+}
