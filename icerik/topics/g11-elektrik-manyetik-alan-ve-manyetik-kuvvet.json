@@ -26,6 +26,44 @@
     },
     {
       "type": "steps",
+      "title": "Maddelerin manyetik özellikleri",
+      "steps": [
+        "Dış alan yok: ferromanyetikte iğneler bölgelerde hizalı; paramanyetikte rastgele; diyamanyetikte iğne yok.",
+        "Dış alan açılır (mor oklar): ferro güçlü çekilir, para çok zayıf çekilir, dia alana zıt küçük momentle itilir.",
+        "Alan kalkınca ferromanyetik kısmen hizalı kalır (kalıcı mıknatıs); diğerleri eski hâline döner.",
+        "Demir, nikel, kobalt güçlü çekilir; alüminyum, platin zayıf çekilir; bizmut, bakır, su itilir.",
+        "Güçlü çekilir, zayıf çekilir, zayıf itilir. Elektromıknatıs ve transformatör çekirdeği ferromanyetiktir."
+      ],
+      "webScene": {
+        "scene": "magneticMaterials",
+        "beats": [
+          {
+            "phase": "noField",
+            "caption": "Dış alan yok: ferromanyetikte iğneler bölgelerde hizalı; paramanyetikte rastgele; diyamanyetikte iğne yok."
+          },
+          {
+            "phase": "fieldOn",
+            "caption": "Dış alan açılır (mor oklar): ferro güçlü çekilir, para çok zayıf çekilir, dia alana zıt küçük momentle itilir."
+          },
+          {
+            "phase": "fieldOff",
+            "caption": "Alan kalkınca ferromanyetik kısmen hizalı kalır (kalıcı mıknatıs); diğerleri eski hâline döner."
+          },
+          {
+            "phase": "examples",
+            "caption": "Demir, nikel, kobalt güçlü çekilir; alüminyum, platin zayıf çekilir; bizmut, bakır, su itilir."
+          },
+          {
+            "phase": "summary",
+            "caption": "Güçlü çekilir, zayıf çekilir, zayıf itilir. Elektromıknatıs ve transformatör çekirdeği ferromanyetiktir."
+          }
+        ],
+        "start": {}
+      },
+      "enrichment": true
+    },
+    {
+      "type": "steps",
       "title": "Hatırlayalım: elektriksel alan",
       "recallFrom": [
         "g11-elektrik-elektriksel-kuvvet",
@@ -48,6 +86,38 @@
         "**Dünya:** Dev bir çubuk mıknatıs gibidir; coğrafi kuzeye yakın ucu S kutbudur, pusulanın N ucunu çeker.",
         "**Alan büyüklüğü:** Dünya'nın alanı kutuplar yakınında ekvatordakinin yaklaşık iki katıdır."
       ]
+    },
+    {
+      "type": "steps",
+      "title": "Sürtünmeyle mıknatıslanma",
+      "steps": [
+        "Çelik iğnede küçük mıknatıs bölgeleri gelişigüzel dizilidir; iğne mıknatıs değildir.",
+        "Mıknatısın aynı kutbu iğne boyunca hep aynı yönde sürtülür; geri dönüşte havadan götürülür.",
+        "Bölgeler aynı yöne dizilir: iğne mıknatıs olur; sürtmenin bittiği uç, kullanılan kutbun zıttıdır.",
+        "Pusulanın N ucu iğnenin S ucuna çekilir, N ucundan itilir: iğne artık bir mıknatıstır."
+      ],
+      "webScene": {
+        "scene": "rubMagnetize",
+        "beats": [
+          {
+            "phase": "needle",
+            "caption": "Çelik iğnede küçük mıknatıs bölgeleri gelişigüzel dizilidir; iğne mıknatıs değildir."
+          },
+          {
+            "phase": "rub",
+            "caption": "Mıknatısın aynı kutbu iğne boyunca hep aynı yönde sürtülür; geri dönüşte havadan götürülür."
+          },
+          {
+            "phase": "magnet",
+            "caption": "Bölgeler aynı yöne dizilir: iğne mıknatıs olur; sürtmenin bittiği uç, kullanılan kutbun zıttıdır."
+          },
+          {
+            "phase": "compass",
+            "caption": "Pusulanın N ucu iğnenin S ucuna çekilir, N ucundan itilir: iğne artık bir mıknatıstır."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
@@ -219,6 +289,22 @@
     },
     {
       "type": "steps",
+      "title": "Deney: birden çok telin bileşke alanı",
+      "lead": "Önce tahmin edin: iki telin alanları bir noktada nasıl birleşir? Sonra akımları ve P noktasını değiştirin.",
+      "steps": [
+        "**Düzenek:** Sayfaya dik 2 ya da 3 düz tel; her telin akımı ve yönü ayrı ayarlanır, P noktasına pusula konur.",
+        "**Her telin alanı:** *B* = 2*k*·*I* / *d*; yönü sağ el kuralıyla telin çevresine teğettir.",
+        "**Bileşke:** Alanlar vektör olarak (uç uca) toplanır; yön ve büyüklük P'de okunur.",
+        "**Kayıt:** Deney modunda iki telin tam ortasındaki alan ölçülür; *B*–*I*₂, *B*–*I*₁ ve *B*–1/*d* grafikleri çizilir.",
+        "**Hipotezi sınama:** Eşit ve aynı yönlü akımlarda ortada alan kaç olur? Zıt yönlü akımlarda?"
+      ],
+      "webSim": {
+        "simulation": "multiWireLab",
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
       "title": "Çembersel telin manyetik alanı",
       "steps": [
         "Akım geçen çembersel tel (önden görünüş): akım saat yönünün tersine, merkezde alan okuyucuya (⊙).",
@@ -285,6 +371,56 @@
         "Alan akımla ve sarım sayısıyla doğru, yarıçapla ters orantılıdır.",
         "Sağ el kuralı: Dört parmak akım yönünde kıvrılırsa başparmak merkezdeki alanın yönünü gösterir."
       ],
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Deney: çember yayının merkezindeki alan",
+      "lead": "Önce tahmin edin: yarım çemberin merkezindeki alan, tam çemberinkinin kaçta kaçıdır? Sonra ölçün.",
+      "steps": [
+        "**Düzenek:** *α* açılı bir çember yayı; manyetik alan ölçer çemberin merkezine konur.",
+        "**Bağımsız değişkenler:** Akım, sarım sayısı, yarıçap ve yay açısı *α* tek tek değiştirilir; diğerleri sabit tutulur.",
+        "**Bağımlı değişken:** Merkezdeki manyetik alan (μT).",
+        "**Kayıt:** Ölçümler tabloya yazılır; *B*–*α*, *B*–*I*, *B*–*N* ve *B*–1/*r* grafikleri çizilir.",
+        "**Hipotezi sınama:** *α* = 180° ve *α* = 360° için alanları karşılaştırın."
+      ],
+      "webSim": {
+        "simulation": "arcFieldLab",
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "formula",
+      "title": "Çember yayının merkezindeki alan",
+      "formula": "*B* = 2π·*k*·*N*·*I* / *r* · *α*/360",
+      "notes": [
+        "*B*: yayın merkezindeki manyetik alan (T)",
+        "*α*: yayın merkez açısı (°); 180° yarım çember, 360° tam çember",
+        "*N*: sarım sayısı",
+        "*I*: telden geçen akım (A)",
+        "*r*: çemberin yarıçapı (m)",
+        "*k*: manyetik alan katsayısı (10⁻⁷ N/A²)",
+        "Alan yay açısıyla doğru orantılıdır: yarım çemberde alan, tam çemberinkinin yarısıdır.",
+        "Yayın uçlarındaki merkeze doğru uzanan düz parçalar merkezde alan oluşturmaz."
+      ],
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Deney: düz tel ve çembersel tel birlikte",
+      "lead": "Önce tahmin edin: çemberin ve düz telin merkezdeki alanları ne zaman toplanır, ne zaman çıkarılır? Sonra ölçün.",
+      "steps": [
+        "**Düzenek:** Çember ve düz tel aynı düzlemdedir; alan ölçer çemberin merkezindedir.",
+        "**Alanların yönü:** İkisi de çember düzlemine diktir: okuyucuya (⊙) ya da sayfaya (⊗).",
+        "**Bileşke:** Aynı yönlü alanlar toplanır, zıt yönlüler çıkarılır: *B* = *B*₁ ± *B*₂.",
+        "**Kayıt:** Ölçümler tabloya yazılır; *B*–*I*₂, *B*–*I*₁, *B*–1/*d* ve *B*–1/*r* grafikleri çizilir.",
+        "**Hipotezi sınama:** Merkezdeki bileşke alanı sıfır yapan akım hangi yönde ve kaç amperdir?"
+      ],
+      "webSim": {
+        "simulation": "wireLoopLab",
+        "start": {}
+      },
       "beyondProgram": true
     },
     {
@@ -356,6 +492,22 @@
         "Alan sarım sayısı ve akımla doğru, makaranın boyuyla ters orantılıdır.",
         "Makaranın içine demir çekirdek konursa alan çok büyür: elektromıknatıs."
       ]
+    },
+    {
+      "type": "steps",
+      "title": "Deney: pil, reosta ve akım makarası",
+      "lead": "Önce tahmin edin: reostanın direncini artırınca makaranın merkezindeki alan nasıl değişir? Sonra ölçün.",
+      "steps": [
+        "**Düzenek:** Pil (*ε*, *r*), reosta (*R*) ve makara seri bağlıdır; alan ölçer makaranın ekseninde durur.",
+        "**Akım:** *I* = *ε* / (*R* + *r*); akım değişince makaranın alanı da değişir.",
+        "**Bağımsız değişkenler:** Pilin emk'sı, iç direnç, reostanın direnci, sarım sayısı ve makaranın boyu.",
+        "**Kayıt:** Ölçümler tabloya yazılır; *R*–*I*, *I*–*B*, *ε*–*B* ve *N*–*B* grafikleri çizilir.",
+        "**Hipotezi sınama:** Reostanın direnci 2 katına çıkınca akım ve alan ne olur? Pil ters bağlanınca?"
+      ],
+      "webSim": {
+        "simulation": "coilBatteryLab",
+        "start": {}
+      }
     },
     {
       "type": "steps",
@@ -496,6 +648,71 @@
     },
     {
       "type": "steps",
+      "title": "Manyetik alanda akım geçen halka",
+      "steps": [
+        "Halka düzgün alana dik (⊗), akım saat yönünün tersine: her parçada kuvvet halkanın içine doğrudur.",
+        "Akım saat yönüne dönünce her parçadaki kuvvet dışarı yönelir: halka gerilir.",
+        "Alan da ters çevrilip ⊙ olunca kuvvet yine içe döner: halka sıkışır.",
+        "Karşılıklı parçaların kuvvetleri eşit ve zıt: düzgün alanda net kuvvet sıfırdır, halka kaymaz."
+      ],
+      "webScene": {
+        "scene": "loopForce",
+        "beats": [
+          {
+            "phase": "rule",
+            "caption": "Halka düzgün alana dik (⊗), akım saat yönünün tersine: her parçada kuvvet halkanın içine doğrudur."
+          },
+          {
+            "phase": "reverseI",
+            "caption": "Akım saat yönüne dönünce her parçadaki kuvvet dışarı yönelir: halka gerilir."
+          },
+          {
+            "phase": "reverseB",
+            "caption": "Alan da ters çevrilip ⊙ olunca kuvvet yine içe döner: halka sıkışır."
+          },
+          {
+            "phase": "net",
+            "caption": "Karşılıklı parçaların kuvvetleri eşit ve zıt: düzgün alanda net kuvvet sıfırdır, halka kaymaz."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Proton, nötron ve elektron alanda",
+      "steps": [
+        "Proton, nötron ve elektron aynı hızla, sayfaya giren (⊗) düzgün manyetik alana dik girer.",
+        "Proton yukarı, elektron aşağı sapar; nötron doğrultusunu korur. Çizim ölçeksiz: elektronun çemberi çok dar.",
+        "Sağ el: başparmak *v*, parmaklar *B*, avuç içi *F* (artı yük). Eksi yükte kuvvet ters yöndedir.",
+        "*F* = *q*·*v*·*B*: proton ve elektron zıt yönde sapar; nötronda *q* = 0 olduğundan *F* = 0."
+      ],
+      "webScene": {
+        "scene": "chargedParticles",
+        "beats": [
+          {
+            "phase": "enter",
+            "caption": "Proton, nötron ve elektron aynı hızla, sayfaya giren (⊗) düzgün manyetik alana dik girer."
+          },
+          {
+            "phase": "deflect",
+            "caption": "Proton yukarı, elektron aşağı sapar; nötron doğrultusunu korur. Çizim ölçeksiz: elektronun çemberi çok dar."
+          },
+          {
+            "phase": "rule",
+            "caption": "Sağ el: başparmak *v*, parmaklar *B*, avuç içi *F* (artı yük). Eksi yükte kuvvet ters yöndedir."
+          },
+          {
+            "phase": "compare",
+            "caption": "*F* = *q*·*v*·*B*: proton ve elektron zıt yönde sapar; nötronda *q* = 0 olduğundan *F* = 0."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
       "title": "Hareketli yüklü parçacık: Lorentz kuvveti",
       "steps": [
         "Hız alana dik: kuvvet hıza ve alana dik, merkezcil. Artı yük alan ⊗ iken saat yönünün tersine çember çizer.",
@@ -550,6 +767,23 @@
       }
     },
     {
+      "type": "steps",
+      "title": "Deney: hız seçici (elektrik ve manyetik alan birlikte)",
+      "beyondProgram": true,
+      "lead": "Önce tahmin edin: elektrik ve manyetik kuvvet zıt yönlüyse parçacık hangi hızda sapmadan geçer? Hız bundan büyük ya da küçük olursa nereye sapar? Sonra ölçün.",
+      "steps": [
+        "**Düzenek:** Levhalar arasında düzgün elektrik alan *E*, aynı bölgede sayfaya giren manyetik alan *B*; parçacık ikisine dik girer.",
+        "**Kuvvetler:** Elektrik kuvveti *q*·*E* ve manyetik kuvvet *q*·*v*·*B* zıt yönlüdür.",
+        "**Bağımsız değişkenler:** Hız *v*, elektrik alan *E*, manyetik alan *B* ve yükün işareti ayrı ayrı değiştirilir.",
+        "**Kayıt:** Ölçümler tabloya yazılır; *F*ₘ–*v*, *F*net–*v*, *F*ₑ–*E*, *v*ₛ–*E* ve *v*ₛ–1/*B* grafikleri çizilir.",
+        "**Sonuç:** *q*·*E* = *q*·*v*·*B* ise parçacık sapmadan geçer: *v*ₛ = *E*/*B*. *v* büyükse manyetik, küçükse elektrik kuvvet baskın olur."
+      ],
+      "webSim": {
+        "simulation": "velocitySelectorLab",
+        "start": {}
+      }
+    },
+    {
       "type": "imageText",
       "title": "Elektrik motoru",
       "image": "g11-elektrik-elektrik-motoru.png",
@@ -583,44 +817,6 @@
         "**Güvenlik:** Devre kısa devreye yakındır; tel ve pil ısınır. Deneyi kısa tutun.",
         "**Değerlendirme:** Mıknatıs ya da pil ters çevrilince ne olur? Deneyin; motorunuzu gerçek motorlarla karşılaştırın."
       ]
-    },
-    {
-      "type": "steps",
-      "title": "Maddelerin manyetik özellikleri",
-      "steps": [
-        "Dış alan yok: ferromanyetikte iğneler bölgelerde hizalı; paramanyetikte rastgele; diyamanyetikte iğne yok.",
-        "Dış alan açılır (mor oklar): ferro güçlü çekilir, para çok zayıf çekilir, dia alana zıt küçük momentle itilir.",
-        "Alan kalkınca ferromanyetik kısmen hizalı kalır (kalıcı mıknatıs); diğerleri eski hâline döner.",
-        "Demir, nikel, kobalt güçlü çekilir; alüminyum, platin zayıf çekilir; bizmut, bakır, su itilir.",
-        "Güçlü çekilir, zayıf çekilir, zayıf itilir. Elektromıknatıs ve transformatör çekirdeği ferromanyetiktir."
-      ],
-      "webScene": {
-        "scene": "magneticMaterials",
-        "beats": [
-          {
-            "phase": "noField",
-            "caption": "Dış alan yok: ferromanyetikte iğneler bölgelerde hizalı; paramanyetikte rastgele; diyamanyetikte iğne yok."
-          },
-          {
-            "phase": "fieldOn",
-            "caption": "Dış alan açılır (mor oklar): ferro güçlü çekilir, para çok zayıf çekilir, dia alana zıt küçük momentle itilir."
-          },
-          {
-            "phase": "fieldOff",
-            "caption": "Alan kalkınca ferromanyetik kısmen hizalı kalır (kalıcı mıknatıs); diğerleri eski hâline döner."
-          },
-          {
-            "phase": "examples",
-            "caption": "Demir, nikel, kobalt güçlü çekilir; alüminyum, platin zayıf çekilir; bizmut, bakır, su itilir."
-          },
-          {
-            "phase": "summary",
-            "caption": "Güçlü çekilir, zayıf çekilir, zayıf itilir. Elektromıknatıs ve transformatör çekirdeği ferromanyetiktir."
-          }
-        ],
-        "start": {}
-      },
-      "enrichment": true
     },
     {
       "type": "steps",
