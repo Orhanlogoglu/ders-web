@@ -89,38 +89,6 @@
     },
     {
       "type": "steps",
-      "title": "Sürtünmeyle mıknatıslanma",
-      "steps": [
-        "Çelik iğnede küçük mıknatıs bölgeleri gelişigüzel dizilidir; iğne mıknatıs değildir.",
-        "Mıknatısın aynı kutbu iğne boyunca hep aynı yönde sürtülür; geri dönüşte havadan götürülür.",
-        "Bölgeler aynı yöne dizilir: iğne mıknatıs olur; sürtmenin bittiği uç, kullanılan kutbun zıttıdır.",
-        "Pusulanın N ucu iğnenin S ucuna çekilir, N ucundan itilir: iğne artık bir mıknatıstır."
-      ],
-      "webScene": {
-        "scene": "rubMagnetize",
-        "beats": [
-          {
-            "phase": "needle",
-            "caption": "Çelik iğnede küçük mıknatıs bölgeleri gelişigüzel dizilidir; iğne mıknatıs değildir."
-          },
-          {
-            "phase": "rub",
-            "caption": "Mıknatısın aynı kutbu iğne boyunca hep aynı yönde sürtülür; geri dönüşte havadan götürülür."
-          },
-          {
-            "phase": "magnet",
-            "caption": "Bölgeler aynı yöne dizilir: iğne mıknatıs olur; sürtmenin bittiği uç, kullanılan kutbun zıttıdır."
-          },
-          {
-            "phase": "compass",
-            "caption": "Pusulanın N ucu iğnenin S ucuna çekilir, N ucundan itilir: iğne artık bir mıknatıstır."
-          }
-        ],
-        "start": {}
-      }
-    },
-    {
-      "type": "steps",
       "title": "Coğrafi kutup ve manyetik kutup",
       "steps": [
         "Coğrafi kutup: Dünya'nın dönme ekseninin yüzeyi deldiği nokta. Dünya döner, kutuplar yerinde kalır.",
@@ -198,6 +166,38 @@
           {
             "phase": "split",
             "caption": "Mıknatıs ikiye bölününce her parçanın N ve S kutbu olur: tek kutuplu mıknatıs elde edilemez."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Sürtünmeyle mıknatıslanma",
+      "steps": [
+        "Çelik iğnede küçük mıknatıs bölgeleri gelişigüzel dizilidir; iğne mıknatıs değildir.",
+        "Mıknatısın aynı kutbu iğne boyunca hep aynı yönde sürtülür; geri dönüşte havadan götürülür.",
+        "Bölgeler aynı yöne dizilir: iğne mıknatıs olur; sürtmenin bittiği uç, kullanılan kutbun zıttıdır.",
+        "Pusulanın N ucu iğnenin S ucuna çekilir, N ucundan itilir: iğne artık bir mıknatıstır."
+      ],
+      "webScene": {
+        "scene": "rubMagnetize",
+        "beats": [
+          {
+            "phase": "needle",
+            "caption": "Çelik iğnede küçük mıknatıs bölgeleri gelişigüzel dizilidir; iğne mıknatıs değildir."
+          },
+          {
+            "phase": "rub",
+            "caption": "Mıknatısın aynı kutbu iğne boyunca hep aynı yönde sürtülür; geri dönüşte havadan götürülür."
+          },
+          {
+            "phase": "magnet",
+            "caption": "Bölgeler aynı yöne dizilir: iğne mıknatıs olur; sürtmenin bittiği uç, kullanılan kutbun zıttıdır."
+          },
+          {
+            "phase": "compass",
+            "caption": "Pusulanın N ucu iğnenin S ucuna çekilir, N ucundan itilir: iğne artık bir mıknatıstır."
           }
         ],
         "start": {}
@@ -680,39 +680,6 @@
     },
     {
       "type": "steps",
-      "title": "Proton, nötron ve elektron alanda",
-      "steps": [
-        "Proton, nötron ve elektron aynı hızla, sayfaya giren (⊗) düzgün manyetik alana dik girer.",
-        "Proton yukarı, elektron aşağı sapar; nötron doğrultusunu korur. Çizim ölçeksiz: elektronun çemberi çok dar.",
-        "Sağ el: başparmak *v*, parmaklar *B*, avuç içi *F* (artı yük). Eksi yükte kuvvet ters yöndedir.",
-        "*F* = *q*·*v*·*B*: proton ve elektron zıt yönde sapar; nötronda *q* = 0 olduğundan *F* = 0."
-      ],
-      "webScene": {
-        "scene": "chargedParticles",
-        "beats": [
-          {
-            "phase": "enter",
-            "caption": "Proton, nötron ve elektron aynı hızla, sayfaya giren (⊗) düzgün manyetik alana dik girer."
-          },
-          {
-            "phase": "deflect",
-            "caption": "Proton yukarı, elektron aşağı sapar; nötron doğrultusunu korur. Çizim ölçeksiz: elektronun çemberi çok dar."
-          },
-          {
-            "phase": "rule",
-            "caption": "Sağ el: başparmak *v*, parmaklar *B*, avuç içi *F* (artı yük). Eksi yükte kuvvet ters yöndedir."
-          },
-          {
-            "phase": "compare",
-            "caption": "*F* = *q*·*v*·*B*: proton ve elektron zıt yönde sapar; nötronda *q* = 0 olduğundan *F* = 0."
-          }
-        ],
-        "start": {}
-      },
-      "beyondProgram": true
-    },
-    {
-      "type": "steps",
       "title": "Hareketli yüklü parçacık: Lorentz kuvveti",
       "steps": [
         "Hız alana dik: kuvvet hıza ve alana dik, merkezcil. Artı yük alan ⊗ iken saat yönünün tersine çember çizer.",
@@ -782,6 +749,39 @@
         "simulation": "velocitySelectorLab",
         "start": {}
       }
+    },
+    {
+      "type": "steps",
+      "title": "Proton, nötron ve elektron alanda",
+      "steps": [
+        "Proton, nötron ve elektron aynı hızla, sayfaya giren (⊗) düzgün manyetik alana dik girer.",
+        "Proton yukarı, elektron aşağı sapar; nötron doğrultusunu korur. Çizim ölçeksiz: elektronun çemberi çok dar.",
+        "Sağ el: başparmak *v*, parmaklar *B*, avuç içi *F* (artı yük). Eksi yükte kuvvet ters yöndedir.",
+        "*F* = *q*·*v*·*B*: proton ve elektron zıt yönde sapar; nötronda *q* = 0 olduğundan *F* = 0."
+      ],
+      "webScene": {
+        "scene": "chargedParticles",
+        "beats": [
+          {
+            "phase": "enter",
+            "caption": "Proton, nötron ve elektron aynı hızla, sayfaya giren (⊗) düzgün manyetik alana dik girer."
+          },
+          {
+            "phase": "deflect",
+            "caption": "Proton yukarı, elektron aşağı sapar; nötron doğrultusunu korur. Çizim ölçeksiz: elektronun çemberi çok dar."
+          },
+          {
+            "phase": "rule",
+            "caption": "Sağ el: başparmak *v*, parmaklar *B*, avuç içi *F* (artı yük). Eksi yükte kuvvet ters yöndedir."
+          },
+          {
+            "phase": "compare",
+            "caption": "*F* = *q*·*v*·*B*: proton ve elektron zıt yönde sapar; nötronda *q* = 0 olduğundan *F* = 0."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
     },
     {
       "type": "imageText",
