@@ -1000,19 +1000,19 @@
       "alt": "yukleme-ve-coulomb",
       "ad": "Elektrik yükü, yükleme yolları ve Coulomb yasası",
       "ilkSlayt": 0,
-      "sonSlayt": 15
+      "sonSlayt": 12
     },
     {
       "alt": "elektriksel-alan",
       "ad": "Elektriksel alan ve alan çizgileri",
-      "ilkSlayt": 16,
-      "sonSlayt": 25
+      "ilkSlayt": 13,
+      "sonSlayt": 22
     },
     {
       "alt": "ozet-ve-yazili",
       "ad": "Faraday kafesi, osiloskop, özet ve yazılı sorular",
-      "ilkSlayt": 26,
-      "sonSlayt": 29
+      "ilkSlayt": 23,
+      "sonSlayt": 25
     }
   ],
   "g11-elektrik-manyetik-alan-ve-manyetik-kuvvet": [
@@ -1020,19 +1020,19 @@
       "alt": "miknatis-ve-akimin-manyetik-alani",
       "ad": "Maddelerin manyetik özellikleri, mıknatıslar ve akımın oluşturduğu manyetik alan",
       "ilkSlayt": 0,
-      "sonSlayt": 24
+      "sonSlayt": 23
     },
     {
       "alt": "manyetik-kuvvet-ve-motor",
       "ad": "Akımlı tele ve yüklü parçacığa etki eden kuvvet, elektrik motoru",
-      "ilkSlayt": 25,
-      "sonSlayt": 35
+      "ilkSlayt": 24,
+      "sonSlayt": 33
     },
     {
       "alt": "ozet-ve-yazili",
       "ad": "Basit motor deneyi, araştırma, özet ve yazılı sorular",
-      "ilkSlayt": 36,
-      "sonSlayt": 38
+      "ilkSlayt": 34,
+      "sonSlayt": 36
     }
   ],
   "g11-elektrik-induksiyon-akimi": [
@@ -1040,19 +1040,19 @@
       "alt": "manyetik-aki-ve-induksiyon",
       "ad": "Manyetik akı, indüksiyon akımı ve gerilimi, hareket eden iletkenler",
       "ilkSlayt": 0,
-      "sonSlayt": 17
+      "sonSlayt": 13
     },
     {
       "alt": "alternatif-akim-ve-jenerator",
       "ad": "Dönen çerçeve, alternatif akım ve jeneratör",
-      "ilkSlayt": 18,
-      "sonSlayt": 21
+      "ilkSlayt": 14,
+      "sonSlayt": 18
     },
     {
       "alt": "ozet-ve-yazili",
       "ad": "Komütatör, karşılıklı ve öz indüksiyon, uygulamalar, özet ve yazılı sorular",
-      "ilkSlayt": 22,
-      "sonSlayt": 27
+      "ilkSlayt": 19,
+      "sonSlayt": 23
     }
   ],
   "g11-elektrik-transformatorler": [
@@ -1064,15 +1064,15 @@
     },
     {
       "alt": "nitelikler-ve-kullanim",
-      "ad": "Nitelikler, kullanım alanları ve örnekler",
+      "ad": "Nitelikler ve kullanım alanları",
       "ilkSlayt": 6,
-      "sonSlayt": 11
+      "sonSlayt": 8
     },
     {
       "alt": "ozet-ve-yazili",
       "ad": "STEM, özet ve yazılı sorular",
-      "ilkSlayt": 12,
-      "sonSlayt": 14
+      "ilkSlayt": 9,
+      "sonSlayt": 11
     }
   ],
   "g11-optik-isik-siddeti-isik-akisi": [

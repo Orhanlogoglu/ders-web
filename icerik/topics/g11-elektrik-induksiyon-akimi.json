@@ -13,49 +13,7 @@
       "type": "imageText",
       "title": "Barajdan elektrik",
       "image": "g10-enerji-ataturk-baraji.jpg",
-      "body": "Atatürk Barajı ve Keban Barajı gibi hidroelektrik santrallerde yüksekten düşen su türbinleri döndürür.\n\nTürbinler jeneratörleri döndürür; jeneratörde suyun mekanik enerjisi elektrik enerjisine dönüşür.\n\nSoru: Dönen bir mıknatıs ya da bobin nasıl elektrik üretir? Biz de elimizle elektrik üretebilir miyiz?"
-    },
-    {
-      "type": "steps",
-      "title": "Santralden eve: elektrik nasıl gelir?",
-      "steps": [
-        "Barajdaki suyun düşmesi türbini döndürür; türbin, mekanik enerjiyi jeneratöre iletir.",
-        "Jeneratörde mıknatıs (rotor) sabit bobinlerde döner; akı değişir, alternatif gerilim (50 Hz) indüklenir.",
-        "Yükseltici trafo gerilimi artırır, akımı azaltır.",
-        "Akım az olunca hat çok ısınmaz; yüksek gerilimle elektrik uzaklara az kayıpla taşınır.",
-        "Alçaltıcı trafolar gerilimi kademe kademe düşürür, akımı artırır.",
-        "Eve 220 V, 50 Hz alternatif gerilim gelir; prize takılan cihaz çalışır."
-      ],
-      "webScene": {
-        "scene": "powerToHome",
-        "beats": [
-          {
-            "phase": "dam",
-            "caption": "Barajdaki suyun düşmesi türbini döndürür; türbin, mekanik enerjiyi jeneratöre iletir."
-          },
-          {
-            "phase": "generator",
-            "caption": "Jeneratörde mıknatıs (rotor) sabit bobinlerde döner; akı değişir, alternatif gerilim (50 Hz) indüklenir."
-          },
-          {
-            "phase": "stepup",
-            "caption": "Yükseltici trafo gerilimi artırır, akımı azaltır."
-          },
-          {
-            "phase": "line",
-            "caption": "Akım az olunca hat çok ısınmaz; yüksek gerilimle elektrik uzaklara az kayıpla taşınır."
-          },
-          {
-            "phase": "stepdown",
-            "caption": "Alçaltıcı trafolar gerilimi kademe kademe düşürür, akımı artırır."
-          },
-          {
-            "phase": "home",
-            "caption": "Eve 220 V, 50 Hz alternatif gerilim gelir; prize takılan cihaz çalışır."
-          }
-        ],
-        "start": {}
-      }
+      "body": "Atatürk Barajı ve Keban Barajı gibi hidroelektrik santrallerde yüksekten düşen su türbinleri döndürür.\n\nTürbinler jeneratörleri döndürür; jeneratörde suyun mekanik enerjisi elektrik enerjisine dönüşür.\n\n1831'de Michael Faraday, bir mıknatısın bobine sokulup çıkarılmasıyla bobinde akım oluştuğunu gösterdi. Jeneratörler bu ilkeyle çalışır."
     },
     {
       "type": "steps",
@@ -71,15 +29,30 @@
     },
     {
       "type": "steps",
-      "title": "Deney: hareketten elektrik",
-      "lead": "1831'de Michael Faraday, bir mıknatısın bobine sokulup çıkarılmasıyla bobinde akım oluştuğunu gösterdi. Benzer bir düzeneği siz kurun.",
+      "title": "Simülasyon: manyetik akı",
+      "lead": "Önce tahmin edin: yüzeyi eğince ya da alanı artırınca yüzeyden geçen çizgi sayısı nasıl değişir? Sonra deneyin.",
       "steps": [
-        "**Düzenek:** Bobinin uçları duyarlı bir ampermetreye (galvanometre) bağlanır; elde bir çubuk mıknatıs vardır.",
-        "**Gözlem 1:** Mıknatıs bobine itilirken ibre bir yöne, geri çekilirken öteki yöne sapar.",
-        "**Gözlem 2:** Mıknatıs bobinin içinde hareketsiz dururken ibre sapmaz.",
-        "**Değişkenler:** Mıknatısın hızı, mıknatısın gücü ve bobinin sarım sayısı ayrı ayrı değiştirilir.",
-        "**Tahmin:** Mıknatıs hızlı itilirse, mıknatıs güçlüyse ya da sarım çoksa ibre nasıl sapar? Önce tahmin edin, sonra deneyin.",
-        "**Soru:** Akım için mıknatısın hareketi mi gerekir, yoksa bobinden geçen alanın değişmesi mi?"
+        "**Manyetik akı** (*Φ*): Bir yüzeyden geçen manyetik alan çizgilerinin miktarıdır; birimi weber (Wb).",
+        "**Alan büyürse:** Yüzeyden daha çok çizgi geçer; akı artar.",
+        "**Yüzey büyürse:** Aynı alanda daha geniş yüzeyden daha çok çizgi geçer; akı artar.",
+        "**Yüzey eğilirse:** Alana dik yüzeyden en çok çizgi geçer; eğildikçe akı azalır, paralel olunca sıfırdır.",
+        "**Bağıntı:** *Φ* = *B*·*A*·cos *θ*; *θ*, yüzeyin normali ile alan arasındaki açıdır."
+      ],
+      "webSim": {
+        "simulation": "fluxLab",
+        "start": {}
+      }
+    },
+    {
+      "type": "formula",
+      "title": "Manyetik akı bağıntısı",
+      "formula": "*Φ* = *B*·*A*",
+      "notes": [
+        "*Φ*: manyetik akı (Wb, weber)",
+        "*B*: manyetik alan (T)",
+        "*A*: yüzey alanı (m²)",
+        "Bağıntı yüzey manyetik alana dikken geçerlidir; yüzey alana paralelse akı sıfırdır.",
+        "1 Wb = 1 T·m²"
       ]
     },
     {
@@ -142,19 +115,52 @@
       }
     },
     {
-      "type": "steps",
-      "title": "Simülasyon: manyetik akı",
-      "lead": "Önce tahmin edin: yüzeyi eğince ya da alanı artırınca yüzeyden geçen çizgi sayısı nasıl değişir? Sonra deneyin.",
-      "steps": [
-        "**Manyetik akı** (*Φ*): Bir yüzeyden geçen manyetik alan çizgilerinin miktarıdır; birimi weber (Wb).",
-        "**Alan büyürse:** Yüzeyden daha çok çizgi geçer; akı artar.",
-        "**Yüzey büyürse:** Aynı alanda daha geniş yüzeyden daha çok çizgi geçer; akı artar.",
-        "**Yüzey eğilirse:** Alana dik yüzeyden en çok çizgi geçer; eğildikçe akı azalır, paralel olunca sıfırdır.",
-        "**Bağıntı:** *Φ* = *B*·*A*·cos *θ*; *θ*, yüzeyin normali ile alan arasındaki açıdır."
-      ],
-      "webSim": {
-        "simulation": "fluxLab",
-        "start": {}
+      "type": "formula",
+      "title": "İndüksiyon gerilimi",
+      "formula": "*ε* = *N*·Δ*Φ* / Δ*t*",
+      "notes": [
+        "*ε*: indüksiyon gerilimi (V)",
+        "*N*: bobinin sarım sayısı",
+        "Δ*Φ*: bir sarımdan geçen akının değişimi (Wb)",
+        "Δ*t*: değişimin süresi (s)",
+        "Akı değişmiyorsa gerilim oluşmaz; akı ne kadar hızlı değişirse gerilim o kadar büyüktür.",
+        "Kapalı devrede indüksiyon akımı Ohm yasasıyla bulunur: *I* = *ε* / *R*"
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "Akı–zaman grafiğinden gerilim",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Zaman (s)",
+        "yLabel": "Bir sarımdan geçen akı (Wb)",
+        "series": [
+          {
+            "name": "*Φ*",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                0.02
+              ],
+              [
+                3,
+                0.02
+              ],
+              [
+                7,
+                0
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false,
+        "xStep": 1,
+        "yStep": 0.005,
+        "note": "100 sarımlı bobin. 0–1 s: *ε* = 100 · 0,02 Wb / 1 s = 2 V. 1–3 s: akı değişmiyor, gerilim yok. 3–7 s: *ε* = 100 · 0,02 Wb / 4 s = 0,5 V, akım ters yönde."
       }
     },
     {
@@ -210,89 +216,6 @@
         "simulation": "fluxInterpretLab",
         "start": {}
       }
-    },
-    {
-      "type": "formula",
-      "title": "Manyetik akı bağıntısı",
-      "formula": "*Φ* = *B*·*A*",
-      "notes": [
-        "*Φ*: manyetik akı (Wb, weber)",
-        "*B*: manyetik alan (T)",
-        "*A*: yüzey alanı (m²)",
-        "Bağıntı yüzey manyetik alana dikken geçerlidir; yüzey alana paralelse akı sıfırdır.",
-        "1 Wb = 1 T·m²"
-      ]
-    },
-    {
-      "type": "formula",
-      "title": "İndüksiyon gerilimi",
-      "formula": "*ε* = *N*·Δ*Φ* / Δ*t*",
-      "notes": [
-        "*ε*: indüksiyon gerilimi (V)",
-        "*N*: bobinin sarım sayısı",
-        "Δ*Φ*: bir sarımdan geçen akının değişimi (Wb)",
-        "Δ*t*: değişimin süresi (s)",
-        "Akı değişmiyorsa gerilim oluşmaz; akı ne kadar hızlı değişirse gerilim o kadar büyüktür.",
-        "Kapalı devrede indüksiyon akımı Ohm yasasıyla bulunur: *I* = *ε* / *R*"
-      ]
-    },
-    {
-      "type": "graph",
-      "title": "Akı–zaman grafiğinden gerilim",
-      "graph": {
-        "kind": "line",
-        "xLabel": "Zaman (s)",
-        "yLabel": "Bir sarımdan geçen akı (Wb)",
-        "series": [
-          {
-            "name": "*Φ*",
-            "points": [
-              [
-                0,
-                0
-              ],
-              [
-                1,
-                0.02
-              ],
-              [
-                3,
-                0.02
-              ],
-              [
-                7,
-                0
-              ]
-            ]
-          }
-        ],
-        "shadeArea": false,
-        "xStep": 1,
-        "yStep": 0.005,
-        "note": "100 sarımlı bobin. 0–1 s: *ε* = 100 · 0,02 Wb / 1 s = 2 V. 1–3 s: akı değişmiyor, gerilim yok. 3–7 s: *ε* = 100 · 0,02 Wb / 4 s = 0,5 V, akım ters yönde."
-      }
-    },
-    {
-      "type": "steps",
-      "title": "Örnek 1: bobinde indüksiyon gerilimi",
-      "lead": "400 sarımlı bir bobinin her sarımından geçen manyetik akı 0,6 s'de düzgün olarak 0,05 Wb'den 0,02 Wb'ye düşüyor. Bobinin uçları 10 Ω'luk bir dirence bağlı. Gerilim ve akım nedir? (Bobinin direnci önemsenmiyor.)",
-      "steps": [
-        "Bir sarımdaki akı değişimi: Δ*Φ* = 0,05 Wb − 0,02 Wb = 0,03 Wb",
-        "*ε* = *N*·Δ*Φ* / Δ*t* = 400 · 0,03 Wb / 0,6 s = 20 V",
-        "*I* = *ε* / *R* = 20 V / 10 Ω = 2 A",
-        "Akı azalırken de gerilim oluşur; önemli olan akının değişmesidir."
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Örnek 2: çeyrek turda ortalama gerilim",
-      "lead": "20 cm × 10 cm boyutlarında, 50 sarımlı dikdörtgen bir çerçeve 0,5 T'lık manyetik alana dik duruyor. Çerçeve, bir kenarına paralel ve alana dik bir eksen etrafında 0,1 s'de çeyrek tur dönüyor. Bu sürede oluşan ortalama gerilim nedir?",
-      "steps": [
-        "Yüzey alanı: *A* = 0,2 m · 0,1 m = 0,02 m²",
-        "Başta her sarımdan geçen akı: *Φ* = *B*·*A* = 0,5 T · 0,02 m² = 0,01 Wb",
-        "Çeyrek tur sonra yüzey manyetik alana paralel olur, akı sıfırdır: Δ*Φ* = 0,01 Wb",
-        "*ε* = *N*·Δ*Φ* / Δ*t* = 50 · 0,01 Wb / 0,1 s = 5 V"
-      ]
     },
     {
       "type": "steps",
@@ -472,6 +395,17 @@
     },
     {
       "type": "steps",
+      "title": "Jeneratör: akı değişimiyle elektrik",
+      "enrichment": true,
+      "steps": [
+        "**Yapı:** Jeneratörün dönen kısmı (rotor) mıknatıs ya da elektromıknatıstır; çevresinde sabit bobinler (stator) bulunur.",
+        "**İlke:** Rotor döndükçe bobinlerden geçen akı sürekli değişir; bobinlerde alternatif gerilim oluşur.",
+        "**Enerji:** Türbini döndüren su, buhar ya da rüzgârın mekanik enerjisi elektrik enerjisine dönüşür.",
+        "**Frekans:** Şebekeye bağlı jeneratörler 50 Hz'lik gerilim üretecek hızda döndürülür."
+      ]
+    },
+    {
+      "type": "steps",
       "title": "Komütatör: alternatif akımdan doğru akıma",
       "steps": [
         "İki kayma halkasıyla dış devrede gerilim iki yönlü: alternatif akım, ibre her yarım turda yön değiştirir.",
@@ -545,18 +479,6 @@
         "simulation": "selfInductionLab",
         "start": {}
       }
-    },
-    {
-      "type": "steps",
-      "title": "Jeneratör: akı değişimiyle elektrik",
-      "enrichment": true,
-      "steps": [
-        "**Yapı:** Jeneratörün dönen kısmı (rotor) mıknatıs ya da elektromıknatıstır; çevresinde sabit bobinler (stator) bulunur.",
-        "**İlke:** Rotor döndükçe bobinlerden geçen akı sürekli değişir; bobinlerde alternatif gerilim oluşur.",
-        "**Enerji:** Türbini döndüren su, buhar ya da rüzgârın mekanik enerjisi elektrik enerjisine dönüşür.",
-        "**Frekans:** Şebekeye bağlı jeneratörler 50 Hz'lik gerilim üretecek hızda döndürülür.",
-        "**Ters işlem:** Motor elektrik enerjisini hareket enerjisine, jeneratör hareket enerjisini elektrik enerjisine dönüştürür."
-      ]
     },
     {
       "type": "steps",

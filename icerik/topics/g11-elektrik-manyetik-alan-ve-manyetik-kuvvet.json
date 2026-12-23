@@ -511,18 +511,6 @@
     },
     {
       "type": "steps",
-      "title": "Örnek 1: alanlar ne olur?",
-      "lead": "a) Düz telin akımı 3 katına, noktanın tele uzaklığı 2 katına çıkıyor; alan başta *B*. b) Bir makaranın sarım sayısı ve boyu 2 katına çıkıyor, akım aynı. Yeni alanlar ne olur?",
-      "steps": [
-        "a) Alan akımla doğru, uzaklıkla ters orantılıdır: yeni alan = *B*·3 / 2 = 3*B*/2",
-        "Dikkat: Coulomb kuvvetinden farklı olarak düz telin alanında uzaklığın karesi yoktur.",
-        "b) Sarım sayısı 2 katına çıkınca merkezdeki alan 2 katına çıkar.",
-        "Boy 2 katına çıkınca alan yarıya iner. İkisi birlikte: 2 · 1/2 = 1, alan değişmez.",
-        "Sarımların sıklığı aynı kaldığı için merkezdeki alan değişmedi."
-      ]
-    },
-    {
-      "type": "steps",
       "title": "Elektromıknatıs ve kullanım alanları",
       "lead": "Araştırma: Gruplar güvenilir kaynaklardan elektromıknatısların kullanım alanlarını araştırır, bilgileri tartışarak doğrular ve sunar.",
       "steps": [
@@ -633,17 +621,6 @@
         "ℓ: telin alan içindeki boyu (m)",
         "Bağıntı tel alana dikken geçerlidir; tel alana paralelse kuvvet sıfırdır.",
         "1 T = 1 N/(A·m)"
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Örnek 2: tele etki eden kuvvet",
-      "lead": "0,2 T büyüklüğündeki düzgün manyetik alan sayfa düzleminden içeri doğrudur (⊗). Alanın içindeki 0,5 m'lik düz telden sola doğru 3 A akım geçiyor. Tele etki eden kuvvetin büyüklüğü ve yönü nedir?",
-      "steps": [
-        "Tel alana dik olduğundan *F* = *B*·*I*·ℓ kullanılır.",
-        "*F* = 0,2 T · 3 A · 0,5 m = 0,3 N",
-        "Sağ el: başparmak sola (akım), dört parmak sayfanın içine (alan); avuç içi aşağı bakar.",
-        "Kuvvet 0,3 N büyüklüğünde ve aşağı doğrudur."
       ]
     },
     {

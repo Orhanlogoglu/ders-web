@@ -181,7 +181,7 @@ const rozet = (s) => [
   gerekirse(s.enrichment, `<span class="etiket">${simge("sparkles")}<span>Zenginleştirme</span></span>`),
 ].join("");
 
-const SONRA_BANKA = "g11-kuvvet-ve-hareket-";
+const SONRA_BANKA = ["g11-kuvvet-ve-hareket-", "g11-elektrik-"];
 async function konuSayfasi(konuId, indeks) {
   const [k, konum] = await Promise.all([konu(konuId), konuKonumu(konuId)]);
   const sinif = konum?.sinif;
@@ -192,8 +192,8 @@ async function konuSayfasi(konuId, indeks) {
   const bankaYolu = bk ? await bankaBaglantisi(konum.unite.id, konuId, bk, indeks) : "";
   const n = k.slides.length;
   const i = Math.max(0, Math.min(n - 1, indeks));
-  // Öğretmen isteği (2026-12-23, pilot ünite): konu anlatımı bitince "ileri" konunun soru bankasına geçer.
-  const sonraBanka = bk && i === n - 1 && konuId.startsWith(SONRA_BANKA) ? `#/sorular/${konum.unite.id}/${bk.ad}` : "";
+  // Öğretmen isteği (2026-12-23; 11. sınıf Kuvvet ve Hareket, Elektrik): konu anlatımı bitince "ileri" konunun soru bankasına geçer.
+  const sonraBanka = bk && i === n - 1 && SONRA_BANKA.some((u) => konuId.startsWith(u)) ? `#/sorular/${konum.unite.id}/${bk.ad}` : "";
   konuIlerlemeYaz(konuId, i);
   const s = k.slides[i];
   const { html, baglan } = slaytCiz(s, { alan: alanRengi(alan), konuId });

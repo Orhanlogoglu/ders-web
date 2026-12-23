@@ -13,7 +13,7 @@
       "type": "imageText",
       "title": "Santralden evimize",
       "image": "g11-elektrik-iletim-hatti.jpg",
-      "body": "Santralde üretilen elektrik, yüzlerce kilometre uzaktaki şehirlere iletim hatlarıyla taşınır.\n\nTellerin direnci vardır; akım geçerken enerjinin bir kısmı tellerde ısıya dönüşür ve kaybolur.\n\nSoru: Bu kaybı azaltmanın en verimli yolu ne olabilir?"
+      "body": "Santralde üretilen elektrik, yüzlerce kilometre uzaktaki şehirlere iletim hatlarıyla taşınır.\n\nTellerin direnci vardır; akım geçerken enerjinin bir kısmı tellerde ısıya dönüşür ve kaybolur.\n\nBu kaybı azaltmanın en verimli yolu, elektriği yüksek gerilim ve küçük akımla taşımaktır. Gerilimi transformatör değiştirir."
     },
     {
       "type": "steps",
@@ -126,14 +126,17 @@
       }
     },
     {
-      "type": "steps",
-      "title": "Ölçümlerden sonuçlar",
-      "steps": [
-        "**İkincil sarım artarsa:** İkincil gerilim artar.",
-        "**Birincil sarım artarsa:** İkincil gerilim azalır.",
-        "**Kural:** Hangi bobinin sarımı çoksa onun gerilimi büyüktür.",
-        "**Akım:** Gerilimi büyük olan bobinde akım küçük, gerilimi küçük olan bobinde akım büyüktür.",
-        "**Frekans:** Transformatör gerilimi değiştirir, alternatif akımın frekansını değiştirmez."
+      "type": "formula",
+      "title": "Transformatörde nitelikler arasındaki ilişki",
+      "formula": "*N*₂ > *N*₁ → *V*₂ > *V*₁, *I*₂ < *I*₁",
+      "notes": [
+        "*N*₁, *N*₂: birincil ve ikincil sarım sayıları",
+        "*V*₁, *V*₂: birincil ve ikincil gerilimler (V)",
+        "*I*₁, *I*₂: birincil ve ikincil akımlar (A)",
+        "Yükseltici: ikincil sarım çok, ikincil gerilim büyük, ikincil akım küçük.",
+        "Alçaltıcı: ikincil sarım az, ikincil gerilim küçük, ikincil akım büyük.",
+        "İdeal transformatörde enerji korunur: gerilimi yükselten transformatör akımı küçültür.",
+        "Transformatör alternatif akımın frekansını değiştirmez."
       ]
     },
     {
@@ -186,41 +189,6 @@
         "**Kayıt:** Her örnekte transformatörün yükseltici mi alçaltıcı mı olduğu ve neden kullanıldığı yazılır.",
         "**Değerlendirme:** Transformatör olmasaydı bu cihazlar ve elektrik iletimi nasıl etkilenirdi, tartışılır.",
         "**Bilgi görseli:** Transformatörün yapısını ve kullanım alanlarını gösteren bir afiş ya da dijital görsel hazırlanır."
-      ]
-    },
-    {
-      "type": "formula",
-      "title": "Transformatörde nitelikler arasındaki ilişki",
-      "formula": "*N*₂ > *N*₁ → *V*₂ > *V*₁, *I*₂ < *I*₁",
-      "notes": [
-        "*N*₁, *N*₂: birincil ve ikincil sarım sayıları",
-        "*V*₁, *V*₂: birincil ve ikincil gerilimler (V)",
-        "*I*₁, *I*₂: birincil ve ikincil akımlar (A)",
-        "Yükseltici: ikincil sarım çok, ikincil gerilim büyük, ikincil akım küçük.",
-        "Alçaltıcı: ikincil sarım az, ikincil gerilim küçük, ikincil akım büyük.",
-        "İdeal transformatörde enerji korunur: gerilimi yükselten transformatör akımı küçültür."
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Örnek 1: hangi transformatör?",
-      "lead": "Bir transformatörün birincil bobininde 400, ikincil bobininde 100 sarım var. Transformatör gerilimi yükseltir mi, alçaltır mı? Hangi bobinden daha büyük akım geçer? Nerede kullanılabilir?",
-      "steps": [
-        "İkincil bobinin sarım sayısı birincilinkinden az: ikincil gerilim birincil gerilimden küçüktür.",
-        "Bu bir alçaltıcı transformatördür.",
-        "Enerji korunduğundan gerilimi küçük olan ikincil bobinden daha büyük akım geçer.",
-        "Büyük akım gereken yerlerde kullanılabilir: örneğin kaynak makinesi."
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Örnek 2: iki iletim yolu",
-      "lead": "Bir santral aynı elektrik enerjisini aynı tellerle iki yoldan gönderebilir. A yolunda düşük gerilim ve büyük akım, B yolunda yüksek gerilim ve küçük akım kullanılır. Hangi yolda kayıp azdır?",
-      "steps": [
-        "Tellerde ısıya dönüşen enerji akım büyüdükçe artar; teller aynı olduğundan fark akımdan gelir.",
-        "B yolunda akım küçük olduğundan tellerde kaybolan enerji azdır.",
-        "Bu yüzden santralde yükseltici transformatörle gerilim yükseltilir, akım küçültülür.",
-        "Şehre gelince alçaltıcı transformatörlerle gerilim adım adım güvenli değere düşürülür."
       ]
     },
     {

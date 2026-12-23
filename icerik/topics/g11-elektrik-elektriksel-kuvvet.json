@@ -19,7 +19,7 @@
         "**Fotokopi makinesi:** Yüklü bir silindir toner tozunu yazının olduğu yerlere çeker; toz sonra kâğıda aktarılır.",
         "**Otomobil boyama:** Boya damlacıkları yüklenip gövdeye çekilir. Aynı yüklü damlacıklar birbirini iter, boya düzgün dağılır.",
         "**Tarak ve kâğıt:** Saça sürtülen tarak küçük kâğıt parçalarını dokunmadan çeker.",
-        "**Soru:** Bu kuvvet neye bağlı? Yükler büyürse ya da birbirinden uzaklaşırsa ne olur?"
+        "**Ortak yan:** Yüklü cisimler birbirine dokunmadan kuvvet uygular; bu kuvvet yüklerin büyüklüğüne ve aradaki uzaklığa bağlıdır."
       ]
     },
     {
@@ -82,22 +82,14 @@
     },
     {
       "type": "steps",
-      "title": "Yükleme yollarının sonucu",
+      "title": "Yükleme yollarının sonucu ve topraklama",
       "steps": [
         "**Sürtünme:** Nötr iki cisim zıt cins yüklenir; bir cismin verdiği elektron kadarını öteki alır.",
         "**Dokunma:** Cisimler aynı cins yüklenir; yük paylaşılır. Özdeş iletken kürelerde eşit paylaşılır.",
         "**Etki:** Yüklü cisim dokunmadan yaklaştırılır; topraklanan iletken, yaklaştırılan cismin zıt cinsiyle yüklenir.",
-        "**Korunum:** Her yolda, toprak da katılırsa toplam yük yüklemeden önceki değerinde kalır."
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Topraklama",
-      "steps": [
         "**Topraklama:** İletkeni iletken telle yer küresine bağlamaktır; yer çok büyük olduğundan yük alıp verebilir.",
-        "**Yük akışı:** Cisim (+) ise topraktan elektron gelir, (−) ise elektronlar toprağa gider; cisim nötrlenir.",
-        "**Etkide:** Topraklama, iletkenin fazla elektronunu toprağa göndererek iletkeni zıt cins yükler.",
-        "**Ayrıntı:** Günlük hayattaki önemi 10. sınıftaki Topraklamanın Önemi konusunda işlenir."
+        "**Topraklanan yüklü cisim nötrlenir:** (+) ise topraktan elektron gelir, (−) ise elektronlar toprağa gider.",
+        "**Korunum:** Her yolda, toprak da katılırsa toplam yük yüklemeden önceki değerinde kalır."
       ]
     },
     {
@@ -163,17 +155,6 @@
         "**Zıt cins yükler:** Birbirini çeker (+ ile −).",
         "**Elektriksel kuvvet:** Yüklerin birbirine dokunmadan uyguladığı itme ya da çekme kuvveti.",
         "**Etki–tepki:** İki yük birbirine eşit büyüklükte, zıt yönde kuvvet uygular."
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Hipotez kuralım",
-      "lead": "Elektroskop kuvvetin uzaklıkla değiştiğini gösterdi; nasıl değiştiğini bulmak için sayısal veri gerekir. Gruplar hâlinde tartışın; tahminlerinizi gerekçesiyle yazın, sonra verilerle sınayın.",
-      "steps": [
-        "Yüklerden birinin büyüklüğü artarsa aralarındaki kuvvet nasıl değişir?",
-        "İki yükün de büyüklüğü artarsa ne olur?",
-        "Yükler birbirinden uzaklaştırılırsa kuvvet nasıl değişir?",
-        "Uzaklık iki katına çıkarsa kuvvet yarıya mı iner, yoksa daha çok mu azalır?"
       ]
     },
     {
@@ -267,17 +248,6 @@
     },
     {
       "type": "steps",
-      "title": "Örnek 1: kuvvet kaç katına çıkar?",
-      "lead": "Aralarında *d* uzaklığı olan iki noktasal yük birbirine *F* büyüklüğünde kuvvet uyguluyor. Yüklerden biri 3 katına, aradaki uzaklık da 3 katına çıkarılıyor. Yeni kuvvet kaç *F* olur?",
-      "steps": [
-        "Kuvvet yüklerin çarpımıyla doğru orantılıdır: yüklerden biri 3 katına çıkınca kuvvet 3 katına çıkar.",
-        "Kuvvet uzaklığın karesiyle ters orantılıdır: uzaklık 3 katına çıkınca kuvvet 3² = 9'da 1'ine iner.",
-        "İkisi birlikte: yeni kuvvet = *F*·3 / 9 = *F*/3",
-        "Uzaklığın etkisi daha güçlüdür; kuvvet azalır."
-      ]
-    },
-    {
-      "type": "steps",
       "title": "Elektriksel alan",
       "steps": [
         "**Elektriksel alan:** Yüklü bir cismin çevresinde, başka yüklere kuvvet uyguladığı bölge.",
@@ -368,17 +338,6 @@
       ]
     },
     {
-      "type": "steps",
-      "title": "Örnek 2: negatif yükün alanı",
-      "lead": "Negatif bir noktasal yükten 4 m uzaklıktaki K noktasında elektriksel alan 2 N/C'dur. Yükten 2 m uzaklıktaki L noktasında alanın büyüklüğü ve yönü nedir?",
-      "steps": [
-        "Alan uzaklığın karesiyle ters orantılıdır.",
-        "Uzaklık 4 m'den 2 m'ye, yani yarıya iniyor: alan 2² = 4 katına çıkar.",
-        "L'deki alan: 4 · 2 N/C = 8 N/C",
-        "Yük negatif olduğundan alan yüke doğrudur: L'deki alan yükü gösterir."
-      ]
-    },
-    {
       "type": "imageText",
       "title": "İletken küre ve elektriksel alan",
       "image": "g11-elektrik-iletken-kure-alan.png",
@@ -429,6 +388,44 @@
           {
             "phase": "summary",
             "caption": "Alana dik giriş: parabol; alana paralel giriş: doğru. Ortak neden: kuvvet sabit."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Osiloskop: demet, sapma ve iz",
+      "steps": [
+        "Havası boşaltılmış tüpte elektron tabancası demet gönderir; gerilim yoksa ekranda ortada nokta.",
+        "Levhalar arasında (−) elektronlar (+) levhaya sapar; gerilim 2 katına çıkınca sapma 2 katı.",
+        "Gerilim sinüs gibi değişir: levhalar işaret değiştirir, nokta aşağı yukarı gidip gelir.",
+        "Yatay süpürme noktayı soldan sağa götürür: nokta ve gerilim birleşir, dalga biçimi çizilir.",
+        "Okuma: tepe 3 kare × 2 V/kare = 6 V; periyot 4 kare × 5 ms/kare = 20 ms."
+      ],
+      "webScene": {
+        "scene": "oscilloscope",
+        "beats": [
+          {
+            "phase": "noVoltage",
+            "caption": "Havası boşaltılmış tüpte elektron tabancası demet gönderir; gerilim yoksa ekranda ortada nokta."
+          },
+          {
+            "phase": "dcVoltage",
+            "caption": "Levhalar arasında (−) elektronlar (+) levhaya sapar; gerilim 2 katına çıkınca sapma 2 katı."
+          },
+          {
+            "phase": "acVoltage",
+            "caption": "Gerilim sinüs gibi değişir: levhalar işaret değiştirir, nokta aşağı yukarı gidip gelir."
+          },
+          {
+            "phase": "sweep",
+            "caption": "Yatay süpürme noktayı soldan sağa götürür: nokta ve gerilim birleşir, dalga biçimi çizilir."
+          },
+          {
+            "phase": "reading",
+            "caption": "Okuma: tepe 3 kare × 2 V/kare = 6 V; periyot 4 kare × 5 ms/kare = 20 ms."
           }
         ],
         "start": {}
@@ -493,44 +490,6 @@
         "**Küçük deney:** Bir telefon kapağı sıkı kapanan metal bir kutuya konup aranır; çoğu zaman bağlantı kurulamaz.",
         "**Sunum:** Doğruluğu teyit edilen bilgilerle grup sunumu hazırlanır."
       ]
-    },
-    {
-      "type": "steps",
-      "title": "Osiloskop: demet, sapma ve iz",
-      "steps": [
-        "Havası boşaltılmış tüpte elektron tabancası demet gönderir; gerilim yoksa ekranda ortada nokta.",
-        "Levhalar arasında (−) elektronlar (+) levhaya sapar; gerilim 2 katına çıkınca sapma 2 katı.",
-        "Gerilim sinüs gibi değişir: levhalar işaret değiştirir, nokta aşağı yukarı gidip gelir.",
-        "Yatay süpürme noktayı soldan sağa götürür: nokta ve gerilim birleşir, dalga biçimi çizilir.",
-        "Okuma: tepe 3 kare × 2 V/kare = 6 V; periyot 4 kare × 5 ms/kare = 20 ms."
-      ],
-      "webScene": {
-        "scene": "oscilloscope",
-        "beats": [
-          {
-            "phase": "noVoltage",
-            "caption": "Havası boşaltılmış tüpte elektron tabancası demet gönderir; gerilim yoksa ekranda ortada nokta."
-          },
-          {
-            "phase": "dcVoltage",
-            "caption": "Levhalar arasında (−) elektronlar (+) levhaya sapar; gerilim 2 katına çıkınca sapma 2 katı."
-          },
-          {
-            "phase": "acVoltage",
-            "caption": "Gerilim sinüs gibi değişir: levhalar işaret değiştirir, nokta aşağı yukarı gidip gelir."
-          },
-          {
-            "phase": "sweep",
-            "caption": "Yatay süpürme noktayı soldan sağa götürür: nokta ve gerilim birleşir, dalga biçimi çizilir."
-          },
-          {
-            "phase": "reading",
-            "caption": "Okuma: tepe 3 kare × 2 V/kare = 6 V; periyot 4 kare × 5 ms/kare = 20 ms."
-          }
-        ],
-        "start": {}
-      },
-      "beyondProgram": true
     },
     {
       "type": "summary",
