@@ -418,7 +418,7 @@
     {
       "type": "steps",
       "title": "Oyun: topu yakala",
-      "lead": "Önce hesaplayın, sonra oku ya da sepeti sürükleyip topu gönderin. *g* = 10 m/s².",
+      "lead": "Önce hesaplayın, sonra oku ya da sepeti sürükleyip topu gönderin. *g* = 10 m/s².",
       "steps": [
         "**Bayrakta tut:** Ali topu tam bayrağın yanında tutsun.",
         "**Hızlanan:** sepeti topun düşeceği yere, elin arkasına koyun.",
@@ -466,7 +466,7 @@
     {
       "type": "steps",
       "title": "Oyun: eğik düzlemde sepet",
-      "lead": "Önce hesaplayın, sonra sepeti ya da hız okunu sürükleyip topu gönderin. *g* = 10 m/s².",
+      "lead": "Önce hesaplayın, sonra sepeti ya da hız okunu sürükleyip topu gönderin. *g* = 10 m/s².",
       "steps": [
         "**Yatay atış:** topun düzlemde düşeceği yeri bulun.",
         "**Hızı bul:** top sepete düşecek biçimde atış hızını seçin.",
