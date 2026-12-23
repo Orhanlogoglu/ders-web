@@ -169,6 +169,12 @@ function noktalar(i, n) {
   return `<svg class="noktalar" viewBox="0 0 ${w} ${h}" style="--w:${w};--h:${h}" aria-hidden="true">${ic}</svg>`;
 }
 
+// Program dışı (beyondProgram) slaytlarda başlığın altına görünür "Ek bilgi" notu.
+const ekBilgiNotu = `<p class="ek-bilgi-notu" style="margin:0;padding:calc(8 * var(--u)) calc(16 * var(--u));border-left:calc(5 * var(--u)) solid var(--alan,var(--vurgu));border-radius:calc(8 * var(--u));background:rgba(127,127,127,.10);font-size:calc(22 * var(--u));line-height:1.3;color:var(--yazi)"><strong>Ek bilgi:</strong> Bu slayt öğretim programında yer almaz; ek bilgi olarak verilmiştir.</p>`;
+const ekBilgiEkle = (s, html) => !s.beyondProgram ? html
+  : /<header class="slayt-baslik">[\s\S]*?<\/header>/.test(html) ? html.replace(/(<header class="slayt-baslik">[\s\S]*?<\/header>)/, `$1${ekBilgiNotu}`)
+  : ekBilgiNotu + html;
+
 const rozet = (s) => [
   gerekirse(s.beyondProgram, `<span class="etiket">${simge("plus.circle.fill")}<span>Ek bilgi</span></span>`),
   gerekirse(s.enrichment, `<span class="etiket">${simge("sparkles")}<span>Zenginleştirme</span></span>`),
@@ -193,7 +199,7 @@ async function konuSayfasi(konuId, indeks) {
     <header class="sunum-ust">${daireDugme("xmark", "Kapat", `href="${geri}"`)}
       <span class="sunum-simge">${simge(simgeAdi)}</span><span class="sunum-baslik">${satirIci(k.title)}</span>
       <span class="sunum-ek">${rozet(s)}${bk ? `<a class="kapsul" data-islem="soru-bankasi" href="${bankaYolu}">${simge("questionmark.circle.fill")}<span>Soru bankası</span></a>` : ""}<button class="kapsul" data-islem="kalem" aria-pressed="false">${simge("scribble.variable")}<span>Tahtaya çiz</span></button><button class="kapsul" data-islem="geri-bildirim">${simge("pencil")}<span>Geri bildirim</span></button></span></header>
-    <div class="sahne"><article class="slayt tur-${s.type}">${html}</article></div>
+    <div class="sahne"><article class="slayt tur-${s.type}">${ekBilgiEkle(s, html)}</article></div>
     <footer class="sunum-alt">
       <button class="ok-dugme" data-git="${i - 1}" aria-label="Önceki slayt" ${i === 0 ? "disabled" : ""}>${ok("sol")}</button>
       <div class="ilerleme" role="status" aria-label="Slayt ${i + 1} / ${n}">${noktalar(i, n)}<span class="sayac"><span class="gizli-sayac">${n} / ${n}</span><span class="gercek">${i + 1} / ${n}</span></span></div>
