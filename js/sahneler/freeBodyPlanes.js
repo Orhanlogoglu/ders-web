@@ -1,6 +1,6 @@
 // `freeBodyPlanes` sahnesi (11. sınıf, Newton'ın Hareket Yasaları; web'e özel, 2026-12-23): aynı kutunun yatay, eğik ve
 // düşey düzlemde serbest cisim diyagramı. Kuvvetler tek tek belirir; eğik düzlemde ağırlık bileşenlerine ayrılır.
-import { TC, zemin, kalem, ok, etiket, yaz, saydam, alfaRenk, sinirla, akici, evre, taraliBlok, kutu } from "../anim/teknikCizim.js";
+import { TC, zemin, kalem, ok, etiket, yaz, saydam, alfaRenk, sinirla, akici, evre, taraliBlok, kutu, tebesirCiz } from "../anim/teknikCizim.js";
 
 // ---------- Model: kuvvetler (birim: m·g; x sağa, y yukarı) ----------
 export const TETA = 37;
@@ -43,7 +43,7 @@ export function ciz(ctx, w, h, kare) {
     kalem(ctx, [alt, [ust[0], alt[1]], ust, alt], TC.cizgi, 2.4);
     const a = TETA * Math.PI / 180, ox = 292, oy = alt[1] - (ox - alt[0]) * S / C;
     cisim(ctx, ox - S * 17, oy - C * 17, a);
-    ctx.beginPath(); ctx.arc(alt[0], alt[1], 30, -a, 0); ctx.strokeStyle = TC.konum; ctx.lineWidth = 1.8; ctx.stroke();
+    ctx.beginPath(); ctx.arc(alt[0], alt[1], 30, -a, 0); tebesirCiz(ctx, TC.konum, 1.8);
     yaz(ctx, "*θ*", alt[0] + 46, alt[1] - 13, { ag: 700, renk: TC.konum });
     // düşey
     taraliBlok(ctx, 510, 60, 22, 108);

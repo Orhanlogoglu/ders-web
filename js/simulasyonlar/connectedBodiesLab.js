@@ -1,8 +1,9 @@
 // Bağlı cisimler (11. sınıf, Newton'ın Hareket Yasaları; web'e özel, 2026-12-23).
 // set 0: yatayda iple bağlı iki kutu. set 1: eğik düzlem + sarkan cisim, sabit makara, duvara bastırılan cisim.
 // Kutular yukarı/aşağı sürüklenir (kütle), kuvvet okunun ucu ve eğik düzlemin alt ucu sürüklenir. Teknik çizim stili.
-import { TC, zemin, kalem, ok, etiket, yaz, alfaRenk, sinirla, akici, taraliBlok, kutu, dugme, icinde } from "../anim/teknikCizim.js";
+import { TC, zemin, kalem, ok, etiket, yaz, alfaRenk, sinirla, akici, taraliBlok, kutu, dugme, icinde, tebesirCiz } from "../anim/teknikCizim.js";
 import { sayiTR } from "../anim/cizim.js";
+import { oyunKur, dene, yildizlar, oyunKartlari } from "./oyunOrtak.js";
 
 // ---------- Fizik (çizimden bağımsız) ----------
 export const G = 10, YOL = { a: 1, b: 0.6, c: 0.6, d: 0.7 }; // m
@@ -38,7 +39,24 @@ export function coz(tur, { m1, m2 = 0, F = 0, k = 0, teta = 37, alfa = 0 }) {
 
 const NS = "\u202f";
 const nb = (v, b, o = 2) => sayiTR(v, o) + NS + b;
-const turu = (d) => (d.set ? ["b", "c", "d"][d.durum ?? 0] : "a");
+// ---------- Görevler ----------
+/** hedef: a (imzalı ivme), T (ip gerilmesi), F (kuvvet). p: başlangıç düzeneği. */
+export const GOREV_A = [
+  { tur: "a", p: { m1: 2, m2: 3, F: 40 }, k: 0, hedef: { a: 2 }, gorev: "İvme 2 m/s² olsun", ipucu: ["*a* = *F* / (*m*₁ + *m*₂)", "Toplam kütle 5 kg: *F* = 5 · 2", "Oku 10 N yap"], cozum: "*F* = (2 + 3)·2 = 10 N" },
+  { tur: "a", p: { m1: 2, m2: 3, F: 20 }, k: 0, hedef: { a: 3, T: 12 }, gorev: "*a* = 3 m/s², *T* = 12 N olsun", ipucu: ["Arkadaki kutu: *T* = *m*₁·*a*", "*m*₁ = 12 / 3 = 4 kg", "*F* = (*m*₁ + *m*₂)·3"], cozum: "*m*₁ = 4 kg, *F* = (4 + *m*₂)·3" },
+  { tur: "a", p: { m1: 2, m2: 4, F: 10 }, k: 0.4, hedef: { a: 1 }, gorev: "*k* = 0,4: ivme 1 m/s² olsun", ipucu: ["Sürtünme: *k*·(*m*₁ + *m*₂)·*g*", "*F* − 0,4·*m*·10 = *m*·1", "*F* = 5·(*m*₁ + *m*₂)"], cozum: "6 kg için *F* = 30 N: 30 − 24 = 6·1" },
+];
+export const GOREV_B = [
+  { tur: "b", p: { m1: 4, m2: 4, teta: 37 }, k: 0, hedef: { a: 0 }, gorev: "Sistemi dengede tut", ipucu: ["Dengede: *m*₂·*g* = *m*₁·*g*·sin *θ*", "*m*₂ = *m*₁·sin *θ*", "sin 37° = 0,6: 5 kg ile 3 kg"], cozum: "*m*₂ = *m*₁·sin *θ* (5 kg, 37°, 3 kg)" },
+  { tur: "c", p: { m1: 5, m2: 3 }, k: 0, hedef: { a: 2 }, gorev: "Sağ taraf 2 m/s² ile insin", ipucu: ["*a* = (*m*₂ − *m*₁)·*g* / (*m*₁ + *m*₂)", "(*m*₂ − *m*₁) / (*m*₁ + *m*₂) = 1/5", "2 kg ve 3 kg"], cozum: "*a* = (3 − 2)·10 / 5 = 2 m/s²" },
+  { tur: "d", p: { m1: 2, F: 20, alfa: 0 }, k: 0.5, hedef: { a: 0, F: 40 }, gorev: "Yatay it: en küçük *F* ile tut", ipucu: ["Sürtünme ağırlığı dengelemeli: *f* = 20 N", "En çok sürtünme *k*·*N* = 0,5·*F*", "0,5·*F* = 20"], cozum: "*F* = 20 / 0,5 = 40 N (açı 0°)" },
+  { tur: "d", p: { m1: 2, F: 40, alfa: 37 }, k: 0.5, hedef: { a: 2 }, gorev: "Cisim 2 m/s² ile yukarı çıksın", ipucu: ["*N* = *F*·cos *α*, *f* = 0,5·*N*", "*F*·sin *α* − *f* − 20 = 2·2", "Açıyı 53° yap"], cozum: "53°: 0,8*F* − 0,3*F* = 24 → *F* = 48 N" },
+];
+const gorevler = (d) => (d.set ? GOREV_B : GOREV_A);
+const bolumNo = (d) => (d.set ? d.bolumB : d.bolumA) ?? 0;
+export const gorevi = (d) => gorevler(d)[bolumNo(d)]; // undefined: Serbest
+export const basarili = (b, r, p) => Math.abs(r.a - b.hedef.a) < 0.005 && (b.hedef.T == null || Math.abs(r.T - b.hedef.T) < 0.005) && (b.hedef.F == null || (p.F === b.hedef.F && p.alfa === 0));
+const turu = (d) => gorevi(d)?.tur ?? (d.set ? ["b", "c", "d"][d.durum ?? 0] : "a");
 const SECENEK = {
   a: [["Sağa hızlanır", 1], ["Durur", 0]],
   b: [["Yukarı çıkar", 1], ["Durur", 0], ["Aşağı iner", -1]],
@@ -48,8 +66,11 @@ const SECENEK = {
 
 export const ayarlar = [
   { id: "set", ad: "Takım", min: 0, max: 1, adim: 1, varsayilan: 0, gorunurmu: () => false },
-  { id: "durum", ad: "Düzenek", tur: "secim", secenekler: ["Eğik", "Makara", "Duvar"], varsayilan: 0, gorunurmu: (d) => !!d.set },
-  { id: "k", ad: "Sürtünme *k*", min: 0, max: 0.8, adim: 0.05, varsayilan: 0, ondalik: 2, gorunurmu: (d) => turu(d) !== "c" },
+  { id: "bolumA", ad: "Görev", tur: "secim", secenekler: [...GOREV_A.map((_, i) => String(i + 1)), "Serbest"], varsayilan: 0, gorunurmu: (d) => !d.set },
+  { id: "bolumB", ad: "Görev", tur: "secim", secenekler: [...GOREV_B.map((_, i) => String(i + 1)), "Serbest"], varsayilan: 0, gorunurmu: (d) => !!d.set },
+  { id: "ipucu", ad: "İpucu", tur: "dugme", gorunurmu: (d) => !!gorevi(d) },
+  { id: "durum", ad: "Düzenek", tur: "secim", secenekler: ["Eğik", "Makara", "Duvar"], varsayilan: 0, gorunurmu: (d) => !!d.set && !gorevi(d) },
+  { id: "k", ad: "Sürtünme *k*", min: 0, max: 0.8, adim: 0.05, varsayilan: 0, ondalik: 2, gorunurmu: (d) => !gorevi(d) && turu(d) !== "c" },
 ];
 export const formuller = ["**F**ₙₑₜ = *m*·**a**", "Sürtünme en çok *k*·*N*", "Burada statik ve kinetik *k* eşit"];
 export const aciklama = (d) => "Bağlı cisimler: kutuları ve kuvvet okunu sürükleyin, hareketin yönünü tahmin edip Bırak düğmesine basın.";
@@ -59,12 +80,14 @@ const DUGME = { x: 522, y: 368, w: 106, h: 42 };
 const dugmeler = (tur) => { const l = SECENEK[tur], w = (490 - 8 * (l.length - 1)) / l.length; return l.map(([ad, v], i) => ({ ad, v, x: 14 + i * (w + 8), y: 368, w, h: 42 })); };
 
 function hazirla(durum) {
-  const y = durum.yerel, d = durum.deger, tur = turu(d);
-  if (y.tur !== tur) {
-    y.tur = tur; y.p = { a: { m1: 2, m2: 3, F: 20 }, b: { m1: 4, m2: 3, teta: 37 }, c: { m1: 2, m2: 3 }, d: { m1: 2, F: 40, alfa: 37 } }[tur];
-    y.tahmin = null; y.durumu = "hazir"; y.dogdu ??= performance.now();
+  const y = durum.yerel, d = durum.deger, tur = turu(d), b = gorevi(d);
+  const o = oyunKur(y, `${d.set}/${bolumNo(d)}/${tur}`, durum);
+  if (o.yeni) {
+    y.tur = tur; y.p = { ...(b?.p ?? { a: { m1: 2, m2: 3, F: 20 }, b: { m1: 4, m2: 3, teta: 37 }, c: { m1: 2, m2: 3 }, d: { m1: 2, F: 40, alfa: 37 } }[tur]) };
+    y.tahmin = null; y.tut = null; y.durumu = "hazir"; y.dogdu ??= performance.now();
   }
-  if (y.k !== d.k) { y.k = d.k; y.durumu = "hazir"; }
+  const k = b ? b.k : d.k;
+  if (y.k !== k) { y.k = k; y.durumu = "hazir"; }
   return y;
 }
 const sonuc = (y) => coz(y.tur, { ...y.p, k: y.tur === "c" ? 0 : y.k ?? 0 });
@@ -98,12 +121,13 @@ export function isaretci(tur, px, py, durum) {
   const y = hazirla(durum), p = y.p;
   if (tur === "bas") {
     y.tut = null;
-    const t = dugmeler(y.tur).find((r) => icinde(r, px, py, 4));
+    const b = gorevi(durum.deger), t = !b && dugmeler(y.tur).find((r) => icinde(r, px, py, 4));
     if (t) { if (y.durumu === "hazir") y.tahmin = t.v; return; }
     if (icinde(DUGME, px, py)) {
-      if (y.durumu === "bitti") { y.durumu = "hazir"; y.tahmin = null; }
+      if (b && y.oyun.bitti) durum.ata(durum.deger.set ? "bolumB" : "bolumA", bolumNo(durum.deger) + 1);
+      else if (y.durumu === "bitti") { y.durumu = "hazir"; y.tahmin = null; }
       else if (y.durumu === "hazir") {
-        if (y.tahmin == null) y.uyar = performance.now();
+        if (!b && y.tahmin == null) y.uyar = performance.now();
         else { y.kosu = sonuc(y); y.durumu = "kosuyor"; y.t0 = performance.now() - (durum.azHareket ? 1e7 : 0); }
       }
       return;
@@ -151,9 +175,9 @@ function cisim(ctx, b, ad, m, tut) {
   kutu(ctx, b.x, b.y, b.w, b.h, { renk: tut ? TC.konum : TC.cizgi });
   yaz(ctx, `${m}${NS}kg`, b.x + b.w / 2, b.y + b.h / 2 + 1, { ag: 700, capa: "center", renk: TC.cizgi });
 }
-const kulp = (ctx, x, y, renk) => { ctx.beginPath(); ctx.arc(x, y, 11, 0, 7); ctx.fillStyle = alfaRenk(renk, 0.25); ctx.fill(); ctx.strokeStyle = renk; ctx.lineWidth = 1.8; ctx.stroke(); };
+const kulp = (ctx, x, y, renk) => { ctx.beginPath(); ctx.arc(x, y, 11, 0, 7); ctx.fillStyle = alfaRenk(renk, 0.25); ctx.fill(); tebesirCiz(ctx, renk, 1.8); };
 function makara(ctx, x, y, r) {
-  ctx.beginPath(); ctx.arc(x, y, r, 0, 7); ctx.fillStyle = TC.alt; ctx.fill(); ctx.strokeStyle = TC.cizgi; ctx.lineWidth = 2.4; ctx.stroke();
+  ctx.beginPath(); ctx.arc(x, y, r, 0, 7); ctx.fillStyle = TC.alt; ctx.fill(); tebesirCiz(ctx, TC.cizgi, 2.4);
   ctx.beginPath(); ctx.arc(x, y, 3, 0, 7); ctx.fillStyle = TC.cizgi; ctx.fill();
 }
 const kuvvetOku = (ctx, x0, y0, x1, y1) => ok(ctx, x0, y0, x1, y1, TC.kuvvet, 3.2);
@@ -181,7 +205,7 @@ function cizB(ctx, y, g, goster) {
   const p = y.p, { alt, sn, cs, merkez, w, h, b2 } = g;
   kalem(ctx, [alt, [TEPE.x, alt[1]], [TEPE.x, TEPE.y], alt], TC.cizgi, 2.4);
   if ((y.k ?? 0) > 0) kalem(ctx, [[alt[0] + sn * 4, alt[1] + cs * 4], [TEPE.x + sn * 4, TEPE.y + cs * 4]], alfaRenk(TC.cizgi, 0.7), 3, { kesik: [3, 5] });
-  ctx.beginPath(); ctx.arc(alt[0], alt[1], 34, -p.teta * Math.PI / 180, 0); ctx.strokeStyle = TC.konum; ctx.lineWidth = 1.8; ctx.stroke();
+  ctx.beginPath(); ctx.arc(alt[0], alt[1], 34, -p.teta * Math.PI / 180, 0); tebesirCiz(ctx, TC.konum, 1.8);
   etiket(ctx, `${p.teta}°`, alt[0] + 68, alt[1] - 14, TC.konum);
   const pm = [TEPE.x + 2, TEPE.y - h / 2];
   kalem(ctx, [[merkez[0] + cs * w / 2, merkez[1] - sn * w / 2], [TEPE.x - sn * 14, TEPE.y - cs * 14]], TC.cizgi, 2);
@@ -209,7 +233,7 @@ function cizC(ctx, y, g, goster) {
   taraliBlok(ctx, 190, 44, 140, 12);
   kalem(ctx, [[260, 56], [260, 92]], TC.cizgi, 2.4);
   kalem(ctx, [[220, 92], [220, b1.y]], TC.cizgi, 2); kalem(ctx, [[300, 92], [300, b2.y]], TC.cizgi, 2);
-  ctx.beginPath(); ctx.arc(260, 92, 40, Math.PI, 0); ctx.strokeStyle = TC.cizgi; ctx.lineWidth = 2; ctx.stroke();
+  ctx.beginPath(); ctx.arc(260, 92, 40, Math.PI, 0); tebesirCiz(ctx, TC.cizgi, 2);
   makara(ctx, 260, 92, 36);
   cisim(ctx, b1, "m1", p.m1, y.tut?.ne === "m1"); cisim(ctx, b2, "m2", p.m2, y.tut?.ne === "m2");
   yaz(ctx, "*m*₁ ↕", b1.x - 14, b1.y + b1.h / 2, { capa: "trailing", renk: TC.soluk });
@@ -230,7 +254,7 @@ function cizD(ctx, y, g, goster) {
   kuvvetOku(ctx, kuyruk[0], kuyruk[1], tip[0], tip[1]);
   if (p.alfa > 0) {
     kalem(ctx, [[kuyruk[0], kuyruk[1]], [kuyruk[0] + 46, kuyruk[1]]], TC.soluk, 1.2, { kesik: [5, 4] });
-    ctx.beginPath(); ctx.arc(kuyruk[0], kuyruk[1], 30, -p.alfa * Math.PI / 180, 0); ctx.strokeStyle = TC.konum; ctx.lineWidth = 1.6; ctx.stroke();
+    ctx.beginPath(); ctx.arc(kuyruk[0], kuyruk[1], 30, -p.alfa * Math.PI / 180, 0); tebesirCiz(ctx, TC.konum, 1.6);
   }
   if (y.durumu === "hazir") kulp(ctx, kuyruk[0], kuyruk[1], TC.kuvvet);
   etiket(ctx, `*F* = ${nb(p.F, "N", 0)},  açı ${p.alfa}°`, 16, 66, TC.kuvvet, "leading");
@@ -250,7 +274,16 @@ function cizD(ctx, y, g, goster) {
 
 export function ciz(ctx, w, h, durum) {
   const y = hazirla(durum);
-  if (y.durumu === "kosuyor" && gecen(y) >= surusu(y.tur, y.kosu.a) + (y.kosu.a ? 0 : 0.6)) { y.durumu = "bitti"; durum.ata("son", (durum.deger.son ?? 0) + 1); }
+  if (y.durumu === "kosuyor" && gecen(y) >= surusu(y.tur, y.kosu.a) + (y.kosu.a ? 0 : 0.6)) {
+    y.durumu = "bitti";
+    const b = gorevi(durum.deger), r = y.kosu;
+    if (b) {
+      const fark = Math.abs(r.a - b.hedef.a) >= 0.005 ? (r.a ? `${SECENEK[y.tur].find((x) => x[1] === Math.sign(r.a))?.[0] ?? "Sola"}: *a* = ${nb(Math.abs(r.a), "m/s²")}` : "Sistem durdu: *a* = 0")
+        : b.hedef.T != null && Math.abs(r.T - b.hedef.T) >= 0.005 ? `İvme tamam; *T* = ${nb(r.T, "N")}` : "Durdu, ama daha küçük *F* de yeter";
+      dene(y.oyun, basarili(b, r, y.p), fark);
+    }
+    durum.ata("son", (durum.deger.son ?? 0) + 1);
+  }
   let t = 0, s = 0;
   if (y.durumu !== "hazir") {
     const son = surusu(y.tur, y.kosu.a);
@@ -264,16 +297,27 @@ export function ciz(ctx, w, h, durum) {
 
   // Üst satır
   if (y.durumu !== "hazir") yaz(ctx, `*t* = ${nb(t, "s")}`, 626, 26, { ag: 700, capa: "trailing", renk: TC.konum });
-  let metin = y.tahmin == null ? "Önce tahmin et, sonra bırak" : "Tahminin seçildi: BIRAK", renk = TC.cizgi;
-  if (y.uyar && performance.now() - y.uyar < 1500 && y.tahmin == null) { metin = "Önce alttan bir tahmin seç!"; renk = TC.ivme; }
-  if (y.durumu === "kosuyor") metin = "";
-  if (y.durumu === "bitti") {
-    const yon = Math.sign(y.kosu.a), dogru = yon === y.tahmin;
-    const ad = SECENEK[y.tur].find((x) => x[1] === yon)?.[0] ?? "Sola";
-    metin = `${dogru ? "Doğru tahmin" : "Tahmin tutmadı"}: ${ad.toLocaleLowerCase("tr")}${yon ? `, *a* = ${nb(Math.abs(y.kosu.a), "m/s²")}` : ", *a* = 0"}`;
-    renk = dogru ? TC.konum : TC.ivme;
+  const b = gorevi(durum.deger), o = y.oyun;
+  let dugmeAdi = y.durumu === "bitti" ? "BAŞA AL" : "BIRAK";
+  if (b) {
+    yildizlar(ctx, o);
+    const metin = o.bitti ? "Hedefe ulaştın!" : y.durumu === "bitti" ? o.mesaj : b.gorev;
+    yaz(ctx, metin, 108, 26, { ag: 700, renk: o.bitti ? TC.konum : y.durumu === "bitti" ? TC.ivme : TC.cizgi });
+    if (o.bitti) dugmeAdi = bolumNo(durum.deger) < gorevler(durum.deger).length - 1 ? "SONRAKİ" : "SERBEST";
+    yaz(ctx, `Görev ${bolumNo(durum.deger) + 1}${y.k ? `,  *k* = ${sayiTR(y.k, 2)}` : ""}`, 16, 390, { ag: 700, renk: TC.soluk });
+    oyunKartlari(ctx, o, b, durum, 14, 316, 494, y.durumu === "kosuyor" || !!y.tut);
+  } else {
+    let metin = y.tahmin == null ? "Önce tahmin et, sonra bırak" : "Tahminin seçildi: BIRAK", renk = TC.cizgi;
+    if (y.uyar && performance.now() - y.uyar < 1500 && y.tahmin == null) { metin = "Önce alttan bir tahmin seç!"; renk = TC.ivme; }
+    if (y.durumu === "kosuyor") metin = "";
+    if (y.durumu === "bitti") {
+      const yon = Math.sign(y.kosu.a), dogru = yon === y.tahmin;
+      const ad = SECENEK[y.tur].find((x) => x[1] === yon)?.[0] ?? "Sola";
+      metin = `${dogru ? "Doğru tahmin" : "Tahmin tutmadı"}: ${ad.toLocaleLowerCase("tr")}${yon ? `, *a* = ${nb(Math.abs(y.kosu.a), "m/s²")}` : ", *a* = 0"}`;
+      renk = dogru ? TC.konum : TC.ivme;
+    }
+    yaz(ctx, metin, 16, 26, { ag: 700, renk });
+    for (const r of dugmeler(y.tur)) dugme(ctx, r, r.ad, { dolu: y.tahmin === r.v, renk: TC.hiz, soluk: y.durumu !== "hazir" && y.tahmin !== r.v });
   }
-  yaz(ctx, metin, 16, 26, { ag: 700, renk });
-  for (const r of dugmeler(y.tur)) dugme(ctx, r, r.ad, { dolu: y.tahmin === r.v, renk: TC.hiz, soluk: y.durumu !== "hazir" && y.tahmin !== r.v });
-  dugme(ctx, DUGME, y.durumu === "bitti" ? "BAŞA AL" : "BIRAK", { dolu: y.durumu !== "bitti", soluk: y.durumu === "kosuyor" });
+  dugme(ctx, DUGME, dugmeAdi, { dolu: dugmeAdi !== "BAŞA AL", soluk: y.durumu === "kosuyor" });
 }

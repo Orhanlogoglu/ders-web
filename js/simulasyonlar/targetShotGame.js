@@ -1,6 +1,6 @@
 // "Topu hedefe ulaştır" oyunu (11. sınıf, İki Boyutta Sabit İvmeli Hareket; web'e özel, 2026-12-23).
 // Hız okunun ucu sürüklenir, önce hesap yapılır, sonra GÖNDER'e basılır; iz kalır, hedef kaçarsa sapma söylenir. Teknik çizim stili.
-import { TC, zemin, kalem, ok, top, etiket, yaz, saydam, alfaRenk, olc, sinirla, akici } from "../anim/teknikCizim.js";
+import { TC, tebesirCiz, zemin, kalem, ok, top, etiket, yaz, saydam, alfaRenk, olc, sinirla, akici } from "../anim/teknikCizim.js";
 
 export const G = 10, NS = "\u202f";
 const HAZIR = { 0: [0, 1], 30: [0.5, Math.sqrt(3) / 2], 37: [0.6, 0.8], 45: [Math.SQRT1_2, Math.SQRT1_2], 53: [0.8, 0.6], 60: [Math.sqrt(3) / 2, 0.5], 90: [1, 0] };
@@ -129,7 +129,7 @@ function yildiz(ctx, x, y, r, dolu) {
   ctx.beginPath();
   for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, q = i % 2 ? r * 0.45 : r; ctx.lineTo(x + q * Math.cos(a), y + q * Math.sin(a)); }
   ctx.closePath(); if (dolu) { ctx.fillStyle = TC.konum; ctx.fill(); }
-  ctx.strokeStyle = dolu ? TC.konum : TC.soluk; ctx.lineWidth = 1.5; ctx.lineJoin = "round"; ctx.stroke();
+  ctx.lineJoin = "round"; tebesirCiz(ctx, dolu ? TC.konum : TC.soluk, 1.5);
 }
 function yolCiz(ctx, b, v, aci, t1, renk, kal, kesik) {
   const nk = []; for (let i = 0; i <= 60; i++) { const p = konum(v, aci, b.h, t1 * i / 60); nk.push([ex(p.x), ey(p.y)]); }
@@ -138,8 +138,8 @@ function yolCiz(ctx, b, v, aci, t1, renk, kal, kesik) {
 function taraliBlok(ctx, x, y, w, h) {
   ctx.save(); ctx.beginPath(); ctx.rect(x, y, w, h); ctx.fillStyle = alfaRenk(TC.kart, 0.85); ctx.fill(); ctx.clip(); ctx.beginPath();
   for (let i = -h; i < w; i += 11) { ctx.moveTo(x + i, y + h); ctx.lineTo(x + i + h, y); }
-  ctx.strokeStyle = alfaRenk(TC.cizgi, 0.3); ctx.lineWidth = 1; ctx.stroke(); ctx.restore();
-  ctx.strokeStyle = TC.cizgi; ctx.lineWidth = 1.8; ctx.strokeRect(x, y, w, h);
+  tebesirCiz(ctx, alfaRenk(TC.cizgi, 0.3), 1); ctx.restore();
+  ctx.beginPath(); ctx.rect(x, y, w, h); tebesirCiz(ctx, TC.cizgi, 1.8);
 }
 
 export function ciz(ctx, w, h, durum) {
@@ -160,7 +160,7 @@ export function ciz(ctx, w, h, durum) {
     if (!y.atis) { etiket(ctx, `${b.hedef.y}${NS}m`, ex(b.hedef.x) + 26, ey(9), TC.konum, "leading"); kalem(ctx, [[ex(b.hedef.x), ey(0)], [ex(b.hedef.x), ey(hy)]], alfaRenk(TC.konum, 0.5), 1.2, { kesik: [5, 5] }); }
   }
   const nefes = az ? 0 : 1.5 * Math.sin(simdi / 350), tx = ex(b.hedef.x), ty = ey(hy);
-  for (const r of [13 + nefes, 7]) { ctx.beginPath(); ctx.arc(tx, ty, r, 0, 7); ctx.strokeStyle = TC.konum; ctx.lineWidth = 2.4; ctx.stroke(); }
+  for (const r of [13 + nefes, 7]) { ctx.beginPath(); ctx.arc(tx, ty, r, 0, 7); tebesirCiz(ctx, TC.konum, 2.4); }
   ctx.beginPath(); ctx.arc(tx, ty, 2.5, 0, 7); ctx.fillStyle = TC.konum; ctx.fill();
   etiket(ctx, nb(b.hedef.x, "m"), tx, Y0 + 21, TC.konum);
   // Eski atışların izleri
@@ -170,10 +170,10 @@ export function ciz(ctx, w, h, durum) {
   if (!y.atis) {
     if (b.kilit !== "aci") {
       kalem(ctx, [[ox, oy], [ux, oy]], alfaRenk(TC.hiz, 0.65), 2, { kesik: [6, 5] }); kalem(ctx, [[ux, oy], [ux, uy]], alfaRenk(TC.hiz, 0.65), 2, { kesik: [6, 5] });
-      ctx.beginPath(); ctx.arc(ox, oy, 30, Math.min(0, -y.aci * Math.PI / 180), Math.max(0, -y.aci * Math.PI / 180)); ctx.strokeStyle = TC.cizgi; ctx.lineWidth = 1.5; ctx.stroke();
+      ctx.beginPath(); ctx.arc(ox, oy, 30, Math.min(0, -y.aci * Math.PI / 180), Math.max(0, -y.aci * Math.PI / 180)); tebesirCiz(ctx, TC.cizgi, 1.5);
     }
     ok(ctx, ox, oy, ux, uy, TC.hiz, 4);
-    if (!y.bitti) { ctx.beginPath(); ctx.arc(ux, uy, 12 + (y.tutuyor ? 3 : nefes), 0, 7); ctx.fillStyle = alfaRenk(TC.hiz, 0.22); ctx.fill(); ctx.strokeStyle = TC.hiz; ctx.lineWidth = 1.6; ctx.stroke(); }
+    if (!y.bitti) { ctx.beginPath(); ctx.arc(ux, uy, 12 + (y.tutuyor ? 3 : nefes), 0, 7); ctx.fillStyle = alfaRenk(TC.hiz, 0.22); ctx.fill(); tebesirCiz(ctx, TC.hiz, 1.6); }
     etiket(ctx, b.kilit === "aci" ? nb(y.v, "m/s") : `${nb(y.v, "m/s")}, ${say(y.aci, 0)}°`, ux + 20, uy - 16, TC.hiz, "leading");
     top(ctx, ox, oy, 8.5, 1);
   } else {
@@ -183,12 +183,12 @@ export function ciz(ctx, w, h, durum) {
     top(ctx, X, Y, 8.5, 1); etiket(ctx, `*t* = ${nb(t, "s")}`, 24, 72, TC.cizgi, "leading");
   }
   // Hedefe ulaşma halkaları
-  if (y.ulasti && !az) { const u = (simdi - y.ulasti) / 900; if (u < 1) for (const k of [0, 0.25, 0.5]) { const q = sinirla(u * 1.5 - k); if (q > 0 && q < 1) { ctx.beginPath(); ctx.arc(ex(y.varis.x), ey(y.varis.y), 70 * q, 0, 7); ctx.strokeStyle = alfaRenk(TC.konum, 1 - q); ctx.lineWidth = 3; ctx.stroke(); } } }
+  if (y.ulasti && !az) { const u = (simdi - y.ulasti) / 900; if (u < 1) for (const k of [0, 0.25, 0.5]) { const q = sinirla(u * 1.5 - k); if (q > 0 && q < 1) { ctx.beginPath(); ctx.arc(ex(y.varis.x), ey(y.varis.y), 70 * q, 0, 7); tebesirCiz(ctx, alfaRenk(TC.konum, 1 - q), 3); } } }
   // İpucu kartı: her basışta bir satır daha
   const satir = Math.min((durum.deger.ipucu ?? 0) - y.ipucuBas, b.ipucu.length);
   if (satir > 0 && !y.bitti && !y.atis) {
     const [kx, ky] = b.kart, gen = Math.max(...b.ipucu.map((m) => olc(ctx, m, 600))) + 24, x = Math.min(kx, w - 14 - gen);
-    ctx.fillStyle = alfaRenk(TC.kart, 0.93); ctx.fillRect(x, ky, gen, satir * 27 + 12); ctx.strokeStyle = alfaRenk(TC.konum, 0.7); ctx.lineWidth = 1.3; ctx.strokeRect(x, ky, gen, satir * 27 + 12);
+    ctx.fillStyle = alfaRenk(TC.kart, 0.93); ctx.fillRect(x, ky, gen, satir * 27 + 12); ctx.beginPath(); ctx.rect(x, ky, gen, satir * 27 + 12); tebesirCiz(ctx, alfaRenk(TC.konum, 0.7), 1.3);
     for (let i = 0; i < satir; i++) yaz(ctx, b.ipucu[i], x + 12, ky + 20 + i * 27, { ag: 600, renk: i ? TC.cizgi : TC.konum });
   }
   // Üst satır: yıldızlar ve düğme

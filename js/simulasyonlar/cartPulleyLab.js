@@ -1,7 +1,8 @@
 // "Araba ve kanca" deneyi (11. sınıf, Newton'ın Hareket Yasaları; web'e özel, 2026-12-23).
 // Diskler ve bloklar sürüklenip arabaya / kancaya konur; önce tahmin, sonra BIRAK. Teknik çizim stili.
-import { TC, zemin, kalem, ok, etiket, yaz, saydam, alfaRenk, sinirla, akici, taraliBlok, kutu, dugme, icinde } from "../anim/teknikCizim.js";
+import { TC, zemin, kalem, ok, etiket, yaz, saydam, alfaRenk, sinirla, akici, taraliBlok, kutu, dugme, icinde, tebesir, tebesirCiz } from "../anim/teknikCizim.js";
 import { sayiTR } from "../anim/cizim.js";
+import { oyunKur, dene, yildizlar, oyunKartlari } from "./oyunOrtak.js";
 
 // ---------- Fizik (çizimden bağımsız) ----------
 export const G = 10, YOL = 0.6, ARABA = 400, BLOK = 500; // g
@@ -16,10 +17,28 @@ const NS = "\u202f";
 const nb = (v, b, o = 2) => sayiTR(v, o) + NS + b;
 const toplam = (l) => l.reduce((a, b) => a + b, 0);
 
+// ---------- Görevler ----------
+export const BOLUMLER = [
+  { ad: "1", hedef: { a: 2 }, gorev: "İvme 2 m/s² olsun", ipucu: ["Araba 400 g; *a* = *m*ₖ·*g* / (*M* + *m*ₖ)", "2 = *m*ₖ·10 / (400 + *m*ₖ)", "Kancaya 100 g koymayı dene"], cozum: "*a* = 100·10 / 500 = 2 m/s²" },
+  { ad: "2", hedef: { a: 1 }, gorev: "İvme 1 m/s² olsun", ipucu: ["Kuvvet aynıysa kütle 2 katı: ivme yarı", "100 g kanca ile toplam 1000 g gerekir", "Arabaya 500 g blok koy"], cozum: "*a* = 100·10 / 1000 = 1 m/s²" },
+  { ad: "3", hedef: { a: 3, M: 1000 }, gorev: "Sistem 1 kg, ivme 3 m/s²", ipucu: ["*F* = *M*·*a* = 1 kg · 3 m/s² = 3 N", "Kancada 300 g olmalı", "Arabaya da 300 g disk koy: 400 + 300 + 300"], cozum: "Kanca 300 g, araba 700 g: *a* = 3 / 1 = 3 m/s²" },
+  { ad: "4", hedef: { t: 0.6 }, gorev: "0,6 m'yi 0,6 s'de al", ipucu: ["*x* = ½·*a*·*t*²  →  *a* = 2*x* / *t*²", "*a* = 1,2 / 0,36 = 10/3 m/s²", "*m*ₖ / (*M* + *m*ₖ) = 1/3: 200 g ve 400 g"], cozum: "Kanca 200 g, boş araba: *a* = 2 / 0,6 ≈ 3,33 m/s²" },
+];
+const SERBEST = BOLUMLER.length;
+/** Görev sağlandı mı? M: araba tarafı (g), m: kanca (g). */
+export function basarili(hedef, M, m) {
+  const a = ivme(M, m);
+  if (hedef.t) return a > 0 && Math.abs(sure(a) - hedef.t) < 0.005;
+  return Math.abs(a - hedef.a) < 0.005 && (!hedef.M || M + m === hedef.M);
+}
+const oyunda = (d) => (d.bolum ?? 0) < SERBEST;
+
 export const ayarlar = [
-  { id: "tahmin", ad: "Tahminim *a*", min: 0, max: 6, adim: 0.1, varsayilan: 0, birim: "m/s²", ondalik: 1 },
+  { id: "bolum", ad: "Görev", tur: "secim", secenekler: [...BOLUMLER.map((b) => b.ad), "Serbest"], varsayilan: 0 },
+  { id: "ipucu", ad: "İpucu", tur: "dugme", gorunurmu: oyunda },
+  { id: "tahmin", ad: "Tahminim *a*", min: 0, max: 6, adim: 0.1, varsayilan: 0, birim: "m/s²", ondalik: 1, gorunurmu: (d) => !oyunda(d) },
   { id: "grafik", ad: "Grafik", tur: "secim", secenekler: ["*v*–*t*", "*a*–*F*", "*a*–1/*M*"], varsayilan: 0 },
-  { id: "sil", ad: "Ölçümleri sil", tur: "dugme" },
+  { id: "sil", ad: "Ölçümleri sil", tur: "dugme", gorunurmu: (d) => !oyunda(d) },
 ];
 export const formuller = ["*F* = *m*ₖ·*g*", "*a* = *m*ₖ·*g* / (*M* + *m*ₖ)", "*x* = ½·*a*·*t*²"];
 export const aciklama = () => "Araba ve kanca deneyi: ağırlık disklerini kancaya, kütle bloklarını arabaya sürükleyin, sonra Bırak düğmesine basın.";
@@ -37,6 +56,8 @@ function hazirla(durum) {
   const y = durum.yerel;
   if (!y.kanca) Object.assign(y, { kanca: [100], disk: [], blok: 0, olcumler: [], izler: [], durumu: "hazir", t0: 0, tut: null, dogdu: performance.now(), sil: durum.deger.sil ?? 0 });
   if ((durum.deger.sil ?? 0) !== y.sil) { y.sil = durum.deger.sil ?? 0; y.olcumler = []; y.izler = []; }
+  const bolum = durum.deger.bolum ?? 0, o = oyunKur(y, bolum, durum);
+  if (o.yeni && bolum < SERBEST) Object.assign(y, { kanca: [], disk: [], blok: 0, izler: [], durumu: "hazir", tut: null });
   return y;
 }
 const kutleler = (y) => { const M = ARABA + BLOK * y.blok + toplam(y.disk), m = toplam(y.kanca); return { M, m, a: ivme(M, m) }; };
@@ -58,12 +79,14 @@ function kancaOgeleri(y, ky) {
 
 function birakDugmesi(durum, y) {
   if (y.durumu === "kosuyor") return;
+  const bolum = durum.deger.bolum ?? 0;
+  if (bolum < SERBEST && y.oyun.bitti) { durum.ata("bolum", bolum + 1); return; }
   if (y.durumu === "bitti") { y.durumu = "hazir"; return; }
   const k = kutleler(y);
   y.durumu = "kosuyor"; y.kosu = { ...k, tahmin: durum.deger.tahmin ?? 0 };
   y.t0 = performance.now() - (durum.azHareket ? 1e7 : 0);
-  if (!(k.a > 0)) { y.durumu = "bitti"; }
-  durum.ata("son", (durum.deger.son ?? 0) + 1);
+  if (!(k.a > 0)) bitir(durum, y);
+  else durum.ata("son", (durum.deger.son ?? 0) + 1);
 }
 function bitir(durum, y) {
   const k = y.kosu;
@@ -71,6 +94,13 @@ function bitir(durum, y) {
   const o = { M: k.M + k.m, F: kuvvet(k.m), a: k.a };
   if (!y.olcumler.some((p) => p.M === o.M && p.F === o.F)) y.olcumler.push(o);
   y.izler.push(k.a); if (y.izler.length > 4) y.izler.shift();
+  const b = BOLUMLER[durum.deger.bolum ?? 0];
+  if (b) {
+    const h = b.hedef, iyi = basarili(h, k.M, k.m);
+    const fark = h.t ? (k.a > 0 ? `*t* = ${nb(sure(k.a), "s")}: ${sure(k.a) > h.t ? "yavaş" : "hızlı"}` : "Araba hareket etmedi")
+      : Math.abs(k.a - h.a) < 0.005 ? `İvme tamam; sistem ${nb((k.M + k.m) / 1000, "kg")}` : `*a* = ${nb(k.a, "m/s²")}: ${k.a > h.a ? "fazla" : "az"}`;
+    dene(y.oyun, iyi, fark);
+  }
   durum.ata("son", (durum.deger.son ?? 0) + 1);
 }
 
@@ -127,7 +157,7 @@ const blok = (ctx, x, y) => kutu(ctx, x, y, 46, 20, { r: 3, dolgu: alfaRenk(TC.c
 function araba(ctx, y, x, s) {
   kutu(ctx, x, RAY - 42, AG, 26);
   for (const cx of [x + 22, x + AG - 22]) {
-    ctx.beginPath(); ctx.arc(cx, RAY - 10, 9, 0, 7); ctx.fillStyle = TC.alt; ctx.fill(); ctx.strokeStyle = TC.cizgi; ctx.lineWidth = 2; ctx.stroke();
+    ctx.beginPath(); ctx.arc(cx, RAY - 10, 9, 0, 7); ctx.fillStyle = TC.alt; ctx.fill(); tebesirCiz(ctx, TC.cizgi, 2);
     const a = s * PX / 9;
     kalem(ctx, [[cx - 9 * Math.cos(a), RAY - 10 - 9 * Math.sin(a)], [cx + 9 * Math.cos(a), RAY - 10 + 9 * Math.sin(a)]], TC.soluk, 1.2);
   }
@@ -148,7 +178,7 @@ function eksen(ctx, g, xMax, yMax, xAd, yAd, xTik, yTik, renk) {
 function grafik(ctx, durum, y, t) {
   const tur = durum.deger.grafik ?? 0, g = GR;
   ctx.fillStyle = alfaRenk(TC.kart, 0.72); ctx.fillRect(g.x, g.y, g.w, g.h);
-  ctx.strokeStyle = alfaRenk(TC.cizgi, 0.45); ctx.lineWidth = 1; ctx.strokeRect(g.x, g.y, g.w, g.h);
+  ctx.beginPath(); ctx.rect(g.x, g.y, g.w, g.h); tebesirCiz(ctx, alfaRenk(TC.cizgi, 0.45), 1);
   const k = y.durumu === "hazir" ? kutleler(y) : y.kosu;
   if (tur === 0) {
     const { px, py } = eksen(ctx, g, 2.5, 3, "*t* (s)", "*v* (m/s)", [0.5, 1, 1.5, 2], [1, 2, 3], TC.hiz);
@@ -156,7 +186,7 @@ function grafik(ctx, durum, y, t) {
     y.izler.forEach((a) => cizgi(a, Math.min(sure(a), 2.5), alfaRenk(TC.cizgi, 0.3), 1.6));
     if (y.durumu !== "hazir" && k.a > 0) {
       cizgi(k.a, t, TC.hiz, 3.4);
-      const u = Math.min(t, 2.5); ctx.beginPath(); ctx.arc(px(u), py(Math.min(k.a * u, 3)), 6, 0, 7); ctx.fillStyle = TC.cisim; ctx.fill();
+      const u = Math.min(t, 2.5); ctx.beginPath(); ctx.arc(px(u), py(Math.min(k.a * u, 3)), 6, 0, 7); ctx.fillStyle = tebesir(ctx, TC.cisim, "yazi"); ctx.fill();
     }
     return;
   }
@@ -168,7 +198,7 @@ function grafik(ctx, durum, y, t) {
   const nx = (p) => birOrtak ? p.F : 1000 / p.M;
   yaz(ctx, birOrtak ? `*M* = ${nb(Msis / 1000, "kg")}` : `*F* = ${nb(F, "N")}`, g.x + g.w - 10, g.y + 18, { ag: 700, renk: TC.konum, capa: "trailing" });
   if (nok.length > 1) { const u = nok.reduce((a, b) => (nx(b) > nx(a) ? b : a)); kalem(ctx, [[px(0), py(0)], [px(nx(u)), py(u.a)]], alfaRenk(TC.ivme, 0.8), 2, { kesik: [7, 5] }); }
-  for (const p of nok) { ctx.beginPath(); ctx.arc(px(nx(p)), py(p.a), 6, 0, 7); ctx.fillStyle = TC.ivme; ctx.fill(); ctx.strokeStyle = TC.cizgi; ctx.lineWidth = 1.5; ctx.stroke(); }
+  for (const p of nok) { ctx.beginPath(); ctx.arc(px(nx(p)), py(p.a), 6, 0, 7); ctx.fillStyle = tebesir(ctx, TC.ivme, "yazi"); ctx.fill(); tebesirCiz(ctx, TC.cizgi, 1.5); }
   if (!nok.length) yaz(ctx, "Ölçüm için BIRAK", g.x + g.w / 2 + 16, g.y + 110, { capa: "center", renk: TC.soluk });
 }
 
@@ -188,7 +218,7 @@ export function ciz(ctx, w, h, durum) {
   const x = arabaX(s), ky = KANCA_Y + s * PX;
   kalem(ctx, [[x + AG, IP_Y], [MAKARA.x, IP_Y]], TC.cizgi, 1.6);
   kalem(ctx, [[IPX, MAKARA.y], [IPX, ky]], TC.cizgi, 1.6);
-  ctx.beginPath(); ctx.arc(MAKARA.x, MAKARA.y, MAKARA.r, 0, 7); ctx.strokeStyle = TC.cizgi; ctx.lineWidth = 2.4; ctx.stroke();
+  ctx.beginPath(); ctx.arc(MAKARA.x, MAKARA.y, MAKARA.r, 0, 7); tebesirCiz(ctx, TC.cizgi, 2.4);
   araba(ctx, y, x, s);
   kalem(ctx, [[IPX, ky], [IPX, ky + 12]], TC.cizgi, 2.4);
   kalem(ctx, [[IPX - 20, ky + 12], [IPX + 20, ky + 12]], TC.cizgi, 2.4);
@@ -196,7 +226,7 @@ export function ciz(ctx, w, h, durum) {
   if (y.kanca.length === 0) yaz(ctx, "kanca boş", IPX + 6, ky + 30, { capa: "center", renk: TC.soluk });
 
   // Raf
-  ctx.strokeStyle = alfaRenk(TC.cizgi, 0.5); ctx.lineWidth = 1.2; ctx.strokeRect(478, 66, 150, 232);
+  ctx.beginPath(); ctx.rect(478, 66, 150, 232); tebesirCiz(ctx, alfaRenk(TC.cizgi, 0.5), 1.2);
   yaz(ctx, "Sürükle", 553, 82, { capa: "center", renk: TC.soluk });
   disk(ctx, 552, 103, 50); yaz(ctx, `50${NS}g`, 552, 134, { capa: "center", renk: TC.cizgi });
   disk(ctx, 552, 171, 100); yaz(ctx, `100${NS}g`, 552, 204, { capa: "center", renk: TC.cizgi });
@@ -205,16 +235,26 @@ export function ciz(ctx, w, h, durum) {
   yaz(ctx, `*g* = 10${NS}m/s²`, 553, 350, { capa: "center", renk: TC.soluk });
 
   grafik(ctx, durum, y, t);
+  if ((durum.deger.grafik ?? 0) === 0) yaz(ctx, `*t* = ${nb(t, "s")}`, GR.x + GR.w - 10, GR.y + 18, { ag: 700, renk: TC.konum, capa: "trailing" });
   if (y.durumu !== "hazir" && k.a > 0) ok(ctx, x + AG / 2 - 20, RAY + 16, x + AG / 2 - 20 + Math.max(k.a * t * 26, 0), RAY + 16, TC.hiz, 3);
 
-  // Üst satır
-  yaz(ctx, `*t* = ${sayiTR(t, 2)}${NS}s`, 18, 26, { ag: 700, boyut: 24, renk: TC.konum });
-  const metin = y.durumu === "hazir" ? (k.m > 0 ? "*a* = ? Hesapla, sonra bırak" : "Kancaya disk sürükle")
-    : y.durumu === "kosuyor" ? "" : !(k.a > 0) ? "Yük yok: araba durur, *a* = 0"
-    : k.tahmin > 0 ? (Math.abs(k.tahmin - k.a) < 0.06 ? `Tahmin doğru: *a* = ${nb(k.a, "m/s²")}` : `Tahmin ${sayiTR(k.tahmin, 1)}; sonuç ${nb(k.a, "m/s²")}`)
-      : `*a* = ${nb(k.a, "m/s²")}`;
-  yaz(ctx, metin, 326, 26, { capa: "center", renk: y.durumu === "bitti" ? TC.konum : TC.cizgi });
-  dugme(ctx, DUGME, y.durumu === "bitti" ? "BAŞA AL" : "BIRAK", { dolu: y.durumu !== "bitti", soluk: y.durumu === "kosuyor" });
-
+  // Üst satır: görevde yıldız + görev/sonuç, serbestte süre + tahmin
+  const bolum = durum.deger.bolum ?? 0, b = BOLUMLER[bolum], o = y.oyun;
+  let metin, renk = TC.cizgi, dugmeAdi = y.durumu === "bitti" ? "BAŞA AL" : "BIRAK";
+  if (b) {
+    yildizlar(ctx, o);
+    metin = o.bitti ? "Hedefe ulaştın!" : y.durumu === "bitti" ? o.mesaj : `Görev ${b.ad}: ${b.gorev}`;
+    renk = o.bitti ? TC.konum : y.durumu === "bitti" ? TC.ivme : TC.cizgi;
+    if (o.bitti) dugmeAdi = bolum < SERBEST - 1 ? "SONRAKİ" : "SERBEST";
+  } else {
+    metin = y.durumu === "hazir" ? (k.m > 0 ? "*a* = ? Hesapla, sonra bırak" : "Kancaya disk sürükle")
+      : y.durumu === "kosuyor" ? "" : !(k.a > 0) ? "Yük yok: araba durur, *a* = 0"
+      : k.tahmin > 0 ? (Math.abs(k.tahmin - k.a) < 0.06 ? `Tahmin doğru: *a* = ${nb(k.a, "m/s²")}` : `Tahmin ${sayiTR(k.tahmin, 1)}; sonuç ${nb(k.a, "m/s²")}`)
+        : `*a* = ${nb(k.a, "m/s²")}`;
+    if (y.durumu === "bitti") renk = TC.konum;
+  }
+  yaz(ctx, metin, 305, 26, { ag: b ? 700 : 500, capa: "center", renk });
+  dugme(ctx, DUGME, dugmeAdi, { dolu: dugmeAdi !== "BAŞA AL", soluk: y.durumu === "kosuyor" });
+  if (b) oyunKartlari(ctx, o, b, durum, 24, 232, 344, y.durumu === "kosuyor" || !!y.tut);
   if (y.tut?.x != null) y.tut.tur === "blok" ? blok(ctx, y.tut.x - 23, y.tut.y - 10) : disk(ctx, y.tut.x, y.tut.y - 7, y.tut.tur);
 }

@@ -1,13 +1,59 @@
 // "Teknik çizim" (blueprint) görsel stili: mavi zemin, ince ızgara, beyaz çizgi, ölçü okları, kendini çizen çizgiler.
 // Pilot: sahneler/fallGraphs.js (2026-12-23). Yalnızca çizim yardımcıları; fizik içermez.
-import { yaz, olc, satirYuksekligi } from "../sahneler/_dusme.js";
+import { yaz as duzYaz, olc, satirYuksekligi } from "../sahneler/_dusme.js";
 import { sinirla, alfaRenk, yuvarlakDikdortgen } from "./cizim.js";
-export { yaz, olc, satirYuksekligi, sinirla, alfaRenk };
+export { olc, satirYuksekligi, sinirla, alfaRenk };
 
 export const TC = {
   ust: "#15508F", alt: "#0B3566", kart: "#0D3E75", cizgi: "#EAF4FF", soluk: "#A9C8E8",
   hiz: "#6FE3FF", konum: "#FFE27A", ivme: "#FFB067", cisim: "#FFFFFF",
 };
+// ---------- Tebeşir dokusu ----------
+// Renk yerine pütürlü desen: strokeStyle/fillStyle'a verilir. Desen tuvale sabittir, kareden kareye titremez.
+const DOKU = 256, desenler = new Map();
+let gurultu = null;
+function gurultuYap() {
+  let t = 7; const rnd = () => (t = (t * 16807) % 2147483647) / 2147483647;
+  const n = 32, kaba = Float32Array.from({ length: n * n }, rnd), g = new Float32Array(DOKU * DOKU);
+  for (let y = 0; y < DOKU; y++) for (let x = 0; x < DOKU; x++) {
+    const u = x * n / DOKU, v = y * n / DOKU, a = u | 0, b = v | 0, p = u - a, q = v - b, k = (i, j) => kaba[(j % n) * n + (i % n)];
+    const leke = (k(a, b) * (1 - p) + k(a + 1, b) * p) * (1 - q) + (k(a, b + 1) * (1 - p) + k(a + 1, b + 1) * p) * q;
+    g[y * DOKU + x] = 0.62 * rnd() + 0.38 * leke;
+  }
+  return g;
+}
+/** Tebeşir deseni. tur: "cizgi" (belirgin pütür), "yazi" (okunur, hafif pütür), "toz" (çizginin çevresindeki seyrek toz). */
+export function tebesir(ctx, renk, tur = "cizgi") {
+  if (typeof renk !== "string") return renk;
+  const m = renk.match(/^rgba\((.+),\s*([\d.]+)\)$/); // canlandırılan saydamlık önbelleği şişirmesin
+  const ad = m ? `rgba(${m[1]},${(Math.round(m[2] * 20) / 20).toFixed(2)})` : renk, anahtar = tur + ad;
+  let desen = desenler.get(anahtar);
+  if (!desen) {
+    gurultu ??= gurultuYap();
+    const c = document.createElement("canvas"); c.width = c.height = DOKU;
+    const x = c.getContext("2d", { willReadFrequently: true }); x.fillStyle = ad; x.fillRect(0, 0, DOKU, DOKU);
+    const d = x.getImageData(0, 0, DOKU, DOKU);
+    for (let i = 0; i < gurultu.length; i++) {
+      const n = gurultu[i];
+      d.data[i * 4 + 3] *= tur === "toz" ? (n > 0.6 ? (n - 0.6) * 1.5 : 0) : tur === "yazi" ? sinirla(1.32 - 0.75 * n) : sinirla(1.55 - 1.6 * n);
+    }
+    x.putImageData(d, 0, 0);
+    if (desenler.size > 160) desenler.clear();
+    desen = ctx.createPattern(c, "repeat"); desen.setTransform(new DOMMatrix([0.6, 0, 0, 0.6, 0, 0]));
+    desenler.set(anahtar, desen);
+  }
+  return desen;
+}
+/** Etkin yolu tebeşirle çizer: çevresinde ince toz, üstünde pütürlü çizgi. */
+export function tebesirCiz(ctx, renk, kal) {
+  if (kal >= 1.5) { ctx.strokeStyle = tebesir(ctx, renk, "toz"); ctx.lineWidth = kal + 3.5; ctx.stroke(); }
+  ctx.strokeStyle = tebesir(ctx, renk); ctx.lineWidth = kal * 1.12; ctx.stroke();
+}
+/** El titremesi: yalnızca konuma bağlı, zamanla değişmeyen en çok ~0,6 px sapma. */
+const titre = (x, y) => 0.38 * Math.sin(x * 0.21 + y * 0.13) + 0.24 * Math.sin(x * 0.083 - y * 0.31 + 1.7);
+/** Tebeşir yazısı (_dusme.js `yaz` ile aynı seçenekler). */
+export const yaz = (ctx, metin, x, y, sec = {}) => duzYaz(ctx, metin, x, y, { ...sec, renk: tebesir(ctx, sec.renk ?? TC.cizgi, "yazi") });
+
 /** Hızlanıp yavaşlayan yumuşak geçiş (beşinci derece; uçlarda hız ve ivme sıfır). */
 export const akici = (t) => { t = sinirla(t); return t * t * t * (t * (6 * t - 15) + 10); };
 /** a–b aralığının akıcı ilerlemesi. */
@@ -20,7 +66,17 @@ export function saydam(ctx, a, cizici) {
 }
 
 /** Mavi zemin, ince/kalın ızgara, çift çerçeve. acilis: 0…1, ızgara soldan sağa çizilir. */
+let hazirZemin = null; // açılış bitince zemin her karede yeniden çizilmez
 export function zemin(ctx, w, h, acilis = 1, hucre = 13) {
+  if (acilis < 1) return zeminCiz(ctx, w, h, acilis, hucre);
+  const ad = `${w}x${h}/${hucre}`;
+  if (hazirZemin?.ad !== ad) {
+    const c = document.createElement("canvas"); c.width = w * 2; c.height = h * 2;
+    const x = c.getContext("2d"); x.scale(2, 2); zeminCiz(x, w, h, 1, hucre); hazirZemin = { ad, c };
+  }
+  ctx.drawImage(hazirZemin.c, 0, 0, w, h);
+}
+function zeminCiz(ctx, w, h, acilis, hucre) {
   const g = ctx.createLinearGradient(0, 0, w * 0.4, h);
   g.addColorStop(0, TC.ust); g.addColorStop(1, TC.alt);
   ctx.save();
@@ -31,7 +87,7 @@ export function zemin(ctx, w, h, acilis = 1, hucre = 13) {
     for (let y = hucre * kat; y < h; y += hucre * kat) { const u = w * sinirla(acilis * 2 - y / h); if (u > 0) { ctx.moveTo(0, y); ctx.lineTo(u, y); } }
     ctx.strokeStyle = alfaRenk(TC.cizgi, op); ctx.lineWidth = kal; ctx.stroke();
   }
-  ctx.strokeStyle = alfaRenk(TC.cizgi, 0.55); ctx.lineWidth = 1.2; ctx.strokeRect(5, 5, w - 10, h - 10);
+  ctx.beginPath(); ctx.rect(5, 5, w - 10, h - 10); tebesirCiz(ctx, alfaRenk(TC.cizgi, 0.55), 1.4);
   ctx.restore();
 }
 
@@ -44,11 +100,16 @@ export function kalem(ctx, nk, renk, kal = 2, { oran = 1, kesik = null } = {}) {
   ctx.save(); ctx.beginPath(); ctx.moveTo(...nk[0]);
   for (let i = 1; i < nk.length && kalan > 0; i++) {
     const [x0, y0] = nk[i - 1], [x1, y1] = nk[i], u = Math.hypot(x1 - x0, y1 - y0), k = u > 0 ? Math.min(kalan / u, 1) : 1;
-    ctx.lineTo(x0 + (x1 - x0) * k, y0 + (y1 - y0) * k); kalan -= u;
+    const adim = u > 24 && kal >= 1.4 ? Math.ceil(u * k / 12) : 1, nx = u > 0 ? -(y1 - y0) / u : 0, ny = u > 0 ? (x1 - x0) / u : 0;
+    for (let j = 1; j <= adim; j++) { // uzun düz çizgi elle çizilmiş gibi hafifçe dalgalanır; uçları yerinde kalır
+      const o = k * j / adim, x = x0 + (x1 - x0) * o, y = y0 + (y1 - y0) * o, w = j < adim ? titre(x, y) : 0;
+      ctx.lineTo(x + nx * w, y + ny * w);
+    }
+    kalan -= u;
   }
-  ctx.strokeStyle = renk; ctx.lineWidth = kal; ctx.lineCap = kesik ? "butt" : "round"; ctx.lineJoin = "round";
+  ctx.lineCap = kesik ? "butt" : "round"; ctx.lineJoin = "round";
   if (kesik) ctx.setLineDash(kesik);
-  ctx.stroke(); ctx.restore();
+  tebesirCiz(ctx, renk, kal); ctx.restore();
 }
 
 /** Dolu, ince başlı ok. Kısa oklarda baş küçülür. */
@@ -56,8 +117,8 @@ export function ok(ctx, x0, y0, x1, y1, renk, kal = 2.6) {
   const u = Math.hypot(x1 - x0, y1 - y0);
   if (u < 1.5) return;
   const b = Math.min(kal * 4.2, u * 0.6), ux = (x1 - x0) / u, uy = (y1 - y0) / u, g = b * 0.42;
-  ctx.save(); ctx.strokeStyle = ctx.fillStyle = renk; ctx.lineWidth = kal;
-  ctx.beginPath(); ctx.moveTo(x0, y0); ctx.lineTo(x1 - ux * b * 0.8, y1 - uy * b * 0.8); ctx.stroke();
+  ctx.save(); ctx.fillStyle = tebesir(ctx, renk);
+  ctx.beginPath(); ctx.moveTo(x0, y0); ctx.lineTo(x1 - ux * b * 0.8, y1 - uy * b * 0.8); tebesirCiz(ctx, renk, kal);
   ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x1 - ux * b - uy * g, y1 - uy * b + ux * g); ctx.lineTo(x1 - ux * b + uy * g, y1 - uy * b - ux * g); ctx.closePath(); ctx.fill();
   ctx.restore();
 }
@@ -73,8 +134,8 @@ export function olcuDusey(ctx, x, y0, y1, renk, oran = 1, uzat = 7) {
 export function top(ctx, x, y, r, dolu = 1) {
   ctx.save();
   ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2);
-  ctx.fillStyle = dolu >= 1 ? TC.cisim : alfaRenk(TC.cisim, 0.12); ctx.fill();
-  ctx.strokeStyle = TC.cizgi; ctx.lineWidth = dolu >= 1 ? 2 : 1.3; ctx.stroke();
+  ctx.fillStyle = dolu >= 1 ? tebesir(ctx, TC.cisim, "yazi") : alfaRenk(TC.cisim, 0.12); ctx.fill();
+  tebesirCiz(ctx, TC.cizgi, dolu >= 1 ? 2 : 1.3);
   const m = r + 3.5;
   ctx.beginPath(); ctx.moveTo(x - m, y); ctx.lineTo(x + m, y); ctx.moveTo(x, y - m); ctx.lineTo(x, y + m);
   ctx.strokeStyle = dolu >= 1 ? alfaRenk(TC.alt, 0.7) : alfaRenk(TC.cizgi, 0.5); ctx.lineWidth = 0.9; ctx.stroke();
@@ -94,3 +155,32 @@ export function olcuYatay(ctx, y, x0, x1, renk, oran = 1, uzat = 7) {
   kalem(ctx, [[x0, y - uzat], [x0, y + uzat]], renk, 1.4, { oran: k }); kalem(ctx, [[x1, y - uzat], [x1, y + uzat]], renk, 1.4, { oran: k });
   ok(ctx, orta, y, karistir(orta, x0, k), y, renk, 1.8); ok(ctx, orta, y, karistir(orta, x1, k), y, renk, 1.8);
 }
+
+// ---------- Newton'ın Hareket Yasaları parçaları için ekler (2026-12-23) ----------
+TC.kuvvet = "#FF9C9C"; // kuvvet oku ve yazısı
+
+/** Taranmış blok (duvar, zemin, sabit parça). */
+export function taraliBlok(ctx, x, y, w, h, kenar = true) {
+  ctx.save(); ctx.beginPath(); ctx.rect(x, y, w, h); ctx.fillStyle = alfaRenk(TC.kart, 0.85); ctx.fill(); ctx.clip(); ctx.beginPath();
+  for (let i = -h; i < w; i += 11) { ctx.moveTo(x + i, y + h); ctx.lineTo(x + i + h, y); }
+  tebesirCiz(ctx, alfaRenk(TC.cizgi, 0.3), 1); ctx.restore();
+  if (kenar) { ctx.beginPath(); ctx.rect(x, y, w, h); tebesirCiz(ctx, TC.cizgi, 1.6); }
+}
+
+/** Beyaz konturlu kutu (cisim), içi hafif dolu. */
+export function kutu(ctx, x, y, w, h, { r = 4, dolgu = alfaRenk(TC.cizgi, 0.16), renk = TC.cizgi, kal = 2 } = {}) {
+  yuvarlakDikdortgen(ctx, x, y, w, h, r);
+  ctx.fillStyle = TC.alt; ctx.fill(); ctx.fillStyle = dolgu; ctx.fill();
+  tebesirCiz(ctx, renk, kal);
+}
+
+/** Tuval üstü düğme. r: {x, y, w, h}. */
+export function dugme(ctx, r, metin, { dolu = false, renk = TC.ivme, soluk = false } = {}) {
+  saydam(ctx, soluk ? 0.4 : 1, () => {
+    yuvarlakDikdortgen(ctx, r.x, r.y, r.w, r.h, 8);
+    ctx.fillStyle = dolu ? renk : alfaRenk(TC.kart, 0.92); ctx.fill();
+    tebesirCiz(ctx, renk, 2);
+    yaz(ctx, metin, r.x + r.w / 2, r.y + r.h / 2 + 1, { ag: 700, renk: dolu ? TC.alt : TC.cizgi, capa: "center" });
+  });
+}
+export const icinde = (r, x, y, pay = 6) => x >= r.x - pay && x <= r.x + r.w + pay && y >= r.y - pay && y <= r.y + r.h + pay;

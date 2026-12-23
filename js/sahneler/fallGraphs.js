@@ -2,7 +2,7 @@
 // Teknik çizim (blueprint) stilinin pilotu (öğretmen isteği, 2026-12-23): etkin grafik her zaman büyük, son adımda
 // üç grafik eşit büyüklükte ve düşüşle eş zamanlı akar.
 import { sayiTR, nicelikTR } from "../anim/cizim.js";
-import { TC, zemin, kalem, ok, top, etiket, olcuDusey, yaz, saydam, evre, akici, karistir, alfaRenk, olc } from "../anim/teknikCizim.js";
+import { TC, tebesirCiz, zemin, kalem, ok, top, etiket, olcuDusey, yaz, saydam, evre, akici, karistir, alfaRenk, olc } from "../anim/teknikCizim.js";
 
 // ---------- Fizik ----------
 export const G = 10, SURE = 3, ARALIK = 0.5;
@@ -30,7 +30,7 @@ const HIZ_OLCEK = 1.5; // px / (m/s)
 
 function kartZemini(ctx, k) {
   ctx.fillStyle = alfaRenk(TC.kart, 0.72); ctx.fillRect(k.x, k.y, k.w, k.h);
-  ctx.strokeStyle = alfaRenk(TC.cizgi, 0.45); ctx.lineWidth = 1; ctx.strokeRect(k.x, k.y, k.w, k.h);
+  ctx.beginPath(); ctx.rect(k.x, k.y, k.w, k.h); tebesirCiz(ctx, alfaRenk(TC.cizgi, 0.45), 1);
 }
 
 /** Tek grafik. cizim: eğrinin çizildiği son an; simdi: izleyen nokta (yoksa null); eksen: eksenlerin çizilme oranı. */
@@ -63,7 +63,7 @@ function grafik(ctx, tur, k, { cizim = 0, simdi = null, eksen = 1, ek = null }) 
     for (const t of ANLAR) if (t <= cizim + 1e-9) {
       const b = akici((cizim - t) / 0.12 + (t === 0 || cizim >= SURE ? 1 : 0));
       ctx.beginPath(); ctx.arc(px(t), py(o.f(t)), (genis ? 5 : 3.6) * b, 0, 7); ctx.fillStyle = TC.alt; ctx.fill();
-      ctx.strokeStyle = o.renk; ctx.lineWidth = 2; ctx.stroke();
+      tebesirCiz(ctx, o.renk, 2);
     }
   }
   ek?.ust?.(px, py, y0);
@@ -164,7 +164,7 @@ export function ciz(ctx, w, h, kare, baslangic, ortam) {
         ctx.beginPath(); // tarama çizgileri
         const yuk = y0 - py(SON_HIZ);
         for (let x = px(0) - yuk; x < px(SURE); x += 11) { ctx.moveTo(x, y0); ctx.lineTo(x + yuk, y0 - yuk); }
-        ctx.strokeStyle = alfaRenk(TC.konum, 0.42); ctx.lineWidth = 1; ctx.stroke(); ctx.restore();
+        tebesirCiz(ctx, alfaRenk(TC.konum, 0.42), 1); ctx.restore();
       },
       ust(px, py, y0) {
         saydam(ctx, detay, () => {

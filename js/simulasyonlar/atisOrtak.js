@@ -1,8 +1,8 @@
 // Atış simülasyonları için ortak hesap ve çizim parçaları (11. sınıf, İki Boyutta Sabit İvmeli Hareket). Yalnızca web.
 // Kullanan: projectileSpecialLab, launchFromHeightLab, movingVehicleLaunchLab, inclineProjectileLab. g = 10 m/s², hava direnci yok.
 // Görünüş: "teknik çizim" (blueprint) stili (anim/teknikCizim.js), tümüyle 2B. Hız TC.hiz, konum/ölçü TC.konum, ivme TC.ivme.
-import { TC, zemin, kalem, ok, top, etiket, yaz, saydam, alfaRenk, sinirla } from "../anim/teknikCizim.js";
-export { TC, zemin, kalem, ok, top, etiket, yaz, saydam, alfaRenk, sinirla, olcuDusey, olcuYatay, evre } from "../anim/teknikCizim.js";
+import { TC, tebesirCiz, kalem, top, yaz, etiket, alfaRenk, sinirla } from "../anim/teknikCizim.js";
+export { TC, tebesir, tebesirCiz, zemin, kalem, ok, top, etiket, yaz, saydam, alfaRenk, sinirla, olcuDusey, olcuYatay, evre } from "../anim/teknikCizim.js";
 export { sinir } from "./manyetikOrtak.js";
 
 export const G = 10;
@@ -68,9 +68,9 @@ export function tarali(ctx, nk, { renk = TC.cizgi, aralik = 12, alfa = 0.22, kal
   ctx.fillStyle = alfaRenk(TC.cizgi, 0.07); ctx.fill();
   ctx.save(); ctx.clip(); ctx.beginPath();
   for (let x = -420; x < 660; x += aralik) { ctx.moveTo(x, 420); ctx.lineTo(x + 420, 0); }
-  ctx.strokeStyle = alfaRenk(renk, alfa); ctx.lineWidth = 1; ctx.stroke(); ctx.restore();
+  tebesirCiz(ctx, alfaRenk(renk, alfa), 1); ctx.restore();
   cevre(); // tarama yolu hâlâ etkin: kontur için çokgen yeniden kurulur
-  ctx.strokeStyle = renk; ctx.lineWidth = kal; ctx.lineJoin = "round"; ctx.stroke();
+  ctx.lineJoin = "round"; tebesirCiz(ctx, renk, kal);
   ctx.restore();
 }
 /** Fırlatma rampası: topun altında, atış açısında duran levha ve menteşesi (beyaz kontur). */
@@ -95,7 +95,7 @@ export function yerCizgisi(ctx, y, px, xMax, { adim = 10, etiketli = true, x0 = 
 export function kart(ctx, x, y, w, h) {
   ctx.save();
   ctx.fillStyle = alfaRenk(TC.kart, 0.92); ctx.fillRect(x, y, w, h);
-  ctx.strokeStyle = alfaRenk(TC.cizgi, 0.5); ctx.lineWidth = 1; ctx.strokeRect(x, y, w, h);
+  ctx.beginPath(); ctx.rect(x, y, w, h); tebesirCiz(ctx, alfaRenk(TC.cizgi, 0.5), 1);
   ctx.restore();
 }
 /** Alt açıklama satırı. */

@@ -2,7 +2,7 @@
 // Topun yere göre ilk hızı: yatay u + v·cos θ, düşey v·sin θ (v ve θ araca göre). Top el yüksekliğine T = 2·v·sin θ / g sonra döner.
 // Araç atıştan sonra: sabit hızlı; hızlanan (u·t + ½·a·t²) ya da yavaşlayan (u·t − ½·a·t², durunca durur, geri gitmez).
 // Δ = topun yatay konumu − aracın konumu (atan el). Δ > 0: elin önüne (araç ilerleme yönü), Δ < 0: arkasına.
-import { sinD, cosD, sy, nb, kosuZamani, acilisOrani, sinir, G, TC, zemin, ok, etiket, saydam, alfaRenk, olcuYatay, egri, cizgi, halka, cisim, yerCizgisi, aciklamaYazisi, guzelAdim } from "./atisOrtak.js";
+import { tebesir, sinD, cosD, sy, nb, kosuZamani, acilisOrani, sinir, G, TC, zemin, ok, etiket, saydam, alfaRenk, olcuYatay, egri, cizgi, halka, cisim, yerCizgisi, aciklamaYazisi, guzelAdim } from "./atisOrtak.js";
 
 export const ARALIK = { u: [0, 8], v: [1, 10], aci: [20, 160], ivme: [0.5, 4] };
 /** Aracın atıştan t sonraki konumu (m). tur 0 sabit, 1 hızlanan, 2 yavaşlayan. */
@@ -61,10 +61,10 @@ function arac_(ctx, ax, m, el, yol) {
   ctx.lineCap = "round"; ctx.lineJoin = "round";
   const govde = [[[bx - 0.13 * m, Y0 - 0.27 * m], [bx, kalca], [bx + 0.13 * m, Y0 - 0.27 * m]], [[bx, kalca], [bx + 0.02 * m, omuz]], [[bx + 0.02 * m, omuz + 0.04 * m], [ax - 0.04 * m, el]]];
   for (const [renk, kal] of [[TC.cizgi, Math.max(5, 0.11 * m)], [TC.kart, Math.max(2, 0.11 * m - 4)]]) {
-    ctx.strokeStyle = renk; ctx.lineWidth = kal;
+    ctx.strokeStyle = tebesir(ctx, renk); ctx.lineWidth = kal;
     for (const n of govde) { ctx.beginPath(); n.forEach(([x, y], i) => (i ? ctx.lineTo(x, y) : ctx.moveTo(x, y))); ctx.stroke(); }
   }
-  ctx.fillStyle = TC.kart; ctx.strokeStyle = TC.cizgi; ctx.lineWidth = 2;
+  ctx.fillStyle = TC.kart; ctx.strokeStyle = tebesir(ctx, TC.cizgi); ctx.lineWidth = 2;
   ctx.beginPath(); ctx.arc(bx + 0.03 * m, omuz - 0.2 * m, 0.13 * m, 0, 7); ctx.fill(); ctx.stroke();
   ctx.fillRect(ax - 0.625 * m, Y0 - 0.27 * m, 1.25 * m, 0.09 * m); ctx.strokeRect(ax - 0.625 * m, Y0 - 0.27 * m, 1.25 * m, 0.09 * m);
   const r = 0.09 * m, don = yol / 0.09;
