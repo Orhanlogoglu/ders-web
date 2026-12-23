@@ -1,9 +1,7 @@
 // `wheelFriction` sahnesi (11. sınıf, Sürtünme Kuvveti): yolda ve buzda bisiklet tekerleği, sürtünmenin yönü.
 // Swift: FizikKit/.../Animations/WheelFriction.swift (model) + FizikDers/.../Views/Animations/WheelFrictionView.swift (çizim).
-import { RENK } from "../anim/cizim.js";
-import {
-  R, pencere, olc, yaz, satirYuksekligi, cizgi, katman, grup, grad, yumusakGolge, haleliOk, yumusat, yuvarlakDikdortgen,
-} from "./_dusme.js";
+import { pencere, olc, satirYuksekligi, katman, grup, yumusat, alfaRenk, yuvarlakDikdortgen } from "./_dusme.js";
+import { TC, TCR as R, tebesir, tebesirCiz, yaz, zemin as tcZemin, acilisOrani, kalem, ok, yerCizgisi } from "../anim/teknikCizim.js";
 
 // ---------- Model ----------
 const YARICAP = 0.35, A_SUR = 1, T_SUR = 2, A_FREN = 1, T_FREN = 0.75, A_KAY = 0.75, T_BUZ = 1.6, ILK_TEMAS = 0.9, OYNATMA = 0.5;
@@ -71,13 +69,12 @@ function durum(kare) {
 
 // ---------- Çizim ----------
 const P = {
-  hiz: RENK.hiz ?? "#0066E6", ivme: RENK.ivme ?? "#A65A00", surtunme: RENK.hareketKuvvet,
-  gokUst: "#EEF1F4", gokAlt: "#E3E7EB", cim: "#D3D8D0", direk: "#C3C9D0",
-  yolUst: "#CFD3D7", yolAlt: "#C2C7CC", bordur: "#E6E9EC", derz: "rgba(60,66,74,0.16)",
-  buzKenar: "#B9D3E3", buzParilti: "rgba(255,255,255,0.9)", buzUst: "#E4EDF3", buzOrta: "#F6F9FB", buzAlt: "#EAF1F6",
-  lastikIzi: "rgba(20,22,26,0.55)", iz: "rgba(91,100,112,0.55)", tel: "#8D959E", kayma: "#434A54",
-  celikUst: "#E3E6E9", celikAlt: "#9AA2AB", lastik: "#15181C", isaret: "#B23A30", pabuc: "#B23A30", ink: "#2A313B", ikincil: "#5B6470",
+  hiz: TC.hiz, ivme: TC.ivme, surtunme: TC.surtunme,
+  buz: "#BFF0FF", lastikIzi: alfaRenk(TC.cizgi, 0.6), iz: alfaRenk(TC.cizgi, 0.6), tel: alfaRenk(TC.cizgi, 0.75),
+  isaret: "#FF6B6B", pabuc: "#FF6B6B", ink: TC.cizgi, kayma: TC.konum, ikincil: TC.soluk,
 };
+const haleliOk = (ctx, x0, y0, x1, y1, renk) => ok(ctx, x0, y0, x1, y1, renk, 3.4);
+const cizgi = (ctx, nk, renk, kal) => kalem(ctx, nk, renk, kal);
 const KENAR = 12, UST = 8, GERI = 30, OK_YARI = 2.6 * 4 + 2.5, SATIR_ARA = 30, TEK_ARA = 8, KAYMA_DER = 20, SURT_ARA = 32, ALT = 6, YOL_UST = 14, ETIKET_ARA = 6;
 const HIZ_OLCEK = 0.3, IVME_OLCEK = 0.3, SURT_OLCEK = 0.3, KAYMA_UZ = 0.22, DIREK_DONEM = 2.5, DIREK_OFS = 1.6, BABA_YUK = 46;
 const LASTIK_IC = 0.31, JANT_IC = 0.285, GOBEK = 0.035, ISARET_YARI = 0.05, TEL_SAYISI = 16;
@@ -88,70 +85,68 @@ const SATIRLAR = ["pedalla döndürülüyor", "frenleniyor, dönüyor", "kilitle
 const tp = (c, r, a) => [c[0] - r * Math.sin(a), c[1] + r * Math.cos(a)];
 
 function zemin(ctx, w, h, yer, direkUst, restHub, kayma, olcek, u, buz) {
-  const yolUst = yer - YOL_UST * u;
-  ctx.fillStyle = grad(ctx, 0, 0, 0, h, [[0, P.gokUst], [1, P.gokAlt]]); ctx.fillRect(0, 0, w, h);
-  ctx.save(); ctx.filter = "blur(2.5px)"; ctx.fillStyle = P.cim; ctx.fillRect(0, yolUst - 10, w, 10); ctx.restore();
-  const ara = DIREK_DONEM * olcek;
+  const yolUst = yer - YOL_UST * u, ara = DIREK_DONEM * olcek;
   for (let k = Math.floor((kayma - restHub) / ara) - 1; ; k++) {
     const x = restHub + k * ara + DIREK_OFS * olcek - kayma;
     if (x > w + 10) break;
-    if (x > -10) {
+    if (x > 12 && x < w - 12) {
       const ust = Math.max(direkUst, yolUst - BABA_YUK);
-      yuvarlakDikdortgen(ctx, x - 3, ust, 6, Math.max(yolUst - ust, 0), 2); ctx.fillStyle = P.direk; ctx.fill();
-      yuvarlakDikdortgen(ctx, x - 5, ust - 3, 10, 6, 3); ctx.fillStyle = "rgba(67,74,84,0.45)"; ctx.fill();
+      kalem(ctx, [[x, ust], [x, yer]], alfaRenk(TC.cizgi, 0.3), 2);
+      ctx.beginPath(); ctx.arc(x, ust, 3.5, 0, Math.PI * 2); tebesirCiz(ctx, alfaRenk(TC.cizgi, 0.4), 1.4);
     }
   }
-  ctx.fillStyle = grad(ctx, 0, yolUst, 0, h, [[0, P.yolUst], [1, P.yolAlt]]); ctx.fillRect(0, yolUst, w, h - yolUst);
-  ctx.fillStyle = P.bordur; ctx.fillRect(0, yolUst, w, 2.5);
-  ctx.save(); ctx.globalAlpha *= 1 - buz; ctx.beginPath();
-  for (let n = Math.floor((kayma - restHub) / olcek) - 1; ; n++) {
-    const x = restHub + n * olcek - kayma;
-    if (x > w + 10) break;
-    if (x > -10) { ctx.moveTo(x + 8, yolUst + 2.5); ctx.lineTo(x, h); }
+  // Yol: tekerleğin değdiği çizgi; altında derz çizgileri (asfalt) ya da açık mavi buz
+  if (buz < 1) {
+    ctx.save(); ctx.globalAlpha *= 1 - buz;
+    yerCizgisi(ctx, 6, w - 6, yer + 1.5, 0);
+    ctx.beginPath();
+    for (let n = Math.floor((kayma - restHub) / olcek) - 1; ; n++) {
+      const x = restHub + n * olcek - kayma;
+      if (x > w + 10) break;
+      if (x > 16 && x < w - 10) { ctx.moveTo(x + 8, yer + 3); ctx.lineTo(x - 4, yer + 15); }
+    }
+    ctx.lineCap = "round"; tebesirCiz(ctx, alfaRenk(TC.cizgi, 0.55), 1.4); ctx.restore();
   }
-  ctx.strokeStyle = P.derz; ctx.lineWidth = 1.2; ctx.lineCap = "butt"; ctx.stroke(); ctx.restore();
   if (buz > 0) {
     ctx.save(); ctx.globalAlpha *= buz;
-    ctx.fillStyle = grad(ctx, 0, yolUst, 0, h, [[0, P.buzUst], [0.6, P.buzOrta], [1, P.buzAlt]]); ctx.fillRect(0, yolUst, w, h - yolUst);
-    ctx.fillStyle = P.buzKenar; ctx.fillRect(0, yolUst, w, 2.5);
-    ctx.beginPath(); ctx.moveTo(w * 0.1, yer + 8); ctx.lineTo(w * 0.3, yer + 8); ctx.moveTo(w * 0.62, yer + 40); ctx.lineTo(w * 0.9, yer + 40);
-    ctx.strokeStyle = P.buzParilti; ctx.lineWidth = 3; ctx.lineCap = "round"; ctx.stroke(); ctx.restore();
+    ctx.fillStyle = alfaRenk(P.buz, 0.16); ctx.fillRect(6, yer + 1, w - 12, h - yer - 7);
+    kalem(ctx, [[6, yer + 1.5], [w - 6, yer + 1.5]], P.buz, 2.6);
+    ctx.beginPath(); ctx.moveTo(w * 0.1, yer + 9); ctx.lineTo(w * 0.24, yer + 9); ctx.moveTo(w * 0.72, yer + 9); ctx.lineTo(w * 0.9, yer + 9);
+    ctx.lineCap = "round"; tebesirCiz(ctx, alfaRenk(P.buz, 0.8), 2); ctx.restore();
   }
 }
 
 function tekerlek(ctx, c, s, aci, yer) {
   const dis = YARICAP * s, li = LASTIK_IC * s, ji = JANT_IC * s, gr = GOBEK * s;
   const daire = (r) => { ctx.beginPath(); ctx.arc(c[0], c[1], r, 0, Math.PI * 2); };
-  yumusakGolge(ctx, c[0], yer + 1, dis * 1.1, 7, 0.28);
+  daire((dis + li) / 2); ctx.strokeStyle = alfaRenk(TC.cizgi, 0.14); ctx.lineWidth = dis - li; ctx.stroke();
   ctx.beginPath();
   for (let k = 0; k < TEL_SAYISI; k++) {
     const a = aci + k * 2 * Math.PI / TEL_SAYISI, yan = k % 2 === 0 ? 1 : -1;
     const p0 = tp(c, gr * 0.8, a + yan * 0.6), p1 = tp(c, ji, a);
     ctx.moveTo(p0[0], p0[1]); ctx.lineTo(p1[0], p1[1]);
   }
-  ctx.strokeStyle = P.tel; ctx.lineWidth = 1.3; ctx.lineCap = "butt"; ctx.stroke();
-  daire((li + ji) / 2); ctx.strokeStyle = grad(ctx, c[0], c[1] - dis, c[0], c[1] + dis, [[0, P.celikUst], [1, P.celikAlt]]); ctx.lineWidth = li - ji; ctx.stroke();
-  daire(ji); ctx.strokeStyle = P.celikAlt; ctx.lineWidth = 0.8; ctx.stroke();
-  daire((dis + li) / 2); ctx.strokeStyle = P.lastik; ctx.lineWidth = dis - li; ctx.stroke();
+  ctx.lineCap = "butt"; tebesirCiz(ctx, P.tel, 1.1);
+  daire(ji); tebesirCiz(ctx, TC.cizgi, 1.4);
+  daire(li); tebesirCiz(ctx, TC.cizgi, 1.4);
+  daire(dis); tebesirCiz(ctx, TC.cizgi, 2.4);
   const m = [tp(c, dis, aci - ISARET_YARI), tp(c, dis, aci + ISARET_YARI), tp(c, li, aci + ISARET_YARI), tp(c, li, aci - ISARET_YARI)];
-  ctx.beginPath(); m.forEach(([x, y], i) => (i ? ctx.lineTo(x, y) : ctx.moveTo(x, y))); ctx.closePath(); ctx.fillStyle = P.isaret; ctx.fill();
-  daire(gr); ctx.fillStyle = grad(ctx, c[0], c[1] - gr, c[0], c[1] + gr, [[0, P.celikUst], [1, P.celikAlt]]); ctx.fill();
-  ctx.strokeStyle = P.celikAlt; ctx.lineWidth = 0.8; ctx.stroke();
-  ctx.beginPath(); ctx.arc(c[0], c[1], gr * 0.4, 0, Math.PI * 2); ctx.fillStyle = P.pabuc; ctx.fill();
+  ctx.beginPath(); m.forEach(([x, y], i) => (i ? ctx.lineTo(x, y) : ctx.moveTo(x, y))); ctx.closePath(); ctx.fillStyle = tebesir(ctx, P.isaret, "yazi"); ctx.fill();
+  daire(gr); ctx.fillStyle = TC.alt; ctx.fill(); tebesirCiz(ctx, TC.cizgi, 1.6);
+  daire(gr * 0.4); ctx.fillStyle = tebesir(ctx, P.pabuc, "yazi"); ctx.fill();
 }
 
 function donmeOku(ctx, c, r) {
   const bas = 150 * Math.PI / 180, son = 40 * Math.PI / 180, bu = 16, by = 9;
   const nokta = (a) => [c[0] + r * Math.cos(a), c[1] - r * Math.sin(a)];
   const basAci = bu / Math.max(r, 1);
-  const yay = new Path2D();
-  for (let k = 0; k <= 30; k++) { const a = bas + (son + basAci - bas) * k / 30, p = nokta(a); if (k === 0) yay.moveTo(p[0], p[1]); else yay.lineTo(p[0], p[1]); }
+  ctx.beginPath();
+  for (let k = 0; k <= 30; k++) { const a = bas + (son + basAci - bas) * k / 30, p = nokta(a); if (k === 0) ctx.moveTo(p[0], p[1]); else ctx.lineTo(p[0], p[1]); }
   const uc = nokta(son), tx = Math.sin(son), ty = Math.cos(son), taban = [uc[0] - tx * bu, uc[1] - ty * bu];
   const bas_ = new Path2D();
   bas_.moveTo(uc[0], uc[1]); bas_.lineTo(taban[0] - ty * by, taban[1] + tx * by); bas_.lineTo(taban[0] + ty * by, taban[1] - tx * by); bas_.closePath();
   ctx.lineCap = "round"; ctx.lineJoin = "round";
-  ctx.strokeStyle = R.hale; ctx.lineWidth = 9; ctx.stroke(yay); ctx.lineWidth = 5; ctx.stroke(bas_); ctx.fillStyle = R.hale; ctx.fill(bas_);
-  ctx.strokeStyle = P.ink; ctx.lineWidth = 4; ctx.stroke(yay); ctx.fillStyle = P.ink; ctx.fill(bas_);
+  tebesirCiz(ctx, P.ink, 3); ctx.fillStyle = tebesir(ctx, P.ink, "yazi"); ctx.fill(bas_);
 }
 
 function kesikOk(ctx, x0, y, x1, renk) {
@@ -159,13 +154,13 @@ function kesikOk(ctx, x0, y, x1, renk) {
   if (!(uz > lw * 2)) return;
   const yon = Math.sign(x1 - x0), bas = Math.min(4.5 * lw, uz * 0.6), yari = 2.6 * lw * bas / (4.5 * lw), bx = x1 - yon * bas;
   ctx.setLineDash([7, 5]); ctx.beginPath(); ctx.moveTo(x0, y); ctx.lineTo(bx, y);
-  ctx.strokeStyle = renk; ctx.lineWidth = lw; ctx.lineCap = "round"; ctx.stroke(); ctx.setLineDash([]);
-  ctx.beginPath(); ctx.moveTo(x1, y); ctx.lineTo(bx, y - yari); ctx.lineTo(bx, y + yari); ctx.closePath(); ctx.fillStyle = renk; ctx.fill();
+  ctx.lineCap = "round"; tebesirCiz(ctx, renk, lw); ctx.setLineDash([]);
+  ctx.beginPath(); ctx.moveTo(x1, y); ctx.lineTo(bx, y - yari); ctx.lineTo(bx, y + yari); ctx.closePath(); ctx.fillStyle = tebesir(ctx, renk); ctx.fill();
 }
 
 function soluk(ctx, a, cizici) { a = yumusat(a); if (a > 0) katman(ctx, a, cizici); }
 
-function ciz1(ctx, w, h, d) {
+function ciz1(ctx, w, h, d, acilis) {
   const sy = satirYuksekligi(), u = Math.min(Math.max(Math.min(w / 585, h / 395), 0.9), 1.6), belirme = yumusat(d.belirme);
   const satirY = UST + sy / 2, ivmeY = UST + sy + 8 + Math.max(OK_YARI, sy / 2), hizY = ivmeY + SATIR_ARA, tekUst = hizY + OK_YARI + TEK_ARA;
   const yer = h - ALT - Math.max(OK_YARI, sy / 2) - SURT_ARA - KAYMA_DER, kaymaY = yer + KAYMA_DER, surtY = kaymaY + SURT_ARA;
@@ -176,37 +171,38 @@ function ciz1(ctx, w, h, d) {
   const hub = [restHub + otele, yer - yariCap], gx = (m) => restHub + m * s - kayma;
   const buz = yumusat(d.ice);
 
+  tcZemin(ctx, w, h, acilis);
   zemin(ctx, w, h, yer, satirY + sy / 2 + 6, restHub, kayma, s, u, buz);
   if (d.skidMark > 0 && d.travel > KILIT_YOLU) {
     const x0 = gx(KILIT_YOLU), x1 = gx(d.travel);
-    katman(ctx, d.skidMark * (1 - buz), () => { yuvarlakDikdortgen(ctx, x0, yer - 1.5, x1 - x0, 4, 2); ctx.fillStyle = P.lastikIzi; ctx.fill(); });
+    katman(ctx, d.skidMark * (1 - buz), () => { yuvarlakDikdortgen(ctx, x0, yer - 1.5, x1 - x0, 4, 2); ctx.fillStyle = tebesir(ctx, P.lastikIzi); ctx.fill(); });
   }
   if (d.trace > 0 && d.travel > 0) {
     const n = Math.max(Math.floor(d.travel / 0.01), 2), pts = [];
     for (let k = 0; k <= n; k++) { const p = izNokta(d.travel * k / n); pts.push([gx(p[0]), yer - p[1] * s]); }
-    katman(ctx, d.trace * belirme, () => cizgi(ctx, pts, P.iz, 1.6, { uc: "butt" }));
+    katman(ctx, d.trace * belirme, () => cizgi(ctx, pts, P.iz, 1.6));
   }
   grup(ctx, belirme, (c) => tekerlek(c, hub, s, d.angle, yer));
   const pb = yumusat(d.brakePads);
   if (pb > 0) katman(ctx, pb, () => {
     const orta = (LASTIK_IC + JANT_IC) / 2 * s, c = tp(hub, orta, PABUC_ACI), bw = PABUC_UZ * s, bh = PABUC_KAL * s;
-    ctx.save(); ctx.translate(c[0], c[1]); ctx.rotate(PABUC_ACI); yuvarlakDikdortgen(ctx, -bw / 2, -bh / 2, bw, bh, 2); ctx.fillStyle = P.pabuc; ctx.fill(); ctx.restore();
+    ctx.save(); ctx.translate(c[0], c[1]); ctx.rotate(PABUC_ACI); yuvarlakDikdortgen(ctx, -bw / 2, -bh / 2, bw, bh, 2); ctx.fillStyle = tebesir(ctx, P.pabuc, "yazi"); ctx.fill(); ctx.restore();
   });
   const dk = yumusat(d.rotationArrow);
   if (dk > 0) katman(ctx, dk, () => donmeOku(ctx, hub, 0.6 * yariCap));
 
   if (d.velocity > 0) katman(ctx, belirme * Math.min(d.velocity / 0.15, 1), () => {
     const uc = hub[0] + d.velocity * HIZ_OLCEK * s;
-    haleliOk(ctx, hub[0], hizY, uc, hizY, P.hiz, R.hale);
+    haleliOk(ctx, hub[0], hizY, uc, hizY, P.hiz);
     yaz(ctx, "*v*", uc + ETIKET_ARA, hizY, { ag: AG.deger, renk: P.hiz, capa: "leading" });
   });
   soluk(ctx, d.velocityZero, () => yaz(ctx, "*v* = 0", hub[0], hizY, { ag: AG.deger, renk: P.hiz, capa: "leading" }));
   const ok = yumusat(d.accelerationArrow);
   if (ok > 0) katman(ctx, ok, () => {
     const v = d.arrowAcceleration, ileri = v >= 0, ia = hub[0] + v * IVME_OLCEK * s, fa = hub[0] + d.arrowFriction * SURT_OLCEK * s;
-    haleliOk(ctx, hub[0], ivmeY, ia, ivmeY, P.ivme, R.hale);
+    haleliOk(ctx, hub[0], ivmeY, ia, ivmeY, P.ivme);
     yaz(ctx, "*a*", ia + (ileri ? ETIKET_ARA : -ETIKET_ARA), ivmeY, { ag: AG.deger, renk: P.ivme, capa: ileri ? "leading" : "trailing" });
-    haleliOk(ctx, hub[0], surtY, fa, surtY, P.surtunme, R.hale);
+    haleliOk(ctx, hub[0], surtY, fa, surtY, P.surtunme);
     yaz(ctx, d.kind === "k" ? "*f*ₖ" : "*f*ₛ", fa + (ileri ? ETIKET_ARA : -ETIKET_ARA), surtY, { ag: AG.deger, renk: P.surtunme, capa: ileri ? "leading" : "trailing" });
   });
   soluk(ctx, d.accelerationZero, () => yaz(ctx, "*a* = 0", hub[0], ivmeY, { ag: AG.deger, renk: P.ivme, capa: "leading" }));
@@ -215,17 +211,17 @@ function ciz1(ctx, w, h, d) {
   const ka = yumusat(d.slipArrow);
   if (ka > 0) katman(ctx, ka, () => {
     const yon = d.slipDirection, uc = hub[0] + yon * kaymaPx;
-    kesikOk(ctx, hub[0], kaymaY, uc, "rgba(67,74,84,0.85)");
+    kesikOk(ctx, hub[0], kaymaY, uc, P.kayma);
     yaz(ctx, d.slipIsActual ? "kayma" : "kayma eğilimi", uc + yon * ETIKET_ARA, kaymaY, { ag: AG.not, renk: P.kayma, capa: yon > 0 ? "leading" : "trailing" });
   });
   [d.driveRow, d.brakeRow, d.skidRow, d.iceRow].forEach((g, k) => soluk(ctx, g, () => yaz(ctx, SATIRLAR[k], KENAR, satirY, { ag: AG.satir, renk: P.ink, capa: "leading" })));
   katman(ctx, belirme, () => yaz(ctx, "×½ yavaş", w - KENAR, satirY, { ag: AG.not, renk: P.ikincil, capa: "trailing" }));
 }
 
-export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
-  const d = durum(kare), buz = yumusat(d.buzGor);
-  if (buz < 1) ciz1(ctx, w, h, d.yol);
-  if (buz > 0) grup(ctx, buz, (c) => ciz1(c, w, h, d.buz));
+export function ciz(ctx, w, h, kare) {
+  const d = durum(kare), buz = yumusat(d.buzGor), acilis = acilisOrani(kare);
+  if (buz < 1) ciz1(ctx, w, h, d.yol, acilis);
+  if (buz > 0) grup(ctx, buz, (c) => ciz1(c, w, h, d.buz, acilis));
 }
 
 export const model = { durum, yolF, hizF };

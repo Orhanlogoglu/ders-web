@@ -1,10 +1,12 @@
 // `frictionPull` sahnesi (11. sınıf, Sürtünme Kuvveti): dinamometreyle çekilen 3 kg'lık tahta blok + sürtünme–uygulanan kuvvet grafiği.
 // Swift: FizikKit/.../Animations/FrictionPull.swift (model) + FizikDers/.../Views/Animations/FrictionPullView.swift (çizim).
-import { sayiTR, nicelikTR, RENK, ok } from "../anim/cizim.js";
+import { sayiTR, nicelikTR } from "../anim/cizim.js";
 import {
-  R, pencere, olc, yaz, satirYuksekligi, daire, cizgi, katman, katmanCarp, kagitKarti, yumusakGolge, grup,
-  harita, yumusat, alfaRenk, yuvarlakDikdortgen, grad, duzOk,
+  pencere, olc, satirYuksekligi, katman, katmanCarp, grup, harita, yumusat, alfaRenk, yuvarlakDikdortgen,
 } from "./_dusme.js";
+import {
+  TC, TCR as R, tebesir, tebesirCiz, yaz, zemin, acilisOrani, pano, disk as daire, taraliBlok, kutu, kalem as kalemTC, ok as okTC,
+} from "../anim/teknikCizim.js";
 
 // ---------- Model (FrictionPull.swift) ----------
 const KUTLE = 3, G = 10, MU_S = 0.5, MU_K = 0.3, SON_KUVVET = 25;
@@ -45,12 +47,8 @@ function durum(kare) {
 
 // ---------- Çizim (FrictionPullView.swift) ----------
 const P = {
-  kuvvet: "#CC1F3A", surtunme: RENK.hareketKuvvet, mürekkep: "#2A313B", ikincil: "#5B6470", hale: "#FFFFFF",
-  labUst: "#F5F6F7", labAlt: "#E7E9EC",
-  ahsapUst: "#CDA46F", ahsapAlt: "#AD8050", ahsapKenar: "#6E4E2C", damar: "#7A5530",
-  masaYuz: "#8A929C", masaUst: "#5A626C", masaAlt: "#3A4048", masaKenar: "#23282E", masaCizgi: "rgba(255,255,255,0.55)",
-  tup: "rgba(255,255,255,0.55)", tupKenar: "#7D858F", tupParlak: "rgba(255,255,255,0.7)", yay: "#6B737D", metal: "#59616B",
-  olcek: "rgba(42,49,59,0.85)", ip: "#9A8566", celikUst: "#E3E6E9", celikAlt: "#9AA2AB", ibre: "#B23A30",
+  kuvvet: TC.kuvvet, surtunme: TC.surtunme, mürekkep: TC.cizgi, ikincil: TC.soluk, hale: TC.alt,
+  yay: TC.cizgi, metal: TC.cizgi, ip: TC.konum, ibre: TC.ivme,
 };
 const AG = { deger: 700, satir: 600, not: 500, eksen: 600 };
 const KENAR = 12, KART_PAY = 8, KART_EN_AZ = 0.44, KART_EN_COK = 0.54, SUTUN_ARA = 16, KART_ARA = 8;
@@ -58,6 +56,10 @@ const ARACI_OLCEK = 1.15, BLOK_TABAN = 100, MASA_YUZ = 5, MASA_ON = 14, MASA_ARA
 const OK_OLCEK = 4.4, YAY_UZAMA = 2.5, OLCEK_MAKS = 30, OK_YARI_YUK = 2.6 * 4 + 2.5, ETIKET_ARA = 6, KAMERA = 44;
 const KART_YAN = 17, KART_UST = 4, KART_ALT = 12, TIK_ARA = 8, EKSEN_TASMA = 12;
 const KUVVET_ARALIK = [0, 26], SURTUNME_ARALIK = [0, 16.5], GRAFIK_KALINLIK = 4.5, NOKTA = 6.5;
+
+const cizgi = (ctx, nk, renk, kal) => kalemTC(ctx, nk, renk, kal);
+const ok = (ctx, x0, y0, x1, y1, { renk }) => okTC(ctx, x0, y0, x1, y1, renk, 3.4);
+const cizik = (ctx, renk, kal) => tebesirCiz(ctx, renk, kal);
 
 const nt = (v) => nicelikTR(v, "N", 1);
 const YAVAS = "×¼ yavaş", KUTLE_YAZI = nicelikTR(KUTLE, "kg", 1);
@@ -75,35 +77,24 @@ const KUVVET_TIKLERI = adimli(5, SON_KUVVET, 5).map((v) => ({ v, metin: sayiTR(v
 const SURTUNME_TIKLERI = adimli(3, EN_BUYUK_STATIK, 3).map((v) => ({ v, metin: sayiTR(v, 0) }));
 
 function masa(ctx, y, w, yuz, on, tikler, olcek) {
-  yumusakGolge(ctx, w / 2, y + yuz + on + 5, w, 8, 0.12);
-  ctx.fillStyle = P.masaYuz; ctx.fillRect(0, y, w, yuz);
-  ctx.fillStyle = grad(ctx, 0, y + yuz, 0, y + yuz + on, [[0, P.masaUst], [1, P.masaAlt]]); ctx.fillRect(0, y + yuz, w, on);
-  cizgi(ctx, [[0, y + yuz + on], [w, y + yuz + on]], P.masaKenar, 1, { uc: "butt" });
+  taraliBlok(ctx, 8, y, w - 16, yuz + on, false);
+  cizgi(ctx, [[8, y], [w - 8, y]], TC.cizgi, 2);
+  cizgi(ctx, [[8, y + yuz + on], [w - 8, y + yuz + on]], TC.cizgi, 1.2);
   ctx.beginPath();
-  for (const t of tikler) if (t.x > -2 && t.x < w + 2) { ctx.moveTo(t.x, y + yuz + 1); ctx.lineTo(t.x, y + yuz + (t.major ? 9 : 5) * olcek); }
-  ctx.strokeStyle = P.masaCizgi; ctx.lineWidth = 1.2; ctx.lineCap = "butt"; ctx.stroke();
+  for (const t of tikler) if (t.x > 8 && t.x < w - 8) { ctx.moveTo(t.x, y + 1); ctx.lineTo(t.x, y + (t.major ? 11 : 6) * olcek); }
+  cizik(ctx, alfaRenk(TC.cizgi, 0.8), 1.2);
 }
 
-/** Mat ahşap blok + kancalı vida; gözün merkezini döndürür. */
+/** Blok + kancalı vida; gözün merkezini döndürür. */
 function ahsapBlok(ctx, r, kancaY, s) {
-  yumusakGolge(ctx, r.x + r.w / 2, r.y + r.h + 1, r.w + 6, 6 * s, 0.3);
-  yuvarlakDikdortgen(ctx, r.x, r.y, r.w, r.h, 2);
-  ctx.fillStyle = grad(ctx, 0, r.y, 0, r.y + r.h, [[0, P.ahsapUst], [1, P.ahsapAlt]]); ctx.fill();
-  const damarlar = [[0.2, 0.3, 1.0], [0.36, 1.7, 1.4], [0.55, 0.9, 1.1], [0.7, 2.6, 1.5], [0.86, 4.0, 0.9]];
-  ctx.beginPath();
-  for (const [pay, faz, gen] of damarlar) {
+  kutu(ctx, r.x, r.y, r.w, r.h, { r: 3, renk: TC.konum, dolgu: alfaRenk(TC.konum, 0.18) });
+  for (const pay of [0.3, 0.52, 0.74]) { // ahşap damarı
     const y = r.y + r.h * pay;
-    for (let k = 0; k <= 12; k++) {
-      const x = r.x + 3 + (r.w - 6) * k / 12, yy = y + gen * s * Math.sin(faz + k * 0.75);
-      if (k === 0) ctx.moveTo(x, yy); else ctx.lineTo(x, yy);
-    }
+    kalemTC(ctx, Array.from({ length: 9 }, (_, k) => [r.x + 6 + (r.w - 12) * k / 8, y + 1.4 * s * Math.sin(pay * 9 + k * 0.8)]), alfaRenk(TC.konum, 0.45), 1);
   }
-  ctx.strokeStyle = alfaRenk(P.damar, 0.32); ctx.lineWidth = 0.9; ctx.lineCap = "butt"; ctx.stroke();
-  cizgi(ctx, [[r.x + 2, r.y + 1.5], [r.x + r.w - 2, r.y + 1.5]], "rgba(255,255,255,0.22)", 1, { uc: "butt" });
-  yuvarlakDikdortgen(ctx, r.x, r.y, r.w, r.h, 2); ctx.strokeStyle = P.ahsapKenar; ctx.lineWidth = 1; ctx.stroke();
   const gozR = 4 * s, goz = [r.x + r.w + 4 * s + gozR, kancaY];
-  cizgi(ctx, [[r.x + r.w, kancaY], [r.x + r.w + 4 * s, kancaY]], P.metal, 2.4, { uc: "butt" });
-  ctx.beginPath(); ctx.arc(goz[0], goz[1], gozR, 0, Math.PI * 2); ctx.strokeStyle = P.metal; ctx.lineWidth = 2; ctx.stroke();
+  cizgi(ctx, [[r.x + r.w, kancaY], [r.x + r.w + 4 * s, kancaY]], P.metal, 2.2);
+  ctx.beginPath(); ctx.arc(goz[0], goz[1], gozR, 0, Math.PI * 2); cizik(ctx, P.metal, 1.8);
   return goz;
 }
 
@@ -116,11 +107,11 @@ function dinamometre(ctx, goz, kuvvet, d, uzama, r, ipSonu) {
   // Kanca ve çubuk
   ctx.beginPath(); ctx.moveTo(kancaX + 5 * d, y); ctx.lineTo(goz[0] + 2 * d, y);
   ctx.quadraticCurveTo(goz[0] - 3 * d, y, goz[0] - 3 * d, y + 4 * d);
-  ctx.strokeStyle = P.metal; ctx.lineWidth = 2; ctx.lineCap = "round"; ctx.stroke();
-  cizgi(ctx, [[kancaX + 4 * d, y], [ibreX, y]], P.metal, 2, { uc: "butt" });
+  ctx.lineCap = "round"; cizik(ctx, P.metal, 1.8);
+  cizgi(ctx, [[kancaX + 4 * d, y], [ibreX, y]], P.metal, 1.8);
   // Saydam tüp
   yuvarlakDikdortgen(ctx, tupSol, y - r, tupUz, 2 * r, 3 * d);
-  ctx.fillStyle = P.tup; ctx.fill(); ctx.strokeStyle = P.tupKenar; ctx.lineWidth = 1; ctx.stroke();
+  ctx.fillStyle = alfaRenk(TC.kart, 0.92); ctx.fill(); cizik(ctx, TC.cizgi, 1.6);
   // Yay: ibreden sağ kapağa, 9 sarım
   const yayBas = ibreX, yaySon = tupSag - kapak, tur = 9, genlik = r - 3 * d;
   ctx.beginPath(); ctx.moveTo(yayBas, y);
@@ -128,54 +119,40 @@ function dinamometre(ctx, goz, kuvvet, d, uzama, r, ipSonu) {
     const x = yayBas + (yaySon - yayBas) * i / (2 * tur), dy = i === 2 * tur ? 0 : (i % 2 === 1 ? genlik : -genlik);
     ctx.lineTo(x, y + dy);
   }
-  ctx.strokeStyle = P.yay; ctx.lineWidth = 1.4; ctx.lineJoin = "round"; ctx.lineCap = "butt"; ctx.stroke();
+  ctx.lineJoin = "round"; ctx.lineCap = "butt"; cizik(ctx, alfaRenk(P.yay, 0.75), 1.3);
   // Ölçek
   ctx.beginPath();
   for (let n = 0; n <= OLCEK_MAKS; n++) if (n % 5 !== 0) { const x = sifirX - n * uzama; ctx.moveTo(x, y - r + 0.5); ctx.lineTo(x, y - r + 0.45 * r); }
-  ctx.strokeStyle = P.olcek; ctx.lineWidth = 0.6; ctx.stroke();
+  ctx.strokeStyle = TC.konum; ctx.lineWidth = 0.7; ctx.stroke();
   ctx.beginPath();
   for (let n = 0; n <= OLCEK_MAKS; n += 5) { const x = sifirX - n * uzama; ctx.moveTo(x, y - r + 0.5); ctx.lineTo(x, y - r + 0.9 * r); }
-  ctx.strokeStyle = P.olcek; ctx.lineWidth = 0.9; ctx.stroke();
+  ctx.strokeStyle = TC.konum; ctx.lineWidth = 1.1; ctx.stroke();
   // İbre
-  yuvarlakDikdortgen(ctx, ibreX - 1.6 * d, y - r + 1, 3.2 * d, 2 * r - 2, 1); ctx.fillStyle = P.ibre; ctx.fill();
-  // Çelik kapaklar, parlaklık
-  for (const x of [tupSol, tupSag - kapak]) {
-    yuvarlakDikdortgen(ctx, x, y - r - 1, kapak, 2 * r + 2, 2);
-    ctx.fillStyle = grad(ctx, 0, y - r - 1, 0, y + r + 1, [[0, P.celikUst], [1, P.celikAlt]]); ctx.fill();
-    ctx.strokeStyle = P.celikAlt; ctx.lineWidth = 0.8; ctx.stroke();
-  }
-  cizgi(ctx, [[tupSol + kapak + 2, y - r + 2.5], [tupSag - kapak - 2, y - r + 2.5]], P.tupParlak, 1, { uc: "butt" });
+  yuvarlakDikdortgen(ctx, ibreX - 1.6 * d, y - r + 1, 3.2 * d, 2 * r - 2, 1); ctx.fillStyle = tebesir(ctx, P.ibre, "yazi"); ctx.fill();
+  // Kapaklar
+  for (const x of [tupSol, tupSag - kapak]) kutu(ctx, x, y - r - 1, kapak, 2 * r + 2, { r: 2, dolgu: alfaRenk(TC.cizgi, 0.45), kal: 1.4 });
   // Halka ve ip
   const halkaR = 4.5 * d, halkaX = tupSag + 6 * d;
-  cizgi(ctx, [[tupSag, y], [halkaX - halkaR, y]], P.metal, 2, { uc: "butt" });
-  ctx.beginPath(); ctx.arc(halkaX, y, halkaR, 0, Math.PI * 2); ctx.strokeStyle = P.metal; ctx.lineWidth = 2; ctx.stroke();
+  cizgi(ctx, [[tupSag, y], [halkaX - halkaR, y]], P.metal, 1.8);
+  ctx.beginPath(); ctx.arc(halkaX, y, halkaR, 0, Math.PI * 2); cizik(ctx, P.metal, 1.8);
   const gevsek = 1 - Math.min(Math.max(kuvvet / 0.6, 0), 1), ipBas = halkaX + halkaR;
   if (ipSonu > ipBas) {
     ctx.beginPath(); ctx.moveTo(ipBas, y); ctx.quadraticCurveTo((ipBas + ipSonu) / 2, y + 2 * 10 * d * gevsek, ipSonu, y);
-    ctx.strokeStyle = P.ip; ctx.lineWidth = 1.8; ctx.lineCap = "round"; ctx.stroke();
+    ctx.lineCap = "round"; cizik(ctx, P.ip, 1.6);
   }
 }
 
 function kareliIzgara(ctx, m) {
-  const r = m.rect, ince = new Path2D(), koyu = new Path2D();
-  for (let n = 0; n <= Math.floor(KUVVET_ARALIK[1]); n++) {
-    const x = m.sx(n), p = n % 5 === 0 ? koyu : ince;
-    p.moveTo(x, r.y); p.lineTo(x, r.y + r.h);
-  }
-  for (let n = 0; n <= Math.floor(SURTUNME_ARALIK[1]); n++) {
-    const y = m.sy(n), p = n % 3 === 0 ? koyu : ince;
-    p.moveTo(r.x, y); p.lineTo(r.x + r.w, y);
-  }
-  ctx.save();
-  ctx.strokeStyle = alfaRenk(R.izgara, 0.55); ctx.lineWidth = 0.6; ctx.stroke(ince);
-  ctx.strokeStyle = alfaRenk(R.izgaraKoyu, 0.7); ctx.lineWidth = 1; ctx.stroke(koyu);
-  ctx.restore();
+  const r = m.rect, yol = new Path2D();
+  for (let n = 5; n <= Math.floor(KUVVET_ARALIK[1]); n += 5) { yol.moveTo(m.sx(n), r.y); yol.lineTo(m.sx(n), r.y + r.h); }
+  for (let n = 3; n <= Math.floor(SURTUNME_ARALIK[1]); n += 3) { yol.moveTo(r.x, m.sy(n)); yol.lineTo(r.x + r.w, m.sy(n)); }
+  ctx.save(); ctx.strokeStyle = alfaRenk(TC.cizgi, 0.22); ctx.lineWidth = 1; ctx.stroke(yol); ctx.restore();
 }
 
 function eksenler(ctx, m) {
   const r = m.rect, [ox, oy] = m.p(0, 0);
-  duzOk(ctx, ox, oy, r.x + r.w + EKSEN_TASMA, oy, P.mürekkep, 2.5);
-  duzOk(ctx, ox, oy, ox, r.y - EKSEN_TASMA, P.mürekkep, 2.5);
+  okTC(ctx, ox, oy, r.x + r.w + EKSEN_TASMA, oy, P.mürekkep, 2.2);
+  okTC(ctx, ox, oy, ox, r.y - EKSEN_TASMA, P.mürekkep, 2.2);
   for (const t of KUVVET_TIKLERI) yaz(ctx, t.metin, m.sx(t.v), oy + 6, { ag: AG.not, renk: P.ikincil, capa: "top" });
   for (const t of SURTUNME_TIKLERI) yaz(ctx, t.metin, ox - TIK_ARA, m.sy(t.v), { ag: AG.not, renk: P.ikincil, capa: "trailing" });
   yaz(ctx, "0", ox - TIK_ARA, oy + 6, { ag: AG.not, renk: P.ikincil, capa: "topTrailing" });
@@ -197,11 +174,11 @@ function bolgeYazilari(ctx, m, d) {
   });
 }
 
-export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
+export function ciz(ctx, w, h, kare) {
   const d = durum(kare), belirme = yumusat(d.belirme), sy = satirYuksekligi();
   const u = Math.min(Math.max(Math.min(w / 585, h / 395), 0.9), 1.6), aracOlcek = ARACI_OLCEK * u;
 
-  ctx.fillStyle = grad(ctx, 0, 0, 0, h, [[0, P.labUst], [1, P.labAlt]]); ctx.fillRect(0, 0, w, h);
+  zemin(ctx, w, h, acilisOrani(kare));
 
   // Düzenek ölçüleri
   const blokGen = BLOK_TABAN * aracOlcek, blokYuk = blokGen * (BLOK_YUKSEKLIGI / BLOK_BOYU), metreBasi = blokGen / BLOK_BOYU;
@@ -226,7 +203,7 @@ export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
   const kart = { x: kartSol, y: KART_PAY, w: kartGen, h: Math.max(kartAlt - KART_PAY, 80) };
 
   // Grafik
-  kagitKarti(ctx, kart.x, kart.y, kart.w, kart.h);
+  pano(ctx, kart.x, kart.y, kart.w, kart.h);
   const tikGen = Math.max(...SURTUNME_TIKLERI.map((t) => olc(ctx, t.metin, AG.not)));
   const sol = kart.x + KART_YAN + tikGen + TIK_ARA, sag = kart.x + kart.w - KART_YAN - EKSEN_TASMA;
   const ust = kart.y + KART_UST + sy + KART_UST + 4, alt = kart.y + kart.h - KART_ALT - sy - 6;

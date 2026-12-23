@@ -1,10 +1,11 @@
 // `earthMoonFall` sahnesi (11. sınıf, Serbest Düşme): Dünya'da ve Ay'da 20 m'den bırakılan iki top + hız–zaman grafiği.
 // Swift: FizikKit/.../Animations/EarthMoonFall.swift (model) + FizikDers/.../Views/Animations/EarthMoonFallView.swift (çizim).
 import { sayiTR, nicelikTR } from "../anim/cizim.js";
+import { pencere, olc, satirYuksekligi, katman, harita, yumusat, alfaRenk, yuvarlakDikdortgen } from "./_dusme.js";
 import {
-  R, pencere, olc, yaz, satirYuksekligi, daire, cizgi, katman, isik, golgeliTop, fotoZemin, kagitKarti, yumusakGolge,
-  cetvel, duzOk, harita, yumusat, alfaRenk, yuvarlakDikdortgen, grad,
-} from "./_dusme.js";
+  TC, TCR as R, tebesir, tebesirCiz, yaz, zemin, acilisOrani, pano, disk as daire, bilye, yorunge, taraliBlok,
+  teknikCetvel as cetvel, kalem as kalemTC, ok as duzOk,
+} from "../anim/teknikCizim.js";
 
 // ---------- Model (EarthMoonFall.swift) ----------
 const DUNYA = 0, AY = 1;
@@ -50,16 +51,16 @@ function durum(kare) {
 }
 
 // ---------- Çizim (EarthMoonFallView.swift) ----------
-const PARLAMA_OP = 0.55, BASLIK = "rgba(255,255,255,0.72)", CETVEL_YAZI = "rgba(255,255,255,0.8)", YUKSEKLIK_YAZI = "rgba(255,255,255,0.88)";
-const TOPLAR = ["#93D32C", "#E380F4"], DOGRULAR = ["#5C7A00", "#AB34C0"];
-const ZEMIN = [{ ust: "#4B463F", alt: "#2B2825", kenar: "#7D766B" }, { ust: "#9A9A95", alt: "#62625E", kenar: "#C8C8C2" }];
+const BASLIK = TC.soluk, CETVEL_YAZI = TC.cizgi, YUKSEKLIK_YAZI = TC.cizgi;
+const TOPLAR = ["#B8F36B", "#F3A8FF"], DOGRULAR = TOPLAR;
+const cizgi = (ctx, nk, renk, kal, { kesik = null } = {}) => kalemTC(ctx, nk, renk, kal, { kesik });
 const AG = { duz: 500, etiket: 700, eksen: 600 };
 
 const PANEL_ARA = 12, KART_PAY = 8, PANEL_PAYI = 0.3, PANEL_FAZLA = 60;
 const FOTO_UST = 10, FOTO_SOL = 12, FOTO_SAG = 16, AD_ARA = 2, BIRAKMA_ARA = 10, ZEMIN_YUK = 20, ZEMIN_KENAR = 1.5;
 const CETVEL_GEN = 22, CETVEL_TASMA = 8, CETVEL_ARA = 6, YAZI_TOP = 10, YARICAP = 6.5, PARLAMA_KATI = 2.6;
 const AYRAC_ARA = 7, AYRAC_CENTIK = 8, AYRAC_KALINLIK = 2.5, AYRAC_YAZI_ARA = 4, GOLGE_MENZIL = 3;
-const FLAS_SONME = 0.35, HAYALET_OP = 0.62, HAYALET_PARLAMA = 0.6, HAYALET_BULANIK = 0.6;
+const FLAS_SONME = 0.35;
 const KART_YAN = 14, KART_SAG = 16, KART_UST = 4, KART_ALT = 10, TIK_ARA = 13, ZAMAN_TIK_ARA = 6, EKSEN_TASMA = 12, KAGIT_HUCRE = 12;
 const GRAFIK_KALINLIK = 4.5, GRAFIK_TOP = 6.5, SIMDI = 7, NOKTA_HALE = 1.5, AD_CIZGI_ARA = 8, AD_NOKTA_ARA = 4;
 const UCGEN_KALINLIK = 3, ETIKET_ARA = 6, BIR_SN_ARA = 4, AY_CIZGI_ARA = 4, AY_NOKTA_ARA = 2;
@@ -79,17 +80,10 @@ const HIZ_TIKLERI = aralik(5, CARPMA_HIZI(DUNYA), 5).map((v) => ({ v, metin: say
 
 function kareliIzgara(ctx, m) {
   const r = m.rect;
-  const kucuk = (a) => (a > 1 ? a / Math.max(2, Math.round(a / KAGIT_HUCRE)) : Math.max(a, 1));
-  const zamanAdim = kucuk(m.sx(1) - m.sx(0)), hizAdim = kucuk(m.sy(0) - m.sy(5));
-  ctx.save();
-  ctx.beginPath();
-  for (let x = r.x; x <= r.x + r.w + 0.5; x += zamanAdim) { ctx.moveTo(x, r.y); ctx.lineTo(x, r.y + r.h); }
-  for (let y = r.y + r.h; y >= r.y - 0.5; y -= hizAdim) { ctx.moveTo(r.x, y); ctx.lineTo(r.x + r.w, y); }
-  ctx.strokeStyle = alfaRenk(R.izgara, 0.55); ctx.lineWidth = 0.6; ctx.stroke();
-  ctx.beginPath();
+  ctx.save(); ctx.beginPath();
   for (const t of ZAMAN_TIKLERI) { ctx.moveTo(m.sx(t.v), r.y); ctx.lineTo(m.sx(t.v), r.y + r.h); }
   for (const t of HIZ_TIKLERI) { ctx.moveTo(r.x, m.sy(t.v)); ctx.lineTo(r.x + r.w, m.sy(t.v)); }
-  ctx.strokeStyle = alfaRenk(R.izgaraKoyu, 0.7); ctx.lineWidth = 1; ctx.stroke();
+  ctx.strokeStyle = alfaRenk(TC.cizgi, 0.22); ctx.lineWidth = 1; ctx.stroke();
   ctx.restore();
 }
 
@@ -150,7 +144,7 @@ function egim(ctx, m, d, kutu) {
 
 function grafik(ctx, kart, d) {
   const belirme = yumusat(d.belirme), sy = satirYuksekligi();
-  kagitKarti(ctx, kart.x, kart.y, kart.w, kart.h);
+  pano(ctx, kart.x, kart.y, kart.w, kart.h);
   const tikGen = Math.max(...[...HIZ_TIKLERI.map((t) => t.metin), "0"].map((s) => olc(ctx, s, AG.duz)));
   const sol = kart.x + KART_YAN + tikGen + TIK_ARA, sag = kart.x + kart.w - KART_SAG;
   const ust = kart.y + KART_UST + sy + KART_UST, alt = kart.y + kart.h - KART_ALT - sy - ZAMAN_TIK_ARA;
@@ -162,7 +156,7 @@ function grafik(ctx, kart, d) {
   if (d.alanZamani > 0) for (const y of [AY, DUNYA]) {
     const kenar = Math.min(d.alanZamani, dusmeSuresi(y)), renk = DOGRULAR[y];
     ctx.beginPath(); ctx.moveTo(...m.p(0, 0)); ctx.lineTo(...m.p(kenar, hiz(y, kenar))); ctx.lineTo(...m.p(kenar, 0)); ctx.closePath();
-    ctx.fillStyle = alfaRenk(renk, 0.2); ctx.fill();
+    ctx.fillStyle = alfaRenk(renk, 0.24); ctx.fill();
     if (kenar < dusmeSuresi(y) - 1e-9) cizgi(ctx, [m.p(kenar, 0), m.p(kenar, hiz(y, kenar))], alfaRenk(renk, 0.7), 2);
   }
   let tCerceve;
@@ -178,7 +172,7 @@ function grafik(ctx, kart, d) {
   // Görüntü noktaları (Dünya'nınki üstte)
   for (const g of [...d.goruntuler].sort((a, b) => b.yer - a.yer)) {
     const [cx, cy] = m.p(g.zaman, g.hiz);
-    daire(ctx, cx, cy, GRAFIK_TOP + NOKTA_HALE, R.hale); golgeliTop(ctx, cx, cy, GRAFIK_TOP, TOPLAR[g.yer]);
+    bilye(ctx, cx, cy, GRAFIK_TOP, TOPLAR[g.yer]);
   }
   // Şimdiki an
   for (const y of [AY, DUNYA]) {
@@ -203,7 +197,7 @@ function grafik(ctx, kart, d) {
   const kutuG = yumusat(d.egimKutusu);
   if (kutuG > 0) katman(ctx, kutuG, () => {
     yuvarlakDikdortgen(ctx, kutu.x, kutu.y, kutu.w, kutu.h, 10);
-    ctx.fillStyle = R.hale; ctx.fill(); ctx.strokeStyle = alfaRenk(R.ivme, 0.45); ctx.lineWidth = 1; ctx.stroke();
+    ctx.fillStyle = alfaRenk(TC.alt, 0.9); ctx.fill(); tebesirCiz(ctx, R.ivme, 1.4);
     const renkler = [R.ivme, DOGRULAR[DUNYA], DOGRULAR[AY]];
     EGIM_SATIRLARI.forEach((s, i) => yaz(ctx, s, kutu.x + KUTU_PAD.w, kutu.y + KUTU_PAD.h + i * sy, { ag: AG.etiket, renk: renkler[i], capa: "topLeading" }));
   });
@@ -215,15 +209,12 @@ function grafik(ctx, kart, d) {
 }
 
 function zeminCiz(ctx, panelGen, h, zeminY, bolme) {
-  ctx.save();
-  yuvarlakDikdortgen(ctx, 0, 0, panelGen, h, 14); ctx.clip();
-  [{ x: 0, w: bolme }, { x: bolme, w: panelGen - bolme }].forEach((p, i) => {
-    const z = ZEMIN[i];
-    ctx.fillStyle = grad(ctx, 0, zeminY, 0, h, [[0, z.ust], [1, z.alt]]);
-    ctx.fillRect(p.x, zeminY, p.w, h - zeminY);
-    cizgi(ctx, [[p.x, zeminY + ZEMIN_KENAR / 2], [p.x + p.w, zeminY + ZEMIN_KENAR / 2]], z.kenar, ZEMIN_KENAR, { uc: "butt" });
-  });
-  ctx.restore();
+  taraliBlok(ctx, 8, zeminY, bolme - 8, h - zeminY - 8);
+  taraliBlok(ctx, bolme, zeminY, panelGen - bolme - 2, h - zeminY - 8);
+  // Ay yüzeyi: küçük kraterler
+  ctx.save(); ctx.beginPath();
+  for (let x = bolme + 16, i = 0; x < panelGen - 14; x += 27, i++) { const r = 4 + (i % 3); ctx.moveTo(x + r, zeminY); ctx.ellipse(x, zeminY, r, 3, 0, 0, Math.PI); }
+  tebesirCiz(ctx, TC.cizgi, 1.3); ctx.restore();
 }
 
 export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
@@ -246,7 +237,8 @@ export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
   const ayracX = [sutunX[0] + YARICAP + AYRAC_ARA, sutunX[1] - YARICAP - AYRAC_ARA];
   const bolme = (sutunX[0] + sutunX[1]) / 2;
 
-  fotoZemin(ctx, 0, 0, panelGen, h);
+  zemin(ctx, w, h, acilisOrani(kare));
+  pano(ctx, 6, 6, panelGen - 6, h - 12);
   grafik(ctx, { x: panelGen + PANEL_ARA, y: KART_PAY, w: Math.max(w - panelGen - PANEL_ARA - KART_PAY, 1), h: Math.max(h - 2 * KART_PAY, 1) }, d);
 
   // Fotoğraf: zemin, başlık, adlar, cetvel
@@ -269,11 +261,11 @@ export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
   const yukG = yumusat(d.yukseklikYazisi);
   if (yukG > 0) katman(ctx, yukG, () => yaz(ctx, YUKSEKLIK_METNI, (ayracX[0] + ayracX[1]) / 2, ekranY(YUKSEKLIK / 2), { ag: AG.etiket, renk: YUKSEKLIK_YAZI, capa: "center" }));
 
-  // Gölgeler, görüntüler, toplar
-  for (const t of d.toplar) {
-    const yakin = Math.min(Math.max((t.konum - (YUKSEKLIK - GOLGE_MENZIL)) / GOLGE_MENZIL, 0), 1) * belirme;
-    if (yakin > 0) yumusakGolge(ctx, sutunX[t.yer], zeminY + 1, 2 * YARICAP + 5, 5, 0.4 * yakin);
-  }
+  // Silik yörünge, görüntüler, toplar
+  katman(ctx, belirme, () => {
+    for (const t of d.toplar) yorunge(ctx, [[sutunX[t.yer], ekranY(0)], [sutunX[t.yer], zeminY - YARICAP]],
+      d.birakildi && t.konum > 0.1 ? [[sutunX[t.yer], ekranY(0)], [sutunX[t.yer], ekranY(t.konum)]] : null, TOPLAR[t.yer]);
+  });
   const hayaletler = [];
   for (const g of d.goruntuler) {
     const top = d.toplar[g.yer];
@@ -281,13 +273,8 @@ export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
     const flas = top.dusuyor ? Math.max(0, 1 - (d.zaman - g.zaman) / FLAS_SONME) : 0;
     hayaletler.push({ x: sutunX[g.yer], y: ekranY(g.konum), flas, renk: TOPLAR[g.yer] });
   }
-  const merkezler = d.toplar.map((t) => [sutunX[t.yer], ekranY(t.konum)]);
-  for (const g of hayaletler) isik(ctx, g.x, g.y, YARICAP * PARLAMA_KATI, g.renk, PARLAMA_OP * (HAYALET_PARLAMA + (1 - HAYALET_PARLAMA) * g.flas));
-  for (const y of [DUNYA, AY]) isik(ctx, merkezler[y][0], merkezler[y][1], YARICAP * PARLAMA_KATI, TOPLAR[y], PARLAMA_OP * belirme);
-  ctx.save(); ctx.filter = `blur(${HAYALET_BULANIK}px)`;
-  for (const g of hayaletler) golgeliTop(ctx, g.x, g.y, YARICAP, g.renk, HAYALET_OP + (1 - HAYALET_OP) * g.flas);
-  ctx.restore();
-  for (const y of [DUNYA, AY]) golgeliTop(ctx, merkezler[y][0], merkezler[y][1], YARICAP, TOPLAR[y], belirme);
+  for (const g of hayaletler) bilye(ctx, g.x, g.y, YARICAP, g.renk, { dolu: false, vurgu: g.flas });
+  for (const t of d.toplar) bilye(ctx, sutunX[t.yer], ekranY(t.konum), YARICAP, TOPLAR[t.yer], { a: belirme });
 }
 
 // Sınama için (konsol)

@@ -1,10 +1,11 @@
 // `upwardThrow` sahnesi (11. sınıf, Serbest Düşme): yukarı atılan topun stroboskop görüntüsü + hız–zaman grafiği.
 // Swift: FizikKit/.../Animations/UpwardThrow.swift (model) + FizikDers/.../Views/Animations/UpwardThrowView.swift (çizim).
 import { sayiTR, nicelikTR } from "../anim/cizim.js";
+import { pencere, sirala, olc, satirYuksekligi, katman, katmanCarp, harita, yumusat, alfaRenk, yuvarlakDikdortgen } from "./_dusme.js";
 import {
-  R, pencere, sirala, olc, yaz, satirYuksekligi, daire, cizgi, katman, katmanCarp, isik, golgeliTop, fotoZemin, kagitKarti,
-  cetvel, haleliOk, duzOk, harita, yumusat, alfaRenk, yuvarlakDikdortgen, grad,
-} from "./_dusme.js";
+  TC, TCR as R, tebesirCiz, yaz, zemin, acilisOrani, pano, disk as daire, bilye, yorunge, teknikCetvel as cetvel,
+  kalem as kalemTC, ok as okTC,
+} from "../anim/teknikCizim.js";
 
 // ---------- Model (UpwardThrow.swift) ----------
 const FIRLATMA_HIZI = 10, G = 10, ARALIK = 0.25, OYNATMA = 0.25;
@@ -42,9 +43,9 @@ function durum(kare) {
 }
 
 // ---------- Çizim (UpwardThrowView.swift) ----------
-const TOP = "#F28A2A", PARLAMA = "#FFD9A8", PARLAMA_OP = 0.55, HIZ_YAZI = "#8CC4FF", IVME_YAZI = "#FFB25E";
-const OK_HALESI = "rgba(12,14,18,0.8)", BASLIK = "rgba(255,255,255,0.72)", DURAKLAT = "rgba(255,255,255,0.92)";
-const CETVEL_YAZI = "rgba(255,255,255,0.8)", CIFT_CIZGI = "rgba(255,255,255,0.55)", NOT = "rgba(255,255,255,0.72)";
+const TOP = TC.cisim, HIZ_YAZI = TC.hiz, IVME_YAZI = TC.ivme;
+const BASLIK = TC.soluk, DURAKLAT = TC.cizgi;
+const CETVEL_YAZI = TC.cizgi, CIFT_CIZGI = TC.konum, NOT = TC.soluk;
 const AG = { duz: 500, etiket: 700, eksen: 600 };
 
 const PANEL_ARA = 12, KART_PAY = 8, PANEL_PAYI = 0.53, PANEL_FAZLA = 90;
@@ -53,7 +54,10 @@ const CETVEL_GEN = 22, CETVEL_TASMA = 8, CETVEL_ARA = 6;
 const OK_ZAMANI = 0.12, IVME_BOYU = 0.8, GORUNTU_ARA = 3, EN_AZ = 5.5, EN_COK = 11, PARLAMA_KATI = 2.6;
 const TOP_OK_ARA = 13, OK_TOP_ARA = 4, BAS_YARI = 2.6 * 4, HALE_PAYI = 2.5, CUBUK_GEN = 4.5, CUBUK_ARA = 4;
 const TEPE_ARA = 12, TEPE_KALDIR = 3, ILK_KALDIR = 6, ILK_IC = 6, YAZI_BASA = 3, YAZI_GOVDEYE = 5, NOT_ARA = 6;
-const FLAS_SONME = 0.35, HAYALET_OP = 0.62, HAYALET_PARLAMA = 0.6, HAYALET_BULANIK = 0.6;
+const FLAS_SONME = 0.35;
+const cizgi = (ctx, nk, renk, kal, { kesik = null } = {}) => kalemTC(ctx, nk, renk, kal, { kesik });
+const duzOk = okTC;
+const haleliOk = (ctx, x0, y0, x1, y1, renk) => okTC(ctx, x0, y0, x1, y1, renk, 3.4);
 const KART_YAN = 17, KART_UST = 4, KART_ALT = 12, HIZ_TIK_ARA = 12, ZAMAN_TIK_ARA = 6, EKSEN_TASMA = 12, HIZ_PAYI = 1.25, KAGIT_HUCRE = 12;
 const GRAFIK_KALINLIK = 4.5, GRAFIK_TOP = 6.5, TEPE_HALKA = 11, AYRAC_UZAK = 16, AYRAC_CENTIK = 6;
 
@@ -74,17 +78,10 @@ const CIKIS_YAZI = "çıkış " + nicelikTR(CIKIS, "s", 0), INIS_YAZI = "iniş "
 
 function kareliIzgara(ctx, m) {
   const r = m.rect;
-  const kucuk = (a) => (a > 1 ? a / Math.max(2, Math.round(a / KAGIT_HUCRE)) : a);
-  const zamanAdim = kucuk(m.sx(0.5) - m.sx(0)), hizAdim = kucuk(m.sy(0) - m.sy(5)), sifir = m.sy(0);
-  ctx.save();
-  ctx.beginPath();
-  for (let x = r.x; x <= r.x + r.w + 0.5; x += Math.max(zamanAdim, 1)) { ctx.moveTo(x, r.y); ctx.lineTo(x, r.y + r.h); }
-  for (const yon of [-1, 1]) for (let y = sifir; y >= r.y - 0.5 && y <= r.y + r.h + 0.5; y += yon * Math.max(hizAdim, 1)) { ctx.moveTo(r.x, y); ctx.lineTo(r.x + r.w, y); }
-  ctx.strokeStyle = alfaRenk(R.izgara, 0.55); ctx.lineWidth = 0.6; ctx.stroke();
-  ctx.beginPath();
+  ctx.save(); ctx.beginPath();
   for (const t of ZAMAN_TIKLERI) if (t.v !== 0) { ctx.moveTo(m.sx(t.v), r.y); ctx.lineTo(m.sx(t.v), r.y + r.h); }
   for (const t of HIZ_TIKLERI) if (t.v !== 0) { ctx.moveTo(r.x, m.sy(t.v)); ctx.lineTo(r.x + r.w, m.sy(t.v)); }
-  ctx.strokeStyle = alfaRenk(R.izgaraKoyu, 0.7); ctx.lineWidth = 1; ctx.stroke();
+  ctx.strokeStyle = alfaRenk(TC.cizgi, 0.22); ctx.lineWidth = 1; ctx.stroke();
   ctx.restore();
 }
 
@@ -110,7 +107,7 @@ function egimKutusu(ctx, m) {
     if (kutu.x >= cizgiX + 8) break;
   }
   yuvarlakDikdortgen(ctx, kutu.x, kutu.y, kutu.w, kutu.h, 10);
-  ctx.fillStyle = R.hale; ctx.fill(); ctx.strokeStyle = alfaRenk(R.ivme, 0.45); ctx.lineWidth = 1; ctx.stroke();
+  ctx.fillStyle = alfaRenk(TC.alt, 0.9); ctx.fill(); tebesirCiz(ctx, R.ivme, 1.4);
   EGIM_SATIRLARI.forEach((s, i) => yaz(ctx, s, kutu.x + pad.w, kutu.y + pad.h + i * sy, { ag: AG.etiket, renk: R.ivme, capa: "topLeading" }));
 }
 
@@ -139,23 +136,22 @@ function grafik(ctx, kart, d) {
     if (d.zaman > 0) cizgi(ctx, [m.p(0, hiz(0)), m.p(d.zaman, d.hiz)], R.hiz, GRAFIK_KALINLIK);
     for (const g of d.goruntuler) {
       const [cx, cy] = m.p(g.zaman, g.hiz);
-      daire(ctx, cx, cy, GRAFIK_TOP + 1.5, R.hale); golgeliTop(ctx, cx, cy, GRAFIK_TOP, TOP);
+      bilye(ctx, cx, cy, GRAFIK_TOP, TOP);
     }
-    if (d.zaman < UCUS - 1e-9) { const [cx, cy] = m.p(d.zaman, d.hiz); daire(ctx, cx, cy, 8.5, R.hale); daire(ctx, cx, cy, 7, R.hiz); }
+    if (d.zaman < UCUS - 1e-9) { const [cx, cy] = m.p(d.zaman, d.hiz); daire(ctx, cx, cy, 8.5, R.hale); daire(ctx, cx, cy, 6.5, R.hiz); }
   }
   if (tepe > 0) {
     const [cx, cy] = m.p(CIKIS, 0);
     ctx.beginPath(); ctx.arc(cx, cy, TEPE_HALKA, 0, Math.PI * 2);
-    ctx.strokeStyle = alfaRenk(R.mürekkep, 0.7 * tepe); ctx.lineWidth = 2; ctx.stroke();
+    tebesirCiz(ctx, alfaRenk(R.mürekkep, 0.7 * tepe), 2);
   }
 }
 
 function firlatici(ctx, merkezX, ust, yaricap) {
   const gen = 2 * yaricap + 4, yuk = Math.max(26, 3 * yaricap + 12), x = merkezX - gen / 2;
   yuvarlakDikdortgen(ctx, x, ust, gen, yuk, 2);
-  ctx.fillStyle = grad(ctx, x, 0, x + gen, 0, [[0, "#3A414B"], [0.35, "#8D96A1"], [1, "#2A3038"]]); ctx.fill();
-  yuvarlakDikdortgen(ctx, x - 1.5, ust - 2, gen + 3, 4, 1.5);
-  ctx.fillStyle = "#A9B2BC"; ctx.fill();
+  ctx.fillStyle = alfaRenk(TC.cizgi, 0.14); ctx.fill(); tebesirCiz(ctx, TC.cizgi, 1.6);
+  yuvarlakDikdortgen(ctx, x - 3, ust - 2, gen + 6, 4, 1.5); ctx.fillStyle = TC.alt; ctx.fill(); tebesirCiz(ctx, TC.cizgi, 1.4);
 }
 
 export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
@@ -202,8 +198,9 @@ export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
   const notX = (x.cikisOk + govdePay + YAZI_BASA + x.inisOk - basPay - YAZI_BASA) / 2;
   const kart = { x: panelGen + PANEL_ARA, y: KART_PAY, w: Math.max(w - panelGen - PANEL_ARA - KART_PAY, 1), h: Math.max(h - 2 * KART_PAY, 1) };
 
-  fotoZemin(ctx, 0, 0, panelGen, h);
-  kagitKarti(ctx, kart.x, kart.y, kart.w, kart.h);
+  zemin(ctx, w, h, acilisOrani(kare));
+  pano(ctx, 8, 8, panelGen - 8, h - 16);
+  pano(ctx, kart.x, kart.y, kart.w, kart.h);
   grafik(ctx, kart, d);
 
   // Fotoğraf: başlık, cetvel, fırlatıcı
@@ -254,17 +251,19 @@ export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
     const yas = (d.zaman - g.zaman) / OYNATMA;
     hayaletler.push({ x: sutunX(g.inen), y: ekranY(g.yukseklik), flas: Math.max(0, 1 - yas / FLAS_SONME) });
   }
-  for (const g of hayaletler) isik(ctx, g.x, g.y, yaricap * PARLAMA_KATI, PARLAMA, PARLAMA_OP * (HAYALET_PARLAMA + (1 - HAYALET_PARLAMA) * g.flas));
-  katman(ctx, belirme, () => isik(ctx, top.x, top.y, yaricap * PARLAMA_KATI, PARLAMA, PARLAMA_OP));
-  ctx.save(); ctx.filter = `blur(${HAYALET_BULANIK}px)`;
-  for (const g of hayaletler) golgeliTop(ctx, g.x, g.y, yaricap, TOP, HAYALET_OP + (1 - HAYALET_OP) * g.flas);
-  ctx.restore();
-  golgeliTop(ctx, top.x, top.y, yaricap, TOP, belirme);
+  // silik yörünge: çıkış sütunu ve yanda gösterilen iniş sütunu
+  const tepeNokta = ekranY(TEPE), yolcu = (sx, y0, y1) => [[sx, y0], [sx, y1]];
+  katman(ctx, belirme, () => {
+    yorunge(ctx, yolcu(x.cikis, firlatY, tepeNokta), d.firlatildi ? yolcu(x.cikis, firlatY, d.inis ? tepeNokta : top.y) : null);
+    yorunge(ctx, yolcu(x.inis, tepeNokta, firlatY), d.inis ? yolcu(x.inis, tepeNokta, top.y) : null);
+  });
+  for (const g of hayaletler) bilye(ctx, g.x, g.y, yaricap, TOP, { dolu: false, vurgu: g.flas });
+  bilye(ctx, top.x, top.y, yaricap, TOP, { a: belirme });
 
   // Hız okları
   const hizOku = (y, inen, v) => {
     const yarim = Math.abs(v) * OK_ZAMANI * olcek / 2, yon = v > 0 ? 1 : -1, ax = inen ? x.inisOk : x.cikisOk;
-    haleliOk(ctx, ax, y - yon * yarim, ax, y + yon * yarim, R.hizKoyu, OK_HALESI);
+    haleliOk(ctx, ax, y - yon * yarim, ax, y + yon * yarim, R.hizKoyu);
   };
   for (const g of d.goruntuler) if (Math.abs(g.hiz) > 1e-9) hizOku(ekranY(g.yukseklik), g.inen, g.hiz);
   const firlatG = yumusat(d.firlatmaOku);
@@ -273,8 +272,7 @@ export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
   // İvme okları
   const ivmeVektoru = (ox, oy, goster, nabiz) => {
     const bitis = oy + ivmeBoyu * goster;
-    if (nabiz > 0) isik(ctx, ox, oy + ivmeBoyu / 2, ivmeBoyu / 2 + 18, R.ivmeKoyu, 0.55 * nabiz);
-    haleliOk(ctx, ox, oy, ox, bitis, R.ivmeKoyu, OK_HALESI);
+    okTC(ctx, ox, oy, ox, bitis, TC.ivme, 2.8 + 1.6 * nabiz);
     katmanCarp(ctx, goster, () => yaz(ctx, G_YAZI, ox, oy + ivmeBoyu + 2, { ag: AG.etiket, renk: IVME_YAZI, capa: "top" }));
   };
   if (tepeG > 0 && d.inis) katman(ctx, tepeG, () => ivmeVektoru(x.ivme, ekranY(TEPE), 1, 0));

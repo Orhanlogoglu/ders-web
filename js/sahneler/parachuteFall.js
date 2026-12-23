@@ -1,7 +1,8 @@
 // `parachuteFall` sahnesi (11. sınıf, Limit Hız): paraşütçü, kuvvet/hız/ivme okları, hız–zaman grafiği ve limit hız tablosu.
 // Swift: FizikKit/.../Animations/ParachuteFall.swift (model) + FizikDers/.../Views/Animations/ParachuteFallView.swift (çizim).
-import { RENK, ok as okCiz, sayiTR, nicelikTR } from "../anim/cizim.js";
-import { R, hex, pencere, yumusat, yaz as yazT, olc as olcT, daire, okSekli, karisNokta, dikGrad, kagitKarti, grupCiz, yuvarla } from "./_kuvvet.js";
+import { sayiTR, nicelikTR } from "../anim/cizim.js";
+import { hex, pencere, yumusat, yaz as yazT, olc as olcT, daire, okSekli, karisNokta, yuvarla } from "./_kuvvet.js";
+import { TC, tebesir, tebesirCiz, zemin, acilisOrani, pano, disk, ok, alfaRenk } from "../anim/teknikCizim.js";
 
 // ---------- Model (ParachuteFall.swift) ----------
 const KUTLE = 80, g = 10, KAPALI_KA = 0.32, ACIK_KA = 32, ACILIS_BASI = 20, ACILIS_SURESI = 3;
@@ -77,15 +78,14 @@ function durum(kare) {
 
 // ---------- Çizim (ParachuteFallView.swift) ----------
 const P = {
-  ink: R.ink, ikincil: R.ikincilYazi, hale: R.hale, kuvvet: RENK.kuvvet, hiz: RENK.vurgu, ivme: RENK.uyari,
-  gokUst: "#C3D3E2", gokAlt: "#E9EFF4", bulut: "#FFFFFF", bulutGolge: "#D5DEE7", bulutOpak: 0.85,
-  kanopiIsik: "#8C9277", kanopiKoyu: "#5D634C", kanopiKenar: "#3B402F", kanopiIc: "#3A3E30", dikis: "rgba(40,44,32,0.35)", ip: "rgba(52,58,66,0.85)",
-  silUst: R.silUst, silAlt: R.silAlt, kagitIzgara: "#9CCBD6", kagitIzgaraBuyuk: "#6FB3C4",
+  ink: TC.cizgi, ikincil: TC.soluk, hale: TC.alt, kuvvet: TC.kuvvet, hiz: TC.hiz, ivme: TC.ivme,
+  bulut: alfaRenk(TC.cizgi, 0.26), kanopi: TC.konum, ip: alfaRenk(TC.cizgi, 0.8),
 };
+const okCiz = (ctx, x0, y0, x1, y1, { renk }) => ok(ctx, x0, y0, x1, y1, renk, 3.4);
 const REF_YUKSEKLIK = 395, KENAR = 10, YAZI_ARA = 14, UST = 6, HALE_PAYI = 2.5, BOY = 74, GOVDE_BIRIM = 152;
 const KUVVET_OLCEK = 50 / 800, KUVVET_TAVAN = 1000, HIZ_OLCEK = 2.6, IVME_OLCEK = 3, SERIT = 50;
 const IP_UZUNLUK = 70, KUBBE_YUKSEKLIK = 40, KANOPI_GEN = 140, BAGLANTI_ARA = 8, DILIM = 6;
-const BULUT_OLCEK = 0.9, BULUT_ARALIK = 55, BULUT_BULANIK = 3.2;
+const BULUT_OLCEK = 0.9, BULUT_ARALIK = 95;
 const PANEL_ARA = 12, KART_IC = 8, PANEL_PAY = 0.55, PANEL_FAZLA = 80, PANEL_KOSE = 14, KIRIK_ARA = 5, KIRIK_CIZGI = 2.5;
 const BAS_YARI = 2.6 * 4;
 const KART_YAN = 17, KART_UST = 4, KART_ALT = 10, HIZ_TIK_ARA = 12, ZAMAN_TIK_ARA = 6, EKSEN_TASMA = 12, HIZ_MAKS = 55, KAGIT_HUCRE = 12, GRAFIK_CIZGI = 4.5;
@@ -93,7 +93,7 @@ const TABLO_BASLIK_ARA = 14, TABLO_SUTUN_ARA = 16;
 const satir = 24;
 const DAR = " ";
 
-const yaz = (c, m, x, y, o = {}) => yazT(c, m, x, y, { alt: false, ...o });
+const yaz = (c, m, x, y, o = {}) => yazT(c, m, x, y, { alt: false, ...o, renk: tebesir(c, o.renk ?? TC.cizgi, "yazi") });
 const olc = (c, m, o = {}) => olcT(c, m, { alt: false, ...o });
 const W = (ctx, m, kalin = true) => olc(ctx, m, kalin ? {} : { kalin: false, agirlik: 500 }).g;
 const duz = { kalin: false, agirlik: 500 };
@@ -120,7 +120,7 @@ function durus(t) {
   return o;
 }
 
-export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
+export function ciz(ctx, w, h, kare) {
   const d = durum(kare), gorunum = yumusat(d.gorunum);
   const lineH = satir;
 
@@ -149,13 +149,14 @@ export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
   const panel = { x: 0, y: 0, g: panelGen, h };
   const kart = { x: panel.g + PANEL_ARA, y: KART_IC, g: Math.max(w - panel.g - PANEL_ARA - KART_IC, 1), h: Math.max(h - 2 * KART_IC, 1) };
 
-  // Gökyüzü ve bulutlar
+  // Zemin, hava (akan bulut konturları) ve grafik panosu
+  zemin(ctx, w, h, acilisOrani(kare));
+  pano(ctx, 6, 6, panel.g - 6, panel.h - 12);
   ctx.save();
-  ctx.beginPath(); ctx.roundRect(panel.x, panel.y, panel.g, panel.h, PANEL_KOSE); ctx.clip();
-  ctx.fillStyle = dikGrad(ctx, 0, h, P.gokUst, P.gokAlt); ctx.fillRect(panel.x, panel.y, panel.g, panel.h);
+  ctx.beginPath(); ctx.roundRect(8, 8, panel.g - 10, panel.h - 16, PANEL_KOSE - 6); ctx.clip();
   bulutlar(ctx, panel, govdeY, d.yol, unit);
   ctx.restore();
-  kagitKarti(ctx, kart.x, kart.y, kart.g, kart.h);
+  pano(ctx, kart.x, kart.y, kart.g, kart.h);
 
   // Paraşütçü ve kanopi
   const acik = d.acilma, dik = yumusat((d.acilma - 0.08) / 0.42);
@@ -172,7 +173,7 @@ export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
     if (kanopi.h >= 2) kanopiCiz(ctx, kanopi);
     ctx.beginPath();
     for (const o of [[-6, -47], [8, -47]]) { ctx.moveTo(...baglanti); ctx.lineTo(...govde(o)); }
-    ctx.strokeStyle = P.silAlt; ctx.lineWidth = 1.8; ctx.lineCap = "butt"; ctx.stroke();
+    ctx.lineCap = "butt"; tebesirCiz(ctx, TC.cizgi, 1.6);
   }
   paraşutcu(ctx, merkezX, govdeY, k, aci, poz);
   ctx.restore();
@@ -196,7 +197,7 @@ export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
   if (direncUz > 0.5) {
     const gos = Math.min(direncUz, tavan);
     direncUc = direncKaynak - gos;
-    if (direncUz > tavan) kirikOk(ctx, [merkezX, direncKaynak], [merkezX, direncUc], P.kuvvet, P.hale);
+    if (direncUz > tavan) kirikOk(ctx, [merkezX, direncKaynak], [merkezX, direncUc], P.kuvvet);
     else okCiz(ctx, merkezX, direncKaynak, merkezX, direncUc, { renk: P.kuvvet });
   }
   const direncYy = acik > 0 ? direncUc + 12 : Math.min(direncUc + 12, govdeY - 36 * unit);
@@ -234,27 +235,26 @@ function bulutlar(ctx, panel, govdeY, derinlik, unit) {
   const olcek = BULUT_OLCEK * unit;
   const yukari = derinlik - govdeY / olcek - 120, asagi = derinlik + (panel.h - govdeY) / olcek + 120;
   const ilk = Math.floor(yukari / BULUT_ARALIK) - 1, son = Math.ceil(asagi / BULUT_ARALIK) + 1;
-  grupCiz(ctx, panel.x, panel.y, panel.g, panel.h, P.bulutOpak, BULUT_BULANIK * unit, (c) => {
-    const el = (cx, cy, rx, ry, renk) => { c.beginPath(); c.ellipse(cx, cy, rx, ry, 0, 0, Math.PI * 2); c.fillStyle = renk; c.fill(); };
-    for (let i = ilk; i <= Math.max(ilk, son); i++) {
-      const n = i;
-      const dd = n * BULUT_ARALIK + (gurultu(n, 39.425, 24634.6345) - 0.5) * 25;
-      const y = govdeY + (dd - derinlik) * olcek;
-      const x = panel.x + (0.08 + 0.84 * gurultu(n, 12.9898, 43758.5453)) * panel.g;
-      const ww = (46 + 60 * gurultu(n, 78.233, 12345.678)) * unit, hh = ww * 0.32;
-      el(x, y, ww / 2, hh / 2, P.bulut);
-      el(x - ww * 0.18, y - hh * 0.35, ww * 0.22, hh * 0.45, P.bulut);
-      el(x + ww * 0.12, y - hh * 0.45, ww * 0.26, hh * 0.55, P.bulut);
-      el(x, y + hh * 0.28, ww * 0.46, hh * 0.22, P.bulutGolge);
-    }
-  });
+  for (let i = ilk; i <= Math.max(ilk, son); i++) {
+    const dd = i * BULUT_ARALIK + (gurultu(i, 39.425, 24634.6345) - 0.5) * 25;
+    const y = govdeY + (dd - derinlik) * olcek;
+    const x = panel.x + (0.08 + 0.84 * gurultu(i, 12.9898, 43758.5453)) * panel.g;
+    const g = (46 + 60 * gurultu(i, 78.233, 12345.678)) * unit / 2, k = g * 0.32;
+    ctx.beginPath();
+    ctx.moveTo(x - g, y + k);
+    ctx.bezierCurveTo(x - g * 1.15, y - k * 0.5, x - g * 0.6, y - k, x - g * 0.42, y - k * 0.35);
+    ctx.bezierCurveTo(x - g * 0.3, y - k * 2, x + g * 0.42, y - k * 2.1, x + g * 0.48, y - k * 0.45);
+    ctx.bezierCurveTo(x + g * 0.8, y - k * 1.1, x + g * 1.15, y - k * 0.1, x + g, y + k);
+    ctx.closePath();
+    tebesirCiz(ctx, P.bulut, 1.3);
+  }
 }
 
 // ---- Paraşütçü silüeti ----
 function paraşutcu(ctx, cx, cy, k, aci, poz) {
   ctx.save();
   ctx.translate(cx, cy); ctx.rotate(aci); ctx.scale(k, k);
-  const sh = ctx.createLinearGradient(0, -80, 0, 72); sh.addColorStop(0, P.silUst); sh.addColorStop(1, P.silAlt);
+  const sh = tebesir(ctx, TC.cizgi, "yazi");
   const uzuv = (pts, gen) => {
     ctx.beginPath(); pts.forEach((p, i) => (i ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1])));
     ctx.strokeStyle = sh; ctx.lineWidth = gen; ctx.lineCap = "round"; ctx.lineJoin = "round"; ctx.stroke();
@@ -277,9 +277,9 @@ function kanopiCiz(ctx, c) {
   const bag = Array.from({ length: DILIM + 1 }, (_, j) => [cx - 0.46 * w + 0.92 * w * j / DILIM, etek]);
   ctx.beginPath();
   for (const p of bag) { ctx.moveTo(...p); ctx.lineTo(...c.baglanti); }
-  ctx.strokeStyle = P.ip; ctx.lineWidth = 0.9; ctx.lineCap = "butt"; ctx.stroke();
+  ctx.lineCap = "butt"; tebesirCiz(ctx, P.ip, 1);
   const ic = Math.max(0.09 * h, 1);
-  ctx.beginPath(); ctx.ellipse(cx, etek, 0.46 * w, ic, 0, 0, Math.PI * 2); ctx.fillStyle = P.kanopiIc; ctx.fill();
+  ctx.beginPath(); ctx.ellipse(cx, etek, 0.46 * w, ic, 0, 0, Math.PI * 2); ctx.fillStyle = alfaRenk(P.kanopi, 0.12); ctx.fill(); tebesirCiz(ctx, alfaRenk(P.kanopi, 0.6), 1);
   const yol = () => {
     ctx.beginPath(); ctx.moveTo(cx - 0.46 * w, etek);
     ctx.bezierCurveTo(cx - 0.5 * w, etek - 0.08 * h, cx - 0.52 * w, etek - 0.55 * h, cx - 0.4 * w, etek - 0.8 * h);
@@ -290,16 +290,15 @@ function kanopiCiz(ctx, c) {
     ctx.closePath();
   };
   yol();
-  const gr = ctx.createLinearGradient(cx - 0.5 * w, tepe, cx + 0.5 * w, etek); gr.addColorStop(0, P.kanopiIsik); gr.addColorStop(1, P.kanopiKoyu);
-  ctx.fillStyle = gr; ctx.fill();
-  yol(); ctx.strokeStyle = P.kanopiKenar; ctx.lineWidth = 0.9; ctx.lineJoin = "round"; ctx.stroke();
+  ctx.fillStyle = TC.alt; ctx.fill(); ctx.fillStyle = alfaRenk(P.kanopi, 0.24); ctx.fill();
+  yol(); ctx.lineJoin = "round"; tebesirCiz(ctx, P.kanopi, 2);
   ctx.beginPath();
   for (let j = 1; j < DILIM; j++) { const x = bag[j][0]; ctx.moveTo(cx, tepe + 0.5); ctx.quadraticCurveTo(cx + (x - cx) * 1.05, tepe + 0.15 * h, x, etek - 0.06 * h); }
-  ctx.strokeStyle = P.dikis; ctx.lineWidth = 0.9; ctx.stroke();
+  tebesirCiz(ctx, alfaRenk(P.kanopi, 0.7), 1.1);
 }
 
 // ---- Kırık ok ----
-function kirikOk(ctx, bas, son, renk, hale) {
+function kirikOk(ctx, bas, son, renk) {
   const lw = 4, dx = son[0] - bas[0], dy = son[1] - bas[1], uz = Math.hypot(dx, dy);
   if (!(uz > lw * 2)) return;
   const ux = dx / uz, uy = dy / uz, bl = Math.min(4.5 * lw, uz * 0.6);
@@ -310,12 +309,9 @@ function kirikOk(ctx, bas, son, renk, hale) {
   const izler = () => { ctx.beginPath(); for (const s of [-1, 1]) { const c = [orta[0] + ux * KIRIK_ARA * s, orta[1] + uy * KIRIK_ARA * s]; ctx.moveTo(c[0] - ox, c[1] - oy); ctx.lineTo(c[0] + ox, c[1] + oy); } };
   const bas3 = () => { ctx.beginPath(); ctx.moveTo(...sekil.bas3[0]); ctx.lineTo(...sekil.bas3[1]); ctx.lineTo(...sekil.bas3[2]); ctx.closePath(); };
   ctx.save(); ctx.lineCap = "round";
-  govde(); ctx.strokeStyle = hale; ctx.lineWidth = lw + 5; ctx.stroke();
-  izler(); ctx.strokeStyle = hale; ctx.lineWidth = KIRIK_CIZGI + 4; ctx.stroke();
-  bas3(); ctx.fillStyle = hale; ctx.fill(); ctx.strokeStyle = hale; ctx.lineWidth = 5; ctx.lineJoin = "round"; ctx.stroke();
-  govde(); ctx.strokeStyle = renk; ctx.lineWidth = lw; ctx.stroke();
-  izler(); ctx.strokeStyle = renk; ctx.lineWidth = KIRIK_CIZGI; ctx.stroke();
-  bas3(); ctx.fillStyle = renk; ctx.fill();
+  govde(); tebesirCiz(ctx, renk, 3.4);
+  izler(); tebesirCiz(ctx, renk, KIRIK_CIZGI);
+  bas3(); ctx.fillStyle = tebesir(ctx, renk); ctx.fill();
   ctx.restore();
 }
 
@@ -340,16 +336,16 @@ function grafik(ctx, kart, d, gorunum, lineH) {
   ctx.beginPath();
   for (let gx = cizim.x; gx <= cizim.x + cizim.g + 0.5; gx += zamanAdim) { ctx.moveTo(gx, cizim.y); ctx.lineTo(gx, cizim.y + cizim.h); }
   for (let gy = cizim.y + cizim.h; gy >= cizim.y - 0.5; gy -= hizAdim) { ctx.moveTo(cizim.x, gy); ctx.lineTo(cizim.x + cizim.g, gy); }
-  ctx.strokeStyle = hex(P.kagitIzgara, 0.55); ctx.lineWidth = 0.6; ctx.stroke();
+  ctx.strokeStyle = alfaRenk(TC.cizgi, 0.1); ctx.lineWidth = 0.6; ctx.stroke();
   ctx.beginPath();
   for (const t of zamanTikleri) if (t !== 0) { ctx.moveTo(sx(t), cizim.y); ctx.lineTo(sx(t), cizim.y + cizim.h); }
   for (const v of hizTikleri) if (v !== 0) { ctx.moveTo(cizim.x, sy(v)); ctx.lineTo(cizim.x + cizim.g, sy(v)); }
-  ctx.strokeStyle = hex(P.kagitIzgaraBuyuk, 0.7); ctx.lineWidth = 1; ctx.stroke();
+  ctx.strokeStyle = alfaRenk(TC.cizgi, 0.22); ctx.lineWidth = 1; ctx.stroke();
 
   // Eksenler
   ctx.save(); ctx.globalAlpha = gorunum;
-  okCiz(ctx, cizim.x, cizim.y + cizim.h, cizim.x, cizim.y - EKSEN_TASMA, { renk: P.ink, kalinlik: 2.5, hale: false });
-  okCiz(ctx, cizim.x, cizim.y + cizim.h, cizim.x + cizim.g + EKSEN_TASMA, cizim.y + cizim.h, { renk: P.ink, kalinlik: 2.5, hale: false });
+  ok(ctx, cizim.x, cizim.y + cizim.h, cizim.x, cizim.y - EKSEN_TASMA, P.ink, 2.2);
+  ok(ctx, cizim.x, cizim.y + cizim.h, cizim.x + cizim.g + EKSEN_TASMA, cizim.y + cizim.h, P.ink, 2.2);
   ctx.restore();
   for (const v of hizTikleri) yaz(ctx, sayiTR(v, 0), cizim.x - HIZ_TIK_ARA, sy(v), { ...duz, renk: P.ikincil, bag: [1, 0.5], opaklik: gorunum });
   for (const t of zamanTikleri) yaz(ctx, sayiTR(t, 0), sx(t), cizim.y + cizim.h + ZAMAN_TIK_ARA, { ...duz, renk: P.ikincil, bag: [0.5, 0], opaklik: gorunum });
@@ -366,13 +362,12 @@ function grafik(ctx, kart, d, gorunum, lineH) {
     ctx.beginPath(); ctx.moveTo(...nk(0, ornek[0]));
     for (let i = 1; i <= say; i++) ctx.lineTo(...nk(i * GRAFIK_ADIM, ornek[i]));
     ctx.lineTo(...nk(d.zaman, d.hiz));
-    ctx.strokeStyle = P.hiz; ctx.lineWidth = GRAFIK_CIZGI; ctx.lineCap = "round"; ctx.lineJoin = "round"; ctx.stroke(); ctx.lineCap = "butt";
+    ctx.lineCap = "round"; ctx.lineJoin = "round"; tebesirCiz(ctx, P.hiz, GRAFIK_CIZGI); ctx.lineCap = "butt";
   }
   if (gorunum > 0) {
     const s = nk(d.zaman, d.hiz);
     ctx.save(); ctx.globalAlpha = gorunum;
-    daire(ctx, s[0], s[1], 8.5); ctx.fillStyle = P.hale; ctx.fill();
-    daire(ctx, s[0], s[1], 7); ctx.fillStyle = P.hiz; ctx.fill();
+    disk(ctx, s[0], s[1], 8.5, P.hale); disk(ctx, s[0], s[1], 6.5, P.hiz);
     ctx.restore();
   }
 

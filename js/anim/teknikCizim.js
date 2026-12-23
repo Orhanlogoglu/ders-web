@@ -184,3 +184,60 @@ export function dugme(ctx, r, metin, { dolu = false, renk = TC.ivme, soluk = fal
   });
 }
 export const icinde = (r, x, y, pay = 6) => x >= r.x - pay && x <= r.x + r.w + pay && y >= r.y - pay && y <= r.y + r.h + pay;
+
+// ---------- Kuvvet ve Hareket stroboskop/düzenek sahneleri için ekler (2026-12-23) ----------
+TC.surtunme = "#DDC0FF"; // sürtünme kuvveti (uygulanan kuvvetten ayrılsın diye mor)
+
+/** _dusme.js `R` paletinin teknik çizim karşılığı. */
+export const TCR = {
+  mürekkep: TC.cizgi, ikincil: TC.soluk, hale: TC.alt, kagit: TC.kart,
+  hiz: TC.hiz, hizKoyu: TC.hiz, ivme: TC.ivme, ivmeKoyu: TC.ivme, kuvvet: TC.kuvvet,
+};
+
+/** İlk evrede ızgaranın çizilme oranı (hareketi azaltılmış görünümde 1). */
+export const acilisOrani = (kare) => (kare.indeks === 0 ? sinirla(kare.gecen / 1.2) : 1);
+
+/** Yarı saydam, ince konturlu pano (grafik ya da fotoğraf alanı). */
+export function pano(ctx, x, y, w, h, r = 8) {
+  ctx.save(); yuvarlakDikdortgen(ctx, x, y, w, h, r);
+  ctx.fillStyle = alfaRenk(TC.kart, 0.72); ctx.fill();
+  tebesirCiz(ctx, alfaRenk(TC.cizgi, 0.42), 1.2); ctx.restore();
+}
+
+export function disk(ctx, x, y, r, renk) {
+  ctx.fillStyle = tebesir(ctx, renk, "yazi"); ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fill();
+}
+
+/** Renkli teknik top. dolu: false → yalnızca kontur (stroboskop görüntüsü); vurgu 0…1: görüntü yeni alındığında parlar. */
+export function bilye(ctx, x, y, r, renk = TC.cisim, { dolu = true, vurgu = 0, a = 1 } = {}) {
+  saydam(ctx, a, () => {
+    ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2);
+    ctx.fillStyle = dolu ? tebesir(ctx, renk, "yazi") : alfaRenk(renk, 0.16 + 0.5 * vurgu); ctx.fill();
+    tebesirCiz(ctx, dolu ? TC.cizgi : renk, dolu ? 1.8 : 1.6);
+    ctx.beginPath(); ctx.moveTo(x - r * 0.6, y); ctx.lineTo(x + r * 0.6, y); ctx.moveTo(x, y - r * 0.6); ctx.lineTo(x, y + r * 0.6);
+    ctx.strokeStyle = dolu ? alfaRenk(TC.alt, 0.65) : alfaRenk(TC.cizgi, 0.45); ctx.lineWidth = 0.9; ctx.stroke();
+  });
+}
+
+/** Silik yörünge: gidilecek yol ince kesikli, geçilen yol biraz daha belirgin. */
+export function yorunge(ctx, tum, gecilen, renk = TC.cizgi) {
+  kalem(ctx, tum, alfaRenk(renk, 0.34), 1.3, { kesik: [4, 5] });
+  if (gecilen) kalem(ctx, gecilen, alfaRenk(renk, 0.6), 2);
+}
+
+/** Teknik cetvel: konturlu şerit, bölme çizgileri. ticks: [{y, major}] (`buyuk` da olur). */
+export function teknikCetvel(ctx, x, y, w, h, ticks) {
+  ctx.save(); yuvarlakDikdortgen(ctx, x, y, w, h, 3);
+  ctx.fillStyle = alfaRenk(TC.konum, 0.14); ctx.fill(); tebesirCiz(ctx, TC.konum, 1.5);
+  ctx.beginPath();
+  for (const t of ticks) { ctx.moveTo(x, t.y); ctx.lineTo(x + ((t.major ?? t.buyuk) ? w * 0.6 : w * 0.34), t.y); }
+  tebesirCiz(ctx, TC.konum, 1.4); ctx.restore();
+}
+
+/** Yer çizgisi ve altında tarama. */
+export function yerCizgisi(ctx, x0, x1, y, derin = 9) {
+  kalem(ctx, [[x0, y], [x1, y]], TC.cizgi, 1.8);
+  ctx.save(); ctx.beginPath();
+  for (let x = x0 + 8; x < x1; x += 11) { ctx.moveTo(x, y + 1); ctx.lineTo(x - derin * 0.8, y + 1 + derin); }
+  tebesirCiz(ctx, alfaRenk(TC.cizgi, 0.5), 1); ctx.restore();
+}
