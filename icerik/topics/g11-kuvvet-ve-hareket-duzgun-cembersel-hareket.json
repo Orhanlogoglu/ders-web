@@ -22,22 +22,18 @@
     },
     {
       "type": "steps",
-      "title": "Hatırlayalım: ivme ve net kuvvet",
+      "title": "Hatırlayalım: ivme, net kuvvet ve periyot",
       "recallFrom": [
         "g9-kuvvet-ve-hareket-hareket-ve-hareket-turleri",
+        "g10-dalgalar-periyodik-hareketler",
         "g11-kuvvet-ve-hareket-newton-in-hareket-yasalari"
       ],
       "steps": [
         "İvme, hızdaki değişimin bu değişimin gerçekleştiği süreye oranıdır; vektöreldir.",
         "Virajı sabit süratle dönen aracın hızının yönü değişir; bu da ivmeli harekettir.",
-        "**F**ₙₑₜ = *m*·**a**: ivme her zaman net kuvvetle aynı yöndedir."
+        "**F**ₙₑₜ = *m*·**a**: ivme her zaman net kuvvetle aynı yöndedir.",
+        "Periyot kendini tekrar eden hareketin bir tekrarının süresidir (s); frekans saniyedeki tekrar sayısıdır: *f* = 1 / *T* (Hz)."
       ]
-    },
-    {
-      "type": "imageText",
-      "title": "Hız çembere teğettir",
-      "image": "g11-kuvvet-ve-hareket-cembersel-hiz-vektoru.png",
-      "body": "Şekil, yatay düzlemde sabit süratle dönen cismi üstten gösterir. Hız vektörü her an çembere teğet, yarıçapa diktir.\n\nİvme her an merkeze doğrudur; hızın büyüklüğünü değil, yalnızca yönünü değiştirir.\n\nYatay masada ip koparsa cisim, o andaki hız doğrultusunda düz bir yolda gider."
     },
     {
       "type": "steps",
@@ -62,6 +58,34 @@
         "**Açısal ivme:** açısal hızın değişme hızı; düzgün çembersel harekette sıfırdır.",
         "**Merkezcil kuvvet (*F*ₘ):** merkezcil ivmeyi oluşturan, merkeze yönelik net kuvvet (N)."
       ]
+    },
+    {
+      "type": "animation",
+      "title": "Hava masasında dönen disk",
+      "scene": "circularPuck",
+      "beats": [
+        {
+          "phase": "setup",
+          "caption": "Hava masasında 0,5 kg'lık disk, pime 0,4 m'lik iple bağlı. Masa üstten görünüyor; sürtünme yok."
+        },
+        {
+          "phase": "orbit",
+          "caption": "Disk *v* = 1,2 m/s ile döner. Görüntüler ⅛ tur arayla: hız okları teğet, hep aynı boyda; yönü değişir."
+        },
+        {
+          "phase": "deltaV",
+          "caption": "Ardışık iki hız okunu kuyruk kuyruğa koyalım: fark Δ**v** merkeze doğru. Hız değişiyor; hareket ivmeli."
+        },
+        {
+          "phase": "centripetal",
+          "caption": "İvme her konumda merkeze doğru, *a*ₘ = 3,6 m/s². Bu ivmeyi ipin çekme kuvveti sağlar: *F*ₘ = 1,8 N."
+        },
+        {
+          "phase": "release",
+          "caption": "İp kopunca kuvvet kalmaz: disk teğet boyunca düz ve sabit süratle gider; dışa savrulmaz."
+        }
+      ],
+      "start": {}
     },
     {
       "type": "steps",
@@ -99,34 +123,6 @@
         "*F*ₘ = *m*·*v*² / *r*",
         "Merkezcil kuvvet ayrı bir kuvvet değildir; ip, sürtünme, normal kuvvet ya da kütle çekimi bu görevi üstlenir."
       ]
-    },
-    {
-      "type": "animation",
-      "title": "Hava masasında dönen disk",
-      "scene": "circularPuck",
-      "beats": [
-        {
-          "phase": "setup",
-          "caption": "Hava masasında 0,5 kg'lık disk, pime 0,4 m'lik iple bağlı. Masa üstten görünüyor; sürtünme yok."
-        },
-        {
-          "phase": "orbit",
-          "caption": "Disk *v* = 1,2 m/s ile döner. Görüntüler ⅛ tur arayla: hız okları teğet, hep aynı boyda; yönü değişir."
-        },
-        {
-          "phase": "deltaV",
-          "caption": "Ardışık iki hız okunu kuyruk kuyruğa koyalım: fark Δ**v** merkeze doğru. Hız değişiyor; hareket ivmeli."
-        },
-        {
-          "phase": "centripetal",
-          "caption": "İvme her konumda merkeze doğru, *a*ₘ = 3,6 m/s². Bu ivmeyi ipin çekme kuvveti sağlar: *F*ₘ = 1,8 N."
-        },
-        {
-          "phase": "release",
-          "caption": "İp kopunca kuvvet kalmaz: disk teğet boyunca düz ve sabit süratle gider; dışa savrulmaz."
-        }
-      ],
-      "start": {}
     },
     {
       "type": "simulation",
@@ -300,14 +296,28 @@
     },
     {
       "type": "steps",
-      "title": "Hatırlayalım: statik sürtünme",
+      "title": "Merkezcil kuvveti ne sağlar?",
+      "steps": [
+        "**İpe bağlı taş:** ipteki gerilme kuvveti.",
+        "**Düz virajdaki otomobil:** lastiklerle yol arasındaki statik sürtünme.",
+        "**Eğimli viraj:** normal kuvvetin yatay bileşeni (gerekirse sürtünmeyle birlikte).",
+        "**Türksat uydusu:** Dünya'nın uyduya uyguladığı kütle çekim kuvveti.",
+        "**Dönme dolaptaki yolcu:** ağırlık ile koltuğun yolcuya uyguladığı kuvvetin bileşkesi.",
+        "**Dışa savrulma hissi:** eylemsizlikten doğar; dönen kişiyi dışa doğru iten bir kuvvet yoktur."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: statik sürtünme ve bileşenler",
       "recallFrom": [
+        "g9-kuvvet-ve-hareket-vektorler",
         "g11-kuvvet-ve-hareket-surtunme-kuvveti"
       ],
       "steps": [
         "Statik sürtünme cisim kaymazken etkir; kayma eğilimine zıt yöndedir.",
         "Statik sürtünme 0 ile *k*ₛ·*N* arasında değişir; bu sınır aşılınca cisim kaymaya başlar.",
-        "Yatay zeminde, başka düşey kuvvet yoksa *N* = *m*·*g* olur."
+        "Yatay zeminde, başka düşey kuvvet yoksa *N* = *m*·*g* olur.",
+        "Eğik bir kuvvet yatay ve düşey iki bileşene ayrılır; cisim düşeyde ivmelenmiyorsa düşey bileşenlerin toplamı sıfırdır."
       ]
     },
     {
@@ -415,18 +425,6 @@
     },
     {
       "type": "steps",
-      "title": "Merkezcil kuvveti ne sağlar?",
-      "steps": [
-        "**İpe bağlı taş:** ipteki gerilme kuvveti.",
-        "**Düz virajdaki otomobil:** lastiklerle yol arasındaki statik sürtünme.",
-        "**Eğimli viraj:** normal kuvvetin yatay bileşeni (gerekirse sürtünmeyle birlikte).",
-        "**Türksat uydusu:** Dünya'nın uyduya uyguladığı kütle çekim kuvveti.",
-        "**Dönme dolaptaki yolcu:** ağırlık ile koltuğun yolcuya uyguladığı kuvvetin bileşkesi.",
-        "**Dışa savrulma hissi:** eylemsizlikten doğar; dönen kişiyi dışa doğru iten bir kuvvet yoktur."
-      ]
-    },
-    {
-      "type": "steps",
       "title": "Yatay düzlemde düzgün çembersel hareket",
       "steps": [
         "Üstten görünüş: hız teğet, ip merkeze çeker. İpteki gerilme merkezcil kuvvettir: *F*ᵢₚ = *F*ₘ.",
@@ -509,6 +507,19 @@
       "title": "Dönme dolapta en üst ve en alt nokta",
       "image": "g11-kuvvet-ve-hareket-donme-dolap-kuvvetler.png",
       "body": "Dolap düzgün dönerken kabindeki yolcunun ivmesi her an merkeze doğrudur.\n\nEn üstte: *m*·*g* − *N* = *m*·*v*² / *r*, yani *N* < *m*·*g*. En altta: *N* − *m*·*g* = *m*·*v*² / *r*, yani *N* > *m*·*g*.\n\nBüyük ve yavaş dönen dolaplarda fark ağırlığın yüzde birinden azdır; hızlı dönen oyuncaklarda hafiflik ve ağırlık hissi belirginleşir."
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: mekanik enerji",
+      "recallFrom": [
+        "g10-enerji-mekanik-enerji"
+      ],
+      "steps": [
+        "Kinetik enerji: *E*ₖ = ½·*m*·*v*²",
+        "Çekim potansiyel enerjisi: *E*ₚ = *m*·*g*·*h*; *h*, seçilen sıfır düzeyinden yüksekliktir.",
+        "Sürtünme önemsenmezse *E*ₖ + *E*ₚ değişmez: cisim alçaldıkça hızlanır, yükseldikçe yavaşlar."
+      ],
+      "beyondProgram": true
     },
     {
       "type": "steps",
@@ -689,7 +700,10 @@
         "**Daha büyük normal kuvvet:** yola bastırma *N*'yi, dolayısıyla en büyük statik sürtünmeyi artırır.",
         "**Ödünleşim:** bastırma kuvveti hava direncini de artırır; düzlükte sürat düşer."
       ],
-      "enrichment": true
+      "enrichment": true,
+      "recallFrom": [
+        "g9-akiskanlar-bernoulli-ilkesi"
+      ]
     },
     {
       "type": "steps",

@@ -20,12 +20,14 @@
       "title": "Hatırlayalım: serbest düşme ve net kuvvet",
       "recallFrom": [
         "g11-kuvvet-ve-hareket-serbest-dusme",
-        "g11-kuvvet-ve-hareket-newton-in-hareket-yasalari"
+        "g11-kuvvet-ve-hareket-newton-in-hareket-yasalari",
+        "g11-kuvvet-ve-hareket-surtunme-kuvveti"
       ],
       "steps": [
         "Hava direnci önemsenmezse düşen her cisim aynı *g* ivmesiyle hızlanır; hız–zaman grafiği bir doğrudur.",
         "**F**ₙₑₜ = *m*·**a**: ivme her zaman net kuvvetle aynı yöndedir.",
-        "Net kuvvet sıfırsa hareket eden cisim sabit hızla gider."
+        "Net kuvvet sıfırsa hareket eden cisim sabit hızla gider.",
+        "Sürtünme kuvveti harekete karşı koyar; hava direnci de böyle bir kuvvettir."
       ]
     },
     {
@@ -40,10 +42,32 @@
       ]
     },
     {
-      "type": "imageText",
-      "title": "Limit hıza giden üç an",
-      "image": "g11-kuvvet-ve-hareket-limit-hiz-uc-an.png",
-      "body": "Bırakıldığı an hız sıfırdır, hava direnci yoktur; cisim *g* ivmesiyle hızlanmaya başlar.\n\nHız arttıkça hava direnci büyür; net kuvvet ve ivme küçülür.\n\nHava direnci ağırlığa eşitlenince ivme sıfır olur; cisim limit hızla, sabit hızla düşer."
+      "type": "animation",
+      "title": "Paraşütçü: limit hız ve paraşütün açılması",
+      "scene": "parachuteFall",
+      "beats": [
+        {
+          "phase": "jump",
+          "caption": "Atlama anı: *v* = 0, hava direnci yok. Net kuvvet ağırlığa eşit (800 N); ivme *g*."
+        },
+        {
+          "phase": "speedUp",
+          "caption": "Hız arttıkça hava direnci büyür; net kuvvet (*m*·*g* − *F*ₕ) ve ivme küçülür, eğri yatıklaşır."
+        },
+        {
+          "phase": "terminal",
+          "caption": "*F*ₕ = *m*·*g* = 800 N: net kuvvet ve ivme sıfır. Paraşütçü ≈ 50 m/s limit hızla düşer."
+        },
+        {
+          "phase": "open",
+          "caption": "Paraşüt açılınca *F*ₕ ağırlığı aşar, net kuvvet yukarı döner. Paraşütçü yavaşlar ama hâlâ aşağı iner."
+        },
+        {
+          "phase": "newTerminal",
+          "caption": "Yeni limit hız ≈ 5 m/s; hava direnci yine 800 N. Büyük kanopi aynı kuvveti küçük hızda sağlar."
+        }
+      ],
+      "start": {}
     },
     {
       "type": "steps",
@@ -305,174 +329,6 @@
         "note": "Aynı büyüklükte iki top için hesaplanmış eğriler. İkisi de havasız düşüşle aynı eğimle başlar, sonra yatıklaşır. Kütle 4 katına çıkınca limit hız 2 katına çıkar.",
         "xStep": 1,
         "yStep": 5
-      }
-    },
-    {
-      "type": "animation",
-      "title": "Paraşütçü: limit hız ve paraşütün açılması",
-      "scene": "parachuteFall",
-      "beats": [
-        {
-          "phase": "jump",
-          "caption": "Atlama anı: *v* = 0, hava direnci yok. Net kuvvet ağırlığa eşit (800 N); ivme *g*."
-        },
-        {
-          "phase": "speedUp",
-          "caption": "Hız arttıkça hava direnci büyür; net kuvvet (*m*·*g* − *F*ₕ) ve ivme küçülür, eğri yatıklaşır."
-        },
-        {
-          "phase": "terminal",
-          "caption": "*F*ₕ = *m*·*g* = 800 N: net kuvvet ve ivme sıfır. Paraşütçü ≈ 50 m/s limit hızla düşer."
-        },
-        {
-          "phase": "open",
-          "caption": "Paraşüt açılınca *F*ₕ ağırlığı aşar, net kuvvet yukarı döner. Paraşütçü yavaşlar ama hâlâ aşağı iner."
-        },
-        {
-          "phase": "newTerminal",
-          "caption": "Yeni limit hız ≈ 5 m/s; hava direnci yine 800 N. Büyük kanopi aynı kuvveti küçük hızda sağlar."
-        }
-      ],
-      "start": {}
-    },
-    {
-      "type": "graph",
-      "title": "Paraşütçünün hız–zaman grafiği (şematik)",
-      "graph": {
-        "kind": "line",
-        "xLabel": "Zaman (s)",
-        "yLabel": "Hız (m/s)",
-        "series": [
-          {
-            "name": "*v*",
-            "points": [
-              [
-                0,
-                0
-              ],
-              [
-                1,
-                9.869
-              ],
-              [
-                2,
-                18.997
-              ],
-              [
-                3,
-                26.852
-              ],
-              [
-                4,
-                33.202
-              ],
-              [
-                5,
-                38.08
-              ],
-              [
-                6,
-                41.683
-              ],
-              [
-                7,
-                44.268
-              ],
-              [
-                8,
-                46.083
-              ],
-              [
-                9,
-                47.34
-              ],
-              [
-                10,
-                48.201
-              ],
-              [
-                11,
-                48.787
-              ],
-              [
-                12,
-                49.184
-              ],
-              [
-                13,
-                49.451
-              ],
-              [
-                14,
-                49.632
-              ],
-              [
-                15,
-                49.753
-              ],
-              [
-                16,
-                49.834
-              ],
-              [
-                17,
-                49.889
-              ],
-              [
-                18,
-                49.925
-              ],
-              [
-                19,
-                49.95
-              ],
-              [
-                20,
-                49.966
-              ],
-              [
-                21,
-                22
-              ],
-              [
-                22,
-                11
-              ],
-              [
-                23,
-                7
-              ],
-              [
-                24,
-                5.6
-              ],
-              [
-                25,
-                5.2
-              ],
-              [
-                26,
-                5
-              ],
-              [
-                30,
-                5
-              ],
-              [
-                35,
-                5
-              ],
-              [
-                40,
-                5
-              ]
-            ]
-          }
-        ],
-        "shadeArea": false,
-        "note": "Paraşüt açılmadan limit hız yaklaşık 50 m/s. 20. saniyede paraşüt açılınca hava direnci ağırlığı aşar, net kuvvet yukarı olur ve paraşütçü yavaşlar; yeni limit hız yaklaşık 5 m/s.",
-        "xStep": 5,
-        "yStep": 10
       }
     },
     {

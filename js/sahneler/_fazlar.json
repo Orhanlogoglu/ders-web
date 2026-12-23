@@ -2479,5 +2479,89 @@
       }
     ],
     "startKeys" : []
+  },
+  "rangeAngles" : {
+    "phases" : [
+      {
+        "duration" : 6.5,
+        "name" : "acilar"
+      },
+      {
+        "duration" : 5,
+        "name" : "neden"
+      },
+      {
+        "duration" : 5,
+        "name" : "tumler"
+      },
+      {
+        "duration" : 6.5,
+        "name" : "karsilasma"
+      }
+    ],
+    "startKeys" : []
+  },
+  "heightLaunch" : {
+    "phases" : [
+      {
+        "duration" : 3.5,
+        "name" : "bilesen"
+      },
+      {
+        "duration" : 5,
+        "name" : "ucus"
+      },
+      {
+        "duration" : 4,
+        "name" : "sure"
+      },
+      {
+        "duration" : 4,
+        "name" : "karsilastir"
+      }
+    ],
+    "startKeys" : []
+  },
+  "vehicleThrow" : {
+    "phases" : [
+      {
+        "duration" : 5.5,
+        "name" : "yer"
+      },
+      {
+        "duration" : 5.5,
+        "name" : "ali"
+      },
+      {
+        "duration" : 5.5,
+        "name" : "hizlan"
+      },
+      {
+        "duration" : 5.5,
+        "name" : "yavas"
+      }
+    ],
+    "startKeys" : []
+  },
+  "inclineThrow" : {
+    "phases" : [
+      {
+        "duration" : 4,
+        "name" : "eksen"
+      },
+      {
+        "duration" : 5,
+        "name" : "ucus"
+      },
+      {
+        "duration" : 5,
+        "name" : "dik"
+      },
+      {
+        "duration" : 5,
+        "name" : "boyunca"
+      }
+    ],
+    "startKeys" : []
   }
 }

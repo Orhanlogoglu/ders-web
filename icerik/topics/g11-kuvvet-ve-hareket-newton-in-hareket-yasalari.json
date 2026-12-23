@@ -15,21 +15,23 @@
       "steps": [
         "**Ani fren:** otobüs aniden durunca ayaktaki yolcular öne doğru savrulur.",
         "**Boş ve dolu araba:** aynı kuvvetle itilen boş market arabası, dolusundan çabuk hızlanır.",
-        "**Duvarı itmek:** kaykaydaki biri duvarı itince kendisi geriye doğru kayar.",
-        "**Soru:** bu üç gözlemi hangi genellemeler açıklar?"
+        "**Duvarı itmek:** kaykaydaki biri duvarı itince kendisi geriye doğru kayar."
       ]
     },
     {
       "type": "steps",
-      "title": "Hatırlayalım: kuvvet ve bileşke",
+      "title": "Hatırlayalım: kuvvet, bileşke ve ivme",
       "recallFrom": [
         "g9-kuvvet-ve-hareket-dogadaki-temel-kuvvetler",
-        "g9-kuvvet-ve-hareket-vektorler"
+        "g9-kuvvet-ve-hareket-vektorler",
+        "g10-kuvvet-ve-hareket-bir-boyutta-sabit-ivmeli-hareket"
       ],
       "steps": [
         "Kuvvet duran cismi harekete geçirir, hızlandırır ya da yavaşlatır, yönünü değiştirir.",
         "Kütle çekim kuvveti kütlesi olan her cisme etki eder; ağırlığımız buradan gelir.",
-        "Aynı doğrultudaki kuvvetlerde aynı yönlülerin büyüklükleri toplanır, zıt yönlülerinki çıkarılır."
+        "Aynı doğrultudaki kuvvetlerde aynı yönlülerin büyüklükleri toplanır, zıt yönlülerinki çıkarılır.",
+        "Dik kuvvetlerde bileşenler ayrı toplanır; eğik bir kuvvetin yatay bileşeni *F*·cos *θ*, düşey bileşeni *F*·sin *θ*'dır.",
+        "İvme birim zamandaki hız değişimidir: *a* = Δ*v* / Δ*t* (m/s²). Hızla aynı yöndeyse cisim hızlanır, zıt yöndeyse yavaşlar."
       ]
     },
     {
@@ -156,15 +158,30 @@
       ]
     },
     {
-      "type": "steps",
-      "title": "Hatırlayalım: ivme",
-      "recallFrom": [
-        "g10-kuvvet-ve-hareket-bir-boyutta-sabit-ivmeli-hareket"
-      ],
-      "steps": [
-        "İvme birim zamandaki hız değişimidir: *a* = Δ*v* / Δ*t*; birimi m/s².",
-        "İvme hızla aynı yöndeyse cisim hızlanır, zıt yöndeyse yavaşlar.",
-        "Hız değişmiyorsa ivme sıfırdır; hareket sabit hızlıdır."
+      "type": "animation",
+      "title": "Net kuvvet, kütle ve ivme: üç araba",
+      "scene": "netForceCart",
+      "beats": [
+        {
+          "phase": "setup",
+          "caption": "1 kg'lık araba sürtünmesiz yatay yolda 2 m/s hızla gidiyor; ağırlığını normal kuvvet dengeliyor."
+        },
+        {
+          "phase": "coast",
+          "caption": "Net kuvvet sıfır: hız oku değişmez, araba her 1 s'de aynı yolu (2 m) alır. Eylemsizlik, 1. yasa."
+        },
+        {
+          "phase": "force",
+          "caption": "1 N'luk net kuvvet: ivme 1 m/s², kuvvetle aynı yönde. Hız oku her 1 s'de aynı miktarda (1 m/s) uzar."
+        },
+        {
+          "phase": "doubleForce",
+          "caption": "Aynı arabaya 2 N uygulanınca ivme 2 katına çıkar: 2 m/s². Hız her 1 s'de 2 m/s artar."
+        },
+        {
+          "phase": "doubleMass",
+          "caption": "2 kg'lık arabaya 1 N: ivme yarıya iner, 0,5 m/s². İvme net kuvvetle doğru, kütleyle ters orantılı."
+        }
       ]
     },
     {
@@ -340,37 +357,16 @@
       }
     },
     {
-      "type": "animation",
-      "title": "Net kuvvet, kütle ve ivme: üç araba",
-      "scene": "netForceCart",
-      "beats": [
-        {
-          "phase": "setup",
-          "caption": "1 kg'lık araba sürtünmesiz yatay yolda 2 m/s hızla gidiyor; ağırlığını normal kuvvet dengeliyor."
-        },
-        {
-          "phase": "coast",
-          "caption": "Net kuvvet sıfır: hız oku değişmez, araba her 1 s'de aynı yolu (2 m) alır. Eylemsizlik, 1. yasa."
-        },
-        {
-          "phase": "force",
-          "caption": "1 N'luk net kuvvet: ivme 1 m/s², kuvvetle aynı yönde. Hız oku her 1 s'de aynı miktarda (1 m/s) uzar."
-        },
-        {
-          "phase": "doubleForce",
-          "caption": "Aynı arabaya 2 N uygulanınca ivme 2 katına çıkar: 2 m/s². Hız her 1 s'de 2 m/s artar."
-        },
-        {
-          "phase": "doubleMass",
-          "caption": "2 kg'lık arabaya 1 N: ivme yarıya iner, 0,5 m/s². İvme net kuvvetle doğru, kütleyle ters orantılı."
-        }
+      "type": "steps",
+      "title": "Serbest cisim diyagramı nasıl çizilir?",
+      "steps": [
+        "Cismi tek başına, bir nokta ya da kutu olarak çizin.",
+        "Ağırlığı (*m*·*g*) her zaman düşey ve aşağı doğru çizin.",
+        "Cisme dokunan her şey için bir kuvvet ekleyin: yüzey (*N*, sürtünme), ip (*T*), iten el (*F*).",
+        "Okları cismin üzerinden başlatın; uzunlukları büyüklükle orantılı olsun.",
+        "Yalnızca cisme etkiyen kuvvetleri çizin; cismin başka cisimlere uyguladığı kuvvetleri çizmeyin.",
+        "Net kuvveti bulun: ivmenin yönü net kuvvetin yönüdür. Kova yukarı doğru hızlanıyorsa ipteki gerilme ağırlıktan büyüktür: *T* > *m*·*g*."
       ]
-    },
-    {
-      "type": "imageText",
-      "title": "Serbest cisim diyagramı",
-      "image": "g11-kuvvet-ve-hareket-serbest-cisim-diyagrami.png",
-      "body": "Kitap durgun: *N* ile *m*·*g* dengede, net kuvvet sıfır.\n\nKızak ile buz arasındaki sürtünme ve hava direnci önemsenmiyor; yatayda yalnızca *F* etkir, ivme *F* yönündedir.\n\nKova yukarı doğru hızlanıyor: ipteki gerilme ağırlıktan büyük."
     },
     {
       "type": "steps",
@@ -406,31 +402,6 @@
         ],
         "start": {}
       }
-    },
-    {
-      "type": "steps",
-      "title": "Serbest cisim diyagramı nasıl çizilir?",
-      "steps": [
-        "Cismi tek başına, bir nokta ya da kutu olarak çizin.",
-        "Ağırlığı (*m*·*g*) her zaman düşey ve aşağı doğru çizin.",
-        "Cisme dokunan her şey için bir kuvvet ekleyin: yüzey (*N*, sürtünme), ip (*T*), iten el (*F*).",
-        "Okları cismin üzerinden başlatın; uzunlukları büyüklükle orantılı olsun.",
-        "Yalnızca cisme etkiyen kuvvetleri çizin; cismin başka cisimlere uyguladığı kuvvetleri çizmeyin.",
-        "Net kuvveti bulun: ivmenin yönü net kuvvetin yönüdür."
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Kuvvetleri bileşenlerle toplamak",
-      "lead": "Buzda duran 20 kg'lık bir kızağa iki yatay kuvvet etkiyor: doğu yönüyle kuzeye doğru 37° açı yapan 50 N ve güneye doğru 30 N. Sürtünme önemsenmiyor (sin 37° = 0,6; cos 37° = 0,8).",
-      "steps": [
-        "50 N'luk kuvvetin bileşenleri: doğuya 50 · cos 37° = 40 N, kuzeye 50 · sin 37° = 30 N",
-        "Kuzey–güney doğrultusu: 30 N − 30 N = 0",
-        "Doğu–batı doğrultusu: net kuvvet 40 N, doğuya",
-        "*a* = 40 N / 20 kg = 2 m/s², doğuya",
-        "Başka açılar için bileşenler hesap makinesiyle bulunur: 50 N ve 30° için doğuya ≈ 43,3 N."
-      ],
-      "enrichment": true
     },
     {
       "type": "steps",

@@ -4,43 +4,37 @@
       "alt": "temel",
       "ad": "Temel kavramlar ve serbest düşme",
       "ilkSlayt": 0,
-      "sonSlayt": 5
+      "sonSlayt": 3
     },
     {
       "alt": "yatay",
       "ad": "Yatay atış",
-      "ilkSlayt": 6,
-      "sonSlayt": 6
+      "ilkSlayt": 4,
+      "sonSlayt": 5
     },
     {
       "alt": "bilesenler",
       "ad": "Hız bileşenleri",
-      "ilkSlayt": 7,
-      "sonSlayt": 10
+      "ilkSlayt": 6,
+      "sonSlayt": 9
     },
     {
       "alt": "egik",
       "ad": "Eğik atış",
-      "ilkSlayt": 11,
-      "sonSlayt": 19
+      "ilkSlayt": 10,
+      "sonSlayt": 16
     },
     {
       "alt": "farkli",
       "ad": "Farklı durumlarda fırlatma",
-      "ilkSlayt": 20,
-      "sonSlayt": 22
-    },
-    {
-      "alt": "yatay",
-      "ad": "Yatay atış",
-      "ilkSlayt": 23,
-      "sonSlayt": 23
+      "ilkSlayt": 17,
+      "sonSlayt": 21
     },
     {
       "alt": "egik",
       "ad": "Eğik atış",
-      "ilkSlayt": 24,
-      "sonSlayt": 24
+      "ilkSlayt": 22,
+      "sonSlayt": 22
     }
   ],
   "g9-fizik-bilimi-fizik-bilimi": [
@@ -906,19 +900,19 @@
       "alt": "ilk-hizsiz-dusus",
       "ad": "Serbest düşme ve ilk hızsız düşüş",
       "ilkSlayt": 0,
-      "sonSlayt": 10
+      "sonSlayt": 9
     },
     {
       "alt": "ilk-hizli-dusus",
       "ad": "İlk hızlı düşüşler",
-      "ilkSlayt": 11,
-      "sonSlayt": 15
+      "ilkSlayt": 10,
+      "sonSlayt": 14
     },
     {
       "alt": "ozet-ve-yazili",
       "ad": "Örnekler, gök cisimleri, özet ve yazılı sorular",
-      "ilkSlayt": 16,
-      "sonSlayt": 16
+      "ilkSlayt": 15,
+      "sonSlayt": 15
     }
   ],
   "g11-kuvvet-ve-hareket-newton-in-hareket-yasalari": [
@@ -932,13 +926,13 @@
       "alt": "net-kuvvet-ve-ivme",
       "ad": "Net kuvvet, kütle, ivme ve serbest cisim diyagramı",
       "ilkSlayt": 9,
-      "sonSlayt": 21
+      "sonSlayt": 18
     },
     {
       "alt": "ozet-ve-yazili",
       "ad": "Etki–tepki, örnekler, özet ve yazılı sorular",
-      "ilkSlayt": 22,
-      "sonSlayt": 25
+      "ilkSlayt": 19,
+      "sonSlayt": 22
     }
   ],
   "g11-kuvvet-ve-hareket-surtunme-kuvveti": [
@@ -946,19 +940,19 @@
       "alt": "statik-ve-kinetik",
       "ad": "Statik ve kinetik sürtünme, ölçüm",
       "ilkSlayt": 0,
-      "sonSlayt": 8
+      "sonSlayt": 6
     },
     {
       "alt": "buyukluk-ve-yon",
       "ad": "Sürtünme kuvvetinin büyüklüğü ve yönü",
-      "ilkSlayt": 9,
-      "sonSlayt": 17
+      "ilkSlayt": 7,
+      "sonSlayt": 15
     },
     {
       "alt": "ozet-ve-yazili",
       "ad": "Örnekler, ABS, özet ve yazılı sorular",
-      "ilkSlayt": 18,
-      "sonSlayt": 18
+      "ilkSlayt": 16,
+      "sonSlayt": 16
     }
   ],
   "g11-kuvvet-ve-hareket-limit-hiz": [
@@ -972,13 +966,13 @@
       "alt": "direnc-ve-denge",
       "ad": "Hız–zaman grafiği, direnç modeli ve denge",
       "ilkSlayt": 7,
-      "sonSlayt": 13
+      "sonSlayt": 11
     },
     {
       "alt": "ozet-ve-yazili",
       "ad": "Örnekler, özet ve yazılı sorular",
-      "ilkSlayt": 14,
-      "sonSlayt": 14
+      "ilkSlayt": 12,
+      "sonSlayt": 12
     }
   ],
   "g11-kuvvet-ve-hareket-duzgun-cembersel-hareket": [
@@ -986,12 +980,12 @@
       "alt": "kavramlar",
       "ad": "Çembersel hareketin kavramları ve nicelikleri",
       "ilkSlayt": 0,
-      "sonSlayt": 11
+      "sonSlayt": 10
     },
     {
       "alt": "merkezcil-kuvvet",
       "ad": "Merkezcil kuvvet ve uygulamaları",
-      "ilkSlayt": 12,
+      "ilkSlayt": 11,
       "sonSlayt": 27
     },
     {

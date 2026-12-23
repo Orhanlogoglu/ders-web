@@ -16,18 +16,14 @@
       "body": "Fotoğraf, zıplayan bir topun eşit zaman aralıklarıyla çekilmiş görüntülerini üst üste gösteriyor. Top her sıçramada eğri bir yol çizer.\n\nTop yatayda yaklaşık eşit aralıklarla ilerler, düşeyde ise önce yavaşlayıp sonra hızlanır. Bu konuda iki doğrultudaki hareketi ayrı ayrı inceleyip birleştireceğiz."
     },
     {
-      "type": "imageText",
-      "title": "Bırakılan ve fırlatılan bilye",
-      "image": "g11-kuvvet-ve-hareket-iki-bilye.png",
-      "body": "K bırakılırken L aynı yükseklikten yatay doğrultuda fırlatılıyor. Görüntüler 0,2 s arayla; hava direnci önemsenmiyor.\n\nHer an ikisi aynı yükseklikte: düşey hareketleri aynı.\n\nL yatayda eşit aralıklarla ilerler: hızının yatay bileşeni sabit. Hareket ağır çekim videoyla da izlenebilir."
-    },
-    {
       "type": "steps",
-      "title": "Hatırlayalım: serbest düşme",
+      "title": "Hatırlayalım: sabit hızlı hareket ve serbest düşme",
       "recallFrom": [
+        "g10-kuvvet-ve-hareket-sabit-hizli-hareket",
         "g11-kuvvet-ve-hareket-serbest-dusme"
       ],
       "steps": [
+        "Sabit hızlı harekette eşit sürelerde eşit yol alınır; ivme sıfırdır: Δ*x* = *v*·*t*",
         "Hava direnci önemsenmezse yere yakın her cisim aynı *g* ivmesiyle düşer; hesaplarda 10 m/s².",
         "Yukarı atılan cismin hızı her saniye 10 m/s azalır; tepe noktasında hız bir an sıfırdır.",
         "Yukarıyı + alırsak *a* = −10 m/s²: *v* = *v*₀ + *a*·*t*, Δ*y* = *v*₀·*t* + ½·*a*·*t*²"
@@ -42,17 +38,6 @@
         "**Düşey bileşen:** hızın düşey doğrultudaki kısmı; her saniye 10 m/s değişir.",
         "**İvme:** yalnızca yer çekimi etkili olduğundan her an *g*, düşey ve aşağı doğru.",
         "**Bağımsızlık:** yatay ve düşey hareket birbirini etkilemez; ortak olan yalnızca zamandır."
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Tartışalım: hangisi önce düşer?",
-      "steps": [
-        "**Soru:** aynı masadan biri bırakılan, biri yatay fırlatılan iki bilyeden hangisi önce yere değer?",
-        "**İddia 1:** “Fırlatılan bilye daha uzun yol alır, yere daha geç değer.”",
-        "**İddia 2:** “İkisi yere aynı anda değer.”",
-        "**Kanıt:** önceki şekilde iki bilye her an aynı yükseklikte.",
-        "**Sonuç:** düşme süresini düşey hareket belirler; yatay hız bu süreyi değiştirmez."
       ]
     },
     {
@@ -85,6 +70,19 @@
     },
     {
       "type": "steps",
+      "title": "Deney: masadan yuvarlanan bilye",
+      "lead": "Bilyeyi rampadan bırakıp masanın kenarından yatay doğrultuda çıkmasını sağlayın; düşüşü yandan kaydedin.",
+      "steps": [
+        "**Düzenek:** masa, bilye, cetvelden yapılmış eğik rampa, arkada kareli kâğıt, ağır çekim çekebilen telefon.",
+        "**Ölçüm:** bilyenin yatay ve düşey konumunu eşit kare aralıklarıyla işaretleyin; süre = kare sayısı / kare hızı.",
+        "**Değişkenler:** bağımsız: yatay hız (rampada bırakma yüksekliği); bağımlı: düşüş süresi ve uzaklık.",
+        "**Sabit tutulan:** masanın yüksekliği ve bilye; küçük ve ağır bilyede hava direnci önemsenmeyecek kadar azdır.",
+        "**Beklenen sonuç:** yatay konum eşit aralıklarla artar; düşey konum serbest düşmedeki gibi değişir.",
+        "**İkinci beklenti:** yatay hız artsa da düşüş süresi değişmez; yalnızca yere değdiği uzaklık artar."
+      ]
+    },
+    {
+      "type": "steps",
       "title": "Hatırlayalım: vektörün bileşenleri",
       "recallFrom": [
         "g9-kuvvet-ve-hareket-vektorler"
@@ -92,7 +90,8 @@
       "steps": [
         "Her vektör, biri yatay biri düşey iki dik vektörün toplamı olarak yazılabilir; bunlara bileşen denir.",
         "Bileşkenin yatay bileşeni yatay bileşenlerin, düşey bileşeni düşey bileşenlerin toplamıdır.",
-        "Bileşenler dik olduğundan *R*² = (yatay bileşen)² + (düşey bileşen)²."
+        "Bileşenler dik olduğundan *R*² = (yatay bileşen)² + (düşey bileşen)².",
+        "Dik üçgende sin *θ* = karşı kenar / hipotenüs, cos *θ* = komşu kenar / hipotenüs. Bileşenleri kare saymadan, açıyla bulmamızı sağlar."
       ]
     },
     {
@@ -275,64 +274,36 @@
     },
     {
       "type": "steps",
-      "title": "En uzağa atış: 45°",
-      "lead": "Yerden aynı hızla farklı açılarla atılan cisimlerden hangisi en uzağa düşer? Hava direnci önemsenmiyor.",
+      "title": "Menzil ve atış açısı",
       "steps": [
-        "Yerden atışta uçuş süresi *t* = 2·*v*₀·sin *θ* / *g*, yatay hız *v*₀·cos *θ* olur.",
-        "Menzil bu ikisinin çarpımıdır: *R* = *v*₀²·sin 2*θ* / *g*.",
-        "sin 2*θ* en çok 1 olur; bu *θ* = 45° demektir. 20 m/s hızla en büyük menzil 40 m çıkar.",
-        "**Neden:** dik atış havada uzun kalır ama yatayda yavaştır; yatık atış hızlıdır ama çabuk düşer. 45° ikisini dengeler."
+        "Aynı 20 m/s hızla beş açı: menzil 45°'ye kadar artar, sonra azalır. En uzağa 45° gider: 40 m.",
+        "Menzil = yatay hız · uçuş süresi. Yatık atış hızlıdır ama erken düşer, dik atış uzun kalır ama yavaştır; 45° ikisini dengeler. *R* = *v*₀²·sin 2*θ* / *g*",
+        "Toplamı 90° olan iki açı aynı menzili verir: 37° ve 53° için 38,4 m. Dik atılan daha yükseğe çıkar ve daha geç düşer.",
+        "Topa atış doğrultusundaki cisim aynı anda bırakılırsa ikisi de doğrudan ½·*g*·*t*² kadar aşağı iner; bu yüzden karşılaşırlar."
       ],
-      "beyondProgram": true,
-      "webSim": {
-        "simulation": "projectileSpecialLab",
-        "start": {
-          "durum": 0,
-          "v": 20,
-          "aci": 30
-        }
-      }
-    },
-    {
-      "type": "steps",
-      "title": "Tümler açılar, aynı menzil",
-      "lead": "İki top aynı 20 m/s hızla, biri 37°, öteki 53° açıyla aynı anda atılıyor. Hava direnci önemsenmiyor.",
-      "steps": [
-        "37°: bileşenler 16 m/s ve 12 m/s; uçuş 2,4 s; menzil 16 · 2,4 = 38,4 m.",
-        "53°: bileşenler 12 m/s ve 16 m/s; uçuş 3,2 s; menzil 12 · 3,2 = 38,4 m.",
-        "**Sonuç:** toplamı 90° olan iki açı aynı menzili verir; dik atılan daha yükseğe çıkar (12,8 m ve 7,2 m) ve daha geç düşer.",
-        "**Neden:** yatay ve düşey bileşenler yer değiştirir; menzil ikisinin çarpımıyla orantılı olduğundan değişmez."
-      ],
-      "beyondProgram": true,
-      "webSim": {
-        "simulation": "projectileSpecialLab",
-        "start": {
-          "durum": 1,
-          "v": 20,
-          "aci": 37
-        }
-      }
-    },
-    {
-      "type": "steps",
-      "title": "Aynı anda bırakılan ve atılan: karşılaşma",
-      "lead": "Bir top, yatayla 37° açı yapan doğrultuda 16 m yatay uzaklıktaki hedefe doğru 20 m/s hızla atılıyor. Aynı anda hedef serbest bırakılıyor (*υ* = 0).",
-      "steps": [
-        "Yer çekimi olmasaydı top atış doğrultusu boyunca giderdi; yer çekimi onu her an ½·*g*·*t*² kadar aşağı indirir.",
-        "Hedef de aynı sürede tam ½·*g*·*t*² kadar düşer; bu yüzden karşılaşırlar.",
-        "*t* = 16 / (20 · 0,8) = 1 s; yükseklik 12 − 5 = 7 m.",
-        "Hız küçükse (burada yaklaşık 12,9 m/s altında) karşılaşamadan yere inerler."
-      ],
-      "beyondProgram": true,
-      "webSim": {
-        "simulation": "projectileSpecialLab",
-        "start": {
-          "durum": 2,
-          "v": 20,
-          "nisan": 37,
-          "d": 16
-        }
-      }
+      "webScene": {
+        "scene": "rangeAngles",
+        "beats": [
+          {
+            "phase": "acilar",
+            "caption": "Aynı 20 m/s hızla beş açı: menzil 45°'ye kadar artar, sonra azalır. En uzağa 45° gider: 40 m."
+          },
+          {
+            "phase": "neden",
+            "caption": "Menzil = yatay hız · uçuş süresi. Yatık atış hızlıdır ama erken düşer, dik atış uzun kalır ama yavaştır; 45° ikisini dengeler. *R* = *v*₀²·sin 2*θ* / *g*"
+          },
+          {
+            "phase": "tumler",
+            "caption": "Toplamı 90° olan iki açı aynı menzili verir: 37° ve 53° için 38,4 m. Dik atılan daha yükseğe çıkar ve daha geç düşer."
+          },
+          {
+            "phase": "karsilasma",
+            "caption": "Topa atış doğrultusundaki cisim aynı anda bırakılırsa ikisi de doğrudan ½·*g*·*t*² kadar aşağı iner; bu yüzden karşılaşırlar."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
     },
     {
       "type": "steps",
@@ -381,76 +352,131 @@
     {
       "type": "steps",
       "title": "Yüksekten açılı fırlatma",
-      "lead": "8 m yükseklikteki bir terastan bir top, yatayla 37° açı yapacak biçimde 10 m/s hızla fırlatılıyor. Hava direnci önemsenmiyor. Top ne zaman, terasın kenarından ne kadar ötede yere değer?",
       "steps": [
-        "Bileşenler: yatay 10 · 0,8 = 8 m/s, düşey 10 · 0,6 = 6 m/s (yukarı)",
-        "Düşeyde (yukarı +) top 8 m aşağıda yere değer: −8 = 6·*t* − 5·*t*²",
-        "5·*t*² − 6·*t* − 8 = 0 → (*t* − 2)·(5·*t* + 4) = 0 → *t* = 2 s",
-        "Yatay uzaklık: 8 m/s · 2 s = 16 m",
-        "Yerden atılsaydı 1,2 s'de 9,6 m öteye düşerdi; yükseklik süreyi ve uzaklığı artırdı."
+        "8 m yükseklikten 10 m/s hızla, 37° yukarı atış. Hızı bileşenlerine ayırırız: yatay 8 m/s, düşey 6 m/s.",
+        "Yatay hız hiç değişmez; düşey hız her saniye 10 m/s azalır, tepeden sonra aşağı yönde büyür.",
+        "Süreyi tepede bölelim: çıkış 0,6 s. Tepe yerden 9,8 m yukarıda; oradan düşüş 1,4 s. Toplam 2 s, yatayda 16 m.",
+        "Aynı atış yerden yapılsaydı 1,2 s sürer, 9,6 m öteye düşerdi. Yükseklik süreyi, dolayısıyla uzaklığı artırır."
       ],
-      "enrichment": true,
-      "webSim": {
-        "simulation": "launchFromHeightLab",
-        "start": {
-          "h": 8,
-          "v": 10,
-          "aci": 37
-        }
-      }
+      "webScene": {
+        "scene": "heightLaunch",
+        "beats": [
+          {
+            "phase": "bilesen",
+            "caption": "8 m yükseklikten 10 m/s hızla, 37° yukarı atış. Hızı bileşenlerine ayırırız: yatay 8 m/s, düşey 6 m/s."
+          },
+          {
+            "phase": "ucus",
+            "caption": "Yatay hız hiç değişmez; düşey hız her saniye 10 m/s azalır, tepeden sonra aşağı yönde büyür."
+          },
+          {
+            "phase": "sure",
+            "caption": "Süreyi tepede bölelim: çıkış 0,6 s. Tepe yerden 9,8 m yukarıda; oradan düşüş 1,4 s. Toplam 2 s, yatayda 16 m."
+          },
+          {
+            "phase": "karsilastir",
+            "caption": "Aynı atış yerden yapılsaydı 1,2 s sürer, 9,6 m öteye düşerdi. Yükseklik süreyi, dolayısıyla uzaklığı artırır."
+          }
+        ],
+        "start": {}
+      },
+      "enrichment": true
     },
     {
       "type": "steps",
       "title": "Hareket eden araçtan fırlatma",
-      "lead": "Kaykayla düz yolda 4 m/s sabit hızla giden Ali, topu kendine göre düşey doğrultuda yukarı doğru 5 m/s hızla atıyor. Hava direnci önemsenmiyor.",
       "steps": [
-        "Yerdeki gözlemciye göre topun ilk hızı: yatay 4 m/s, düşey 5 m/s (yukarı).",
-        "Topun havada kalma süresi: 2 · 5 m/s / 10 m/s² = 1 s",
-        "Bu sürede top yatayda 4 m/s · 1 s = 4 m, Ali de 4 m gider.",
-        "Top Ali'nin eline geri düşer: Ali'ye göre düz inip çıkmış, yerdekine göre eğri bir yol çizmiştir."
+        "Ali 4 m/s sabit hızla giderken topu düşey yukarı 5 m/s ile atıyor. Yere göre top 4 m/s'lik yatay hızı da taşır; eğri bir yol çizip Ali'nin eline döner.",
+        "Ali'ye göre topun yatay hızı yok: top düz çıkar, düz iner.",
+        "Top havadayken kaykay hızlanırsa top yatay hızını korur, kaykay öne geçer: top ½·2·1² = 1 m arkaya düşer.",
+        "Kaykay yavaşlarsa tersi olur: top 1 m öne düşer."
       ],
-      "enrichment": true,
+      "webScene": {
+        "scene": "vehicleThrow",
+        "beats": [
+          {
+            "phase": "yer",
+            "caption": "Ali 4 m/s sabit hızla giderken topu düşey yukarı 5 m/s ile atıyor. Yere göre top 4 m/s'lik yatay hızı da taşır; eğri bir yol çizip Ali'nin eline döner."
+          },
+          {
+            "phase": "ali",
+            "caption": "Ali'ye göre topun yatay hızı yok: top düz çıkar, düz iner."
+          },
+          {
+            "phase": "hizlan",
+            "caption": "Top havadayken kaykay hızlanırsa top yatay hızını korur, kaykay öne geçer: top ½·2·1² = 1 m arkaya düşer."
+          },
+          {
+            "phase": "yavas",
+            "caption": "Kaykay yavaşlarsa tersi olur: top 1 m öne düşer."
+          }
+        ],
+        "start": {}
+      },
+      "enrichment": true
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: topu yakala",
+      "lead": "Önce hesaplayın, sonra oku ya da sepeti sürükleyip topu gönderin. *g* = 10 m/s².",
+      "steps": [
+        "**Bayrakta tut:** Ali topu tam bayrağın yanında tutsun.",
+        "**Hızlanan:** sepeti topun düşeceği yere, elin arkasına koyun.",
+        "**Yavaşlayan:** sepeti bu kez elin önüne koyun."
+      ],
       "webSim": {
-        "simulation": "movingVehicleLaunchLab",
-        "start": {
-          "u": 4,
-          "v": 5,
-          "aci": 90
-        }
-      }
+        "simulation": "vehicleThrowGame",
+        "start": {}
+      },
+      "enrichment": true
     },
     {
       "type": "steps",
       "title": "Eğik düzleme atış",
-      "lead": "37° eğimli bir düzlemin tepesindeki K noktasından bir top yatay olarak 10 m/s hızla atılıyor ve L noktasında düzleme çarpıyor. Hava direnci önemsenmiyor.",
       "steps": [
-        "Hareketi yine dik iki bileşene ayırırız; bu kez eksenler düzlem boyunca ve düzleme dik seçilir.",
-        "İvme de ayrılır: boyunca *g*·sin 37° = 6 m/s², dik *g*·cos 37° = 8 m/s². İlk hız: boyunca 8 m/s, dik 6 m/s.",
-        "Dik doğrultuda top gidip döner: *t* = 2 · 6 / 8 = 1,5 s.",
-        "Boyunca: KL = 8 · 1,5 + ½ · 6 · 1,5² = 18,75 m."
+        "37° eğimli düzlemin tepesinden yatay 10 m/s atış. Eksenleri düzlem boyunca ve düzleme dik seçeriz; hız da ivme de ikiye ayrılır.",
+        "Top K'den çıkar, 1,5 s sonra L'de düzleme çarpar.",
+        "Düzleme dik doğrultuda top 6 m/s ile uzaklaşır, 8 m/s² ivmeyle döner: *t* = 2 · 6 / 8 = 1,5 s.",
+        "Düzlem boyunca ilk hız 8 m/s, ivme 6 m/s²: KL = 8 · 1,5 + ½ · 6 · 1,5² = 18,75 m."
       ],
-      "beyondProgram": true,
-      "webSim": {
-        "simulation": "inclineProjectileLab",
-        "start": {
-          "durum": 0,
-          "egim": 37,
-          "v": 10
-        }
-      }
+      "webScene": {
+        "scene": "inclineThrow",
+        "beats": [
+          {
+            "phase": "eksen",
+            "caption": "37° eğimli düzlemin tepesinden yatay 10 m/s atış. Eksenleri düzlem boyunca ve düzleme dik seçeriz; hız da ivme de ikiye ayrılır."
+          },
+          {
+            "phase": "ucus",
+            "caption": "Top K'den çıkar, 1,5 s sonra L'de düzleme çarpar."
+          },
+          {
+            "phase": "dik",
+            "caption": "Düzleme dik doğrultuda top 6 m/s ile uzaklaşır, 8 m/s² ivmeyle döner: *t* = 2 · 6 / 8 = 1,5 s."
+          },
+          {
+            "phase": "boyunca",
+            "caption": "Düzlem boyunca ilk hız 8 m/s, ivme 6 m/s²: KL = 8 · 1,5 + ½ · 6 · 1,5² = 18,75 m."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
     },
     {
       "type": "steps",
-      "title": "Deney: masadan yuvarlanan bilye",
-      "lead": "Bilyeyi rampadan bırakıp masanın kenarından yatay doğrultuda çıkmasını sağlayın; düşüşü yandan kaydedin.",
+      "title": "Oyun: eğik düzlemde sepet",
+      "lead": "Önce hesaplayın, sonra sepeti ya da hız okunu sürükleyip topu gönderin. *g* = 10 m/s².",
       "steps": [
-        "**Düzenek:** masa, bilye, cetvelden yapılmış eğik rampa, arkada kareli kâğıt, ağır çekim çekebilen telefon.",
-        "**Ölçüm:** bilyenin yatay ve düşey konumunu eşit kare aralıklarıyla işaretleyin; süre = kare sayısı / kare hızı.",
-        "**Değişkenler:** bağımsız: yatay hız (rampada bırakma yüksekliği); bağımlı: düşüş süresi ve uzaklık.",
-        "**Sabit tutulan:** masanın yüksekliği ve bilye; küçük ve ağır bilyede hava direnci önemsenmeyecek kadar azdır.",
-        "**Beklenen sonuç:** yatay konum eşit aralıklarla artar; düşey konum serbest düşmedeki gibi değişir.",
-        "**İkinci beklenti:** yatay hız artsa da düşüş süresi değişmez; yalnızca yere değdiği uzaklık artar."
-      ]
+        "**Yatay atış:** topun düzlemde düşeceği yeri bulun.",
+        "**Hızı bul:** top sepete düşecek biçimde atış hızını seçin.",
+        "**Dik atış:** top düzleme dik atılınca nereye düşer?"
+      ],
+      "webSim": {
+        "simulation": "inclineThrowGame",
+        "start": {}
+      },
+      "beyondProgram": true
     },
     {
       "type": "summary",

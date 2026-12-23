@@ -19,9 +19,11 @@
       "type": "steps",
       "title": "Hatırlayalım: sabit ivmeli hareket",
       "recallFrom": [
+        "g9-kuvvet-ve-hareket-hareket-ve-hareket-turleri",
         "g10-kuvvet-ve-hareket-bir-boyutta-sabit-ivmeli-hareket"
       ],
       "steps": [
+        "Yer değiştirme son konum − ilk konumdur; hız gibi yönü vardır. Alınan yol ile süratin yönü yoktur.",
         "İvme birim zamandaki hız değişimidir: *a* = Δ*v* / Δ*t*; birimi m/s².",
         "İvme hızla aynı yöndeyse cisim hızlanır, zıt yöndeyse yavaşlar.",
         "Hız–zaman grafiği eğik doğrudur: eğimi ivmeyi, altındaki alan yer değiştirmeyi verir.",
@@ -42,23 +44,11 @@
     },
     {
       "type": "steps",
-      "title": "Hazır veri: iki top",
-      "lead": "Kütlesi 0,2 kg ve 2 kg olan iki top aynı yükseklikten aynı anda bırakılıyor; hava direnci önemsenmiyor. Hızları 0,5 s arayla ölçülmüş.",
+      "title": "Ağır cisim neden daha hızlı düşmez?",
       "steps": [
-        "*t* = 0,5 s → iki top da 5 m/s",
-        "*t* = 1 s → iki top da 10 m/s",
-        "*t* = 1,5 s → iki top da 15 m/s",
-        "*t* = 2 s → iki top da 20 m/s",
-        "Her 0,5 s'de hız 5 m/s artıyor: ivme 5 m/s / 0,5 s = 10 m/s², iki top için aynı."
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Tartışalım: iddia ve çürütme",
-      "steps": [
-        "**İddia:** “Ağır top daha hızlı düşer; çünkü Dünya onu daha çok çeker.”",
-        "**Kanıt:** veri setinde iki topun hızı her an aynı.",
-        "**Çürütme:** 10 kat ağır top 10 kat büyük kuvvetle çekilir ama 10 kat zor hızlanır; ivme aynı kalır.",
+        "**Yaygın yanılgı:** “Ağır top daha hızlı düşer; çünkü Dünya onu daha çok çeker.”",
+        "**Ölçüm:** 0,2 kg'lık topun da 2 kg'lık topun da hızı her 0,5 s'de 5 m/s artar: ivme ikisinde de 10 m/s².",
+        "**Nedeni:** 10 kat ağır top 10 kat büyük kuvvetle çekilir ama 10 kat zor hızlanır; ivme aynı kalır.",
         "**Hava etkisi:** yaprak ve kâğıt yavaş düşer; fark kütleden değil hava direncinden gelir.",
         "**Genelleme:** hava direnci yoksa yere yakın bütün cisimler aynı *g* ivmesiyle düşer."
       ]
@@ -288,6 +278,7 @@
         "*a*: ivme, büyüklüğü *g* (m/s²)",
         "Δ*y*: düşey yer değiştirme (m)",
         "Δ*y* = *v*₀·*t* + ½·*a*·*t*²",
+        "Süre verilmemişse iki bağıntı birleştirilir: *v*² = *v*₀² + 2·*a*·Δ*y*",
         "Yön seçimi: yukarıyı + alırsak *a* = −10 m/s², aşağıyı + alırsak *a* = +10 m/s² olur.",
         "Bırakılan cisimde *v*₀ = 0; bağıntılar *v* = *g*·*t* ve *h* = ½·*g*·*t*² olur."
       ]
