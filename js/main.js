@@ -7,6 +7,7 @@ import { slaytCiz } from "./slides/index.js";
 import { satirIci, kac } from "./richtext.js";
 import { ac as geriBildirimAc } from "./geribildirim.js";
 import { kalemKur } from "./kalem.js";
+import { dengeliDuzen } from "./anim/duzen.js";
 import { sigdir } from "./sigdir.js";
 import { sonDers, sonDersYaz, konuIlerleme, konuIlerlemeYaz } from "./state.js";
 import { alanRengi, alanSimgesi, DERS_SIMGELERI } from "./giris/tema.js";
@@ -205,6 +206,7 @@ async function konuSayfasi(konuId, indeks) {
       <div class="ilerleme" role="status" aria-label="Slayt ${i + 1} / ${n}">${noktalar(i, n)}<span class="sayac"><span class="gizli-sayac">${n} / ${n}</span><span class="gercek">${i + 1} / ${n}</span></span></div>
       <button class="ok-dugme birincil" data-git="${i + 1}" aria-label="Sonraki slayt" ${i === n - 1 ? "disabled" : ""}>${ok("sag")}</button></footer></div></div>`, d.renk, "sunum-sayfasi");
   kanca?.temizle?.();
+  dengeliDuzen(uygulama.querySelector(".slayt"), konuId);
   kanca = baglan?.(uygulama.querySelector(".slayt")) ?? null;
   kalemKur(uygulama.querySelector(".sunum"));
   sigdir(uygulama.querySelector(".sahne"));

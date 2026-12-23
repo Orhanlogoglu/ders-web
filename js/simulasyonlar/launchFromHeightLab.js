@@ -19,8 +19,6 @@ export const formuller = [
   "Yukarı +:  −*h* = *v*₀ᵧ·*t* − 5·*t*²",
   "*x* = *v*ₓ·*t*;  *H* = *h* + *v*₀ᵧ²/(2*g*)",
   "Yere çarpma: *v* = √(*v*₀² + 2*g*·*h*)",
-  "Örnek (teras, 8 m, 10 m/s, 37°): *v*ₓ = 8, *v*₀ᵧ = 6 m/s",
-  "−8 = 6·*t* − 5·*t*² → *t* = 2 s; *x* = 8·2 = 16 m",
 ];
 
 export function okumalar(deger) {
@@ -30,7 +28,7 @@ export function okumalar(deger) {
     { ad: "İlk düşey bileşen *v*₀ᵧ", deger: sy(a.vy), birim: "m/s" },
     { ad: "Uçuş süresi", deger: sy(a.T), birim: "s" },
     { ad: "Yatay uzaklık", deger: sy(a.R), birim: "m" },
-    { ad: "En büyük yükseklik (yerden)", deger: sy(a.H), birim: "m" },
+    { ad: "En büyük yükseklik", deger: sy(a.H), birim: "m" },
     { ad: "Yere çarpma hızı", deger: sy(a.vSon), birim: "m/s" },
   ];
 }

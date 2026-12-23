@@ -1,0 +1,15 @@
+/* Dengeli düzen (js/anim/duzen.js): çizim ve düğmeleri solda, ayarlar sağda, ölçülen değerler altta tam genişlikte şerit. */
+.duzen-sol { display: grid; gap: var(--s); min-width: 0; align-content: start; }
+.dengeli .sim-zaman { margin: 0; justify-content: center; }
+.dengeli .sim-zaman:empty, .dengeli .sim-okumalar:empty { display: none; }
+.dengeli .sim-okumalar { margin: 0; grid-column: 1 / -1; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12em), 1fr)); gap: 6px; }
+.dengeli .sim-okumalar div { align-items: center; }
+.dengeli .anim-denetim { justify-content: center; }
+.dengeli.deney-modu > :is(.duzen-sol, .sim-okumalar) { display: none; }
+@media (min-width: 900px) {
+  .sim.dengeli { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); row-gap: var(--s); }
+  /* Geniş ama kısa ekranda çizim yüksekliğe göre küçülür; altındaki değerler kesilmez. */
+  .dengeli .sim-sahne { width: 100%; max-width: calc((100dvh - 430px) * 640 / 420); margin-inline: auto; }
+  .anim.dengeli { align-items: stretch; }
+  .anim.dengeli .anim-adimlar { margin: 0; }
+}
