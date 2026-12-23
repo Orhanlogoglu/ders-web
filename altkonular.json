@@ -1006,12 +1006,12 @@
       "alt": "elektriksel-alan",
       "ad": "Elektriksel alan ve alan çizgileri",
       "ilkSlayt": 13,
-      "sonSlayt": 22
+      "sonSlayt": 20
     },
     {
       "alt": "ozet-ve-yazili",
       "ad": "Faraday kafesi, osiloskop, özet ve yazılı sorular",
-      "ilkSlayt": 23,
+      "ilkSlayt": 21,
       "sonSlayt": 25
     }
   ],

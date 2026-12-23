@@ -158,22 +158,6 @@
       ]
     },
     {
-      "type": "steps",
-      "title": "Deney: kuvvet neye bağlı?",
-      "steps": [
-        "**Düzenek:** Etkileşimli bir bilgisayar simülasyonunda iki noktasal yük ve aradaki kuvveti gösteren ölçer.",
-        "**Bağımsız değişken 1:** Bir yükün büyüklüğü değiştirilir; uzaklık ve öteki yük sabit tutulur.",
-        "**Bağımsız değişken 2:** Yükler arası uzaklık değiştirilir; iki yük de sabit tutulur.",
-        "**Bağımlı değişken:** Yüklerin birbirine uyguladığı kuvvetin büyüklüğü.",
-        "**Kayıt:** Ölçümler tabloya yazılır; kuvvet–yük ve kuvvet–uzaklık grafikleri çizilir.",
-        "**Hipotezi sınama:** Grafikler tahminlerinizi destekliyor mu, yanlışlıyor mu?"
-      ],
-      "webSim": {
-        "simulation": "coulombLab",
-        "start": {}
-      }
-    },
-    {
       "type": "formula",
       "title": "Coulomb Yasası",
       "formula": "*F* = *k*·*q*₁·*q*₂ / *d*²",
@@ -248,6 +232,20 @@
     },
     {
       "type": "steps",
+      "title": "Oyun: yükleri dengele",
+      "lead": "Önce hesaplayın, sonra yükü sürükleyip deneyin.",
+      "steps": [
+        "**Uzaklık:** Kuvvet istenen değerde olsun; yükler kaç cm uzakta durmalı?",
+        "**Havada tut:** Yüklü top bırakılınca havada kalsın; itme kuvveti ağırlığına eşit olmalı.",
+        "**Arada denge:** Boncuğa iki yükün uyguladığı kuvvetler eşit ve zıt yönlü olsun."
+      ],
+      "webSim": {
+        "simulation": "coulombGame",
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
       "title": "Elektriksel alan",
       "steps": [
         "**Elektriksel alan:** Yüklü bir cismin çevresinde, başka yüklere kuvvet uyguladığı bölge.",
@@ -257,21 +255,6 @@
         "**Negatif yükün alanı:** Yüke doğru, içeri doğrudur.",
         "**Alan şiddeti** (*E*): Birim pozitif yüke etki eden kuvvet. Birimi N/C."
       ]
-    },
-    {
-      "type": "steps",
-      "title": "Hipotez ve deney: alan neye bağlı?",
-      "lead": "Bir yükün çevresindeki bir noktada alanın neye bağlı olduğunu tahmin edin; tahminlerinizi gerekçesiyle yazın.",
-      "steps": [
-        "Alanı oluşturan yük 2 katına çıkarsa bir noktadaki alan nasıl değişir?",
-        "Nokta yükten uzaklaştırılırsa alan nasıl değişir? Kuvvetteki gibi uzaklığın karesine mi bağlı?",
-        "Noktaya konan deneme yükü büyütülürse alan değişir mi? Deneme yüküne etki eden kuvvet değişir mi?",
-        "Elektroskoba yaklaşan yüklü çubuk yaprakları neden daha çok açar? Alan kavramıyla açıklamayı deneyin."
-      ],
-      "webSim": {
-        "simulation": "electricFieldLab",
-        "start": {}
-      }
     },
     {
       "type": "formula",
@@ -393,6 +376,21 @@
         "start": {}
       },
       "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: alanı ayarla",
+      "lead": "Önce hesaplayın, sonra sarı noktayı, yükü ya da alan okunu sürükleyip deneyin.",
+      "steps": [
+        "**Deneme yükü:** Alan, kaynak yüke ve uzaklığa bağlıdır; deneme yükü büyüyünce yalnızca kuvvet artar.",
+        "**Sıfır alan:** İki zıt yükün alanlarının birbirini yok ettiği yeri bulun.",
+        "**Ek, damla:** Elektriksel kuvvet ağırlığa eşit olunca damla havada durur.",
+        "**Ek, kapı:** Alanı ayarlayın; parçacık levhalardan çıkarken kapıya denk gelsin."
+      ],
+      "webSim": {
+        "simulation": "electricFieldGame",
+        "start": {}
+      }
     },
     {
       "type": "steps",

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="430" fill="#FFFFFF"/>
+<circle cx="330.0" cy="215.0" r="175" fill="none" stroke="#4A5464" stroke-width="3" stroke-dasharray="10 9"/>
+<circle cx="330.0" cy="215.0" r="42" fill="#8DB5E8" stroke="#151B26" stroke-width="3"/>
+<text x="330.0" y="300.0" font-size="36" text-anchor="middle" fill="#151B26">Dünya</text>
+<line x1="330.0" y1="215.0" x2="505.0" y2="215.0" stroke="#4A5464" stroke-width="2.5" stroke-linecap="round"/>
+<rect x="488.0" y="203.0" width="34.0" height="24.0" rx="5" fill="#F3D9A4" stroke="#151B26" stroke-width="3"/>
+<rect x="456.0" y="207.0" width="28.0" height="16.0" rx="0" fill="#8DB5E8" stroke="#151B26" stroke-width="3"/>
+<rect x="526.0" y="207.0" width="28.0" height="16.0" rx="0" fill="#8DB5E8" stroke="#151B26" stroke-width="3"/>
+<text x="570.0" y="229.0" font-size="40" text-anchor="start" fill="#151B26">uydu</text>
+<text x="560.0" y="130.0" font-size="40" text-anchor="start" fill="#151B26">42 000 km</text>
+<line x1="552.0" y1="128.0" x2="440.0" y2="208.0" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="300" fill="#FFFFFF"/>
+<circle cx="240.0" cy="110.0" r="40" fill="#F3D9A4" stroke="#151B26" stroke-width="3"/>
+<circle cx="620.0" cy="110.0" r="80" fill="#F3D9A4" stroke="#151B26" stroke-width="3"/>
+<text x="240.0" y="226.0" font-size="40" text-anchor="middle" fill="#151B26">K: <tspan font-style="italic">m</tspan>, <tspan font-style="italic">A</tspan></text>
+<text x="620.0" y="226.0" font-size="40" text-anchor="middle" fill="#151B26">N: 9<tspan font-style="italic">m</tspan>, 4<tspan font-style="italic">A</tspan></text>
+<text x="240.0" y="276.0" font-size="38" text-anchor="middle" fill="#4A5464">8 m/s</text>
+<text x="620.0" y="276.0" font-size="38" text-anchor="middle" fill="#4A5464">?</text>
+</svg>

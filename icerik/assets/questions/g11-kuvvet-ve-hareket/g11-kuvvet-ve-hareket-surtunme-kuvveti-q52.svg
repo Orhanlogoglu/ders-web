@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 370" width="900" height="370" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="370" fill="#FFFFFF"/>
+<line x1="30.0" y1="290.0" x2="870.0" y2="290.0" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<line x1="48.0" y1="293.0" x2="33.0" y2="308.0" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="78.0" y1="293.0" x2="63.0" y2="308.0" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="108.0" y1="293.0" x2="93.0" y2="308.0" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="138.0" y1="293.0" x2="123.0" y2="308.0" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="168.0" y1="293.0" x2="153.0" y2="308.0" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="198.0" y1="293.0" x2="183.0" y2="308.0" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="228.0" y1="293.0" x2="213.0" y2="308.0" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="258.0" y1="293.0" x2="243.0" y2="308.0" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="288.0" y1="293.0" x2="273.0" y2="308.0" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="318.0" y1="293.0" x2="303.0" y2="308.0" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="348.0" y1="293.0" x2="333.0" y2="308.0" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="378.0" y1="293.0" x2="363.0" y2="308.0" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="408.0" y1="293.0" x2="393.0" y2="308.0" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="438.0" y1="293.0" x2="423.0" y2="308.0" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="468.0" y1="293.0" x2="453.0" y2="308.0" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="498.0" y1="293.0" x2="483.0" y2="308.0" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="528.0" y1="293.0" x2="513.0" y2="308.0" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="558.0" y1="293.0" x2="543.0" y2="308.0" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="588.0" y1="293.0" x2="573.0" y2="308.0" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="618.0" y1="293.0" x2="603.0" y2="308.0" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="648.0" y1="293.0" x2="633.0" y2="308.0" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="678.0" y1="293.0" x2="663.0" y2="308.0" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="708.0" y1="293.0" x2="693.0" y2="308.0" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="738.0" y1="293.0" x2="723.0" y2="308.0" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="768.0" y1="293.0" x2="753.0" y2="308.0" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="798.0" y1="293.0" x2="783.0" y2="308.0" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="828.0" y1="293.0" x2="813.0" y2="308.0" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="858.0" y1="293.0" x2="843.0" y2="308.0" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<polygon points="40,290 356.2,290 356.2,100" fill="#E8F1FB" stroke="#151B26" stroke-width="3" stroke-linejoin="round"/>
+<g transform="rotate(-31 168.9 182.2)"><rect x="128.9" y="157.2" width="80.0" height="50.0" rx="5" fill="#F3D9A4" stroke="#151B26" stroke-width="3"/></g>
+<path d="M 140 290 A 100 100 0 0 0 125.7 238.5" fill="none" stroke="#151B26" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="154.0" y="274.0" font-size="40" text-anchor="start" fill="#151B26">31°</text>
+<polygon points="500,290 797.9,290 797.9,40" fill="#E8F1FB" stroke="#151B26" stroke-width="3" stroke-linejoin="round"/>
+<g transform="rotate(-40 617.4 157.6)"><rect x="577.4" y="132.6" width="80.0" height="50.0" rx="5" fill="#F3D9A4" stroke="#151B26" stroke-width="3"/></g>
+<path d="M 600 290 A 100 100 0 0 0 576.6 225.7" fill="none" stroke="#151B26" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="614.0" y="274.0" font-size="40" text-anchor="start" fill="#151B26">40°</text>
+<text x="200.0" y="356.0" font-size="40" text-anchor="middle" fill="#4A5464">X tahtası</text>
+<text x="650.0" y="356.0" font-size="40" text-anchor="middle" fill="#4A5464">Y tahtası</text>
+</svg>

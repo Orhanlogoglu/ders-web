@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="430" fill="#FFFFFF"/>
+<path d="M 190 400 A 240 240 0 0 1 670 400 Z" fill="#E6DCC8" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="430.0" cy="394.0" r="6" fill="#151B26" stroke="#151B26" stroke-width="3"/>
+<line x1="430.0" y1="394.0" x2="430.0" y2="164.0" stroke="#4A5464" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="10 9"/>
+<text x="446.0" y="300.0" font-size="40" text-anchor="start" fill="#151B26">12 m</text>
+<circle cx="402.0" cy="140.0" r="20" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<circle cx="458.0" cy="140.0" r="20" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<line x1="402.0" y1="140.0" x2="430.0" y2="114.0" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<line x1="430.0" y1="114.0" x2="458.0" y2="140.0" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<circle cx="428.0" cy="45.9" r="9.9" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<line x1="428.0" y1="55.8" x2="428.0" y2="90.0" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="428.0" y1="90.0" x2="416.3" y2="126.0" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="428.0" y1="90.0" x2="439.7" y2="126.0" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="428.0" y1="61.2" x2="452.0" y2="106.0" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="490.0" y1="88.0" x2="615.0" y2="88.0" stroke="#0066E6" stroke-width="6" stroke-linecap="round"/>
+<polygon points="630.0,88.0 607.2,77.8 607.2,98.2" fill="#0066E6"/>
+<text x="560.0" y="70.0" font-size="40" text-anchor="middle" fill="#0066E6">6 m/s</text>
+</svg>

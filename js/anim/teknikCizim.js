@@ -241,3 +241,25 @@ export function yerCizgisi(ctx, x0, x1, y, derin = 9) {
   for (let x = x0 + 8; x < x1; x += 11) { ctx.moveTo(x, y + 1); ctx.lineTo(x - derin * 0.8, y + 1 + derin); }
   tebesirCiz(ctx, alfaRenk(TC.cizgi, 0.5), 1); ctx.restore();
 }
+
+// ---------- Elektrik sahneleri için ekler (2026-12-23) ----------
+// Yük renkleri: artı sıcak (TC.kuvvet), eksi soğuk (TC.hiz); işaret her zaman yazılır.
+export const yukRengi = (isaret) => (isaret > 0 ? TC.kuvvet : TC.hiz);
+/** Yük simgesi: renkli halka içinde + ya da − işareti. */
+export function yukIsareti(ctx, x, y, isaret, r = 9, a = 1) {
+  saydam(ctx, a, () => {
+    const c = yukRengi(isaret);
+    ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2);
+    ctx.fillStyle = TC.alt; ctx.fill(); ctx.fillStyle = alfaRenk(c, r >= 12 ? 0.32 : 0.2); ctx.fill();
+    tebesirCiz(ctx, c, r > 8 ? 2.2 : 1.6);
+    ctx.beginPath(); ctx.moveTo(x - r * 0.52, y); ctx.lineTo(x + r * 0.52, y);
+    if (isaret > 0) { ctx.moveTo(x, y - r * 0.52); ctx.lineTo(x, y + r * 0.52); }
+    ctx.strokeStyle = c; ctx.lineWidth = Math.max(1.8, r * 0.18); ctx.lineCap = "round"; ctx.stroke();
+  });
+}
+/** Saydamlıklı ve tuvalden taşmayan etiket (merkez x, y). */
+export function kart(ctx, metin, x, y, { renk = TC.cizgi, a = 1, w = 585, ag = 700 } = {}) {
+  if (!(a > 0.003)) return;
+  const g = olc(ctx, metin, ag) + 10;
+  saydam(ctx, akici(a), () => etiket(ctx, metin, Math.min(Math.max(x, 7 + g / 2), w - 7 - g / 2), y, renk, "center", ag));
+}

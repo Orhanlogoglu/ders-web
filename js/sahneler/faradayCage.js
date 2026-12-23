@@ -6,12 +6,9 @@
 // bu yük dağılımı içerideki alanı sıfırlar: çizgiler üst yüzdeki (−) yüklerde biter, alt yüzdeki (+) yüklerden yeniden
 // başlar, kafesin içinde çizgi ve tepki yok. Son evre: günlük kullanım (araba, mikrodalga fırın, kablo örgüsü).
 // Hesap yok. Yalnızca web: Swift karşılığı yok.
-// Görünüş (Enerji ünitesi stili): yüklü levhalar, tel örgü kafes ve iki algılayıcı (cam kap, metal çubuk, topuz, yapraklar)
-//   3B laboratuvarda (elektrik3d.js); alan çizgileri 3B cisimlerin arkasında 2B (kafesin gözlerinden görünür); yükler, etiketler
-//   ve günlük kullanım kartları 2B üstte. WebGL yoksa aynı çizim 2B.
-import { RENK, yumusat, pencere, karistir, alfaRenk, yazi as yaziHam, yuvarlakDikdortgen, etiket as etiketHam, kesikli } from "../anim/cizim.js";
-import { etema, R3, R3E, katmanli, kafes, fanus, metalKure, yaprak } from "../anim/elektrik3d.js";
-export { ekSahneKur } from "../anim/elektrik3d.js";
+// Görünüş: mavi teknik çizim + tebeşir (anim/teknikCizim.js, 2026-12-23); cisimler 2B. Model, evreler ve sayılar değişmedi.
+import { yumusat, pencere, karistir } from "../anim/cizim.js";
+import { TC, zemin, acilisOrani, kalem, yaz, saydam, alfaRenk, tebesir, tebesirCiz, yukIsareti, kart, kutu, pano } from "../anim/teknikCizim.js";
 
 export const fazlar = [
   { name: "setup", duration: 2.5 },
@@ -77,44 +74,27 @@ const CY = 188; // iki algılayıcının da orta çizgisi (aynı yükseklik, ayn
 const KAFES = { cx: 190, y0: 122, y1: 247, yari: 62.5 }; // 10 × 10 göz (12,5 px)
 const ACIK_X = 402.5;
 const GOZ = 12.5;
-const KAHVE = "#A65A00", GRI = "#6B7482", KOYU = "#2A313B";
-const MOR = etema.alan, KIRMIZI = etema.kuzey, MAVI = etema.guney;
-const LEVHA_D = 64; // 3B levha derinliği (ön yüzü z = 0'da, 2B yüklerle hizalı)
-let K = null; // katmanli() geçişi (taslak + alt kipi): alt = alan çizgileri, cisimler 3B, üst = yükler ve yazılar
-const yazi = (ctx, m, x, y, s = {}) => yaziHam(ctx, m, x, y, { renk: etema.yazi, ...s });
-const etiket = (ctx, m, x, y, s = {}) => K.ust && etiketHam(ctx, m, x, y, { renk: etema.yazi, ...s });
+const MOR = TC.konum, KIRMIZI = TC.kuvvet, MAVI = TC.hiz; // MOR adı: alan E (sarı)
 const OK_Y = [66, 100, 280, 312]; // ok başı konumları
 
-const kat = (ctx, a, f) => { if (!(a > 0)) return; ctx.save(); ctx.globalAlpha *= Math.min(a, 1); f(); ctx.restore(); };
-
-function yuk(ctx, x, y, isaret, r = 8, alfa = 1) {
-  if (!(alfa > 0) || !K.ust) return;
-  ctx.save(); ctx.globalAlpha *= alfa;
-  const c = isaret > 0 ? KIRMIZI : MAVI;
-  ctx.beginPath(); ctx.arc(x, y, r, 0, TAM); ctx.fillStyle = "#FFFFFF"; ctx.fill(); ctx.fillStyle = alfaRenk(c, 0.14); ctx.fill();
-  ctx.strokeStyle = c; ctx.lineWidth = r > 6 ? 2.2 : 1.8; ctx.stroke();
-  ctx.beginPath(); ctx.moveTo(x - r * 0.5, y); ctx.lineTo(x + r * 0.5, y);
-  if (isaret > 0) { ctx.moveTo(x, y - r * 0.5); ctx.lineTo(x, y + r * 0.5); }
-  ctx.lineCap = "round"; ctx.stroke(); ctx.restore();
-}
+const yuk = (ctx, x, y, isaret, r = 8, alfa = 1) => yukIsareti(ctx, x, y, isaret, r, alfa);
 
 // ----- alan çizgileri (yukarıdan aşağı) -----
 function okBasi(ctx, x, y, alfa) { // aşağı bakan ok başı
-  kat(ctx, alfa, () => {
-    ctx.beginPath(); ctx.moveTo(x, y + 8); ctx.lineTo(x - 6.5, y - 7); ctx.lineTo(x + 6.5, y - 7); ctx.closePath(); ctx.fillStyle = MOR; ctx.fill();
+  saydam(ctx, alfa, () => {
+    ctx.beginPath(); ctx.moveTo(x, y + 7); ctx.lineTo(x - 5.5, y - 6); ctx.lineTo(x + 5.5, y - 6); ctx.closePath(); ctx.fillStyle = tebesir(ctx, MOR, "yazi"); ctx.fill();
   });
 }
 function parca(ctx, ya, yb, x, onY, alfa) { // ya < yb (yukarıdan aşağı) çizgi parçası; onY'ye kadar görünür
   const a = ya, b = Math.min(yb, onY);
   if (!(b > a) || !(alfa > 0)) return;
-  kat(ctx, alfa, () => { ctx.beginPath(); ctx.moveTo(x, a); ctx.lineTo(x, b); ctx.stroke(); });
+  saydam(ctx, alfa, () => kalem(ctx, [[x, a], [x, b]], alfaRenk(MOR, 0.8), 1.8));
 }
 const kafesKolonu = (x) => x > KAFES.cx - KAFES.yari && x < KAFES.cx + KAFES.yari;
 
 function cizAlan(ctx, d) {
-  if (d.onu <= 0 || !K.alt) return;
+  if (d.onu <= 0) return;
   const bas = ALAN_Y0 + 9, son = ALAN_Y1 - 9, onY = karistir(bas, son, d.onu);
-  ctx.strokeStyle = MOR; ctx.lineWidth = 2.5; ctx.lineCap = "round";
   const ust = KAFES.y0, alt = KAFES.y1;
   for (const x of KOLONLAR) {
     if (!kafesKolonu(x)) parca(ctx, bas, son, x, onY, 1);
@@ -133,11 +113,9 @@ function cizAlan(ctx, d) {
 
 // ----- levhalar -----
 function cizLevhalar(ctx, a) {
-  kat(ctx, a, () => {
+  saydam(ctx, a, () => {
     for (const [y0, c, isaret] of [[UST_Y, KIRMIZI, +1], [ALT_Y, MAVI, -1]]) {
-      if (K.alt) continue;
-      if (!K.ust) K.govde((g, a) => g.kutu(8 + 569 / 2, y0 + KALIN / 2, -LEVHA_D / 2, 569, KALIN, LEVHA_D, isaret > 0 ? R3E.levhaArti : R3E.levhaEksi, a, .8));
-      else if (!K.boyutlu) { yuvarlakDikdortgen(ctx, 8, y0, 569, KALIN, 4); ctx.fillStyle = alfaRenk(c, 0.22); ctx.fill(); ctx.strokeStyle = c; ctx.lineWidth = 2.5; ctx.stroke(); }
+      kutu(ctx, 8, y0, 569, KALIN, { r: 4, renk: c, dolgu: alfaRenk(c, 0.18) });
       for (const x of KOLONLAR) yuk(ctx, x, y0 + KALIN / 2, isaret, 7);
     }
   });
@@ -146,44 +124,39 @@ function cizLevhalar(ctx, a) {
 // ----- algılayıcı (elektroskop) -----
 function algilayici(ctx, cx, cy, tepki) {
   const th = yaprakAcisi(tepki) * Math.PI / 180, sn = Math.sin(th), cs = Math.cos(th), L = 28;
-  if (!K.ust) K.govde((g, a) => {
-    fanus(g, cx - 26, cy - 10, 52, 54, { a, tikac: { w: 20, h: 9 } });
-    g.sil(cx, cy - 8, 0, 1.8, 32, R3.celik, a, .9);
-    for (const y of [-1, 1]) yaprak(g, cx, cy + 8, L, th, y, { a, kal: 1.8, gen: 10 });
-    metalKure(g, cx, cy - 31, 7, { a, renk: 0xc8d6dd });
-  });
-  else if (!K.boyutlu) {
-    // kasa
-    yuvarlakDikdortgen(ctx, cx - 26, cy - 10, 52, 54, 8); ctx.fillStyle = "rgba(255,255,255,0.93)"; ctx.fill(); ctx.strokeStyle = GRI; ctx.lineWidth = 2.5; ctx.stroke();
-    // çubuk, topuz, yapraklar
-    ctx.strokeStyle = KOYU; ctx.lineWidth = 3.5; ctx.lineCap = "round";
-    ctx.beginPath(); ctx.moveTo(cx, cy - 24); ctx.lineTo(cx, cy + 8); ctx.stroke();
-    ctx.beginPath(); ctx.arc(cx, cy - 31, 7, 0, TAM); ctx.fillStyle = "#C9CED6"; ctx.fill(); ctx.stroke();
-    ctx.strokeStyle = KAHVE; ctx.lineWidth = 4.5;
-    for (const y of [-1, 1]) { ctx.beginPath(); ctx.moveTo(cx, cy + 8); ctx.lineTo(cx + y * L * sn, cy + 8 + L * cs); ctx.stroke(); }
-  }
+  // kasa (cam kap)
+  kutu(ctx, cx - 26, cy - 10, 52, 54, { r: 8, renk: TC.soluk, dolgu: alfaRenk(TC.cizgi, 0.06) });
+  // çubuk, topuz, yapraklar
+  kalem(ctx, [[cx, cy - 24], [cx, cy + 8]], TC.cizgi, 3);
+  ctx.beginPath(); ctx.arc(cx, cy - 31, 7, 0, TAM); ctx.fillStyle = TC.kart; ctx.fill(); tebesirCiz(ctx, TC.cizgi, 2.2);
+  for (const y of [-1, 1]) kalem(ctx, [[cx + y * 1.5, cy + 8], [cx + y * (L * sn + 1.5), cy + 8 + L * cs]], TC.ivme, 3.6);
   // yük ayrışması: topuzda (−), yapraklarda (+); toplam 0
   const q = elektroskopYuku(tepki);
   if (q.yapraklar > 0) {
-    for (const x of [-1, 1]) yuk(ctx, cx + x * 11, cy - 44, -1, 6, -q.topuz);
-    for (const y of [-1, 1]) yuk(ctx, cx + y * (0.62 * L * sn + 10), cy + 8 + 0.62 * L * cs, +1, 6, q.yapraklar);
+    for (const x of [-1, 1]) yuk(ctx, cx + x * 13, cy - 44, -1, 6.5, -q.topuz);
+    for (const y of [-1, 1]) yuk(ctx, cx + y * (0.62 * L * sn + 11), cy + 8 + 0.62 * L * cs, +1, 6.5, q.yapraklar);
   }
 }
 
 // ----- kafes -----
-function cizKafes(ctx, a, ayrisma) {
-  if (K.alt) return;
-  kat(ctx, a, () => {
+function cizKafes(ctx, a) {
+  saydam(ctx, a, () => {
     const { cx, y0, y1, yari } = KAFES, x0 = cx - yari, x1 = cx + yari;
-    if (!K.ust) { K.govde((g, al) => kafes(g, x0, y0, x1, y1, GOZ, { a: al, derinlik: 44 })); return; }
-    if (K.boyutlu) return;
-    ctx.fillStyle = "rgba(60,75,95,0.05)"; ctx.fillRect(x0, y0, 2 * yari, y1 - y0);
-    ctx.strokeStyle = "#5B6573"; ctx.lineWidth = 1.5; ctx.lineCap = "butt";
     ctx.beginPath();
     for (let k = 1; k < 10; k++) { ctx.moveTo(x0 + k * GOZ, y0); ctx.lineTo(x0 + k * GOZ, y1); ctx.moveTo(x0, y0 + k * GOZ); ctx.lineTo(x1, y0 + k * GOZ); }
-    ctx.stroke();
-    ctx.strokeStyle = KOYU; ctx.lineWidth = 4; ctx.strokeRect(x0, y0, 2 * yari, y1 - y0);
+    tebesirCiz(ctx, alfaRenk(TC.cizgi, 0.4), 1.2);
+    ctx.beginPath(); ctx.rect(x0, y0, 2 * yari, y1 - y0); tebesirCiz(ctx, TC.cizgi, 3);
   });
+}
+/** Kırık çizgi üzerinde oranla (0…1) ilerleyen nokta. */
+function yolda(n, o) {
+  const b = n.slice(1).map((q, i) => Math.hypot(q[0] - n[i][0], q[1] - n[i][1]));
+  let k = o * b.reduce((t, u) => t + u, 0);
+  for (let i = 0; i < b.length; i++) {
+    if (k <= b[i] && b[i] > 0) return [n[i][0] + (n[i + 1][0] - n[i][0]) * k / b[i], n[i][1] + (n[i + 1][1] - n[i][1]) * k / b[i]];
+    k -= b[i];
+  }
+  return n[n.length - 1];
 }
 function cizKafesYukleri(ctx, ayrisma) {
   if (!(ayrisma > 0)) return;
@@ -191,78 +164,79 @@ function cizKafesYukleri(ctx, ayrisma) {
   const g = pencere(ayrisma, 0, 0.35);
   for (const x of KOLONLAR.filter(kafesKolonu)) {
     yuk(ctx, x, y1 - 14 * (1 - ayrisma), +1, 8, g); // alt yüz (+): geride kalan, yüzeye yerleşir
-    yuk(ctx, x, karistir(y1, y0, ayrisma), -1, 8, g); // elektronlar alana zıt yönde, (+) üst levhaya doğru kayar → üst yüz (−)
+    // elektronlar iletken yüzeyden ayrılmaz: alt yüzden yan kenara, oradan yukarı, üst yüzde yerine → üst yüz (−)
+    const yan = cx + (x < cx - 1 ? -1 : 1) * KAFES.yari;
+    const [ex, ey] = yolda([[x, y1], [yan, y1], [yan, y0], [x, y0]], ayrisma);
+    yuk(ctx, ex, ey, -1, 8, g);
   }
 }
 
 // ----- günlük kullanım -----
+const sekil = (ctx, nk, renk = TC.cizgi, kal = 2.4, dolgu = alfaRenk(TC.cizgi, 0.12)) => {
+  ctx.beginPath(); nk.forEach(([x, y], i) => (i ? ctx.lineTo(x, y) : ctx.moveTo(x, y))); ctx.closePath();
+  ctx.fillStyle = dolgu; ctx.fill(); ctx.lineJoin = "round"; tebesirCiz(ctx, renk, kal);
+};
+const cember = (ctx, x, y, r, renk = TC.cizgi, kal = 2, dolgu = TC.alt) => { ctx.beginPath(); ctx.arc(x, y, r, 0, TAM); ctx.fillStyle = dolgu; ctx.fill(); tebesirCiz(ctx, renk, kal); };
+function yildirim(ctx, x, y) { kalem(ctx, [[x + 14, y], [x, y + 30], [x + 11, y + 30], [x - 4, y + 56]], TC.konum, 3.4); }
 function araba(ctx, cx, cy) {
-  ctx.lineJoin = "round"; ctx.lineCap = "round";
-  // yıldırım
-  ctx.beginPath(); ctx.moveTo(cx + 18, cy - 78); ctx.lineTo(cx + 2, cy - 44); ctx.lineTo(cx + 14, cy - 44); ctx.lineTo(cx - 2, cy - 18); ctx.lineTo(cx + 2, cy - 18);
-  ctx.strokeStyle = "#8A5A00"; ctx.lineWidth = 8; ctx.stroke(); ctx.strokeStyle = "#F2B400"; ctx.lineWidth = 4.5; ctx.stroke();
-  // gövde
-  ctx.beginPath(); ctx.moveTo(cx - 62, cy + 32); ctx.lineTo(cx - 62, cy + 6); ctx.lineTo(cx - 36, cy - 4); ctx.lineTo(cx - 22, cy - 28); ctx.lineTo(cx + 22, cy - 28);
-  ctx.lineTo(cx + 40, cy - 4); ctx.lineTo(cx + 62, cy + 6); ctx.lineTo(cx + 62, cy + 32); ctx.closePath();
-  ctx.fillStyle = "#DDE2E8"; ctx.fill(); ctx.strokeStyle = KOYU; ctx.lineWidth = 3; ctx.stroke();
-  // içerideki yolcu
-  ctx.beginPath(); ctx.arc(cx - 2, cy - 11, 7, 0, TAM); ctx.fillStyle = "#FFFFFF"; ctx.fill(); ctx.strokeStyle = KOYU; ctx.lineWidth = 2.5; ctx.stroke();
-  // tekerlekler
-  for (const x of [-38, 38]) { ctx.beginPath(); ctx.arc(cx + x, cy + 34, 11, 0, TAM); ctx.fillStyle = "#15181C"; ctx.fill(); }
+  yildirim(ctx, cx + 4, cy - 84);
+  sekil(ctx, [[cx - 58, cy + 32], [cx - 58, cy + 6], [cx - 34, cy - 4], [cx - 20, cy - 26], [cx + 20, cy - 26], [cx + 38, cy - 4], [cx + 58, cy + 6], [cx + 58, cy + 32]]);
+  cember(ctx, cx - 2, cy - 10, 7); // içerideki yolcu
+  for (const x of [-34, 34]) cember(ctx, cx + x, cy + 34, 11, TC.cizgi, 2.4);
   // yük gövdenin dışından akar
-  kesikli(ctx, [6, 6], () => {
-    ctx.beginPath(); ctx.moveTo(cx - 62, cy + 6); ctx.lineTo(cx - 36, cy - 4); ctx.lineTo(cx - 22, cy - 28); ctx.lineTo(cx + 22, cy - 28);
-    ctx.strokeStyle = KIRMIZI; ctx.lineWidth = 2.5; ctx.stroke();
-  });
+  kalem(ctx, [[cx + 2, cy - 31], [cx - 24, cy - 31], [cx - 38, cy - 9], [cx - 62, cy + 1], [cx - 62, cy + 46]], TC.cizgi, 2.2, { kesik: [6, 5] });
+}
+function ucak(ctx, cx, cy) {
+  yildirim(ctx, cx - 14, cy - 80);
+  kalem(ctx, [[cx - 8, cy - 27], [cx - 36, cy - 12], [cx - 56, cy - 30], [cx - 66, cy - 30], [cx - 66, cy + 30]], TC.cizgi, 2.2, { kesik: [6, 5] }); // yük gövdenin dışından akar
+  sekil(ctx, [[cx - 4, cy - 6], [cx - 30, cy - 30], [cx - 18, cy - 30], [cx + 18, cy - 6]]); // arka kanat
+  sekil(ctx, [[cx - 60, cy + 4], [cx - 62, cy - 22], [cx - 50, cy - 22], [cx - 36, cy - 6], [cx + 42, cy - 6], [cx + 58, cy + 2], [cx + 60, cy + 10], [cx + 44, cy + 16], [cx - 44, cy + 16]], TC.cizgi, 2.4, TC.kart); // gövde
+  sekil(ctx, [[cx - 8, cy + 10], [cx - 36, cy + 42], [cx - 22, cy + 42], [cx + 20, cy + 10]]); // ön kanat
+  for (const x of [-22, -6, 10, 26, 42]) cember(ctx, cx + x, cy + 3, 3.4, TC.cizgi, 1.4);
 }
 function mikrodalga(ctx, cx, cy) {
-  yuvarlakDikdortgen(ctx, cx - 66, cy - 40, 132, 84, 8); ctx.fillStyle = "#DDE2E8"; ctx.fill(); ctx.strokeStyle = KOYU; ctx.lineWidth = 3; ctx.stroke();
-  const x0 = cx - 54, y0 = cy - 30, gw = 70, gh = 64; // kapak penceresi: metal ızgara
-  ctx.fillStyle = "#FFFFFF"; ctx.fillRect(x0, y0, gw, gh);
-  ctx.strokeStyle = "#5B6573"; ctx.lineWidth = 1.5; ctx.beginPath();
-  for (let k = 0; k <= 7; k++) { ctx.moveTo(x0 + k * 10, y0); ctx.lineTo(x0 + k * 10, y0 + gh); }
-  for (let k = 0; k <= 6; k++) { ctx.moveTo(x0, y0 + k * 64 / 6 * 1); ctx.lineTo(x0 + gw, y0 + k * 64 / 6); }
-  ctx.stroke(); ctx.strokeStyle = KOYU; ctx.lineWidth = 2.5; ctx.strokeRect(x0, y0, gw, gh);
-  // düğmeler
-  for (const dy of [-16, 4, 24]) { ctx.beginPath(); ctx.arc(cx + 46, cy + dy, 6, 0, TAM); ctx.fillStyle = "#FFFFFF"; ctx.fill(); ctx.strokeStyle = KOYU; ctx.lineWidth = 2; ctx.stroke(); }
+  kutu(ctx, cx - 61, cy - 36, 122, 78, { r: 8 });
+  const x0 = cx - 50, y0 = cy - 26, gw = 70, gh = 58; // kapak penceresi: metal ızgara
+  ctx.beginPath();
+  for (let k = 1; k < 7; k++) { ctx.moveTo(x0 + k * 10, y0); ctx.lineTo(x0 + k * 10, y0 + gh); }
+  for (let k = 1; k < 6; k++) { ctx.moveTo(x0, y0 + k * gh / 6); ctx.lineTo(x0 + gw, y0 + k * gh / 6); }
+  tebesirCiz(ctx, alfaRenk(TC.cizgi, 0.55), 1.2);
+  ctx.beginPath(); ctx.rect(x0, y0, gw, gh); tebesirCiz(ctx, TC.cizgi, 2);
+  for (const dy of [-16, 3, 22]) cember(ctx, cx + 42, cy + dy, 6); // düğmeler
 }
 function kablo(ctx, cx, cy) {
-  const halka = (r, dolgu, kenar, lw = 2.5) => { ctx.beginPath(); ctx.arc(cx, cy, r, 0, TAM); ctx.fillStyle = dolgu; ctx.fill(); ctx.strokeStyle = kenar; ctx.lineWidth = lw; ctx.stroke(); };
-  halka(54, "#8A93A0", KOYU, 3); // dış kılıf
-  halka(44, "#FFFFFF", "#5B6573"); // metal örgü: çevresi tel örgü
-  ctx.strokeStyle = "#5B6573"; ctx.lineWidth = 1.5; ctx.beginPath();
-  for (let i = 0; i < 28; i++) { const a = i * TAM / 28; ctx.moveTo(cx + 36 * Math.cos(a), cy + 36 * Math.sin(a)); ctx.lineTo(cx + 44 * Math.cos(a + 0.3), cy + 44 * Math.sin(a + 0.3)); }
-  ctx.stroke();
-  halka(34, "#EEF2F6", "#5B6573", 2); // yalıtkan
-  halka(12, "#D08A2C", KAHVE, 2.5); // iç iletken
+  cember(ctx, cx, cy, 52, TC.soluk, 3, TC.kart); // dış kılıf
+  cember(ctx, cx, cy, 42, TC.cizgi, 2.2); // metal örgü
+  ctx.beginPath();
+  for (let i = 0; i < 28; i++) { const a = i * TAM / 28; ctx.moveTo(cx + 34 * Math.cos(a), cy + 34 * Math.sin(a)); ctx.lineTo(cx + 42 * Math.cos(a + 0.3), cy + 42 * Math.sin(a + 0.3)); }
+  tebesirCiz(ctx, TC.cizgi, 1.3);
+  cember(ctx, cx, cy, 32, TC.soluk, 1.8, TC.kart); // yalıtkan
+  cember(ctx, cx, cy, 12, TC.ivme, 2.4, alfaRenk(TC.ivme, 0.6)); // iç iletken
 }
-function cizGunluk(ctx, a, w) {
-  if (!K.ust) return;
-  kat(ctx, a, () => {
-    ctx.fillStyle = "#FFFFFF"; ctx.fillRect(0, 0, w, 395);
-    const kartlar = [{ cx: 100, ad: "Araba", f: araba }, { cx: 292.5, ad: "Mikrodalga", f: mikrodalga }, { cx: 485, ad: "Kablo", f: kablo }];
+function cizGunluk(ctx, a, w, h) {
+  saydam(ctx, a, () => {
+    zemin(ctx, w, h);
+    yaz(ctx, "Michael Faraday: Faraday kafesi", w / 2, 36, { ag: 800, capa: "center" });
+    const kartlar = [{ cx: 78, ad: "Araba", f: araba }, { cx: 221, ad: "Uçak", f: ucak }, { cx: 364, ad: "Mikrodalga", f: mikrodalga }, { cx: 507, ad: "Kablo", f: kablo }];
     for (const k of kartlar) {
-      yuvarlakDikdortgen(ctx, k.cx - 88, 54, 176, 236, 14); ctx.fillStyle = RENK.kagit; ctx.fill(); ctx.strokeStyle = alfaRenk("#7F95AA", 0.7); ctx.lineWidth = 1.5; ctx.stroke();
-      k.f(ctx, k.cx, 150);
-      yazi(ctx, k.ad, k.cx, 262, { kalin: true, hiza: "center", taban: "middle" });
+      pano(ctx, k.cx - 68, 64, 136, 228, 14);
+      k.f(ctx, k.cx, 162);
+      yaz(ctx, k.ad, k.cx, 264, { ag: 700, capa: "center" });
     }
   });
 }
 
-export function ciz(ctx, w, h, kare, baslangic, ortam, alan, lab) {
-  const bg = ctx.createLinearGradient(w / 2, 0, w / 2, h); bg.addColorStop(0, etema.ust); bg.addColorStop(1, etema.alt);
-  ctx.fillStyle = bg; ctx.fillRect(0, 0, w, h);
-  katmanli(ctx, lab, (k, c) => { K = k; cizHepsi(c, w, h, kare); }, { taslak: true, alt: true });
-}
+const MESAJ = { setup: "iki özdeş algılayıcı: açıkta ve kafeste", field: "alan yükleri ayırır: topuz (−), yapraklar (+)",
+  rearrange: "kafeste üst yüz (−), alt yüz (+)", inside: "dıştaki alan içeride sıfırlanır", daily: "araba, uçak: içindekiler güvende" };
 
-function cizHepsi(ctx, w, h, kare) {
+export function ciz(ctx, w, h, kare) {
   const ad = kare.faz, p = kare.oynayanIlerleme ?? 1, d = durum(kare), i = kare.indeks;
-  ctx.save();
+  zemin(ctx, w, h, acilisOrani(kare));
   const girdi = i === 0 ? yumusat(pencere(p, 0, 0.5)) : 1; // setup: sahne belirir
   cizLevhalar(ctx, girdi);
   cizAlan(ctx, d);
-  cizKafes(ctx, girdi, d.ayrisma);
-  kat(ctx, girdi, () => {
+  cizKafes(ctx, girdi);
+  saydam(ctx, girdi, () => {
     algilayici(ctx, ACIK_X, CY, d.acik);
     algilayici(ctx, KAFES.cx, CY, d.kafes);
   });
@@ -270,28 +244,29 @@ function cizHepsi(ctx, w, h, kare) {
 
   // adlar
   const adA = i === 0 ? pencere(p, 0.4, 0.8) : 1;
-  etiket(ctx, "açıkta", ACIK_X, 290, { opaklik: adA, sinirW: w });
-  etiket(ctx, "kafeste", KAFES.cx, 290, { opaklik: adA, sinirW: w });
+  kart(ctx, "açıkta", ACIK_X, 270, { a: adA, w });
+  kart(ctx, "kafeste", KAFES.cx, 270, { a: adA, w });
   // alan durumu etiketleri
-  if (ad === "field") etiket(ctx, "alan var", ACIK_X, 82, { renk: MOR, opaklik: pencere(p, 0.5, 0.75), sinirW: w });
+  const sonen = 1 - pencere(p, 0, 0.1);
+  if (ad === "field") kart(ctx, "alan var", ACIK_X, 82, { renk: MOR, a: pencere(p, 0.5, 0.75), w });
+  if (ad === "rearrange") kart(ctx, "alan var", ACIK_X, 82, { renk: MOR, a: 1, w });
   if (ad === "inside" || ad === "daily") {
     const a = ad === "inside" ? pencere(p, 0.05, 0.3) : 1;
-    etiket(ctx, "alan var", ACIK_X, 82, { renk: MOR, opaklik: a, sinirW: w });
-    etiket(ctx, "içte alan yok", KAFES.cx, 82, { renk: etema.yesil, opaklik: a, sinirW: w });
+    kart(ctx, "alan var", ACIK_X, 82, { renk: MOR, a: 1, w });
+    kart(ctx, "içte alan yok", KAFES.cx, 82, { renk: TC.cizgi, a, w });
   }
-  if (ad === "rearrange") {
-    const a = pencere(p, 0.4, 0.7);
-    etiket(ctx, "(−)", KAFES.cx - KAFES.yari - 32, KAFES.y0 - 4, { renk: MAVI, opaklik: a, sinirW: w });
-    etiket(ctx, "(+)", KAFES.cx - KAFES.yari - 32, KAFES.y1 + 4, { renk: KIRMIZI, opaklik: a, sinirW: w });
+  if (ad === "rearrange" || ad === "inside") {
+    const a = ad === "rearrange" ? pencere(p, 0.4, 0.7) : sonen;
+    kart(ctx, "(−)", KAFES.cx - KAFES.yari - 32, KAFES.y0 - 4, { renk: MAVI, a, w });
+    kart(ctx, "(+)", KAFES.cx - KAFES.yari - 32, KAFES.y1 + 4, { renk: KIRMIZI, a, w });
   }
   // günlük kullanım örtüsü
-  if (ad === "daily") cizGunluk(ctx, yumusat(pencere(p, 0, 0.3)), w);
+  if (ad === "daily") cizGunluk(ctx, yumusat(pencere(p, 0, 0.3)), w, h);
 
   // evrenin tek mesajı
-  const mesaj = { setup: "iki özdeş algılayıcı: açıkta ve kafeste", field: "alan yükleri ayırır: topuz (−), yapraklar (+)",
-    rearrange: "kafeste üst yüz (−), alt yüz (+)", inside: "dıştaki alan içeride sıfırlanır", daily: "araba, uçak: içindekiler güvende" }[ad];
-  etiket(ctx, mesaj, w / 2, ad === "daily" ? 330 : 370, { opaklik: pencere(p, ad === "setup" ? 0.5 : 0.1, ad === "setup" ? 0.8 : 0.3), sinirW: w });
-  ctx.restore();
+  const my = (n) => (n === "daily" ? 330 : 370);
+  if (i > 0) { const o = fazlar[i - 1].name; kart(ctx, MESAJ[o], w / 2, my(o), { a: sonen, w }); }
+  kart(ctx, MESAJ[ad], w / 2, my(ad), { a: pencere(p, ad === "setup" ? 0.5 : 0.1, ad === "setup" ? 0.8 : 0.3), w });
 }
 
 export const model = { alanOnu, yukAyrismasi, icAlanOrani, algilayiciTepkisi, yaprakAcisi, durumAd, elektroskopYuku, kafesYuku };

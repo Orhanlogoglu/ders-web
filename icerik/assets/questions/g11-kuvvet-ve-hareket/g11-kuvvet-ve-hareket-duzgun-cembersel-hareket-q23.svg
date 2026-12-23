@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="400" fill="#FFFFFF"/>
+<g transform="rotate(90 330 200)"><ellipse cx="330" cy="116" rx="34" ry="78" fill="#DCE8F7" stroke="#151B26" stroke-width="3"/></g>
+<g transform="rotate(210 330 200)"><ellipse cx="330" cy="116" rx="34" ry="78" fill="#DCE8F7" stroke="#151B26" stroke-width="3"/></g>
+<g transform="rotate(330 330 200)"><ellipse cx="330" cy="116" rx="34" ry="78" fill="#DCE8F7" stroke="#151B26" stroke-width="3"/></g>
+<circle cx="330.0" cy="200.0" r="22" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<circle cx="484.0" cy="200.0" r="12" fill="#CC1F3A" stroke="#151B26" stroke-width="3"/>
+<text x="506.0" y="214.0" font-size="40" text-anchor="start" fill="#151B26">işaret</text>
+<path d="M 375.6 30.0 A 176 176 0 0 1 468.7 91.6" fill="none" stroke="#4A5464" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="474.2,99.1 469.5,77.5 454.4,89.3" fill="#4A5464"/>
+</svg>

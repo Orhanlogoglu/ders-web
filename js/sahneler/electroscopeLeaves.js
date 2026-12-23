@@ -3,11 +3,9 @@
 // yüklenir ve yapraklar açık kalır; sonra (+) çubuk yapraklardaki fazla elektronu topuza çekip yaprakları kapatır, (−) çubuk
 // yapraklarda daha çok elektron biriktirip daha çok açar. Yalnızca web: Swift karşılığı yok.
 // Şekil dili: FizikDers/Content/assets/g11-elektrik-elektroskop-yukleme.png.
-// Görünüş (Enerji ünitesi stili): cam fanus, yalıtkan tıkaç, metal çubuk, topuz, altın yapraklar (açıyla dönen ince levhalar)
-//   ve yüklü çubuk (cam ya da ebonit) 3B laboratuvarda (elektrik3d.js); yükler ve yazılar 2B üstte. WebGL yoksa aynı çizim 2B.
-import { yumusat, sinirla, pencere, karistir, alfaRenk, yazi as yaziHam, yuvarlakDikdortgen } from "../anim/cizim.js";
-import { etema, R3, R3E, katmanli, cubuk, metalKure, fanus, yaprak } from "../anim/elektrik3d.js";
-export { ekSahneKur } from "../anim/elektrik3d.js";
+// Görünüş: mavi teknik çizim + tebeşir (anim/teknikCizim.js, 2026-12-23); cisimler 2B. Model, evreler ve sayılar değişmedi.
+import { yumusat, sinirla, pencere, karistir } from "../anim/cizim.js";
+import { TC, zemin, acilisOrani, kalem, yaz, saydam, alfaRenk, tebesirCiz, yukIsareti, kutu, pano, evre } from "../anim/teknikCizim.js";
 
 export const fazlar = [
   { name: "neutral", duration: 2 },
@@ -70,23 +68,10 @@ export function aciDegisimi(ad, p) {
 }
 
 // ---------- Çizim ----------
-const MAVI = etema.guney, KIRMIZI = etema.kuzey, GRI = "#6B7482", GRI_ACIK = "#F4F6F8", KAHVE = "#A65A00";
-const yazi = (ctx, m, x, y, s = {}) => yaziHam(ctx, m, x, y, { renk: etema.yazi, ...s });
-let K = null; // katmanli() geçişi: K.govde(3B, 2B) cisimler, K.ust üst katman
 const TAM = Math.PI * 2;
-const CX = 230, KNOB_Y = 190, KNOB_R = 34, PIVOT_Y = 300, YAPRAK_L = 70, KUTU = { x: 140, y: 256, w: 180, h: 130 };
+const CX = 230, KNOB_Y = 190, KNOB_R = 34, PIVOT_Y = 300, YAPRAK_L = 70, KUTU = { x: 118, y: 256, w: 224, h: 130 };
 
-function yuk(ctx, x, y, isaret, alfa = 1, r = 7) {
-  if (!(alfa > 0) || !K.ust) return;
-  ctx.save(); ctx.globalAlpha *= alfa;
-  const c = isaret > 0 ? KIRMIZI : MAVI;
-  ctx.beginPath(); ctx.arc(x, y, r, 0, TAM); ctx.fillStyle = "#FFFFFF"; ctx.fill(); ctx.fillStyle = alfaRenk(c, 0.14); ctx.fill();
-  ctx.strokeStyle = c; ctx.lineWidth = 2; ctx.stroke();
-  ctx.beginPath(); ctx.moveTo(x - r * 0.5, y); ctx.lineTo(x + r * 0.5, y);
-  if (isaret > 0) { ctx.moveTo(x, y - r * 0.5); ctx.lineTo(x, y + r * 0.5); }
-  ctx.lineCap = "round"; ctx.stroke();
-  ctx.restore();
-}
+const yuk = (ctx, x, y, isaret, alfa = 1, r = 7) => yukIsareti(ctx, x, y, isaret, r, alfa);
 /** n adet yük: i. yuvanın saydamlığı sinirla(n − i). */
 const yukler = (ctx, yuvalar, n, isaret, r = 7) => yuvalar.forEach((s, i) => yuk(ctx, s[0], s[1], isaret, sinirla(n - i), r));
 
@@ -94,44 +79,40 @@ const KNOB_YUVA = [0, 2, 4, 1, 3, 5].map((i) => [CX + 20 * Math.cos(-Math.PI / 2
 
 function elektroskopCiz(ctx, s) {
   const th = s.aci * Math.PI / 180, sn = Math.sin(th), cs = Math.cos(th);
-  K.govde((g, a) => {
-    fanus(g, KUTU.x, KUTU.y, KUTU.w, KUTU.h, { a });
-    g.sil(CX, (KNOB_Y + PIVOT_Y) / 2, 0, 3.4, PIVOT_Y - KNOB_Y, R3.celik, a, .9);
-    g.top(CX, PIVOT_Y, 0, 4.2, R3.celik, a, .9);
-    for (const y of [-1, 1]) yaprak(g, CX, PIVOT_Y, YAPRAK_L, th, y, { a });
-    metalKure(g, CX, KNOB_Y, KNOB_R, { a, renk: 0xc8d6dd });
-  }, () => {
-    // kutu ve yalıtkan tıkaç
-    yuvarlakDikdortgen(ctx, KUTU.x, KUTU.y, KUTU.w, KUTU.h, 16); ctx.fillStyle = GRI_ACIK; ctx.fill(); ctx.strokeStyle = GRI; ctx.lineWidth = 3; ctx.stroke();
-    yuvarlakDikdortgen(ctx, CX - 34, KUTU.y - 14, 68, 22, 6); ctx.fillStyle = "#707688"; ctx.fill();
-    // çubuk ve yapraklar
-    ctx.strokeStyle = "#151B26"; ctx.lineWidth = 6; ctx.lineCap = "round";
-    ctx.beginPath(); ctx.moveTo(CX, KNOB_Y + KNOB_R); ctx.lineTo(CX, PIVOT_Y); ctx.stroke();
-    ctx.strokeStyle = KAHVE; ctx.lineWidth = 7;
-    for (const y of [-1, 1]) { ctx.beginPath(); ctx.moveTo(CX, PIVOT_Y); ctx.lineTo(CX + y * YAPRAK_L * sn, PIVOT_Y + YAPRAK_L * cs); ctx.stroke(); }
-    // topuz
-    ctx.beginPath(); ctx.arc(CX, KNOB_Y, KNOB_R, 0, TAM); ctx.fillStyle = "#C9CED6"; ctx.fill(); ctx.strokeStyle = "#151B26"; ctx.lineWidth = 4; ctx.stroke();
-  });
+  // fanus ve yalıtkan tıkaç
+  pano(ctx, KUTU.x, KUTU.y, KUTU.w, KUTU.h, 16);
+  kalem(ctx, [[KUTU.x + 12, KUTU.y + 18], [KUTU.x + 12, KUTU.y + KUTU.h - 22]], alfaRenk(TC.cizgi, 0.35), 2);
+  kutu(ctx, CX - 34, KUTU.y - 14, 68, 22, { r: 6, renk: TC.soluk, dolgu: alfaRenk(TC.soluk, 0.45) });
+  // çubuk
+  kalem(ctx, [[CX, KNOB_Y + KNOB_R], [CX, PIVOT_Y]], TC.cizgi, 5);
+  // yapraklar: kapalıyken de iki ince levha olarak görünür
+  for (const y of [-1, 1]) {
+    ctx.beginPath(); ctx.moveTo(CX, PIVOT_Y);
+    ctx.lineTo(CX + y * (YAPRAK_L * sn + 3.5 * cs), PIVOT_Y + YAPRAK_L * cs - 3.5 * sn);
+    ctx.lineTo(CX + y * (YAPRAK_L * sn + 0.5 * cs), PIVOT_Y + YAPRAK_L * cs - 0.5 * sn);
+    ctx.closePath(); ctx.fillStyle = TC.konum; ctx.fill(); tebesirCiz(ctx, TC.konum, 3);
+  }
+  // topuz
+  ctx.beginPath(); ctx.arc(CX, KNOB_Y, KNOB_R, 0, TAM); ctx.fillStyle = TC.kart; ctx.fill(); ctx.fillStyle = alfaRenk(TC.cizgi, 0.1); ctx.fill(); tebesirCiz(ctx, TC.cizgi, 2.6);
   // yükler: yaprak yükü (her yaprakta yarısı), topuz yükü
   const yaprakN = Math.abs(s.yaprak) / 2, yaprakIsaret = s.yaprak > 0 ? -1 : +1; // elektron fazlası → (−)
   for (const y of [-1, 1]) {
-    const yuva = [0.3, 0.52, 0.74, 0.96].map((f) => [CX + y * (f * YAPRAK_L * sn + 14 * cs), PIVOT_Y + f * YAPRAK_L * cs - 14 * sn]);
+    const yuva = [0.3, 0.52, 0.74, 0.96].map((f) => [CX + y * (f * YAPRAK_L * sn + 15 * cs), PIVOT_Y + f * YAPRAK_L * cs - 15 * sn]);
     yukler(ctx, yuva, yaprakN, yaprakIsaret);
   }
   yukler(ctx, KNOB_YUVA, Math.abs(s.topuz), s.topuz > 0 ? -1 : +1, 8);
 }
 
-function cubukCiz(ctx, s, gorunur, isaret, elektronAkisi) {
+/** Yüklü çubuk. alfa: işaret değişirken yumuşak belirme. */
+function cubukCiz(ctx, s, isaret, elektronAkisi) {
   const alt = KNOB_Y - KNOB_R - 116 * s.d, ust = alt - 66;
   if (alt < 6) return; // çizim dışı
-  const c = isaret > 0 ? KIRMIZI : MAVI;
-  // (+) çubuk cam (ipeğe sürtülmüş), (−) çubuk ebonit
-  K.govde((g, a) => cubuk(g, CX, ust + 20, CX, alt - 20, { r: 20, cam: isaret > 0, a }), () => {
-    yuvarlakDikdortgen(ctx, CX - 20, ust, 40, 66, 10); ctx.fillStyle = alfaRenk(c, 0.13); ctx.fill(); ctx.strokeStyle = c; ctx.lineWidth = 3; ctx.stroke();
+  const c = isaret > 0 ? TC.kuvvet : TC.hiz;
+  saydam(ctx, sinirla((alt - 6) / 40), () => {
+    kutu(ctx, CX - 20, ust, 40, 66, { r: 14, renk: c, dolgu: alfaRenk(c, 0.14) });
+    for (const dy of [20, 46]) yuk(ctx, CX, ust + dy, isaret, 1, 9);
+    yaz(ctx, isaret > 0 ? "(+) çubuk" : "(−) çubuk", CX + 32, Math.max((ust + alt) / 2, 20), { renk: TC.soluk });
   });
-  for (const dy of [20, 46]) yuk(ctx, CX, ust + dy, isaret, 1, 9);
-  const m = isaret > 0 ? "(+) çubuk" : "(−) çubuk";
-  if ((ust + alt) / 2 > 24 && K.ust) yazi(ctx, m, CX + 32, (ust + alt) / 2, { renk: etema.ikincil, taban: "middle" });
   // dokunma: elektronlar çubuktan topuza geçer
   for (let j = 0; j < 3; j++) {
     const u = pencere(elektronAkisi, j * 0.2, j * 0.2 + 0.5);
@@ -139,27 +120,24 @@ function cubukCiz(ctx, s, gorunur, isaret, elektronAkisi) {
   }
 }
 
-export function ciz(ctx, w, h, kare, baslangic, ortam, alan, lab) {
+export function ciz(ctx, w, h, kare) {
   const s = durum(kare);
   const ad = kare.faz;
-  ctx.save();
-  const bg = ctx.createLinearGradient(w / 2, 0, w / 2, h); bg.addColorStop(0, etema.ust); bg.addColorStop(1, etema.alt);
-  ctx.fillStyle = bg; ctx.fillRect(0, 0, w, h);
-  const cubukVar = kare.basladi("approach");
-  katmanli(ctx, lab, (k) => {
-    K = k;
-    elektroskopCiz(ctx, s);
-    if (cubukVar) cubukCiz(ctx, s, true, s.isaret, s.aktar);
-  });
-  // durum kartı (sağ)
-  const yuklu = s.E0 > 0.5;
-  yazi(ctx, yuklu ? "Elektroskop: (−)" : "Elektroskop: nötr", 380, 80, { kalin: true, renk: yuklu ? MAVI : etema.yazi, taban: "middle" });
-  yazi(ctx, "Yaprak açısı", 380, 150, { renk: etema.ikincil, taban: "middle" });
+  zemin(ctx, w, h, acilisOrani(kare));
+  elektroskopCiz(ctx, s);
+  if (kare.basladi("approach")) cubukCiz(ctx, s, s.isaret, s.aktar);
+  // durum panosu (sağ)
   const p = kare.oynayanIlerleme ?? 1;
+  const yuklu = s.E0 > 0.5;
+  pano(ctx, 366, 58, 205, 190);
+  yaz(ctx, "Elektroskop:", 380, 84, { ag: 700 });
+  yaz(ctx, yuklu ? "(−) yüklü" : "nötr", 380, 112, { ag: 800, renk: yuklu ? TC.hiz : TC.cizgi });
+  yaz(ctx, "Yaprak açısı", 380, 158, { renk: TC.soluk });
   const degisim = ad === "neutral" ? "değişmedi" : aciDegisimi(ad, p);
-  const renk = degisim === "arttı" ? KIRMIZI : degisim === "azaldı" ? MAVI : etema.ikincil;
   const ok = degisim === "arttı" ? " ▲" : degisim === "azaldı" ? " ▼" : "";
-  if (ad === "neutral") yazi(ctx, "yapraklar kapalı", 380, 185, { kalin: true, renk: etema.ikincil, taban: "middle" });
-  else yazi(ctx, degisim + ok, 380, 185, { kalin: true, renk, taban: "middle" });
-  ctx.restore();
+  if (ad === "neutral") yaz(ctx, "kapalı", 380, 188, { ag: 800, renk: TC.konum });
+  else yaz(ctx, degisim + ok, 380, 188, { ag: 800, renk: degisim === "değişmedi" ? TC.soluk : TC.konum });
+  // yaprak açısı göstergesi
+  const th = s.aci * Math.PI / 180;
+  for (const y of [-1, 1]) kalem(ctx, [[470, 208], [470 + y * 34 * Math.sin(th), 208 + 34 * Math.cos(th)]], TC.konum, 3);
 }
