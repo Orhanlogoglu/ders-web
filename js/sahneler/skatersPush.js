@@ -1,7 +1,12 @@
 // `skatersPush` sahnesi (11. sınıf, Newton'ın Hareket Yasaları): buzda birbirini iten iki patenci (3. yasa, 2. yasa).
 // Swift: FizikKit/.../Animations/SkatersPush.swift (model) + FizikDers/.../Views/Animations/SkatersPushView.swift (çizim).
-import { ok as okCiz, nicelikTR } from "../anim/cizim.js";
-import { R, pencere, sirali, yumusat, yaz, olc, daire, yumusakGolge, buzPisti, patenKolEgik, yansima } from "./_kuvvet.js";
+// Görsel stil: mavi teknik çizim (anim/teknikCizim.js, 2026-12-23); model, evreler ve sayılar değişmedi.
+import { nicelikTR } from "../anim/cizim.js";
+import { TC, zemin, kalem, ok as tcOk, alfaRenk, tebesir, tebesirCiz } from "../anim/teknikCizim.js";
+// Yazı tebeşir dokulu: renk desene çevrilir.
+const yaz = (c, metin, x, y, sec = {}) => duzYaz(c, metin, x, y, { ...sec, renk: tebesir(c, sec.renk ?? TC.cizgi, "yazi") });
+const okCiz = (c, x0, y0, x1, y1, { renk = TC.kuvvet, kalinlik = 4 } = {}) => tcOk(c, x0, y0, x1, y1, renk, kalinlik * 0.8);
+import { pencere, sirali, yumusat, yaz as duzYaz, olc, daire, patenKolEgik, grupCiz } from "./_kuvvet.js";
 
 // ---------- Model (SkatersPush.swift) ----------
 const KUTLE = { a: 60, b: 30 }, YON = { a: -1, b: 1 }, TEMAS_KUVVETI = 120, TEMAS_SURESI = 0.5, KAYMA_SURESI = 1, OYNATMA = 0.25;
@@ -40,7 +45,7 @@ function durum(kare) {
 }
 
 // ---------- Çizim (SkatersPushView.swift) ----------
-const C = { kuvvet: R.kuvvet, hiz: R.hiz, ivme: R.ivme, ink: R.ink, ikincil: R.ikincilYazi, hale: R.hale, uzakta: "#FFFFFF" };
+const C = { kuvvet: TC.kuvvet, hiz: TC.hiz, ivme: TC.ivme, ink: TC.cizgi, ikincil: TC.soluk, uzakta: TC.cisim };
 const KENAR_X = 12, KENAR_Y = 10, YAZI_ARA = 6, KUYRUK_ARA = 3, TAHTA_YUK = 34, TAHTA_ARA = 8, YANSIMA_DER = 20, NOKTA_YARI = 6, CAPRAZ_YARI = 18;
 const N_METRE = 0.01, A_METRE = 0.35, V_METRE = 1.0, KUVVET_SERIDI = 0.62, IVME_SERIDI = 0.46, HIZ_SERIDI = 0.30;
 const BIRIM_BOY = 152, B_ORAN = 0.8, GEVSEK_ERISIM = 0.5, GEVSEK_EGIM = 52, AVUC_KAYMA = 4, BAS_X = 5;
@@ -113,22 +118,22 @@ export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
   const posel = { armReach: erisim, kneeBend: 0.4, lean: 0 };
 
   // Pist
-  buzPisti(ctx, w, h, buzUstY);
+  zemin(ctx, w, h);
+  kalem(ctx, [[KENAR_X, zeminY], [w - KENAR_X, zeminY]], TC.cizgi, 2); // buz yüzeyi
+  for (let x = KENAR_X + 8; x < w - KENAR_X; x += 16) kalem(ctx, [[x, zeminY + 2], [x - 6, zeminY + 8]], alfaRenk(TC.cizgi, 0.35), 1);
 
   // Tablo
   ctx.beginPath(); ctx.moveTo(KENAR_X, cizgiY); ctx.lineTo(w - KENAR_X, cizgiY);
-  ctx.strokeStyle = "rgba(91,100,112,0.4)"; ctx.lineWidth = 1; ctx.lineCap = "butt"; ctx.stroke();
+  ctx.lineCap = "butt"; tebesirCiz(ctx, alfaRenk(TC.cizgi, 0.4), 1);
   tablo(ctx, w, tabloUst, satirAdim, d, rowFont);
 
   // Patenciler
   if (gor > 0) {
-    yansima(ctx, zeminY, Math.max(cizgiY - zeminY - 1, 0), 0.18 * gor, () => {
-      for (let i = 0; i < 2; i++) patenKolEgik(ctx, ayak[i], zeminY, boylar[i], bakislar[i], posel, egimler[i]);
+    // Silüetler teknik çizimde tek renk: ayrı katmanda çizilip beyaza boyanır.
+    grupCiz(ctx, 0, 0, w, h, gor, 0, (c) => {
+      for (let i = 0; i < 2; i++) patenKolEgik(c, ayak[i], zeminY, boylar[i], bakislar[i], posel, egimler[i]);
+      c.globalCompositeOperation = "source-in"; c.fillStyle = tebesir(c, TC.soluk, "yazi"); c.fillRect(0, 0, w, h);
     });
-    ctx.save(); ctx.globalAlpha = gor;
-    for (let i = 0; i < 2; i++) yumusakGolge(ctx, ayak[i], zeminY + 1, 0.45 * boylar[i], 0.046 * boylar[i]);
-    for (let i = 0; i < 2; i++) patenKolEgik(ctx, ayak[i], zeminY, boylar[i], bakislar[i], posel, egimler[i]);
-    ctx.restore();
   }
 
   // Oklar
@@ -214,7 +219,7 @@ function capraz(c, m, yari, ilerleme, renk, opak) {
     const g = yumusat(Math.min(Math.max(ilerleme * 2 - k, 0), 1));
     if (!(g > 0)) return;
     c.beginPath(); c.moveTo(a[0], a[1]); c.lineTo(a[0] + (b[0] - a[0]) * g, a[1] + (b[1] - a[1]) * g);
-    c.strokeStyle = renk; c.lineWidth = 5; c.lineCap = "round"; c.stroke();
+    c.lineCap = "round"; tebesirCiz(c, renk, 5);
   });
   c.restore();
 }
@@ -261,7 +266,7 @@ function tablo(c, w, ust, adim, d, rowFont) {
     const ust2 = satirY(1) - adim / 2 + 3, alt2 = satirY(2) + adim / 2 - 3;
     c.save(); c.globalAlpha = notGos;
     c.beginPath(); c.moveTo(ayracX + ayracGen, ust2); c.lineTo(ayracX, ust2); c.lineTo(ayracX, alt2); c.lineTo(ayracX + ayracGen, alt2);
-    c.strokeStyle = C.ikincil; c.lineWidth = 2; c.lineCap = "round"; c.lineJoin = "round"; c.stroke();
+    c.lineCap = "round"; c.lineJoin = "round"; tebesirCiz(c, C.ikincil, 2);
     c.restore();
     NOT.forEach((k, i) => yaz(c, k, ayracX - ar[0], satirY(1 + i), { kalin: false, renk: C.ikincil, bag: [1, 0.5], opaklik: notGos }));
   }
@@ -274,8 +279,8 @@ function tablo(c, w, ust, adim, d, rowFont) {
     if ((r === 0 || r === 3) && vurgu > 0) {
       const x = oranX - gen / 2 - 8, yy = y - adim / 2 + 1, ww = gen + 16, hh = adim - 2;
       c.save(); c.globalAlpha = g * vurgu;
-      c.beginPath(); c.roundRect(x, yy, ww, hh, 8); c.fillStyle = "rgba(42,49,59,0.08)"; c.fill();
-      c.strokeStyle = "rgba(42,49,59,0.7)"; c.lineWidth = 1.5; c.stroke();
+      c.beginPath(); c.roundRect(x, yy, ww, hh, 8); c.fillStyle = alfaRenk(TC.cizgi, 0.1); c.fill();
+      tebesirCiz(c, alfaRenk(TC.cizgi, 0.7), 1.5);
       c.restore();
     }
     yaz(c, m, oranX, y, { kalin: false, agirlik: 800, renk: C.ink, opaklik: g });

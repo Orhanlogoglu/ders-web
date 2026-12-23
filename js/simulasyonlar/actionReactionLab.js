@@ -167,7 +167,7 @@ export function ciz(ctx, w, h, durum) {
   if (y.durumu === "kosuyor" && gecen(y, d) >= SON) {
     y.durumu = "bitti";
     const b = gorevi(d);
-    if (b) dene(y.oyun, basarili(b, y.m, y.F), `Hız: A ${sayiTR(hiz(y.m.A, TEMAS), 2)}, B ${sayiTR(hiz(y.m.B, TEMAS), 2)} m/s`);
+    if (b) dene(y.oyun, basarili(b, y.m, y.F), `Sonuç: A ${sayiTR(hiz(y.m.A, TEMAS), 2)}, B ${sayiTR(hiz(y.m.B, TEMAS), 2)}. Tekrar!`);
     durum.ata("son", (d.son ?? 0) + 1);
   }
   const t = y.durumu === "hazir" ? 0 : y.durumu === "bitti" ? SON : gecen(y, d);

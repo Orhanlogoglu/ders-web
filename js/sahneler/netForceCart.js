@@ -1,7 +1,12 @@
 // `netForceCart` sahnesi (11. sınıf, Newton'ın Hareket Yasaları): sürtünmesiz rayda üç araba; 2 s sabit hız, 2 s net kuvvet.
 // Swift: FizikKit/.../Animations/NetForceCart.swift (model) + FizikDers/.../Views/Animations/NetForceCartView.swift (çizim).
-import { ok as okCiz, nicelikTR } from "../anim/cizim.js";
-import { R, pencere, yumusat, yaz, olc, labZemin, ray, araba, arabaUstu, grupCiz } from "./_kuvvet.js";
+// Görsel stil: mavi teknik çizim (anim/teknikCizim.js, 2026-12-23); model, evreler ve sayılar değişmedi.
+import { nicelikTR } from "../anim/cizim.js";
+import { TC, zemin, kalem, ok as tcOk, taraliBlok, kutu, alfaRenk, tebesir, tebesirCiz } from "../anim/teknikCizim.js";
+// Yazı tebeşir dokulu: renk desene çevrilir.
+const yaz = (c, metin, x, y, sec = {}) => duzYaz(c, metin, x, y, { ...sec, renk: tebesir(c, sec.renk ?? TC.cizgi, "yazi") });
+const okCiz = (c, x0, y0, x1, y1, { renk = TC.kuvvet, kalinlik = 4 } = {}) => tcOk(c, x0, y0, x1, y1, renk, kalinlik * 0.8);
+import { pencere, yumusat, yaz as duzYaz, olc, arabaUstu, grupCiz } from "./_kuvvet.js";
 
 // ---------- Model (NetForceCart.swift) ----------
 const V0 = 2, ARALIK = 1, SABIT_SURE = 2, ITME_SURESI = 2, KUVVET_GIRIS = 0.5, SERIT_GIRIS = 0.5, OK_SONME = 0.3;
@@ -41,7 +46,7 @@ function durum(kare) {
 }
 
 // ---------- Çizim (NetForceCartView.swift) ----------
-const C = { hiz: R.hiz, ivme: R.ivme, kuvvet: R.kuvvet, ink: R.ink, ikincil: R.ikincilYazi, izOpak: 0.45 };
+const C = { hiz: TC.hiz, ivme: TC.ivme, kuvvet: TC.kuvvet, ink: TC.cizgi, ikincil: TC.soluk, izOpak: 0.45 };
 const KENAR = 12, DIKEY_KENAR = 6, OK_ZAMANI = 0.45, IVME_OLCEK = 1.2, KUVVET_OLCEK = 0.9;
 const YAZI_ARA = 6, KUTLE_ARA = 7, KUVVET_KAYMA = 1, TAMPON = 11, TAMPON_ARA = 4, RAY_YUK = 15, EK_TOPUZ = 2.6;
 const OK_YARI_YUK = 2.6 * 4 + 2.5, ARABA_ARA = 8, SATIR_ARA = 28, IZ_ARA = 3, IZ_YUK = 7, IZ_YARI = 5, IZ_KALINLIK = 3, MIN_SERIT_ARA = 2, MAKS_SERIT_ARA = 40, PARLAMA = 0.35;
@@ -53,9 +58,22 @@ function satirlar(rayUst, ekKutle) {
   return { govde: arabaUstu(rayUst) + GOVDE / 2, hiz: hizY, ivme: hizY - SATIR_ARA };
 }
 
+function ray(c, x0, x1, y, { tikX = [], buyukTikX = [] } = {}) {
+  kalem(c, [[x0, y], [x1, y]], TC.cizgi, 2.2); kalem(c, [[x0, y + RAY_YUK], [x1, y + RAY_YUK]], alfaRenk(TC.cizgi, 0.45), 1);
+  for (const [l, boy] of [[tikX, 7], [buyukTikX, 12]]) for (const x of l) if (x > x0 && x < x1) kalem(c, [[x, y], [x, y + boy]], TC.soluk, 1.2);
+  for (const x of [x0, x1 - 7]) taraliBlok(c, x, y - 12, 7, 12 + RAY_YUK);
+}
+
+/** Araba: gövde 74×15, iki tekerlek; ekKutle: üstte ikinci kütle. Ölçüler _kuvvet.arabaUstu ile aynı. */
+function araba(c, cx, y, { ekKutle = false } = {}) {
+  if (ekKutle) kutu(c, cx - 27, y - 30, 54, 9, { r: 1.5, renk: TC.konum, dolgu: alfaRenk(TC.konum, 0.3), kal: 1.4 });
+  kutu(c, cx - 37, y - 21, 74, 15, { r: 3, kal: 1.8 });
+  for (const wx of [-24, 24]) { c.beginPath(); c.arc(cx + wx, y - 5.5, 5.5, 0, 7); c.fillStyle = TC.alt; c.fill(); tebesirCiz(c, TC.cizgi, 1.6); }
+}
+
 export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
   const d = durum(kare);
-  labZemin(ctx, 0, 0, w, h);
+  zemin(ctx, w, h);
   const sol = KENAR, sag = w - KENAR, rayIcSag = sag - TAMPON - TAMPON_ARA;
   const yazGen = (m) => olc(ctx, m).g;
   const kutleMetin = arabalar.map((a) => nicelikTR(a.kutle, "kg", 1));

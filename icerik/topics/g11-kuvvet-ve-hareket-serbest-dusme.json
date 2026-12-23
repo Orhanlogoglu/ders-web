@@ -64,37 +64,6 @@
       ]
     },
     {
-      "type": "animation",
-      "title": "Düşen topun stroboskop görüntüsü",
-      "scene": "freeFallStrobe",
-      "beats": [
-        {
-          "phase": "setup",
-          "caption": "Top durgun hâlden bırakılacak (*v*₀ = 0); hava direnci önemsenmiyor. Görüntüsü her 1 s'de bir kaydedilecek."
-        },
-        {
-          "phase": "drop",
-          "caption": "Top düşerken her 1 s'de bir görüntüsü yerinde kalır. Görüntülerin arası açılıyor: top hızlanıyor."
-        },
-        {
-          "phase": "velocity",
-          "caption": "Hız oku her aralıkta aynı miktarda uzar: hız her 1 s'de 10 m/s artar."
-        },
-        {
-          "phase": "slope",
-          "caption": "Hız–zaman grafiği bir doğrudur. Eğimi ivmedir: 10 m/s / 1 s = 10 m/s²; ivme sabit ve *g*'ye eşit."
-        },
-        {
-          "phase": "distances",
-          "caption": "Ardışık 1 s'lerde alınan yollar 5 m, 15 m, 25 m, 35 m: top her aralıkta daha çok yol alır."
-        },
-        {
-          "phase": "ratio",
-          "caption": "Durgun hâlden bırakılan cisimde yollar 1 : 3 : 5 : 7 oranında artar; bu düzen ivmenin sabit olduğunu gösterir."
-        }
-      ]
-    },
-    {
       "type": "formula",
       "title": "Bırakılan cisim",
       "formula": "*v* = *g*·*t*",
@@ -130,7 +99,7 @@
         },
         {
           "phase": "position",
-          "caption": "Konum düşülen yüksekliğe eşit; noktalar görüntülerin konumları. Eğri giderek dikleşir: top hızlanıyor."
+          "caption": "Konum düşülen yüksekliğe eşit; eğri dikleşir: top hızlanıyor. Ardışık 1 s'lerde yollar 5 m, 15 m, 25 m: oran 1 : 3 : 5."
         },
         {
           "phase": "acceleration",
@@ -143,7 +112,33 @@
       "type": "imageText",
       "title": "Üç durum, tek ivme",
       "image": "g11-kuvvet-ve-hareket-serbest-dusme-uc-durum.png",
-      "body": "Üç durumda da ivme aşağı yönlü ve büyüklüğü *g*: turuncu ivme okları aynı.\n\nDeğişen yalnızca ilk hız; mavi hız okları farklı.\n\nGörüntüler 0,6 s arayla; hava direnci önemsenmiyor."
+      "body": "Üç durumda da ivme aşağı yönlü ve büyüklüğü *g*: turuncu ivme okları aynı.\n\nDeğişen yalnızca ilk hız; mavi hız okları farklı.\n\nGörüntüler 0,6 s arayla; hava direnci önemsenmiyor.",
+      "webScene": {
+        "scene": "throwGraphs",
+        "beats": [
+          {
+            "phase": "setup",
+            "caption": "Üç top, üç farklı ilk hız; hava direnci yok. Aşağı yön + seçildi, konum atıldığı noktadan ölçülür."
+          },
+          {
+            "phase": "asagi",
+            "caption": "**Aşağı atılan:** 40 m'den 10 m/s ile. Hız her 1 s'de 10 m/s artar; 2 s'de 30 m/s ile yere varır."
+          },
+          {
+            "phase": "yukari",
+            "caption": "**Yukarı atılan:** yerden 20 m/s ile. Hız 2 s'de sıfırlanır, tepe 20 m'dedir. İniş de 2 s sürer; top 20 m/s ile döner."
+          },
+          {
+            "phase": "kule",
+            "caption": "**Yüksekten yukarı atılan:** 40 m'den 10 m/s ile. 1 s'de tepede, 2 s'de atıldığı yerde; 4 s'de 30 m/s ile yerde."
+          },
+          {
+            "phase": "compare",
+            "caption": "Üç hız doğrusu paralel: değişen yalnız ilk hız. Eğim, yani ivme, üçünde de *g* = 10 m/s²; tepede de aynı."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",

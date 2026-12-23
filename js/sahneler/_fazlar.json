@@ -2307,5 +2307,80 @@
     "startKeys" : [
 
     ]
+  },
+  "inertiaExamples" : {
+    "phases" : [
+      {
+        "duration" : 3.5,
+        "name" : "busStop"
+      },
+      {
+        "duration" : 3.5,
+        "name" : "busStart"
+      },
+      {
+        "duration" : 3,
+        "name" : "tablecloth"
+      },
+      {
+        "duration" : 3.5,
+        "name" : "umbrella"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "freeBodyPlanes" : {
+    "phases" : [
+      {
+        "duration" : 1.5,
+        "name" : "setup"
+      },
+      {
+        "duration" : 4,
+        "name" : "horizontal"
+      },
+      {
+        "duration" : 3.5,
+        "name" : "incline"
+      },
+      {
+        "duration" : 3,
+        "name" : "components"
+      },
+      {
+        "duration" : 4,
+        "name" : "vertical"
+      }
+    ],
+    "startKeys" : [
+
+    ]
+  },
+  "throwGraphs" : {
+    "phases" : [
+      {
+        "duration" : 1.6,
+        "name" : "setup"
+      },
+      {
+        "duration" : 4.5,
+        "name" : "asagi"
+      },
+      {
+        "duration" : 6.5,
+        "name" : "yukari"
+      },
+      {
+        "duration" : 6.5,
+        "name" : "kule"
+      },
+      {
+        "duration" : 4.2,
+        "name" : "compare"
+      }
+    ],
+    "startKeys" : []
   }
 }

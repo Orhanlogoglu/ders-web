@@ -51,6 +51,18 @@
       "body": "İbni Sina (980–1037), Kitâbü'ş-Şifâ adlı eserinde fırlatılan cisimlerin hareketini tartıştı.\n\nOna göre fırlatan, cisme “meyl” adını verdiği bir eğilim kazandırır; cisim bu eğilimle hareketini sürdürür. Direnç olmasa bu eğilimin azalmayacağını savundu.\n\nBu fikir, yüzyıllar sonra Newton'ın eylemsizlik yasasında kesinleşti."
     },
     {
+      "type": "steps",
+      "title": "Newton'ın üç yasası",
+      "steps": [
+        "**1. yasa (eylemsizlik):** net kuvvet sıfırsa duran cisim durur, hareket eden cisim sabit hızla gider.",
+        "**2. yasa (temel yasa):** net kuvvet, kütle ile ivmenin çarpımıdır; ivme net kuvvetle aynı yöndedir.",
+        "**3. yasa (etki-tepki):** A, B'ye kuvvet uygularsa B de A'ya eşit büyüklükte, zıt yönde kuvvet uygular.",
+        "**Ani fren:** yolcular eylemsizlikle hareketlerini sürdürdüğü için öne savrulur.",
+        "**Dolu araba:** kütlesi büyük olduğundan aynı kuvvetle daha küçük ivme kazanır.",
+        "**Duvarı itmek:** duvar da kaykaydakini eşit büyüklükte, zıt yönde iter."
+      ]
+    },
+    {
       "type": "animation",
       "title": "Eylemsizlik: hava masası ve pürüzlü yüzey",
       "scene": "inertia",
@@ -100,6 +112,51 @@
     },
     {
       "type": "steps",
+      "title": "Eylemsizlik: günlük örnekler",
+      "steps": [
+        "**Ani fren:** ayaklar otobüsle durur; gövde hareketini sürdürmek ister, yolcu öne yatar.",
+        "**Ani kalkış:** ayaklar otobüsle ilerler; gövde durgunluğunu korumak ister, yolcu geriye yatar.",
+        "**Masa örtüsü:** hızla çekilen örtü üstündekilere çok kısa süre kuvvet uygular; eşyalar neredeyse yerinde kalır.",
+        "**Islak şemsiye:** dönen şemsiye aniden durdurulunca damlalar hareketini sürdürür ve sıçrar."
+      ],
+      "webScene": {
+        "scene": "inertiaExamples",
+        "beats": [
+          {
+            "phase": "busStop",
+            "caption": "Otobüs aniden durur: ayaklar otobüsle durur, gövde eylemsizlikle ileri gitmeyi sürdürür."
+          },
+          {
+            "phase": "busStart",
+            "caption": "Otobüs aniden kalkar: ayaklar ileri gider, gövde yerinde kalmak ister; yolcu geriye yatar."
+          },
+          {
+            "phase": "tablecloth",
+            "caption": "Örtü hızla çekilir: sürtünme çok kısa etkir, bardak ve tabak neredeyse yerinde kalır."
+          },
+          {
+            "phase": "umbrella",
+            "caption": "Dönen ıslak şemsiye aniden durdurulur: damlalar teğet doğrultuda yoluna devam eder."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "formula",
+      "title": "Dinamiğin temel yasası",
+      "formula": "**F**ₙₑₜ = *m*·**a**",
+      "notes": [
+        "**F**ₙₑₜ: net kuvvet (N)",
+        "*m*: kütle (kg)",
+        "**a**: ivme (m/s²)",
+        "1 N = 1 kg·m/s²",
+        "Net kuvvet sıfırsa ivme de sıfırdır; birinci yasa bu bağıntının özel durumudur.",
+        "Kuvvet ve ivme vektördür; ivme her zaman net kuvvetle aynı yöndedir."
+      ]
+    },
+    {
+      "type": "steps",
       "title": "Hatırlayalım: ivme",
       "recallFrom": [
         "g10-kuvvet-ve-hareket-bir-boyutta-sabit-ivmeli-hareket"
@@ -121,6 +178,21 @@
         "**Değişkenler:** bağımsız: net kuvvet ya da kütle; bağımlı: ivme; sabit: ray ve ölçüm yöntemi.",
         "**Beklenen sonuç:** ivme net kuvvetle doğru, kütleyle ters orantılıdır."
       ]
+    },
+    {
+      "type": "steps",
+      "title": "Sıra sizde: araba ve kanca",
+      "lead": "Ağırlık disklerini kancaya, kütle bloklarını arabaya sürükleyin. İvmeyi önce hesaplayın, sonra bırakın.",
+      "steps": [
+        "**Sistem:** araba, üstündeki yükler ve kancadaki diskler birlikte, aynı büyüklükte ivmeyle hızlanır.",
+        "**İvme:** *a* = *m*ₖ·*g* / (*M* + *m*ₖ); *m*ₖ kancadaki kütle, *M* arabanın yüklü kütlesidir.",
+        "**a–F:** diski arabadan kancaya aktarın: toplam kütle değişmez, ivme kuvvetle doğru orantılı artar.",
+        "**a–1/M:** kancayı değiştirmeden arabaya blok koyun: ivme toplam kütleyle ters orantılıdır."
+      ],
+      "webSim": {
+        "simulation": "cartPulleyLab",
+        "start": {}
+      }
     },
     {
       "type": "graph",
@@ -295,35 +367,45 @@
       ]
     },
     {
-      "type": "steps",
-      "title": "Newton'ın üç yasası",
-      "steps": [
-        "**1. yasa (eylemsizlik):** net kuvvet sıfırsa duran cisim durur, hareket eden cisim sabit hızla gider.",
-        "**2. yasa (temel yasa):** net kuvvet, kütle ile ivmenin çarpımıdır; ivme net kuvvetle aynı yöndedir.",
-        "**3. yasa (etki-tepki):** A, B'ye kuvvet uygularsa B de A'ya eşit büyüklükte, zıt yönde kuvvet uygular.",
-        "**Ani fren:** yolcular eylemsizlikle hareketlerini sürdürdüğü için öne savrulur.",
-        "**Dolu araba:** kütlesi büyük olduğundan aynı kuvvetle daha küçük ivme kazanır.",
-        "**Duvarı itmek:** duvar da kaykaydakini eşit büyüklükte, zıt yönde iter."
-      ]
-    },
-    {
-      "type": "formula",
-      "title": "Dinamiğin temel yasası",
-      "formula": "**F**ₙₑₜ = *m*·**a**",
-      "notes": [
-        "**F**ₙₑₜ: net kuvvet (N)",
-        "*m*: kütle (kg)",
-        "**a**: ivme (m/s²)",
-        "1 N = 1 kg·m/s²",
-        "Net kuvvet sıfırsa ivme de sıfırdır; birinci yasa bu bağıntının özel durumudur.",
-        "Kuvvet ve ivme vektördür; ivme her zaman net kuvvetle aynı yöndedir."
-      ]
-    },
-    {
       "type": "imageText",
       "title": "Serbest cisim diyagramı",
       "image": "g11-kuvvet-ve-hareket-serbest-cisim-diyagrami.png",
       "body": "Kitap durgun: *N* ile *m*·*g* dengede, net kuvvet sıfır.\n\nKızak ile buz arasındaki sürtünme ve hava direnci önemsenmiyor; yatayda yalnızca *F* etkir, ivme *F* yönündedir.\n\nKova yukarı doğru hızlanıyor: ipteki gerilme ağırlıktan büyük."
+    },
+    {
+      "type": "steps",
+      "title": "Serbest cisim diyagramı: yatay, eğik, düşey",
+      "steps": [
+        "**Yatay düzlem:** ağırlık aşağı, normal kuvvet yukarı; çeken kuvvet ve sürtünme yataydır.",
+        "**Eğik düzlem:** normal kuvvet yüzeye diktir; ağırlık yüzeye paralel ve dik iki bileşene ayrılır.",
+        "**Duvar:** kutuyu duvara bastıran **F** yataysa normal kuvvet de yataydır; sürtünme düşeydir."
+      ],
+      "webScene": {
+        "scene": "freeBodyPlanes",
+        "beats": [
+          {
+            "phase": "setup",
+            "caption": "Aynı kutu üç durumda: yatay zeminde çekiliyor, eğik düzlemde duruyor, duvara bastırılıyor."
+          },
+          {
+            "phase": "horizontal",
+            "caption": "Yatay: ağırlık aşağı, normal kuvvet yukarı, çeken kuvvet sağa, sürtünme sola."
+          },
+          {
+            "phase": "incline",
+            "caption": "Eğik: ağırlık yine düşey; normal kuvvet yüzeye dik, sürtünme yüzey boyunca yukarı."
+          },
+          {
+            "phase": "components",
+            "caption": "Ağırlık iki bileşene ayrılır: yüzey boyunca *m*·*g*·sin *θ*, yüzeye dik *m*·*g*·cos *θ*."
+          },
+          {
+            "phase": "vertical",
+            "caption": "Düşey: **F** duvara doğru, **N** duvardan dışarı; ağırlığı yukarı yönlü sürtünme dengeler."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
@@ -335,6 +417,75 @@
         "Okları cismin üzerinden başlatın; uzunlukları büyüklükle orantılı olsun.",
         "Yalnızca cisme etkiyen kuvvetleri çizin; cismin başka cisimlere uyguladığı kuvvetleri çizmeyin.",
         "Net kuvveti bulun: ivmenin yönü net kuvvetin yönüdür."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Kuvvetleri bileşenlerle toplamak",
+      "lead": "Buzda duran 20 kg'lık bir kızağa iki yatay kuvvet etkiyor: doğu yönüyle kuzeye doğru 37° açı yapan 50 N ve güneye doğru 30 N. Sürtünme önemsenmiyor (sin 37° = 0,6; cos 37° = 0,8).",
+      "steps": [
+        "50 N'luk kuvvetin bileşenleri: doğuya 50 · cos 37° = 40 N, kuzeye 50 · sin 37° = 30 N",
+        "Kuzey–güney doğrultusu: 30 N − 30 N = 0",
+        "Doğu–batı doğrultusu: net kuvvet 40 N, doğuya",
+        "*a* = 40 N / 20 kg = 2 m/s², doğuya",
+        "Başka açılar için bileşenler hesap makinesiyle bulunur: 50 N ve 30° için doğuya ≈ 43,3 N."
+      ],
+      "enrichment": true
+    },
+    {
+      "type": "steps",
+      "title": "Sıra sizde: iple bağlı iki kutu",
+      "lead": "Kutuları ve kuvvet okunu sürükleyin. Kutular hareket eder mi? Önce tahmin edin, sonra bırakın.",
+      "steps": [
+        "İki kutu ip gergin kaldıkça aynı ivmeyle hareket eder; ivme toplam kütleyle bulunur.",
+        "Arkadaki kutu için: *T* − sürtünme = *m*₁·*a*.",
+        "Sürtünmede statik ve kinetik katsayı eşit kabul edilir; çeken kuvvet yetmezse kutular durur."
+      ],
+      "webSim": {
+        "simulation": "connectedBodiesLab",
+        "start": {
+          "set": 0
+        }
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Sıra sizde: eğik düzlem, makara ve duvar",
+      "lead": "Düzeneği seçin, cisimleri sürükleyin. Hareketin yönünü tahmin edin, sonra bırakın.",
+      "steps": [
+        "**Eğik düzlem:** sarkan cismin ağırlığı ile *m*·*g*·sin *θ* karşılaştırılır; sürtünme harekete karşıdır.",
+        "**Sabit makara:** ağır olan taraf iner; *a* = (*m*₂ − *m*₁)·*g* / (*m*₁ + *m*₂).",
+        "**Duvar:** normal kuvvet **F**'nin yatay bileşenidir; sürtünme en çok *k*·*N* olabilir.",
+        "Statik ve kinetik sürtünme katsayısı eşit kabul edilir."
+      ],
+      "webSim": {
+        "simulation": "connectedBodiesLab",
+        "start": {
+          "set": 1
+        }
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: yukarı hızlanan asansör",
+      "lead": "Yolcularıyla birlikte kütlesi 1000 kg olan bir asansör, yukarı doğru 0,5 m/s² ivmeyle hızlanıyor. Sürtünme ve hava direnci önemsenmiyor. Asansörü taşıyan halattaki gerilme kuvveti kaç N'dur?",
+      "steps": [
+        "Serbest cisim diyagramı: yukarı *T*, aşağı toplam ağırlık *m*·*g* = 1000 kg · 10 m/s² = 10 000 N",
+        "İvme yukarı, öyleyse net kuvvet de yukarı: *T* − *m*·*g* = *m*·*a*",
+        "*T* = 10 000 N + 1000 kg · 0,5 m/s² = 10 000 N + 500 N = 10 500 N",
+        "Asansör durgun ya da sabit hızlı olsaydı *T* = 10 000 N olurdu."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: birlikte itilen iki kutu",
+      "lead": "Yatay zeminde yan yana duran 4 kg'lık K ve 2 kg'lık L kutularından K, 18 N yatay kuvvetle L'ye doğru itiliyor. Sürtünme ve hava direnci önemsenmiyor. Kutuların ivmesi ve birbirine uyguladığı kuvvet nedir?",
+      "steps": [
+        "Kutular birlikte, aynı ivmeyle hareket eder; toplam kütle 6 kg.",
+        "*a* = *F* / *m* = 18 N / 6 kg = 3 m/s²",
+        "L'ye yatayda yalnızca K'nin itmesi etkir: 2 kg · 3 m/s² = 6 N",
+        "Etki-tepki: L de K'yi 6 N ile geri iter. K için denetim: 18 N − 6 N = 4 kg · 3 m/s²"
       ]
     },
     {
@@ -381,38 +532,17 @@
     },
     {
       "type": "steps",
-      "title": "Örnek: yukarı hızlanan asansör",
-      "lead": "Yolcularıyla birlikte kütlesi 1000 kg olan bir asansör, yukarı doğru 0,5 m/s² ivmeyle hızlanıyor. Sürtünme ve hava direnci önemsenmiyor. Asansörü taşıyan halattaki gerilme kuvveti kaç N'dur?",
+      "title": "Sıra sizde: kim daha çok kuvvet uygular?",
+      "lead": "Önce tahmin edin. Sonra arabaları bırakın ya da dinamometrenin kulpunu çekin.",
       "steps": [
-        "Serbest cisim diyagramı: yukarı *T*, aşağı toplam ağırlık *m*·*g* = 1000 kg · 10 m/s² = 10 000 N",
-        "İvme yukarı, öyleyse net kuvvet de yukarı: *T* − *m*·*g* = *m*·*a*",
-        "*T* = 10 000 N + 1000 kg · 0,5 m/s² = 10 000 N + 500 N = 10 500 N",
-        "Asansör durgun ya da sabit hızlı olsaydı *T* = 10 000 N olurdu."
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Örnek: birlikte itilen iki kutu",
-      "lead": "Yatay zeminde yan yana duran 4 kg'lık K ve 2 kg'lık L kutularından K, 18 N yatay kuvvetle L'ye doğru itiliyor. Sürtünme ve hava direnci önemsenmiyor. Kutuların ivmesi ve birbirine uyguladığı kuvvet nedir?",
-      "steps": [
-        "Kutular birlikte, aynı ivmeyle hareket eder; toplam kütle 6 kg.",
-        "*a* = *F* / *m* = 18 N / 6 kg = 3 m/s²",
-        "L'ye yatayda yalnızca K'nin itmesi etkir: 2 kg · 3 m/s² = 6 N",
-        "Etki-tepki: L de K'yi 6 N ile geri iter. K için denetim: 18 N − 6 N = 4 kg · 3 m/s²"
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Kuvvetleri bileşenlerle toplamak",
-      "lead": "Buzda duran 20 kg'lık bir kızağa iki yatay kuvvet etkiyor: doğu yönüyle kuzeye doğru 37° açı yapan 50 N ve güneye doğru 30 N. Sürtünme önemsenmiyor (sin 37° = 0,6; cos 37° = 0,8).",
-      "steps": [
-        "50 N'luk kuvvetin bileşenleri: doğuya 50 · cos 37° = 40 N, kuzeye 50 · sin 37° = 30 N",
-        "Kuzey–güney doğrultusu: 30 N − 30 N = 0",
-        "Doğu–batı doğrultusu: net kuvvet 40 N, doğuya",
-        "*a* = 40 N / 20 kg = 2 m/s², doğuya",
-        "Başka açılar için bileşenler hesap makinesiyle bulunur: 50 N ve 30° için doğuya ≈ 43,3 N."
+        "**Arabalar:** aradaki yay iki arabayı eşit büyüklükte, zıt yönlü kuvvetlerle iter.",
+        "**İvmeler:** *a* = *F* / *m*; kütlesi küçük olan arabanın ivmesi büyüktür.",
+        "**Dinamometreler:** hangi kulp çekilirse çekilsin iki dinamometre aynı değeri gösterir."
       ],
-      "enrichment": true
+      "webSim": {
+        "simulation": "actionReactionLab",
+        "start": {}
+      }
     },
     {
       "type": "summary",

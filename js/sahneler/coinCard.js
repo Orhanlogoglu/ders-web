@@ -1,7 +1,11 @@
 // `coinCard` sahnesi (11. sınıf, Newton'ın Hareket Yasaları): bardak, kart ve bozuk para deneyi (eylemsizlik).
 // Swift: FizikKit/.../Animations/CoinCard.swift (model) + FizikDers/.../Views/Animations/CoinCardView.swift (çizim).
-import { RENK, ok as okCiz } from "../anim/cizim.js";
-import { R, hex, pencere, yumusat, yaz, olc, dikGrad, yumusakGolge, grupCiz } from "./_kuvvet.js";
+// Görsel stil: mavi teknik çizim (anim/teknikCizim.js, 2026-12-23); model, evreler ve sayılar değişmedi.
+import { TC, zemin, kalem, ok as tcOk, taraliBlok, alfaRenk, tebesir, tebesirCiz } from "../anim/teknikCizim.js";
+// Yazı tebeşir dokulu: renk desene çevrilir.
+const yaz = (c, metin, x, y, sec = {}) => duzYaz(c, metin, x, y, { ...sec, renk: tebesir(c, sec.renk ?? TC.cizgi, "yazi") });
+const okCiz = (c, x0, y0, x1, y1, { renk = TC.kuvvet, kalinlik = 4 } = {}) => tcOk(c, x0, y0, x1, y1, renk, kalinlik * 0.8);
+import { hex, pencere, yumusat, yaz as duzYaz, olc, grupCiz } from "./_kuvvet.js";
 
 // ---------- Model (CoinCard.swift) ----------
 const g = 10, CAM_DIS = 0.038, CAM_IC = 0.0345, CAM_YUK = 0.10, CAM_DIP = 0.008, KART_GEN = 0.09, KART_KAL = 0.001, PARA_YARI = 0.012, PARA_KAL = 0.0025;
@@ -71,8 +75,7 @@ function durum(kare) {
 
 // ---------- Çizim (CoinCardView.swift) ----------
 const C = {
-  kuvvet: RENK.kuvvet, ink: R.ink, ikincil: R.ikincilYazi, hale: R.hale,
-  cam: "#B7CDD8", camKenar: "#6F8794", kart: "#FBFAF4", kartKenar: "#7D858F", paraUst: "#D9B866", paraAlt: "#A07F3A", paraKenar: "#6E5626",
+  kuvvet: TC.kuvvet, ink: TC.cizgi, ikincil: TC.soluk, hale: TC.kart, cam: TC.hiz, camKenar: TC.cizgi, kart: TC.cisim, kartKenar: TC.cizgi, para: TC.konum,
 };
 const KENAR = 10, OK_YARI_YUK = 2.6 * 4 + 2.5, AGIRLIK_UZ = 0.03, CEKME_ARA = 4, CEKME_UZ = 40, CEKME_KALINLIK = 3;
 const YAZI_ARA = 8, YAZI_BOYUNCA = 0.62, SURTUNME_YUKSELT = 14, SURTUNME_ARA = 3, MIN_PARA = 8, MIN_KART = 3, YAZI_TEMIZ = 14, TIRTIL = 3.2;
@@ -80,7 +83,7 @@ const satir = 24;
 
 export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
   const d = durum(kare);
-  ctx.fillStyle = dikGrad(ctx, 0, h, R.labUst, R.labAlt); ctx.fillRect(0, 0, w, h);
+  zemin(ctx, w, h);
 
   // Ölçek ve yerleşim
   const yavasMetni = "20 kat yavaş", hizliMetni = "Kart hızla çekilir", yavasCekMetni = "Kart yavaşça çekilir";
@@ -112,12 +115,12 @@ export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
   // Başlangıç yeri ve düşüş yolu
   if (d.baslangicCercevesi > 0) {
     ctx.beginPath(); ctx.roundRect(sx(0) - paraR, sy(kartUstu) - paraKalinlik, 2 * paraR, paraKalinlik, 1.5);
-    ctx.strokeStyle = C.ikincil; ctx.lineWidth = 1.2; ctx.setLineDash([3, 3]); ctx.stroke(); ctx.setLineDash([]);
+    ctx.setLineDash([3, 3]); tebesirCiz(ctx, C.ikincil, 1.2); ctx.setLineDash([]);
   }
   if (d.iz.length > 1) {
     ctx.beginPath();
     d.iz.forEach((p, k) => { const x = sx(p.x), y = sy(p.y) - paraKalinlik / 2; k ? ctx.lineTo(x, y) : ctx.moveTo(x, y); });
-    ctx.strokeStyle = C.ikincil; ctx.lineWidth = 1.5; ctx.setLineDash([4, 4]); ctx.stroke(); ctx.setLineDash([]);
+    ctx.setLineDash([4, 4]); tebesirCiz(ctx, C.ikincil, 1.5); ctx.setLineDash([]);
   }
 
   // Kartlar ve çekme okları
@@ -127,8 +130,8 @@ export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
     const sol = sx(kt.sol), sag = sx(kt.sol + KART_GEN);
     if (!(sol < w)) continue;
     ctx.save(); ctx.globalAlpha = gos;
-    ctx.fillStyle = C.kart; ctx.fillRect(sol, sy(kartUstu), sag - sol, kartKalinlik);
-    ctx.strokeStyle = C.kartKenar; ctx.lineWidth = 0.8; ctx.strokeRect(sol, sy(kartUstu), sag - sol, kartKalinlik);
+    ctx.fillStyle = tebesir(ctx, C.kart, "yazi"); ctx.fillRect(sol, sy(kartUstu), sag - sol, kartKalinlik);
+    ctx.beginPath(); ctx.rect(sol, sy(kartUstu), sag - sol, kartKalinlik); tebesirCiz(ctx, C.kartKenar, 0.8);
     ctx.restore();
     const cek = yumusat(kt.cekme);
     if (cek > 0) {
@@ -188,32 +191,30 @@ export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
 }
 
 function masa(c, w, h, ustY) {
-  c.fillStyle = dikGrad(c, ustY, h, R.rayUst, R.rayAlt); c.fillRect(0, ustY, w, Math.max(h - ustY, 0));
-  c.beginPath(); c.moveTo(0, ustY); c.lineTo(w, ustY); c.strokeStyle = R.rayKenar; c.lineWidth = 1; c.lineCap = "butt"; c.stroke();
+  taraliBlok(c, 8, ustY, w - 16, Math.max(h - 8 - ustY, 0), false);
+  kalem(c, [[8, ustY], [w - 8, ustY]], TC.cizgi, 2);
 }
 
 function camArka(c, dis, ic, agizY, dipY, tabanY) {
-  yumusakGolge(c, (dis[0] + dis[1]) / 2, tabanY + 2, (dis[1] - dis[0]) * 1.05, 8, 0.18);
   c.fillStyle = hex(C.cam, 0.18); c.fillRect(ic[0], agizY, ic[1] - ic[0], dipY - agizY);
   const k = 3;
   c.beginPath();
   c.moveTo(dis[0], agizY); c.lineTo(dis[0], tabanY - k); c.quadraticCurveTo(dis[0], tabanY, dis[0] + k, tabanY);
   c.lineTo(dis[1] - k, tabanY); c.quadraticCurveTo(dis[1], tabanY, dis[1], tabanY - k); c.lineTo(dis[1], agizY);
   c.lineTo(ic[1], agizY); c.lineTo(ic[1], dipY); c.lineTo(ic[0], dipY); c.lineTo(ic[0], agizY); c.closePath();
-  c.fillStyle = hex(C.cam, 0.55); c.fill();
-  c.strokeStyle = C.camKenar; c.lineWidth = 1; c.lineJoin = "miter"; c.stroke();
+  c.fillStyle = hex(C.cam, 0.35); c.fill();
+  c.lineJoin = "miter"; tebesirCiz(c, C.camKenar, 1.6);
 }
 
 function paraCiz(c, merkez, alt, r, kal, opak) {
   c.save(); c.globalAlpha = opak;
   const x = merkez - r, y = alt - kal, gen = 2 * r;
-  c.beginPath(); c.roundRect(x, y, gen, kal, 1.5);
-  c.fillStyle = dikGrad(c, y, y + kal, C.paraUst, C.paraAlt); c.fill();
+  c.beginPath(); c.roundRect(x, y, gen, kal, 1.5); c.fillStyle = tebesir(c, C.para, "yazi"); c.fill();
   const say = Math.max(Math.floor(gen / TIRTIL), 2);
   c.beginPath();
   for (let i = 1; i < say; i++) { const xx = x + i * gen / say; c.moveTo(xx, y + 1); c.lineTo(xx, y + kal - 1); }
-  c.strokeStyle = hex(C.paraKenar, 0.45); c.lineWidth = 0.6; c.stroke();
-  c.beginPath(); c.roundRect(x, y, gen, kal, 1.5); c.strokeStyle = C.paraKenar; c.lineWidth = 0.8; c.stroke();
+  tebesirCiz(c, hex(TC.alt, 0.45), 0.6);
+  c.beginPath(); c.roundRect(x, y, gen, kal, 1.5); tebesirCiz(c, TC.cizgi, 0.8);
   c.restore();
 }
 

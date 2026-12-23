@@ -1,7 +1,12 @@
 // `inertia` sahnesi (11. sınıf, Newton'ın Hareket Yasaları): eylemsizlik, 1. yasa. Üstten üç şerit: hava masası (0,5 kg), pürüzlü yüzey, 1 kg'lık disk.
 // Swift: FizikKit/.../Animations/Inertia.swift (model) + FizikDers/.../Views/Animations/InertiaView.swift (çizim).
-import { RENK, ok as okCiz, nicelikTR, sayiTR } from "../anim/cizim.js";
-import { R, hex, pencere, yumusat, yaz, olc, daire, bulanik, yumusakGolge, dikGrad, grupCiz, labZemin } from "./_kuvvet.js";
+// Görsel stil: mavi teknik çizim (anim/teknikCizim.js, 2026-12-23); model, evreler ve sayılar değişmedi.
+import { nicelikTR, sayiTR } from "../anim/cizim.js";
+import { TC, zemin, kalem, ok as tcOk, taraliBlok, alfaRenk, tebesir, tebesirCiz } from "../anim/teknikCizim.js";
+// Yazı tebeşir dokulu: renk desene çevrilir.
+const yaz = (c, metin, x, y, sec = {}) => duzYaz(c, metin, x, y, { ...sec, renk: tebesir(c, sec.renk ?? TC.cizgi, "yazi") });
+const okCiz = (c, x0, y0, x1, y1, { renk = TC.kuvvet, kalinlik = 4 } = {}) => tcOk(c, x0, y0, x1, y1, renk, kalinlik * 0.8);
+import { hex, pencere, yumusat, yaz as duzYaz, olc, daire, grupCiz } from "./_kuvvet.js";
 
 // ---------- Model (Inertia.swift) ----------
 const HAFIF = 0.5, AGIR = 1.0, ITME_KUVVETI = 1.0, ITME_SURESI = 0.5, SURTUNME = 0.5, KAYMA_SURESI = 2.0, ARALIK = 0.5, GIRIS = 0.5, BEKLEME = 0.3, GERI_CEKME = 0.15;
@@ -69,11 +74,7 @@ function durum(kare) {
 }
 
 // ---------- Çizim (InertiaView.swift) ----------
-const C = {
-  hiz: RENK.vurgu, kuvvet: RENK.kuvvet, ink: R.ink, ikincil: R.ikincilYazi, hale: R.hale,
-  masaUst: "#F1F3F5", masaAlt: "#E3E7EB", delik: "#B9C1C9", puruzUst: "#CDBB9C", puruzAlt: "#B9A684", tane: "#8E7A58",
-  diskIsik: "#5A636E", topuzKenar: "#5C646E", izOpak: 0.45,
-};
+const C = { hiz: TC.hiz, kuvvet: TC.kuvvet, ink: TC.cizgi, ikincil: TC.soluk, hale: TC.kart, izOpak: 0.45 };
 const KENAR = 10, DIKEY_KENAR = 4, SERIT_IC = 5, SATIR_ARA = 3, IZ_ARA = 4, IZ_YUK = 7, IZ_YARI = 4.5, OK_YARI_YUK = 2.6 * 4 + 2.5;
 const YAZI_ARA = 6, KUVVET_KAYMA = 2, OK_ZAMANI = 0.3, KUVVET_OLCEK = 0.3, IZ_KALINLIK = 3, MIN_YAZI_HIZ = 0.05;
 const DISK_ORAN = 0.1, MIN_DISK = 15, MAX_DISK = 21, GOVDE_EN = 14, GOVDE_YARI_YUK = 15, CUBUK_MIN = 8, UC_EN = 5, UC_YARI_YUK = 11;
@@ -97,7 +98,7 @@ function taneler(sayi) {
 
 export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
   const d = durum(kare);
-  labZemin(ctx, 0, 0, w, h);
+  zemin(ctx, w, h);
   const sol = KENAR, sag = w - KENAR;
   const sonGen = olc(ctx, nicelikTR(seritler[0].birakmaHizi, "m/s", 1)).g;
   const bitisM = seritler[0].birakmaYeri + KAYMA_SURESI * seritler[0].birakmaHizi;
@@ -190,69 +191,39 @@ function seritCiz(c, ln, index, L) {
 }
 
 function masa(c, serit, merkezX, delikAdim) {
-  const yol = () => { c.beginPath(); c.roundRect(serit.x, serit.y, serit.g, serit.h, 4); };
-  yumusakGolge(c, serit.x + serit.g / 2, serit.y + serit.h + 2, serit.g, 6, 0.10);
-  yol(); c.fillStyle = dikGrad(c, serit.y, serit.y + serit.h, C.masaUst, C.masaAlt); c.fill();
-  yol(); c.strokeStyle = R.rayKenar; c.lineWidth = 1; c.stroke();
+  c.beginPath(); c.roundRect(serit.x, serit.y, serit.g, serit.h, 4); c.fillStyle = alfaRenk(TC.kart, 0.75); c.fill();
+  tebesirCiz(c, alfaRenk(TC.cizgi, 0.6), 1.2);
   if (!(delikAdim > 8)) return;
-  const ic = { x0: serit.x + 4, y0: serit.y + 3, x1: serit.x + serit.g - 4, y1: serit.y + serit.h - 3 };
   c.beginPath();
   let hx = merkezX + delikAdim / 2;
-  while (hx - delikAdim > ic.x0) hx -= delikAdim;
-  while (hx < ic.x1) {
-    for (let hy = serit.y + delikAdim / 2; hy < ic.y1; hy += delikAdim) {
-      if (hx >= ic.x0 && hx < ic.x1 && hy >= ic.y0 && hy < ic.y1) { c.moveTo(hx + DELIK_YARICAP, hy); c.arc(hx, hy, DELIK_YARICAP, 0, Math.PI * 2); }
-    }
-    hx += delikAdim;
-  }
-  c.fillStyle = hex(C.delik, 0.9); c.fill();
+  while (hx - delikAdim > serit.x + 4) hx -= delikAdim;
+  for (; hx < serit.x + serit.g - 4; hx += delikAdim)
+    for (let hy = serit.y + delikAdim / 2; hy < serit.y + serit.h - 3; hy += delikAdim) { c.moveTo(hx + DELIK_YARICAP, hy); c.arc(hx, hy, DELIK_YARICAP, 0, Math.PI * 2); }
+  c.fillStyle = alfaRenk(TC.cizgi, 0.3); c.fill();
 }
 
 function puruzlu(c, serit, baslangicX) {
   const a = { x: baslangicX, y: serit.y + 1, g: Math.max(serit.x + serit.g - 1 - baslangicX, 0), h: serit.h - 2 };
   if (!(a.g > 0)) return;
-  c.beginPath(); c.roundRect(a.x, a.y, a.g, a.h, 3); c.fillStyle = dikGrad(c, a.y, a.y + a.h, C.puruzUst, C.puruzAlt); c.fill();
-  const sayi = Math.floor(a.g * a.h / TANE_ALAN), dz = taneler(sayi);
-  c.beginPath();
-  for (let i = 0; i < sayi; i++) {
-    const px = a.x + 1 + dz[2 * i] * (a.g - 2), py = a.y + 1 + dz[2 * i + 1] * (a.h - 2);
-    c.moveTo(px + 0.9, py); c.arc(px, py, 0.9, 0, Math.PI * 2);
-  }
-  c.fillStyle = hex(C.tane, 0.55); c.fill();
-  c.beginPath(); c.moveTo(baslangicX, serit.y); c.lineTo(baslangicX, serit.y + serit.h);
-  c.strokeStyle = C.tane; c.lineWidth = 1.2; c.stroke();
+  taraliBlok(c, a.x, a.y, a.g, a.h, false);
+  kalem(c, [[baslangicX, serit.y], [baslangicX, serit.y + serit.h]], TC.konum, 1.6);
 }
 
 function firlatici(c, sol, ucSag, merkezY) {
   const govde = { x: sol, y: merkezY - GOVDE_YARI_YUK, g: GOVDE_EN, h: 2 * GOVDE_YARI_YUK };
   const ucSol = Math.max(ucSag - UC_EN, govde.x + govde.g + 1);
-  c.beginPath(); c.moveTo(govde.x + govde.g, merkezY); c.lineTo(ucSol, merkezY);
-  c.strokeStyle = R.celikAlt; c.lineWidth = 5; c.lineCap = "butt"; c.stroke();
-  c.beginPath(); c.roundRect(govde.x, govde.y, govde.g, govde.h, 2); c.fillStyle = R.durak; c.fill();
-  c.beginPath(); c.roundRect(ucSol, merkezY - UC_YARI_YUK, UC_EN, 2 * UC_YARI_YUK, 1.5); c.fillStyle = R.tekerlek; c.fill();
-}
-
-function celik(c, cx, cy, r) {
-  const g = c.createRadialGradient(cx - 0.2 * r, cy - 0.3 * r, 0, cx - 0.2 * r, cy - 0.3 * r, 1.4 * r);
-  g.addColorStop(0, R.celikUst); g.addColorStop(1, R.celikAlt);
-  return g;
+  kalem(c, [[govde.x + govde.g, merkezY], [ucSol, merkezY]], TC.cizgi, 3);
+  c.fillStyle = TC.alt;
+  c.beginPath(); c.roundRect(govde.x, govde.y, govde.g, govde.h, 2); c.fill(); tebesirCiz(c, TC.cizgi, 1.6);
+  c.beginPath(); c.roundRect(ucSol, merkezY - UC_YARI_YUK, UC_EN, 2 * UC_YARI_YUK, 1.5); c.fill(); tebesirCiz(c, TC.cizgi, 1.6);
 }
 
 function diskCiz(c, cx, cy, r, agir) {
-  bulanik(c, 2.2, "rgba(0,0,0,0.24)", () => { daire(c, cx + 2.5, cy + 3, r * 1.08); c.fill(); });
-  const g = c.createRadialGradient(cx - 0.16 * r, cy - 0.24 * r, 0, cx - 0.16 * r, cy - 0.24 * r, 1.4 * r);
-  g.addColorStop(0, C.diskIsik); g.addColorStop(0.7, R.arabaUst); g.addColorStop(1, R.arabaAlt);
-  daire(c, cx, cy, r); c.fillStyle = g; c.fill();
-  c.strokeStyle = R.arabaKenar; c.lineWidth = 1; c.stroke();
-  daire(c, cx, cy, r * 0.78); c.strokeStyle = "rgba(255,255,255,0.16)"; c.lineWidth = 1.2; c.stroke();
-  if (agir) {
-    const a = r * 0.62;
-    daire(c, cx, cy, a); c.fillStyle = celik(c, cx, cy, a); c.fill();
-    c.strokeStyle = R.celikAlt; c.lineWidth = 0.8; c.stroke();
-  }
-  const topuz = Math.max(r * 0.2, 2.4);
-  daire(c, cx, cy, topuz); c.fillStyle = celik(c, cx, cy, topuz); c.fill();
-  c.strokeStyle = C.topuzKenar; c.lineWidth = 0.6; c.stroke();
+  daire(c, cx, cy, r); c.fillStyle = TC.alt; c.fill(); c.fillStyle = alfaRenk(TC.cizgi, 0.2); c.fill();
+  tebesirCiz(c, TC.cizgi, 2);
+  daire(c, cx, cy, r * 0.78); tebesirCiz(c, alfaRenk(TC.cizgi, 0.4), 1);
+  if (agir) { daire(c, cx, cy, r * 0.62); c.fillStyle = tebesir(c, TC.konum, "yazi"); c.fill(); }
+  daire(c, cx, cy, Math.max(r * 0.2, 2.4)); c.fillStyle = TC.cisim; c.fill();
 }
 
 export const model = { seritler, konum, hiz, netKuvvet, izZamanlari, hareketEvresi, durum };

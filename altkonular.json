@@ -906,19 +906,19 @@
       "alt": "ilk-hizsiz-dusus",
       "ad": "Serbest düşme ve ilk hızsız düşüş",
       "ilkSlayt": 0,
-      "sonSlayt": 14
+      "sonSlayt": 13
     },
     {
       "alt": "ilk-hizli-dusus",
       "ad": "İlk hızlı düşüşler",
-      "ilkSlayt": 15,
-      "sonSlayt": 19
+      "ilkSlayt": 14,
+      "sonSlayt": 18
     },
     {
       "alt": "ozet-ve-yazili",
       "ad": "Örnekler, gök cisimleri, özet ve yazılı sorular",
-      "ilkSlayt": 20,
-      "sonSlayt": 22
+      "ilkSlayt": 19,
+      "sonSlayt": 21
     }
   ],
   "g11-kuvvet-ve-hareket-newton-in-hareket-yasalari": [
@@ -926,19 +926,19 @@
       "alt": "eylemsizlik",
       "ad": "Kuvvet, bileşke ve eylemsizlik",
       "ilkSlayt": 0,
-      "sonSlayt": 7
+      "sonSlayt": 8
     },
     {
       "alt": "net-kuvvet-ve-ivme",
       "ad": "Net kuvvet, kütle, ivme ve serbest cisim diyagramı",
-      "ilkSlayt": 8,
-      "sonSlayt": 15
+      "ilkSlayt": 9,
+      "sonSlayt": 23
     },
     {
       "alt": "ozet-ve-yazili",
       "ad": "Etki–tepki, örnekler, özet ve yazılı sorular",
-      "ilkSlayt": 16,
-      "sonSlayt": 21
+      "ilkSlayt": 24,
+      "sonSlayt": 27
     }
   ],
   "g11-kuvvet-ve-hareket-surtunme-kuvveti": [

@@ -140,11 +140,9 @@ export function okumalar(d, t, durum) {
   const y = hazirla(durum);
   const k = y.durumu === "hazir" ? kutleler(y) : y.kosu, bitti = y.durumu === "bitti";
   return [
-    { ad: "Sistem *M* + *m*ₖ", deger: sayiTR((k.M + k.m) / 1000, 2), birim: "kg" },
-    { ad: "Çeken kuvvet *F*", deger: sayiTR(kuvvet(k.m), 1), birim: "N" },
+    { ad: "*M* + *m*ₖ ve *F*", deger: `${sayiTR((k.M + k.m) / 1000, 2)} kg, ${sayiTR(kuvvet(k.m), 1)}`, birim: "N" },
     { ad: "İvme *a*", deger: bitti ? sayiTR(k.a, 2) : "?", birim: "m/s²" },
     { ad: "İp gerilmesi *T*", deger: bitti ? sayiTR(k.M / 1000 * k.a, 2) : "?", birim: "N" },
-    { ad: "Süre *t* (0,6 m)", deger: bitti && k.a > 0 ? sayiTR(sure(k.a), 2) : "–", birim: "s" },
   ];
 }
 

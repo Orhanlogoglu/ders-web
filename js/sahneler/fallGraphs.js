@@ -109,6 +109,18 @@ function dusus(ctx, { an, izler, acilis, yolOku, ivmeOku, hizGoster }) {
   }
 }
 
+/** Ardışık 1 s'lerde alınan yollar (5, 15, 25 m). n: o ana kadar geçen süre. */
+function yollar(ctx, n, a) {
+  saydam(ctx, a, () => {
+    for (let t = 0; t < SURE; t++) {
+      const g = evre(n, t + 0.75, t + 1.1); if (!(g > 0)) continue;
+      const y0 = metreY(dusulen(t)), y1 = metreY(dusulen(t + 1));
+      olcuDusey(ctx, 134, y0, y1, TC.konum, g, 5);
+      saydam(ctx, g, () => yaz(ctx, nicelikTR(dusulen(t + 1) - dusulen(t), "m", 0), 142, (y0 + y1) / 2, { ag: 700, renk: TC.konum }));
+    }
+  });
+}
+
 function formuller(ctx, k, satirlar) {
   kartZemini(ctx, k);
   const adim = k.h / (satirlar.length + 0.4);
@@ -139,6 +151,8 @@ export function ciz(ctx, w, h, kare, baslangic, ortam) {
     an, izler: birak > 0 ? Math.min(birak, SURE) : -1, acilis, hizGoster: kare.basladi("drop"),
     yolOku: Math.min(Math.max((alanS - 2.6) / 0.9, 0), 1) * (1 - evre(konumS, 0, 0.6)), ivmeOku: ivmeS > 0 ? Math.min(ivmeS / 0.8, 1) : 0,
   });
+
+  if (konumS > 0) yollar(ctx, konumAn, 1 - evre(ivmeS, 0, 0.5));
 
   const vKutu = kare.basladi("acceleration") ? ara(KUTU.ustSol, KUTU.k1, q) : ara(KUTU.tam, KUTU.ustSol, p);
   if (kare.basladi("position")) {
