@@ -275,6 +275,83 @@
     },
     {
       "type": "steps",
+      "title": "En uzağa atış: 45°",
+      "lead": "Yerden aynı hızla farklı açılarla atılan cisimlerden hangisi en uzağa düşer? Hava direnci önemsenmiyor.",
+      "steps": [
+        "Yerden atışta uçuş süresi *t* = 2·*v*₀·sin *θ* / *g*, yatay hız *v*₀·cos *θ* olur.",
+        "Menzil bu ikisinin çarpımıdır: *R* = *v*₀²·sin 2*θ* / *g*.",
+        "sin 2*θ* en çok 1 olur; bu *θ* = 45° demektir. 20 m/s hızla en büyük menzil 40 m çıkar.",
+        "**Neden:** dik atış havada uzun kalır ama yatayda yavaştır; yatık atış hızlıdır ama çabuk düşer. 45° ikisini dengeler."
+      ],
+      "beyondProgram": true,
+      "webSim": {
+        "simulation": "projectileSpecialLab",
+        "start": {
+          "durum": 0,
+          "v": 20,
+          "aci": 30
+        }
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Tümler açılar, aynı menzil",
+      "lead": "İki top aynı 20 m/s hızla, biri 37°, öteki 53° açıyla aynı anda atılıyor. Hava direnci önemsenmiyor.",
+      "steps": [
+        "37°: bileşenler 16 m/s ve 12 m/s; uçuş 2,4 s; menzil 16 · 2,4 = 38,4 m.",
+        "53°: bileşenler 12 m/s ve 16 m/s; uçuş 3,2 s; menzil 12 · 3,2 = 38,4 m.",
+        "**Sonuç:** toplamı 90° olan iki açı aynı menzili verir; dik atılan daha yükseğe çıkar (12,8 m ve 7,2 m) ve daha geç düşer.",
+        "**Neden:** yatay ve düşey bileşenler yer değiştirir; menzil ikisinin çarpımıyla orantılı olduğundan değişmez."
+      ],
+      "beyondProgram": true,
+      "webSim": {
+        "simulation": "projectileSpecialLab",
+        "start": {
+          "durum": 1,
+          "v": 20,
+          "aci": 37
+        }
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Aynı anda bırakılan ve atılan: karşılaşma",
+      "lead": "Bir top, yatayla 37° açı yapan doğrultuda 16 m yatay uzaklıktaki hedefe doğru 20 m/s hızla atılıyor. Aynı anda hedef serbest bırakılıyor (*υ* = 0).",
+      "steps": [
+        "Yer çekimi olmasaydı top atış doğrultusu boyunca giderdi; yer çekimi onu her an ½·*g*·*t*² kadar aşağı indirir.",
+        "Hedef de aynı sürede tam ½·*g*·*t*² kadar düşer; bu yüzden karşılaşırlar.",
+        "*t* = 16 / (20 · 0,8) = 1 s; yükseklik 12 − 5 = 7 m.",
+        "Hız küçükse (burada yaklaşık 12,9 m/s altında) karşılaşamadan yere inerler."
+      ],
+      "beyondProgram": true,
+      "webSim": {
+        "simulation": "projectileSpecialLab",
+        "start": {
+          "durum": 2,
+          "v": 20,
+          "nisan": 37,
+          "d": 16
+        }
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: topu hedefe ulaştır",
+      "lead": "Önce hesaplayın, sonra hız okunu ayarlayıp topu gönderin. Hava direnci önemsenmiyor.",
+      "steps": [
+        "**Uçurum:** yatay atışta gereken hızı bulun.",
+        "**İki yol:** aynı hedefe iki farklı açıyla ulaşın.",
+        "**Duvar:** engeli aşan açıyı seçin.",
+        "**Düşen hedef:** atışla aynı anda bırakılan hedefe ulaşın.",
+        "**Rastgele:** hızı ve açıyı siz seçin."
+      ],
+      "webSim": {
+        "simulation": "targetShotGame",
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
       "title": "Deney: masadan yuvarlanan bilye",
       "lead": "Bilyeyi rampadan bırakıp masanın kenarından yatay doğrultuda çıkmasını sağlayın; düşüşü yandan kaydedin.",
       "steps": [
@@ -316,20 +393,28 @@
     },
     {
       "type": "steps",
-      "title": "Hesap makinesiyle bileşenler",
-      "lead": "Bir oyuncu topu yerden, yatayla 25° açı yapacak biçimde 20 m/s hızla vuruyor. Hava direnci önemsenmiyor. Hesap makinesinden: sin 25° ≈ 0,4226, cos 25° ≈ 0,9063.",
+      "title": "Yüksekten açılı fırlatma",
+      "lead": "8 m yükseklikteki bir terastan bir top, yatayla 37° açı yapacak biçimde 10 m/s hızla fırlatılıyor. Hava direnci önemsenmiyor. Top ne zaman, terasın kenarından ne kadar ötede yere değer?",
       "steps": [
-        "Yatay bileşen: 20 · 0,9063 ≈ 18,1 m/s; düşey bileşen: 20 · 0,4226 ≈ 8,45 m/s",
-        "Tepeye çıkış: 8,45 / 10 ≈ 0,85 s; uçuş süresi ≈ 1,69 s",
-        "Yatay uzaklık: 18,1 m/s · 1,69 s ≈ 30,6 m",
-        "Aynı hızla 20°, 45° ve 70° deneyin: ≈ 25,7 m, 40 m ve 25,7 m çıkar; en uzağa 45° gider.",
-        "Hesap makinesi derece (DEG) kipinde olmalıdır; yoksa sonuç yanlış çıkar."
+        "Bileşenler: yatay 10 · 0,8 = 8 m/s, düşey 10 · 0,6 = 6 m/s (yukarı)",
+        "Düşeyde (yukarı +) top 8 m aşağıda yere değer: −8 = 6·*t* − 5·*t*²",
+        "5·*t*² − 6·*t* − 8 = 0 → (*t* − 2)·(5·*t* + 4) = 0 → *t* = 2 s",
+        "Yatay uzaklık: 8 m/s · 2 s = 16 m",
+        "Yerden atılsaydı 1,2 s'de 9,6 m öteye düşerdi; yükseklik süreyi ve uzaklığı artırdı."
       ],
-      "enrichment": true
+      "enrichment": true,
+      "webSim": {
+        "simulation": "launchFromHeightLab",
+        "start": {
+          "h": 8,
+          "v": 10,
+          "aci": 37
+        }
+      }
     },
     {
       "type": "steps",
-      "title": "Yüksekten açılı fırlatma",
+      "title": "Örnek: yüksekten açılı fırlatma",
       "lead": "8 m yükseklikteki bir terastan bir top, yatayla 37° açı yapacak biçimde 10 m/s hızla fırlatılıyor. Hava direnci önemsenmiyor. Top ne zaman, terasın kenarından ne kadar ötede yere değer?",
       "steps": [
         "Bileşenler: yatay 10 · 0,8 = 8 m/s, düşey 10 · 0,6 = 6 m/s (yukarı)",
@@ -350,7 +435,47 @@
         "Bu sürede top yatayda 4 m/s · 1 s = 4 m, Ali de 4 m gider.",
         "Top Ali'nin eline geri düşer: Ali'ye göre düz inip çıkmış, yerdekine göre eğri bir yol çizmiştir."
       ],
+      "enrichment": true,
+      "webSim": {
+        "simulation": "movingVehicleLaunchLab",
+        "start": {
+          "u": 4,
+          "v": 5,
+          "aci": 90
+        }
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: hareket eden araçtan fırlatma",
+      "lead": "Kaykayla düz yolda 4 m/s sabit hızla giden Ali, topu kendine göre düşey doğrultuda yukarı doğru 5 m/s hızla atıyor. Hava direnci önemsenmiyor.",
+      "steps": [
+        "Yerdeki gözlemciye göre topun ilk hızı: yatay 4 m/s, düşey 5 m/s (yukarı).",
+        "Topun havada kalma süresi: 2 · 5 m/s / 10 m/s² = 1 s",
+        "Bu sürede top yatayda 4 m/s · 1 s = 4 m, Ali de 4 m gider.",
+        "Top Ali'nin eline geri düşer: Ali'ye göre düz inip çıkmış, yerdekine göre eğri bir yol çizmiştir."
+      ],
       "enrichment": true
+    },
+    {
+      "type": "steps",
+      "title": "Eğik düzleme atış",
+      "lead": "37° eğimli bir düzlemin tepesindeki K noktasından bir top yatay olarak 10 m/s hızla atılıyor ve L noktasında düzleme çarpıyor. Hava direnci önemsenmiyor.",
+      "steps": [
+        "Hareketi yine dik iki bileşene ayırırız; bu kez eksenler düzlem boyunca ve düzleme dik seçilir.",
+        "İvme de ayrılır: boyunca *g*·sin 37° = 6 m/s², dik *g*·cos 37° = 8 m/s². İlk hız: boyunca 8 m/s, dik 6 m/s.",
+        "Dik doğrultuda top gidip döner: *t* = 2 · 6 / 8 = 1,5 s.",
+        "Boyunca: KL = 8 · 1,5 + ½ · 6 · 1,5² = 18,75 m."
+      ],
+      "beyondProgram": true,
+      "webSim": {
+        "simulation": "inclineProjectileLab",
+        "start": {
+          "durum": 0,
+          "egim": 37,
+          "v": 10
+        }
+      }
     },
     {
       "type": "steps",

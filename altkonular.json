@@ -22,25 +22,25 @@
       "alt": "egik",
       "ad": "Eğik atış",
       "ilkSlayt": 11,
-      "sonSlayt": 13
+      "sonSlayt": 17
     },
     {
       "alt": "yatay",
       "ad": "Yatay atış",
-      "ilkSlayt": 14,
-      "sonSlayt": 14
+      "ilkSlayt": 18,
+      "sonSlayt": 18
     },
     {
       "alt": "egik",
       "ad": "Eğik atış",
-      "ilkSlayt": 15,
-      "sonSlayt": 16
+      "ilkSlayt": 19,
+      "sonSlayt": 20
     },
     {
       "alt": "farkli",
       "ad": "Farklı durumlarda fırlatma",
-      "ilkSlayt": 17,
-      "sonSlayt": 22
+      "ilkSlayt": 21,
+      "sonSlayt": 28
     }
   ],
   "g9-fizik-bilimi-fizik-bilimi": [

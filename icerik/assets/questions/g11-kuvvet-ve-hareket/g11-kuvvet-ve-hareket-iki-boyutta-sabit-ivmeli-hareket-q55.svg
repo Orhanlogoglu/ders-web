@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 516 523" width="516" height="523" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="516" height="523" fill="#FFFFFF"/>
+<polygon points="20.0,147.5 20.0,507.5 500.0,507.5" fill="#E3E7EC" stroke="#151B26" stroke-width="4" stroke-linejoin="round"/>
+<path d="M50.0 170.0 L59.8 157.5 L69.5 146.0 L79.2 135.6 L89.0 126.1 L98.8 117.7 L108.5 110.3 L118.2 103.9 L128.0 98.5 L137.8 94.1 L147.5 90.8 L157.2 88.4 L167.0 87.1 L176.8 86.8 L186.5 87.5 L196.2 89.3 L206.0 92.0 L215.8 95.8 L225.5 100.5 L235.2 106.3 L245.0 113.1 L254.8 120.9 L264.5 129.8 L274.2 139.6 L284.0 150.5 L293.8 162.4 L303.5 175.3 L313.2 189.2 L323.0 204.1 L332.8 220.1 L342.5 237.0 L352.2 255.0 L362.0 274.0 L371.8 294.0 L381.5 315.0 L391.2 337.1 L401.0 360.1 L410.8 384.2 L420.5 409.3 L430.2 435.4 L440.0 462.5" fill="none" stroke="#676B71" stroke-width="3" stroke-dasharray="10 8"/>
+<path d="M67.6 183.2 L80.8 165.6 L63.2 152.4" fill="none" stroke="#151B26" stroke-width="2.5"/>
+<circle cx="50.0" cy="170.0" r="12" fill="#F3D9A4" stroke="#151B26" stroke-width="3"/>
+<line x1="59.6" y1="157.2" x2="109.4" y2="90.8" stroke="#0066E6" stroke-width="6" stroke-linecap="round"/><polygon points="125.0,70.0 119.8,98.6 99.0,83.0" fill="#0066E6"/>
+<text x="44" y="86" font-size="38" text-anchor="start" fill="#0066E6" font-family="Noto Sans, DejaVu Sans, sans-serif"><tspan font-style="italic">v</tspan>₀</text>
+<text x="26" y="228" font-size="38" text-anchor="start" fill="#151B26" font-family="Noto Sans, DejaVu Sans, sans-serif">K</text>
+<circle cx="440.0" cy="454.5" r="12" fill="#F3D9A4" stroke="#151B26" stroke-width="3"/>
+<text x="460.0" y="442.5" font-size="38" text-anchor="start" fill="#151B26" font-family="Noto Sans, DejaVu Sans, sans-serif">L</text>
+<path d="M428.0 453.5 A90 90 0 0 0 410.0 507.5" fill="none" stroke="#151B26" stroke-width="2.5"/>
+<text x="340.0" y="493.5" font-size="38" text-anchor="start" fill="#151B26" font-family="Noto Sans, DejaVu Sans, sans-serif">37°</text>
+</svg>
