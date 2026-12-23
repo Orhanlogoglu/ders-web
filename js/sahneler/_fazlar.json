@@ -2358,27 +2358,61 @@
 
     ]
   },
-  "throwGraphs" : {
+  "throwDown" : {
     "phases" : [
       {
         "duration" : 1.6,
-        "name" : "setup"
+        "name" : "kur"
       },
       {
-        "duration" : 4.5,
-        "name" : "asagi"
+        "duration" : 2.8,
+        "name" : "hareket"
       },
       {
-        "duration" : 6.5,
-        "name" : "yukari"
+        "duration" : 4,
+        "name" : "alan"
+      }
+    ],
+    "startKeys" : []
+  },
+  "throwUp" : {
+    "phases" : [
+      {
+        "duration" : 1.6,
+        "name" : "kur"
       },
       {
-        "duration" : 6.5,
-        "name" : "kule"
+        "duration" : 2.8,
+        "name" : "cikis"
+      },
+      {
+        "duration" : 2.8,
+        "name" : "inis"
+      },
+      {
+        "duration" : 2.5,
+        "name" : "simetri"
+      }
+    ],
+    "startKeys" : []
+  },
+  "throwFromHeight" : {
+    "phases" : [
+      {
+        "duration" : 1.6,
+        "name" : "kur"
+      },
+      {
+        "duration" : 2.8,
+        "name" : "donus"
+      },
+      {
+        "duration" : 2.8,
+        "name" : "dusus"
       },
       {
         "duration" : 4.2,
-        "name" : "compare"
+        "name" : "uclu"
       }
     ],
     "startKeys" : []

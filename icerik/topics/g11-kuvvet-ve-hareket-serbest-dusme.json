@@ -109,38 +109,6 @@
       "start": {}
     },
     {
-      "type": "imageText",
-      "title": "Üç durum, tek ivme",
-      "image": "g11-kuvvet-ve-hareket-serbest-dusme-uc-durum.png",
-      "body": "Üç durumda da ivme aşağı yönlü ve büyüklüğü *g*: turuncu ivme okları aynı.\n\nDeğişen yalnızca ilk hız; mavi hız okları farklı.\n\nGörüntüler 0,6 s arayla; hava direnci önemsenmiyor.",
-      "webScene": {
-        "scene": "throwGraphs",
-        "beats": [
-          {
-            "phase": "setup",
-            "caption": "Üç top, üç farklı ilk hız; hava direnci yok. Aşağı yön + seçildi, konum atıldığı noktadan ölçülür."
-          },
-          {
-            "phase": "asagi",
-            "caption": "**Aşağı atılan:** 40 m'den 10 m/s ile. Hız her 1 s'de 10 m/s artar; 2 s'de 30 m/s ile yere varır."
-          },
-          {
-            "phase": "yukari",
-            "caption": "**Yukarı atılan:** yerden 20 m/s ile. Hız 2 s'de sıfırlanır, tepe 20 m'dedir. İniş de 2 s sürer; top 20 m/s ile döner."
-          },
-          {
-            "phase": "kule",
-            "caption": "**Yüksekten yukarı atılan:** 40 m'den 10 m/s ile. 1 s'de tepede, 2 s'de atıldığı yerde; 4 s'de 30 m/s ile yerde."
-          },
-          {
-            "phase": "compare",
-            "caption": "Üç hız doğrusu paralel: değişen yalnız ilk hız. Eğim, yani ivme, üçünde de *g* = 10 m/s²; tepede de aynı."
-          }
-        ],
-        "start": {}
-      }
-    },
-    {
       "type": "steps",
       "title": "Deney: düşüşü videoyla ölçelim",
       "lead": "Bir topu şerit metrenin önünden bırakın, düşüşü telefonla ağır çekimde kaydedin. Oynatıcının gösterdiği süre gerçek süre değildir; telefonun kare hızını not edin.",
@@ -152,11 +120,6 @@
         "**İlk hızlı düşüş:** topu aşağı ve yukarı atıp aynı yöntemle ölçün; hız–zaman grafiğini çizin.",
         "**Beklenen sonuç:** üç durumda da hız eşit sürelerde eşit değişir; ivme yaklaşık 9,8 m/s², kütleden bağımsız."
       ]
-    },
-    {
-      "type": "simulation",
-      "title": "Simülasyon: serbest düşme",
-      "simulation": "freeFall"
     },
     {
       "type": "steps",
@@ -209,19 +172,32 @@
       "enrichment": true
     },
     {
-      "type": "steps",
-      "title": "İlk hızı olan düşüşler",
-      "steps": [
-        "**Aşağı atılan:** hız ve ivme aynı yönde; hız her saniye 10 m/s artar.",
-        "**Yukarı atılan, çıkarken:** hız yukarı, ivme aşağı; hız her saniye 10 m/s azalır.",
-        "**Tepe noktası:** hız bir an sıfırdır ama ivme yine *g*'dir; cisim orada kalmaz, geri döner.",
-        "**İnerken:** cisim tepeden bırakılmış gibi hızlanır.",
-        "**Simetri:** çıkış ve iniş süreleri eşittir; aynı seviyeden geçerken süratler eşittir."
-      ]
+      "type": "imageText",
+      "title": "Aşağı atılan top",
+      "image": "g11-kuvvet-ve-hareket-serbest-dusme-uc-durum.png",
+      "body": "Üç durumda da ivme aşağı yönlü ve büyüklüğü *g*: turuncu ivme okları aynı.\n\nDeğişen yalnızca ilk hız; mavi hız okları farklı.\n\nGörüntüler 0,6 s arayla; hava direnci önemsenmiyor.",
+      "webScene": {
+        "scene": "throwDown",
+        "beats": [
+          {
+            "phase": "kur",
+            "caption": "Top 40 m'den aşağı doğru *v*₀ = 10 m/s ile atılacak. Hava direnci yok; aşağı yön +, konum atıldığı noktadan."
+          },
+          {
+            "phase": "hareket",
+            "caption": "Hız ve ivme aynı yönde: hız her 1 s'de 10 m/s artar. 2 s'de 30 m/s ile yere varır."
+          },
+          {
+            "phase": "alan",
+            "caption": "Hız doğrusu sıfırdan değil 10'dan başlar. Eğimi ivme, altındaki alan alınan yoldur: (10 + 30)/2 · 2 = 40 m."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "animation",
-      "title": "Yukarı atılan topun stroboskop görüntüsü",
+      "title": "Yukarı atılan top",
       "scene": "upwardThrow",
       "beats": [
         {
@@ -245,24 +221,33 @@
           "caption": "Aynı yükseklikte süratler eşit, hızlar zıt yönlü. Çıkış da iniş de 1 s sürer; top 10 m/s süratle döner."
         }
       ],
-      "start": {}
-    },
-    {
-      "type": "steps",
-      "title": "Hazır veri: ilk hızlı düşüşler",
-      "lead": "Bir top aşağı doğru 5 m/s, öteki yukarı doğru 10 m/s hızla atılıyor; hava direnci önemsenmiyor. Aşağı yön + seçildi: eksi değer yukarı doğru hız demektir.",
-      "steps": [
-        "*t* = 0 → aşağı atılan: 5 m/s; yukarı atılan: −10 m/s",
-        "*t* = 0,5 s → aşağı atılan: 10 m/s; yukarı atılan: −5 m/s",
-        "*t* = 1 s → aşağı atılan: 15 m/s; yukarı atılan: 0 (tepe noktası)",
-        "*t* = 1,5 s → aşağı atılan: 20 m/s; yukarı atılan: 5 m/s",
-        "*t* = 2 s → aşağı atılan: 25 m/s; yukarı atılan: 10 m/s",
-        "İkisinde de hız her 0,5 s'de 5 m/s artıyor: *a* = 10 m/s², bırakılan topla aynı."
-      ]
+      "start": {},
+      "webScene": {
+        "scene": "throwUp",
+        "beats": [
+          {
+            "phase": "kur",
+            "caption": "Top yerden yukarı 20 m/s ile atılacak. Aşağı yön + olduğundan ilk hız −20 m/s; ivme aşağı, *g*."
+          },
+          {
+            "phase": "cikis",
+            "caption": "Çıkarken hız yukarı, ivme aşağı: hız her 1 s'de 10 m/s azalır. 2 s'de tepede *v* = 0, ama ivme yine *g*."
+          },
+          {
+            "phase": "inis",
+            "caption": "Top tepede kalmaz: 20 m'den bırakılmış gibi hızlanır, 20 m/s ile yere döner."
+          },
+          {
+            "phase": "simetri",
+            "caption": "Çıkış ve iniş süreleri eşit. Aynı yükseklikte süratler eşit, hızlar zıt yönlü."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "animation",
-      "title": "Üç düşüş, aynı eğim",
+      "title": "Yüksekten yukarı atılan top",
       "scene": "threeFalls",
       "beats": [
         {
@@ -282,7 +267,29 @@
           "caption": "Yukarı atılan 1 s'de tepede: *v* = 0, doğrusu zaman eksenini kesiyor. İvme yine *g*: sonra aşağı hızlanıyor."
         }
       ],
-      "start": {}
+      "start": {},
+      "webScene": {
+        "scene": "throwFromHeight",
+        "beats": [
+          {
+            "phase": "kur",
+            "caption": "Top 40 m'den yukarı 10 m/s ile atılacak: ilk hız −10 m/s."
+          },
+          {
+            "phase": "donus",
+            "caption": "1 s'de tepede. 2 s'de atıldığı noktaya döner: konum 0, hız bu kez aşağı 10 m/s."
+          },
+          {
+            "phase": "dusus",
+            "caption": "Buradan sonrası aşağı 10 m/s ile atılan topla aynı: 2 s daha düşer, 30 m/s ile yere varır."
+          },
+          {
+            "phase": "uclu",
+            "caption": "Üç atışın hız doğruları paralel: 1 aşağı, 2 yerden yukarı, 3 yüksekten yukarı. Değişen yalnız ilk hız; eğim hep *g*."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "formula",
@@ -296,6 +303,15 @@
         "Yön seçimi: yukarıyı + alırsak *a* = −10 m/s², aşağıyı + alırsak *a* = +10 m/s² olur.",
         "Bırakılan cisimde *v*₀ = 0; bağıntılar *v* = *g*·*t* ve *h* = ½·*g*·*t*² olur."
       ]
+    },
+    {
+      "type": "simulation",
+      "title": "Oyun: topu zamanında indir",
+      "simulation": "freeFall",
+      "webSim": {
+        "simulation": "dropBasketGame",
+        "start": {}
+      }
     },
     {
       "type": "steps",

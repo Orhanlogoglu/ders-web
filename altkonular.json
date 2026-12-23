@@ -906,19 +906,19 @@
       "alt": "ilk-hizsiz-dusus",
       "ad": "Serbest düşme ve ilk hızsız düşüş",
       "ilkSlayt": 0,
-      "sonSlayt": 13
+      "sonSlayt": 11
     },
     {
       "alt": "ilk-hizli-dusus",
       "ad": "İlk hızlı düşüşler",
-      "ilkSlayt": 14,
-      "sonSlayt": 18
+      "ilkSlayt": 12,
+      "sonSlayt": 16
     },
     {
       "alt": "ozet-ve-yazili",
       "ad": "Örnekler, gök cisimleri, özet ve yazılı sorular",
-      "ilkSlayt": 19,
-      "sonSlayt": 21
+      "ilkSlayt": 17,
+      "sonSlayt": 19
     }
   ],
   "g11-kuvvet-ve-hareket-newton-in-hareket-yasalari": [
