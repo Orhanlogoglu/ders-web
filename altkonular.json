@@ -952,13 +952,13 @@
       "alt": "buyukluk-ve-yon",
       "ad": "Sürtünme kuvvetinin büyüklüğü ve yönü",
       "ilkSlayt": 9,
-      "sonSlayt": 14
+      "sonSlayt": 21
     },
     {
       "alt": "ozet-ve-yazili",
       "ad": "Örnekler, ABS, özet ve yazılı sorular",
-      "ilkSlayt": 15,
-      "sonSlayt": 17
+      "ilkSlayt": 22,
+      "sonSlayt": 24
     }
   ],
   "g11-kuvvet-ve-hareket-limit-hiz": [
@@ -972,13 +972,13 @@
       "alt": "direnc-ve-denge",
       "ad": "Hız–zaman grafiği, direnç modeli ve denge",
       "ilkSlayt": 7,
-      "sonSlayt": 12
+      "sonSlayt": 13
     },
     {
       "alt": "ozet-ve-yazili",
       "ad": "Örnekler, özet ve yazılı sorular",
-      "ilkSlayt": 13,
-      "sonSlayt": 15
+      "ilkSlayt": 14,
+      "sonSlayt": 16
     }
   ],
   "g11-kuvvet-ve-hareket-duzgun-cembersel-hareket": [

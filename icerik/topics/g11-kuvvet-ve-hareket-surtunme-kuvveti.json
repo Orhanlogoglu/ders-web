@@ -45,9 +45,9 @@
       "steps": [
         "**Sürtünme kuvveti:** değen yüzeyler arasında, kaymaya ya da kayma eğilimine zıt yönde etkiyen kuvvet.",
         "**Statik sürtünme (*f*ₛ):** cisim kaymıyorken etkir; uygulanan kuvvetle birlikte artar.",
-        "**En büyük statik sürtünme:** *μ*ₛ·*N*; kuvvet bunu aşınca cisim kaymaya başlar.",
+        "**En büyük statik sürtünme:** *k*ₛ·*N*; kuvvet bunu aşınca cisim kaymaya başlar.",
         "**Kinetik sürtünme (*f*ₖ):** kayan cisme etkir; büyüklüğü yaklaşık sabittir.",
-        "**Sürtünme katsayısı (*μ*):** yüzeylerin cinsine bağlı, birimsiz sayı; genellikle *μ*ₖ < *μ*ₛ.",
+        "**Sürtünme katsayısı (*k*):** yüzeylerin cinsine bağlı, birimsiz sayı; genellikle *k*ₖ < *k*ₛ.",
         "**Neye bağlı değil:** yaklaşık olarak temas alanına ve kayma hızına bağlı değildir."
       ]
     },
@@ -57,7 +57,7 @@
       "steps": [
         "**Ortak:** ikisi de yüzeye paralel ve kaymaya ya da kayma eğilimine zıt yönde etkir.",
         "**Ne zaman:** statik, cisim kaymazken; kinetik, cisim kayarken etkir.",
-        "**Büyüklük:** statik 0 ile *μ*ₛ·*N* arasında değişir; kinetik *μ*ₖ·*N* değerinde sabittir.",
+        "**Büyüklük:** statik 0 ile *k*ₛ·*N* arasında değişir; kinetik *k*ₖ·*N* değerinde sabittir.",
         "**Hangisi büyük:** en büyük statik sürtünme, kinetik sürtünmeden genellikle büyüktür.",
         "**Yuvarlanan tekerlek:** kaymadan dönen tekerleğin yere değen noktası o an durur; sürtünme statiktir."
       ]
@@ -90,11 +90,11 @@
         },
         {
           "phase": "limit",
-          "caption": "15 N'da statik sürtünme en büyük değerine ulaşır: *μ*ₛ·*N* = 0,5 · 30 N = 15 N. Blok kaymak üzere."
+          "caption": "15 N'da statik sürtünme en büyük değerine ulaşır: *k*ₛ·*N* = 0,5 · 30 N = 15 N. Blok kaymak üzere."
         },
         {
           "phase": "slip",
-          "caption": "Blok kaymaya başlar; sürtünme kinetik olur ve 9 N'a düşer: *f*ₖ = *μ*ₖ·*N* = 0,3 · 30 N."
+          "caption": "Blok kaymaya başlar; sürtünme kinetik olur ve 9 N'a düşer: *f*ₖ = *k*ₖ·*N* = 0,3 · 30 N."
         },
         {
           "phase": "slide",
@@ -134,7 +134,7 @@
           }
         ],
         "shadeArea": false,
-        "note": "Örnek değerler: 3 kg'lık blok, *μ*ₛ = 0,5, *μ*ₖ = 0,3. 15 N'a kadar sürtünme uygulanan kuvvete eşit (statik); blok kayınca 9 N'a düşer ve sabit kalır (kinetik).",
+        "note": "Örnek değerler: 3 kg'lık blok, *k*ₛ = 0,5, *k*ₖ = 0,3. 15 N'a kadar sürtünme uygulanan kuvvete eşit (statik); blok kayınca 9 N'a düşer ve sabit kalır (kinetik).",
         "xStep": 5,
         "yStep": 3
       }
@@ -142,12 +142,12 @@
     {
       "type": "formula",
       "title": "Sürtünme kuvvetinin büyüklüğü",
-      "formula": "*f*ₖ = *μ*ₖ·*N*",
+      "formula": "*f*ₖ = *k*ₖ·*N*",
       "notes": [
         "*f*ₖ: kinetik sürtünme kuvveti (N)",
-        "*μ*ₖ: kinetik sürtünme katsayısı (birimsiz)",
+        "*k*ₖ: kinetik sürtünme katsayısı (birimsiz)",
         "*N*: yüzeyin cisme uyguladığı normal kuvvet (N)",
-        "Statik sürtünme 0 ile *μ*ₛ·*N* arasında, kuvveti dengeleyecek kadar olur.",
+        "Statik sürtünme 0 ile *k*ₛ·*N* arasında, kuvveti dengeleyecek kadar olur.",
         "Yatay zeminde, başka düşey kuvvet yoksa *N* = *m*·*g* olur."
       ]
     },
@@ -190,6 +190,139 @@
         "**Banttaki koli:** bantla birlikte hızlanan koliye statik sürtünme hareket yönünde etkir.",
         "**Ortak kural:** sürtünme, yüzeylerin birbirine göre kaymasına ya da kayma eğilimine zıttır."
       ]
+    },
+    {
+      "type": "steps",
+      "title": "Yatay düzlemde sürtünme",
+      "steps": [
+        "Yatay zeminde 10 kg'lık sandık: *N* = *m*·*g* = 100 N. Sürtünme en çok *k*·*N* = 50 N olabilir.",
+        "50 N ile 37° yukarı çekilirse kuvvetin düşey bileşeni (30 N) sandığı hafifletir: *N* = 70 N. Sürtünme azalır, sandık kayar.",
+        "Aynı kuvvet 37° aşağı doğru iterse *N* = 130 N olur. Sürtünme sınırı büyür; sandık kıpırdamaz, *f* = 40 N.",
+        "Yatay düzlemde *N* her zaman *m*·*g* değildir: açılı kuvvet *N*'yi, dolayısıyla sürtünme sınırını değiştirir."
+      ],
+      "webScene": {
+        "scene": "frictionHorizontal",
+        "beats": [
+          {
+            "phase": "duz",
+            "caption": "Yatay zeminde 10 kg'lık sandık: *N* = *m*·*g* = 100 N. Sürtünme en çok *k*·*N* = 50 N olabilir."
+          },
+          {
+            "phase": "cek",
+            "caption": "50 N ile 37° yukarı çekilirse kuvvetin düşey bileşeni (30 N) sandığı hafifletir: *N* = 70 N. Sürtünme azalır, sandık kayar."
+          },
+          {
+            "phase": "bastir",
+            "caption": "Aynı kuvvet 37° aşağı doğru iterse *N* = 130 N olur. Sürtünme sınırı büyür; sandık kıpırdamaz, *f* = 40 N."
+          },
+          {
+            "phase": "ozet",
+            "caption": "Yatay düzlemde *N* her zaman *m*·*g* değildir: açılı kuvvet *N*'yi, dolayısıyla sürtünme sınırını değiştirir."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: açılı çekilen kızak",
+      "lead": "Yatay zeminde duran 8 kg'lık kızak, yatayla 37° yukarı doğru 50 N kuvvetle çekiliyor. Kızakla zemin arasında *k* = 0,4. Kızağın ivmesi kaç m/s²'dir? (sin 37° = 0,6; cos 37° = 0,8)",
+      "steps": [
+        "Bileşenler: *F*ₓ = 50 · 0,8 = 40 N; *F*ᵧ = 50 · 0,6 = 30 N",
+        "Normal kuvvet: *N* = 80 − 30 = 50 N",
+        "Sürtünme: *f* = 0,4 · 50 = 20 N < 40 N, kızak kayar",
+        "*a* = (40 − 20) / 8 = 2,5 m/s²"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Eğik düzlemde sürtünme",
+      "steps": [
+        "37° eğik düzlemde 10 kg'lık cisim: ağırlığın düzleme paralel bileşeni 60 N, dik bileşeni 80 N. *N* = 80 N.",
+        "*k* = 0,8 ise sınır 64 N. 60 N bunu aşmaz: cisim durur, sürtünme 60 N'dir.",
+        "*k* = 0,5 ise sınır 40 N. Cisim aşağı kayar, sürtünme yukarı yönlü: *a* = 2 m/s².",
+        "Yukarı fırlatılan cisimde sürtünme aşağı döner: çıkarken 10 m/s² ile yavaşlar, inerken 2 m/s² ile hızlanır."
+      ],
+      "webScene": {
+        "scene": "frictionIncline",
+        "beats": [
+          {
+            "phase": "bilesen",
+            "caption": "37° eğik düzlemde 10 kg'lık cisim: ağırlığın düzleme paralel bileşeni 60 N, dik bileşeni 80 N. *N* = 80 N."
+          },
+          {
+            "phase": "durur",
+            "caption": "*k* = 0,8 ise sınır 64 N. 60 N bunu aşmaz: cisim durur, sürtünme 60 N'dir."
+          },
+          {
+            "phase": "kayar",
+            "caption": "*k* = 0,5 ise sınır 40 N. Cisim aşağı kayar, sürtünme yukarı yönlü: *a* = 2 m/s²."
+          },
+          {
+            "phase": "yukari",
+            "caption": "Yukarı fırlatılan cisimde sürtünme aşağı döner: çıkarken 10 m/s² ile yavaşlar, inerken 2 m/s² ile hızlanır."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: eğik düzlemde kayma sınırı",
+      "lead": "Bir tahta, üzerindeki kutuyla birlikte bir ucundan yavaş yavaş kaldırılıyor. Kutu, tahta yatayla 37° açı yaptığında kaymaya başlıyor. Statik sürtünme katsayısı kaçtır? Kutunun kütlesi 2 katına çıkarsa bu açı değişir mi?",
+      "steps": [
+        "Tam kayma sınırında: *m*·*g*·sin *θ* = *k*·*N*",
+        "*N* = *m*·*g*·cos *θ*",
+        "*k* = sin *θ* / cos *θ* = tan 37° = 0,75",
+        "Kütle sadeleşir: açı kütleye bağlı değildir, yine 37° olur."
+      ],
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Düşey düzlemde sürtünme",
+      "steps": [
+        "2 kg'lık cisim duvara 60 N ile bastırılıyor, *k* = 0,5. Burada *N* = *F*'dir. Sınır 30 N, ağırlık 20 N: cisim durur.",
+        "Daha çok bastırmak sınırı büyütür ama sürtünmeyi büyütmez: cisim duruyorsa *f* ağırlığa eşittir, 20 N.",
+        "30 N ile bastırılırsa sınır 15 N'ye iner; cisim 2,5 m/s² ivmeyle aşağı kayar.",
+        "Düşmemesi için *k*·*F* en az *m*·*g* olmalı: *F* = 20 / 0,5 = 40 N."
+      ],
+      "webScene": {
+        "scene": "frictionVertical",
+        "beats": [
+          {
+            "phase": "durur",
+            "caption": "2 kg'lık cisim duvara 60 N ile bastırılıyor, *k* = 0,5. Burada *N* = *F*'dir. Sınır 30 N, ağırlık 20 N: cisim durur."
+          },
+          {
+            "phase": "cok",
+            "caption": "Daha çok bastırmak sınırı büyütür ama sürtünmeyi büyütmez: cisim duruyorsa *f* ağırlığa eşittir, 20 N."
+          },
+          {
+            "phase": "kayar",
+            "caption": "30 N ile bastırılırsa sınır 15 N'ye iner; cisim 2,5 m/s² ivmeyle aşağı kayar."
+          },
+          {
+            "phase": "sinir",
+            "caption": "Düşmemesi için *k*·*F* en az *m*·*g* olmalı: *F* = 20 / 0,5 = 40 N."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: duvara bastırılan kitap",
+      "lead": "Kütlesi 1,2 kg olan bir kitap, düşey duvara yatay bir kuvvetle bastırılarak tutuluyor. Kitapla duvar arasında *k* = 0,3. Kitabın kaymaması için kuvvet en az kaç N olmalıdır? 50 N ile bastırılırsa sürtünme kuvveti kaç N olur?",
+      "steps": [
+        "Ağırlık: *m*·*g* = 1,2 · 10 = 12 N",
+        "Sınırda *k*·*F* = 12 → *F* = 12 / 0,3 = 40 N",
+        "50 N ile bastırılınca sınır 0,3 · 50 = 15 N olur; 12 N bunu aşmaz, kitap durur.",
+        "Duran kitapta sürtünme ağırlığa eşittir: 12 N, yukarı yönlü."
+      ],
+      "beyondProgram": true
     },
     {
       "type": "animation",
@@ -235,7 +368,7 @@
     {
       "type": "steps",
       "title": "Örnek: kilitli tekerlek ve ABS",
-      "lead": "24 m/s hızla düz yolda giden bir otomobil sert fren yapıyor. Kuru asfalt için *μ*ₖ = 0,6 ve *μ*ₛ = 0,8 alınsın; hava direnci önemsenmiyor. Tekerlekler kilitlenirse ve kaymadan dönerse durma süresi ve yolu ne olur?",
+      "lead": "24 m/s hızla düz yolda giden bir otomobil sert fren yapıyor. Kuru asfalt için *k*ₖ = 0,6 ve *k*ₛ = 0,8 alınsın; hava direnci önemsenmiyor. Tekerlekler kilitlenirse ve kaymadan dönerse durma süresi ve yolu ne olur?",
       "steps": [
         "Kilitli tekerlek (kinetik): *a* = 0,6 · 10 m/s² = 6 m/s² → *t* = 24 / 6 = 4 s",
         "Yol: ortalama hız 12 m/s · 4 s = 48 m",
@@ -246,8 +379,26 @@
     },
     {
       "type": "steps",
+      "title": "Oyun: sürtünmeyi hesapla",
+      "lead": "Önce hesaplayın, sonra oku ya da bayrağı sürükleyip deneyin. *g* = 10 m/s².",
+      "steps": [
+        "**Hızı bul:** kayan sandık bayrakta dursun.",
+        "**Nerede durur?** Durma yolunu hesaplayın.",
+        "**Kıpırdatma:** sandığı kaydırmayan en büyük kuvveti bulun.",
+        "**Sabit hız:** kayan sandığın hızı değişmesin.",
+        "**Kamyonet:** koli kaymadan en büyük ivmeyle kalkın.",
+        "**Eğik düzlem:** kutunun kaymaya başlayacağı açıyı bulun.",
+        "**Duvar:** kitabı düşürmeyen en küçük kuvveti bulun."
+      ],
+      "webSim": {
+        "simulation": "frictionGame",
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
       "title": "Örnek: kaydırılmak istenen sandık",
-      "lead": "Yatay zeminde duran 20 kg'lık bir sandığa yatay kuvvet uygulanıyor; zemin ile sandık arasında *μ*ₛ = 0,5 ve *μ*ₖ = 0,4. Hava direnci önemsenmiyor. Önce 60 N, sonra 120 N uygulanırsa ne olur?",
+      "lead": "Yatay zeminde duran 20 kg'lık bir sandığa yatay kuvvet uygulanıyor; zemin ile sandık arasında *k*ₛ = 0,5 ve *k*ₖ = 0,4. Hava direnci önemsenmiyor. Önce 60 N, sonra 120 N uygulanırsa ne olur?",
       "steps": [
         "*N* = *m*·*g* = 20 kg · 10 m/s² = 200 N",
         "En büyük statik sürtünme: 0,5 · 200 N = 100 N",
@@ -259,10 +410,10 @@
     {
       "type": "steps",
       "title": "Örnek: yavaşlayan kızak",
-      "lead": "Karlı düz bir zeminde 6 m/s hızla kaymakta olan kızağı artık kimse itmiyor. Kızak ile kar arasında *μ*ₖ = 0,1; hava direnci önemsenmiyor. Kızak ne kadar sürede, ne kadar yolda durur?",
+      "lead": "Karlı düz bir zeminde 6 m/s hızla kaymakta olan kızağı artık kimse itmiyor. Kızak ile kar arasında *k*ₖ = 0,1; hava direnci önemsenmiyor. Kızak ne kadar sürede, ne kadar yolda durur?",
       "steps": [
-        "Yatayda tek kuvvet sürtünmedir: *f*ₖ = *μ*ₖ·*m*·*g*",
-        "*a* = *f*ₖ / *m* = *μ*ₖ·*g* = 0,1 · 10 m/s² = 1 m/s², harekete zıt",
+        "Yatayda tek kuvvet sürtünmedir: *f*ₖ = *k*ₖ·*m*·*g*",
+        "*a* = *f*ₖ / *m* = *k*ₖ·*g* = 0,1 · 10 m/s² = 1 m/s², harekete zıt",
         "Durma süresi: 6 m/s / 1 m/s² = 6 s",
         "Yol: ortalama hız 3 m/s · 6 s = 18 m (hız–zaman grafiğinde üçgenin alanı)",
         "Kütle sadeleşti: ağır ve hafif kızak aynı yolda durur."
@@ -273,8 +424,8 @@
       "title": "Özet",
       "bullets": [
         "Sürtünme kuvveti, değen yüzeyler arasında kaymaya ya da kayma eğilimine zıt yönde etkir.",
-        "Statik sürtünme cisim kaymazken etkir; 0 ile *μ*ₛ·*N* arasında, kuvveti dengeleyecek kadardır.",
-        "Kinetik sürtünme kayan cisme etkir: *f*ₖ = *μ*ₖ·*N*; en büyük statik sürtünmeden genellikle küçüktür.",
+        "Statik sürtünme cisim kaymazken etkir; 0 ile *k*ₛ·*N* arasında, kuvveti dengeleyecek kadardır.",
+        "Kinetik sürtünme kayan cisme etkir: *f*ₖ = *k*ₖ·*N*; en büyük statik sürtünmeden genellikle küçüktür.",
         "Sürtünme–uygulanan kuvvet grafiği önce eğik doğrudur; kayma başlayınca daha düşük bir yatay doğruya iner.",
         "Yürüyen insana ve pedalla döndürülen tekerleğe yerden etkiyen statik sürtünme hareket yönündedir.",
         "Sürtünme katsayısı yüzeylerin cinsine bağlıdır; yaklaşık olarak temas alanına ve hıza bağlı değildir."
@@ -317,7 +468,7 @@
       "answerIndex": 2,
       "solutionSteps": [
         "Zemin masayı ve üstündeki kutuyu birlikte taşır: *N* = (25 + 15) kg · 10 m/s² = 400 N",
-        "*f*ₖ = *μ*ₖ·*N* = 0,2 · 400 N = 80 N",
+        "*f*ₖ = *k*ₖ·*N* = 0,2 · 400 N = 80 N",
         "Hız sabit, net kuvvet sıfır: *F* = *f*ₖ = 80 N"
       ],
       "difficulty": 1
@@ -369,7 +520,7 @@
       "solutionSteps": [
         "Blok kayarken sürtünme sabit 12 N'dur: kinetik sürtünme.",
         "*N* = *m*·*g* = 3 kg · 10 m/s² = 30 N",
-        "*μ*ₖ = *f*ₖ / *N* = 12 N / 30 N = 0,4"
+        "*k*ₖ = *f*ₖ / *N* = 12 N / 30 N = 0,4"
       ],
       "difficulty": 2
     },

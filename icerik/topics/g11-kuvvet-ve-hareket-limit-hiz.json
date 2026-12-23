@@ -511,6 +511,21 @@
     },
     {
       "type": "steps",
+      "title": "Oyun: yumuşak iniş",
+      "lead": "Önce hesaplayın, sonra deneyin. *g* = 10 m/s².",
+      "steps": [
+        "**Limit hız:** hava direncinin ağırlığı dengelediği hızı bulun.",
+        "**Kütle:** kütle artınca limit hız nasıl değişir?",
+        "**Paraşüt:** istenen iniş hızı için paraşütü seçin.",
+        "**Açma anı:** yere istenen sürede varmak için paraşütü doğru yükseklikte açın."
+      ],
+      "webSim": {
+        "simulation": "parachuteGame",
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
       "title": "Örnek: limit hızdaki paraşütçü",
       "lead": "Donanımıyla birlikte kütlesi 80 kg olan bir paraşütçü önce paraşütsüz, sonra paraşütü açık olarak limit hızla iniyor. İki durumda hava direnci ne kadardır?",
       "steps": [

@@ -65,10 +65,10 @@ const nt = (v) => nicelikTR(v, "N", 1);
 const YAVAS = "×¼ yavaş", KUTLE_YAZI = nicelikTR(KUTLE, "kg", 1);
 const SATIRLAR = [
   "*N* = *m*·*g* = " + nt(NORMAL),
-  "*μ*ₛ·*N* = " + sayiTR(MU_S, 2) + " · " + nt(NORMAL) + " = " + nt(EN_BUYUK_STATIK),
-  "*μ*ₖ·*N* = " + sayiTR(MU_K, 2) + " · " + nt(NORMAL) + " = " + nt(KINETIK),
+  "*k*ₛ·*N* = " + sayiTR(MU_S, 2) + " · " + nt(NORMAL) + " = " + nt(EN_BUYUK_STATIK),
+  "*k*ₖ·*N* = " + sayiTR(MU_K, 2) + " · " + nt(NORMAL) + " = " + nt(KINETIK),
 ];
-const KISA_SATIRLAR = ["*N* = " + nt(NORMAL), "*μ*ₛ·*N* = " + nt(EN_BUYUK_STATIK), "*μ*ₖ·*N* = " + nt(KINETIK)];
+const KISA_SATIRLAR = ["*N* = " + nt(NORMAL), "*k*ₛ·*N* = " + nt(EN_BUYUK_STATIK), "*k*ₖ·*N* = " + nt(KINETIK)];
 const kuvvetYazisi = (f) => "*F* = " + nt(Math.min(Math.max(Math.round(f), 0), SON_KUVVET));
 const statikYazisi = (f) => "*f*ₛ = " + nt(Math.min(Math.max(Math.round(f), 0), EN_BUYUK_STATIK));
 const KINETIK_YAZI = "*f*ₖ = " + nt(KINETIK);

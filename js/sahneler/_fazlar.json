@@ -2416,5 +2416,68 @@
       }
     ],
     "startKeys" : []
+  },
+  "frictionHorizontal" : {
+    "phases" : [
+      {
+        "duration" : 3,
+        "name" : "duz"
+      },
+      {
+        "duration" : 5,
+        "name" : "cek"
+      },
+      {
+        "duration" : 4,
+        "name" : "bastir"
+      },
+      {
+        "duration" : 3,
+        "name" : "ozet"
+      }
+    ],
+    "startKeys" : []
+  },
+  "frictionIncline" : {
+    "phases" : [
+      {
+        "duration" : 3.5,
+        "name" : "bilesen"
+      },
+      {
+        "duration" : 3,
+        "name" : "durur"
+      },
+      {
+        "duration" : 6,
+        "name" : "kayar"
+      },
+      {
+        "duration" : 6.5,
+        "name" : "yukari"
+      }
+    ],
+    "startKeys" : []
+  },
+  "frictionVertical" : {
+    "phases" : [
+      {
+        "duration" : 3.5,
+        "name" : "durur"
+      },
+      {
+        "duration" : 3.5,
+        "name" : "cok"
+      },
+      {
+        "duration" : 5,
+        "name" : "kayar"
+      },
+      {
+        "duration" : 3,
+        "name" : "sinir"
+      }
+    ],
+    "startKeys" : []
   }
 }
