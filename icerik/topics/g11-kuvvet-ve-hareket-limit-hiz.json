@@ -71,264 +71,66 @@
     },
     {
       "type": "steps",
-      "title": "Etkinlik: düz ve buruşuk kâğıt",
+      "title": "Yüzey alanı: açık ve kapalı şemsiye",
       "steps": [
-        "**Düzenek:** aynı kâğıttan iki yaprak; biri düz, biri sıkıca buruşturulmuş.",
-        "**Deneme:** ikisini aynı yükseklikten aynı anda bırakın.",
-        "**Gözlem:** buruşuk kâğıt önce yere değer; düz kâğıt salınarak yavaş iner.",
-        "**Açıklama:** kütleler aynı; düz kâğıdın kesit alanı büyük, hava direnci de büyük.",
-        "**Sonuç:** limit hız cismin şekline ve kesit alanına bağlıdır."
-      ]
+        "Aynı şemsiye bir kez açık, bir kez kapalı bırakılıyor. Ağırlık değişmez, harekete dik yüzey alanı değişir.",
+        "Açık şemsiye hemen limit hızına ulaşır ve yavaş iner. Kapalı şemsiye hızlanmaya devam eder.",
+        "Limit hızda ikisinde de hava direnci ağırlığa, 8 N'a eşittir. Kapalı şemsiye bu direnci ancak çok daha büyük hızda bulur.",
+        "Alan küçüldükçe limit hız büyür ve bu hıza ulaşmak daha uzun sürer."
+      ],
+      "webScene": {
+        "scene": "umbrellaArea",
+        "beats": [
+          {
+            "phase": "tanit",
+            "caption": "Aynı şemsiye bir kez açık, bir kez kapalı bırakılıyor. Ağırlık değişmez, harekete dik yüzey alanı değişir."
+          },
+          {
+            "phase": "dusus",
+            "caption": "Açık şemsiye hemen limit hızına ulaşır ve yavaş iner. Kapalı şemsiye hızlanmaya devam eder."
+          },
+          {
+            "phase": "denge",
+            "caption": "Limit hızda ikisinde de hava direnci ağırlığa, 8 N'a eşittir. Kapalı şemsiye bu direnci ancak çok daha büyük hızda bulur."
+          },
+          {
+            "phase": "grafik",
+            "caption": "Alan küçüldükçe limit hız büyür ve bu hıza ulaşmak daha uzun sürer."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
-      "title": "Deney: kek kâğıtlarıyla limit hız",
-      "lead": "Kek kâğıtlarını iç içe geçirip en az 2 m yükseklikten bırakın; düşüşü ağır çekimde kaydedip son 1 m'deki hızı ölçün.",
+      "title": "Ağırlık: yüklü ve yüksüz şemsiye",
       "steps": [
-        "**Düzenek:** iç içe geçen kek kâğıtları, şerit metre, ağır çekim çekebilen telefon.",
-        "**Değişkenler:** bağımsız: kâğıt sayısı (kütle); bağımlı: limit hız; sabit: şekil ve kesit alanı.",
-        "**Süre ölçümü:** son 1 m'nin süresi = kare sayısı / kare hızı; ör. 240 kare/s'lik kayıtta 120 kare 0,5 s'dir.",
-        "**Örnek veri:** 1 kâğıt ≈ 1 m/s, 4 kâğıt ≈ 2 m/s, 9 kâğıt ≈ 3 m/s",
-        "**Beklenen sonuç:** kütle arttıkça limit hız artar; kütle 4 katına çıkınca limit hız yaklaşık 2 katına çıkar.",
-        "**Simülasyon:** veriler bir düşme simülasyonuyla da toplanabilir."
-      ]
-    },
-    {
-      "type": "graph",
-      "title": "Hava direnciyle düşüş: hız–zaman",
-      "graph": {
-        "kind": "line",
-        "xLabel": "Zaman (s)",
-        "yLabel": "Hız (m/s)",
-        "series": [
+        "Bu kez iki şemsiye de açık: alanlar eşit. Birine yük asıldı, toplam ağırlığı 8 N yerine 32 N.",
+        "İkisi başta birlikte hızlanır. Yüksüz olan önce limit hıza ulaşır, yüklü olan öne geçer.",
+        "Ağır olanda dengeyi kurmak için 32 N hava direnci gerekir. Bunun için daha hızlı düşmesi gerekir.",
+        "Ağırlık 4 katına çıkınca limit hız 2 katına çıkar: 4 m/s yerine 8 m/s."
+      ],
+      "webScene": {
+        "scene": "umbrellaWeight",
+        "beats": [
           {
-            "name": "Hafif top",
-            "points": [
-              [
-                0,
-                0
-              ],
-              [
-                0.25,
-                2.449
-              ],
-              [
-                0.5,
-                4.621
-              ],
-              [
-                0.75,
-                6.351
-              ],
-              [
-                1,
-                7.616
-              ],
-              [
-                1.25,
-                8.483
-              ],
-              [
-                1.5,
-                9.051
-              ],
-              [
-                1.75,
-                9.414
-              ],
-              [
-                2,
-                9.64
-              ],
-              [
-                2.25,
-                9.78
-              ],
-              [
-                2.5,
-                9.866
-              ],
-              [
-                2.75,
-                9.919
-              ],
-              [
-                3,
-                9.951
-              ],
-              [
-                3.25,
-                9.97
-              ],
-              [
-                3.5,
-                9.982
-              ],
-              [
-                3.75,
-                9.989
-              ],
-              [
-                4,
-                9.993
-              ],
-              [
-                4.25,
-                9.996
-              ],
-              [
-                4.5,
-                9.998
-              ],
-              [
-                4.75,
-                9.999
-              ],
-              [
-                5,
-                9.999
-              ],
-              [
-                5.25,
-                9.999
-              ],
-              [
-                5.5,
-                10
-              ],
-              [
-                5.75,
-                10
-              ],
-              [
-                6,
-                10
-              ]
-            ]
+            "phase": "tanit",
+            "caption": "Bu kez iki şemsiye de açık: alanlar eşit. Birine yük asıldı, toplam ağırlığı 8 N yerine 32 N."
           },
           {
-            "name": "Ağır top (4 kat kütle)",
-            "points": [
-              [
-                0,
-                0
-              ],
-              [
-                0.25,
-                2.487
-              ],
-              [
-                0.5,
-                4.898
-              ],
-              [
-                0.75,
-                7.167
-              ],
-              [
-                1,
-                9.242
-              ],
-              [
-                1.25,
-                11.092
-              ],
-              [
-                1.5,
-                12.703
-              ],
-              [
-                1.75,
-                14.078
-              ],
-              [
-                2,
-                15.232
-              ],
-              [
-                2.25,
-                16.186
-              ],
-              [
-                2.5,
-                16.966
-              ],
-              [
-                2.75,
-                17.597
-              ],
-              [
-                3,
-                18.103
-              ],
-              [
-                3.25,
-                18.507
-              ],
-              [
-                3.5,
-                18.828
-              ],
-              [
-                3.75,
-                19.081
-              ],
-              [
-                4,
-                19.281
-              ],
-              [
-                4.25,
-                19.437
-              ],
-              [
-                4.5,
-                19.561
-              ],
-              [
-                4.75,
-                19.657
-              ],
-              [
-                5,
-                19.732
-              ],
-              [
-                5.25,
-                19.791
-              ],
-              [
-                5.5,
-                19.837
-              ],
-              [
-                5.75,
-                19.873
-              ],
-              [
-                6,
-                19.901
-              ]
-            ]
+            "phase": "dusus",
+            "caption": "İkisi başta birlikte hızlanır. Yüksüz olan önce limit hıza ulaşır, yüklü olan öne geçer."
           },
           {
-            "name": "Hava olmasaydı",
-            "points": [
-              [
-                0,
-                0
-              ],
-              [
-                2,
-                20
-              ]
-            ]
+            "phase": "denge",
+            "caption": "Ağır olanda dengeyi kurmak için 32 N hava direnci gerekir. Bunun için daha hızlı düşmesi gerekir."
+          },
+          {
+            "phase": "grafik",
+            "caption": "Ağırlık 4 katına çıkınca limit hız 2 katına çıkar: 4 m/s yerine 8 m/s."
           }
         ],
-        "shadeArea": false,
-        "note": "Aynı büyüklükte iki top için hesaplanmış eğriler. İkisi de havasız düşüşle aynı eğimle başlar, sonra yatıklaşır. Kütle 4 katına çıkınca limit hız 2 katına çıkar.",
-        "xStep": 1,
-        "yStep": 5
+        "start": {}
       }
     },
     {
@@ -359,6 +161,7 @@
       "title": "Günlük hayatta limit hız",
       "steps": [
         "**Paraşüt:** açılınca kesit alanı büyür, limit hız güvenli bir değere iner.",
+        "**Düz ve buruşuk kâğıt:** ağırlıkları aynıdır; düz kâğıdın alanı büyük olduğundan daha yavaş iner.",
         "**Karahindiba tohumu:** hafif ve tüylü; limit hızı çok küçük olduğundan rüzgârla uzağa taşınır.",
         "**Dolu:** iri dolu taneleri daha büyük limit hızla düşer, daha çok hasar verir.",
         "**Bisikletli:** öne eğilerek kesit alanını küçültür, hava direncini azaltır.",

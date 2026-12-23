@@ -10,31 +10,31 @@
       "alt": "yatay",
       "ad": "Yatay atış",
       "ilkSlayt": 4,
-      "sonSlayt": 5
+      "sonSlayt": 4
     },
     {
       "alt": "bilesenler",
       "ad": "Hız bileşenleri",
-      "ilkSlayt": 6,
-      "sonSlayt": 9
+      "ilkSlayt": 5,
+      "sonSlayt": 7
     },
     {
       "alt": "egik",
       "ad": "Eğik atış",
-      "ilkSlayt": 10,
-      "sonSlayt": 16
+      "ilkSlayt": 8,
+      "sonSlayt": 11
     },
     {
       "alt": "farkli",
       "ad": "Farklı durumlarda fırlatma",
-      "ilkSlayt": 17,
-      "sonSlayt": 21
+      "ilkSlayt": 12,
+      "sonSlayt": 18
     },
     {
       "alt": "egik",
       "ad": "Eğik atış",
-      "ilkSlayt": 22,
-      "sonSlayt": 22
+      "ilkSlayt": 19,
+      "sonSlayt": 19
     }
   ],
   "g9-fizik-bilimi-fizik-bilimi": [
@@ -900,12 +900,12 @@
       "alt": "ilk-hizsiz-dusus",
       "ad": "Serbest düşme ve ilk hızsız düşüş",
       "ilkSlayt": 0,
-      "sonSlayt": 9
+      "sonSlayt": 8
     },
     {
       "alt": "ilk-hizli-dusus",
       "ad": "İlk hızlı düşüşler",
-      "ilkSlayt": 10,
+      "ilkSlayt": 9,
       "sonSlayt": 14
     },
     {
@@ -926,33 +926,33 @@
       "alt": "net-kuvvet-ve-ivme",
       "ad": "Net kuvvet, kütle, ivme ve serbest cisim diyagramı",
       "ilkSlayt": 9,
-      "sonSlayt": 18
+      "sonSlayt": 15
     },
     {
       "alt": "ozet-ve-yazili",
       "ad": "Etki–tepki, örnekler, özet ve yazılı sorular",
-      "ilkSlayt": 19,
-      "sonSlayt": 22
+      "ilkSlayt": 16,
+      "sonSlayt": 20
     }
   ],
   "g11-kuvvet-ve-hareket-surtunme-kuvveti": [
     {
       "alt": "statik-ve-kinetik",
-      "ad": "Statik ve kinetik sürtünme, ölçüm",
+      "ad": "Statik ve kinetik sürtünme",
       "ilkSlayt": 0,
-      "sonSlayt": 6
+      "sonSlayt": 4
     },
     {
       "alt": "buyukluk-ve-yon",
       "ad": "Sürtünme kuvvetinin büyüklüğü ve yönü",
-      "ilkSlayt": 7,
-      "sonSlayt": 15
+      "ilkSlayt": 5,
+      "sonSlayt": 13
     },
     {
       "alt": "ozet-ve-yazili",
       "ad": "Örnekler, ABS, özet ve yazılı sorular",
-      "ilkSlayt": 16,
-      "sonSlayt": 16
+      "ilkSlayt": 14,
+      "sonSlayt": 14
     }
   ],
   "g11-kuvvet-ve-hareket-limit-hiz": [
@@ -964,15 +964,15 @@
     },
     {
       "alt": "direnc-ve-denge",
-      "ad": "Hız–zaman grafiği, direnç modeli ve denge",
+      "ad": "Hava direncinin modeli ve denge",
       "ilkSlayt": 7,
-      "sonSlayt": 11
+      "sonSlayt": 10
     },
     {
       "alt": "ozet-ve-yazili",
       "ad": "Örnekler, özet ve yazılı sorular",
-      "ilkSlayt": 12,
-      "sonSlayt": 12
+      "ilkSlayt": 11,
+      "sonSlayt": 11
     }
   ],
   "g11-kuvvet-ve-hareket-duzgun-cembersel-hareket": [

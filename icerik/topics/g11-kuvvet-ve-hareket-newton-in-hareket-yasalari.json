@@ -186,18 +186,6 @@
     },
     {
       "type": "steps",
-      "title": "Deney: kuvvet, kütle ve ivme",
-      "lead": "Sürtünmesi az bir rayda duran arabayı, makaradan sarkan kütlelerle çekin; ivmeyi sensörle ya da videoyla ölçün. Ray sürtünmesi ve hava direnci önemsenmeyecek kadar küçüktür.",
-      "steps": [
-        "**Düzenek:** düz ray, araba, makara, ip, askı ve küçük kütleler, hareket sensörü ya da telefon kamerası.",
-        "**1. bölüm:** arabadaki kütleler tek tek askıya aktarılır; çeken kuvvet artar, toplam kütle değişmez.",
-        "**2. bölüm:** askıdaki kütle sabit; arabaya kütle eklenir.",
-        "**Değişkenler:** bağımsız: net kuvvet ya da kütle; bağımlı: ivme; sabit: ray ve ölçüm yöntemi.",
-        "**Beklenen sonuç:** ivme net kuvvetle doğru, kütleyle ters orantılıdır."
-      ]
-    },
-    {
-      "type": "steps",
       "title": "Sıra sizde: araba ve kanca",
       "lead": "Ağırlık disklerini kancaya, kütle bloklarını arabaya sürükleyin. İvmeyi önce hesaplayın, sonra bırakın.",
       "steps": [
@@ -209,151 +197,6 @@
       "webSim": {
         "simulation": "cartPulleyLab",
         "start": {}
-      }
-    },
-    {
-      "type": "graph",
-      "title": "Örnek veri: ivme–net kuvvet",
-      "graph": {
-        "kind": "line",
-        "xLabel": "Net kuvvet (N)",
-        "yLabel": "İvme (m/s²)",
-        "series": [
-          {
-            "name": "0,5 kg",
-            "points": [
-              [
-                0,
-                0
-              ],
-              [
-                0.5,
-                1
-              ],
-              [
-                1,
-                2
-              ],
-              [
-                1.5,
-                3
-              ],
-              [
-                2,
-                4
-              ]
-            ]
-          },
-          {
-            "name": "1 kg",
-            "points": [
-              [
-                0,
-                0
-              ],
-              [
-                0.5,
-                0.5
-              ],
-              [
-                1,
-                1
-              ],
-              [
-                1.5,
-                1.5
-              ],
-              [
-                2,
-                2
-              ]
-            ]
-          }
-        ],
-        "shadeArea": false,
-        "note": "Doğrular orijinden geçer: ivme net kuvvetle doğru orantılı. Kütlesi büyük olanın doğrusu daha yatık.",
-        "xStep": 0.5,
-        "yStep": 1
-      }
-    },
-    {
-      "type": "graph",
-      "title": "Örnek veri: ivme–kütle (*F* = 2 N)",
-      "graph": {
-        "kind": "line",
-        "xLabel": "Kütle (kg)",
-        "yLabel": "İvme (m/s²)",
-        "series": [
-          {
-            "name": "*a*",
-            "points": [
-              [
-                0.5,
-                4
-              ],
-              [
-                0.75,
-                2.667
-              ],
-              [
-                1,
-                2
-              ],
-              [
-                1.25,
-                1.6
-              ],
-              [
-                1.5,
-                1.333
-              ],
-              [
-                1.75,
-                1.143
-              ],
-              [
-                2,
-                1
-              ],
-              [
-                2.25,
-                0.889
-              ],
-              [
-                2.5,
-                0.8
-              ],
-              [
-                2.75,
-                0.727
-              ],
-              [
-                3,
-                0.667
-              ],
-              [
-                3.25,
-                0.615
-              ],
-              [
-                3.5,
-                0.571
-              ],
-              [
-                3.75,
-                0.533
-              ],
-              [
-                4,
-                0.5
-              ]
-            ]
-          }
-        ],
-        "shadeArea": false,
-        "note": "Kütle 2 katına çıkınca ivme yarıya iner: ivme kütleyle ters orantılı.",
-        "xStep": 0.5,
-        "yStep": 1
       }
     },
     {
@@ -470,26 +313,89 @@
     },
     {
       "type": "steps",
-      "title": "Etki-tepki mi, denge mi?",
+      "title": "Etki–tepki her yerde",
       "steps": [
-        "**Kitabın ağırlığı:** Dünya kitabı aşağı çeker; tepkisi, kitabın Dünya'yı yukarı çekmesidir.",
-        "**Normal kuvvet:** masa kitabı yukarı iter; tepkisi, kitabın masayı aşağı itmesidir.",
-        "**Ağırlık ve normal kuvvet:** ikisi de kitaba etkir ve birbirini dengeler; etki-tepki çifti değildir.",
-        "**Etki-tepki çifti:** iki farklı cisme etkir; bu yüzden birbirini dengelemez.",
-        "**Çarpışma:** otomobil ve kamyon birbirine eşit kuvvet uygular; kütlesi küçük olan otomobilin ivmesi büyüktür."
-      ]
+        "Dünya Ay'ı çeker, Ay da Dünya'yı aynı büyüklükte kuvvetle çeker. Kütlesi küçük olan Ay'ın ivmesi büyüktür.",
+        "Proton ile elektron birbirini eşit kuvvetle çeker. Aynı işaretli yükler de birbirini eşit kuvvetle iter; yükleri farklı olsa bile.",
+        "Masadaki kitapta iki ayrı çift vardır: biri Dünya ile kitap, öteki masa ile kitap arasında.",
+        "Yürürken ayağımız yeri geriye iter, yer de ayağımızı ileriye iter. Buzda sürtünme az olduğundan yürümek zordur.",
+        "Roket gazı aşağı püskürtür, gaz roketi yukarı iter. Balonun havası boşalırken uçması da böyledir."
+      ],
+      "webScene": {
+        "scene": "reactionPairs",
+        "beats": [
+          {
+            "phase": "dunyaAy",
+            "caption": "Dünya Ay'ı çeker, Ay da Dünya'yı aynı büyüklükte kuvvetle çeker. Kütlesi küçük olan Ay'ın ivmesi büyüktür."
+          },
+          {
+            "phase": "yukler",
+            "caption": "Proton ile elektron birbirini eşit kuvvetle çeker. Aynı işaretli yükler de birbirini eşit kuvvetle iter; yükleri farklı olsa bile."
+          },
+          {
+            "phase": "kitap",
+            "caption": "Masadaki kitapta iki ayrı çift vardır: biri Dünya ile kitap, öteki masa ile kitap arasında."
+          },
+          {
+            "phase": "ayak",
+            "caption": "Yürürken ayağımız yeri geriye iter, yer de ayağımızı ileriye iter. Buzda sürtünme az olduğundan yürümek zordur."
+          },
+          {
+            "phase": "roket",
+            "caption": "Roket gazı aşağı püskürtür, gaz roketi yukarı iter. Balonun havası boşalırken uçması da böyledir."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
-      "title": "Sıra sizde: kim daha çok kuvvet uygular?",
-      "lead": "Önce tahmin edin. Sonra arabaları bırakın ya da dinamometrenin kulpunu çekin.",
+      "title": "Hangi kuvvetler etki–tepki çiftidir?",
       "steps": [
-        "**Arabalar:** aradaki yay iki arabayı eşit büyüklükte, zıt yönlü kuvvetlerle iter.",
-        "**İvmeler:** *a* = *F* / *m*; kütlesi küçük olan arabanın ivmesi büyüktür.",
-        "**Dinamometreler:** hangi kulp çekilirse çekilsin iki dinamometre aynı değeri gösterir."
+        "Etki–tepki çifti iki farklı cisme etki eder, aynı türdendir, aynı anda oluşur; eşit büyüklükte ve zıt yönlüdür.",
+        "Ağırlık ile normal kuvvet eşit ve zıt olabilir ama çift değildir: ikisi de aynı cisme, kitaba etki eder.",
+        "İpin lambayı çekmesi ile lambanın ağırlığı da çift değildir. İpin çekmesinin tepkisi, lambanın ipi çekmesidir.",
+        "Çarpışan kamyon ile otomobil birbirine eşit kuvvet uygular. Kütleler farklı olduğundan ivmeler farklıdır.",
+        "Kısa yol: “A, B'yi iter” cümlesinde A ile B'nin yerini değiştirin. Tepki bu yeni cümledeki kuvvettir."
+      ],
+      "webScene": {
+        "scene": "pairOrNot",
+        "beats": [
+          {
+            "phase": "kural",
+            "caption": "Etki–tepki çifti iki farklı cisme etki eder, aynı türdendir, aynı anda oluşur; eşit büyüklükte ve zıt yönlüdür."
+          },
+          {
+            "phase": "kitap",
+            "caption": "Ağırlık ile normal kuvvet eşit ve zıt olabilir ama çift değildir: ikisi de aynı cisme, kitaba etki eder."
+          },
+          {
+            "phase": "lamba",
+            "caption": "İpin lambayı çekmesi ile lambanın ağırlığı da çift değildir. İpin çekmesinin tepkisi, lambanın ipi çekmesidir."
+          },
+          {
+            "phase": "carpisma",
+            "caption": "Çarpışan kamyon ile otomobil birbirine eşit kuvvet uygular. Kütleler farklı olduğundan ivmeler farklıdır."
+          },
+          {
+            "phase": "liste",
+            "caption": "Kısa yol: “A, B'yi iter” cümlesinde A ile B'nin yerini değiştirin. Tepki bu yeni cümledeki kuvvettir."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: etki ve tepki",
+      "lead": "Önce düşünün ya da hesaplayın, sonra deneyin. Yayın iki arabaya uyguladığı kuvvetler eşit büyüklükte ve zıt yönlüdür.",
+      "steps": [
+        "**Çifti bul:** verilen kuvvetin tepkisini seçin.",
+        "**Tepkiyi çiz:** A'nın kütlesi ve ivmesi belli; B'ye etki eden kuvveti çizin.",
+        "**Yay ve arabalar:** yayın kuvveti belli; B'nin istenen ivmeyi alması için kütlesini ayarlayın."
       ],
       "webSim": {
-        "simulation": "actionReactionLab",
+        "simulation": "reactionGame",
         "start": {}
       }
     },

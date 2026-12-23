@@ -50,19 +50,6 @@
       ]
     },
     {
-      "type": "steps",
-      "title": "Deney: sürtünmeyi ölçelim",
-      "lead": "Tahta bloğu dinamometreyle yatay doğrultuda, yavaş yavaş artan kuvvetle çekin. Hız küçük olduğundan hava direnci önemsenmez.",
-      "steps": [
-        "**Düzenek:** tahta blok, dinamometre, farklı yüzeyler (masa, zımpara kâğıdı, cam), ek kütleler.",
-        "**1. ölçüm:** blok kaymaya başlamadan hemen önceki en büyük değeri okuyun: en büyük statik sürtünme.",
-        "**2. ölçüm:** blok sabit hızla çekilirken okunan değer kinetik sürtünmeye eşittir.",
-        "**Değişkenler:** bağımsız: yüzey türü, bloğa eklenen kütle; bağımlı: sürtünme kuvveti.",
-        "**Temas alanı:** bloğu geniş ve dar yüzü üzerine yatırıp ölçümü tekrarlayın; sürtünme yaklaşık değişmez.",
-        "**Beklenen sonuç:** sürtünme normal kuvvetle artar; kinetik değer en büyük statik değerden küçüktür."
-      ]
-    },
-    {
       "type": "animation",
       "title": "Çekilen blok: statik ve kinetik sürtünme",
       "scene": "frictionPull",
@@ -89,42 +76,6 @@
         }
       ],
       "start": {}
-    },
-    {
-      "type": "graph",
-      "title": "Sürtünme kuvveti–uygulanan kuvvet",
-      "graph": {
-        "kind": "line",
-        "xLabel": "Uygulanan kuvvet (N)",
-        "yLabel": "Sürtünme kuvveti (N)",
-        "series": [
-          {
-            "name": "*f*",
-            "points": [
-              [
-                0,
-                0
-              ],
-              [
-                15,
-                15
-              ],
-              [
-                15,
-                9
-              ],
-              [
-                25,
-                9
-              ]
-            ]
-          }
-        ],
-        "shadeArea": false,
-        "note": "Örnek değerler: 3 kg'lık blok, *k*ₛ = 0,5, *k*ₖ = 0,3. 15 N'a kadar sürtünme uygulanan kuvvete eşit (statik); blok kayınca 9 N'a düşer ve sabit kalır (kinetik).",
-        "xStep": 5,
-        "yStep": 3
-      }
     },
     {
       "type": "formula",
@@ -342,7 +293,7 @@
         "Sürtünme kuvveti, değen yüzeyler arasında kaymaya ya da kayma eğilimine zıt yönde etkir.",
         "Statik sürtünme cisim kaymazken etkir; 0 ile *k*ₛ·*N* arasında, kuvveti dengeleyecek kadardır.",
         "Kinetik sürtünme kayan cisme etkir: *f*ₖ = *k*ₖ·*N*; en büyük statik sürtünmeden genellikle küçüktür.",
-        "Sürtünme–uygulanan kuvvet grafiği önce eğik doğrudur; kayma başlayınca daha düşük bir yatay doğruya iner.",
+        "Çekme kuvveti artarken statik sürtünme de artar; kayma başlayınca sürtünme daha küçük, sabit bir değere iner.",
         "Yürüyen insana ve pedalla döndürülen tekerleğe yerden etkiyen statik sürtünme hareket yönündedir.",
         "Sürtünme katsayısı yüzeylerin cinsine bağlıdır; yaklaşık olarak temas alanına ve hıza bağlı değildir."
       ]

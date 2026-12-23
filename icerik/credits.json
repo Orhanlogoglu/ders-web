@@ -623,11 +623,6 @@
       "changes": "kırpıldı ve küçültüldü"
     },
     {
-      "file": "g11-kuvvet-ve-hareket-hiz-bilesenleri.png",
-      "title": "Hız vektörünün yatay ve düşey bileşenleri",
-      "license": "own"
-    },
-    {
       "file": "g11-kuvvet-ve-hareket-ibni-sina.jpg",
       "title": "İbni Sina'nın Kitâbü'ş-Şifâ adlı eserinin bir el yazması nüshasından iki sayfa (mantık bölümü; Fransa Millî Kütüphanesi)",
       "author": "Fransa Millî Kütüphanesi (BnF), Arabe 6527",
@@ -683,12 +678,12 @@
       "license": "own"
     },
     {
-      "file": "g11-kuvvet-ve-hareket-serbest-dusme-kapak.jpg",
-      "title": "Serbest düşen topun çakarlı ışıkla eşit zaman aralıklarında çekilmiş görüntüleri",
-      "author": "MichaelMaggs",
-      "source": "https://commons.wikimedia.org/wiki/File:Falling_ball.jpg",
-      "license": "CC-BY-SA-3.0",
-      "changes": "iki yanına siyah zemin eklendi ve küçültüldü"
+      "file": "g11-kuvvet-ve-hareket-serbest-dusme-kule.jpg",
+      "title": "Lunaparktaki serbest düşme kulesi",
+      "author": "Valenzuela400",
+      "source": "https://commons.wikimedia.org/wiki/File:Drop_tower_ride.jpg",
+      "license": "CC-BY-SA-4.0",
+      "changes": "kırpıldı ve küçültüldü"
     },
     {
       "file": "g11-kuvvet-ve-hareket-serbest-dusme-uc-durum.png",

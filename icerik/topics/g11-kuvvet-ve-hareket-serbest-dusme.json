@@ -7,7 +7,7 @@
       "type": "title",
       "title": "Serbest Düşme",
       "subtitle": "Yalnızca yer çekimi etkisindeki hareket",
-      "image": "g11-kuvvet-ve-hareket-serbest-dusme-kapak.jpg"
+      "image": "g11-kuvvet-ve-hareket-serbest-dusme-kule.jpg"
     },
     {
       "type": "imageText",
@@ -97,19 +97,6 @@
         }
       ],
       "start": {}
-    },
-    {
-      "type": "steps",
-      "title": "Deney: düşüşü videoyla ölçelim",
-      "lead": "Bir topu şerit metrenin önünden bırakın, düşüşü telefonla ağır çekimde kaydedin. Oynatıcının gösterdiği süre gerçek süre değildir; telefonun kare hızını not edin.",
-      "steps": [
-        "**Düzenek:** şerit metre, sabit telefon (ağır çekim), küçük ve yoğun top; böylece hava direnci etkisi küçük kalır.",
-        "**Ölçüm:** kareleri tek tek ilerletip konumu okuyun; süre = kare sayısı / kare hızı (ör. 240 kare/s'de bir kare 1/240 s).",
-        "**Değişkenler:** bağımsız: zaman; bağımlı: konum ve hız; sabit: bırakma yüksekliği.",
-        "**Tekrar:** aynı ölçümü aynı büyüklükte, kütlesi farklı iki topla yapın.",
-        "**İlk hızlı düşüş:** topu aşağı ve yukarı atıp aynı yöntemle ölçün; hız–zaman grafiğini çizin.",
-        "**Beklenen sonuç:** üç durumda da hız eşit sürelerde eşit değişir; ivme yaklaşık 9,8 m/s², kütleden bağımsız."
-      ]
     },
     {
       "type": "steps",
@@ -289,6 +276,21 @@
       "simulation": "freeFall",
       "webSim": {
         "simulation": "dropBasketGame",
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: nerede, ne zaman karşılaşırlar?",
+      "lead": "A topu yukarıdan aşağı, B topu yerden yukarı doğru aynı anda harekete geçiyor. Önce hesaplayın, sonra bırakın. *g* = 10 m/s².",
+      "steps": [
+        "**Ne zaman, nerede?** Karşılaşma anını ve yüksekliğini bulun.",
+        "**Hangi hızla?** İstenen anda karşılaşmaları için B'nin ilk hızını ayarlayın.",
+        "**Geç atılan:** B, A'dan 1 s sonra atılıyor.",
+        "**İpucu:** ivmeleri aynı olduğundan aradaki uzaklık sabit hızla kapanır."
+      ],
+      "webSim": {
+        "simulation": "meetGame",
         "start": {}
       }
     },

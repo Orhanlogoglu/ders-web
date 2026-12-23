@@ -13,3 +13,5 @@
   .anim.dengeli { align-items: stretch; }
   .anim.dengeli .anim-adimlar { margin: 0; }
 }
+/* İki sütunlu maddelerde tek kalan son madde ortalanır. */
+@media (min-width: 900px) { .adimlar.iki.ortali > :last-child:nth-child(odd) { grid-column: 1 / -1; justify-self: center; width: calc((100% - var(--s)) / 2); } }
