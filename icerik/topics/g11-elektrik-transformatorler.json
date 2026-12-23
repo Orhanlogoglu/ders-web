@@ -109,23 +109,6 @@
       }
     },
     {
-      "type": "steps",
-      "title": "Simülasyon: transformatörün nitelikleri",
-      "lead": "Önce tahmin edin: ikincil sarım artarsa, birincil sarım artarsa ya da yük değişirse *V*₂ ve akımlar nasıl değişir? Sonra ölçün.",
-      "steps": [
-        "**Düzenek:** Demir çekirdekli transformatör, düşük gerilimli alternatif kaynak, iki voltmetre ve iki ampermetre, ikincile bağlı lamba (yük).",
-        "**1. deney:** Birincil bobin ve kaynak gerilimi sabit; ikincil sarım sayısı değiştirilir, *V*₂ ölçülür.",
-        "**2. deney:** İkincil bobin sabit; birincil sarım sayısı değiştirilir, *V*₂ ölçülür.",
-        "**3. deney:** İkincil bobine bağlı yük değiştirilir; iki bobindeki akımlar karşılaştırılır.",
-        "**Kayıt:** Sarım sayıları, gerilimler ve akımlar tabloya yazılır; grafikler çizilir.",
-        "**Güvenlik:** Gerçek deneyde yalnızca düşük gerilimli kaynak kullanılır; düzenek şebekeye doğrudan bağlanmaz."
-      ],
-      "webSim": {
-        "simulation": "transformerLab",
-        "start": {}
-      }
-    },
-    {
       "type": "formula",
       "title": "Transformatörde nitelikler arasındaki ilişki",
       "formula": "*N*₂ > *N*₁ → *V*₂ > *V*₁, *I*₂ < *I*₁",
@@ -138,6 +121,31 @@
         "İdeal transformatörde enerji korunur: gerilimi yükselten transformatör akımı küçültür.",
         "Transformatör alternatif akımın frekansını değiştirmez."
       ]
+    },
+    {
+      "type": "steps",
+      "title": "Sarım, gerilim ve kayıp arasındaki bağıntılar",
+      "steps": [
+        "**Gerilim:** Gerilimlerin oranı sarımların oranına eşittir: *V*₂ / *V*₁ = *N*₂ / *N*₁.",
+        "**Akım:** Kayıp yoksa güç korunur: *V*₁·*I*₁ = *V*₂·*I*₂.",
+        "**Hattaki akım:** Aynı güç daha yüksek gerilimle gönderilirse akım küçülür: *I* = *P* / *V*.",
+        "**Hattaki kayıp:** Isıya dönüşen güç *I*²·*R* kadardır. Gerilim 10 katına çıkınca akım 10'da birine, kayıp 100'de birine iner."
+      ],
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: gerilimi ayarla",
+      "lead": "Önce hesaplayın ya da tahmin edin, sonra sürükleyip deneyin.",
+      "steps": [
+        "**Sarım sayısı:** Lambanın normal yanması için ikincil sarım sayısını bulun.",
+        "**Hat kaybı:** Hatta istenen kadar güç kaybolsun; iletim gerilimini bulun."
+      ],
+      "webSim": {
+        "simulation": "transformerGame",
+        "start": {}
+      },
+      "beyondProgram": true
     },
     {
       "type": "steps",

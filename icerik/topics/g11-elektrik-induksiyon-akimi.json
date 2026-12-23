@@ -29,30 +29,25 @@
     },
     {
       "type": "steps",
-      "title": "Simülasyon: manyetik akı",
-      "lead": "Önce tahmin edin: yüzeyi eğince ya da alanı artırınca yüzeyden geçen çizgi sayısı nasıl değişir? Sonra deneyin.",
+      "title": "Manyetik akı",
       "steps": [
         "**Manyetik akı** (*Φ*): Bir yüzeyden geçen manyetik alan çizgilerinin miktarıdır; birimi weber (Wb).",
         "**Alan büyürse:** Yüzeyden daha çok çizgi geçer; akı artar.",
         "**Yüzey büyürse:** Aynı alanda daha geniş yüzeyden daha çok çizgi geçer; akı artar.",
-        "**Yüzey eğilirse:** Alana dik yüzeyden en çok çizgi geçer; eğildikçe akı azalır, paralel olunca sıfırdır.",
-        "**Bağıntı:** *Φ* = *B*·*A*·cos *θ*; *θ*, yüzeyin normali ile alan arasındaki açıdır."
-      ],
-      "webSim": {
-        "simulation": "fluxLab",
-        "start": {}
-      }
+        "**Yüzey eğilirse:** Alana dik yüzeyden en çok çizgi geçer; eğildikçe akı azalır, paralel olunca sıfırdır."
+      ]
     },
     {
       "type": "formula",
       "title": "Manyetik akı bağıntısı",
-      "formula": "*Φ* = *B*·*A*",
+      "formula": "*Φ* = *B*·*A*·cos *θ*",
       "notes": [
-        "*Φ*: manyetik akı (Wb, weber)",
+        "*Φ*: manyetik akı (Wb, weber); 1 Wb = 1 T·m²",
         "*B*: manyetik alan (T)",
         "*A*: yüzey alanı (m²)",
-        "Bağıntı yüzey manyetik alana dikken geçerlidir; yüzey alana paralelse akı sıfırdır.",
-        "1 Wb = 1 T·m²"
+        "*θ*: yüzeyin normali (yüzeye dik doğru) ile alan arasındaki açı",
+        "Yüzey alana dikken *θ* = 0°: akı en büyüktür, *Φ* = *B*·*A*.",
+        "Yüzey alana paralelken *θ* = 90°: akı sıfırdır."
       ]
     },
     {
@@ -97,22 +92,6 @@
         "start": {}
       },
       "beyondProgram": true
-    },
-    {
-      "type": "steps",
-      "title": "Simülasyon: mıknatıs ve bobinde akı değişimi",
-      "lead": "Önce tahmin edin: mıknatıs hızlanınca, yön değiştirince ya da durunca ibre nasıl sapar? Sonra ölçün.",
-      "steps": [
-        "**Düzenek:** Çubuk mıknatıs, bobin ve galvanometre; devrede pil yoktur.",
-        "**Bağımsız değişkenler:** Mıknatısın hızı, mıknatısın gücü ve bobinin sarım sayısı ayrı ayrı değiştirilir.",
-        "**Bağımlı değişkenler:** Bobinden geçen akı, indüksiyon gerilimi ve galvanometrenin sapması.",
-        "**Kayıt:** Ölçümler tabloya yazılır; akı–zaman ve gerilim–zaman grafikleri çizilir.",
-        "**Hipotezi sınama:** Gerilim akının kendisiyle mi, değişim hızıyla mı orantılı?"
-      ],
-      "webSim": {
-        "simulation": "magnetCoilLab",
-        "start": {}
-      }
     },
     {
       "type": "formula",
@@ -203,17 +182,15 @@
     },
     {
       "type": "steps",
-      "title": "Simülasyon: akıyı, akı değişimini ve akım yönünü yorumlayalım",
-      "lead": "Önce tahmin edin: akı artıyor mu, azalıyor mu? Gerilimin işareti ve akımın yönü ne olur? Sonra «sonucu göster» ile denetleyin.",
+      "title": "Oyun: akıyı değiştir",
+      "lead": "Önce hesaplayın ya da tahmin edin, sonra sürükleyip deneyin.",
       "steps": [
-        "**Üç durum:** Mıknatıs bobine girer ve çıkar; mıknatıs halkaya yaklaşır ve uzaklaşır; çerçeve alan bölgesine girer ve çıkar.",
-        "**Akı ve değişimi:** *Φ* okunur; Δ*Φ* = *Φ*son − *Φ*ilk, akının arttığını ya da azaldığını söyler.",
-        "**Gerilim:** *ε* = −*N*·Δ*Φ*/Δ*t*; akı artarken *ε* < 0, azalırken *ε* > 0, değişmezken *ε* = 0.",
-        "**Akım yönü (Lenz):** Akı yönüne bakınca, akı artarken akım saat yönünün tersine, azalırken saat yönüne döner.",
-        "**Değiştirin:** Hızı, kutbu, sarım sayısını ve alan yönünü değiştirip *Φ*, Δ*Φ* ve *ε*'nin nasıl değiştiğini yorumlayın."
+        "**Akı:** Yüzeyi, istenen akıyı verecek açıya getirin.",
+        "**Akım yönü:** Mıknatıs yaklaşınca, uzaklaşınca ya da durunca akım hangi yönde? Lenz yasasıyla bulun.",
+        "**Gerilim:** Akının değişme süresini ayarlayıp istenen gerilimi elde edin."
       ],
       "webSim": {
-        "simulation": "fluxInterpretLab",
+        "simulation": "fluxGame",
         "start": {}
       }
     },
@@ -252,34 +229,35 @@
     },
     {
       "type": "steps",
-      "title": "Simülasyon: raylar üzerinde kayan çubuk",
-      "lead": "Önce tahmin edin: çubuk hızlanınca ya da alan ters çevrilince gerilim, akım ve kuvvet nasıl değişir? Sonra ölçün.",
+      "title": "Raylar üzerinde kayan çubuk",
       "steps": [
         "**Düzenek:** Düzgün alanda iki iletken ray, bir direnç ve rayların üstünde sabit hızla kayan iletken çubuk; çubuk, raylar ve direnç kapalı çerçevedir.",
         "**Akı değişimi:** Çerçevenin alanı değişir: Δ*Φ* = *B*·ℓ·Δ*x*; böylece *ε* = Δ*Φ*/Δ*t* = *B*·ℓ·*v*.",
         "**Akım ve yön:** *I* = *ε*/*R*; yönü Lenz yasası verir. Alan ya da hareket yönü ters olunca akım da ters olur.",
-        "**Kuvvet:** Çubuğa harekete zıt *F* = *B*·*I*·ℓ = *B*²·ℓ²·*v*/*R* etkir; sabit hız için dış kuvvet buna eşittir.",
-        "**Kayıt:** Ölçümler tabloya yazılır; *ε*–*v*, *ε*–ℓ, *I*–1/*R*, *F*–*v* ve *F*–*B*² grafikleri çizilir."
-      ],
-      "webSim": {
-        "simulation": "railRodLab",
-        "start": {}
-      }
+        "**Kuvvet:** Çubuğa harekete zıt *F* = *B*·*I*·ℓ = *B*²·ℓ²·*v*/*R* etkir; sabit hız için dış kuvvet buna eşittir."
+      ]
     },
     {
       "type": "steps",
-      "title": "Simülasyon: dönen çubuğun emk'sı",
-      "beyondProgram": true,
-      "lead": "Önce tahmin edin: çubuk bir ucundan dönerken ve ortasından dönerken uçlar arasındaki gerilim nasıl olur? Sonra ölçün.",
+      "title": "Dönen çubuğun uçları arasındaki gerilim",
       "steps": [
-        "**Düzenek:** Düzgün alana dik düzlemde, ℓ boyundaki iletken çubuk sabit *ω* ile döner; dönme ekseni ya ucundadır ya ortasındadır.",
-        "**Bir ucundan:** Eksenle serbest uç arasında *ε* = ½·*B*·*ω*·ℓ² oluşur (çubuğun taradığı alan değişir).",
-        "**Ortasından:** Merkezle uç arasında ½·*B*·*ω*·(ℓ/2)² oluşur; iki uç aynı kutupta olduğundan uçlar arası potansiyel farkı 0'dır.",
-        "**Değiştirin:** *f*, *B*, ℓ ve yönleri: gerilim ℓ² ile artar, yön ters olunca kutuplar yer değiştirir.",
-        "**Kayıt:** *ε*–*f*, *ε*–*B* ve *ε*–ℓ² grafikleri çizilir; iki dönme ekseni karşılaştırılır."
+        "**Bir ucundan dönerse:** Eksen ile serbest uç arasında *ε* = ½·*B*·*ω*·ℓ² oluşur.",
+        "**Neden ½?** Eksendeki nokta durur, uç *ω*·ℓ hızıyla gider; ortalama hız ½·*ω*·ℓ olur: *ε* = *B*·ℓ·*v*ₒᵣₜ.",
+        "**Ortasından dönerse:** Merkez ile her uç arasında ½·*B*·*ω*·(ℓ/2)² oluşur; iki uç aynı işaretli olduğundan aralarında potansiyel farkı yoktur.",
+        "**Yön ters olursa:** Dönme ya da alan yönü değişince kutuplar yer değiştirir."
+      ],
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: çubuğu kaydır",
+      "lead": "Önce hesaplayın ya da tahmin edin, sonra sürükleyip deneyin.",
+      "steps": [
+        "**Raylar:** Dirençten istenen akım geçsin; çubuğun hızını ve yönünü bulun.",
+        "**Ek, dönen çubuk:** Uçlar arasında istenen gerilim oluşsun; çubuğun boyunu bulun."
       ],
       "webSim": {
-        "simulation": "rotatingRodLab",
+        "simulation": "railRodGame",
         "start": {}
       }
     },
@@ -337,19 +315,28 @@
     },
     {
       "type": "steps",
-      "title": "Simülasyon: manyetik alanda dönen bobin",
-      "lead": "Önce tahmin edin: dönme hızı, alan, sarım sayısı ve yüzey alanı artarsa gerilim nasıl değişir? Sonra ölçün.",
+      "title": "Alternatif gerilimin değeri",
       "steps": [
-        "**Düzenek:** Düzgün manyetik alanda, alana dik bir eksen etrafında sabit hızla dönen çok sarımlı bobin.",
-        "**Bağımsız değişkenler:** Dönme hızı, manyetik alan, sarım sayısı ve yüzey alanı ayrı ayrı değiştirilir.",
-        "**Bağımlı değişkenler:** Bobinden geçen akı, indüksiyon gerilimi ve bunların zamanla değişimi.",
-        "**Kayıt:** Ölçümler tabloya yazılır; akı–zaman, gerilim–zaman ve en büyük gerilim–dönme hızı grafikleri çizilir.",
-        "**Hipotezi sınama:** Gerilim ne zaman sıfır, ne zaman en büyük? En büyük gerilim neye bağlı?"
+        "**Anlık gerilim:** *ε* = *ε*ₑₙ·sin *θ*; *θ*, çerçevenin normali ile alan arasındaki açıdır.",
+        "**Akı en büyükken:** *θ* = 0°; akı o anda değişmez, gerilim sıfırdır.",
+        "**Akı sıfırken:** *θ* = 90°; akı en hızlı değişir, gerilim en büyüktür.",
+        "**En büyük gerilim:** *ε*ₑₙ = *N*·*B*·*A*·*ω*. Hızlı dönüş hem tepe değerini hem frekansı artırır."
+      ],
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: jeneratörü ayarla",
+      "lead": "Önce hesaplayın ya da tahmin edin, sonra sürükleyip deneyin.",
+      "steps": [
+        "**Konum:** Çerçeveyi, istenen anlık gerilimi verecek açıya getirin.",
+        "**Dönme hızı:** Tepe gerilimi istenen değerde olsun; grafikler üst üste gelsin."
       ],
       "webSim": {
-        "simulation": "rotatingCoilLab",
+        "simulation": "generatorGame",
         "start": {}
-      }
+      },
+      "beyondProgram": true
     },
     {
       "type": "steps",
@@ -448,37 +435,39 @@
     },
     {
       "type": "steps",
-      "title": "Simülasyon: akım makarasındaki akı değişiminin sonucu",
-      "beyondProgram": true,
-      "lead": "Önce tahmin edin: birinci devrede akım artarken, azalırken ve sabitken ikinci makarada ne olur? Sonra deneyin.",
+      "title": "Komşu makarada indüksiyon",
       "steps": [
         "**Düzenek:** Birinci devrede pil, anahtar, reosta ve makara; yanında pilsiz bir ikinci makara ve galvanometre.",
         "**Akım değişirse:** Anahtar kapanınca ya da açılınca, reosta oynayınca birinci makaranın alanı ve ikinci makaradan geçen akı değişir.",
-        "**İndüksiyon:** İkinci makarada *ε*₂ = −*N*₂·Δ*Φ*/Δ*t* oluşur ve galvanometre sapar. Akım sabitken sapma olmaz.",
-        "**Lenz:** Akım artarken ikinci makara birinciyi iter, azalırken çeker; iki durumda akım yönü zıttır.",
-        "**Değiştirin:** *N*₂, pil gerilimi ve Δ*t*: akım ne kadar hızlı değişirse gerilim o kadar büyüktür."
+        "**İndüksiyon:** İkinci makarada *ε*₂ = −*N*₂·Δ*Φ*/Δ*t* oluşur. Birinci akım sabitken oluşmaz.",
+        "**Akım yönü (Lenz):** Birinci akım artarken ikinci akım zıt yönlü, azalırken aynı yönlüdür."
       ],
-      "webSim": {
-        "simulation": "mutualInductionLab",
-        "start": {}
-      }
+      "beyondProgram": true
     },
     {
       "type": "steps",
-      "title": "Simülasyon: öz indüksiyon emk'sı",
-      "beyondProgram": true,
-      "lead": "Önce tahmin edin: anahtar kapanırken ampul hemen mi yanar? Açılırken ne olur? Sonra deneyin.",
+      "title": "Öz indüksiyon emk'sı",
       "steps": [
-        "**Düzenek:** Pil, anahtar, reosta, bobin ve ampul seri bağlıdır.",
-        "**Öz indüksiyon:** Bobinden geçen akım değişince bobinin kendi akısı değişir; bobinde değişime karşı koyan *ε* = −*L*·Δ*I*/Δ*t* oluşur.",
+        "**Öz indüksiyon:** Bobinden geçen akım değişince bobinin kendi akısı da değişir; bobinde *ε* = −*L*·Δ*I*/Δ*t* oluşur. *L*: öz indüksiyon katsayısı (henry, H).",
         "**Kapanırken:** Akım artar, ters emk akıma zıttır: akım gecikmeyle yükselir, ampul gecikmeli yanar.",
         "**Açılırken:** Akım azalır, emk akımla aynı yönlüdür; Δ*t* çok kısaysa emk çok büyür: kıvılcım ve kısa parlama.",
-        "**Kayıt:** *ε*–*L*, *ε*–1/Δ*t* ve *ε*–Δ*I* grafikleri çizilir."
+        "**Eksi işareti:** Öz indüksiyon emk'sı akımın kendisine değil, değişimine karşı koyar."
+      ],
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: akım değişirken",
+      "lead": "Önce hesaplayın ya da tahmin edin, sonra sürükleyip deneyin.",
+      "steps": [
+        "**Komşu makara:** Birinci akım artarken, azalırken ve sabitken ikinci makarada akımın yönünü bulun.",
+        "**Öz indüksiyon:** İstenen emk oluşsun; akımın değişme süresini bulun."
       ],
       "webSim": {
-        "simulation": "selfInductionLab",
+        "simulation": "selfInductionGame",
         "start": {}
-      }
+      },
+      "beyondProgram": true
     },
     {
       "type": "steps",

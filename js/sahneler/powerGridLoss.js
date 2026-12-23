@@ -4,12 +4,11 @@
 // Model (göreli, sayı yazılmaz): aynı güç P = V·I ⇒ V ne kadar büyükse I o kadar küçüktür. Teldeki ısı kaybı akım büyüdükçe çok hızlı
 // artar (P_kayıp = I²R). Çizimde akım kalınlığı (görsel) A: 8, B: 2 (4 kat küçük) ⇒ kayıp çubuğu A: 16, B: 1 (16 kat az); metinde sayı yok.
 // Kademeli alçaltma: yüksek gerilim → trafo merkezi (yüksek) → mahalle trafosu → ev (220 V). Akım kalınlığı 2 → 4 → 8 (gerilim düştükçe akım büyür).
-// Görünüş (Enerji ünitesi stili): santraller, evler (duvar, çatı, ışıklı pencereler), teller (A teli ısındıkça kızarır) ve trafolar
-//   (katmanlı çekirdek, sarımlar) 3B laboratuvarda (elektrik3d.js); enerji paketleri, akım okları, ısı dalgaları, tel parıltıları,
-//   şimşek simgesi, kayıp çubukları ve etiketler 2B. WebGL yoksa aynı çizim 2B.
-import { yumusat, alfaRenk, pencere, etiket as etiketHam, sinirla, karistir } from "../anim/cizim.js";
-import { etema, kablo as kablo3, cekirdek as cekirdek3, bobin as bobin3, prizma } from "../anim/elektrik3d.js";
-export { ekSahneKur } from "../anim/elektrik3d.js";
+// Görünüş: mavi teknik çizim + tebeşir (anim/teknikCizim.js, 2026-12-23); derinlik 2B perspektif çizgileriyle.
+import { yumusat, alfaRenk, pencere, sinirla, karistir } from "../anim/cizim.js";
+import { TC } from "../anim/teknikCizim.js";
+import { arka, cokgen, tel as ciftTel } from "./_manyetikKuvvet.js";
+import { hat, nokta, kapsa, akimOku as kalinOk, uc, etiketS as etiket } from "./_induksiyon.js";
 
 export const fazlar = [
   { name: "distance", duration: 4.0 },
@@ -32,31 +31,19 @@ export function kalinliklarB(m1, m2) {
 }
 
 // ---------- Geometri ve renk ----------
-const INK = etema.yazi, TURUNCU = etema.akim, ISI = etema.sicak, KOR = "#E8431A", TEL = "#8C949E";
-const etiket = (ctx, m, x, y, s = {}) => etiketHam(ctx, m, x, y, { renk: INK, ...s });
+const INK = TC.cizgi, TURUNCU = TC.ivme, ISI = TC.kuvvet, KOR = "#FF7A4A", TEL = TC.cizgi;
 const YA = 88, YB = 288;                // şerit eksenleri
 const PX = 32, X_TEL0 = 54;             // santral merkezi, telin başı
 const X_ST = 135;                       // yükseltici trafo
 const X_MERKEZ = 300, X_MAHALLE = 400, X_EV = 540;
 const BAS_X = 110, BAR_A = 336, BAR_B = 21;
 
-function kapsa(ctx, alfa, f) { if (!(alfa > 0.005)) return; ctx.save(); ctx.globalAlpha *= sinirla(alfa); f(); ctx.restore(); }
 function tel(ctx, pts, renk, lw) {
   ctx.beginPath(); ctx.moveTo(pts[0][0], pts[0][1]); for (const p of pts.slice(1)) ctx.lineTo(p[0], p[1]);
   ctx.lineWidth = lw; ctx.strokeStyle = renk; ctx.lineJoin = "round"; ctx.lineCap = "round"; ctx.stroke();
 }
 /** Yatay akım oku (sağa); kalınlık k = akım büyüklüğü. */
-function akimOku(ctx, cx, cy, k, alfa) {
-  kapsa(ctx, alfa, () => {
-    const L = 34, h = 11 + k * 0.5, yari = 5 + k * 0.9, x0 = cx - L / 2, x1 = cx + L / 2, bx = x1 - h;
-    const yol = () => { ctx.beginPath(); ctx.moveTo(x1, cy); ctx.lineTo(bx, cy - yari); ctx.lineTo(bx, cy + yari); ctx.closePath(); };
-    ctx.lineCap = "round"; ctx.lineJoin = "round";
-    ctx.beginPath(); ctx.moveTo(x0, cy); ctx.lineTo(bx, cy); ctx.lineWidth = k + 5; ctx.strokeStyle = "#FFFFFF"; ctx.stroke();
-    yol(); ctx.lineWidth = 5; ctx.strokeStyle = "#FFFFFF"; ctx.stroke();
-    ctx.beginPath(); ctx.moveTo(x0, cy); ctx.lineTo(bx, cy); ctx.lineWidth = k; ctx.strokeStyle = TURUNCU; ctx.stroke();
-    yol(); ctx.fillStyle = TURUNCU; ctx.fill();
-  });
-}
+const akimOku = (ctx, cx, cy, k, alfa) => kalinOk(ctx, cx, cy, 1, k, alfa);
 /** Bir tel parçasında akan oklar: [xa, xb], aralık S, hız sp (px/sn), zaman t. */
 function akis(ctx, xa, xb, y, k, S, alfa, t) {
   const uz = xb - xa, n = Math.max(1, Math.floor(uz / S)), aralik = uz / n;
@@ -65,75 +52,38 @@ function akis(ctx, xa, xb, y, k, S, alfa, t) {
     akimOku(ctx, xa + p, y, k, alfa * sinirla(Math.min(p, uz - p) / 8));
   }
 }
-function santral(ctx, cy, boyutlu) {
-  ctx.lineWidth = 2.5; ctx.strokeStyle = INK;
-  if (!boyutlu) {
-    for (const [x, y, w, h] of [[14, cy - 32, 10, 20], [34, cy - 26, 10, 14]]) { ctx.fillStyle = "#7D858F"; ctx.fillRect(x, y, w, h); ctx.strokeRect(x, y, w, h); }
-    ctx.fillStyle = "#B7BEC6"; ctx.fillRect(8, cy - 14, 44, 28); ctx.strokeRect(8, cy - 14, 44, 28);
-  }
-  ctx.beginPath(); ctx.moveTo(33, cy - 10); ctx.lineTo(25, cy + 2); ctx.lineTo(31, cy + 2); ctx.lineTo(27, cy + 11); ctx.lineTo(39, cy - 2); ctx.lineTo(33, cy - 2); ctx.closePath();
-  ctx.fillStyle = "#F5B800"; ctx.fill(); ctx.lineWidth = 1.5; ctx.stroke();
+function santral(ctx, cy) {
+  for (const [x, y, w, h] of [[14, cy - 32, 10, 20], [34, cy - 26, 10, 14]]) cokgen(ctx, [[x, y], [x + w, y], [x + w, y + h], [x, y + h]]);
+  cokgen(ctx, [[8, cy - 14], [52, cy - 14], [52, cy + 14], [8, cy + 14]]);
+  cokgen(ctx, [[33, cy - 10], [25, cy + 2], [31, cy + 2], [27, cy + 11], [39, cy - 2], [33, cy - 2]], { renk: TC.konum, dolgu: TC.konum, kal: 1.2 });
 }
-function ev(ctx, cx, cy, yanik, boyutlu) {
-  if (boyutlu) return;
-  ctx.lineWidth = 2.5; ctx.strokeStyle = INK;
-  ctx.fillStyle = "#EDE3D0"; ctx.fillRect(cx - 18, cy - 8, 36, 24); ctx.strokeRect(cx - 18, cy - 8, 36, 24);
-  ctx.beginPath(); ctx.moveTo(cx - 25, cy - 8); ctx.lineTo(cx, cy - 28); ctx.lineTo(cx + 25, cy - 8); ctx.closePath(); ctx.fillStyle = "#B5503A"; ctx.fill(); ctx.stroke();
-  ctx.fillStyle = yanik > 0.5 ? "#FFD84A" : "#C9CED4"; ctx.fillRect(cx - 12, cy - 1, 10, 9); ctx.fillRect(cx + 3, cy - 1, 10, 9);
+function ev(ctx, cx, cy, yanik) {
+  cokgen(ctx, [[cx - 18, cy - 8], [cx + 18, cy - 8], [cx + 18, cy + 16], [cx - 18, cy + 16]]);
+  cokgen(ctx, [[cx - 25, cy - 8], [cx, cy - 28], [cx + 25, cy - 8]], { dolgu: alfaRenk(TC.kuvvet, 0.35) });
+  for (const x of [cx - 12, cx + 3]) { ctx.fillStyle = yanik > 0.5 ? "#FFD84A" : alfaRenk(TC.cizgi, 0.25); ctx.fillRect(x, cy - 1, 10, 9); }
 }
 /** Trafo simgesi: sol/sağ bobin sarım sayıları (az–çok ⇒ yükseltici ya da alçaltıcı). */
 function trafo(ctx, cx, cy, nSol, nSag, alfa) {
   kapsa(ctx, alfa, () => {
     const x0 = cx - 22, y0 = cy - 26;
     ctx.beginPath(); ctx.rect(x0, y0, 44, 52); ctx.rect(x0 + 12, y0 + 12, 20, 28);
-    ctx.fillStyle = "#C9CED4"; ctx.fill("evenodd"); ctx.lineWidth = 2.5; ctx.strokeStyle = INK; ctx.stroke();
+    ctx.fillStyle = TC.alt; ctx.fill("evenodd"); ctx.fillStyle = alfaRenk(TC.cizgi, 0.18); ctx.fill("evenodd");
+    hat(ctx, [[x0, y0], [x0 + 44, y0], [x0 + 44, y0 + 52], [x0, y0 + 52], [x0, y0]], INK, 2);
+    hat(ctx, [[x0 + 12, y0 + 12], [x0 + 32, y0 + 12], [x0 + 32, y0 + 40], [x0 + 12, y0 + 40], [x0 + 12, y0 + 12]], INK, 1.6);
     for (const [xl, n] of [[x0, nSol], [x0 + 32, nSag]]) for (let i = 0; i < n; i++) {
       const y = cy + (i - (n - 1) / 2) * 5.2;
-      ctx.beginPath(); ctx.moveTo(xl - 3, y); ctx.lineTo(xl + 15, y); ctx.lineWidth = 3.5; ctx.strokeStyle = "#B8703A"; ctx.lineCap = "round"; ctx.stroke();
+      hat(ctx, [[xl - 3, y + 1], [xl + 15, y - 1]], INK, 2.6);
     }
   });
-}
-function oluk(ctx, x, y, dx, dy) {  // basit ok ucu
-  ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x - dx * 12 - dy * 6, y - dy * 12 + dx * 6); ctx.lineTo(x - dx * 12 + dy * 6, y - dy * 12 - dx * 6); ctx.closePath(); ctx.fillStyle = INK; ctx.fill();
 }
 function isiDalgalari(ctx, h, t) {
   kapsa(ctx, h, () => {
-    ctx.lineWidth = 3; ctx.strokeStyle = alfaRenk(ISI, 0.85); ctx.lineCap = "round";
-    for (let x = 100; x <= 460; x += 40) {
-      ctx.beginPath();
-      for (let i = 0; i <= 12; i++) { const yy = 74 - i * 1.6, xx = x + 3.5 * Math.sin(i * 0.9 + t * 3 + x * 0.1); i ? ctx.lineTo(xx, yy) : ctx.moveTo(xx, yy); }
-      ctx.stroke();
-    }
+    for (let x = 100; x <= 460; x += 40) hat(ctx, Array.from({ length: 13 }, (_, i) => [x + 3.5 * Math.sin(i * 0.9 + t * 3 + x * 0.1), 74 - i * 1.6]), ISI, 2.2);
   });
 }
 
-// ---------- 3B cisimler ----------
-const tamRenk = (a, b, t) => {
-  const k = (c, s) => (c >> s) & 255;
-  return [16, 8, 0].reduce((r, s) => r | (Math.round(karistir(k(a, s), k(b, s), t)) << s), 0);
-};
-function santral3(g, cy) {
-  g.kutu(19, cy - 22, -4, 10, 20, 10, 0x7d858f, 1, .3);
-  g.kutu(39, cy - 19, -4, 10, 14, 10, 0x7d858f, 1, .3);
-  g.kutu(30, cy, 0, 44, 28, 26, 0xb7bec6, 1, .3);
-}
-function ev3(g, cx, cy, yanik) {
-  g.kutu(cx, cy + 4, 0, 36, 24, 26, 0xede3d0, 1, .2);
-  prizma(g, cx, cy, [[-25, -8], [0, -28], [25, -8]], 32, 0xb5503a, { z: 0, parlak: .3, ad: "catiPgl" });
-  for (const dx of [-7, 8]) {
-    const p = g.kutu(cx + dx, cy + 3.5, 13.5, 10, 9, 1.5, yanik > 0.5 ? 0xffd84a : 0xc9ced4, 1, .5);
-    if (yanik > 0.5) p.material.emissive.set(0xffb300).multiplyScalar(.5);
-  }
-}
-function trafo3(g, cx, cy, nSol, nSag, a) {
-  if (!(a > 0.005)) return;
-  a = sinirla(a);
-  cekirdek3(g, cx - 22, cy - 26, cx + 22, cy + 26, 12, 12, { derinlik: 16, a, kat: 4 });
-  for (const [x, n] of [[cx - 16, nSol], [cx + 16, nSag]]) bobin3(g, x, cy, { eksen: "y", n, aralik: 5.2, r: 10, rz: 11, tel: 1.6, a });
-}
-
 // ---------- Ana çizim ----------
-export function ciz(ctx, w, h, kare, baslangic, ortam, alan, lab) {
+export function ciz(ctx, w, h, kare, baslangic, ortam) {
   const il = (ad) => kare.ilerleme(ad);
   const t = ortam ?? 0;
   const ilk = il("distance"), b = il("lowVoltage"), c = il("highVoltage"), d = il("stepDown"), e = il("compare");
@@ -142,40 +92,29 @@ export function ciz(ctx, w, h, kare, baslangic, ortam, alan, lab) {
   const m1 = yumusat(pencere(d, 0.0, 0.25)), m2 = yumusat(pencere(d, 0.35, 0.6));
   const kb = kalinliklarB(m1, m2);
 
-  const fon = ctx.createLinearGradient(0, 0, 0, h); fon.addColorStop(0, etema.ust); fon.addColorStop(1, etema.alt);
-  ctx.fillStyle = fon; ctx.fillRect(0, 0, w, h);
+  ctx.save();
+  arka(ctx, w, h, kare, ortam);
   // ayırıcı
-  ctx.setLineDash([8, 7]); ctx.beginPath(); ctx.moveTo(8, 190); ctx.lineTo(577, 190); ctx.lineWidth = 2; ctx.strokeStyle = etema.kalin; ctx.stroke(); ctx.setLineDash([]);
+  hat(ctx, [[8, 190], [577, 190]], alfaRenk(TC.cizgi, 0.45), 1.6, [8, 7]);
 
   // teller (parıltılar 2B, tel gövdesi 3B ya da 2B)
   const yanikB = kare.basladi("highVoltage") ? 1 : 0;
-  kapsa(ctx, pencere(c, 0, 0.4), () => tel(ctx, [[X_ST + 22, YB], [515, YB]], "rgba(127,184,230,0.45)", 13));
+  kapsa(ctx, pencere(c, 0, 0.4), () => tel(ctx, [[X_ST + 22, YB], [515, YB]], alfaRenk(TC.hiz, 0.3), 14));
   kapsa(ctx, isi, () => {
     for (const [lw, a] of [[30, 0.1], [20, 0.18], [12, 0.3]]) tel(ctx, [[X_TEL0, YA], [515, YA]], alfaRenk(KOR, a), lw);
   });
-  const boyutlu = lab?.ciz(ctx, g => {
-    kablo3(g, [[X_TEL0, YB], [515, YB]], { r: 3, renk: 0x8c949e, z: -4, parlak: .5 });
-    kablo3(g, [[X_TEL0, YA], [515, YA]], { r: 3, renk: tamRenk(0x8c949e, 0xe8431a, isi), z: -4, parlak: .5 });
-    santral3(g, YA); santral3(g, YB);
-    ev3(g, X_EV, YA, b); ev3(g, X_EV, YB, yanikB);
-    trafo3(g, X_ST, YB, 3, 6, pencere(c, 0, 0.25));
-    trafo3(g, X_MERKEZ, YB, 6, 4, m1);
-    trafo3(g, X_MAHALLE, YB, 4, 2, pencere(d, 0.35, 0.6));
-  });
-  if (!boyutlu) {
-    tel(ctx, [[X_TEL0, YB], [515, YB]], TEL, 6);
-    tel(ctx, [[X_TEL0, YA], [515, YA]], isi > 0 ? `rgb(${Math.round(140 + 92 * isi)},${Math.round(148 - 81 * isi)},${Math.round(158 - 132 * isi)})` : TEL, 6);
-  }
+  ciftTel(ctx, [[X_TEL0, YB], [515, YB]], 7);
+  ciftTel(ctx, [[X_TEL0, YA], [515, YA]], 7, isi > 0 ? `rgb(${Math.round(234 + 21 * isi)},${Math.round(244 - 122 * isi)},${Math.round(255 - 181 * isi)})` : TEL);
 
   // santraller ve evler
-  santral(ctx, YA, boyutlu); santral(ctx, YB, boyutlu);
-  ev(ctx, X_EV, YA, b, boyutlu); ev(ctx, X_EV, YB, yanikB, boyutlu);
+  santral(ctx, YA); santral(ctx, YB);
+  ev(ctx, X_EV, YA, b); ev(ctx, X_EV, YB, yanikB);
 
   // (a) enerji paketleri
   kapsa(ctx, ayn, () => {
     for (const y of [YA, YB]) for (let j = 0; j < 4; j++) {
       const x = X_TEL0 + 12 + ((j * 113 + t * 60) % 452);
-      ctx.beginPath(); ctx.arc(x, y, 8, 0, 7); ctx.fillStyle = "#F5B800"; ctx.fill(); ctx.lineWidth = 2; ctx.strokeStyle = "#FFFFFF"; ctx.stroke();
+      nokta(ctx, x, y, 8, TC.konum);
     }
   });
 
@@ -189,7 +128,7 @@ export function ciz(ctx, w, h, kare, baslangic, ortam, alan, lab) {
   akis(ctx, X_ST + 24, X_MERKEZ - 24, YB, kb.hat, 70, aB, t);
   akis(ctx, X_MERKEZ + 24, X_MAHALLE - 24, YB, kb.merkezSonrasi, 40, aB, t);
   akis(ctx, X_MAHALLE + 24, 512, YB, kb.mahalleSonrasi, 40, aB, t);
-  if (!boyutlu) {
+  {
     trafo(ctx, X_ST, YB, 3, 6, pencere(c, 0, 0.25));
     trafo(ctx, X_MERKEZ, YB, 6, 4, m1);
     trafo(ctx, X_MAHALLE, YB, 4, 2, pencere(d, 0.35, 0.6));
@@ -203,10 +142,10 @@ export function ciz(ctx, w, h, kare, baslangic, ortam, alan, lab) {
   // uzaklık oku (a)
   kapsa(ctx, pencere(ilk, 0.1, 0.5), () => {
     const y = 190, p = pencere(ilk, 0.1, 0.6);
-    tel(ctx, [[292 - 248 * p, y], [292 + 248 * p, y]], INK, 3);
-    oluk(ctx, 292 + 248 * p, y, 1, 0); oluk(ctx, 292 - 248 * p, y, -1, 0);
+    hat(ctx, [[292 - 248 * p, y], [292 + 248 * p, y]], TC.konum, 2.4);
+    uc(ctx, 292 + 248 * p, y, 1, 0, 14); uc(ctx, 292 - 248 * p, y, -1, 0, 14);
   });
-  etiket(ctx, "yüzlerce km", 292, 190, { opaklik: pencere(ilk, 0.3, 0.6) });
+  etiket(ctx, "yüzlerce km", 292, 190, { opaklik: pencere(ilk, 0.3, 0.6), renk: TC.konum });
   etiket(ctx, "düşük gerilim", 150, 34, { opaklik: pencere(b, 0.05, 0.3) });
   etiket(ctx, "büyük akım", 340, 34, { opaklik: pencere(b, 0.2, 0.45) });
   etiket(ctx, "ısı kaybı", 292, 124, { opaklik: pencere(b, 0.4, 0.7), renk: ISI });
@@ -224,9 +163,10 @@ export function ciz(ctx, w, h, kare, baslangic, ortam, alan, lab) {
   kapsa(ctx, pencere(e, 0, 0.1), () => {
     for (const [y, uz] of [[155, BAR_A], [364, BAR_B]]) {
       ctx.fillStyle = alfaRenk(ISI, 0.85); ctx.fillRect(BAS_X, y - 9, Math.max(2, uz * p), 18);
-      ctx.lineWidth = 2; ctx.strokeStyle = INK; ctx.strokeRect(BAS_X, y - 9, Math.max(2, uz * p), 18);
+      const x1 = BAS_X + Math.max(2, uz * p); hat(ctx, [[BAS_X, y - 9], [x1, y - 9], [x1, y + 9], [BAS_X, y + 9], [BAS_X, y - 9]], INK, 1.8);
     }
   });
   etiket(ctx, "kayıp", 50, 155, { opaklik: pencere(e, 0, 0.2), renk: ISI });
   etiket(ctx, "kayıp", 50, 364, { opaklik: pencere(e, 0, 0.2), renk: ISI });
+  ctx.restore();
 }
