@@ -387,6 +387,30 @@
     },
     {
       "type": "steps",
+      "title": "Araştırma: viraj güvenliği",
+      "steps": [
+        "**Soru:** Türkiye'de ve dünyada trafik kazalarının ne kadarı virajlarda oluyor; en sık nedenler neler?",
+        "**Kaynaklar:** TÜİK, Emniyet Genel Müdürlüğü ve Karayolları Genel Müdürlüğü istatistikleri; Dünya Sağlık Örgütü raporları.",
+        "**Fizikle bağlantı:** aşırı sürat (*v*²), ıslak ya da buzlu yol (*μ*ₛ), aşınmış lastik, viraj eğimi.",
+        "**Ürün:** bulguları grafiklerle özetleyen kısa bir rapor ve sürücüler için güvenli viraj önerileri.",
+        "**Dikkat:** verinin yılını ve kaynağını yazın; farklı kaynakların tanımlarını karşılaştırın."
+      ],
+      "enrichment": true
+    },
+    {
+      "type": "steps",
+      "title": "Tasarım: güvenli viraj için lastik",
+      "steps": [
+        "**Görev:** Newton yasaları, sürtünme ve çembersel hareketi kullanarak güvenli viraj için bir lastik önerin.",
+        "**Sürtünme:** lastik hamuru ve diş yapısı *μ*ₛ'yi belirler; büyük *μ*ₛ, daha büyük sınır sürat demektir.",
+        "**Islak yol:** dişler suyu dışarı atamazsa lastik su üstünde kayar, sürtünme çok azalır.",
+        "**Ödünleşim:** yumuşak hamur iyi tutar ama çabuk aşınır; sert hamur uzun ömürlüdür ama daha az tutar.",
+        "**Sunum:** tasarımınızı çizin; dayandığı fizik ilkelerini ve sınırlılıklarını açıklayın."
+      ],
+      "enrichment": true
+    },
+    {
+      "type": "steps",
       "title": "Merkezcil kuvveti ne sağlar?",
       "steps": [
         "**İpe bağlı taş:** ipteki gerilme kuvveti.",
@@ -653,6 +677,32 @@
     },
     {
       "type": "steps",
+      "title": "Eğimli virajda statik sürtünme",
+      "lead": "Bir yarış pistinin 37° eğimli, 90 m yarıçaplı virajında 1200 kg'lık otomobil 30 m/s süratle dönüyor (sin 37° = 0,6; cos 37° = 0,8). Gereken statik sürtünme kuvveti ne kadardır?",
+      "steps": [
+        "Sürtünmesiz sürat: *v*² = *r*·*g*·tan 37° = 90 · 10 · 0,75 = 675 → *v* ≈ 26 m/s < 30 m/s",
+        "Merkezcil ivme: *a*ₘ = *v*² / *r* = 900 / 90 = 10 m/s², yatay ve merkeze doğru",
+        "Eğim boyunca (aşağı yön +): *f*ₛ + *m*·*g*·sin 37° = *m*·*a*ₘ·cos 37°",
+        "*f*ₛ = 1200 · (10 · 0,8 − 10 · 0,6) = 2400 N, eğim boyunca aşağı doğru",
+        "Yola dik: *N* = *m*·(*g*·cos 37° + *a*ₘ·sin 37°) = 1200 · 14 = 16 800 N",
+        "Kaymaması için *μ*ₛ ≥ 2400 / 16 800 ≈ 0,14 gerekir; kuru asfalt bunu rahatça sağlar."
+      ],
+      "enrichment": true
+    },
+    {
+      "type": "steps",
+      "title": "Tasarım: yarış otomobili",
+      "steps": [
+        "**Görev:** Newton yasaları, Bernoulli ilkesi, sürtünme ve çembersel hareketi birleştiren bir yarış otomobili tasarlayın.",
+        "**Virajda tutunma:** merkezcil kuvveti lastik sürtünmesi sağlar; sürat arttıkça gereken kuvvet *v*² ile artar.",
+        "**Ters kanat:** kanadın altında hava daha hızlı akar, basınç düşer; basınç farkı aracı yola bastırır.",
+        "**Daha büyük normal kuvvet:** yola bastırma *N*'yi, dolayısıyla en büyük statik sürtünmeyi artırır.",
+        "**Ödünleşim:** bastırma kuvveti hava direncini de artırır; düzlükte sürat düşer."
+      ],
+      "enrichment": true
+    },
+    {
+      "type": "steps",
       "title": "Eğimli (çanak) tabla üzerinde cisim",
       "steps": [
         "Yan kesit: düşey eksen etrafında dönen çanakta cisim sabit yükseklikte döner; *m*·*g* ve yüzeye dik *N* etkir.",
@@ -716,62 +766,6 @@
         "Buzlu yol: *v*² = 0,1 · 10 · 100 = 100 → *v* = 10 m/s (36 km/h)",
         "Kütle sadeleşir: sınır sürat ağır ve hafif araç için aynıdır."
       ]
-    },
-    {
-      "type": "title",
-      "title": "Viraj güvenliği ve tasarım",
-      "subtitle": "Zenginleştirme etkinlikleri",
-      "enrichment": true
-    },
-    {
-      "type": "steps",
-      "title": "Eğimli virajda statik sürtünme",
-      "lead": "Bir yarış pistinin 37° eğimli, 90 m yarıçaplı virajında 1200 kg'lık otomobil 30 m/s süratle dönüyor (sin 37° = 0,6; cos 37° = 0,8). Gereken statik sürtünme kuvveti ne kadardır?",
-      "steps": [
-        "Sürtünmesiz sürat: *v*² = *r*·*g*·tan 37° = 90 · 10 · 0,75 = 675 → *v* ≈ 26 m/s < 30 m/s",
-        "Merkezcil ivme: *a*ₘ = *v*² / *r* = 900 / 90 = 10 m/s², yatay ve merkeze doğru",
-        "Eğim boyunca (aşağı yön +): *f*ₛ + *m*·*g*·sin 37° = *m*·*a*ₘ·cos 37°",
-        "*f*ₛ = 1200 · (10 · 0,8 − 10 · 0,6) = 2400 N, eğim boyunca aşağı doğru",
-        "Yola dik: *N* = *m*·(*g*·cos 37° + *a*ₘ·sin 37°) = 1200 · 14 = 16 800 N",
-        "Kaymaması için *μ*ₛ ≥ 2400 / 16 800 ≈ 0,14 gerekir; kuru asfalt bunu rahatça sağlar."
-      ],
-      "enrichment": true
-    },
-    {
-      "type": "steps",
-      "title": "Araştırma: viraj güvenliği",
-      "steps": [
-        "**Soru:** Türkiye'de ve dünyada trafik kazalarının ne kadarı virajlarda oluyor; en sık nedenler neler?",
-        "**Kaynaklar:** TÜİK, Emniyet Genel Müdürlüğü ve Karayolları Genel Müdürlüğü istatistikleri; Dünya Sağlık Örgütü raporları.",
-        "**Fizikle bağlantı:** aşırı sürat (*v*²), ıslak ya da buzlu yol (*μ*ₛ), aşınmış lastik, viraj eğimi.",
-        "**Ürün:** bulguları grafiklerle özetleyen kısa bir rapor ve sürücüler için güvenli viraj önerileri.",
-        "**Dikkat:** verinin yılını ve kaynağını yazın; farklı kaynakların tanımlarını karşılaştırın."
-      ],
-      "enrichment": true
-    },
-    {
-      "type": "steps",
-      "title": "Tasarım: güvenli viraj için lastik",
-      "steps": [
-        "**Görev:** Newton yasaları, sürtünme ve çembersel hareketi kullanarak güvenli viraj için bir lastik önerin.",
-        "**Sürtünme:** lastik hamuru ve diş yapısı *μ*ₛ'yi belirler; büyük *μ*ₛ, daha büyük sınır sürat demektir.",
-        "**Islak yol:** dişler suyu dışarı atamazsa lastik su üstünde kayar, sürtünme çok azalır.",
-        "**Ödünleşim:** yumuşak hamur iyi tutar ama çabuk aşınır; sert hamur uzun ömürlüdür ama daha az tutar.",
-        "**Sunum:** tasarımınızı çizin; dayandığı fizik ilkelerini ve sınırlılıklarını açıklayın."
-      ],
-      "enrichment": true
-    },
-    {
-      "type": "steps",
-      "title": "Tasarım: yarış otomobili",
-      "steps": [
-        "**Görev:** Newton yasaları, Bernoulli ilkesi, sürtünme ve çembersel hareketi birleştiren bir yarış otomobili tasarlayın.",
-        "**Virajda tutunma:** merkezcil kuvveti lastik sürtünmesi sağlar; sürat arttıkça gereken kuvvet *v*² ile artar.",
-        "**Ters kanat:** kanadın altında hava daha hızlı akar, basınç düşer; basınç farkı aracı yola bastırır.",
-        "**Daha büyük normal kuvvet:** yola bastırma *N*'yi, dolayısıyla en büyük statik sürtünmeyi artırır.",
-        "**Ödünleşim:** bastırma kuvveti hava direncini de artırır; düzlükte sürat düşer."
-      ],
-      "enrichment": true
     },
     {
       "type": "summary",

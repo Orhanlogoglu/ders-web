@@ -352,43 +352,14 @@
     },
     {
       "type": "steps",
-      "title": "Deney: masadan yuvarlanan bilye",
-      "lead": "Bilyeyi rampadan bırakıp masanın kenarından yatay doğrultuda çıkmasını sağlayın; düşüşü yandan kaydedin.",
+      "title": "Oyun tasarlayalım",
       "steps": [
-        "**Düzenek:** masa, bilye, cetvelden yapılmış eğik rampa, arkada kareli kâğıt, ağır çekim çekebilen telefon.",
-        "**Ölçüm:** bilyenin yatay ve düşey konumunu eşit kare aralıklarıyla işaretleyin; süre = kare sayısı / kare hızı.",
-        "**Değişkenler:** bağımsız: yatay hız (rampada bırakma yüksekliği); bağımlı: düşüş süresi ve uzaklık.",
-        "**Sabit tutulan:** masanın yüksekliği ve bilye; küçük ve ağır bilyede hava direnci önemsenmeyecek kadar azdır.",
-        "**Beklenen sonuç:** yatay konum eşit aralıklarla artar; düşey konum serbest düşmedeki gibi değişir.",
-        "**İkinci beklenti:** yatay hız artsa da düşüş süresi değişmez; yalnızca yere değdiği uzaklık artar."
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Örnek: tenis topu makinesi",
-      "lead": "Bir tenis topu makinesi, yerden 1,25 m yükseklikten topu yatay doğrultuda 12 m/s hızla fırlatıyor. Hava direnci önemsenmiyor. Top ne kadar sürede, ne kadar uzağa düşer; yere hangi süratle değer?",
-      "steps": [
-        "Düşeyde top bırakılmış gibi düşer: 1,25 = ½ · 10 · *t*² → *t*² = 0,25 → *t* = 0,5 s",
-        "Yatayda hız sabit: *x* = 12 m/s · 0,5 s = 6 m",
-        "Yere değerken düşey bileşen: 10 m/s² · 0,5 s = 5 m/s; yatay bileşen 12 m/s",
-        "Sürat: √(12² + 5²) = √169 = 13 m/s"
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Örnek: bahçe fıskiyesi",
-      "lead": "Yerdeki bir fıskiyeden çıkan su, yatayla 53° açı yapacak biçimde 5 m/s hızla fışkırıyor. Hava direnci önemsenmiyor. Su en çok kaç metre yükselir, fıskiyeden kaç metre ötede yere iner?",
-      "steps": [
-        "Yatay bileşen: 5 · cos 53° = 3 m/s; düşey bileşen: 5 · sin 53° = 4 m/s",
-        "Tepeye çıkış süresi: 4 m/s / 10 m/s² = 0,4 s",
-        "Yükseklik: 4 · 0,4 − ½ · 10 · 0,4² = 1,6 − 0,8 = 0,8 m",
-        "Uçuş süresi 2 · 0,4 = 0,8 s; yatay uzaklık: 3 m/s · 0,8 s = 2,4 m"
-      ]
-    },
-    {
-      "type": "title",
-      "title": "Farklı durumlarda fırlatılan cisimler",
-      "subtitle": "Zenginleştirme etkinlikleri",
+        "**Amaç:** basit malzemelerle, açılı fırlatmaya dayanan bir hedef oyunu tasarlamak.",
+        "**Malzeme:** mandal ya da cetvel mancınık, ponpon top, karton bardak hedefler, iletki.",
+        "**Kural önerisi:** hedef uzaklığı her turda değişir; oyuncu atış açısını önceden söyler.",
+        "**Fizik bağlantısı:** hava direnci yoksa ve top atıldığı seviyeye düşerse en uzağa 45° gider; 30° ile 60° eşit uzağa düşer.",
+        "**Sunum:** ölçtüğünüz uzaklıkların bu öngörüden neden saptığını (hava direnci, yükseklik farkı) tartışın."
+      ],
       "enrichment": true
     },
     {
@@ -479,15 +450,38 @@
     },
     {
       "type": "steps",
-      "title": "Oyun tasarlayalım",
+      "title": "Deney: masadan yuvarlanan bilye",
+      "lead": "Bilyeyi rampadan bırakıp masanın kenarından yatay doğrultuda çıkmasını sağlayın; düşüşü yandan kaydedin.",
       "steps": [
-        "**Amaç:** basit malzemelerle, açılı fırlatmaya dayanan bir hedef oyunu tasarlamak.",
-        "**Malzeme:** mandal ya da cetvel mancınık, ponpon top, karton bardak hedefler, iletki.",
-        "**Kural önerisi:** hedef uzaklığı her turda değişir; oyuncu atış açısını önceden söyler.",
-        "**Fizik bağlantısı:** hava direnci yoksa ve top atıldığı seviyeye düşerse en uzağa 45° gider; 30° ile 60° eşit uzağa düşer.",
-        "**Sunum:** ölçtüğünüz uzaklıkların bu öngörüden neden saptığını (hava direnci, yükseklik farkı) tartışın."
-      ],
-      "enrichment": true
+        "**Düzenek:** masa, bilye, cetvelden yapılmış eğik rampa, arkada kareli kâğıt, ağır çekim çekebilen telefon.",
+        "**Ölçüm:** bilyenin yatay ve düşey konumunu eşit kare aralıklarıyla işaretleyin; süre = kare sayısı / kare hızı.",
+        "**Değişkenler:** bağımsız: yatay hız (rampada bırakma yüksekliği); bağımlı: düşüş süresi ve uzaklık.",
+        "**Sabit tutulan:** masanın yüksekliği ve bilye; küçük ve ağır bilyede hava direnci önemsenmeyecek kadar azdır.",
+        "**Beklenen sonuç:** yatay konum eşit aralıklarla artar; düşey konum serbest düşmedeki gibi değişir.",
+        "**İkinci beklenti:** yatay hız artsa da düşüş süresi değişmez; yalnızca yere değdiği uzaklık artar."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: tenis topu makinesi",
+      "lead": "Bir tenis topu makinesi, yerden 1,25 m yükseklikten topu yatay doğrultuda 12 m/s hızla fırlatıyor. Hava direnci önemsenmiyor. Top ne kadar sürede, ne kadar uzağa düşer; yere hangi süratle değer?",
+      "steps": [
+        "Düşeyde top bırakılmış gibi düşer: 1,25 = ½ · 10 · *t*² → *t*² = 0,25 → *t* = 0,5 s",
+        "Yatayda hız sabit: *x* = 12 m/s · 0,5 s = 6 m",
+        "Yere değerken düşey bileşen: 10 m/s² · 0,5 s = 5 m/s; yatay bileşen 12 m/s",
+        "Sürat: √(12² + 5²) = √169 = 13 m/s"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: bahçe fıskiyesi",
+      "lead": "Yerdeki bir fıskiyeden çıkan su, yatayla 53° açı yapacak biçimde 5 m/s hızla fışkırıyor. Hava direnci önemsenmiyor. Su en çok kaç metre yükselir, fıskiyeden kaç metre ötede yere iner?",
+      "steps": [
+        "Yatay bileşen: 5 · cos 53° = 3 m/s; düşey bileşen: 5 · sin 53° = 4 m/s",
+        "Tepeye çıkış süresi: 4 m/s / 10 m/s² = 0,4 s",
+        "Yükseklik: 4 · 0,4 − ½ · 10 · 0,4² = 1,6 − 0,8 = 0,8 m",
+        "Uçuş süresi 2 · 0,4 = 0,8 s; yatay uzaklık: 3 m/s · 0,8 s = 2,4 m"
+      ]
     },
     {
       "type": "summary",

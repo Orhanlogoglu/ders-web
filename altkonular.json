@@ -22,25 +22,25 @@
       "alt": "egik",
       "ad": "Eğik atış",
       "ilkSlayt": 11,
-      "sonSlayt": 17
-    },
-    {
-      "alt": "yatay",
-      "ad": "Yatay atış",
-      "ilkSlayt": 18,
       "sonSlayt": 18
-    },
-    {
-      "alt": "egik",
-      "ad": "Eğik atış",
-      "ilkSlayt": 19,
-      "sonSlayt": 20
     },
     {
       "alt": "farkli",
       "ad": "Farklı durumlarda fırlatma",
-      "ilkSlayt": 21,
-      "sonSlayt": 28
+      "ilkSlayt": 19,
+      "sonSlayt": 23
+    },
+    {
+      "alt": "yatay",
+      "ad": "Yatay atış",
+      "ilkSlayt": 24,
+      "sonSlayt": 24
+    },
+    {
+      "alt": "egik",
+      "ad": "Eğik atış",
+      "ilkSlayt": 25,
+      "sonSlayt": 27
     }
   ],
   "g9-fizik-bilimi-fizik-bilimi": [
@@ -906,19 +906,19 @@
       "alt": "ilk-hizsiz-dusus",
       "ad": "Serbest düşme ve ilk hızsız düşüş",
       "ilkSlayt": 0,
-      "sonSlayt": 11
+      "sonSlayt": 14
     },
     {
       "alt": "ilk-hizli-dusus",
       "ad": "İlk hızlı düşüşler",
-      "ilkSlayt": 12,
-      "sonSlayt": 16
+      "ilkSlayt": 15,
+      "sonSlayt": 19
     },
     {
       "alt": "ozet-ve-yazili",
       "ad": "Örnekler, gök cisimleri, özet ve yazılı sorular",
-      "ilkSlayt": 17,
-      "sonSlayt": 23
+      "ilkSlayt": 20,
+      "sonSlayt": 22
     }
   ],
   "g11-kuvvet-ve-hareket-newton-in-hareket-yasalari": [
@@ -952,13 +952,13 @@
       "alt": "buyukluk-ve-yon",
       "ad": "Sürtünme kuvvetinin büyüklüğü ve yönü",
       "ilkSlayt": 9,
-      "sonSlayt": 12
+      "sonSlayt": 14
     },
     {
       "alt": "ozet-ve-yazili",
       "ad": "Örnekler, ABS, özet ve yazılı sorular",
-      "ilkSlayt": 13,
-      "sonSlayt": 18
+      "ilkSlayt": 15,
+      "sonSlayt": 17
     }
   ],
   "g11-kuvvet-ve-hareket-limit-hiz": [
@@ -992,13 +992,13 @@
       "alt": "merkezcil-kuvvet",
       "ad": "Merkezcil kuvvet ve uygulamaları",
       "ilkSlayt": 12,
-      "sonSlayt": 23
+      "sonSlayt": 27
     },
     {
       "alt": "ozet-ve-yazili",
       "ad": "Örnekler, viraj tasarımı, özet ve yazılı sorular",
-      "ilkSlayt": 24,
-      "sonSlayt": 31
+      "ilkSlayt": 28,
+      "sonSlayt": 30
     }
   ],
   "g11-elektrik-elektriksel-kuvvet": [

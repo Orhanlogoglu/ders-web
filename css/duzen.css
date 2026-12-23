@@ -9,7 +9,7 @@
 @media (min-width: 900px) {
   .sim.dengeli { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); row-gap: var(--s); }
   /* Geniş ama kısa ekranda çizim yüksekliğe göre küçülür; altındaki değerler kesilmez. */
-  .dengeli .sim-sahne { width: 100%; max-width: calc((100dvh - 430px) * 640 / 420); margin-inline: auto; }
+  .dengeli .sim-sahne { width: calc(100% - 2px); max-width: calc((100dvh - 430px) * 640 / 420); margin-inline: auto; }
   .anim.dengeli { align-items: stretch; }
   .anim.dengeli .anim-adimlar { margin: 0; }
 }

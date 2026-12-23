@@ -221,36 +221,6 @@
     },
     {
       "type": "steps",
-      "title": "Örnek: kaydırılmak istenen sandık",
-      "lead": "Yatay zeminde duran 20 kg'lık bir sandığa yatay kuvvet uygulanıyor; zemin ile sandık arasında *μ*ₛ = 0,5 ve *μ*ₖ = 0,4. Hava direnci önemsenmiyor. Önce 60 N, sonra 120 N uygulanırsa ne olur?",
-      "steps": [
-        "*N* = *m*·*g* = 20 kg · 10 m/s² = 200 N",
-        "En büyük statik sürtünme: 0,5 · 200 N = 100 N",
-        "60 N < 100 N: sandık kaymaz; statik sürtünme 60 N olur ve kuvveti dengeler.",
-        "120 N > 100 N: sandık kayar; kinetik sürtünme 0,4 · 200 N = 80 N",
-        "*a* = (120 N − 80 N) / 20 kg = 2 m/s²"
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Örnek: yavaşlayan kızak",
-      "lead": "Karlı düz bir zeminde 6 m/s hızla kaymakta olan kızağı artık kimse itmiyor. Kızak ile kar arasında *μ*ₖ = 0,1; hava direnci önemsenmiyor. Kızak ne kadar sürede, ne kadar yolda durur?",
-      "steps": [
-        "Yatayda tek kuvvet sürtünmedir: *f*ₖ = *μ*ₖ·*m*·*g*",
-        "*a* = *f*ₖ / *m* = *μ*ₖ·*g* = 0,1 · 10 m/s² = 1 m/s², harekete zıt",
-        "Durma süresi: 6 m/s / 1 m/s² = 6 s",
-        "Yol: ortalama hız 3 m/s · 6 s = 18 m (hız–zaman grafiğinde üçgenin alanı)",
-        "Kütle sadeleşti: ağır ve hafif kızak aynı yolda durur."
-      ]
-    },
-    {
-      "type": "title",
-      "title": "ABS ve sürtünme",
-      "subtitle": "Zenginleştirme etkinlikleri",
-      "enrichment": true
-    },
-    {
-      "type": "steps",
       "title": "ABS nasıl çalışır?",
       "steps": [
         "**Kilitlenen tekerlek:** sert frende tekerlek dönmeyi bırakıp yolda kayar; sürtünme kinetiktir.",
@@ -273,6 +243,30 @@
         "Yol: 12 m/s · 3 s = 36 m. ABS, frenlemeyi bu sınıra yakın tutmaya çalışır."
       ],
       "enrichment": true
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: kaydırılmak istenen sandık",
+      "lead": "Yatay zeminde duran 20 kg'lık bir sandığa yatay kuvvet uygulanıyor; zemin ile sandık arasında *μ*ₛ = 0,5 ve *μ*ₖ = 0,4. Hava direnci önemsenmiyor. Önce 60 N, sonra 120 N uygulanırsa ne olur?",
+      "steps": [
+        "*N* = *m*·*g* = 20 kg · 10 m/s² = 200 N",
+        "En büyük statik sürtünme: 0,5 · 200 N = 100 N",
+        "60 N < 100 N: sandık kaymaz; statik sürtünme 60 N olur ve kuvveti dengeler.",
+        "120 N > 100 N: sandık kayar; kinetik sürtünme 0,4 · 200 N = 80 N",
+        "*a* = (120 N − 80 N) / 20 kg = 2 m/s²"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: yavaşlayan kızak",
+      "lead": "Karlı düz bir zeminde 6 m/s hızla kaymakta olan kızağı artık kimse itmiyor. Kızak ile kar arasında *μ*ₖ = 0,1; hava direnci önemsenmiyor. Kızak ne kadar sürede, ne kadar yolda durur?",
+      "steps": [
+        "Yatayda tek kuvvet sürtünmedir: *f*ₖ = *μ*ₖ·*m*·*g*",
+        "*a* = *f*ₖ / *m* = *μ*ₖ·*g* = 0,1 · 10 m/s² = 1 m/s², harekete zıt",
+        "Durma süresi: 6 m/s / 1 m/s² = 6 s",
+        "Yol: ortalama hız 3 m/s · 6 s = 18 m (hız–zaman grafiğinde üçgenin alanı)",
+        "Kütle sadeleşti: ağır ve hafif kızak aynı yolda durur."
+      ]
     },
     {
       "type": "summary",
