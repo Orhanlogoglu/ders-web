@@ -3,10 +3,10 @@
 //   Bir mıknatısın AYNI kutbu iğne boyunca hep aynı yönde sürtülür, geri dönerken iğneden uzaklaştırılır (havadan). Her sürtmede bölgeler biraz
 //   daha aynı yöne döner. Kutup N, soldan sağa sürtülürse: iğnenin başladığı uç N, bittiği uç S olur (bölgelerin N uçları sola bakar).
 //   Pusula: iğnenin N ucu pusulanın N ucunu iter, S ucu çeker; iki uçta da pusulanın N ucu sola bakar.
-// Görünüş (Enerji ünitesi stili): iğne, mıknatıs ve pusulalar 3B laboratuvarda (elektrik3d.js); büyütülmüş bölgeler, oklar, yazılar 2B.
-import { yazi, zenginYazi, yumusat, alfaRenk, sinirla, yuvarlakDikdortgen } from "../anim/cizim.js";
-import { etema, pusula as pusula3, R3 } from "../anim/elektrik3d.js";
-export { ekSahneKur } from "../anim/elektrik3d.js";
+// Görünüş: mavi teknik çizim + tebeşir (anim/teknikCizim.js, sahneler/_manyetik.js; 2026-12-23); cisimler 2B. Model, evreler ve sayılar değişmedi.
+import { yumusat, sinirla } from "../anim/cizim.js";
+import { TC, zemin, acilisOrani, kalem, saydam, alfaRenk, tebesirCiz, akici, evre, kart, pano, kutu } from "../anim/teknikCizim.js";
+import { N_RENK, S_RENK, ibre, harf, kutup, pusula, satir } from "./_manyetik.js";
 
 export const fazlar = [
   { name: "needle", duration: 2.4 },
@@ -59,99 +59,60 @@ export function durum(kare) {
 }
 
 // ---------- Çizim ----------
-const INK = etema.yazi, SOFT = etema.ikincil;
-const mix = (a, b, t) => {
-  const c = (s) => ((a >> s) & 255) * (1 - t) + ((b >> s) & 255) * t;
-  return (Math.round(c(16)) << 16) | (Math.round(c(8)) << 8) | Math.round(c(0));
-};
-const hex = (n) => "#" + n.toString(16).padStart(6, "0");
 const MX = 28, MH = 36, MY_TEMAS = YI - 6 - MH;     // mıknatıs genişliği, yarı yükseklik, N kutbunun merkez y'si (temasta)
 
-function kucukMiknatis(ctx, x, y, aci, boy = 40, kal = 16) {
-  ctx.save(); ctx.translate(x, y); ctx.rotate(aci);
-  ctx.fillStyle = hex(R3.kuzey); ctx.fillRect(0, -kal / 2, boy / 2, kal);
-  ctx.fillStyle = hex(R3.guney); ctx.fillRect(-boy / 2, -kal / 2, boy / 2, kal);
-  ctx.strokeStyle = INK; ctx.lineWidth = 1.5; ctx.strokeRect(-boy / 2, -kal / 2, boy, kal);
-  ctx.restore();
-}
-
-export function ciz(ctx, w, h, kare, baslangic, ortam, alan, lab) {
+export function ciz(ctx, w, h, kare) {
   const d = durum(kare);
   const rubBasladi = kare.basladi("rub");
   const m = miknatisKonumu(Math.min(d.t, SUR_SAYISI * SUR_SURESI - 1e-6));
   const havada = m.temas ? 0 : (m.havada ?? 0);
   const my = m.temas ? MY_TEMAS : MY_TEMAS - 62 * havada;
-  const cik = yumusat(kare.ilerleme("magnet"));       // mıknatıs iğneden uzaklaşır (yukarı)
+  const cik = akici(kare.ilerleme("magnet"));       // mıknatıs iğneden uzaklaşır (yukarı)
   const mx = rubBasladi ? m.x : X0, myy = (rubBasladi ? my : MY_TEMAS - 62) - 150 * cik;      // sürtmeden önce iğnenin sol ucunda havada bekler
   const miknatisGorunur = cik < 0.98;
+  const acilis = acilisOrani(kare);
   ctx.save();
-  const bg = ctx.createLinearGradient(w / 2, 0, w / 2, h); bg.addColorStop(0, etema.ust); bg.addColorStop(1, etema.alt);
-  ctx.fillStyle = bg; ctx.fillRect(0, 0, w, h);
+  zemin(ctx, w, h, acilis);
 
-  const a = d.kutup > 0 ? d.kutup : d.ort;
-  const solRenk = mix(R3.celik, R3.kuzey, d.ort), sagRenk = mix(R3.celik, R3.guney, d.ort);
-  const pAci = -PI / 2 - (PI / 2) * d.pusula;          // pusula N ucu: yukarıdan sola (−π/2 → −π)
-  const boyutlu = lab?.ciz(ctx, g => {
-    const orta = (X0 + X1) / 2, yar = (X1 - X0) / 2;
-    g.kutu(orta - yar / 2, YI, 0, yar, 12, 12, solRenk, 1, 0.6);
-    g.kutu(orta + yar / 2, YI, 0, yar, 12, 12, sagRenk, 1, 0.6);
-    if (miknatisGorunur) {
-      g.kutu(mx, myy + MH / 2, 0, MX, MH - 1, MX, R3.kuzey, 1, 0.3);
-      g.kutu(mx, myy - MH / 2, 0, MX, MH - 1, MX, R3.guney, 1, 0.3);
-    }
-    if (kare.basladi("compass")) { pusula3(g, 545, YI - 4, pAci, { r: 17, yukseklik: 6 }); pusula3(g, 40, YI - 4, pAci, { r: 17, yukseklik: 6 }); }
+  // çelik iğne: hizalanma arttıkça uçlar kutup rengine döner
+  const orta = (X0 + X1) / 2;
+  kutu(ctx, X0, YI - 6, X1 - X0, 12, { r: 3, dolgu: alfaRenk(TC.soluk, 0.35) });
+  saydam(ctx, d.ort, () => { kutup(ctx, X0, YI - 6, orta - X0, 12, N_RENK, 0.75); kutup(ctx, orta, YI - 6, X1 - orta, 12, S_RENK, 0.75); });
+
+  // mıknatıs ve sürtme yazıları yukarı çıkarken söner (kutup harfleri ve başlıkla üst üste binmesin)
+  if (miknatisGorunur) saydam(ctx, 1 - evre(cik, 0, 0.5), () => {
+    // geri dönüş yolu: havadan (kesikli yay)
+    if (d.miknatis && !m.ilerliyor) kalem(ctx, Array.from({ length: 31 }, (_, i) => { const u = i / 30; return [X0 + (X1 - X0) * yumusat(u), MY_TEMAS - 62 * Math.sin(PI * u)]; }), alfaRenk(TC.cizgi, 0.4), 1.4, { kesik: [5, 6] });
+    kutup(ctx, mx - MX / 2, myy, MX, MH, N_RENK); kutup(ctx, mx - MX / 2, myy - MH, MX, MH, S_RENK);
+    harf(ctx, "N", mx, myy + MH / 2 + 1); harf(ctx, "S", mx, myy - MH / 2 + 1);
+    if (d.miknatis) kart(ctx, m.ilerliyor ? "sürtme yönü →" : "geri dönüş: havadan", 12, 30, { renk: m.ilerliyor ? TC.cizgi : TC.soluk });
+    if (rubBasladi) kart(ctx, `${Math.min(SUR_SAYISI, m.sur + 1)}. sürtme`, 12, 56);
   });
-  if (!boyutlu) {
-    ctx.fillStyle = hex(solRenk); ctx.fillRect(X0, YI - 6, (X1 - X0) / 2, 12);
-    ctx.fillStyle = hex(sagRenk); ctx.fillRect((X0 + X1) / 2, YI - 6, (X1 - X0) / 2, 12);
-    ctx.strokeStyle = INK; ctx.lineWidth = 2; ctx.strokeRect(X0, YI - 6, X1 - X0, 12);
-    if (miknatisGorunur) {
-      ctx.fillStyle = hex(R3.kuzey); ctx.fillRect(mx - MX / 2, myy, MX, MH); ctx.fillStyle = hex(R3.guney); ctx.fillRect(mx - MX / 2, myy - MH, MX, MH);
-      ctx.strokeStyle = INK; ctx.strokeRect(mx - MX / 2, myy - MH, MX, 2 * MH);
-    }
-    if (kare.basladi("compass")) for (const x of [40, 545]) {
-      ctx.beginPath(); ctx.arc(x, YI - 4, 17, 0, 2 * PI); ctx.fillStyle = "#FFFFFF"; ctx.fill(); ctx.strokeStyle = INK; ctx.lineWidth = 2; ctx.stroke();
-      ctx.save(); ctx.translate(x, YI - 4); ctx.rotate(pAci); ctx.fillStyle = hex(R3.kuzey); ctx.fillRect(0, -3, 14, 6); ctx.fillStyle = "#8A93A3"; ctx.fillRect(-14, -3, 14, 6); ctx.restore();
-    }
-  }
-  void a;
 
-  // Etiketler: iğne ve mıknatıs
-  zenginYazi(ctx, "çelik iğne", X0, YI + 25, { boyut: 20, kalin: true, renk: INK, taban: "middle" });
-  if (miknatisGorunur) {
-    zenginYazi(ctx, "N", mx, myy + MH / 2, { boyut: 20, kalin: true, renk: "#FFFFFF", hiza: "center", taban: "middle" });
-    zenginYazi(ctx, "S", mx, myy - MH / 2, { boyut: 20, kalin: true, renk: "#FFFFFF", hiza: "center", taban: "middle" });
-    if (m.ilerliyor && d.miknatis) { zenginYazi(ctx, "sürtme yönü →", 12, 26, { boyut: 20, kalin: true, renk: etema.kuvvet, taban: "middle" }); }
-    else if (d.miknatis) zenginYazi(ctx, "geri dönüş: havadan", 12, 26, { boyut: 20, kalin: true, renk: SOFT, taban: "middle" });
-    if (rubBasladi) zenginYazi(ctx, `${Math.min(SUR_SAYISI, m.sur + (m.ilerliyor ? 1 : 1))}. sürtme`, 12, 52, { boyut: 20, kalin: true, renk: INK, taban: "middle" });
-  }
-  if (d.kutup > 0.05) {
-    ctx.globalAlpha = d.kutup;
-    zenginYazi(ctx, "N", X0 - 10, YI - 28, { boyut: 24, kalin: true, renk: etema.kuzey, hiza: "center", taban: "middle" });
-    zenginYazi(ctx, "S", X1 + 10, YI - 28, { boyut: 24, kalin: true, renk: etema.guney, hiza: "center", taban: "middle" });
-    zenginYazi(ctx, "iğne artık mıknatıs", w / 2 + 10, 40, { boyut: 22, kalin: true, renk: INK, hiza: "center", taban: "middle" });
-    ctx.globalAlpha = 1;
-  }
+  satir(ctx, "çelik iğne", X0, YI + 26, { ag: 700, capa: "leading" });
+  if (d.kutup > 0.05) saydam(ctx, evre(d.kutup, 0.45, 1), () => {
+    harf(ctx, "N", X0 - 4, YI - 28, 26); harf(ctx, "S", X1 + 4, YI - 28, 26);
+    kart(ctx, "iğne artık mıknatıs", w / 2 + 10, 40, { ag: 800 });
+  });
   if (kare.basladi("compass")) {
-    const p = d.pusula; ctx.globalAlpha = Math.min(1, p * 3);
-    zenginYazi(ctx, "pusulanın N ucu: iğnenin S ucuna çekilir, N ucundan itilir", w / 2, 94, { boyut: 20, kalin: true, renk: INK, hiza: "center", taban: "middle" });
-    ctx.globalAlpha = 1;
+    const p = d.pusula, a = Math.min(1, p * 3), pAci = -PI / 2 - (PI / 2) * p;          // pusula N ucu: yukarıdan sola (−π/2 → −π)
+    for (const x of [545, 40]) pusula(ctx, x, YI - 4, pAci, { r: 20, a });
+    kart(ctx, "pusulanın N ucu: iğnenin S ucuna çekilir,", w / 2, 82, { a, w });
+    kart(ctx, "N ucundan itilir", w / 2, 108, { a, w });
   }
 
   // Büyütülmüş görünüş: bölgeler
-  const iy = 266, ih = 120;
-  yuvarlakDikdortgen(ctx, 14, iy - 10, w - 28, ih + 20, 10);
-  ctx.fillStyle = "rgba(251,250,244,0.94)"; ctx.fill(); ctx.strokeStyle = alfaRenk("#7F95AA", 0.8); ctx.lineWidth = 1.5; ctx.stroke();
-  ctx.strokeStyle = alfaRenk(SOFT, 0.5); ctx.lineWidth = 1.2; ctx.setLineDash([4, 5]);
-  ctx.beginPath(); ctx.moveTo(X0, YI + 6); ctx.lineTo(14, iy - 10); ctx.moveTo(X1, YI + 6); ctx.lineTo(w - 14, iy - 10); ctx.stroke(); ctx.setLineDash([]);
-  zenginYazi(ctx, "Büyütülmüş görünüş: bölgeler", 26, iy + 6, { boyut: 20, kalin: true, renk: INK, taban: "middle" });
+  const iy = 266, ih = 115;
+  kalem(ctx, [[X0, YI + 6], [14, iy - 10]], alfaRenk(TC.cizgi, 0.45), 1.2, { kesik: [4, 5] });
+  kalem(ctx, [[X1, YI + 6], [w - 14, iy - 10]], alfaRenk(TC.cizgi, 0.45), 1.2, { kesik: [4, 5] });
+  pano(ctx, 14, iy - 10, w - 28, ih + 18, 10);
+  satir(ctx, "Büyütülmüş görünüş: bölgeler", 26, iy + 9, { ag: 700, capa: "leading" });
   for (let i = 0; i < SATIR; i++) for (let j = 0; j < SUTUN; j++) {
-    const aci = bolgeAcisi(j, i, d.hs[j]);
-    kucukMiknatis(ctx, sutunX(j), iy + 50 + i * 42, aci);
+    ibre(ctx, sutunX(j), iy + 48 + i * 42, bolgeAcisi(j, i, d.hs[j]), { boy: 40, gen: 9 });
   }
-  // Alt yazı: kırmızı N, mavi S
-  ctx.fillStyle = hex(R3.kuzey); ctx.fillRect(w - 112, iy - 4, 14, 14); ctx.fillStyle = hex(R3.guney); ctx.fillRect(w - 62, iy - 4, 14, 14);
-  yazi(ctx, "N", w - 94, iy + 6, { boyut: 20, kalin: true, renk: INK, taban: "middle" });
-  yazi(ctx, "S", w - 44, iy + 6, { boyut: 20, kalin: true, renk: INK, taban: "middle" });
+  // açıklama: sıcak N, soğuk S
+  ctx.fillStyle = N_RENK; ctx.fillRect(w - 122, iy + 2, 14, 14); ctx.fillStyle = S_RENK; ctx.fillRect(w - 70, iy + 2, 14, 14);
+  satir(ctx, "N", w - 102, iy + 10, { ag: 700, capa: "leading" });
+  satir(ctx, "S", w - 50, iy + 10, { ag: 700, capa: "leading" });
   ctx.restore();
 }

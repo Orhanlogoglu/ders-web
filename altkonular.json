@@ -1020,19 +1020,19 @@
       "alt": "miknatis-ve-akimin-manyetik-alani",
       "ad": "Maddelerin manyetik özellikleri, mıknatıslar ve akımın oluşturduğu manyetik alan",
       "ilkSlayt": 0,
-      "sonSlayt": 23
+      "sonSlayt": 22
     },
     {
       "alt": "manyetik-kuvvet-ve-motor",
       "ad": "Akımlı tele ve yüklü parçacığa etki eden kuvvet, elektrik motoru",
-      "ilkSlayt": 24,
-      "sonSlayt": 33
+      "ilkSlayt": 23,
+      "sonSlayt": 32
     },
     {
       "alt": "ozet-ve-yazili",
       "ad": "Basit motor deneyi, araştırma, özet ve yazılı sorular",
-      "ilkSlayt": 34,
-      "sonSlayt": 36
+      "ilkSlayt": 33,
+      "sonSlayt": 35
     }
   ],
   "g11-elektrik-induksiyon-akimi": [

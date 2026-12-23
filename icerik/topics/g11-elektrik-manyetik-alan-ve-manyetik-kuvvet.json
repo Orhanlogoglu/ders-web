@@ -29,7 +29,7 @@
       "title": "Maddelerin manyetik özellikleri",
       "steps": [
         "Dış alan yok: ferromanyetikte iğneler bölgelerde hizalı; paramanyetikte rastgele; diyamanyetikte iğne yok.",
-        "Dış alan açılır (mor oklar): ferro güçlü çekilir, para çok zayıf çekilir, dia alana zıt küçük momentle itilir.",
+        "Dış alan açılır (sarı oklar): ferro güçlü çekilir, para çok zayıf çekilir, dia alana zıt küçük momentle itilir.",
         "Alan kalkınca ferromanyetik kısmen hizalı kalır (kalıcı mıknatıs); diğerleri eski hâline döner.",
         "Demir, nikel, kobalt güçlü çekilir; alüminyum, platin zayıf çekilir; bizmut, bakır, su itilir.",
         "Güçlü çekilir, zayıf çekilir, zayıf itilir. Elektromıknatıs ve transformatör çekirdeği ferromanyetiktir."
@@ -43,7 +43,7 @@
           },
           {
             "phase": "fieldOn",
-            "caption": "Dış alan açılır (mor oklar): ferro güçlü çekilir, para çok zayıf çekilir, dia alana zıt küçük momentle itilir."
+            "caption": "Dış alan açılır (sarı oklar): ferro güçlü çekilir, para çok zayıf çekilir, dia alana zıt küçük momentle itilir."
           },
           {
             "phase": "fieldOff",
@@ -258,23 +258,6 @@
       }
     },
     {
-      "type": "steps",
-      "title": "Deney: düz telin manyetik alanı neye bağlı?",
-      "lead": "Önce tahmin edin: alan akıma ve tele uzaklığa nasıl bağlı? Sonra ölçün.",
-      "steps": [
-        "**Düzenek:** Düşey bir telin yanına manyetik alan ölçer (algılayıcı) konur; pusulalı karton telin çevresini gösterir.",
-        "**Bağımsız değişken 1:** Telden geçen akım değiştirilir; tele uzaklık sabit tutulur.",
-        "**Bağımsız değişken 2:** Algılayıcının tele uzaklığı değiştirilir; akım sabit tutulur.",
-        "**Bağımlı değişken:** Ölçülen manyetik alan (μT).",
-        "**Kayıt:** Ölçümler tabloya yazılır; *B*–*I*, *B*–*d* ve *B*–1/*d* grafikleri çizilir.",
-        "**Hipotezi sınama:** Hangi grafik doğru verdi? Alan akımla ve uzaklıkla nasıl orantılı?"
-      ],
-      "webSim": {
-        "simulation": "straightWireLab",
-        "start": {}
-      }
-    },
-    {
       "type": "formula",
       "title": "Düz telin manyetik alanı",
       "formula": "*B* = 2*k*·*I* / *d*",
@@ -289,17 +272,26 @@
     },
     {
       "type": "steps",
-      "title": "Deney: birden çok telin bileşke alanı",
-      "lead": "Önce tahmin edin: iki telin alanları bir noktada nasıl birleşir? Sonra akımları ve P noktasını değiştirin.",
+      "title": "Birden çok telin bileşke alanı",
       "steps": [
-        "**Düzenek:** Sayfaya dik 2 ya da 3 düz tel; her telin akımı ve yönü ayrı ayarlanır, P noktasına pusula konur.",
-        "**Her telin alanı:** *B* = 2*k*·*I* / *d*; yönü sağ el kuralıyla telin çevresine teğettir.",
-        "**Bileşke:** Alanlar vektör olarak (uç uca) toplanır; yön ve büyüklük P'de okunur.",
-        "**Kayıt:** Deney modunda iki telin tam ortasındaki alan ölçülür; *B*–*I*₂, *B*–*I*₁ ve *B*–1/*d* grafikleri çizilir.",
-        "**Hipotezi sınama:** Eşit ve aynı yönlü akımlarda ortada alan kaç olur? Zıt yönlü akımlarda?"
+        "**Her tel ayrı:** Noktadaki alan *B* = 2*k*·*I* / *d* ile bulunur; yönü sağ el kuralıyla, telin çevresindeki çembere teğettir.",
+        "**Aynı doğrultuda:** Alanlar aynı yönlüyse toplanır, zıt yönlüyse çıkarılır.",
+        "**Dik alanlar:** Bileşke, dik üçgenden bulunur: *B*² = *B*₁² + *B*₂².",
+        "**Sıfır alan:** Aynı yönlü akımlarda iki telin arasında, zıt yönlü akımlarda tellerin dışında ve küçük akıma yakındır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: tellerin alanı",
+      "lead": "Önce hesaplayın, sonra sürükleyip deneyin.",
+      "steps": [
+        "**Tek tel:** Alan ölçer istenen değeri göstersin.",
+        "**Sıfır alan:** İki telin alanlarının birbirini götürdüğü yeri bulun.",
+        "**Dik alanlar:** Bileşke istenen değerde olsun.",
+        "**Üç tel:** Üçüncü teli öyle bir yere koyun ki P'de alan sıfır olsun."
       ],
       "webSim": {
-        "simulation": "multiWireLab",
+        "simulation": "wireFieldGame",
         "start": {}
       }
     },
@@ -342,23 +334,6 @@
       "beyondProgram": true
     },
     {
-      "type": "steps",
-      "title": "Deney: çembersel telin merkezindeki alan neye bağlı?",
-      "lead": "Önce tahmin edin: merkezdeki alan akıma, sarım sayısına ve yarıçapa nasıl bağlı? Sonra ölçün.",
-      "steps": [
-        "**Düzenek:** Düzgün çembersel bir tel; manyetik alan ölçer çemberin merkezine konur.",
-        "**Bağımsız değişkenler:** Akım, çember sayısı (sarım) ve yarıçap tek tek değiştirilir; diğerleri sabit tutulur.",
-        "**Bağımlı değişken:** Merkezdeki manyetik alan (μT).",
-        "**Kayıt:** Ölçümler tabloya yazılır; *B*–*I*, *B*–*N*, *B*–*r* ve *B*–1/*r* grafikleri çizilir.",
-        "**Hipotezi sınama:** Yarıçap yarıya inince alan ne olur? Düz telle benzerlik ve fark nedir?"
-      ],
-      "webSim": {
-        "simulation": "loopLab",
-        "start": {}
-      },
-      "beyondProgram": true
-    },
-    {
       "type": "formula",
       "title": "Çembersel telin merkezindeki alan",
       "formula": "*B* = 2π·*k*·*N*·*I* / *r*",
@@ -371,23 +346,6 @@
         "Alan akımla ve sarım sayısıyla doğru, yarıçapla ters orantılıdır.",
         "Sağ el kuralı: Dört parmak akım yönünde kıvrılırsa başparmak merkezdeki alanın yönünü gösterir."
       ],
-      "beyondProgram": true
-    },
-    {
-      "type": "steps",
-      "title": "Deney: çember yayının merkezindeki alan",
-      "lead": "Önce tahmin edin: yarım çemberin merkezindeki alan, tam çemberinkinin kaçta kaçıdır? Sonra ölçün.",
-      "steps": [
-        "**Düzenek:** *α* açılı bir çember yayı; manyetik alan ölçer çemberin merkezine konur.",
-        "**Bağımsız değişkenler:** Akım, sarım sayısı, yarıçap ve yay açısı *α* tek tek değiştirilir; diğerleri sabit tutulur.",
-        "**Bağımlı değişken:** Merkezdeki manyetik alan (μT).",
-        "**Kayıt:** Ölçümler tabloya yazılır; *B*–*α*, *B*–*I*, *B*–*N* ve *B*–1/*r* grafikleri çizilir.",
-        "**Hipotezi sınama:** *α* = 180° ve *α* = 360° için alanları karşılaştırın."
-      ],
-      "webSim": {
-        "simulation": "arcFieldLab",
-        "start": {}
-      },
       "beyondProgram": true
     },
     {
@@ -408,17 +366,25 @@
     },
     {
       "type": "steps",
-      "title": "Deney: düz tel ve çembersel tel birlikte",
-      "lead": "Önce tahmin edin: çemberin ve düz telin merkezdeki alanları ne zaman toplanır, ne zaman çıkarılır? Sonra ölçün.",
+      "title": "Düz tel ve çember birlikte",
       "steps": [
-        "**Düzenek:** Çember ve düz tel aynı düzlemdedir; alan ölçer çemberin merkezindedir.",
-        "**Alanların yönü:** İkisi de çember düzlemine diktir: okuyucuya (⊙) ya da sayfaya (⊗).",
+        "**Yönler:** Çember ile düz tel aynı düzlemdeyse merkezdeki iki alan da düzleme diktir: ⊙ ya da ⊗.",
         "**Bileşke:** Aynı yönlü alanlar toplanır, zıt yönlüler çıkarılır: *B* = *B*₁ ± *B*₂.",
-        "**Kayıt:** Ölçümler tabloya yazılır; *B*–*I*₂, *B*–*I*₁, *B*–1/*d* ve *B*–1/*r* grafikleri çizilir.",
-        "**Hipotezi sınama:** Merkezdeki bileşke alanı sıfır yapan akım hangi yönde ve kaç amperdir?"
+        "**Sıfır alan:** Alanlar zıt yönlü ve eşitse merkezde alan sıfırdır: 2π·*k*·*I*₁ / *r* = 2*k*·*I*₂ / *d*."
+      ],
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: çemberin merkezi",
+      "lead": "Önce hesaplayın, sonra sürükleyip deneyin.",
+      "steps": [
+        "**Çember:** Merkezdeki alan istenen değerde olsun; yarıçapı bulun.",
+        "**Yay:** Yarım çember, çeyrek çember… Yayın açısını bulun.",
+        "**Tel ve çember:** Düz teli öyle bir uzaklığa koyun ki merkezde alan sıfır olsun."
       ],
       "webSim": {
-        "simulation": "wireLoopLab",
+        "simulation": "loopFieldGame",
         "start": {}
       },
       "beyondProgram": true
@@ -466,22 +432,6 @@
       }
     },
     {
-      "type": "steps",
-      "title": "Deney: akım makarasının merkezindeki alan neye bağlı?",
-      "lead": "Önce tahmin edin: merkezdeki alan akıma, sarım sayısına ve makaranın boyuna nasıl bağlı? Sonra ölçün.",
-      "steps": [
-        "**Düzenek:** Akım makarasının merkez eksenine manyetik alan ölçer konur.",
-        "**Bağımsız değişkenler:** Akım, sarım sayısı ve makaranın boyu tek tek değiştirilir; diğerleri sabit tutulur.",
-        "**Bağımlı değişken:** Merkezdeki manyetik alan (mT).",
-        "**Kayıt:** Ölçümler tabloya yazılır; *B*–*N*, *B*–*I*, *B*–ℓ ve *B*–1/ℓ grafikleri çizilir.",
-        "**Hipotezi sınama:** Sarımlar 2 kat uzunluğa yayılınca alan ne olur?"
-      ],
-      "webSim": {
-        "simulation": "solenoidLab",
-        "start": {}
-      }
-    },
-    {
       "type": "formula",
       "title": "Akım makarasının merkezindeki alan",
       "formula": "*B* = 4π·*k*·*N*·*I* / ℓ",
@@ -495,17 +445,23 @@
     },
     {
       "type": "steps",
-      "title": "Deney: pil, reosta ve akım makarası",
-      "lead": "Önce tahmin edin: reostanın direncini artırınca makaranın merkezindeki alan nasıl değişir? Sonra ölçün.",
+      "title": "Pil, reosta ve akım makarası",
       "steps": [
-        "**Düzenek:** Pil (*ε*, *r*), reosta (*R*) ve makara seri bağlıdır; alan ölçer makaranın ekseninde durur.",
-        "**Akım:** *I* = *ε* / (*R* + *r*); akım değişince makaranın alanı da değişir.",
-        "**Bağımsız değişkenler:** Pilin emk'sı, iç direnç, reostanın direnci, sarım sayısı ve makaranın boyu.",
-        "**Kayıt:** Ölçümler tabloya yazılır; *R*–*I*, *I*–*B*, *ε*–*B* ve *N*–*B* grafikleri çizilir.",
-        "**Hipotezi sınama:** Reostanın direnci 2 katına çıkınca akım ve alan ne olur? Pil ters bağlanınca?"
+        "**Devre:** Pil (*ε*, *r*), reosta (*R*) ve makara seri bağlıdır: *I* = *ε* / (*R* + *r*).",
+        "**Direnç artarsa:** Akım azalır, makaranın merkezindeki alan da aynı oranda azalır.",
+        "**Pil ters bağlanırsa:** Akımın yönü değişir; makaranın N ve S kutupları yer değiştirir."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: makarayı ayarla",
+      "lead": "Önce hesaplayın, sonra sürükleyip deneyin.",
+      "steps": [
+        "**Makaranın boyu:** Aynı sarımlar daha uzun makaraya yayılınca alan küçülür.",
+        "**Reosta:** Sürgüyü çekip akımı, akımla da alanı ayarlayın."
       ],
       "webSim": {
-        "simulation": "coilBatteryLab",
+        "simulation": "coilGame",
         "start": {}
       }
     },
@@ -595,22 +551,6 @@
       }
     },
     {
-      "type": "steps",
-      "title": "Deney: akımlı tele etki eden kuvvet neye bağlı?",
-      "lead": "Önce tahmin edin: akımı, tel boyunu ve alanı ayrı ayrı iki katına çıkarınca kuvvet nasıl değişir? Tel alana paralel olunca ne olur? Sonra ölçün.",
-      "steps": [
-        "**Düzenek:** Düzgün manyetik alanda akım taşıyan düz bir tel; alanın yönü ve akımın yönü seçilir.",
-        "**Bağımsız değişkenler:** Akım *I*, alandaki tel boyu ℓ, alan *B* ve tel ile alan arasındaki açı ayrı ayrı değiştirilir.",
-        "**Bağımlı değişken:** Tele etki eden kuvvet *F*.",
-        "**Kayıt:** Ölçümler tabloya yazılır; *F*–*I*, *F*–ℓ, *F*–*B* ve *F*–α grafikleri çizilir.",
-        "**Sonuç:** Tel alana diken olduğunda kuvvet *F* = *B*·*I*·ℓ; paralel olduğunda sıfırdır."
-      ],
-      "webSim": {
-        "simulation": "wireForceLab",
-        "start": {}
-      }
-    },
-    {
       "type": "formula",
       "title": "Manyetik kuvvet",
       "formula": "*F* = *B*·*I*·ℓ",
@@ -656,6 +596,36 @@
       }
     },
     {
+      "type": "imageText",
+      "title": "Elektrik motoru",
+      "image": "g11-elektrik-elektrik-motoru.png",
+      "body": "Çerçevenin karşılıklı kenarlarından zıt yönde akım geçer; bu kenarlara zıt yönde kuvvet etki eder ve çerçeve döner.\n\nKomütatör (yarık halka) ve fırçalar her yarım turda akımın yönünü çevirir; çerçeve hep aynı yönde döner.\n\nMotor elektrik enerjisini hareket enerjisine dönüştürür (vantilatör, elektrikli araçlar); Türkiye de elektrikli araç üretiyor."
+    },
+    {
+      "type": "steps",
+      "title": "Çerçeveye etki eden döndürme momenti",
+      "steps": [
+        "**Kuvvetler:** Çerçevenin karşılıklı kenarlarına eşit büyüklükte, zıt yönde kuvvet etki eder; çerçeve döner.",
+        "**En büyük moment:** Çerçeve düzlemi alana paralelken kuvvet kolu en uzundur: *τ* = *N*·*B*·*I*·*A*.",
+        "**Sıfır moment:** Çerçeve düzlemi alana dikken kuvvetler dönme ekseninden geçer; moment sıfırdır.",
+        "**Arada:** Düzlem alanla *θ* açısı yapıyorsa *τ* = *N*·*B*·*I*·*A*·cos *θ*."
+      ],
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: teli kaldır",
+      "lead": "Önce hesaplayın, sonra sürükleyip deneyin.",
+      "steps": [
+        "**Teli kaldır:** Manyetik kuvvet ağırlığa eşit ve yukarı doğru olsun; akımın yönüne de dikkat edin.",
+        "**Ek, çerçeve:** Çerçeveyi, istenen momenti verecek açıya getirin."
+      ],
+      "webSim": {
+        "simulation": "wireLiftGame",
+        "start": {}
+      }
+    },
+    {
       "type": "steps",
       "title": "Hareketli yüklü parçacık: Lorentz kuvveti",
       "steps": [
@@ -695,40 +665,6 @@
     },
     {
       "type": "steps",
-      "title": "Deney: yüklü parçacığın yörüngesi neye bağlı?",
-      "beyondProgram": true,
-      "lead": "Önce tahmin edin: hızı ya da alanı iki katına çıkarınca yörünge yarıçapı ve dolanma süresi nasıl değişir? Sonra ölçün.",
-      "steps": [
-        "**Düzenek:** Düzgün manyetik alana dik hızla giren bir proton (ya da daha ağır bir iyon).",
-        "**Bağımsız değişkenler:** Hız *v*, alan *B*, yük işareti ve kütle ayrı ayrı değiştirilir.",
-        "**Bağımlı değişkenler:** Yörüngenin yarıçapı *r* ve dolanma süresi *T*.",
-        "**Kayıt:** Ölçümler tabloya yazılır; *r*–*v*, *r*–1/*B*, *r*–*m* ve *T*–*v* grafikleri çizilir.",
-        "**Sonuç:** *r* = *m*·*v* / (*q*·*B*); *T* hızdan bağımsızdır."
-      ],
-      "webSim": {
-        "simulation": "movingChargeLab",
-        "start": {}
-      }
-    },
-    {
-      "type": "steps",
-      "title": "Deney: hız seçici (elektrik ve manyetik alan birlikte)",
-      "beyondProgram": true,
-      "lead": "Önce tahmin edin: elektrik ve manyetik kuvvet zıt yönlüyse parçacık hangi hızda sapmadan geçer? Hız bundan büyük ya da küçük olursa nereye sapar? Sonra ölçün.",
-      "steps": [
-        "**Düzenek:** Levhalar arasında düzgün elektrik alan *E*, aynı bölgede sayfaya giren manyetik alan *B*; parçacık ikisine dik girer.",
-        "**Kuvvetler:** Elektrik kuvveti *q*·*E* ve manyetik kuvvet *q*·*v*·*B* zıt yönlüdür.",
-        "**Bağımsız değişkenler:** Hız *v*, elektrik alan *E*, manyetik alan *B* ve yükün işareti ayrı ayrı değiştirilir.",
-        "**Kayıt:** Ölçümler tabloya yazılır; *F*ₘ–*v*, *F*net–*v*, *F*ₑ–*E*, *v*ₛ–*E* ve *v*ₛ–1/*B* grafikleri çizilir.",
-        "**Sonuç:** *q*·*E* = *q*·*v*·*B* ise parçacık sapmadan geçer: *v*ₛ = *E*/*B*. *v* büyükse manyetik, küçükse elektrik kuvvet baskın olur."
-      ],
-      "webSim": {
-        "simulation": "velocitySelectorLab",
-        "start": {}
-      }
-    },
-    {
-      "type": "steps",
       "title": "Proton, nötron ve elektron alanda",
       "steps": [
         "Proton, nötron ve elektron aynı hızla, sayfaya giren (⊗) düzgün manyetik alana dik girer.",
@@ -761,24 +697,26 @@
       "beyondProgram": true
     },
     {
-      "type": "imageText",
-      "title": "Elektrik motoru",
-      "image": "g11-elektrik-elektrik-motoru.png",
-      "body": "Çerçevenin karşılıklı kenarlarından zıt yönde akım geçer; bu kenarlara zıt yönde kuvvet etki eder ve çerçeve döner.\n\nKomütatör (yarık halka) ve fırçalar her yarım turda akımın yönünü çevirir; çerçeve hep aynı yönde döner.\n\nMotor elektrik enerjisini hareket enerjisine dönüştürür (vantilatör, elektrikli araçlar); Türkiye de elektrikli araç üretiyor."
+      "type": "steps",
+      "title": "Hız seçici: elektrik ve manyetik alan birlikte",
+      "steps": [
+        "**Düzenek:** Levhalar arasında elektrik alan *E*, aynı bölgede ona dik manyetik alan *B* vardır; parçacık ikisine de dik girer.",
+        "**Kuvvetler:** Elektrik kuvveti *q*·*E* ile manyetik kuvvet *q*·*v*·*B* zıt yönlüdür.",
+        "**Sapmadan geçiş:** *q*·*E* = *q*·*v*·*B* ise parçacık doğru gider: *v* = *E* / *B*. Yükün büyüklüğü ve işareti sonucu değiştirmez.",
+        "**Hızlı ya da yavaş:** Hızlı parçacıkta manyetik kuvvet, yavaşta elektrik kuvveti baskın olur; parçacık sapar."
+      ],
+      "beyondProgram": true
     },
     {
       "type": "steps",
-      "title": "Deney: çerçeveye etki eden döndürme momenti",
-      "lead": "Önce tahmin edin: döndürme momenti çerçevenin konumuna, akıma ve alana nasıl bağlı? Sonra ölçün.",
+      "title": "Oyun: parçacığı yönlendir",
+      "lead": "Önce hesaplayın, sonra sürükleyip deneyin.",
       "steps": [
-        "**Düzenek:** Düzgün manyetik alanda, dönebilen dikdörtgen bir tel çerçeve; çerçeveden akım geçer.",
-        "**Kuvvetler:** Karşılıklı kenarlara eşit büyüklükte, zıt yönde kuvvet etki eder; çerçeve döner.",
-        "**Bağımsız değişkenler:** Çerçevenin alana göre konumu, akım, alan ve sarım sayısı tek tek değiştirilir.",
-        "**Bağımlı değişken:** Çerçeveyi döndüren moment (N·m).",
-        "**Hipotezi sınama:** Hangi konumda moment en büyük, hangisinde sıfır?"
+        "**Algılayıcı:** Parçacık yarım çember çizip algılayıcıya varsın; hızını bulun.",
+        "**Hız seçici:** Elektrik alanı ayarlayın; parçacık hiç sapmadan geçsin."
       ],
       "webSim": {
-        "simulation": "torqueLab",
+        "simulation": "chargeOrbitGame",
         "start": {}
       },
       "beyondProgram": true
