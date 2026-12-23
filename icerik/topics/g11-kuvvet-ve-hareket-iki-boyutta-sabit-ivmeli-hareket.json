@@ -352,6 +352,22 @@
     },
     {
       "type": "steps",
+      "title": "Oyun: top nereye düşecek?",
+      "lead": "Atış belli. Düşeceği yeri hesaplayın, sepeti oraya koyun, sonra topu gönderin. Hava direnci önemsenmiyor.",
+      "steps": [
+        "**Yatay:** yüksekten yatay atılan topun düşeceği yeri bulun.",
+        "**Eğik:** yerden atılan topun menzilini hesaplayın.",
+        "**Yüksekten:** yukarı doğru eğik atılan top yere nerede değer?",
+        "**İki top:** karşılıklı, aynı anda atılan topların buluşacağı noktayı işaretleyin.",
+        "**Sekme (ek bilgi):** top esnek bir duvardan sekerse nereye düşer?"
+      ],
+      "webSim": {
+        "simulation": "landingPredictGame",
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
       "title": "Oyun tasarlayalım",
       "steps": [
         "**Amaç:** basit malzemelerle, açılı fırlatmaya dayanan bir hedef oyunu tasarlamak.",

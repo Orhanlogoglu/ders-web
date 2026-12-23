@@ -64,7 +64,7 @@ export const aciklama = (d) => `Topu hedefe ulaştır oyunu, ${BOLUMLER[d.bolum]
 
 // ---------- Durum ----------
 const V_MIN = 3, V_MAX = 25, X0 = 58, Y0 = 342, PX = 13.2, VPX = 5.2;
-const ex = (x) => X0 + PX * x, ey = (y) => Y0 - PX * y;
+export const ex = (x) => X0 + PX * x, ey = (y) => Y0 - PX * y;
 const DUGME = { x: 520, y: 14, w: 106, h: 42 };
 
 function hazirla(durum) {
@@ -135,7 +135,7 @@ function yolCiz(ctx, b, v, aci, t1, renk, kal, kesik) {
   const nk = []; for (let i = 0; i <= 60; i++) { const p = konum(v, aci, b.h, t1 * i / 60); nk.push([ex(p.x), ey(p.y)]); }
   kalem(ctx, nk, renk, kal, { kesik });
 }
-function taraliBlok(ctx, x, y, w, h) {
+export function taraliBlok(ctx, x, y, w, h) {
   ctx.save(); ctx.beginPath(); ctx.rect(x, y, w, h); ctx.fillStyle = alfaRenk(TC.kart, 0.85); ctx.fill(); ctx.clip(); ctx.beginPath();
   for (let i = -h; i < w; i += 11) { ctx.moveTo(x + i, y + h); ctx.lineTo(x + i + h, y); }
   tebesirCiz(ctx, alfaRenk(TC.cizgi, 0.3), 1); ctx.restore();
