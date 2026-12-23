@@ -1,8 +1,13 @@
 // `circularPuck` sahnesi (11. sınıf, Düzgün Çembersel Hareket): hava masasında iple pime bağlı disk, üstten görünüş.
 // Swift: FizikKit/.../Animations/CircularPuck.swift (model) + FizikDers/.../Views/Animations/CircularPuckView.swift (çizim).
+// Görsel stil: mavi teknik çizim + hafif tebeşir (anim/teknikCizim.js, 2026-12-23); model, evreler ve sayılar değişmedi.
 // Birebir taşıma: stroboskop görüntüleri, Δv üçgeni, merkezcil ivme/kuvvet okları, ip kopması; *aₘ* yazısının yer seçimi dahil.
-import { RENK, ok, kesikli, sayiTR } from "../anim/cizim.js";
-import { R, hex, pencere, sirali, yumusat, yaz, olc, daire, bulanik, yon, oteleme, karisNokta, okSekli, dikGrad } from "./_kuvvet.js";
+import { sayiTR } from "../anim/cizim.js";
+import { hex, pencere, sirali, yumusat, yaz as duzYaz, olc, daire, yon, oteleme, karisNokta, okSekli } from "./_kuvvet.js";
+import { TC, zemin, kalem, ok as tcOk, tebesir, tebesirCiz, yorunge, saydam, acilisOrani, alfaRenk } from "../anim/teknikCizim.js";
+// Yazı ve ok tebeşir dokulu; yazının arkasında zemin renginde hale.
+const yaz = (ctx, metin, x, y, sec = {}) => duzYaz(ctx, metin, x, y, { ...sec, renk: tebesir(ctx, sec.renk ?? TC.cizgi, "yazi") });
+const ok = (ctx, x0, y0, x1, y1, { renk }) => tcOk(ctx, x0, y0, x1, y1, renk, 3);
 
 // ---------- Model (CircularPuck.swift) ----------
 const KUTLE = 0.5, YARICAP = 0.4, SURAT = 1.2, GORUNTU_SAYISI = 8, OYNATMA = 0.5, KOPMA_GORUNTUSU = 6, DUZ_ARALIK = 2, BIRAKMA_BEKLEME = 0.5;
@@ -70,12 +75,7 @@ function durum(kare) {
 }
 
 // ---------- Çizim (CircularPuckView.swift) ----------
-const C = {
-  hiz: RENK.vurgu, ivme: RENK.uyari, kuvvet: RENK.kuvvet, ink: R.ink, ikincil: R.ikincilYazi,
-  masaUst: "#F1F3F5", masaAlt: "#E3E7EB", delik: "#B9C1C9", kenar: "#D9DDE2",
-  diskIsik: "#5A636E", topuzKenar: "#5C646E", pimDelik: "#4A525C", ip: "#5B5248", hub: "#8D959E", rayKenar: "#7D858F",
-  arabaUst: "#4C545E", arabaAlt: "#262B31", arabaKenar: "#15181C", celikUst: "#E3E6E9", celikAlt: "#9AA2AB",
-};
+const C = { hiz: TC.hiz, ivme: TC.ivme, kuvvet: TC.kuvvet, ink: TC.cizgi, ikincil: TC.soluk };
 const INSET = 8, RIM = 7, MASA_KOSE = 4, KENAR_PAYI = 0.06;
 const DISK_ORAN = 0.045, MIN_DISK = 11, MAX_DISK = 20, PIM_ORAN = 0.016, MIN_PIM = 5;
 const OK_ZAMANI = 0.18, IVME_OLCEGI = 0.036, KUVVET_OLCEGI = 0.09, SOLUK = 0.45;
@@ -88,40 +88,22 @@ const UCGEN_SAG = 40, UCGEN_BOSLUK = 10, TEGET_ONCE = 0.1, GEVSEK_UZUNLUK = 0.12
 const DURUM_YUKSELT = 4, CUBUK_EN = 4.5, CUBUK_ARA = 4, DURAK_YAZI_ARA = 8;
 const GOVDE_YARI = 4 / 2 + HALE_PAYI;
 
+/** Teknik disk: içi koyu (üstünden çıkan oklar okunur); soluk: stroboskop görüntüsü. */
 function disk(ctx, cx, cy, r, soluk, opaklik) {
-  if (!(opaklik > 0.001)) return;
-  ctx.save();
-  ctx.globalAlpha = opaklik;
-  if (soluk) {
-    daire(ctx, cx, cy, r); ctx.fillStyle = C.masaUst; ctx.fill();
-    ctx.globalAlpha = opaklik * SOLUK;
-  } else {
-    bulanik(ctx, 2.2, `rgba(0,0,0,${0.24 * opaklik})`, () => { daire(ctx, cx + 2.5, cy + 3, r * 1.08); ctx.fill(); });
-  }
-  const g = ctx.createRadialGradient(cx - 0.16 * r, cy - 0.24 * r, 0, cx - 0.16 * r, cy - 0.24 * r, 1.4 * r);
-  g.addColorStop(0, C.diskIsik); g.addColorStop(0.7, C.arabaUst); g.addColorStop(1, C.arabaAlt);
-  daire(ctx, cx, cy, r); ctx.fillStyle = g; ctx.fill();
-  ctx.strokeStyle = C.arabaKenar; ctx.lineWidth = 1; ctx.stroke();
-  daire(ctx, cx, cy, r * 0.78); ctx.strokeStyle = "rgba(255,255,255,0.16)"; ctx.lineWidth = 1.2; ctx.stroke();
-  const topuz = Math.max(r * 0.2, 2.4);
-  daire(ctx, cx, cy, topuz); ctx.fillStyle = celik(ctx, cx, cy, topuz); ctx.fill();
-  ctx.strokeStyle = C.topuzKenar; ctx.lineWidth = 0.6; ctx.stroke();
-  ctx.restore();
-}
-
-function celik(ctx, cx, cy, r) {
-  const g = ctx.createRadialGradient(cx - 0.2 * r, cy - 0.3 * r, 0, cx - 0.2 * r, cy - 0.3 * r, 1.4 * r);
-  g.addColorStop(0, C.celikUst); g.addColorStop(1, C.celikAlt);
-  return g;
+  saydam(ctx, opaklik * (soluk ? SOLUK : 1), () => {
+    daire(ctx, cx, cy, r); ctx.fillStyle = soluk ? alfaRenk(TC.cizgi, 0.2) : TC.alt; ctx.fill();
+    if (!soluk) { ctx.fillStyle = tebesir(ctx, alfaRenk(TC.cizgi, 0.3), "yazi"); ctx.fill(); }
+    tebesirCiz(ctx, TC.cizgi, soluk ? 1.6 : 2);
+    daire(ctx, cx, cy, r * 0.62); tebesirCiz(ctx, alfaRenk(TC.cizgi, 0.45), 1);
+    daire(ctx, cx, cy, Math.max(r * 0.18, 2.2)); ctx.fillStyle = tebesir(ctx, TC.cizgi, "yazi"); ctx.fill();
+  });
 }
 
 function pim(ctx, cx, cy, r, opaklik) {
-  if (!(opaklik > 0.001)) return;
-  ctx.save(); ctx.globalAlpha = opaklik;
-  daire(ctx, cx, cy, r); ctx.fillStyle = celik(ctx, cx, cy, r); ctx.fill();
-  ctx.strokeStyle = C.topuzKenar; ctx.lineWidth = 1; ctx.stroke();
-  daire(ctx, cx, cy, r * 0.35); ctx.fillStyle = C.pimDelik; ctx.fill();
-  ctx.restore();
+  saydam(ctx, opaklik, () => {
+    daire(ctx, cx, cy, r); ctx.fillStyle = TC.alt; ctx.fill(); tebesirCiz(ctx, TC.cizgi, 1.8);
+    daire(ctx, cx, cy, r * 0.35); ctx.fillStyle = tebesir(ctx, TC.cizgi, "yazi"); ctx.fill();
+  });
 }
 
 // ---- Yazı yer seçimi: kutu ile çizimler arası uzaklıklar ----
@@ -243,30 +225,15 @@ export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
   const hizUz = uz(okMetre), ivmeUz = uz(merkezciIvme * IVME_OLCEGI), kuvvetUz = uz(merkezciKuvvet * KUVVET_OLCEGI);
 
   ctx.save();
-  // Masa
-  ctx.fillStyle = C.kenar; ctx.fillRect(0, 0, w, h);
+  // Masa (üstten): teknik çizim zemini
+  zemin(ctx, w, h, acilisOrani(kare));
   const masa = { x: RIM, y: RIM, g: Math.max(w - 2 * RIM, 1), h: Math.max(h - 2 * RIM, 1) };
-  const masaYolu = () => { const r = MASA_KOSE; ctx.beginPath(); ctx.roundRect(masa.x, masa.y, masa.g, masa.h, r); };
-  masaYolu(); ctx.fillStyle = dikGrad(ctx, masa.y, masa.y + masa.h, C.masaUst, C.masaAlt); ctx.fill();
-  masaYolu(); ctx.strokeStyle = C.rayKenar; ctx.lineWidth = 1; ctx.stroke();
   const masaSag = masa.x + masa.g;
-  const delikAdim = uz(DELIK_ARALIGI);
-  const ic = { minX: masa.x + 4, minY: masa.y + 4, maxX: masa.x + masa.g - 4, maxY: masa.y + masa.h - 4 };
-  if (delikAdim > 8 && ic.maxX > ic.minX && ic.maxY > ic.minY) {
-    const i0 = Math.floor((ic.minX - merkez[0]) / delikAdim) - 1, i1 = Math.max(Math.ceil((ic.maxX - merkez[0]) / delikAdim), i0);
-    const j0 = Math.floor((ic.minY - merkez[1]) / delikAdim) - 1, j1 = Math.max(Math.ceil((ic.maxY - merkez[1]) / delikAdim), j0);
-    ctx.beginPath();
-    for (let i = i0; i <= i1; i++) for (let j = j0; j <= j1; j++) {
-      const px = merkez[0] + (i + 0.5) * delikAdim, py = merkez[1] + (j + 0.5) * delikAdim;
-      if (px < ic.minX || px > ic.maxX || py < ic.minY || py > ic.maxY) continue;
-      ctx.moveTo(px + DELIK_YARICAP, py); ctx.arc(px, py, DELIK_YARICAP, 0, Math.PI * 2);
-    }
-    ctx.fillStyle = hex(C.delik, 0.9); ctx.fill();
-  }
 
-  // Kesik yörünge
-  daire(ctx, merkez[0], merkez[1], yorungeYaricap);
-  ctx.strokeStyle = hex(C.hub, 0.8 * gorunum); ctx.lineWidth = 1.4; ctx.setLineDash([5, 5]); ctx.stroke(); ctx.setLineDash([]);
+  // Silik yörünge: gidilecek çember ince kesikli, geçilen yay biraz daha belirgin
+  const yayNk = (son) => { const n = Math.max(2, Math.ceil(son * 20)); return Array.from({ length: n + 1 }, (_, i) => nokta(YARICAP * Math.cos(son * i / n), YARICAP * Math.sin(son * i / n))); };
+  const gecilen = Math.min(acisalHiz * Math.min(d.zaman, kopmaAni), 2 * Math.PI);
+  saydam(ctx, gorunum, () => yorunge(ctx, yayNk(2 * Math.PI), gecilen > 0.02 ? yayNk(gecilen) : null));
 
   // Oynatma durumu (sağ üst)
   const notlar = yumusat(d.notlar), durak = yumusat(d.durak);
@@ -278,7 +245,7 @@ export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
     const solCubuk = durumSag - olc(ctx, metin).g - DURAK_YAZI_ARA - 2 * CUBUK_EN - CUBUK_ARA;
     for (let i = 0; i < 2; i++) {
       ctx.beginPath(); ctx.roundRect(solCubuk + i * (CUBUK_EN + CUBUK_ARA), orta - cubukH / 2, CUBUK_EN, cubukH, 1.2);
-      ctx.fillStyle = C.ink; ctx.fill();
+      ctx.fillStyle = tebesir(ctx, C.ink, "yazi"); ctx.fill();
     }
     yaz(ctx, metin, durumSag, orta, { renk: C.ink, bag: [1, 0.5] });
     ctx.restore();
@@ -294,8 +261,7 @@ export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
     const bas = oteleme(kopmaNoktasi, kopmaYon, -uz(TEGET_ONCE));
     const erisim = (masaSag - 6 - bas[0]) / kopmaYon[0];
     const son = oteleme(bas, kopmaYon, erisim * teget);
-    ctx.beginPath(); ctx.moveTo(...bas); ctx.lineTo(...son);
-    ctx.strokeStyle = hex(C.hiz, 0.7); ctx.lineWidth = 2; ctx.lineCap = "butt"; ctx.setLineDash([7, 5]); ctx.stroke(); ctx.setLineDash([]);
+    kalem(ctx, [bas, son], alfaRenk(TC.hiz, 0.6), 1.6, { kesik: [7, 5] });
   }
 
   // İvme okları (görüntülerin altında)
@@ -312,8 +278,7 @@ export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
   const diskNokta = nokta(d.x, d.y);
   const pimR = Math.max(PIM_ORAN * olcek, MIN_PIM);
   if (d.bagli) {
-    ctx.beginPath(); ctx.moveTo(...merkez); ctx.lineTo(...diskNokta);
-    ctx.strokeStyle = hex(C.ip, gorunum); ctx.lineWidth = 1.6; ctx.lineCap = "butt"; ctx.stroke();
+    saydam(ctx, gorunum, () => kalem(ctx, [merkez, diskNokta], TC.cizgi, 1.8));
     const kuvvet = yumusat(d.kuvvet);
     if (kuvvet > 0) {
       const ice = yon(merkez[0] - diskNokta[0], -(merkez[1] - diskNokta[1]));
@@ -325,7 +290,9 @@ export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
     const son = oteleme(merkez, disari, boy);
     ctx.beginPath(); ctx.moveTo(...merkez);
     ctx.quadraticCurveTo(merkez[0] + disari[0] * boy / 2 + disari[1] * GEVSEK_EGRI, merkez[1] + disari[1] * boy / 2 - disari[0] * GEVSEK_EGRI, son[0], son[1]);
-    ctx.strokeStyle = hex(C.ip, 0.6); ctx.lineWidth = 1.6; ctx.stroke();
+    tebesirCiz(ctx, alfaRenk(TC.cizgi, 0.6), 1.6);
+    // kopmadan sonra geçilen düz yol
+    if (d.zaman > kopmaAni) kalem(ctx, [kopmaNoktasi, diskNokta], alfaRenk(TC.cizgi, 0.6), 2);
   }
   pim(ctx, merkez[0], merkez[1], pimR, gorunum);
 
@@ -341,7 +308,7 @@ export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
   const ilkGor = goruntuNokta(DELTA_CIFTI.ilk), ikinciGor = goruntuNokta(DELTA_CIFTI.ikinci);
   const vurgu = yumusat(d.vurgu) * soner;
   if (vurgu > 0) for (const p of [ilkGor, ikinciGor]) {
-    daire(ctx, p[0], p[1], diskR + HALKA_BOSLUK); ctx.strokeStyle = hex(C.ink, 0.85 * vurgu); ctx.lineWidth = HALKA_KALINLIK; ctx.stroke();
+    daire(ctx, p[0], p[1], diskR + HALKA_BOSLUK); tebesirCiz(ctx, alfaRenk(TC.konum, 0.95 * vurgu), HALKA_KALINLIK);
   }
 
   // Canlı disk ve hız oku
@@ -440,8 +407,7 @@ export function ciz(ctx, w, h, kare, baslangic, ortam, alan) {
     const yaricapCizgisi = yumusat(d.yaricapCizgisi);
     if (yaricapCizgisi > 0) {
       const s = karisNokta(yay, merkez, yaricapCizgisi);
-      ctx.beginPath(); ctx.moveTo(...yay); ctx.lineTo(...s);
-      ctx.strokeStyle = C.ikincil; ctx.lineWidth = 1.6; ctx.setLineDash([5, 4]); ctx.stroke(); ctx.setLineDash([]);
+      kalem(ctx, [yay, s], C.ikincil, 1.6, { kesik: [5, 4] });
     }
     const o = karisNokta(uc1, yay, aktarim);
     ok(ctx, o[0], o[1], o[0] + uc2[0] - uc1[0], o[1] + uc2[1] - uc1[1], { renk: C.ink });

@@ -130,8 +130,12 @@
     },
     {
       "type": "simulation",
-      "title": "Simülasyon: düzgün çembersel hareket",
-      "simulation": "uniformCircularMotion"
+      "title": "Oyun: diski çemberde tut",
+      "simulation": "uniformCircularMotion",
+      "webSim": {
+        "simulation": "circleGame",
+        "start": {}
+      }
     },
     {
       "type": "graph",
@@ -302,7 +306,7 @@
       ],
       "steps": [
         "Statik sürtünme cisim kaymazken etkir; kayma eğilimine zıt yöndedir.",
-        "Statik sürtünme 0 ile *μ*ₛ·*N* arasında değişir; bu sınır aşılınca cisim kaymaya başlar.",
+        "Statik sürtünme 0 ile *k*ₛ·*N* arasında değişir; bu sınır aşılınca cisim kaymaya başlar.",
         "Yatay zeminde, başka düşey kuvvet yoksa *N* = *m*·*g* olur."
       ]
     },
@@ -312,13 +316,13 @@
       "steps": [
         "Üstten görünüş: tabla yavaş döner, cisim tablayla birlikte; hız teğet, ivme merkeze: *a*ₘ = *ω*²·*r*.",
         "Yandan: *N* = *m*·*g*; kayma eğilimi dışa, statik sürtünme merkeze: *f* = *F*ₘ.",
-        "*ω* artınca gereken *f* = *m*·*ω*²·*r* büyür; en çok *μ*ₛ·*m*·*g* olabilir.",
+        "*ω* artınca gereken *f* = *m*·*ω*²·*r* büyür; en çok *k*ₛ·*m*·*g* olabilir.",
         "Sınır aşılınca sürtünme yetmez: cisim teğet doğrultuda gider, tablaya göre dışa kayar.",
-        "Aynı *ω*'da merkezden uzak cisim önce kayar; *ω*ₘₐₓ = √(*μ*ₛ·*g* / *r*).",
+        "Aynı *ω*'da merkezden uzak cisim önce kayar; *ω*ₘₐₓ = √(*k*ₛ·*g* / *r*).",
         "Kütle sadeleşir: *m* ile 2*m* aynı *ω*'da kayar; *ω*ₘₐₓ kütleye bağlı değildir."
       ],
       "webScene": {
-        "scene": "flatTurntable",
+        "scene": "flatTurntableTeknik",
         "beats": [
           {
             "phase": "spin",
@@ -330,7 +334,7 @@
           },
           {
             "phase": "faster",
-            "caption": "*ω* artınca gereken *f* = *m*·*ω*²·*r* büyür; en çok *μ*ₛ·*m*·*g* olabilir."
+            "caption": "*ω* artınca gereken *f* = *m*·*ω*²·*r* büyür; en çok *k*ₛ·*m*·*g* olabilir."
           },
           {
             "phase": "slip",
@@ -338,7 +342,7 @@
           },
           {
             "phase": "radius",
-            "caption": "Aynı *ω*'da merkezden uzak cisim önce kayar; *ω*ₘₐₓ = √(*μ*ₛ·*g* / *r*)."
+            "caption": "Aynı *ω*'da merkezden uzak cisim önce kayar; *ω*ₘₐₓ = √(*k*ₛ·*g* / *r*)."
           },
           {
             "phase": "mass",
@@ -354,12 +358,12 @@
       "steps": [
         "Üstten görünüş: hız teğet, ivme merkeze. Araç sabit süratle döner ama hızı sürekli yön değiştirir.",
         "Arkadan görünüş: *N* = *m*·*g*; lastiklere etkiyen statik sürtünme merkeze doğrudur: *f* = *F*ₘ.",
-        "Sürat artınca gereken *F*ₘ ∝ *v*² büyür; *μ*ₛ·*m*·*g* sınırı aşılınca araç kayar, dışa savrulur.",
-        "Islak yolda *μ*ₛ küçülür: aynı süratte kuru yolda dönen araç ıslakta kayar; *v*ₘₐₓ düşer.",
-        "*v*ₘₐₓ = √(*μ*ₛ·*g*·*r*): kütle sadeleşir, kamyon ve otomobil için sınır aynıdır."
+        "Sürat artınca gereken *F*ₘ ∝ *v*² büyür; *k*ₛ·*m*·*g* sınırı aşılınca araç kayar, dışa savrulur.",
+        "Islak yolda *k*ₛ küçülür: aynı süratte kuru yolda dönen araç ıslakta kayar; *v*ₘₐₓ düşer.",
+        "*v*ₘₐₓ = √(*k*ₛ·*g*·*r*): kütle sadeleşir, kamyon ve otomobil için sınır aynıdır."
       ],
       "webScene": {
-        "scene": "flatCurve",
+        "scene": "flatCurveTeknik",
         "beats": [
           {
             "phase": "topview",
@@ -371,15 +375,15 @@
           },
           {
             "phase": "speed",
-            "caption": "Sürat artınca gereken *F*ₘ ∝ *v*² büyür; *μ*ₛ·*m*·*g* sınırı aşılınca araç kayar, dışa savrulur."
+            "caption": "Sürat artınca gereken *F*ₘ ∝ *v*² büyür; *k*ₛ·*m*·*g* sınırı aşılınca araç kayar, dışa savrulur."
           },
           {
             "phase": "wet",
-            "caption": "Islak yolda *μ*ₛ küçülür: aynı süratte kuru yolda dönen araç ıslakta kayar; *v*ₘₐₓ düşer."
+            "caption": "Islak yolda *k*ₛ küçülür: aynı süratte kuru yolda dönen araç ıslakta kayar; *v*ₘₐₓ düşer."
           },
           {
             "phase": "vmax",
-            "caption": "*v*ₘₐₓ = √(*μ*ₛ·*g*·*r*): kütle sadeleşir, kamyon ve otomobil için sınır aynıdır."
+            "caption": "*v*ₘₐₓ = √(*k*ₛ·*g*·*r*): kütle sadeleşir, kamyon ve otomobil için sınır aynıdır."
           }
         ],
         "start": {}
@@ -391,7 +395,7 @@
       "steps": [
         "**Soru:** Türkiye'de ve dünyada trafik kazalarının ne kadarı virajlarda oluyor; en sık nedenler neler?",
         "**Kaynaklar:** TÜİK, Emniyet Genel Müdürlüğü ve Karayolları Genel Müdürlüğü istatistikleri; Dünya Sağlık Örgütü raporları.",
-        "**Fizikle bağlantı:** aşırı sürat (*v*²), ıslak ya da buzlu yol (*μ*ₛ), aşınmış lastik, viraj eğimi.",
+        "**Fizikle bağlantı:** aşırı sürat (*v*²), ıslak ya da buzlu yol (*k*ₛ), aşınmış lastik, viraj eğimi.",
         "**Ürün:** bulguları grafiklerle özetleyen kısa bir rapor ve sürücüler için güvenli viraj önerileri.",
         "**Dikkat:** verinin yılını ve kaynağını yazın; farklı kaynakların tanımlarını karşılaştırın."
       ],
@@ -402,7 +406,7 @@
       "title": "Tasarım: güvenli viraj için lastik",
       "steps": [
         "**Görev:** Newton yasaları, sürtünme ve çembersel hareketi kullanarak güvenli viraj için bir lastik önerin.",
-        "**Sürtünme:** lastik hamuru ve diş yapısı *μ*ₛ'yi belirler; büyük *μ*ₛ, daha büyük sınır sürat demektir.",
+        "**Sürtünme:** lastik hamuru ve diş yapısı *k*ₛ'yi belirler; büyük *k*ₛ, daha büyük sınır sürat demektir.",
         "**Islak yol:** dişler suyu dışarı atamazsa lastik su üstünde kayar, sürtünme çok azalır.",
         "**Ödünleşim:** yumuşak hamur iyi tutar ama çabuk aşınır; sert hamur uzun ömürlüdür ama daha az tutar.",
         "**Sunum:** tasarımınızı çizin; dayandığı fizik ilkelerini ve sınırlılıklarını açıklayın."
@@ -432,7 +436,7 @@
         "*ω* sabitken *v* = *ω*·*r*, *v* ⟂ *r*; *T* = 2π / *ω* ve *F*ₘ = *m*·*ω*²·*r*."
       ],
       "webScene": {
-        "scene": "horizontalCircle",
+        "scene": "horizontalCircleTeknik",
         "beats": [
           {
             "phase": "topview",
@@ -470,7 +474,7 @@
         "*v* küçükse ip gevşer, cisim düşer; *v* yeterliyse ip gergin kalır, cisim çembersel yolda döner."
       ],
       "webScene": {
-        "scene": "verticalCircle",
+        "scene": "verticalCircleTeknik",
         "beats": [
           {
             "phase": "top",
@@ -518,7 +522,7 @@
         "Sürat değiştiği için teğetsel ivme de var: net kuvvet yalnızca alt ve üst noktada merkeze doğrudur."
       ],
       "webScene": {
-        "scene": "loopCoaster",
+        "scene": "loopCoasterTeknik",
         "beats": [
           {
             "phase": "ramp",
@@ -555,13 +559,13 @@
       "steps": [
         "Üstten görünüş: duvar cismi merkeze iter. Normal kuvvet merkezcil kuvvettir: *N* = *F*ₘ = *m*·*v*² / *r*.",
         "Yandan: *m*·*g* aşağı, duvar boyunca statik sürtünme yukarı (*f* = *m*·*g*); *N* yatay, merkeze.",
-        "*ω* artınca *N* = *m*·*ω*²·*r* artar; *μ*·*N* ≥ *m*·*g* olduğunda cisim düşmez: *ω* ≥ √(*g* / (*μ*·*r*)).",
-        "*ω* küçükse *μ*·*N* < *m*·*g*: sürtünme ağırlığı dengeleyemez, cisim duvarda aşağı kayar.",
+        "*ω* artınca *N* = *m*·*ω*²·*r* artar; *k*·*N* ≥ *m*·*g* olduğunda cisim düşmez: *ω* ≥ √(*g* / (*k*·*r*)).",
+        "*ω* küçükse *k*·*N* < *m*·*g*: sürtünme ağırlığı dengeleyemez, cisim duvarda aşağı kayar.",
         "Kütle sadeleşir: aynı *ω* sınırında hafif ve ağır cisim duvarda kalır.",
         "Ölüm kuyusunda motosiklet duvarda kalır: lastik–duvar sürtünmesi ağırlığı dengeler, *N* merkezcildir."
       ],
       "webScene": {
-        "scene": "cylinderCircular",
+        "scene": "cylinderCircularTeknik",
         "beats": [
           {
             "phase": "topview",
@@ -573,11 +577,11 @@
           },
           {
             "phase": "faster",
-            "caption": "*ω* artınca *N* = *m*·*ω*²·*r* artar; *μ*·*N* ≥ *m*·*g* olduğunda cisim düşmez: *ω* ≥ √(*g* / (*μ*·*r*))."
+            "caption": "*ω* artınca *N* = *m*·*ω*²·*r* artar; *k*·*N* ≥ *m*·*g* olduğunda cisim düşmez: *ω* ≥ √(*g* / (*k*·*r*))."
           },
           {
             "phase": "slip",
-            "caption": "*ω* küçükse *μ*·*N* < *m*·*g*: sürtünme ağırlığı dengeleyemez, cisim duvarda aşağı kayar."
+            "caption": "*ω* küçükse *k*·*N* < *m*·*g*: sürtünme ağırlığı dengeleyemez, cisim duvarda aşağı kayar."
           },
           {
             "phase": "mass",
@@ -603,7 +607,7 @@
         "Masada ipli cisimde gerilme yatay, *F*ᵢₚ = *F*ₘ; konik sarkaçta gerilme eğik, yalnız yatay bileşeni *F*ₘ."
       ],
       "webScene": {
-        "scene": "conicalPendulum",
+        "scene": "conicalPendulumTeknik",
         "beats": [
           {
             "phase": "views",
@@ -645,7 +649,7 @@
         "Özet: tan *θ* = *v*² / (*g*·*r*); *N*'nin yatay bileşeni merkezcil kuvvettir; sürtünme yardım eder."
       ],
       "webScene": {
-        "scene": "bankedCurve",
+        "scene": "bankedCurveTeknik",
         "beats": [
           {
             "phase": "rear",
@@ -685,7 +689,7 @@
         "Eğim boyunca (aşağı yön +): *f*ₛ + *m*·*g*·sin 37° = *m*·*a*ₘ·cos 37°",
         "*f*ₛ = 1200 · (10 · 0,8 − 10 · 0,6) = 2400 N, eğim boyunca aşağı doğru",
         "Yola dik: *N* = *m*·(*g*·cos 37° + *a*ₘ·sin 37°) = 1200 · 14 = 16 800 N",
-        "Kaymaması için *μ*ₛ ≥ 2400 / 16 800 ≈ 0,14 gerekir; kuru asfalt bunu rahatça sağlar."
+        "Kaymaması için *k*ₛ ≥ 2400 / 16 800 ≈ 0,14 gerekir; kuru asfalt bunu rahatça sağlar."
       ],
       "enrichment": true
     },
@@ -703,6 +707,20 @@
     },
     {
       "type": "steps",
+      "title": "Oyun: virajı güvenle dön",
+      "lead": "Önce hesaplayın, sonra deneyin. *g* = 10 m/s².",
+      "steps": [
+        "**En büyük sürat:** düz virajda kaymadan dönülebilen en büyük sürati bulun.",
+        "**Lastik:** verilen sürat için gereken sürtünme katsayısını bulun.",
+        "**Buzlu eğim:** sürtünmesiz yolda ideal eğim açısını bulun."
+      ],
+      "webSim": {
+        "simulation": "curveGame",
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
       "title": "Eğimli (çanak) tabla üzerinde cisim",
       "steps": [
         "Yan kesit: düşey eksen etrafında dönen çanakta cisim sabit yükseklikte döner; *m*·*g* ve yüzeye dik *N* etkir.",
@@ -713,7 +731,7 @@
         "Eğimli virajla aynı mantık: yatay bileşen merkezcil kuvvettir, sürtünme sınırı genişletir."
       ],
       "webScene": {
-        "scene": "tiltedTurntable",
+        "scene": "tiltedTurntableTeknik",
         "beats": [
           {
             "phase": "section",
@@ -758,10 +776,10 @@
     {
       "type": "steps",
       "title": "Örnek: düz virajda en büyük sürat",
-      "lead": "Eğimsiz bir virajın yarıçapı 100 m. Lastiklerle ıslak asfalt arasında *μ*ₛ = 0,4, buzlu yolda *μ*ₛ = 0,1. Otomobil kaymadan en çok hangi süratle dönebilir?",
+      "lead": "Eğimsiz bir virajın yarıçapı 100 m. Lastiklerle ıslak asfalt arasında *k*ₛ = 0,4, buzlu yolda *k*ₛ = 0,1. Otomobil kaymadan en çok hangi süratle dönebilir?",
       "steps": [
-        "Merkezcil kuvveti statik sürtünme sağlar; en çok *μ*ₛ·*m*·*g* olabilir.",
-        "*μ*ₛ·*m*·*g* = *m*·*v*² / *r* → *v*² = *μ*ₛ·*g*·*r*",
+        "Merkezcil kuvveti statik sürtünme sağlar; en çok *k*ₛ·*m*·*g* olabilir.",
+        "*k*ₛ·*m*·*g* = *m*·*v*² / *r* → *v*² = *k*ₛ·*g*·*r*",
         "Islak asfalt: *v*² = 0,4 · 10 · 100 = 400 → *v* = 20 m/s (72 km/h)",
         "Buzlu yol: *v*² = 0,1 · 10 · 100 = 100 → *v* = 10 m/s (36 km/h)",
         "Kütle sadeleşir: sınır sürat ağır ve hafif araç için aynıdır."
@@ -776,7 +794,7 @@
         "Merkezcil ivme merkeze doğrudur: *a*ₘ = *v*² / *r* = *ω*²·*r*.",
         "Merkezcil kuvvet *F*ₘ = *m*·*v*² / *r* merkeze yönelik net kuvvettir; ip, sürtünme, normal kuvvet ya da kütle çekimi sağlar.",
         "Dönme dolaptaki yolcu için en üstte *N* < *m*·*g*, en altta *N* > *m*·*g*'dir.",
-        "Düz virajda sınır sürat *v*² = *μ*ₛ·*g*·*r*; sürtünmesiz eğimli virajda tan *θ* = *v*² / (*r*·*g*)."
+        "Düz virajda sınır sürat *v*² = *k*ₛ·*g*·*r*; sürtünmesiz eğimli virajda tan *θ* = *v*² / (*r*·*g*)."
       ]
     }
   ],
