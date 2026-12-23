@@ -401,19 +401,6 @@
     },
     {
       "type": "steps",
-      "title": "Örnek: yüksekten açılı fırlatma",
-      "lead": "8 m yükseklikteki bir terastan bir top, yatayla 37° açı yapacak biçimde 10 m/s hızla fırlatılıyor. Hava direnci önemsenmiyor. Top ne zaman, terasın kenarından ne kadar ötede yere değer?",
-      "steps": [
-        "Bileşenler: yatay 10 · 0,8 = 8 m/s, düşey 10 · 0,6 = 6 m/s (yukarı)",
-        "Düşeyde (yukarı +) top 8 m aşağıda yere değer: −8 = 6·*t* − 5·*t*²",
-        "5·*t*² − 6·*t* − 8 = 0 → (*t* − 2)·(5·*t* + 4) = 0 → *t* = 2 s",
-        "Yatay uzaklık: 8 m/s · 2 s = 16 m",
-        "Yerden atılsaydı 1,2 s'de 9,6 m öteye düşerdi; yükseklik süreyi ve uzaklığı artırdı."
-      ],
-      "enrichment": true
-    },
-    {
-      "type": "steps",
       "title": "Hareket eden araçtan fırlatma",
       "lead": "Kaykayla düz yolda 4 m/s sabit hızla giden Ali, topu kendine göre düşey doğrultuda yukarı doğru 5 m/s hızla atıyor. Hava direnci önemsenmiyor.",
       "steps": [
@@ -431,18 +418,6 @@
           "aci": 90
         }
       }
-    },
-    {
-      "type": "steps",
-      "title": "Örnek: hareket eden araçtan fırlatma",
-      "lead": "Kaykayla düz yolda 4 m/s sabit hızla giden Ali, topu kendine göre düşey doğrultuda yukarı doğru 5 m/s hızla atıyor. Hava direnci önemsenmiyor.",
-      "steps": [
-        "Yerdeki gözlemciye göre topun ilk hızı: yatay 4 m/s, düşey 5 m/s (yukarı).",
-        "Topun havada kalma süresi: 2 · 5 m/s / 10 m/s² = 1 s",
-        "Bu sürede top yatayda 4 m/s · 1 s = 4 m, Ali de 4 m gider.",
-        "Top Ali'nin eline geri düşer: Ali'ye göre düz inip çıkmış, yerdekine göre eğri bir yol çizmiştir."
-      ],
-      "enrichment": true
     },
     {
       "type": "steps",
@@ -475,28 +450,6 @@
         "**Sabit tutulan:** masanın yüksekliği ve bilye; küçük ve ağır bilyede hava direnci önemsenmeyecek kadar azdır.",
         "**Beklenen sonuç:** yatay konum eşit aralıklarla artar; düşey konum serbest düşmedeki gibi değişir.",
         "**İkinci beklenti:** yatay hız artsa da düşüş süresi değişmez; yalnızca yere değdiği uzaklık artar."
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Örnek: tenis topu makinesi",
-      "lead": "Bir tenis topu makinesi, yerden 1,25 m yükseklikten topu yatay doğrultuda 12 m/s hızla fırlatıyor. Hava direnci önemsenmiyor. Top ne kadar sürede, ne kadar uzağa düşer; yere hangi süratle değer?",
-      "steps": [
-        "Düşeyde top bırakılmış gibi düşer: 1,25 = ½ · 10 · *t*² → *t*² = 0,25 → *t* = 0,5 s",
-        "Yatayda hız sabit: *x* = 12 m/s · 0,5 s = 6 m",
-        "Yere değerken düşey bileşen: 10 m/s² · 0,5 s = 5 m/s; yatay bileşen 12 m/s",
-        "Sürat: √(12² + 5²) = √169 = 13 m/s"
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Örnek: bahçe fıskiyesi",
-      "lead": "Yerdeki bir fıskiyeden çıkan su, yatayla 53° açı yapacak biçimde 5 m/s hızla fışkırıyor. Hava direnci önemsenmiyor. Su en çok kaç metre yükselir, fıskiyeden kaç metre ötede yere iner?",
-      "steps": [
-        "Yatay bileşen: 5 · cos 53° = 3 m/s; düşey bileşen: 5 · sin 53° = 4 m/s",
-        "Tepeye çıkış süresi: 4 m/s / 10 m/s² = 0,4 s",
-        "Yükseklik: 4 · 0,4 − ½ · 10 · 0,4² = 1,6 − 0,8 = 0,8 m",
-        "Uçuş süresi 2 · 0,4 = 0,8 s; yatay uzaklık: 3 m/s · 0,8 s = 2,4 m"
       ]
     },
     {

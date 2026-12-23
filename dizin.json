@@ -157,27 +157,27 @@
 "soru": 5
 },
 "g11-kuvvet-ve-hareket-duzgun-cembersel-hareket": {
-"slayt": 32,
-"soru": 5
-},
-"g11-kuvvet-ve-hareket-iki-boyutta-sabit-ivmeli-hareket": {
 "slayt": 29,
 "soru": 5
 },
+"g11-kuvvet-ve-hareket-iki-boyutta-sabit-ivmeli-hareket": {
+"slayt": 25,
+"soru": 5
+},
 "g11-kuvvet-ve-hareket-limit-hiz": {
-"slayt": 17,
+"slayt": 15,
 "soru": 5
 },
 "g11-kuvvet-ve-hareket-newton-in-hareket-yasalari": {
-"slayt": 28,
+"slayt": 26,
 "soru": 5
 },
 "g11-kuvvet-ve-hareket-serbest-dusme": {
-"slayt": 20,
+"slayt": 17,
 "soru": 5
 },
 "g11-kuvvet-ve-hareket-surtunme-kuvveti": {
-"slayt": 25,
+"slayt": 19,
 "soru": 5
 },
 "g11-optik-duzlem-aynalar": {

@@ -28,19 +28,19 @@
       "alt": "farkli",
       "ad": "Farklı durumlarda fırlatma",
       "ilkSlayt": 20,
-      "sonSlayt": 24
+      "sonSlayt": 22
     },
     {
       "alt": "yatay",
       "ad": "Yatay atış",
-      "ilkSlayt": 25,
-      "sonSlayt": 25
+      "ilkSlayt": 23,
+      "sonSlayt": 23
     },
     {
       "alt": "egik",
       "ad": "Eğik atış",
-      "ilkSlayt": 26,
-      "sonSlayt": 28
+      "ilkSlayt": 24,
+      "sonSlayt": 24
     }
   ],
   "g9-fizik-bilimi-fizik-bilimi": [
@@ -906,19 +906,19 @@
       "alt": "ilk-hizsiz-dusus",
       "ad": "Serbest düşme ve ilk hızsız düşüş",
       "ilkSlayt": 0,
-      "sonSlayt": 11
+      "sonSlayt": 10
     },
     {
       "alt": "ilk-hizli-dusus",
       "ad": "İlk hızlı düşüşler",
-      "ilkSlayt": 12,
-      "sonSlayt": 16
+      "ilkSlayt": 11,
+      "sonSlayt": 15
     },
     {
       "alt": "ozet-ve-yazili",
       "ad": "Örnekler, gök cisimleri, özet ve yazılı sorular",
-      "ilkSlayt": 17,
-      "sonSlayt": 19
+      "ilkSlayt": 16,
+      "sonSlayt": 16
     }
   ],
   "g11-kuvvet-ve-hareket-newton-in-hareket-yasalari": [
@@ -932,13 +932,13 @@
       "alt": "net-kuvvet-ve-ivme",
       "ad": "Net kuvvet, kütle, ivme ve serbest cisim diyagramı",
       "ilkSlayt": 9,
-      "sonSlayt": 23
+      "sonSlayt": 21
     },
     {
       "alt": "ozet-ve-yazili",
       "ad": "Etki–tepki, örnekler, özet ve yazılı sorular",
-      "ilkSlayt": 24,
-      "sonSlayt": 27
+      "ilkSlayt": 22,
+      "sonSlayt": 25
     }
   ],
   "g11-kuvvet-ve-hareket-surtunme-kuvveti": [
@@ -952,13 +952,13 @@
       "alt": "buyukluk-ve-yon",
       "ad": "Sürtünme kuvvetinin büyüklüğü ve yönü",
       "ilkSlayt": 9,
-      "sonSlayt": 21
+      "sonSlayt": 17
     },
     {
       "alt": "ozet-ve-yazili",
       "ad": "Örnekler, ABS, özet ve yazılı sorular",
-      "ilkSlayt": 22,
-      "sonSlayt": 24
+      "ilkSlayt": 18,
+      "sonSlayt": 18
     }
   ],
   "g11-kuvvet-ve-hareket-limit-hiz": [
@@ -978,7 +978,7 @@
       "alt": "ozet-ve-yazili",
       "ad": "Örnekler, özet ve yazılı sorular",
       "ilkSlayt": 14,
-      "sonSlayt": 16
+      "sonSlayt": 14
     }
   ],
   "g11-kuvvet-ve-hareket-duzgun-cembersel-hareket": [
@@ -992,13 +992,13 @@
       "alt": "merkezcil-kuvvet",
       "ad": "Merkezcil kuvvet ve uygulamaları",
       "ilkSlayt": 12,
-      "sonSlayt": 28
+      "sonSlayt": 27
     },
     {
       "alt": "ozet-ve-yazili",
       "ad": "Örnekler, viraj tasarımı, özet ve yazılı sorular",
-      "ilkSlayt": 29,
-      "sonSlayt": 31
+      "ilkSlayt": 28,
+      "sonSlayt": 28
     }
   ],
   "g11-elektrik-elektriksel-kuvvet": [

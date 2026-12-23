@@ -181,6 +181,7 @@ const rozet = (s) => [
   gerekirse(s.enrichment, `<span class="etiket">${simge("sparkles")}<span>Zenginleştirme</span></span>`),
 ].join("");
 
+const SONRA_BANKA = "g11-kuvvet-ve-hareket-";
 async function konuSayfasi(konuId, indeks) {
   const [k, konum] = await Promise.all([konu(konuId), konuKonumu(konuId)]);
   const sinif = konum?.sinif;
@@ -191,6 +192,8 @@ async function konuSayfasi(konuId, indeks) {
   const bankaYolu = bk ? await bankaBaglantisi(konum.unite.id, konuId, bk, indeks) : "";
   const n = k.slides.length;
   const i = Math.max(0, Math.min(n - 1, indeks));
+  // Öğretmen isteği (2026-12-23, pilot ünite): konu anlatımı bitince "ileri" konunun soru bankasına geçer.
+  const sonraBanka = bk && i === n - 1 && konuId.startsWith(SONRA_BANKA) ? `#/sorular/${konum.unite.id}/${bk.ad}` : "";
   konuIlerlemeYaz(konuId, i);
   const s = k.slides[i];
   const { html, baglan } = slaytCiz(s, { alan: alanRengi(alan), konuId });
@@ -204,7 +207,8 @@ async function konuSayfasi(konuId, indeks) {
     <footer class="sunum-alt">
       <button class="ok-dugme" data-git="${i - 1}" aria-label="Önceki slayt" ${i === 0 ? "disabled" : ""}>${ok("sol")}</button>
       <div class="ilerleme" role="status" aria-label="Slayt ${i + 1} / ${n}">${noktalar(i, n)}<span class="sayac"><span class="gizli-sayac">${n} / ${n}</span><span class="gercek">${i + 1} / ${n}</span></span></div>
-      <button class="ok-dugme birincil" data-git="${i + 1}" aria-label="Sonraki slayt" ${i === n - 1 ? "disabled" : ""}>${ok("sag")}</button></footer></div></div>`, d.renk, "sunum-sayfasi");
+      ${sonraBanka ? `<button class="ok-dugme birincil" data-git="${n}" style="width:auto;border-radius:999px;display:flex;align-items:center;gap:calc(10 * var(--u));padding:0 calc(26 * var(--u));font-size:calc(26 * var(--u));font-weight:600">Soru bankası ${ok("sag").replace("<svg", '<svg style="width:auto;height:50%"')}</button>`
+    : `<button class="ok-dugme birincil" data-git="${i + 1}" aria-label="Sonraki slayt" ${i === n - 1 ? "disabled" : ""}>${ok("sag")}</button>`}</footer></div></div>`, d.renk, "sunum-sayfasi");
   kanca?.temizle?.();
   dengeliDuzen(uygulama.querySelector(".slayt"), konuId);
   kanca = baglan?.(uygulama.querySelector(".slayt")) ?? null;
@@ -226,6 +230,7 @@ async function konuSayfasi(konuId, indeks) {
   const git = (j) => {
     if (j > i && kanca?.ileri?.()) return;
     if (j < i && kanca?.geri?.()) return;
+    if (j === n && sonraBanka) { location.hash = sonraBanka; return; }
     if (j >= 0 && j < n) location.hash = `#/konu/${konuId}/${j}`; };
   uygulama.querySelectorAll("[data-git]").forEach((b) => b.addEventListener("click", () => git(+b.dataset.git)));
   konuSayfasi.klavye = (e) => {

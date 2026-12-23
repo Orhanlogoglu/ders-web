@@ -681,20 +681,6 @@
     },
     {
       "type": "steps",
-      "title": "Eğimli virajda statik sürtünme",
-      "lead": "Bir yarış pistinin 37° eğimli, 90 m yarıçaplı virajında 1200 kg'lık otomobil 30 m/s süratle dönüyor (sin 37° = 0,6; cos 37° = 0,8). Gereken statik sürtünme kuvveti ne kadardır?",
-      "steps": [
-        "Sürtünmesiz sürat: *v*² = *r*·*g*·tan 37° = 90 · 10 · 0,75 = 675 → *v* ≈ 26 m/s < 30 m/s",
-        "Merkezcil ivme: *a*ₘ = *v*² / *r* = 900 / 90 = 10 m/s², yatay ve merkeze doğru",
-        "Eğim boyunca (aşağı yön +): *f*ₛ + *m*·*g*·sin 37° = *m*·*a*ₘ·cos 37°",
-        "*f*ₛ = 1200 · (10 · 0,8 − 10 · 0,6) = 2400 N, eğim boyunca aşağı doğru",
-        "Yola dik: *N* = *m*·(*g*·cos 37° + *a*ₘ·sin 37°) = 1200 · 14 = 16 800 N",
-        "Kaymaması için *k*ₛ ≥ 2400 / 16 800 ≈ 0,14 gerekir; kuru asfalt bunu rahatça sağlar."
-      ],
-      "enrichment": true
-    },
-    {
-      "type": "steps",
       "title": "Tasarım: yarış otomobili",
       "steps": [
         "**Görev:** Newton yasaları, Bernoulli ilkesi, sürtünme ve çembersel hareketi birleştiren bir yarış otomobili tasarlayın.",
@@ -761,29 +747,6 @@
         "start": {}
       },
       "beyondProgram": true
-    },
-    {
-      "type": "steps",
-      "title": "Örnek: hava masasındaki disk",
-      "lead": "Hava masasında ipe bağlı 0,5 kg'lık bir disk, 0,4 m yarıçaplı çember üzerinde her turu 2 s'de tamamlıyor. Sürtünme önemsenmiyor; π = 3 alınsın.",
-      "steps": [
-        "*v* = 2π·*r* / *T* = 2 · 3 · 0,4 m / 2 s = 1,2 m/s",
-        "*ω* = 2π / *T* = 2 · 3 / 2 s = 3 rad/s; denetim: *ω*·*r* = 3 · 0,4 = 1,2 m/s",
-        "*a*ₘ = *v*² / *r* = (1,2 m/s)² / 0,4 m = 3,6 m/s²",
-        "İpteki gerilme merkezcil kuvveti sağlar: *F*ₘ = *m*·*a*ₘ = 0,5 kg · 3,6 m/s² = 1,8 N"
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Örnek: düz virajda en büyük sürat",
-      "lead": "Eğimsiz bir virajın yarıçapı 100 m. Lastiklerle ıslak asfalt arasında *k*ₛ = 0,4, buzlu yolda *k*ₛ = 0,1. Otomobil kaymadan en çok hangi süratle dönebilir?",
-      "steps": [
-        "Merkezcil kuvveti statik sürtünme sağlar; en çok *k*ₛ·*m*·*g* olabilir.",
-        "*k*ₛ·*m*·*g* = *m*·*v*² / *r* → *v*² = *k*ₛ·*g*·*r*",
-        "Islak asfalt: *v*² = 0,4 · 10 · 100 = 400 → *v* = 20 m/s (72 km/h)",
-        "Buzlu yol: *v*² = 0,1 · 10 · 100 = 100 → *v* = 10 m/s (36 km/h)",
-        "Kütle sadeleşir: sınır sürat ağır ve hafif araç için aynıdır."
-      ]
     },
     {
       "type": "summary",

@@ -160,18 +160,6 @@
       "enrichment": true
     },
     {
-      "type": "steps",
-      "title": "Örnek: Ay'da düşen taş",
-      "lead": "Ay yüzeyindeki 20 m yüksek bir kayalıktan bir taş bırakılıyor. Ay'da *g* = 1,6 m/s² ve hava yok. Taş kaç saniyede, hangi hızla yere değer?",
-      "steps": [
-        "*h* = ½·*g*·*t*² → 20 = ½ · 1,6 · *t*² → *t*² = 25 → *t* = 5 s",
-        "*v* = *g*·*t* = 1,6 m/s² · 5 s = 8 m/s",
-        "Aynı taş Dünya'da (*g* = 10 m/s²): 20 = 5·*t*² → *t* = 2 s, *v* = 20 m/s",
-        "Ay'da düşüş 2,5 kat uzun sürer; çarpma hızı 2,5 kat küçüktür."
-      ],
-      "enrichment": true
-    },
-    {
       "type": "imageText",
       "title": "Aşağı atılan top",
       "image": "g11-kuvvet-ve-hareket-serbest-dusme-uc-durum.png",
@@ -312,28 +300,6 @@
         "simulation": "dropBasketGame",
         "start": {}
       }
-    },
-    {
-      "type": "steps",
-      "title": "Örnek: balkondan düşen saksı",
-      "lead": "Rüzgârda devrilen bir saksı balkondan düşüyor ve 1,6 s sonra yere değiyor. Hava direnci önemsenmiyor. Saksı yere hangi hızla çarpar, balkon kaç metre yüksektedir?",
-      "steps": [
-        "Saksı bırakılmış gibidir: *v*₀ = 0, *a* = *g* = 10 m/s².",
-        "*v* = *g*·*t* = 10 m/s² · 1,6 s = 16 m/s",
-        "*h* = ½·*g*·*t*² = ½ · 10 m/s² · (1,6 s)² = 12,8 m",
-        "Denetim: ortalama hız (0 + 16) / 2 = 8 m/s; 8 m/s · 1,6 s = 12,8 m"
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Örnek: yukarı atılan top",
-      "lead": "Ece bir topu düşey doğrultuda yukarı doğru 8 m/s hızla atıyor. Hava direnci önemsenmiyor. Top kaç saniyede tepeye çıkar, ne kadar yükselir, ne zaman eline döner?",
-      "steps": [
-        "Yukarı + seçilir: *v*₀ = 8 m/s, *a* = −10 m/s².",
-        "Tepede *v* = 0: 0 = 8 − 10·*t* → *t* = 0,8 s",
-        "Yükseklik: 8 · 0,8 − ½ · 10 · 0,8² = 6,4 − 3,2 = 3,2 m",
-        "İniş de 0,8 s sürer; top 1,6 s sonra Ece'nin eline 8 m/s süratle döner."
-      ]
     },
     {
       "type": "summary",

@@ -225,17 +225,6 @@
     },
     {
       "type": "steps",
-      "title": "Örnek: açılı çekilen kızak",
-      "lead": "Yatay zeminde duran 8 kg'lık kızak, yatayla 37° yukarı doğru 50 N kuvvetle çekiliyor. Kızakla zemin arasında *k* = 0,4. Kızağın ivmesi kaç m/s²'dir? (sin 37° = 0,6; cos 37° = 0,8)",
-      "steps": [
-        "Bileşenler: *F*ₓ = 50 · 0,8 = 40 N; *F*ᵧ = 50 · 0,6 = 30 N",
-        "Normal kuvvet: *N* = 80 − 30 = 50 N",
-        "Sürtünme: *f* = 0,4 · 50 = 20 N < 40 N, kızak kayar",
-        "*a* = (40 − 20) / 8 = 2,5 m/s²"
-      ]
-    },
-    {
-      "type": "steps",
       "title": "Eğik düzlemde sürtünme",
       "steps": [
         "37° eğik düzlemde 10 kg'lık cisim: ağırlığın düzleme paralel bileşeni 60 N, dik bileşeni 80 N. *N* = 80 N.",
@@ -269,18 +258,6 @@
     },
     {
       "type": "steps",
-      "title": "Örnek: eğik düzlemde kayma sınırı",
-      "lead": "Bir tahta, üzerindeki kutuyla birlikte bir ucundan yavaş yavaş kaldırılıyor. Kutu, tahta yatayla 37° açı yaptığında kaymaya başlıyor. Statik sürtünme katsayısı kaçtır? Kutunun kütlesi 2 katına çıkarsa bu açı değişir mi?",
-      "steps": [
-        "Tam kayma sınırında: *m*·*g*·sin *θ* = *k*·*N*",
-        "*N* = *m*·*g*·cos *θ*",
-        "*k* = sin *θ* / cos *θ* = tan 37° = 0,75",
-        "Kütle sadeleşir: açı kütleye bağlı değildir, yine 37° olur."
-      ],
-      "beyondProgram": true
-    },
-    {
-      "type": "steps",
       "title": "Düşey düzlemde sürtünme",
       "steps": [
         "2 kg'lık cisim duvara 60 N ile bastırılıyor, *k* = 0,5. Burada *N* = *F*'dir. Sınır 30 N, ağırlık 20 N: cisim durur.",
@@ -310,18 +287,6 @@
         ],
         "start": {}
       },
-      "beyondProgram": true
-    },
-    {
-      "type": "steps",
-      "title": "Örnek: duvara bastırılan kitap",
-      "lead": "Kütlesi 1,2 kg olan bir kitap, düşey duvara yatay bir kuvvetle bastırılarak tutuluyor. Kitapla duvar arasında *k* = 0,3. Kitabın kaymaması için kuvvet en az kaç N olmalıdır? 50 N ile bastırılırsa sürtünme kuvveti kaç N olur?",
-      "steps": [
-        "Ağırlık: *m*·*g* = 1,2 · 10 = 12 N",
-        "Sınırda *k*·*F* = 12 → *F* = 12 / 0,3 = 40 N",
-        "50 N ile bastırılınca sınır 0,3 · 50 = 15 N olur; 12 N bunu aşmaz, kitap durur.",
-        "Duran kitapta sürtünme ağırlığa eşittir: 12 N, yukarı yönlü."
-      ],
       "beyondProgram": true
     },
     {
@@ -367,18 +332,6 @@
     },
     {
       "type": "steps",
-      "title": "Örnek: kilitli tekerlek ve ABS",
-      "lead": "24 m/s hızla düz yolda giden bir otomobil sert fren yapıyor. Kuru asfalt için *k*ₖ = 0,6 ve *k*ₛ = 0,8 alınsın; hava direnci önemsenmiyor. Tekerlekler kilitlenirse ve kaymadan dönerse durma süresi ve yolu ne olur?",
-      "steps": [
-        "Kilitli tekerlek (kinetik): *a* = 0,6 · 10 m/s² = 6 m/s² → *t* = 24 / 6 = 4 s",
-        "Yol: ortalama hız 12 m/s · 4 s = 48 m",
-        "Kaymayan tekerlek (en büyük statik): *a* = 0,8 · 10 m/s² = 8 m/s² → *t* = 3 s",
-        "Yol: 12 m/s · 3 s = 36 m. ABS, frenlemeyi bu sınıra yakın tutmaya çalışır."
-      ],
-      "enrichment": true
-    },
-    {
-      "type": "steps",
       "title": "Oyun: sürtünmeyi hesapla",
       "lead": "Önce hesaplayın, sonra oku ya da bayrağı sürükleyip deneyin. *g* = 10 m/s².",
       "steps": [
@@ -394,30 +347,6 @@
         "simulation": "frictionGame",
         "start": {}
       }
-    },
-    {
-      "type": "steps",
-      "title": "Örnek: kaydırılmak istenen sandık",
-      "lead": "Yatay zeminde duran 20 kg'lık bir sandığa yatay kuvvet uygulanıyor; zemin ile sandık arasında *k*ₛ = 0,5 ve *k*ₖ = 0,4. Hava direnci önemsenmiyor. Önce 60 N, sonra 120 N uygulanırsa ne olur?",
-      "steps": [
-        "*N* = *m*·*g* = 20 kg · 10 m/s² = 200 N",
-        "En büyük statik sürtünme: 0,5 · 200 N = 100 N",
-        "60 N < 100 N: sandık kaymaz; statik sürtünme 60 N olur ve kuvveti dengeler.",
-        "120 N > 100 N: sandık kayar; kinetik sürtünme 0,4 · 200 N = 80 N",
-        "*a* = (120 N − 80 N) / 20 kg = 2 m/s²"
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Örnek: yavaşlayan kızak",
-      "lead": "Karlı düz bir zeminde 6 m/s hızla kaymakta olan kızağı artık kimse itmiyor. Kızak ile kar arasında *k*ₖ = 0,1; hava direnci önemsenmiyor. Kızak ne kadar sürede, ne kadar yolda durur?",
-      "steps": [
-        "Yatayda tek kuvvet sürtünmedir: *f*ₖ = *k*ₖ·*m*·*g*",
-        "*a* = *f*ₖ / *m* = *k*ₖ·*g* = 0,1 · 10 m/s² = 1 m/s², harekete zıt",
-        "Durma süresi: 6 m/s / 1 m/s² = 6 s",
-        "Yol: ortalama hız 3 m/s · 6 s = 18 m (hız–zaman grafiğinde üçgenin alanı)",
-        "Kütle sadeleşti: ağır ve hafif kızak aynı yolda durur."
-      ]
     },
     {
       "type": "summary",

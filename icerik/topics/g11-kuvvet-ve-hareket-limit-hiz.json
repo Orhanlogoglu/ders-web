@@ -525,28 +525,6 @@
       }
     },
     {
-      "type": "steps",
-      "title": "Örnek: limit hızdaki paraşütçü",
-      "lead": "Donanımıyla birlikte kütlesi 80 kg olan bir paraşütçü önce paraşütsüz, sonra paraşütü açık olarak limit hızla iniyor. İki durumda hava direnci ne kadardır?",
-      "steps": [
-        "Limit hızda ivme sıfırdır, öyleyse net kuvvet sıfırdır.",
-        "*F*ₕ = *m*·*g* = 80 kg · 10 m/s² = 800 N",
-        "Paraşütsüz (≈ 50 m/s) ve paraşütlü (≈ 5 m/s) limit hızlarda hava direnci aynıdır: 800 N.",
-        "Paraşüt, büyük kesit alanıyla aynı 800 N'u çok daha küçük hızda sağlar."
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Örnek: kütle ve limit hız",
-      "lead": "Aynı şekil ve büyüklükteki iki toptan K'nin kütlesi L'ninkinin 9 katı. K'nin limit hızı L'ninkinin kaç katıdır?",
-      "steps": [
-        "Limit hızda *m*·*g* = *k*·*A*·*v*ₗᵢₘ²; *k* ve *A* iki topta aynı.",
-        "*v*ₗᵢₘ² kütleyle doğru orantılı: kütle 9 katı → *v*ₗᵢₘ² 9 katı",
-        "*v*ₗᵢₘ 3 katı olur.",
-        "Havada, aynı şekildeki ağır cisim daha hızlı düşer: hava direnci onu daha büyük hızda dengeler."
-      ]
-    },
-    {
       "type": "summary",
       "title": "Özet",
       "bullets": [
