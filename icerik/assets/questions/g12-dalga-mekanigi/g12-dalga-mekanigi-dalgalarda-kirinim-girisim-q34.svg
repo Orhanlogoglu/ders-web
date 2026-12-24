@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 300" width="1100" height="300" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="1100" height="300" fill="#FFFFFF"/>
+<rect x="40" y="30" width="1020" height="130" fill="#151B26"/>
+<rect x="128" y="30" width="44" height="130" fill="#E8412F"/>
+<rect x="328" y="30" width="44" height="130" fill="#E8412F"/>
+<rect x="528" y="30" width="44" height="130" fill="#E8412F"/>
+<rect x="728" y="30" width="44" height="130" fill="#E8412F"/>
+<rect x="928" y="30" width="44" height="130" fill="#E8412F"/>
+<text x="150" y="225" font-size="48" text-anchor="middle" fill="#151B26" font-weight="700" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round" paint-order="stroke">O</text>
+<text x="950" y="225" font-size="48" text-anchor="middle" fill="#151B26" font-weight="700" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round" paint-order="stroke">P</text>
+<line x1="150" y1="262" x2="950" y2="262" stroke="#151B26" stroke-width="3"/><line x1="150" y1="250" x2="150" y2="274" stroke="#151B26" stroke-width="3"/><line x1="950" y1="250" x2="950" y2="274" stroke="#151B26" stroke-width="3"/>
+<text x="550" y="250" font-size="46" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round" paint-order="stroke">12 mm</text>
+</svg>

@@ -1,0 +1,365 @@
+{
+  "id": "g10-elektrik-basit-elektrik-devreleri",
+  "title": "Basit Elektrik Devreleri",
+  "reviewed": false,
+  "slides": [
+    {
+      "type": "title",
+      "title": "Basit Elektrik Devreleri",
+      "subtitle": "Su tesisatından elektrik devresine",
+      "image": "g10-elektrik-multimetre.jpg"
+    },
+    {
+      "type": "steps",
+      "title": "Devre elemanları ve sembolleri",
+      "steps": [
+        "Her devre elemanının bir sembolü vardır.",
+        "Ölçü aletleri halka içinde harfle gösterilir.",
+        "Semboller tellerle birleşince devre şeması olur; anahtar kapanınca akım dolaşır."
+      ],
+      "webScene": {
+        "scene": "circuitSymbols",
+        "beats": [
+          {
+            "phase": "eleman",
+            "caption": "Her devre elemanının bir sembolü vardır."
+          },
+          {
+            "phase": "olcu",
+            "caption": "Ölçü aletleri halka içinde harfle gösterilir."
+          },
+          {
+            "phase": "devre",
+            "caption": "Semboller tellerle birleşince devre şeması olur; anahtar kapanınca akım dolaşır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Su akışı ve elektrik akımı",
+      "steps": [
+        "Pompa suyu, pil elektronları kapalı yolda dolaştırır.",
+        "Boru daralınca su akışı, direnç artınca akım azalır.",
+        "Vana kapanınca su durur; anahtar açılınca akım durur."
+      ],
+      "webScene": {
+        "scene": "waterCircuit",
+        "beats": [
+          {
+            "phase": "akis",
+            "caption": "Pompa suyu, pil elektronları kapalı yolda dolaştırır."
+          },
+          {
+            "phase": "dar",
+            "caption": "Boru daralınca su akışı, direnç artınca akım azalır."
+          },
+          {
+            "phase": "kes",
+            "caption": "Vana kapanınca su durur; anahtar açılınca akım durur."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "comparison",
+      "title": "Su devresi ve elektrik devresi",
+      "subtitle": "İki devrenin karşılıklı elemanlarını eşleştirelim.",
+      "columns": [
+        "Su devresi",
+        "Elektrik devresi",
+        "Ortak görevi"
+      ],
+      "rows": [
+        [
+          "Pompa",
+          "Üreteç (pil)",
+          "Akışı sağlayan itici etkiyi oluşturur"
+        ],
+        [
+          "Boru",
+          "İletken tel",
+          "Akışın geçtiği kapalı yol"
+        ],
+        [
+          "Dar boru",
+          "Direnç",
+          "Akışa karşı koyar, akışı azaltır"
+        ],
+        [
+          "Vana",
+          "Anahtar",
+          "Akışı başlatır ya da durdurur"
+        ],
+        [
+          "Basınç farkı",
+          "Potansiyel fark (*V*)",
+          "Akışın sebebi"
+        ],
+        [
+          "Su akışı",
+          "Elektrik akımı (*I*)",
+          "Birim zamanda geçen miktar"
+        ]
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Benzerlikler ve farklılıklar",
+      "steps": [
+        "**Benzer:** İki devrede de akış kapalı bir yol boyunca olur; yol kesilince akış durur.",
+        "**Benzer:** Boru da tel de her an doludur; pompa ve üreteç yalnızca var olanı dolaştırır.",
+        "**Farklı:** Su delik bir borudan dışarı akar; elektrik yükü telin dışına akmaz.",
+        "**Farklı:** Vana açıkken su akar; anahtar ise kapalıyken akım geçer.",
+        "**Farklı:** Suyun akışı görülür; elektronların sürüklenmesi görülmez, etkisi (ısı, ışık) görülür."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Üç temel kavram",
+      "steps": [
+        "**Potansiyel fark (*V*):** Basınç farkına benzer; yükleri hareket ettiren sebeptir. Birimi volt (V), voltmetreyle ölçülür.",
+        "**Elektrik akımı (*I*):** Bir kesitten birim zamanda geçen yük. Birimi amper (A); ampermetre ile ölçülür.",
+        "**Direnç (*R*):** Bir elemanın akıma karşı koyması. Birimi ohm (Ω); ohmmetre ile ölçülür.",
+        "**Multimetre:** Düğmesi çevrilerek voltmetre, ampermetre ya da ohmmetre olur (başlıktaki fotoğraf)."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Ölçü aletleri nasıl bağlanır?",
+      "steps": [
+        "Ampermetre seri bağlanır: ölçülecek akım içinden geçer.",
+        "Voltmetre paralel bağlanır: elemanın iki ucu arasındaki farkı ölçer.",
+        "Yerleri karışırsa lamba yanmaz; paralel ampermetre kısa devre yapar."
+      ],
+      "webScene": {
+        "scene": "measureCircuit",
+        "beats": [
+          {
+            "phase": "amper",
+            "caption": "Ampermetre seri bağlanır: ölçülecek akım içinden geçer."
+          },
+          {
+            "phase": "volt",
+            "caption": "Voltmetre paralel bağlanır: elemanın iki ucu arasındaki farkı ölçer."
+          },
+          {
+            "phase": "yanlis",
+            "caption": "Yerleri karışırsa lamba yanmaz; paralel ampermetre kısa devre yapar."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Pilin 1,5 voltu ne demek?",
+      "steps": [
+        "Lambaya giren ve çıkan akım aynıdır: akım harcanmaz.",
+        "Harcanan enerjidir: 1,5 V'luk pil her 1 C yüke 1,5 J verir, yük bunu lambada bırakır."
+      ],
+      "webScene": {
+        "scene": "chargeEnergy",
+        "beats": [
+          {
+            "phase": "akim",
+            "caption": "Lambaya giren ve çıkan akım aynıdır: akım harcanmaz."
+          },
+          {
+            "phase": "enerji",
+            "caption": "Harcanan enerjidir: 1,5 V'luk pil her 1 C yüke 1,5 J verir, yük bunu lambada bırakır."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: sabit hızlı hareket",
+      "recallFrom": [
+        "g10-kuvvet-ve-hareket-sabit-hizli-hareket"
+      ],
+      "steps": [
+        "Sabit hızlı harekette cisim eşit zamanlarda eşit yer değiştirme yapar.",
+        "Δ*x* = *v*·Δ*t*: Δ*x* yer değiştirme (m), *v* hız (m/s), Δ*t* geçen süre (s)."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Lamba hemen yanar, elektronlar yavaş sürüklenir",
+      "steps": [
+        "Tel, pil bağlanmadan önce de serbest elektronlarla doludur.",
+        "Anahtar kapanınca teldeki bütün elektronlar neredeyse aynı anda sürüklenmeye başlar.",
+        "Tek bir elektron ise bir dakikada yalnızca 4 mm kadar ilerler."
+      ],
+      "webScene": {
+        "scene": "driftLamp",
+        "beats": [
+          {
+            "phase": "acik",
+            "caption": "Tel, pil bağlanmadan önce de serbest elektronlarla doludur."
+          },
+          {
+            "phase": "kapat",
+            "caption": "Anahtar kapanınca teldeki bütün elektronlar neredeyse aynı anda sürüklenmeye başlar."
+          },
+          {
+            "phase": "surukle",
+            "caption": "Tek bir elektron ise bir dakikada yalnızca 4 mm kadar ilerler."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "formula",
+      "title": "Bir elektron bir dakikada ne kadar yol alır?",
+      "formula": "Δ*x* = *v*·Δ*t*",
+      "notes": [
+        "*v*: elektronların sürüklenme hızı (m/s)",
+        "Δ*t*: geçen süre (s)",
+        "Δ*x*: elektronun yer değiştirmesi (m)",
+        "1 mm² bakır tel, 1 A: Δ*x* = 0,07 mm/s · 60 s ≈ 4 mm. Elektron bir dakikada ancak 4 mm ilerler.",
+        "Sabit hızlı hareketin matematiksel modeli (Kuvvet ve Hareket ünitesi) burada da geçerli."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: devre ustası",
+      "lead": "Yerini bul, sürükle, dene.",
+      "steps": [
+        "**Arıza:** voltmetrelere bakıp kopuk yeri bulun.",
+        "**Ölçü aleti:** ampermetreyi ya da voltmetreyi doğru yere bağlayın.",
+        "**Elektron:** verilen sürede elektron nereye varır?"
+      ],
+      "webSim": {
+        "simulation": "circuitGame",
+        "start": {}
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Üreteç ↔ pompa, tel ↔ boru, direnç ↔ dar boru, anahtar ↔ vana.",
+        "Potansiyel fark (V) akışın sebebi, akım (A) birim zamanda geçen yük, direnç (Ω) akıma karşı koyma.",
+        "Ampermetre devreye seri, voltmetre elemana paralel bağlanır.",
+        "Üreteç yük üretmez; teldeki elektronları dolaştırır.",
+        "Elektronlar çok yavaş sürüklenir ama hepsi neredeyse aynı anda harekete geçer; lamba hemen yanar."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "dev-1",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Selin, su tesisatı ile basit bir elektrik devresini karşılaştıran bir tablo hazırlıyor. Her satıra bir tesisat elemanını ve devredeki karşılığını yazacak.",
+      "stem": "Su tesisatındaki pompanın elektrik devresindeki karşılığı hangisidir?",
+      "options": [
+        "Direnç",
+        "Anahtar",
+        "İletken tel",
+        "Lamba",
+        "Üreteç"
+      ],
+      "answerIndex": 4,
+      "solutionSteps": [
+        "Pompa suyu borularda dolaştıran itici etkiyi oluşturur.",
+        "Elektrik devresinde yükleri dolaştıran itici etkiyi üreteç oluşturur.",
+        "Cevap: Üreteç"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "dev-2",
+      "kind": "original",
+      "source": "Özgün (çıkmış soru tarzında)",
+      "story": "Emre, su tesisatı ile basit elektrik devresi arasında şu benzetmeleri yapıyor:\nI. Dar boru suyun akışını zorlaştırdığı gibi direnç de akımı azaltır.\nII. Vananın kapatılması, devredeki anahtarın açılmasına benzer.\nIII. Pompa suyu ürettiği gibi üreteç de devrede akan elektronları üretir.",
+      "stem": "Buna göre hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "Yalnız III",
+        "I ve II",
+        "I, II ve III"
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "I: Dar boru suyun akışını zorlaştırır; direnç de akımı azaltır. Doğru.",
+        "II: Vana kapanınca su akışı durur; anahtar açılınca akım durur. Doğru.",
+        "III: Elektronlar telde zaten vardır; üreteç onları yalnızca dolaştırır. Yanlış.",
+        "Cevap: I ve II"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "dev-3",
+      "kind": "original",
+      "source": "Özgün (çıkmış soru tarzında)",
+      "story": "Kerem multimetreyle bir devrede potansiyel fark, akım ve direnç ölçüyor. Sonuçları birimleriyle tabloya yazacak.",
+      "stem": "Potansiyel fark, elektrik akımı ve direncin birimleri sırasıyla hangisidir?",
+      "options": [
+        "A, V, Ω",
+        "V, A, Ω",
+        "Ω, A, V",
+        "V, Ω, A",
+        "C, A, Ω"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Potansiyel fark: volt (V)",
+        "Elektrik akımı: amper (A)",
+        "Direnç: ohm (Ω)"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "dev-4",
+      "kind": "original",
+      "source": "Özgün (çıkmış soru tarzında)",
+      "story": "Ayşe deney masasında pil, anahtar ve lambayı 3 m'lik uzun tellerle bağlıyor. Anahtarı kapatınca lamba hemen yanıyor. Oysa elektronlar telde çok yavaş sürüklenir.",
+      "stem": "Bunun sebebi nedir?",
+      "options": [
+        "Teldeki serbest elektronların hepsi neredeyse aynı anda sürüklenmeye başlar.",
+        "Elektronlar ışık hızına yakın bir hızla hareket eder.",
+        "Üreteç tele çok hızlı yeni elektronlar gönderir.",
+        "Akım yalnızca lambanın içinde oluşur.",
+        "Elektronlar üreteçten lambaya bir saniyede ulaşır."
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "Elektronların sürüklenme hızı çok küçüktür (mm/s düzeyinde).",
+        "Ama tel her yerinde serbest elektronlarla doludur.",
+        "Anahtar kapanınca etki tel boyunca çok hızlı yayılır; lambanın içindekiler de dahil bütün elektronlar neredeyse aynı anda sürüklenmeye başlar.",
+        "Bu yüzden lamba hemen yanar."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "dev-5",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Mert bir kitapta şu bilgiyi okuyor: Kesiti 0,5 mm² olan ince bir bakır telden 1 A akım geçerken elektronlar yaklaşık 0,15 mm/s hızla sürüklenir.",
+      "stem": "Bir elektron 1 m'lik teli yaklaşık ne kadar sürede geçer?",
+      "options": [
+        "2 saniye",
+        "2 dakika",
+        "2 saat",
+        "2 gün",
+        "2 ay"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "1 m = 1000 mm",
+        "*t* = 1000 mm / (0,15 mm/s) ≈ 6700 s",
+        "6700 s / 3600 ≈ 1,9 saat, yani yaklaşık 2 saat",
+        "Lambayı yakan, uzaktan gelen elektronlar değil; lambanın içindeki elektronların sürüklenmesidir."
+      ],
+      "difficulty": 2
+    }
+  ]
+}

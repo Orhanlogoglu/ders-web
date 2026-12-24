@@ -1,0 +1,480 @@
+{
+  "id": "g9-kuvvet-ve-hareket-hareket-ve-hareket-turleri",
+  "title": "Hareket ve Hareket Türleri",
+  "reviewed": false,
+  "exemptions": {
+    "graph": "Programda (FİZ.9.2.6) “Hareketin temel kavramlarına yönelik grafiklerden ve ivmeli hareket ile ilgili matematiksel işlemlerden kaçınılır.” denir; FİZ.9.2.7'de de matematiksel modellerden kaçınılır."
+  },
+  "slides": [
+    {
+      "type": "title",
+      "title": "Hareket ve Hareket Türleri",
+      "subtitle": "Neye göre, ne kadar, ne hızla?",
+      "image": "g9-kuvvet-ve-hareket-isik-izleri.jpg"
+    },
+    {
+      "type": "steps",
+      "title": "Hangi tren hareket ediyor?",
+      "steps": [
+        "Perondaki kişiye göre sarı tren hareketli, mavi tren durgundur.",
+        "Sarı trendeki yolcuya göre mavi tren ve peron geri gider."
+      ],
+      "webScene": {
+        "scene": "twoTrains",
+        "beats": [
+          {
+            "phase": "peron",
+            "caption": "Perondaki kişiye göre sarı tren hareketli, mavi tren durgundur."
+          },
+          {
+            "phase": "tren",
+            "caption": "Sarı trendeki yolcuya göre mavi tren ve peron geri gider."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: skaler ve vektörel nicelikler",
+      "recallFrom": [
+        "g9-kuvvet-ve-hareket-skaler-ve-vektorel-nicelikler",
+        "g9-kuvvet-ve-hareket-vektorler"
+      ],
+      "steps": [
+        "Skaler nicelik yalnızca büyüklüğü ve birimiyle tam olarak ifade edilir: 20 s, 25 °C.",
+        "Vektörel niceliğin yönü de verilmelidir: 30 N, doğuya.",
+        "Aynı doğrultuda yön işaretle gösterilir: doğu +, batı −.",
+        "Aynı doğrultudaki vektörlerde aynı yönlülerin büyüklükleri toplanır, zıt yönlülerinki çıkarılır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Referans noktası ve konum",
+      "steps": [
+        "**Referans noktası:** Konum ve hareketi tanımlarken esas alınan nokta ya da cisim.",
+        "**Konum:** Bir cismin referans noktasına göre uzaklığı ve yönü; vektörel niceliktir.",
+        "**Yön seçimi:** Düz bir yolda bir yön + (doğu), ters yön − (batı) alınır.",
+        "**Hareket:** Bir cismin konumunun, seçilen referans noktasına göre zamanla değişmesi."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Konum neye göre?",
+      "steps": [
+        "Saat kulesine göre Ali'nin konumu +200 m.",
+        "Okula göre +400 m. Ali yerinden oynamadı, referans değişti."
+      ],
+      "webScene": {
+        "scene": "positionLine",
+        "beats": [
+          {
+            "phase": "kule",
+            "caption": "Saat kulesine göre Ali'nin konumu +200 m."
+          },
+          {
+            "phase": "okul",
+            "caption": "Okula göre +400 m. Ali yerinden oynamadı, referans değişti."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Alınan yol ve yer değiştirme",
+      "steps": [
+        "Evden markete, sonra geri fırına: alınan yol 700 m, skalerdir.",
+        "Yer değiştirme ilk konumdan son konuma çizilen oktur: 300 m, doğuya."
+      ],
+      "webScene": {
+        "scene": "pathDisplacement",
+        "beats": [
+          {
+            "phase": "yol",
+            "caption": "Evden markete, sonra geri fırına: alınan yol 700 m, skalerdir."
+          },
+          {
+            "phase": "fark",
+            "caption": "Yer değiştirme ilk konumdan son konuma çizilen oktur: 300 m, doğuya."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Sürat ve hız",
+      "steps": [
+        "**Sürat:** Birim zamanda alınan yol; skalerdir.",
+        "**Hız:** Birim zamandaki yer değiştirme; büyüklüğü ve yönü vardır, vektöreldir.",
+        "**Anlık sürat:** Belirli bir andaki sürat; araçtaki gösterge bunu gösterir.",
+        "**Anlık hız:** Belirli bir andaki sürat ve hareketin yönü birlikte.",
+        "**Ortalama sürat:** Toplam alınan yolun toplam süreye oranı.",
+        "**Ortalama hız:** Yer değiştirmenin geçen süreye oranı; yönü yer değiştirmenin yönüdür."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Sürat aynı, hız farklı",
+      "steps": [
+        "8 m/s doğuya ile 8 m/s batıya farklı hızlardır.",
+        "Araç göstergesi anlık sürati gösterir."
+      ],
+      "webScene": {
+        "scene": "speedVelocity",
+        "beats": [
+          {
+            "phase": "zit",
+            "caption": "8 m/s doğuya ile 8 m/s batıya farklı hızlardır."
+          },
+          {
+            "phase": "anlik",
+            "caption": "Araç göstergesi anlık sürati gösterir."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "formula",
+      "title": "Ortalama sürat",
+      "formula": "Ortalama sürat = alınan yol / geçen süre",
+      "notes": [
+        "Birimi m/s; günlük hayatta km/h de kullanılır.",
+        "1 m/s = 3,6 km/h",
+        "Skalerdir, yönü yoktur.",
+        "Duraklamalar da geçen süreye katılır."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Ortalama hız",
+      "formula": "Ortalama hız = yer değiştirme / geçen süre",
+      "notes": [
+        "Yer değiştirme = son konum − ilk konum",
+        "Yönü, yer değiştirmenin yönüdür; düz yolda işaretle gösterilir (doğu +, batı −).",
+        "Başladığı yere dönen cismin ortalama hızı sıfırdır; ortalama sürati sıfır değildir.",
+        "Ortalama hızın büyüklüğü ortalama süratten büyük olamaz."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Git, dön, hesapla",
+      "steps": [
+        "100 m gidip dönen koşucu 200 m yol alır, yer değiştirmesi sıfırdır.",
+        "Ortalama sürati 5 m/s, ortalama hızı sıfırdır."
+      ],
+      "webScene": {
+        "scene": "averageTrip",
+        "beats": [
+          {
+            "phase": "git",
+            "caption": "100 m gidip dönen koşucu 200 m yol alır, yer değiştirmesi sıfırdır."
+          },
+          {
+            "phase": "hesap",
+            "caption": "Ortalama sürati 5 m/s, ortalama hızı sıfırdır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "İvme ne zaman var?",
+      "steps": [
+        "Hızlanan cismin ivmesi hareketle aynı yöndedir.",
+        "Yavaşlayan cismin ivmesi harekete ters yöndedir.",
+        "Virajda sürat sabit olsa da hızın yönü değişir: ivme vardır."
+      ],
+      "webScene": {
+        "scene": "accelKinds",
+        "beats": [
+          {
+            "phase": "hizlan",
+            "caption": "Hızlanan cismin ivmesi hareketle aynı yöndedir."
+          },
+          {
+            "phase": "yavasla",
+            "caption": "Yavaşlayan cismin ivmesi harekete ters yöndedir."
+          },
+          {
+            "phase": "viraj",
+            "caption": "Virajda sürat sabit olsa da hızın yönü değişir: ivme vardır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "İvme",
+      "steps": [
+        "**İvme:** Hızdaki değişimin, bu değişimin gerçekleştiği süreye oranı; vektöreldir, birimi m/s².",
+        "**Hızlanma:** Yeşil ışıkta kalkan otomobilin sürati artar.",
+        "**Yavaşlama:** Durağa yaklaşan otobüsün sürati azalır.",
+        "**Yön değişimi:** Virajı sabit süratle dönen aracın hızının yönü değişir; bu da ivmeli harekettir.",
+        "**İvmenin yönü:** Hızlanan cisimde hareketle aynı, yavaşlayanda ters yöndedir.",
+        "**Not:** İvmeli hareketle ilgili hesaplamalar 10. sınıfta yapılacaktır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Yeşil dalga",
+      "steps": [
+        "300 m yolu 30 s sürede almak için 10 m/s, yani 36 km/h gerekir.",
+        "Daha hızlı giden kırmızıda bekler; durup kalkmak yakıt harcatır."
+      ],
+      "webScene": {
+        "scene": "greenWave",
+        "beats": [
+          {
+            "phase": "uygun",
+            "caption": "300 m yolu 30 s sürede almak için 10 m/s, yani 36 km/h gerekir."
+          },
+          {
+            "phase": "hizli",
+            "caption": "Daha hızlı giden kırmızıda bekler; durup kalkmak yakıt harcatır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "imageText",
+      "title": "Sürat sınırı ve can güvenliği",
+      "image": "g9-kuvvet-ve-hareket-surat-siniri.jpg",
+      "body": "50 km/h süratle giden araç her saniyede yaklaşık 14 m, 90 km/h süratle giden araç 25 m yol alır. Sürücü tehlikeyi fark edip frene basana kadar araç yavaşlamadan ilerler.\n\nOkul ve hastane çevresinde sürat sınırlarının düşük olmasının nedeni budur: araç daha kısa yolda durur."
+    },
+    {
+      "type": "steps",
+      "title": "Ortalama hız denetimi",
+      "steps": [
+        "İki kamera, aracın geçiş saatlerini kaydeder.",
+        "12 km yol 6 dk sürdüyse ortalama sürat 120 km/h: sınır aşılmış."
+      ],
+      "webScene": {
+        "scene": "averageCamera",
+        "beats": [
+          {
+            "phase": "gecis",
+            "caption": "İki kamera, aracın geçiş saatlerini kaydeder."
+          },
+          {
+            "phase": "hesap",
+            "caption": "12 km yol 6 dk sürdüyse ortalama sürat 120 km/h: sınır aşılmış."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Hareket türleri",
+      "steps": [
+        "**Öteleme:** bütün noktalar aynı yönde, eşit miktarda yer değiştirir.",
+        "**Dönme:** cisim bir eksen çevresinde döner.",
+        "**Titreşim:** cisim denge konumunun iki yanında gidip gelir.",
+        "**Birlikte:** yuvarlanan top hem öteleme hem dönme yapar."
+      ],
+      "webScene": {
+        "scene": "motionTypes",
+        "beats": [
+          {
+            "phase": "oteleme",
+            "caption": "**Öteleme:** bütün noktalar aynı yönde, eşit miktarda yer değiştirir."
+          },
+          {
+            "phase": "donme",
+            "caption": "**Dönme:** cisim bir eksen çevresinde döner."
+          },
+          {
+            "phase": "titresim",
+            "caption": "**Titreşim:** cisim denge konumunun iki yanında gidip gelir."
+          },
+          {
+            "phase": "birlikte",
+            "caption": "**Birlikte:** yuvarlanan top hem öteleme hem dönme yapar."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Tekerlekteki nokta nasıl bir yol çizer?",
+      "steps": [
+        "Merkez düz gider, kenardaki nokta tepeli bir eğri çizer.",
+        "Kaymadan yuvarlanan tekerlekte yere değen nokta bir an durur."
+      ],
+      "webScene": {
+        "scene": "rollingPath",
+        "beats": [
+          {
+            "phase": "iz",
+            "caption": "Merkez düz gider, kenardaki nokta tepeli bir eğri çizer."
+          },
+          {
+            "phase": "sonuc",
+            "caption": "Kaymadan yuvarlanan tekerlekte yere değen nokta bir an durur."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: yolda",
+      "lead": "Düşün, sürükle, dene.",
+      "steps": [
+        "**Hareket türü:** doğru türü seçin.",
+        "**Son konum:** Ali'nin durduğu yeri bulun.",
+        "**Yeşil dalga:** ışığa tam zamanında varın.",
+        "**Kameralar arası:** ortalama sürati bulun."
+      ],
+      "webSim": {
+        "simulation": "motionQuestGame",
+        "start": {}
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Hareket, konumun bir referans noktasına göre değişmesidir; konum vektöreldir.",
+        "Alınan yol (skaler) gidilen yolun uzunluğu, yer değiştirme (vektörel) son konum − ilk konumdur.",
+        "Sürat skaler, hız vektöreldir; ikisinin de anlık ve ortalama değeri vardır. İvme, hızdaki değişimin süreye oranıdır.",
+        "Ortalama sürat = alınan yol / süre; ortalama hız = yer değiştirme / süre. 1 m/s = 3,6 km/h.",
+        "Hareket türleri: öteleme, dönme, titreşim; bir cisim birden çok türü aynı anda yapabilir.",
+        "Sürat sınırına uymak can güvenliğini korur; yeşil dalga yakıt tasarrufu sağlar."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "g9-kuvvet-ve-hareket-hareket-ve-hareket-turleri-ornek-1",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Bulut, hareket eden bir trenin vagonunda oturuyor; vagonun duvarında bir saat asılı. Asel ise istasyonun peronunda durmuş, geçen treni izliyor.",
+      "stem": "Buna göre aşağıdaki ifadelerden hangisi doğrudur?",
+      "options": [
+        "Bulut, Asel'e göre durgundur.",
+        "Bulut, vagondaki saate göre durgundur.",
+        "Vagondaki saat, Asel'e göre durgundur.",
+        "Asel, Bulut'a göre durgundur."
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Bulut ve saat vagonla birlikte hareket eder; birbirlerine göre konumları değişmez.",
+        "Asel'e göre Bulut da saat de hareketlidir.",
+        "Bulut'a göre de Asel hareketlidir: hareket, referans noktasına göre tanımlanır."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-hareket-ve-hareket-turleri-ornek-2",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Deren düz bir sahil yolunda yürüyor; iskeleyi referans noktası, doğuyu + alıyor. Evi iskelenin 150 m batısında, dondurmacı 250 m doğusundadır. Deren evinden dondurmacıya yürüyor, sonra iskeleye dönüp orada duruyor.",
+      "stem": "Deren'in aldığı yol ve yer değiştirmesi aşağıdakilerden hangisidir?",
+      "options": [
+        "400 m; 150 m doğuya",
+        "650 m; 100 m doğuya",
+        "650 m; 650 m doğuya",
+        "650 m; 150 m doğuya"
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "Konumlar: ev −150 m, dondurmacı +250 m, iskele 0.",
+        "Evden dondurmacıya 400 m, dondurmacıdan iskeleye 250 m: alınan yol 650 m.",
+        "Yer değiştirme = son konum − ilk konum = 0 − (−150 m) = +150 m.",
+        "Yer değiştirme 150 m, doğuya."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-hareket-ve-hareket-turleri-ornek-3",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Sevgi bisikletle evinden kütüphaneye 6 km yol gidiyor ve yolculuk 20 dakika sürüyor. Yolda bir an göstergesi 25 km/h gösteriyor; bir trafik ışığında da kısa süre bekliyor.",
+      "stem": "Sevgi'nin bu yolculuktaki ortalama sürati kaç km/h olur?",
+      "options": [
+        "0,3",
+        "12,5",
+        "18",
+        "25"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Süreyi saate çevirelim: 20 dk = 20 / 60 h = 1/3 h.",
+        "Ortalama sürat = alınan yol / geçen süre = 6 km / (1/3 h) = 18 km/h.",
+        "Işıkta beklenen süre de geçen süreye katılır.",
+        "25 km/h bir andaki (anlık) sürattir; ortalama sürat değildir."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-hareket-ve-hareket-turleri-ornek-4",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Nil 50 m uzunluğundaki havuzda bir uçtan öbür uca yüzüp başladığı noktaya geri dönüyor. Gidiş ve dönüş toplam 100 saniye sürüyor.",
+      "stem": "Nil'in ortalama sürati ve ortalama hızının büyüklüğü sırasıyla kaç m/s olur?",
+      "options": [
+        "0 ve 1",
+        "0,5 ve 0",
+        "1 ve 0",
+        "1 ve 1"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Alınan yol: 50 m + 50 m = 100 m; ortalama sürat = 100 m / 100 s = 1 m/s.",
+        "Nil başladığı noktaya döndüğü için yer değiştirme sıfırdır.",
+        "Ortalama hız = 0 / 100 s = 0."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-hareket-ve-hareket-turleri-ornek-5",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Koray şehir merkezinde dört taşıtı izliyor ve her birinin hareketinde ivme olup olmadığını defterine yazıyor. Hızın büyüklüğüne ve yönüne dikkat ediyor.",
+      "stem": "Koray'ın izlediği taşıtlardan hangisinin hareketi ivmesizdir?",
+      "options": [
+        "Kavşakta dönen otobüs",
+        "Yeşil ışıkta kalkan motosiklet",
+        "Düz rayda sabit süratle giden tren",
+        "Durağa yaklaşırken yavaşlayan tramvay"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "İvme, hızdaki değişimin süreye oranıdır; hızın büyüklüğü ya da yönü değişirse ivme vardır.",
+        "Kalkan motosikletin sürati artar, yavaşlayan tramvayınki azalır: ivmeleri vardır.",
+        "Kavşakta dönen otobüsün hızının yönü değişir: ivmesi vardır.",
+        "Düz rayda sabit süratle giden trenin hızı değişmez: ivmesi sıfırdır."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-hareket-ve-hareket-turleri-ornek-6",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Simge sınıfın sanal panosuna hareket türleri için kısa açıklama kartları hazırlıyor. “Titreşim” kartına uygun açıklamayı seçecek.",
+      "stem": "Simge “Titreşim” kartına hangi açıklamayı yazmalıdır?",
+      "options": [
+        "Cisim bir denge konumunun iki yanında gidip gelir.",
+        "Cisim bir eksen çevresinde döner.",
+        "Cismin bütün noktaları aynı yönde, eşit miktarda yer değiştirir.",
+        "Cismin sürati hiç değişmez."
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "Titreşimde cisim bir denge konumunun iki yanında gidip gelir: gitar teli, hoparlör zarı.",
+        "Eksen çevresinde dönmek dönme hareketidir; bütün noktaların eşit yer değiştirmesi ötelemedir.",
+        "Titreşen cismin sürati sürekli değişir: uç noktalarda durur, denge konumunda en büyüktür."
+      ],
+      "difficulty": 1
+    }
+  ]
+}

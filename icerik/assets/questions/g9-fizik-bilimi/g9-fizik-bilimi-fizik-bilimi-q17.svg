@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 788" width="880" height="788" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="880" height="788" fill="#FFFFFF"/>
+<text x="80" y="74.0" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">Kart</text>
+<text x="160" y="74.0" font-size="36" text-anchor="start" fill="#151B26" font-weight="700">Yapılan</text>
+<line x1="20" y1="108" x2="860" y2="108" stroke="#151B26" stroke-width="3"/>
+<text x="80" y="162.0" font-size="36" text-anchor="middle" fill="#151B26">K</text>
+<text x="160" y="162.0" font-size="36" text-anchor="start" fill="#151B26">Venüs'ün konumu her akşam gözle</text>
+<text x="160" y="206.0" font-size="36" text-anchor="start" fill="#151B26">izlenip çizilir.</text>
+<line x1="20" y1="240" x2="860" y2="240" stroke="#4A5464" stroke-width="1.5"/>
+<text x="80" y="294.0" font-size="36" text-anchor="middle" fill="#151B26">L</text>
+<text x="160" y="294.0" font-size="36" text-anchor="start" fill="#151B26">Sarkacın boyu değiştirilip salınım</text>
+<text x="160" y="338.0" font-size="36" text-anchor="start" fill="#151B26">süresi ölçülür.</text>
+<line x1="20" y1="372" x2="860" y2="372" stroke="#4A5464" stroke-width="1.5"/>
+<text x="80" y="426.0" font-size="36" text-anchor="middle" fill="#151B26">M</text>
+<text x="160" y="426.0" font-size="36" text-anchor="start" fill="#151B26">Şimşekle gök gürültüsü arasındaki</text>
+<text x="160" y="470.0" font-size="36" text-anchor="start" fill="#151B26">süre kronometreyle ölçülür.</text>
+<line x1="20" y1="504" x2="860" y2="504" stroke="#4A5464" stroke-width="1.5"/>
+<text x="80" y="558.0" font-size="36" text-anchor="middle" fill="#151B26">N</text>
+<text x="160" y="558.0" font-size="36" text-anchor="start" fill="#151B26">Isıtıcının gücü değiştirilip suyun</text>
+<text x="160" y="602.0" font-size="36" text-anchor="start" fill="#151B26">kaynama süresi ölçülür.</text>
+<line x1="20" y1="636" x2="860" y2="636" stroke="#4A5464" stroke-width="1.5"/>
+<text x="80" y="690.0" font-size="36" text-anchor="middle" fill="#151B26">P</text>
+<text x="160" y="690.0" font-size="36" text-anchor="start" fill="#151B26">Bulutların şekli gün boyu izlenip</text>
+<text x="160" y="734.0" font-size="36" text-anchor="start" fill="#151B26">fotoğraflanır.</text>
+<line x1="140" y1="20" x2="140" y2="768" stroke="#151B26" stroke-width="3"/>
+<rect x="20" y="20" width="840" height="748" fill="none" stroke="#151B26" stroke-width="3"/>
+</svg>

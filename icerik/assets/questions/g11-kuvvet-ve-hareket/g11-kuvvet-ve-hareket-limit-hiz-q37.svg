@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" width="900" height="380" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="380" fill="#FFFFFF"/>
+<circle cx="240.0" cy="80.0" r="48" fill="#F3D9A4" stroke="#151B26" stroke-width="3"/>
+<circle cx="620.0" cy="80.0" r="48" fill="#F3D9A4" stroke="#151B26" stroke-width="3"/>
+<text x="240.0" y="94.0" font-size="40" text-anchor="middle" fill="#151B26">K</text>
+<text x="620.0" y="94.0" font-size="40" text-anchor="middle" fill="#151B26">L</text>
+<line x1="240.0" y1="132.0" x2="240.0" y2="267.0" stroke="#0066E6" stroke-width="6" stroke-linecap="round"/>
+<polygon points="240.0,282.0 250.2,259.2 229.8,259.2" fill="#0066E6"/>
+<text x="258.0" y="221.0" font-size="40" text-anchor="start" fill="#0066E6">6 m/s</text>
+<line x1="620.0" y1="132.0" x2="620.0" y2="167.0" stroke="#0066E6" stroke-width="6" stroke-linecap="round"/>
+<polygon points="620.0,182.0 630.2,159.2 609.8,159.2" fill="#0066E6"/>
+<text x="638.0" y="171.0" font-size="40" text-anchor="start" fill="#0066E6">2 m/s</text>
+<text x="240.0" y="350.0" font-size="40" text-anchor="middle" fill="#151B26">27 kg</text>
+<text x="620.0" y="350.0" font-size="40" text-anchor="middle" fill="#151B26">?</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="900" height="340" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="340" fill="#FFFFFF"/>
+<rect x="270.0" y="90.0" width="240.0" height="220.0" rx="0" fill="#F6D48A" stroke="#151B26" stroke-width="3"/>
+<path d="M 270 40 L 270 310 L 510 310 L 510 40" fill="none" stroke="#151B26" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="390.0" cy="180.0" r="20" fill="#9AA3AF" stroke="#151B26" stroke-width="3"/>
+<line x1="390.0" y1="206.0" x2="390.0" y2="265.0" stroke="#0066E6" stroke-width="6" stroke-linecap="round"/>
+<polygon points="390.0,280.0 400.2,257.2 379.8,257.2" fill="#0066E6"/>
+<text x="408.0" y="257.0" font-size="40" text-anchor="start" fill="#0066E6"><tspan font-style="italic">v</tspan></text>
+<text x="545.0" y="220.0" font-size="40" text-anchor="start" fill="#151B26">bal</text>
+</svg>

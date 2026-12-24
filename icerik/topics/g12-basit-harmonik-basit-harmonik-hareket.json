@@ -1,0 +1,649 @@
+{
+  "id": "g12-basit-harmonik-basit-harmonik-hareket",
+  "title": "Basit Harmonik Hareket",
+  "reviewed": false,
+  "slides": [
+    {
+      "type": "title",
+      "title": "Basit Harmonik Hareket",
+      "subtitle": "Denge noktası çevresinde gidip gelme",
+      "image": "g12-basit-harmonik-salincak.jpg"
+    },
+    {
+      "type": "imageText",
+      "title": "Gidip gelen hareketler",
+      "image": "g12-basit-harmonik-suspansiyon.jpg",
+      "body": "Salıncak, sarkaçlı saat, aracın süspansiyon yayı, titreşen gitar teli: hepsi bir denge noktasının iki yanında gidip gelir.\n\nEşit zaman aralıklarında kendini tekrar eden harekete periyodik hareket, denge noktası çevresinde gidip gelmeye salınım denir.\n\nGeri çağırıcı kuvvet uzanımla doğru orantılı ve hep denge noktasına doğruysa salınım basit harmonik harekettir."
+    },
+    {
+      "type": "steps",
+      "title": "Salınımı anlatan kavramlar",
+      "steps": [
+        "**Denge noktası (O):** geri çağırıcı kuvvetin sıfır olduğu nokta; cisim burada durgun bırakılırsa durur.",
+        "**Uzanım (*x*):** cismin denge noktasına göre konumu; yönü + ya da − işaretiyle gösterilir.",
+        "**Genlik (*A*):** uzanımın en büyük değeri; cisim −*A* ile +*A* arasında gidip gelir.",
+        "**Periyot (*T*):** bir tam salınımın süresi (s).",
+        "**Frekans (*f*):** 1 s'deki tam salınım sayısı (Hz); *f* = 1 / *T*.",
+        "**Geri çağırıcı kuvvet (*F*):** cismi hep denge noktasına doğru çeken, uzanımla orantılı kuvvet."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Yay sarkacı",
+      "steps": [
+        "Yay gerilince cismi geri çeker.",
+        "Yay sıkışınca cismi geri iter.",
+        "Kuvvet hep denge noktasına doğrudur: *F* = −*k*·*x*."
+      ],
+      "webScene": {
+        "scene": "springRestoring",
+        "beats": [
+          {
+            "phase": "ger",
+            "caption": "Yay gerilince cismi geri çeker."
+          },
+          {
+            "phase": "sikis",
+            "caption": "Yay sıkışınca cismi geri iter."
+          },
+          {
+            "phase": "denge",
+            "caption": "Kuvvet hep denge noktasına doğrudur: *F* = −*k*·*x*."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Basit sarkaç",
+      "steps": [
+        "Ağırlığın ipe dik bileşeni cismi denge noktasına çeker."
+      ],
+      "webScene": {
+        "scene": "pendulumForce",
+        "beats": [
+          {
+            "phase": "bilesen",
+            "caption": "Ağırlığın ipe dik bileşeni cismi denge noktasına çeker."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: düzgün çembersel hareket",
+      "recallFrom": [
+        "g12-cembersel-hareket-duzgun-cembersel-hareket"
+      ],
+      "steps": [
+        "Düzgün çembersel harekette sürat sabittir; hız çembere teğettir ve yönü sürekli değişir.",
+        "Periyot (*T*) bir tam turun süresi, frekans 1 s'deki tur sayısıdır: *f* = 1 / *T*.",
+        "Açısal hız *ω* = 2π / *T* = 2π·*f*; çizgisel hız *v* = *ω*·*r*.",
+        "Merkezcil ivme her an merkeze doğrudur: *a*ₘ = *ω*²·*r*."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Çemberden salınıma",
+      "steps": [
+        "Çemberde sabit süratle dönen noktanın çap üzerindeki gölgesi basit harmonik hareket yapar.",
+        "Bir tam tur, salınımın bir periyoduna eşittir."
+      ],
+      "webScene": {
+        "scene": "circleProjection",
+        "beats": [
+          {
+            "phase": "izdusum",
+            "caption": "Çemberde sabit süratle dönen noktanın çap üzerindeki gölgesi basit harmonik hareket yapar."
+          },
+          {
+            "phase": "grafik",
+            "caption": "Bir tam tur, salınımın bir periyoduna eşittir."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "formula",
+      "title": "İvme, kuvvet ve hız bağıntıları",
+      "formula": "*a* = −*ω*²·*x*",
+      "notes": [
+        "*ω*: açısal hız (rad/s)",
+        "*x*: uzanım (m)",
+        "*ω* = 2π / *T* = 2π·*f*",
+        "Geri çağırıcı kuvvet *F* = *m*·*a*; yay sarkacında *F* = −*k*·*x* (*k*: yay sabiti, N/m).",
+        "*v* = *ω*·√(*A*² − *x*²): sürat dengede en büyük, *v*ₘₐₓ = *ω*·*A*",
+        "*a*ₘₐₓ = *ω*²·*A*: ivme uçlarda en büyük; eksi işaret, ivmenin hep dengeye doğru olduğunu gösterir."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Konuma göre hız ve ivme",
+      "steps": [
+        "Denge noktasında sürat en büyük, ivme sıfırdır.",
+        "Uç noktalarda sürat sıfır, ivme en büyüktür.",
+        "İvme ve kuvvet hep dengeye doğrudur."
+      ],
+      "webScene": {
+        "scene": "shmArrows",
+        "beats": [
+          {
+            "phase": "denge",
+            "caption": "Denge noktasında sürat en büyük, ivme sıfırdır."
+          },
+          {
+            "phase": "uc",
+            "caption": "Uç noktalarda sürat sıfır, ivme en büyüktür."
+          },
+          {
+            "phase": "yon",
+            "caption": "İvme ve kuvvet hep dengeye doğrudur."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Konum, hız ve ivme grafikleri",
+      "steps": [
+        "Grafikler her *T* sürede kendini tekrarlar; ivme ile konum hep zıt işaretlidir."
+      ],
+      "webScene": {
+        "scene": "shmGraphs",
+        "beats": [
+          {
+            "phase": "ucu",
+            "caption": "Grafikler her *T* sürede kendini tekrarlar; ivme ile konum hep zıt işaretlidir."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Yay sarkacının periyodu neye bağlı?",
+      "steps": [
+        "Kütle 4 katına çıkınca periyot 2 katına çıkar.",
+        "Yay 4 kat sertleşince periyot yarıya iner.",
+        "Genlik periyodu değiştirmez."
+      ],
+      "webScene": {
+        "scene": "springFactors",
+        "beats": [
+          {
+            "phase": "kutle",
+            "caption": "Kütle 4 katına çıkınca periyot 2 katına çıkar."
+          },
+          {
+            "phase": "sertlik",
+            "caption": "Yay 4 kat sertleşince periyot yarıya iner."
+          },
+          {
+            "phase": "genlik",
+            "caption": "Genlik periyodu değiştirmez."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "formula",
+      "title": "Yay sarkacının periyodu",
+      "formula": "*T* = 2π·√(*m* / *k*)",
+      "notes": [
+        "*T*: periyot (s)",
+        "*m*: cismin kütlesi (kg)",
+        "*k*: yay sabiti (N/m)",
+        "Genliğe ve *g*'ye bağlı değildir; yay yatay da olsa düşey de olsa aynıdır.",
+        "Kütle 4 katına çıkarsa periyot 2 katına çıkar."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Seri ve paralel bağlı yaylar",
+      "steps": [
+        "Seri bağlı yaylar yumuşar: 1/*k* = 1/*k*₁ + 1/*k*₂. Periyot büyür.",
+        "Paralel bağlı yaylar sertleşir: *k* = *k*₁ + *k*₂. Periyot küçülür."
+      ],
+      "webScene": {
+        "scene": "springCombos",
+        "beats": [
+          {
+            "phase": "seri",
+            "caption": "Seri bağlı yaylar yumuşar: 1/*k* = 1/*k*₁ + 1/*k*₂. Periyot büyür."
+          },
+          {
+            "phase": "paralel",
+            "caption": "Paralel bağlı yaylar sertleşir: *k* = *k*₁ + *k*₂. Periyot küçülür."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Basit sarkacın periyodu neye bağlı?",
+      "steps": [
+        "İp 4 katına uzayınca periyot 2 katına çıkar.",
+        "Kütle periyodu değiştirmez.",
+        "Küçük açılarda genlik de periyodu değiştirmez."
+      ],
+      "webScene": {
+        "scene": "pendulumFactors",
+        "beats": [
+          {
+            "phase": "boy",
+            "caption": "İp 4 katına uzayınca periyot 2 katına çıkar."
+          },
+          {
+            "phase": "kutle",
+            "caption": "Kütle periyodu değiştirmez."
+          },
+          {
+            "phase": "genlik",
+            "caption": "Küçük açılarda genlik de periyodu değiştirmez."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "formula",
+      "title": "Basit sarkacın periyodu",
+      "formula": "*T* = 2π·√(*L* / *g*)",
+      "notes": [
+        "*L*: ip uzunluğu (m)",
+        "*g*: yer çekimi ivmesi (m/s²)",
+        "Kütleye ve küçük genliğe bağlı değildir.",
+        "Küçük açılarda (yaklaşık 10°'ye kadar) geçerlidir.",
+        "İp 4 katına uzarsa periyot 2 katına çıkar; *g*'nin küçük olduğu Ay'da periyot büyür."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Salınımda enerji",
+      "formula": "*E* = ½·*k*·*A*²",
+      "notes": [
+        "*E*: yay sarkacının toplam mekanik enerjisi (J); sürtünme yoksa değişmez.",
+        "Uçlarda: enerjinin tamamı yayda, esneklik potansiyel enerjisidir.",
+        "Dengede: enerjinin tamamı kinetiktir, ½·*m*·*v*ₘₐₓ².",
+        "Genlik 2 katına çıkarsa enerji 4 katına çıkar.",
+        "Gerçekte sürtünme genliği yavaş yavaş küçültür: sönümlü salınım."
+      ],
+      "beyondProgram": true
+    },
+    {
+      "type": "imageText",
+      "title": "Sarkaçlı saat",
+      "image": "g12-basit-harmonik-saat.jpg",
+      "body": "Sarkaçlı saat, sarkacın periyodunun sabit olmasından yararlanır: dişliler her salınımda bir adım ilerler. Sarkaçlı saati 1656'da Christiaan Huygens tasarladı.\n\nSaat geri kalıyorsa periyot gereğinden uzundur: sarkacın ağırlığı yukarı alınıp boyu kısaltılır, saat hızlanır."
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: ritim ustası",
+      "lead": "Hesapla, ayarla, bırak.",
+      "steps": [
+        "**Hangisi?** Kuvvetin, hızın ve ivmenin nerede büyük olduğunu seçin.",
+        "**En hızlı an:** dengeden geçiş süratini bulun.",
+        "**Yayları bağla:** iki yayla istenen ritmi tutturun."
+      ],
+      "webSim": {
+        "simulation": "harmonicGame",
+        "start": {}
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Basit harmonik hareket yapan cisim, düzgün çembersel hareketin bir çap üzerindeki izdüşümü gibi hareket eder.",
+        "*f* = 1 / *T*, *ω* = 2π / *T*; ivme uzanımla orantılı ve hep dengeye doğru: *a* = −*ω*²·*x*",
+        "Sürat dengede en büyük (*ω*·*A*), uçlarda sıfır; kuvvet ve ivme uçlarda en büyük (*ω*²·*A*).",
+        "Konum–zaman grafiği kendini her *T* sürede tekrarlar; tepesi genliği verir.",
+        "Yay sarkacı *T* = 2π·√(*m* / *k*), basit sarkaç *T* = 2π·√(*L* / *g*); genlik periyodu değiştirmez.",
+        "Seri yaylarda 1 / *k*ₑ = 1 / *k*₁ + 1 / *k*₂, paralel yaylarda *k*ₑ = *k*₁ + *k*₂."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "g12-basit-harmonik-basit-harmonik-hareket-ornek-1",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Yusuf, tavana asılı yaylı bir oyuncağı biraz aşağı çekip bırakıyor. Kronometreyle oyuncağın 10 s'de 20 tam salınım yaptığını sayıyor.",
+      "stem": "Oyuncağın periyodu ve frekansı nedir?",
+      "options": [
+        "0,25 s ve 4 Hz",
+        "0,5 s ve 2 Hz",
+        "1 s ve 1 Hz",
+        "2 s ve 0,5 Hz"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Periyot bir tam salınımın süresidir: *T* = *t* / *n* = 10 s / 20 = 0,5 s",
+        "*f* = 1 / *T* = 1 / 0,5 s = 2 Hz",
+        "Sağlama: 2 Hz · 10 s = 20 salınım. Süreyi salınım sayısına bölmek periyodu, salınım sayısını süreye bölmek frekansı verir."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g12-basit-harmonik-basit-harmonik-hareket-ornek-2",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Zeynep, lunaparktaki dönme dolabı izliyor. Dolap düzgün dönüyor ve bir turu 60 s'de tamamlıyor. Güneş ışınlarının yere dik geldiği varsayılırsa kabinlerden birinin gölgesi zeminde ileri geri gidip gelir.",
+      "stem": "Gölgenin hareketiyle ilgili aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Gölgenin periyodu 30 s'dir.",
+        "Gölge, hareketinin uç noktalarında en hızlıdır.",
+        "Gölgenin ivmesi, gölge dolabın merkezinin tam altından geçerken en büyüktür.",
+        "Gölgenin genliği dolabın yarıçapına eşittir."
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "Gölge, düzgün çembersel hareketin yatay çap üzerindeki izdüşümüdür: basit harmonik hareket yapar.",
+        "Kabin bir tur attığında gölge bir tam salınım yapar: *T* = 60 s. 30 s yalnızca yarım salınımdır.",
+        "Uç noktalarda gölgenin sürati sıfır, ivmesi en büyüktür; merkezin altında sürati en büyük, ivmesi sıfırdır.",
+        "Gölge, merkezin altından en çok bir yarıçap kadar uzaklaşır: genlik yarıçapa eşittir."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g12-basit-harmonik-basit-harmonik-hareket-ornek-3",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Mina, simülasyonda sürtünmesiz yatay düzlemde yaya bağlı bir cismi salındırıyor ve cismin denge noktasına göre konumunu zamana karşı çizdiriyor.",
+      "stem": "Cismin ivmesinin en büyük değeri kaç m/s²'dir? (π = 3)",
+      "options": [
+        "1",
+        "5",
+        "10",
+        "20"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Grafikten genlik *A* = 0,2 m, periyot *T* = 1,2 s okunur (tepe ile çukur arası 0,4 m, genliğin iki katıdır).",
+        "*ω* = 2π / *T* = 2 · 3 / 1,2 s = 5 rad/s",
+        "İvme uç noktalarda en büyüktür: *a*ₘₐₓ = *ω*²·*A* = (5 rad/s)² · 0,2 m",
+        "*a*ₘₐₓ = 5 m/s²"
+      ],
+      "difficulty": 2,
+      "graph": {
+        "kind": "line",
+        "xLabel": "Zaman (s)",
+        "yLabel": "Konum (m)",
+        "series": [
+          {
+            "name": "*x*",
+            "points": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.05,
+                0.0518
+              ],
+              [
+                0.1,
+                0.1
+              ],
+              [
+                0.15,
+                0.1414
+              ],
+              [
+                0.2,
+                0.1732
+              ],
+              [
+                0.25,
+                0.1932
+              ],
+              [
+                0.3,
+                0.2
+              ],
+              [
+                0.35,
+                0.1932
+              ],
+              [
+                0.4,
+                0.1732
+              ],
+              [
+                0.45,
+                0.1414
+              ],
+              [
+                0.5,
+                0.1
+              ],
+              [
+                0.55,
+                0.0518
+              ],
+              [
+                0.6,
+                0.0
+              ],
+              [
+                0.65,
+                -0.0518
+              ],
+              [
+                0.7,
+                -0.1
+              ],
+              [
+                0.75,
+                -0.1414
+              ],
+              [
+                0.8,
+                -0.1732
+              ],
+              [
+                0.85,
+                -0.1932
+              ],
+              [
+                0.9,
+                -0.2
+              ],
+              [
+                0.95,
+                -0.1932
+              ],
+              [
+                1.0,
+                -0.1732
+              ],
+              [
+                1.05,
+                -0.1414
+              ],
+              [
+                1.1,
+                -0.1
+              ],
+              [
+                1.15,
+                -0.0518
+              ],
+              [
+                1.2,
+                0.0
+              ],
+              [
+                1.25,
+                0.0518
+              ],
+              [
+                1.3,
+                0.1
+              ],
+              [
+                1.35,
+                0.1414
+              ],
+              [
+                1.4,
+                0.1732
+              ],
+              [
+                1.45,
+                0.1932
+              ],
+              [
+                1.5,
+                0.2
+              ],
+              [
+                1.55,
+                0.1932
+              ],
+              [
+                1.6,
+                0.1732
+              ],
+              [
+                1.65,
+                0.1414
+              ],
+              [
+                1.7,
+                0.1
+              ],
+              [
+                1.75,
+                0.0518
+              ],
+              [
+                1.8,
+                0.0
+              ],
+              [
+                1.85,
+                -0.0518
+              ],
+              [
+                1.9,
+                -0.1
+              ],
+              [
+                1.95,
+                -0.1414
+              ],
+              [
+                2.0,
+                -0.1732
+              ],
+              [
+                2.05,
+                -0.1932
+              ],
+              [
+                2.1,
+                -0.2
+              ],
+              [
+                2.15,
+                -0.1932
+              ],
+              [
+                2.2,
+                -0.1732
+              ],
+              [
+                2.25,
+                -0.1414
+              ],
+              [
+                2.3,
+                -0.1
+              ],
+              [
+                2.35,
+                -0.0518
+              ],
+              [
+                2.4,
+                0.0
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false,
+        "xStep": 0.3,
+        "yStep": 0.1
+      }
+    },
+    {
+      "id": "g12-basit-harmonik-basit-harmonik-hareket-ornek-4",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Can, sürtünmesi önemsenmeyen bir hava rayında 0,5 kg kütleli kızağı yay sabiti 50 N/m olan bir yaya bağlıyor. Kızağı denge noktasından 10 cm çekip serbest bırakıyor.",
+      "stem": "Kızak denge noktasından 6 cm uzaktan geçerken sürati kaç m/s'dir?",
+      "options": [
+        "0,4",
+        "0,6",
+        "0,8",
+        "1"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "*ω* = 2π / *T* ve *T* = 2π·√(*m* / *k*) olduğundan *ω* = √(*k* / *m*) = √(50 / 0,5) = 10 rad/s",
+        "Genlik *A* = 10 cm = 0,1 m, uzanım *x* = 6 cm = 0,06 m",
+        "*v* = *ω*·√(*A*² − *x*²) = 10 · √(0,01 − 0,0036) = 10 · √0,0064",
+        "*v* = 10 rad/s · 0,08 m = 0,8 m/s"
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "g12-basit-harmonik-basit-harmonik-hareket-ornek-5",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Selin, okulun bilim şenliği için bir basit sarkaç kuruyor. Ziyaretçiler salınımları rahat saysın diye sarkacın bir tam salınımının 3 s sürmesini istiyor.",
+      "stem": "Selin ipin uzunluğunu kaç m yapmalıdır? (*g* = 10 m/s², π = 3)",
+      "options": [
+        "2,5",
+        "5",
+        "10",
+        "40"
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "*T* = 2π·√(*L* / *g*) → 3 s = 2 · 3 · √(*L* / 10)",
+        "√(*L* / 10) = 0,5 → *L* / 10 = 0,25",
+        "*L* = 2,5 m"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g12-basit-harmonik-basit-harmonik-hareket-ornek-6",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Ozan, bir yayın ucuna 200 g'lık bir cisim asıp salındırıyor ve periyodu ölçüyor. Sonra bu yayla özdeş dört yayı yan yana (paralel) bağlayıp ucuna 1800 g'lık bir cisim asıyor.",
+      "stem": "İkinci düzeneğin periyodu, birincininkinin kaç katıdır?",
+      "options": [
+        "2/3",
+        "1",
+        "3/2",
+        "9/4"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Özdeş dört yay paralel: *k*ₑ = 4·*k*",
+        "Kütle 1800 g / 200 g = 9 katına çıktı.",
+        "*T* = 2π·√(*m* / *k*): *T*₂ / *T*₁ = √(9 / 4)",
+        "*T*₂ / *T*₁ = 3 / 2"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

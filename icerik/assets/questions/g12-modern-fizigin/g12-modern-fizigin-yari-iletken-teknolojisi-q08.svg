@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="440" fill="#FFFFFF"/>
+<line x1="170" y1="130" x2="360" y2="130" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="540" y1="130" x2="730" y2="130" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<path d="M 360 130 L 375 110 L 405 150 L 435 110 L 465 150 L 495 110 L 525 150 L 540 130" stroke="#151B26" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="170" y1="400" x2="730" y2="400" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="170" y1="130" x2="170" y2="256" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="170" y1="274" x2="170" y2="400" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="136" y1="256" x2="204" y2="256" stroke="#151B26" stroke-width="4" stroke-linecap="butt"/>
+<line x1="153" y1="274" x2="187" y2="274" stroke="#151B26" stroke-width="10" stroke-linecap="butt"/>
+<text x="122" y="250" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">+</text>
+<line x1="730" y1="130" x2="730" y2="243" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="730" y1="287" x2="730" y2="400" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<polygon points="706,243 754,243 730,287" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<line x1="706" y1="287" x2="754" y2="287" stroke="#151B26" stroke-width="5" stroke-linecap="butt"/>
+<line x1="766" y1="251" x2="804.4" y2="224.9" stroke="#A65A00" stroke-width="3" stroke-linecap="round"/><polygon points="816,217 808.8,231.2 800.1,218.5" fill="#A65A00" stroke="none" stroke-width="0"/>
+<line x1="766" y1="279" x2="804.4" y2="252.9" stroke="#A65A00" stroke-width="3" stroke-linecap="round"/><polygon points="816,245 808.8,259.2 800.1,246.5" fill="#A65A00" stroke="none" stroke-width="0"/>
+<text x="450" y="85" font-size="36" text-anchor="middle" fill="#151B26">Direnç</text>
+<text x="220" y="277" font-size="36" text-anchor="start" fill="#151B26">Pil</text>
+<text x="690" y="277" font-size="36" text-anchor="end" fill="#151B26">LED</text>
+</svg>

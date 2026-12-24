@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="520" fill="#FFFFFF"/>
+<rect x="200.0" y="275.7" width="120" height="154.3" fill="#0066E6" fill-opacity="0.15"/>
+<line x1="200.0" y1="275.7" x2="320.0" y2="275.7" stroke="#0066E6" stroke-width="3"/>
+<line x1="200.0" y1="70.0" x2="200.0" y2="430.0" stroke="#151B26" stroke-width="4"/>
+<line x1="320.0" y1="70.0" x2="320.0" y2="430.0" stroke="#151B26" stroke-width="4"/>
+<line x1="180.0" y1="430.0" x2="340.0" y2="430.0" stroke="#151B26" stroke-width="4"/>
+<line x1="200.0" y1="378.6" x2="230.0" y2="378.6" stroke="#151B26" stroke-width="2.5"/>
+<text x="188.0" y="391.6" font-size="36" text-anchor="end" fill="#4A5464" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">10</text>
+<line x1="200.0" y1="327.1" x2="230.0" y2="327.1" stroke="#151B26" stroke-width="2.5"/>
+<text x="188.0" y="340.1" font-size="36" text-anchor="end" fill="#4A5464" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">20</text>
+<line x1="200.0" y1="275.7" x2="230.0" y2="275.7" stroke="#151B26" stroke-width="2.5"/>
+<text x="188.0" y="288.7" font-size="36" text-anchor="end" fill="#4A5464" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">30</text>
+<line x1="200.0" y1="224.3" x2="230.0" y2="224.3" stroke="#151B26" stroke-width="2.5"/>
+<text x="188.0" y="237.3" font-size="36" text-anchor="end" fill="#4A5464" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">40</text>
+<line x1="200.0" y1="172.9" x2="230.0" y2="172.9" stroke="#151B26" stroke-width="2.5"/>
+<text x="188.0" y="185.9" font-size="36" text-anchor="end" fill="#4A5464" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">50</text>
+<line x1="200.0" y1="121.4" x2="230.0" y2="121.4" stroke="#151B26" stroke-width="2.5"/>
+<text x="188.0" y="134.4" font-size="36" text-anchor="end" fill="#4A5464" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">60</text>
+<text x="260.0" y="492.0" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke" font-weight="700">Taştan önce</text>
+<rect x="580.0" y="172.9" width="120" height="257.1" fill="#0066E6" fill-opacity="0.15"/>
+<line x1="580.0" y1="172.9" x2="700.0" y2="172.9" stroke="#0066E6" stroke-width="3"/>
+<ellipse cx="640" cy="400" rx="40" ry="26" fill="#676B71" stroke="#151B26" stroke-width="3"/>
+<line x1="580.0" y1="70.0" x2="580.0" y2="430.0" stroke="#151B26" stroke-width="4"/>
+<line x1="700.0" y1="70.0" x2="700.0" y2="430.0" stroke="#151B26" stroke-width="4"/>
+<line x1="560.0" y1="430.0" x2="720.0" y2="430.0" stroke="#151B26" stroke-width="4"/>
+<line x1="580.0" y1="378.6" x2="610.0" y2="378.6" stroke="#151B26" stroke-width="2.5"/>
+<text x="568.0" y="391.6" font-size="36" text-anchor="end" fill="#4A5464" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">10</text>
+<line x1="580.0" y1="327.1" x2="610.0" y2="327.1" stroke="#151B26" stroke-width="2.5"/>
+<text x="568.0" y="340.1" font-size="36" text-anchor="end" fill="#4A5464" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">20</text>
+<line x1="580.0" y1="275.7" x2="610.0" y2="275.7" stroke="#151B26" stroke-width="2.5"/>
+<text x="568.0" y="288.7" font-size="36" text-anchor="end" fill="#4A5464" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">30</text>
+<line x1="580.0" y1="224.3" x2="610.0" y2="224.3" stroke="#151B26" stroke-width="2.5"/>
+<text x="568.0" y="237.3" font-size="36" text-anchor="end" fill="#4A5464" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">40</text>
+<line x1="580.0" y1="172.9" x2="610.0" y2="172.9" stroke="#151B26" stroke-width="2.5"/>
+<text x="568.0" y="185.9" font-size="36" text-anchor="end" fill="#4A5464" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">50</text>
+<line x1="580.0" y1="121.4" x2="610.0" y2="121.4" stroke="#151B26" stroke-width="2.5"/>
+<text x="568.0" y="134.4" font-size="36" text-anchor="end" fill="#4A5464" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">60</text>
+<text x="640.0" y="492.0" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke" font-weight="700">Taş içinde</text>
+<text x="450.0" y="50.0" font-size="38" text-anchor="middle" fill="#4A5464" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">mL</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 481" width="900" height="481" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="481" fill="#FFFFFF"/>
+<text x="190.0" y="128.8" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">Pil</text>
+<text x="510.0" y="83.2" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">Yüzeyden</text>
+<text x="510.0" y="128.8" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">yansıyan</text>
+<text x="510.0" y="174.4" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">ışık (%)</text>
+<text x="770.0" y="106.0" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">Akım</text>
+<text x="770.0" y="151.6" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">(mA)</text>
+<line x1="20" y1="201.0" x2="880" y2="201.0" stroke="#151B26" stroke-width="3" stroke-linecap="butt"/>
+<text x="190.0" y="254.2" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">K (düz</text>
+<text x="190.0" y="299.8" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">yüzey)</text>
+<text x="510.0" y="277.0" font-size="38" text-anchor="middle" fill="#151B26">30</text>
+<text x="770.0" y="277.0" font-size="38" text-anchor="middle" fill="#151B26">60</text>
+<line x1="20" y1="326.4" x2="880" y2="326.4" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="190.0" y="379.6" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">L (nano yapılı</text>
+<text x="190.0" y="425.2" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">yüzey)</text>
+<text x="510.0" y="402.4" font-size="38" text-anchor="middle" fill="#151B26">5</text>
+<text x="770.0" y="402.4" font-size="38" text-anchor="middle" fill="#151B26">80</text>
+<line x1="360" y1="30" x2="360" y2="451.8" stroke="#151B26" stroke-width="3" stroke-linecap="butt"/>
+<line x1="660" y1="30" x2="660" y2="451.8" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<rect x="20" y="30" width="860" height="421.8" rx="0" fill="none" stroke="#151B26" stroke-width="3"/>
+</svg>

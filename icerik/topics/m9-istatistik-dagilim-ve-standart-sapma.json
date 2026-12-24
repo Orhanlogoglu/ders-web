@@ -1,0 +1,197 @@
+{
+  "id": "m9-istatistik-dagilim-ve-standart-sapma",
+  "title": "Veri Dağılımı ve Standart Sapma",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Veri Dağılımı ve Standart Sapma",
+      "subtitle": "Aritmetik ortalama, ortanca, tepe değer ve yayılım"
+    },
+    {
+      "type": "imageText",
+      "title": "Ortalama aynı ama dağılım neden farklı?",
+      "image": "m9-istatistiksel-arastirma-veri-dagilimi-sapma.png",
+      "body": "A ve B sınıflarının sınav ortalaması 70 olabilir; ancak A sınıfındaki notlar 70 çevresinde toplanırken B sınıfında 40 ile 100 arasına yayılmıştır. Bu yayılımı ölçen temel büyüklük standart sapmadır (σ veya *s*)."
+    },
+    {
+      "type": "formula",
+      "title": "Aritmetik ortalama ve açıklık",
+      "formula": "x̄ = (x₁ + x₂ + … + xₙ) / n   |   Açıklık = En büyük − En küçük",
+      "notes": [
+        "Standart sapma küçükse veriler ortalamaya yakın (homojen/tutarlı), büyükse dağınıktır.",
+        "Tüm veriler eşitse standart sapma 0 olur."
+      ]
+    },
+    {
+      "type": "quickCheck",
+      "title": "Hızlı yoklama: standart sapması 0 olan veri",
+      "question": "{8, 8, 8, 8, 8} veri grubunun standart sapması kaçtır?",
+      "options": [
+        "8",
+        "5",
+        "1",
+        "0"
+      ],
+      "answerIndex": 3,
+      "explanation": "Tüm veriler ortalamaya (8) eşit olduğundan ortalamadan sapma yoktur → standart sapma 0."
+    },
+    {
+      "type": "graph",
+      "title": "Grafik: B sınıfı notlarının ortalamadan sapmaları",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Öğrenci sırası",
+        "yLabel": "Sınav notu",
+        "series": [
+          {
+            "name": "B sınıfı notları",
+            "points": [
+              [
+                1,
+                40
+              ],
+              [
+                2,
+                55
+              ],
+              [
+                3,
+                70
+              ],
+              [
+                4,
+                85
+              ],
+              [
+                5,
+                100
+              ]
+            ]
+          }
+        ],
+        "note": "Notlar 40'tan 100'e geniş bir aralıkta yayıldığı için standart sapma büyüktür."
+      }
+    },
+    {
+      "type": "quickCheck",
+      "title": "Düşündüren soru: ortanca (medyan) ve uç değer",
+      "question": "{10, 12, 14, 16, 100} veri grubunda 100 uç değeri en çok hangi ölçüyü etkiler?",
+      "options": [
+        "Ortanca (medyan)",
+        "Aritmetik ortalama",
+        "Tepe değer (mod)",
+        "Hiçbirini"
+      ],
+      "answerIndex": 1,
+      "explanation": "Ortanca hâlâ 14'tür; ancak aritmetik ortalama 100 yüzünden 30,4'e sıçrar."
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Merkezî eğilim ölçüleri: aritmetik ortalama, ortanca (medyan) ve tepe değer (mod).",
+        "Yayılım ölçüleri: açıklık ve standart sapma.",
+        "Küçük standart sapma daha tutarlı ve homojen bir dağılımı gösterir."
+      ]
+    },
+    {
+      "type": "title",
+      "title": "Yazılı Soruları",
+      "subtitle": "Açık uçlu pekiştirme ve değerlendirme soruları"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 1",
+      "difficulty": "standard",
+      "question": "{4, 6, 8, 10, 12} veri grubunun aritmetik ortalamasını, ortancasını ve açıklığını bulunuz.",
+      "image": "m9-istatistiksel-arastirma-veri-dagilimi-sapma.png",
+      "solution": [
+        "Ortalama: (4 + 6 + 8 + 10 + 12) / 5 = 40 / 5 = 8.",
+        "Ortanca (sıralı ortadaki değer): 8.",
+        "Açıklık: 12 − 4 = 8."
+      ],
+      "answer": "Ortalama = 8, Ortanca = 8, Açıklık = 8"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 2",
+      "difficulty": "medium",
+      "question": "Bir okul takımına seçilecek iki okçunun son 5 atış ortalaması eşittir (9 puan). 1. okçunun standart sapması 0,4, 2. okçunun standart sapması 2,1'dir. Tutarlı performans için hangi okçu seçilmelidir? Neden?",
+      "solution": [
+        "Ortalamaları eşit olduğundan tutarlılığı belirleyen ölçü standart sapmadır.",
+        "1. okçunun standart sapması daha küçük (0,4 < 2,1) olduğu için atışları 9 puan çevresinde toplanmıştır."
+      ],
+      "answer": "1. okçu (standart sapması daha küçük olduğu için daha tutarlı)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "m9-ist2-q1",
+      "kind": "example",
+      "story": "Bir veri grubunun ortancası bulunuyor.",
+      "stem": "{3, 9, 5, 11, 7} veri grubunun ortancası (medyanı) kaçtır?",
+      "options": [
+        "5",
+        "7",
+        "9",
+        "11"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sıralı: 3, 5, 7, 9, 11 → ortadaki 7.",
+      "solutionSteps": [
+        "Küçükten büyüğe sıralayınca 3. terim 7'dir."
+      ]
+    },
+    {
+      "id": "m9-ist2-q2",
+      "kind": "example",
+      "story": "Tepe değer (mod) belirleniyor.",
+      "stem": "{2, 4, 4, 6, 7, 4, 9} veri grubunun tepe değeri (modu) kaçtır?",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "7"
+      ],
+      "answerIndex": 1,
+      "explanation": "En çok tekrar eden (3 kez) değer 4'tür.",
+      "solutionSteps": [
+        "Mod = 4."
+      ]
+    },
+    {
+      "id": "m9-ist2-q3",
+      "kind": "example",
+      "story": "İki sınıfın sınav tutarlılığı kıyaslanıyor.",
+      "stem": "Aynı ortalamaya sahip iki sınıftan hangisi daha homojen (tutarlı) dağılıma sahiptir?",
+      "options": [
+        "Standart sapması büyük olan",
+        "Standart sapması küçük olan",
+        "Açıklığı büyük olan",
+        "Veri sayısı az olan"
+      ],
+      "answerIndex": 1,
+      "explanation": "Küçük standart sapma verilerin ortalamaya yakın toplandığını gösterir.",
+      "solutionSteps": [
+        "Küçük standart sapma = yüksek tutarlılık."
+      ]
+    },
+    {
+      "id": "m9-ist2-q4",
+      "kind": "example",
+      "story": "Açıklık hesaplanıyor.",
+      "stem": "{15, 22, 18, 35, 11} veri grubunun açıklığı kaçtır?",
+      "options": [
+        "20",
+        "24",
+        "17",
+        "15"
+      ],
+      "answerIndex": 1,
+      "explanation": "35 − 11 = 24.",
+      "solutionSteps": [
+        "En büyük (35) − En küçük (11) = 24."
+      ]
+    }
+  ]
+}

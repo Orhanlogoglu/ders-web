@@ -1,0 +1,195 @@
+{
+  "konu": "g12-enerji-yay-sabiti",
+  "sorular": [
+    {
+      "id": "g12-enerji-yay-sabiti-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:hooke-yasasi"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.12.2.2"
+      ],
+      "verified": true,
+      "stem": "Bir yaya 4 N uygulandığında 2 cm, 10 N uygulandığında 5 cm uzuyor. (a) İki ölçüm için yay sabitini bulun. (b) 7 N'da uzama kaç cm olur? (c) Kuvvet–uzama grafiğinin biçimini açıklayın.",
+      "ornekYanit": "(a) 4 / 0,02 = 200 N/m, 10 / 0,05 = 200 N/m. (b) *x* = 7 / 200 = 0,035 m = 3,5 cm. (c) Kuvvet uzamayla doğru orantılı olduğundan grafik başlangıçtan geçen bir doğrudur; eğimi yay sabitidir.",
+      "puanlama": [
+        {
+          "olcut": "Yay sabitini 200 N/m bulur.",
+          "puan": 2
+        },
+        {
+          "olcut": "Uzamayı 3,5 cm bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Grafiğin başlangıçtan geçen doğru olduğunu yazar.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "7/200*100",
+        "expected": 3.5
+      }
+    },
+    {
+      "id": "g12-enerji-yay-sabiti-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:yaylarin-baglanmasi"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.12.2.1"
+      ],
+      "verified": true,
+      "stem": "Yay sabiti 120 N/m olan özdeş iki yay var. (a) Yaylar paralel bağlanırsa eşdeğer yay sabiti kaç olur? (b) Seri bağlanırsa kaç olur? (c) İki bağlamaya da 12 N'luk yük asılırsa uzamaları karşılaştırın.",
+      "ornekYanit": "(a) 120 + 120 = 240 N/m. (b) 1/*k* = 1/120 + 1/120, *k* = 60 N/m. (c) Paralelde 12 / 240 = 0,05 m = 5 cm, seride 12 / 60 = 0,2 m = 20 cm; seri bağlama 4 kat fazla uzar.",
+      "puanlama": [
+        {
+          "olcut": "Paralel için 240 N/m bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Seri için 60 N/m bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Uzamaları 5 cm ve 20 cm bulup karşılaştırır.",
+          "puan": 2
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "(12/60)/(12/240)",
+        "expected": 4
+      }
+    },
+    {
+      "id": "g12-enerji-yay-sabiti-au3",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:yayin-kuvveti"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.12.2.2"
+      ],
+      "verified": true,
+      "stem": "Bir öğrenci dinamometre yapmak için elindeki yayı kullanacaktır. Yayı ölçekli bir dinamometreye dönüştürmek için izlemesi gereken adımları ve ölçeğin neden eşit aralıklı olacağını açıklayın.",
+      "ornekYanit": "Yay düşey asılır, yük yokken ibrenin yeri 0 olarak işaretlenir. Bilinen bir ağırlık (örneğin 1 N) asılıp yeni yer işaretlenir. Aralıklar eşit bölünerek ölçek uzatılır. Uzama kuvvetle doğru orantılı olduğundan (*F* = *k*·*x*) eşit kuvvet artışları eşit uzama verir. Esneklik sınırı aşılmamalıdır.",
+      "puanlama": [
+        {
+          "olcut": "Yüksüz konumu sıfır işaretler.",
+          "puan": 1
+        },
+        {
+          "olcut": "Bilinen ağırlıkla ölçekler.",
+          "puan": 1
+        },
+        {
+          "olcut": "Eşit aralığı *F* = *k*·*x* ile açıklar.",
+          "puan": 2
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g12-enerji-yay-sabiti-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g12-enerji-yay-sabiti-dy1",
+        "alt:hooke-yasasi"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.12.2.2"
+      ],
+      "verified": true,
+      "story": "Aynı tavana asılı X ve Y yaylarına eşit ağırlıklar asılıyor. X yayı 2 cm, Y yayı 6 cm uzuyor; esneklik sınırları aşılmıyor.",
+      "ifadeler": [
+        {
+          "ifade": "X yayının yay sabiti Y'ninkinin 3 katıdır.",
+          "dogru": true,
+          "gerekce": "Aynı kuvvette *k* uzamayla ters orantılıdır: 6 / 2 = 3."
+        },
+        {
+          "ifade": "Yaylara uygulanan kuvvetler farklıdır.",
+          "dogru": false,
+          "gerekce": "Asılan ağırlıklar eşittir; her yay dengede bu ağırlığı taşır."
+        },
+        {
+          "ifade": "Ağırlıklar iki katına çıkarılırsa yay sabitleri değişmez.",
+          "dogru": true,
+          "gerekce": "Yay sabiti yayın özelliğidir, uygulanan kuvvete bağlı değildir."
+        }
+      ]
+    },
+    {
+      "id": "g12-enerji-yay-sabiti-dy2",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g12-enerji-yay-sabiti-dy2",
+        "alt:yaylarin-baglanmasi"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.12.2.2"
+      ],
+      "verified": true,
+      "story": "Özdeş iki yay önce seri, sonra paralel bağlanıyor. Her iki durumda da aynı yük asılıyor.",
+      "ifadeler": [
+        {
+          "ifade": "Seri bağlamada her yaya yükün tamamı kadar kuvvet etki eder.",
+          "dogru": true,
+          "gerekce": "Seri yaylarda kuvvet her yayda aynıdır."
+        },
+        {
+          "ifade": "Paralel bağlamada toplam uzama daha fazladır.",
+          "dogru": false,
+          "gerekce": "Paralelde yük bölünür, uzama azalır."
+        },
+        {
+          "ifade": "Paralel bağlamanın eşdeğer yay sabiti seri bağlamanınkinin 4 katıdır.",
+          "dogru": true,
+          "gerekce": "Paralelde 2*k*, seride *k*/2 olur; oran 4'tür."
+        }
+      ]
+    },
+    {
+      "id": "g12-enerji-yay-sabiti-dy3",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g12-enerji-yay-sabiti-dy3",
+        "alt:yayin-kuvveti"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.12.2.2"
+      ],
+      "verified": true,
+      "story": "Sürtünmesiz yatay düzlemde bir yayın sol ucu duvara, sağ ucu bir bloğa bağlıdır. Blok, yayın doğal boyundaki konumundan önce sağa çekiliyor, sonra sola itiliyor.",
+      "ifadeler": [
+        {
+          "ifade": "Yay sıkıştırıldığında bloğu denge konumuna doğru iter.",
+          "dogru": true,
+          "gerekce": "Yayın kuvveti hep dengeye doğrudur."
+        },
+        {
+          "ifade": "Yay doğal boyundayken bloğa kuvvet uygulamaz.",
+          "dogru": true,
+          "gerekce": "*x* = 0 olduğundan *F* = 0'dır."
+        },
+        {
+          "ifade": "Uzanım arttıkça yayın kuvveti azalır.",
+          "dogru": false,
+          "gerekce": "Kuvvet uzanımla doğru orantılı artar."
+        }
+      ]
+    }
+  ]
+}

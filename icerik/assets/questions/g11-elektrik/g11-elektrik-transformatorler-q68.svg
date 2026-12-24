@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="420" fill="#FFFFFF"/>
+<line x1="324" y1="150" x2="324" y2="270" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="336" y1="150" x2="336" y2="270" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<path d="M280,160 A10,10 0 0 0 280,180 A10,10 0 0 0 280,200 A10,10 0 0 0 280,220 A10,10 0 0 0 280,240 A10,10 0 0 0 280,260" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M380,200 A10,10 0 0 1 380,220" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="190" cy="210" r="34" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<path d="M171.3,210 C180.5,185.5 185.9,185.5 190,210 S199.5,234.5 208.7,210" fill="none" stroke="#151B26" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="146" y="223" font-size="34" text-anchor="end" fill="#151B26"><tspan>100 V</tspan></text>
+<path d="M190,176 L190,70 L280,70 L280,160" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M190,244 L190,350 L280,350 L280,260" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="316" y="394" font-size="32" text-anchor="end" fill="#151B26"><tspan font-style="italic">N</tspan><tspan>₁ = 500</tspan></text>
+<text x="344" y="394" font-size="32" text-anchor="start" fill="#151B26"><tspan font-style="italic">N</tspan><tspan>₂ = 100</tspan></text>
+<rect x="580" y="130" width="140" height="170" fill="#D6E6FB" stroke="#676B71" stroke-width="4"/>
+<line x1="580" y1="130" x2="720" y2="130" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round"/>
+<path d="M380,200 L380,70 L650,70 L650,168" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="633.0" y="168.0" width="34" height="84" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<path d="M650,252 L650,350 L380,350 L380,220" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="734" y="204" font-size="34" text-anchor="start" fill="#151B26"><tspan>8 Ω</tspan></text>
+<text x="734" y="246" font-size="34" text-anchor="start" fill="#151B26"><tspan>250 g su</tspan></text>
+</svg>

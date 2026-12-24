@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="960" height="400" fill="#FFFFFF"/>
+<text x="120.0" y="104.0" font-size="39" text-anchor="middle" fill="#151B26" font-weight="700">Gezegen</text>
+<text x="410.0" y="81.6" font-size="39" text-anchor="middle" fill="#151B26" font-weight="700">En yakın noktada</text>
+<text x="410.0" y="126.5" font-size="39" text-anchor="middle" fill="#151B26" font-weight="700">sürat (km/s)</text>
+<text x="770.0" y="81.6" font-size="39" text-anchor="middle" fill="#151B26" font-weight="700">En uzak noktada</text>
+<text x="770.0" y="126.5" font-size="39" text-anchor="middle" fill="#151B26" font-weight="700">sürat (km/s)</text>
+<text x="120.0" y="201.5" font-size="39" text-anchor="middle" fill="#151B26">X</text>
+<text x="410.0" y="201.5" font-size="39" text-anchor="middle" fill="#151B26">30,0</text>
+<text x="770.0" y="201.5" font-size="39" text-anchor="middle" fill="#151B26">30,0</text>
+<text x="120.0" y="276.5" font-size="39" text-anchor="middle" fill="#151B26">Y</text>
+<text x="410.0" y="276.5" font-size="39" text-anchor="middle" fill="#151B26">36,7</text>
+<text x="770.0" y="276.5" font-size="39" text-anchor="middle" fill="#151B26">24,5</text>
+<text x="120.0" y="351.5" font-size="39" text-anchor="middle" fill="#151B26">Z</text>
+<text x="410.0" y="351.5" font-size="39" text-anchor="middle" fill="#151B26">52,0</text>
+<text x="770.0" y="351.5" font-size="39" text-anchor="middle" fill="#151B26">17,3</text>
+<line x1="10.0" y1="150.0" x2="950.0" y2="150.0" stroke="#151B26" stroke-width="3" stroke-linecap="butt"/>
+<line x1="10.0" y1="225.0" x2="950.0" y2="225.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="10.0" y1="300.0" x2="950.0" y2="300.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="230.0" y1="30.0" x2="230.0" y2="375.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="590.0" y1="30.0" x2="590.0" y2="375.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<rect x="10.0" y="30.0" width="940.0" height="345.0" rx="0" fill="none" stroke="#151B26" stroke-width="3"/>
+</svg>

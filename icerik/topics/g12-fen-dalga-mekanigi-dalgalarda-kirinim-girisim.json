@@ -1,0 +1,361 @@
+{
+  "id": "g12-fen-dalga-mekanigi-dalgalarda-kirinim-girisim",
+  "title": "Dalgalarda Kırınım, Girişim ve Doppler Olayı",
+  "reviewed": false,
+  "slides": [
+    {
+      "type": "title",
+      "title": "Dalgalarda Kırınım, Girişim ve Doppler Olayı",
+      "subtitle": "Dalgalar engelin arkasına nasıl geçer, nasıl birleşir?",
+      "image": "g12-dalga-mekanigi-kapak.jpg"
+    },
+    {
+      "type": "imageText",
+      "title": "Dalgalar köşeyi döner",
+      "image": "g12-dalga-mekanigi-liman.jpg",
+      "body": "Fotoğrafta iki taş duvar arasındaki dar girişten limana giren dalgalar, içerideki sığ suda hafifçe yay çizerek yanlara açılıyor. Aralık kalmış bir kapının ardında konuşan birinin sesini, onu görmeden duyarız.\n\nDalgaların bir aralıktan geçerken ya da bir engelin kenarında yayılarak engelin arkasına geçmesine kırınım denir.\n\nBu konuda kırınımı, dalgaların üst üste binmesini (girişim) ve hareket eden kaynakların sesini inceleyeceğiz."
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: dalganın temel kavramları",
+      "recallFrom": [
+        "g10-dalgalar-dalgalarin-temel-kavramlari"
+      ],
+      "steps": [
+        "Tepe denge konumunun üstündeki en yüksek, çukur altındaki en alçak noktadır.",
+        "Dalga boyu (*λ*): ardışık iki tepe (ya da iki çukur) arasındaki uzaklık.",
+        "*v* = *λ*·*f*; sürat ortama, frekans kaynağa bağlıdır.",
+        "İki tepe karşılaşırsa genlikler toplanır; bir tepe ile eşit bir çukur birbirini yok eder."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Temel kavramlar",
+      "steps": [
+        "**Kırınım:** Dalganın dar bir aralıktan geçerken ya da engel kenarında yayılarak doğrultusunu değiştirmesi.",
+        "**Aralık (yarık) genişliği** (*w*): Dalganın geçtiği açıklığın genişliği.",
+        "**Girişim:** İki ya da daha çok dalganın aynı noktada üst üste binerek birleşmesi.",
+        "**Dal (katar) çizgisi:** Tepe ile tepenin, çukur ile çukurun buluştuğu; suyun en çok salındığı noktalar.",
+        "**Düğüm çizgisi:** Tepe ile çukurun buluştuğu; suyun hiç salınmadığı noktalar.",
+        "**Saçak:** Işığın girişim ya da kırınımında perdede oluşan aydınlık ya da karanlık şerit."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Aralık daraldıkça kırınım artar",
+      "image": "g12-dalga-mekanigi-kirinim-aralik.png",
+      "body": ""
+    },
+    {
+      "type": "simulation",
+      "title": "Deney: dalga leğeninde kırınım",
+      "simulation": "rippleDiffraction",
+      "start": {
+        "gapWidth": 6,
+        "wavelength": 2
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Deney: kırınım neye bağlı?",
+      "steps": [
+        "**Düzenek:** Dalga leğeni, doğrusal dalga üreteci ve aralığı ayarlanabilen iki engel. Su derinliği sabit.",
+        "**Değişken 1:** Aralığın genişliği (*w*) değiştirilir; dalga boyu sabit tutulur.",
+        "**Değişken 2:** Dalga boyu (*λ*) üretecin frekansıyla değiştirilir; aralık sabit tutulur.",
+        "**Gözlem:** Aralıktan sonraki dalga tepeleri üstten çizilir, yayılma açısı ölçülür.",
+        "**Beklenen sonuç:** Aralık daraldıkça ya da dalga boyu büyüdükçe dalgalar daha çok yayılır.",
+        "**Uç durum:** Aralık dalga boyu kadar ya da daha darsa dalgalar aralıktan sonra yarım çember gibi yayılır."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "İki kaynaktan girişim deseni",
+      "image": "g12-dalga-mekanigi-girisim-deseni.png",
+      "body": ""
+    },
+    {
+      "type": "steps",
+      "title": "Girişim deseni nasıl oluşur?",
+      "steps": [
+        "Aynı fazda titreşen iki noktasal kaynak aynı anda tepe, aynı anda çukur oluşturur.",
+        "Tepe ile tepe ya da çukur ile çukur buluşursa dalgalar birbirini güçlendirir: dal (katar) noktası.",
+        "Tepe ile çukur buluşursa dalgalar birbirini söndürür; su kıpırdamaz: düğüm noktası.",
+        "İki kaynağa eşit uzaklıktaki noktalar merkez doğrusunu oluşturur; merkez doğrusu bir dal çizgisidir.",
+        "Kaynaklar birbirinden uzaklaşırsa ya da dalga boyu küçülürse düğüm çizgileri artar ve sıklaşır."
+      ]
+    },
+    {
+      "type": "simulation",
+      "title": "Deney: girişim desenini çizin",
+      "simulation": "twoSourceInterference",
+      "start": {
+        "separation": 0.065,
+        "wavelength": 0.03
+      }
+    },
+    {
+      "type": "formula",
+      "title": "Yol farkı: dal mı, düğüm mü?",
+      "formula": "|P*S*₁ − P*S*₂| = *n*·*λ*",
+      "notes": [
+        "|P*S*₁ − P*S*₂|: P noktasının iki kaynağa uzaklıkları farkı, yol farkı (m)",
+        "*n*: dal çizgisinin sırası; *n* = 0 merkez doğrusu, *n* = 1 birinci dal çizgisi",
+        "*λ*: dalga boyu (m); *λ* = *v* / *f*",
+        "Düğüm çizgisi: yol farkı = (*n* − ½)·*λ*; *n* = 1 birinci düğüm çizgisi",
+        "Kaynaklar aynı fazda titreştiğinde geçerlidir.",
+        "Frekans değişirse dalga boyu değişir; aynı nokta dal ya da düğüm çizgisine geçebilir."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Kaynaklar zıt fazda titreşirse",
+      "steps": [
+        "**Aynı faz:** Kaynaklar aynı anda tepe, aynı anda çukur oluşturur; merkez doğrusu dal çizgisidir.",
+        "**Zıt faz:** Bir kaynak tepe oluştururken öteki çukur oluşturur.",
+        "**Merkez doğrusu:** Zıt fazda tepe ile çukur buluşur; merkez doğrusu düğüm çizgisi olur.",
+        "**Yer değiştirme:** Aynı fazdaki dal çizgilerinin yerinde düğüm, düğüm çizgilerinin yerinde dal çizgileri oluşur.",
+        "**Başka faz farkı:** Desen bir yana kayar; çizgilerin sıklığı değişmez.",
+        "**Değişmeyen:** Çizgilerin sayısı yine dalga boyuna ve kaynaklar arası uzaklığa bağlıdır."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Young'ın çift yarık deneyi",
+      "image": "g12-dalga-mekanigi-young-duzenek.png",
+      "body": "Thomas Young 1800'lerin başında aynı kaynaktan gelen ışığı ikiye ayırıp perdede üst üste düşürdü. Bugün deney birbirine çok yakın iki yarıkla yapılır; yarıklar iki ışık kaynağı gibi davranır. Şekilde *d* yarıklar arası uzaklık, *L* yarıklarla perde arasındaki uzaklıktır.\n\nPerdede ortası aydınlık, eşit aralıklı aydınlık ve karanlık saçaklar oluşur. Ardışık iki aydınlık saçağın arası saçak aralığıdır (Δ*x*).\n\nKaranlık saçaklar, iki yarıktan gelen ışığın birbirini söndürdüğü yerlerdir."
+    },
+    {
+      "type": "simulation",
+      "title": "Deney: çift yarıkta saçak aralığı",
+      "simulation": "doubleSlit",
+      "start": {
+        "wavelength": 650,
+        "slitSeparation": 0.5,
+        "screenDistance": 1,
+        "medium": 0
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Çift yarıkta modeli elde edelim",
+      "lead": "Perdede merkezden *x* uzaktaki P noktasını düşünelim. *θ*: yarıkların ortasından P'ye giden doğrunun, yarıklara dik merkez doğrultusuyla yaptığı açı. *d*: yarıklar arası uzaklık, *L*: perde uzaklığı.",
+      "steps": [
+        "Perde çok uzakta (*L* ≫ *d*): iki yarıktan P'ye giden ışınlar hemen hemen paraleldir.",
+        "Bir yarıktan gelen ışın ötekinden *d*·sin *θ* kadar fazla yol alır: yol farkı = *d*·sin *θ*",
+        "Aydınlık: *d*·sin *θ* = *n*·*λ* (*n* = 0, 1, 2…); karanlık: *d*·sin *θ* = (*n* − ½)·*λ* (*n* = 1, 2, 3…)",
+        "Açı küçükken sin *θ* ≈ tan *θ* = *x* / *L*",
+        "*n*. aydınlık saçak: *x*ₙ = *n*·*λ*·*L* / *d*; *n*. karanlık saçak: *x*ₙ = (*n* − ½)·*λ*·*L* / *d*",
+        "Ardışık iki aydınlık saçağın arası: Δ*x* = *λ*·*L* / *d*. Suda *λ* kısalır, saçaklar sıklaşır."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Tek yarıkta kırınım deseni",
+      "image": "g12-dalga-mekanigi-yarik-desenleri.png",
+      "body": "Işık tek bir dar yarıktan geçince de perdede saçaklar oluşur: ışık yarıkta kırınıma uğrar.\n\nOrtadaki merkezî aydınlık saçak en geniş ve en parlak olanıdır. Yandaki aydınlık saçaklar onun yarısı genişliğinde ve çok daha sönüktür.\n\nÇift yarık deseninde ise aydınlık saçaklar eşit genişliktedir."
+    },
+    {
+      "type": "simulation",
+      "title": "Deney: tek yarıkta kırınım",
+      "simulation": "singleSlit",
+      "start": {
+        "wavelength": 650,
+        "slitWidth": 0.1,
+        "screenDistance": 1
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Tek yarıkta modeli elde edelim",
+      "lead": "Genişliği *w* olan yarıktan geçen ışık, perdede merkezden *x* uzaktaki noktaya gidiyor. *θ*: yarığın ortasından bu noktaya giden doğrunun merkez doğrultusuyla yaptığı açı. *L*: perde uzaklığı.",
+      "steps": [
+        "Yarığı üst ve alt iki yarıya bölelim: üst yarıdaki her noktanın *w* / 2 aşağıda, alt yarıda bir eşi vardır.",
+        "Perde uzakken eş noktalardan gelen ışınların yol farkı (*w* / 2)·sin *θ* olur.",
+        "Bu fark *λ* / 2 ise her eş birbirini söndürür: *w*·sin *θ* = *λ*, birinci karanlık saçak.",
+        "Yarığı 4, 6… parçaya bölerek öteki karanlık saçaklar bulunur: *w*·sin *θ* = *n*·*λ* (*n* = 1, 2, 3…)",
+        "Açı küçükken sin *θ* ≈ *x* / *L*: *n*. karanlık saçak merkezden *x*ₙ = *n*·*λ*·*L* / *w* uzaklıktadır.",
+        "Merkezî aydınlık saçağın genişliği (iki birinci karanlık arası) 2·*λ*·*L* / *w*; yan saçaklarınki *λ*·*L* / *w*."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: P noktası hangi çizgide?",
+      "lead": "Dalga leğeninde aynı fazda titreşen *S*₁ ve *S*₂ kaynaklarının dalgalarının sürati 30 cm/s. P noktası *S*₁'e 12 cm, *S*₂'ye 18 cm uzaklıkta. Frekans 10 Hz iken P hangi çizgidedir? Frekans kaç Hz yapılırsa P birinci düğüm çizgisinde olur?",
+      "steps": [
+        "Yol farkı: |12 cm − 18 cm| = 6 cm",
+        "10 Hz'de dalga boyu: *λ* = *v* / *f* = 30 cm/s / 10 Hz = 3 cm",
+        "6 cm = 2·*λ*: P ikinci dal çizgisi üzerindedir; su en büyük genlikle salınır.",
+        "Birinci düğüm çizgisi için yol farkı *λ* / 2 olmalı: 6 cm = *λ* / 2 → *λ* = 12 cm",
+        "*f* = *v* / *λ* = 30 cm/s / 12 cm = 2,5 Hz"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: çift yarık ve tek yarık",
+      "lead": "Dalga boyu 500 nm olan yeşil ışıkla çift yarık deneyi yapılıyor: yarıklar arası uzaklık 0,4 mm, perde uzaklığı 2 m. Saçak aralığı kaç mm'dir? Aynı ışık aynı perde uzaklığında 0,2 mm genişliğindeki tek yarıktan geçirilirse merkezî aydınlık saçak kaç mm genişlikte olur?",
+      "steps": [
+        "Birimler: *λ* = 5·10⁻⁷ m, *d* = 4·10⁻⁴ m, *w* = 2·10⁻⁴ m",
+        "Δ*x* = *λ*·*L* / *d* = 5·10⁻⁷ m · 2 m / 4·10⁻⁴ m = 2,5·10⁻³ m = 2,5 mm",
+        "Tek yarıkta merkezî aydınlık saçak: 2·*λ*·*L* / *w* = 2 · 5·10⁻⁷ m · 2 m / 2·10⁻⁴ m = 10⁻² m = 10 mm",
+        "Yan aydınlık saçaklar bunun yarısı genişliktedir: 5 mm"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Işık dalga mıdır?",
+      "steps": [
+        "**Tanecik modeli:** Newton ışığı kaynaktan düz çizgiler boyunca fırlayan küçük tanecikler olarak düşündü.",
+        "**Dalga modeli:** Huygens ışığı bir dalga olarak düşündü. İki model de yansımayı açıklar.",
+        "**Kırınım:** Işık dar yarıktan geçince yayılır. Tanecikler düz giderdi; perdede yalnızca ince bir şerit olurdu.",
+        "**Girişim:** Karanlık saçaklarda iki yarıktan gelen ışık birbirini söndürür. Tanecikler birbirini söndüremez.",
+        "**Sonuç:** Kırınım ve girişim, ışığın dalga gibi davrandığını gösterir."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Doppler olayı",
+      "image": "g12-dalga-mekanigi-doppler.png",
+      "body": "Siren çalan bir ambulans yaklaşırken dalga tepeleri gözlemcinin önünde sıkışır: dalga boyu kısalır, duyulan frekans artar, ses incelir. Ambulans uzaklaşırken ses kalınlaşır.\n\nIşıkta da aynısı olur: bizden uzaklaşan gökadaların ışığı kırmızıya, yaklaşanlarınki maviye kayar. Trafik ve hava durumu radarları ile Doppler ultrason bu olaydan yararlanır.\n\nKaynağın yaydığı frekans değişmez; değişen, gözlemcinin algıladığı frekanstır. Olayı 1842'de Christian Doppler öne sürdü."
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Dalgalar bir aralıktan geçerken yayılır (kırınım); aralık daraldıkça ya da dalga boyu büyüdükçe kırınım artar.",
+        "Aynı fazdaki kaynaklarda yol farkı *n*·*λ* ise dal, (*n* − ½)·*λ* ise düğüm çizgisi; zıt fazda bu çizgiler yer değiştirir.",
+        "Çift yarıkta Δ*x* = *λ*·*L* / *d*; düzenek suya konursa saçaklar sıklaşır.",
+        "Tek yarıkta karanlık saçaklar *w*·sin *θ* = *n*·*λ*; merkezî aydınlık saçak 2·*λ*·*L* / *w* genişliğindedir.",
+        "Kırınım ve girişim, ışığın dalga gibi davrandığını gösterir.",
+        "Doppler olayı: kaynak ile gözlemci yaklaşırken algılanan frekans artar, uzaklaşırken azalır (ses ve ışık)."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "g12-fen-dalga-mekanigi-dalgalarda-kirinim-girisim-ornek-1",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Mert odasında ders çalışırken koridordaki arkadaşı Burak'ın sesini aralık kalmış kapının ardından rahatça duyuyor. Burak kapının tam önünde durmadığı için Mert onu göremiyor.",
+      "stem": "Mert'in Burak'ı duyup görememesinin nedeni aşağıdakilerden hangisidir?",
+      "options": [
+        "Sesin dalga boyu kapı aralığına yakın olduğu için ses kırınıma uğrar; ışığın dalga boyu çok küçük olduğu için belirgin kırınım olmaz.",
+        "Ses havada ışıktan daha hızlı yayılır; bu yüzden aralıktan daha kolay geçer.",
+        "Işık kırınıma hiç uğramaz; yalnızca ses ve su dalgaları kırınıma uğrar.",
+        "Sesin dalga boyu ışığınkinden küçük olduğu için ses aralıktan daha kolay geçer."
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "Kırınım, dalga boyu aralığın genişliğine yakın ya da ondan büyükken belirgindir.",
+        "Konuşma sesinin dalga boyu metre ölçeğindedir: kapı aralığından geçince yayılır, köşeyi döner.",
+        "Görünür ışığın dalga boyu 400–700 nm'dir: aralıktan neredeyse düz geçer, Burak'ın görüntüsü Mert'e ulaşmaz.",
+        "Işık da kırınıma uğrar ama bunun belirgin olması için çok dar bir yarık gerekir. Ses ışıktan çok daha yavaştır."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g12-fen-dalga-mekanigi-dalgalarda-kirinim-girisim-ornek-2",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Doktor, Selin'in boynundaki atardamarda kanın akışını Doppler ultrason cihazıyla inceliyor. Cihaz damara sabit frekanslı ses dalgaları gönderiyor ve hareket eden kan hücrelerinden yansıyan dalgaları algılıyor.",
+      "stem": "Cihazın kanın akış hızı hakkında bilgi vermesini sağlayan nedir?",
+      "options": [
+        "Yansıyan dalgaların sürati kanın akışına göre değişir; cihaz bu sürati ölçer.",
+        "Kan hücreleri ses dalgalarını soğurur; yansıyan dalgalar yalnızca daha zayıf olur.",
+        "Cihaz akış hızına göre farklı frekanslarda ses dalgaları gönderir.",
+        "Hareket eden hücrelerden yansıyan dalgaların frekansı gönderilen frekanstan farklıdır; fark akış hızına bağlıdır."
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "Cihaz hep aynı frekansla ses dalgası gönderir.",
+        "Cihaza yaklaşan hücrelerden yansıyan dalgaların frekansı büyür, uzaklaşanlardan yansıyanlarınki küçülür: Doppler olayı.",
+        "Akış ne kadar hızlıysa frekans farkı o kadar büyüktür; cihaz akış hızını bu farktan bulur.",
+        "Cihaz dalgaların süratinden ya da şiddetinden değil, frekans değişiminden yararlanır."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g12-fen-dalga-mekanigi-dalgalarda-kirinim-girisim-ornek-3",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Ahmet'in köyü yüksek bir tepenin arkasında, vericiler ise tepenin öbür yanında. Köyde orta dalga radyo yayınları rahatça dinleniyor ama televizyon yayını hemen hiç alınamıyor. Orta dalga radyo dalgalarının dalga boyu yüzlerce metre, televizyon yayınlarında kullanılan dalgalarınki ise en çok birkaç metredir.",
+      "stem": "Bu durumun en uygun açıklaması aşağıdakilerden hangisidir?",
+      "options": [
+        "Televizyon yayını ses dalgalarıyla yapılır; ses dalgaları tepeyi aşamaz.",
+        "Dalga boyu büyük olan radyo dalgaları tepenin kenarında çok daha fazla kırınıma uğrayarak tepenin arkasına ulaşır.",
+        "Radyo dalgaları televizyon dalgalarından daha hızlı yayılır.",
+        "Televizyon dalgalarının frekansı küçük olduğu için engelin arkasına geçemez."
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Engel kenarındaki kırınım, dalga boyu büyüdükçe artar.",
+        "Yüzlerce metrelik radyo dalgaları tepenin kenarında yayılır ve arkadaki köye ulaşır.",
+        "En çok birkaç metrelik televizyon dalgaları tepenin kenarında çok az kırınıma uğrar; köy bu dalgaların gölgesinde kalır.",
+        "İkisi de elektromanyetik dalgadır, aynı süratle yayılır. Dalga boyu kısa olan televizyon dalgalarının frekansı büyüktür."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g12-fen-dalga-mekanigi-dalgalarda-kirinim-girisim-ornek-4",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Gökay, dalga boyu 600 nm olan turuncu ışık veren bir lazerle çift yarık deneyi yapıyor. Yarıklar arası uzaklık 0,3 mm, yarıklar ile perde arası 1,5 m.",
+      "stem": "Perdede merkezî aydınlık saçağın ortası ile 2. karanlık saçağın ortası arasındaki uzaklık kaç mm'dir?",
+      "options": [
+        "3",
+        "4,5",
+        "6",
+        "7,5"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Δ*x* = *λ*·*L* / *d* = 6·10⁻⁷ m · 1,5 m / 3·10⁻⁴ m = 3·10⁻³ m = 3 mm",
+        "*n*. karanlık saçak merkezden (*n* − ½)·Δ*x* uzaklıktadır.",
+        "2. karanlık saçak: (2 − ½) · 3 mm = 4,5 mm",
+        "6 mm 2. aydınlık saçağın, 7,5 mm 3. karanlık saçağın uzaklığıdır."
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "g12-fen-dalga-mekanigi-dalgalarda-kirinim-girisim-ornek-5",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Kerem, dalga leğeninde aynı fazda titreşen *S*₁ ve *S*₂ kaynaklarıyla dalga boyu 2 cm olan dalgalar oluşturuyor. Desendeki K noktası *S*₁'e 9 cm, *S*₂'ye 4 cm uzaklıkta.",
+      "stem": "K noktası hangi çizgi üzerindedir?",
+      "options": [
+        "2. dal çizgisi",
+        "2. düğüm çizgisi",
+        "3. düğüm çizgisi",
+        "3. dal çizgisi"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Yol farkı: |9 cm − 4 cm| = 5 cm",
+        "5 cm = 2,5·*λ*: yol farkı dalga boyunun tam katı değil, yarım fazlası; K bir düğüm çizgisindedir.",
+        "Düğüm çizgisi: (*n* − ½)·*λ* = 5 cm → (*n* − ½) · 2 cm = 5 cm → *n* = 3",
+        "K, 3. düğüm çizgisi üzerindedir."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g12-fen-dalga-mekanigi-dalgalarda-kirinim-girisim-ornek-6",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Yağmur, dalga boyu 400 nm olan mor ışığı 0,1 mm genişliğindeki tek yarıktan geçiriyor. Perde yarıktan 1,5 m uzakta.",
+      "stem": "Perdedeki merkezî aydınlık saçağın genişliği kaç mm'dir?",
+      "options": [
+        "1,2",
+        "6",
+        "12",
+        "24"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Merkezî aydınlık saçağın genişliği: 2·*λ*·*L* / *w*",
+        "2 · 4·10⁻⁷ m · 1,5 m / 10⁻⁴ m = 1,2·10⁻² m",
+        "1,2·10⁻² m = 12 mm",
+        "6 mm yan aydınlık saçakların genişliğidir (*λ*·*L* / *w*)."
+      ],
+      "difficulty": 3
+    }
+  ]
+}

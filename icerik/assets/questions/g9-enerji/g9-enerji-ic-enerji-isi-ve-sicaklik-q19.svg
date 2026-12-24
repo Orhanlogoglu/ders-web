@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="520" fill="#FFFFFF"/>
+<rect x="40" y="30" width="250" height="400" fill="none" stroke="#151B26" stroke-width="3"/>
+<line x1="105" y1="75" x2="190.0" y2="75.0" stroke="#0066E6" stroke-width="4" stroke-linecap="round"/><polygon points="206.0,75.0 190.0,83.0 190.0,67.0" fill="#0066E6"/>
+<circle cx="85" cy="75" r="17" fill="#676B71" stroke="#151B26" stroke-width="2"/>
+<line x1="225" y1="135" x2="140.0" y2="135.0" stroke="#0066E6" stroke-width="4" stroke-linecap="round"/><polygon points="124.0,135.0 140.0,127.0 140.0,143.0" fill="#0066E6"/>
+<circle cx="245" cy="135" r="17" fill="#676B71" stroke="#151B26" stroke-width="2"/>
+<text x="165" y="490" font-size="44" text-anchor="middle" fill="#151B26" font-weight="700">K</text>
+<rect x="330" y="30" width="250" height="400" fill="none" stroke="#151B26" stroke-width="3"/>
+<line x1="395" y1="75" x2="425.0" y2="75.0" stroke="#0066E6" stroke-width="4" stroke-linecap="round"/><polygon points="441.0,75.0 425.0,83.0 425.0,67.0" fill="#0066E6"/>
+<circle cx="375" cy="75" r="17" fill="#676B71" stroke="#151B26" stroke-width="2"/>
+<line x1="515" y1="135" x2="485.0" y2="135.0" stroke="#0066E6" stroke-width="4" stroke-linecap="round"/><polygon points="469.0,135.0 485.0,127.0 485.0,143.0" fill="#0066E6"/>
+<circle cx="535" cy="135" r="17" fill="#676B71" stroke="#151B26" stroke-width="2"/>
+<line x1="395" y1="195" x2="425.0" y2="195.0" stroke="#0066E6" stroke-width="4" stroke-linecap="round"/><polygon points="441.0,195.0 425.0,203.0 425.0,187.0" fill="#0066E6"/>
+<circle cx="375" cy="195" r="17" fill="#676B71" stroke="#151B26" stroke-width="2"/>
+<line x1="515" y1="255" x2="485.0" y2="255.0" stroke="#0066E6" stroke-width="4" stroke-linecap="round"/><polygon points="469.0,255.0 485.0,247.0 485.0,263.0" fill="#0066E6"/>
+<circle cx="535" cy="255" r="17" fill="#676B71" stroke="#151B26" stroke-width="2"/>
+<line x1="395" y1="315" x2="425.0" y2="315.0" stroke="#0066E6" stroke-width="4" stroke-linecap="round"/><polygon points="441.0,315.0 425.0,323.0 425.0,307.0" fill="#0066E6"/>
+<circle cx="375" cy="315" r="17" fill="#676B71" stroke="#151B26" stroke-width="2"/>
+<line x1="515" y1="375" x2="485.0" y2="375.0" stroke="#0066E6" stroke-width="4" stroke-linecap="round"/><polygon points="469.0,375.0 485.0,367.0 485.0,383.0" fill="#0066E6"/>
+<circle cx="535" cy="375" r="17" fill="#676B71" stroke="#151B26" stroke-width="2"/>
+<text x="455" y="490" font-size="44" text-anchor="middle" fill="#151B26" font-weight="700">L</text>
+<rect x="620" y="30" width="250" height="400" fill="none" stroke="#151B26" stroke-width="3"/>
+<line x1="685" y1="75" x2="770.0" y2="75.0" stroke="#0066E6" stroke-width="4" stroke-linecap="round"/><polygon points="786.0,75.0 770.0,83.0 770.0,67.0" fill="#0066E6"/>
+<circle cx="665" cy="75" r="17" fill="#676B71" stroke="#151B26" stroke-width="2"/>
+<line x1="805" y1="135" x2="720.0" y2="135.0" stroke="#0066E6" stroke-width="4" stroke-linecap="round"/><polygon points="704.0,135.0 720.0,127.0 720.0,143.0" fill="#0066E6"/>
+<circle cx="825" cy="135" r="17" fill="#676B71" stroke="#151B26" stroke-width="2"/>
+<line x1="685" y1="195" x2="770.0" y2="195.0" stroke="#0066E6" stroke-width="4" stroke-linecap="round"/><polygon points="786.0,195.0 770.0,203.0 770.0,187.0" fill="#0066E6"/>
+<circle cx="665" cy="195" r="17" fill="#676B71" stroke="#151B26" stroke-width="2"/>
+<line x1="805" y1="255" x2="720.0" y2="255.0" stroke="#0066E6" stroke-width="4" stroke-linecap="round"/><polygon points="704.0,255.0 720.0,247.0 720.0,263.0" fill="#0066E6"/>
+<circle cx="825" cy="255" r="17" fill="#676B71" stroke="#151B26" stroke-width="2"/>
+<line x1="685" y1="315" x2="770.0" y2="315.0" stroke="#0066E6" stroke-width="4" stroke-linecap="round"/><polygon points="786.0,315.0 770.0,323.0 770.0,307.0" fill="#0066E6"/>
+<circle cx="665" cy="315" r="17" fill="#676B71" stroke="#151B26" stroke-width="2"/>
+<line x1="805" y1="375" x2="720.0" y2="375.0" stroke="#0066E6" stroke-width="4" stroke-linecap="round"/><polygon points="704.0,375.0 720.0,367.0 720.0,383.0" fill="#0066E6"/>
+<circle cx="825" cy="375" r="17" fill="#676B71" stroke="#151B26" stroke-width="2"/>
+<text x="745" y="490" font-size="44" text-anchor="middle" fill="#151B26" font-weight="700">M</text>
+</svg>

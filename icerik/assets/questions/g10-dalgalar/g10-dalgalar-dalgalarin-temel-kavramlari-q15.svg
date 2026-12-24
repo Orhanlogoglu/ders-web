@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="420" fill="#FFFFFF"/>
+<path d="M60,300 L160,300 C300,300 400,140 470,140 C500,140 520,300 545,300 L860,300" fill="none" stroke="#151B26" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="580" y1="105" x2="705.6" y2="105.0" stroke="#0066E6" stroke-width="5" stroke-linecap="butt"/>
+<polygon points="720.0,105.0 703.8,112.8 703.8,97.2" fill="#0066E6"/>
+<text x="650" y="80" font-size="40" text-anchor="middle" fill="#0066E6"><tspan font-style="italic">v</tspan></text>
+<text x="300" y="180" font-size="36" text-anchor="end" fill="#4A5464">arka kenar</text>
+<text x="530" y="230" font-size="36" text-anchor="start" fill="#4A5464">ön kenar</text>
+<polygon points="720,300 700,330 712,334" fill="#CC1F3A"/>
+<polygon points="720,300 740,330 728,334" fill="#CC1F3A"/>
+<circle cx="720" cy="300" r="7" fill="#CC1F3A"/>
+<text x="720" y="380" font-size="40" text-anchor="middle" fill="#151B26">R</text>
+</svg>

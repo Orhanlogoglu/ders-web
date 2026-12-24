@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="440" fill="#FFFFFF"/>
+<text x="125.0" y="89.4" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">Ölçüm</text>
+<text x="295.0" y="89.4" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700"><tspan font-style="italic">m</tspan>₁</text>
+<text x="445.0" y="89.4" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700"><tspan font-style="italic">m</tspan>₂</text>
+<text x="595.0" y="89.4" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700"><tspan font-style="italic">d</tspan></text>
+<text x="770.0" y="89.4" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">Kuvvet</text>
+<text x="125.0" y="171.9" font-size="40" text-anchor="middle" fill="#151B26">K</text>
+<text x="295.0" y="171.9" font-size="40" text-anchor="middle" fill="#151B26"><tspan font-style="italic">m</tspan></text>
+<text x="445.0" y="171.9" font-size="40" text-anchor="middle" fill="#151B26"><tspan font-style="italic">m</tspan></text>
+<text x="595.0" y="171.9" font-size="40" text-anchor="middle" fill="#151B26"><tspan font-style="italic">d</tspan></text>
+<text x="770.0" y="171.9" font-size="40" text-anchor="middle" fill="#151B26"><tspan font-style="italic">F</tspan></text>
+<text x="125.0" y="246.9" font-size="40" text-anchor="middle" fill="#151B26">L</text>
+<text x="295.0" y="246.9" font-size="40" text-anchor="middle" fill="#151B26">2<tspan font-style="italic">m</tspan></text>
+<text x="445.0" y="246.9" font-size="40" text-anchor="middle" fill="#151B26"><tspan font-style="italic">m</tspan></text>
+<text x="595.0" y="246.9" font-size="40" text-anchor="middle" fill="#151B26"><tspan font-style="italic">d</tspan></text>
+<text x="770.0" y="246.9" font-size="40" text-anchor="middle" fill="#151B26">?</text>
+<text x="125.0" y="321.9" font-size="40" text-anchor="middle" fill="#151B26">M</text>
+<text x="295.0" y="321.9" font-size="40" text-anchor="middle" fill="#151B26">2<tspan font-style="italic">m</tspan></text>
+<text x="445.0" y="321.9" font-size="40" text-anchor="middle" fill="#151B26">2<tspan font-style="italic">m</tspan></text>
+<text x="595.0" y="321.9" font-size="40" text-anchor="middle" fill="#151B26">2<tspan font-style="italic">d</tspan></text>
+<text x="770.0" y="321.9" font-size="40" text-anchor="middle" fill="#151B26">?</text>
+<text x="125.0" y="396.9" font-size="40" text-anchor="middle" fill="#151B26">N</text>
+<text x="295.0" y="396.9" font-size="40" text-anchor="middle" fill="#151B26"><tspan font-style="italic">m</tspan></text>
+<text x="445.0" y="396.9" font-size="40" text-anchor="middle" fill="#151B26"><tspan font-style="italic">m</tspan></text>
+<text x="595.0" y="396.9" font-size="40" text-anchor="middle" fill="#151B26">2<tspan font-style="italic">d</tspan></text>
+<text x="770.0" y="396.9" font-size="40" text-anchor="middle" fill="#151B26">?</text>
+<line x1="30.0" y1="120.0" x2="870.0" y2="120.0" stroke="#151B26" stroke-width="3" stroke-linecap="butt"/>
+<line x1="30.0" y1="195.0" x2="870.0" y2="195.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="30.0" y1="270.0" x2="870.0" y2="270.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="30.0" y1="345.0" x2="870.0" y2="345.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="220.0" y1="30.0" x2="220.0" y2="420.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="370.0" y1="30.0" x2="370.0" y2="420.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="520.0" y1="30.0" x2="520.0" y2="420.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="670.0" y1="30.0" x2="670.0" y2="420.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<rect x="30.0" y="30.0" width="840.0" height="390.0" rx="0" fill="none" stroke="#151B26" stroke-width="3"/>
+</svg>

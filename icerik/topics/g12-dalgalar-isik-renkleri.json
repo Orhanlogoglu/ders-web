@@ -1,0 +1,280 @@
+{
+  "id": "g12-dalgalar-isik-renkleri",
+  "title": "Işık Renkleri",
+  "reviewed": false,
+  "questions": [],
+  "slides": [
+    {
+      "type": "title",
+      "title": "Işık Renkleri",
+      "subtitle": "Beyaz ışığın içinde neler var?",
+      "image": "g9-fizik-bilimi-gokkusagi.jpg"
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: ışık ve dalga boyu",
+      "steps": [
+        "Görünür ışık elektromanyetik dalgadır.",
+        "Işığın süratini ortam, frekansını kaynak belirler.",
+        "Kırmızı ışığın dalga boyu en uzun, morunki en kısadır.",
+        "Prizmada mor ışık kırmızıdan daha çok kırılır."
+      ],
+      "recallFrom": [
+        "g12-dalga-mekanigi-elektromanyetik-dalgalar",
+        "g11-optik-prizmalar"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Beyaz ışığın içindeki renkler",
+      "steps": [
+        "Prizma beyaz ışığı renklerine ayırır.",
+        "Ters bir prizma renkleri yeniden beyaza çevirir."
+      ],
+      "webScene": {
+        "scene": "prismColors",
+        "beats": [
+          {
+            "phase": "ayir",
+            "caption": "Prizma beyaz ışığı renklerine ayırır."
+          },
+          {
+            "phase": "birles",
+            "caption": "Ters bir prizma renkleri yeniden beyaza çevirir."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Her rengin bir dalga boyu var",
+      "steps": [
+        "Kırmızıdan mora gidildikçe dalga boyu kısalır, foton enerjisi artar."
+      ],
+      "webScene": {
+        "scene": "colorLambda",
+        "beats": [
+          {
+            "phase": "dizi",
+            "caption": "Kırmızıdan mora gidildikçe dalga boyu kısalır, foton enerjisi artar."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Gökkuşağı",
+      "steps": [
+        "Işık su damlasında kırılır, yansır ve yeniden kırılır.",
+        "Milyonlarca damladan gelen renkler gökkuşağını oluşturur."
+      ],
+      "webScene": {
+        "scene": "rainbowDrop",
+        "beats": [
+          {
+            "phase": "damla",
+            "caption": "Işık su damlasında kırılır, yansır ve yeniden kırılır."
+          },
+          {
+            "phase": "yay",
+            "caption": "Milyonlarca damladan gelen renkler gökkuşağını oluşturur."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Gökyüzü neden mavi?",
+      "steps": [
+        "Hava, mavi ışığı kırmızıdan daha çok saçar.",
+        "Gün batımında mavi yolda saçılır, geriye kırmızı kalır."
+      ],
+      "webScene": {
+        "scene": "skyBlue",
+        "beats": [
+          {
+            "phase": "gunduz",
+            "caption": "Hava, mavi ışığı kırmızıdan daha çok saçar."
+          },
+          {
+            "phase": "aksam",
+            "caption": "Gün batımında mavi yolda saçılır, geriye kırmızı kalır."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Cisimler neden renkli görünür?",
+      "steps": [
+        "Beyaz cisim bütün renkleri yansıtır.",
+        "Kırmızı cisim yalnızca kırmızıyı yansıtır.",
+        "Siyah cisim ışığın tümünü soğurur."
+      ],
+      "webScene": {
+        "scene": "objectColor",
+        "beats": [
+          {
+            "phase": "beyaz",
+            "caption": "Beyaz cisim bütün renkleri yansıtır."
+          },
+          {
+            "phase": "kirmizi",
+            "caption": "Kırmızı cisim yalnızca kırmızıyı yansıtır."
+          },
+          {
+            "phase": "siyah",
+            "caption": "Siyah cisim ışığın tümünü soğurur."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Renkli ışık altında",
+      "steps": [
+        "Beyaz ışıkta cisimler kendi renginde görünür.",
+        "Kırmızı ışıkta mavi top siyah görünür.",
+        "Mavi ışıkta kırmızı top siyah görünür."
+      ],
+      "webScene": {
+        "scene": "colorUnderLight",
+        "beats": [
+          {
+            "phase": "beyaz",
+            "caption": "Beyaz ışıkta cisimler kendi renginde görünür."
+          },
+          {
+            "phase": "kirmizi",
+            "caption": "Kırmızı ışıkta mavi top siyah görünür."
+          },
+          {
+            "phase": "mavi",
+            "caption": "Mavi ışıkta kırmızı top siyah görünür."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Işıkları karıştırmak",
+      "steps": [
+        "Ana ışık renkleri: kırmızı, yeşil, mavi.",
+        "İkisi karışınca ara renkler oluşur: sarı, macenta, cam göbeği.",
+        "Üçü birlikte beyaz ışık verir."
+      ],
+      "webScene": {
+        "scene": "lightMix",
+        "beats": [
+          {
+            "phase": "ana",
+            "caption": "Ana ışık renkleri: kırmızı, yeşil, mavi."
+          },
+          {
+            "phase": "ara",
+            "caption": "İkisi karışınca ara renkler oluşur: sarı, macenta, cam göbeği."
+          },
+          {
+            "phase": "tamam",
+            "caption": "Üçü birlikte beyaz ışık verir."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Ekranlardaki renkler",
+      "steps": [
+        "Üç küçük ışığın parlaklığı değiştirilerek bütün renkler elde edilir."
+      ],
+      "webScene": {
+        "scene": "screenPixels",
+        "beats": [
+          {
+            "phase": "piksel",
+            "caption": "Üç küçük ışığın parlaklığı değiştirilerek bütün renkler elde edilir."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Renk filtreleri",
+      "steps": [
+        "Kırmızı filtre yalnızca kırmızı ışığı geçirir.",
+        "Sarı filtre kırmızıyı ve yeşili geçirir.",
+        "Art arda kırmızı ve mavi filtreden ışık geçmez."
+      ],
+      "webScene": {
+        "scene": "filterLight",
+        "beats": [
+          {
+            "phase": "tek",
+            "caption": "Kırmızı filtre yalnızca kırmızı ışığı geçirir."
+          },
+          {
+            "phase": "sari",
+            "caption": "Sarı filtre kırmızıyı ve yeşili geçirir."
+          },
+          {
+            "phase": "iki",
+            "caption": "Art arda kırmızı ve mavi filtreden ışık geçmez."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Boya karışımı neden farklı?",
+      "steps": [
+        "Boyalar ışık soğurur; karıştıkça koyulaşır."
+      ],
+      "webScene": {
+        "scene": "pigmentMix",
+        "beats": [
+          {
+            "phase": "boya",
+            "caption": "Boyalar ışık soğurur; karıştıkça koyulaşır."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: renk ustası",
+      "lead": "Düşün, karıştır, ışığı aç.",
+      "steps": [
+        "**Ne renk görünür?** Cismin rengini bulun.",
+        "**Işığı karıştır:** noktayı istenen rengin bölgesine taşıyın.",
+        "**Tayfta yerini bul:** rengin dalga boyunu işaretleyin."
+      ],
+      "webSim": {
+        "simulation": "colorGame",
+        "start": {}
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Beyaz ışık bütün renkleri içerir; prizma onları ayırır.",
+        "Dalga boyu en uzun renk kırmızı, en kısa renk mordur.",
+        "Cisim yansıttığı renkte görünür; yansıtacak ışık yoksa siyah görünür.",
+        "Kırmızı + yeşil = sarı, kırmızı + mavi = macenta, yeşil + mavi = cam göbeği, üçü birden beyaz.",
+        "Filtre kendi rengini geçirir, ötekileri soğurur."
+      ]
+    }
+  ]
+}

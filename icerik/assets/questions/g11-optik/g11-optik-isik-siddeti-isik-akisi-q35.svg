@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="900" height="480" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="480" fill="#FFFFFF"/>
+<line x1="150" y1="70" x2="150" y2="296" stroke="#A65A00" stroke-width="3" stroke-linecap="round"/>
+<polygon points="150.0,296.0 157.0,281.6 143.0,281.6" fill="#A65A00"/>
+<line x1="210" y1="70" x2="210" y2="296" stroke="#A65A00" stroke-width="3" stroke-linecap="round"/>
+<polygon points="210.0,296.0 217.0,281.6 203.0,281.6" fill="#A65A00"/>
+<line x1="270" y1="70" x2="270" y2="296" stroke="#A65A00" stroke-width="3" stroke-linecap="round"/>
+<polygon points="270.0,296.0 277.0,281.6 263.0,281.6" fill="#A65A00"/>
+<line x1="150" y1="300" x2="270" y2="300" stroke="#151B26" stroke-width="8" stroke-linecap="butt"/>
+<text x="210" y="380" font-size="44" text-anchor="middle" fill="#151B26" font-weight="600">K</text>
+<text x="210" y="430" font-size="34" text-anchor="middle" fill="#151B26"><tspan font-style='italic'>A</tspan> = 0,5 m²</text>
+<line x1="600" y1="70" x2="600" y2="236.0" stroke="#A65A00" stroke-width="3" stroke-linecap="round"/>
+<polygon points="600.0,236.0 607.0,221.6 593.0,221.6" fill="#A65A00"/>
+<line x1="660" y1="70" x2="660" y2="310.0938293921031" stroke="#A65A00" stroke-width="3" stroke-linecap="round"/>
+<polygon points="660.0,310.1 667.0,295.7 653.0,295.7" fill="#A65A00"/>
+<line x1="720" y1="70" x2="720" y2="384.1876587842062" stroke="#A65A00" stroke-width="3" stroke-linecap="round"/>
+<polygon points="720.0,384.2 727.0,369.8 713.0,369.8" fill="#A65A00"/>
+<line x1="600" y1="240" x2="720" y2="388.2" stroke="#151B26" stroke-width="8" stroke-linecap="butt"/>
+<text x="660" y="420" font-size="44" text-anchor="middle" fill="#151B26" font-weight="600">L</text>
+<text x="660" y="462" font-size="34" text-anchor="middle" fill="#151B26"><tspan font-style='italic'>A</tspan> = 0,8 m²</text>
+<text x="450" y="50" font-size="34" text-anchor="middle" fill="#151B26">Aynı ışık demeti: <tspan font-style='italic'>Φ</tspan> = 80 lm</text>
+</svg>

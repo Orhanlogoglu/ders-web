@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 268" width="860" height="268" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="860" height="268" fill="#FFFFFF"/>
+<rect x="10" y="10" width="840" height="62" fill="#E6E9EE"/>
+<line x1="10.0" y1="10.0" x2="850.0" y2="10.0" stroke="#151B26" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="10.0" y1="72.0" x2="850.0" y2="72.0" stroke="#151B26" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="10.0" y1="134.0" x2="850.0" y2="134.0" stroke="#151B26" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="10.0" y1="196.0" x2="850.0" y2="196.0" stroke="#151B26" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="10.0" y1="258.0" x2="850.0" y2="258.0" stroke="#151B26" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="10.0" y1="10.0" x2="10.0" y2="258.0" stroke="#151B26" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="140.0" y1="10.0" x2="140.0" y2="258.0" stroke="#151B26" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="390.0" y1="10.0" x2="390.0" y2="258.0" stroke="#151B26" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="670.0" y1="10.0" x2="670.0" y2="258.0" stroke="#151B26" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="850.0" y1="10.0" x2="850.0" y2="258.0" stroke="#151B26" stroke-width="2.5" stroke-linecap="round"/>
+<text x="75.0" y="52.2" font-size="34" text-anchor="middle" fill="#151B26" font-weight="700">Cisim</text>
+<text x="265.0" y="52.2" font-size="34" text-anchor="middle" fill="#151B26" font-weight="700">Genlik (cm)</text>
+<text x="530.0" y="52.2" font-size="34" text-anchor="middle" fill="#151B26" font-weight="700">Salınım sayısı</text>
+<text x="760.0" y="52.2" font-size="34" text-anchor="middle" fill="#151B26" font-weight="700">Süre (s)</text>
+<text x="75.0" y="114.2" font-size="34" text-anchor="middle" fill="#151B26" font-weight="700">K</text>
+<text x="265.0" y="114.2" font-size="34" text-anchor="middle" fill="#151B26">5</text>
+<text x="530.0" y="114.2" font-size="34" text-anchor="middle" fill="#151B26">20</text>
+<text x="760.0" y="114.2" font-size="34" text-anchor="middle" fill="#151B26">16</text>
+<text x="75.0" y="176.2" font-size="34" text-anchor="middle" fill="#151B26" font-weight="700">L</text>
+<text x="265.0" y="176.2" font-size="34" text-anchor="middle" fill="#151B26">8</text>
+<text x="530.0" y="176.2" font-size="34" text-anchor="middle" fill="#151B26">10</text>
+<text x="760.0" y="176.2" font-size="34" text-anchor="middle" fill="#151B26">10</text>
+<text x="75.0" y="238.2" font-size="34" text-anchor="middle" fill="#151B26" font-weight="700">M</text>
+<text x="265.0" y="238.2" font-size="34" text-anchor="middle" fill="#151B26">3</text>
+<text x="530.0" y="238.2" font-size="34" text-anchor="middle" fill="#151B26">12</text>
+<text x="760.0" y="238.2" font-size="34" text-anchor="middle" fill="#151B26">18</text>
+</svg>

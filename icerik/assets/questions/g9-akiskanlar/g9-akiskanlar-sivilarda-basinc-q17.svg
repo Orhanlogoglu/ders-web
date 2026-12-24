@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 420" width="780" height="420" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="780" height="420" fill="#FFFFFF"/>
+<rect x="43" y="120" width="354" height="220" fill="#D3E6F7" stroke="none" stroke-width="0"/>
+<line x1="40" y1="120" x2="400" y2="120" stroke="#4F7FAF" stroke-width="3" stroke-linecap="round"/>
+<polyline points="40,60 40,340 400,340 400,60" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="220" y="310" font-size="36" text-anchor="middle" fill="#4A5464">3A</text>
+<text x="220" y="395" font-size="38" text-anchor="middle" fill="#151B26">X</text>
+<rect x="523" y="120" width="114" height="220" fill="#D3E6F7" stroke="none" stroke-width="0"/>
+<line x1="520" y1="120" x2="640" y2="120" stroke="#4F7FAF" stroke-width="3" stroke-linecap="round"/>
+<polyline points="520,60 520,340 640,340 640,60" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="580" y="310" font-size="36" text-anchor="middle" fill="#4A5464">A</text>
+<text x="580" y="395" font-size="38" text-anchor="middle" fill="#151B26">Y</text>
+<line x1="450" y1="120" x2="450" y2="340" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="440" y1="120" x2="460" y2="120" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="440" y1="340" x2="460" y2="340" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<text x="480" y="242" font-size="36" text-anchor="start" fill="#4A5464" font-style="italic">h</text>
+<line x1="690" y1="120" x2="690" y2="340" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="680" y1="120" x2="700" y2="120" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="680" y1="340" x2="700" y2="340" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<text x="720" y="242" font-size="36" text-anchor="start" fill="#4A5464" font-style="italic">h</text>
+
+</svg>

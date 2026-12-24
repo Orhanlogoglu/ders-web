@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="400" fill="#FFFFFF"/>
+<rect x="20" y="110" width="620" height="180" rx="40" fill="#F4F6F9" stroke="#151B26" stroke-width="3"/>
+<rect x="45" y="170" width="70" height="60" fill="#DDE7F5" stroke="#0066E6" stroke-width="3"/>
+<text x="20.0" y="345.0" font-size="32" text-anchor="start" fill="#151B26">elektron tabancası</text>
+<line x1="115.0" y1="200.0" x2="318.0" y2="200.0" stroke="#0066E6" stroke-width="4" stroke-linecap="round"/>
+<polygon points="318.0,200.0 300.0,209.0 300.0,191.0" fill="#0066E6"/>
+<rect x="325" y="140" width="12" height="120" fill="#FBE3B4" stroke="#151B26" stroke-width="2.5"/>
+<text x="331.0" y="85.0" font-size="32" text-anchor="middle" fill="#151B26">ince metal folyo</text>
+<line x1="340.0" y1="200.0" x2="580.0" y2="200.0" stroke="#0066E6" stroke-width="3.5" stroke-linecap="round"/>
+<polygon points="586.0,200.0 568.0,209.0 568.0,191.0" fill="#0066E6"/>
+<line x1="340.0" y1="200.0" x2="580.0" y2="135.0" stroke="#0066E6" stroke-width="3.5" stroke-linecap="round"/>
+<polygon points="586.0,135.0 570.9,148.3 566.3,130.9" fill="#0066E6"/>
+<line x1="340.0" y1="200.0" x2="580.0" y2="265.0" stroke="#0066E6" stroke-width="3.5" stroke-linecap="round"/>
+<polygon points="586.0,265.0 566.3,269.1 570.9,251.7" fill="#0066E6"/>
+<rect x="600" y="115" width="14" height="170" fill="#8A94A6" stroke="#151B26" stroke-width="2.5"/>
+<text x="607.0" y="345.0" font-size="32" text-anchor="middle" fill="#151B26">ekran</text>
+<circle cx="775" cy="200" r="88" fill="#1B2433" stroke="#151B26" stroke-width="3"/>
+<circle cx="775" cy="200" r="9" fill="#FFD84D"/>
+<circle cx="775" cy="200" r="38" fill="none" stroke="#FFD84D" stroke-width="6"/>
+<circle cx="775" cy="200" r="70" fill="none" stroke="#FFD84D" stroke-width="6"/>
+<text x="775.0" y="345.0" font-size="30" text-anchor="middle" fill="#151B26">önden görünüş</text>
+</svg>

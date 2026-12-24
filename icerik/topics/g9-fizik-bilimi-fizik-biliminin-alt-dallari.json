@@ -1,0 +1,355 @@
+{
+  "id": "g9-fizik-bilimi-fizik-biliminin-alt-dallari",
+  "title": "Fizik Biliminin Alt Dalları",
+  "reviewed": false,
+  "slides": [
+    {
+      "type": "title",
+      "title": "Fizik Biliminin Alt Dalları",
+      "subtitle": "Olayları çalışma alanlarına göre ayırmak",
+      "image": "g9-fizik-bilimi-simsek.jpg"
+    },
+    {
+      "type": "steps",
+      "title": "Bir yıldırımda neler oluyor?",
+      "steps": [
+        "Bulutta ve yerde zıt yükler birikir.",
+        "Yük, bulutla yer arasında bir anda boşalır.",
+        "Hava ısınıp genişler, plazma olur ve parlar.",
+        "Önce şimşek görülür, sonra gök gürültüsü duyulur."
+      ],
+      "webScene": {
+        "scene": "lightningStory",
+        "beats": [
+          {
+            "phase": "yuk",
+            "caption": "Bulutta ve yerde zıt yükler birikir."
+          },
+          {
+            "phase": "bosalma",
+            "caption": "Yük, bulutla yer arasında bir anda boşalır."
+          },
+          {
+            "phase": "plazma",
+            "caption": "Hava ısınıp genişler, plazma olur ve parlar."
+          },
+          {
+            "phase": "ses",
+            "caption": "Önce şimşek görülür, sonra gök gürültüsü duyulur."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: fizik biliminin tanımı",
+      "recallFrom": [
+        "g9-fizik-bilimi-fizik-bilimi"
+      ],
+      "steps": [
+        "Fizik; madde, enerji ve aralarındaki etkileşimleri inceler.",
+        "Enerji bir cisimden ötekine iş (itme, çekme), ısı, ışık ya da ses yoluyla aktarılabilir.",
+        "Etkileşim, cisimlerin birbirine kuvvet uygulaması ya da enerji aktarmasıdır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Alt dallar: gözle gördüğümüz olaylar",
+      "steps": [
+        "Mekanik: kuvvet, hareket ve denge.",
+        "Elektromanyetizma: elektrik yükü, akım ve mıknatıs.",
+        "Termodinamik: ısı, sıcaklık ve enerji dönüşümü.",
+        "Optik: ışık ve görme."
+      ],
+      "webScene": {
+        "scene": "branchesOne",
+        "beats": [
+          {
+            "phase": "mekanik",
+            "caption": "Mekanik: kuvvet, hareket ve denge."
+          },
+          {
+            "phase": "elektro",
+            "caption": "Elektromanyetizma: elektrik yükü, akım ve mıknatıs."
+          },
+          {
+            "phase": "termo",
+            "caption": "Termodinamik: ısı, sıcaklık ve enerji dönüşümü."
+          },
+          {
+            "phase": "optik",
+            "caption": "Optik: ışık ve görme."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Alt dallar: maddenin içi",
+      "steps": [
+        "Katı hâl fiziği: katıların yapısı ve yarı iletkenler.",
+        "Atom fiziği: elektronlar düzey değiştirince ışık yayılır.",
+        "Nükleer fizik: çekirdeğin yapısı ve tepkimeleri.",
+        "Yüksek enerji ve plazma fiziği: temel parçacıklar ve iyonlaşmış gaz."
+      ],
+      "webScene": {
+        "scene": "branchesTwo",
+        "beats": [
+          {
+            "phase": "kati",
+            "caption": "Katı hâl fiziği: katıların yapısı ve yarı iletkenler."
+          },
+          {
+            "phase": "atom",
+            "caption": "Atom fiziği: elektronlar düzey değiştirince ışık yayılır."
+          },
+          {
+            "phase": "nukleer",
+            "caption": "Nükleer fizik: çekirdeğin yapısı ve tepkimeleri."
+          },
+          {
+            "phase": "yuksek",
+            "caption": "Yüksek enerji ve plazma fiziği: temel parçacıklar ve iyonlaşmış gaz."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Maddenin içine yolculuk",
+      "steps": [
+        "Kristalde atomlar düzenli dizilir.",
+        "Atomun kütlesinin neredeyse tamamı çekirdeğindedir.",
+        "Çekirdek, atomdan on binlerce kat küçüktür.",
+        "Proton da kuarklardan oluşur."
+      ],
+      "webScene": {
+        "scene": "insideMatter",
+        "beats": [
+          {
+            "phase": "kati",
+            "caption": "Kristalde atomlar düzenli dizilir."
+          },
+          {
+            "phase": "atom",
+            "caption": "Atomun kütlesinin neredeyse tamamı çekirdeğindedir."
+          },
+          {
+            "phase": "cekirdek",
+            "caption": "Çekirdek, atomdan on binlerce kat küçüktür."
+          },
+          {
+            "phase": "kuark",
+            "caption": "Proton da kuarklardan oluşur."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Kızakta iki alt dal",
+      "steps": [
+        "Kızağın hareketi mekaniğin konusudur.",
+        "Sürtünmeyle ısınma termodinamiğin konusudur."
+      ],
+      "webScene": {
+        "scene": "sledBranches",
+        "beats": [
+          {
+            "phase": "hareket",
+            "caption": "Kızağın hareketi mekaniğin konusudur."
+          },
+          {
+            "phase": "surtunme",
+            "caption": "Sürtünmeyle ısınma termodinamiğin konusudur."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Bir telefonda dört alt dal",
+      "steps": [
+        "Kamera merceği: optik.",
+        "İşlemci çipi: katı hâl fiziği.",
+        "Anten: elektromanyetizma.",
+        "Hareket algılayıcı: mekanik."
+      ],
+      "webScene": {
+        "scene": "phoneInside",
+        "beats": [
+          {
+            "phase": "kamera",
+            "caption": "Kamera merceği: optik."
+          },
+          {
+            "phase": "cip",
+            "caption": "İşlemci çipi: katı hâl fiziği."
+          },
+          {
+            "phase": "anten",
+            "caption": "Anten: elektromanyetizma."
+          },
+          {
+            "phase": "algilayici",
+            "caption": "Hareket algılayıcı: mekanik."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Teknolojide fizik: yapay zekâ, nanoteknoloji, mikroelektronik",
+      "enrichment": true,
+      "steps": [
+        "**Mikroelektronik:** Çiplerdeki çok sayıda küçük transistör yarı iletkenlerden yapılır; katı hâl fiziğine dayanır.",
+        "**Nanoteknoloji:** Nanometre düzeyindeki yapılarda maddenin elektriksel, optik ve manyetik özellikleri değişir.",
+        "**Yapay zekâ:** Fizikle geliştirilen çiplerde çalışır; fizikçiler deney verilerini incelerken ondan yararlanır.",
+        "**Ortak nokta:** Üçünde de katıların yapısı, elektrik ve ışık bilgisi, yani fiziğin alt dalları iş başındadır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: hangi alt dal?",
+      "lead": "Olayı ayıran özelliğe bak, seç.",
+      "steps": [
+        "**Büyük olaylar:** mekanikten optiğe.",
+        "**Maddenin içi:** atomdan parçacığa.",
+        "**Yıldırım ne kadar uzak?** (ek bilgi) Gök gürültüsünün gecikmesinden bulun."
+      ],
+      "webSim": {
+        "simulation": "branchGame",
+        "start": {}
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Fizik, çalışma alanlarına göre alt dallara ayrılır.",
+        "Mekanik kuvvet ve hareketi, elektromanyetizma elektrik ve manyetizmayı, termodinamik ısıyı, optik ışığı inceler.",
+        "Katı hâl fiziği katıların yapısını, atom fiziği elektronların düzenini, nükleer fizik çekirdeği inceler.",
+        "Yüksek enerji ve plazma fiziği temel parçacıkları ve plazma hâlini inceler.",
+        "Bir olay ya da cihaz birden çok alt dalın çalışma alanına girebilir.",
+        "Sınıflandırırken olayı ötekilerden ayıran özelliğe bakılır ve gerekçe söylenir."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "g9-fizik-bilimi-fizik-biliminin-alt-dallari-ornek-1",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Miraç bir bilim müzesinde, ışığın ince bir cam lifin içinde kıvrılarak ilerlediğini gösteren bir düzenek görüyor. Görevli, internet kablolarındaki fiber optik liflerin de bu ilkeyle çalıştığını anlatıyor.",
+      "stem": "Düzenekteki olay fizik biliminin hangi alt dalının çalışma alanındadır?",
+      "options": [
+        "Optik",
+        "Elektromanyetizma",
+        "Katı hâl fiziği",
+        "Mekanik"
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "Düzenekte incelenen, ışığın lifin içinde yansıyarak ilerlemesidir.",
+        "Işığın yayılması ve yansıması optiğin çalışma alanıdır.",
+        "Kablonun internetle ilgili olması onu elektromanyetizmaya, camın katı olması katı hâl fiziğine ait yapmaz."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g9-fizik-bilimi-fizik-biliminin-alt-dallari-ornek-2",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Asel dört olayı alt dallarla eşleştiriyor: (1) ocaktaki tencerenin sapının ısınması, (2) radyoaktif bir çekirdeğin ışıma yaparak başka bir çekirdeğe dönüşmesi, (3) duvardaki rafın kitapları dengede taşıması, (4) elektrik süpürgesinin motorunun dönmesi. Alt dallar a) mekanik, b) termodinamik, c) nükleer fizik, d) elektromanyetizma olarak verilmiştir.",
+      "stem": "Olaylar ile alt dalların doğru eşleştirilmesi hangisidir?",
+      "options": [
+        "1-b, 2-c, 3-d, 4-a",
+        "1-b, 2-d, 3-a, 4-c",
+        "1-b, 2-c, 3-a, 4-d",
+        "1-a, 2-c, 3-b, 4-d"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Tencere sapının ısınması ısı aktarımıdır: termodinamik (1-b).",
+        "Çekirdeğin dönüşmesi nükleer fiziğin konusudur (2-c).",
+        "Rafın kitapları dengede taşıması kuvvetlerin dengesidir: mekanik (3-a).",
+        "Motor, akım ve mıknatıs etkileşimiyle döner: elektromanyetizma (4-d)."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g9-fizik-bilimi-fizik-biliminin-alt-dallari-ornek-3",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Kerim, atom fiziği ile nükleer fiziği karıştırdığını fark ediyor. Öğretmeni ondan iki alt dalı birbirinden ayıran özelliği bulmasını istiyor.",
+      "stem": "Atom fiziğini nükleer fizikten ayıran özellik aşağıdakilerden hangisidir?",
+      "options": [
+        "Atom fiziği hafif atomları, nükleer fizik ağır atomları inceleyen daldır.",
+        "İkisi de çekirdeği inceler; atom fiziği deneyle, nükleer fizik hesapla çalışır.",
+        "Atom fiziği tek bir atomu, nükleer fizik çok sayıda atomu birlikte inceler.",
+        "Atom fiziği elektronların düzenini, nükleer fizik çekirdeğin yapısını inceler."
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "Atom, çekirdek ve çevresindeki elektronlardan oluşur.",
+        "Atom fiziği elektronların düzenini ve enerji düzeylerini inceler.",
+        "Nükleer fizik çekirdeğin yapısını, radyoaktifliği ve çekirdek tepkimelerini inceler; ayırt edici özellik atomun incelenen bölümüdür.",
+        "Atomun ağır ya da hafif olması, tek ya da çok sayıda atoma bakılması ve deney ya da hesap kullanılması iki dalı ayırmaz."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g9-fizik-bilimi-fizik-biliminin-alt-dallari-ornek-4",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Nazlı bir güneş enerjisi santralini geziyor. Gördüklerini fizik biliminin alt dallarıyla ilişkilendirerek üç not alıyor.",
+      "statements": [
+        "Güneş panelleri yarı iletken malzemelerden yapılır; bu malzemelerin geliştirilmesi katı hâl fiziğinin çalışma alanındadır.",
+        "Güneş'in enerjisini çekirdek tepkimelerinden alması termodinamiğin çalışma alanındadır.",
+        "Panellerde oluşan elektrik akımının kablolarla şebekeye iletilmesi elektromanyetizmanın çalışma alanındadır."
+      ],
+      "stem": "Buna göre, I, II ve III ifadelerinden hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "I. Doğru: yarı iletken malzemeler katı hâl fiziğinin çalışma alanındadır.",
+        "II. Yanlış: çekirdeklerin tepkimesinden enerji elde edilmesi nükleer fiziğin konusudur; enerji sözcüğü olayı termodinamiğe ait yapmaz.",
+        "III. Doğru: akımın iletilmesi elektromanyetizmanın konusudur.",
+        "Doğru olanlar: I ve III."
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "g9-fizik-bilimi-fizik-biliminin-alt-dallari-ornek-5",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Bora mikrodalga fırının nasıl çalıştığını araştırıyor. Fırının ürettiği mikrodalgaların elektrik ve manyetik alanlardan oluşan dalgalar olduğunu, bu dalgaların yemekteki su moleküllerini hareket ettirerek yemeği ısıttığını öğreniyor.",
+      "stem": "Bu olay hangi iki alt dalın çalışma alanına girer?",
+      "options": [
+        "Nükleer fizik ve termodinamik",
+        "Elektromanyetizma ve termodinamik",
+        "Optik ve mekanik",
+        "Atom fiziği ve optik"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Mikrodalgalar elektrik ve manyetik alanlardan oluşan dalgalardır: elektromanyetizma.",
+        "Su moleküllerinin hızlanması yemeğin ısınması demektir; ısınma termodinamiğin konusudur.",
+        "Mikrodalga, radyoaktif maddelerin ışımasıyla ilgili değildir; nükleer fizik bu olayda yoktur."
+      ],
+      "difficulty": 2
+    }
+  ]
+}

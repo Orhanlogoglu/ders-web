@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 930 608" width="930" height="608" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="930" height="608" fill="#FFFFFF"/>
+<text x="145.0" y="118.3" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" >Dalga</text>
+<text x="405.0" y="72.7" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" >Titreşim</text><text x="405.0" y="118.3" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" >doğrultusuna</text><text x="405.0" y="163.9" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" >göre</text>
+<text x="725.0" y="72.7" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" >Taşıdığı</text><text x="725.0" y="118.3" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" >enerjiye</text><text x="725.0" y="163.9" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" >göre</text>
+<text x="145.0" y="226.3" font-size="38" text-anchor="middle" fill="#151B26" >Ses dalgası</text>
+<text x="405.0" y="226.3" font-size="38" text-anchor="middle" fill="#151B26" >Boyuna</text>
+<text x="725.0" y="226.3" font-size="38" text-anchor="middle" fill="#151B26" >Mekanik</text>
+<text x="145.0" y="292.3" font-size="38" text-anchor="middle" fill="#151B26" >Işık</text>
+<text x="405.0" y="292.3" font-size="38" text-anchor="middle" fill="#151B26" >Enine</text>
+<text x="725.0" y="292.3" font-size="38" text-anchor="middle" fill="#151B26" >Elektromanyetik</text>
+<text x="145.0" y="358.3" font-size="38" text-anchor="middle" fill="#151B26" >Su dalgası</text>
+<text x="405.0" y="358.3" font-size="38" text-anchor="middle" fill="#151B26" >Enine</text>
+<text x="725.0" y="358.3" font-size="38" text-anchor="middle" fill="#151B26" >Mekanik</text>
+<text x="145.0" y="418.5" font-size="38" text-anchor="middle" fill="#151B26" >Deprem</text><text x="145.0" y="464.1" font-size="38" text-anchor="middle" fill="#151B26" >dalgaları</text>
+<text x="405.0" y="418.5" font-size="38" text-anchor="middle" fill="#151B26" >Hem enine</text><text x="405.0" y="464.1" font-size="38" text-anchor="middle" fill="#151B26" >hem boyuna</text>
+<text x="725.0" y="441.3" font-size="38" text-anchor="middle" fill="#151B26" >Mekanik</text>
+<text x="145.0" y="518.5" font-size="38" text-anchor="middle" fill="#151B26" >Radyo</text><text x="145.0" y="564.1" font-size="38" text-anchor="middle" fill="#151B26" >dalgası</text>
+<text x="405.0" y="541.3" font-size="38" text-anchor="middle" fill="#151B26" >Enine</text>
+<text x="725.0" y="541.3" font-size="38" text-anchor="middle" fill="#151B26" >Elektromanyetik</text>
+<line x1="30" y1="180" x2="900" y2="180" stroke="#151B26" stroke-width="3"/>
+<line x1="30" y1="246" x2="900" y2="246" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="30" y1="312" x2="900" y2="312" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="30" y1="378" x2="900" y2="378" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="30" y1="478" x2="900" y2="478" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="260" y1="30" x2="260" y2="578" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="550" y1="30" x2="550" y2="578" stroke="#4A5464" stroke-width="1.5"/>
+<rect x="30" y="30" width="870" height="548" fill="none" stroke="#151B26" stroke-width="3"/>
+</svg>

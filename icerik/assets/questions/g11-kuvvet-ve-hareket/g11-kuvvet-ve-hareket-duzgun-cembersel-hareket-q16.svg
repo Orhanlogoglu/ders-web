@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="520" fill="#FFFFFF"/>
+<circle cx="450.0" cy="265.0" r="190.0" fill="none" stroke="#4A5464" stroke-width="3" stroke-dasharray="14 10"/>
+<line x1="450.0" y1="265.0" x2="450.0" y2="81.0" stroke="#B8C4D6" stroke-width="22" stroke-linecap="round"/>
+<line x1="450.0" y1="265.0" x2="290.7" y2="357.0" stroke="#B8C4D6" stroke-width="22" stroke-linecap="round"/>
+<line x1="450.0" y1="265.0" x2="609.3" y2="357.0" stroke="#B8C4D6" stroke-width="22" stroke-linecap="round"/>
+<circle cx="450.0" cy="265.0" r="26.0" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<text x="410.0" y="279.0" font-size="40" text-anchor="end" fill="#151B26">O</text>
+<circle cx="450.0" cy="75.0" r="10.0" fill="#151B26" stroke="#151B26" stroke-width="3"/>
+<text x="478.0" y="67.0" font-size="42" text-anchor="start" fill="#151B26" font-weight="700">K</text>
+<circle cx="640.0" cy="265.0" r="10.0" fill="#151B26" stroke="#151B26" stroke-width="3"/>
+<text x="664.0" y="279.0" font-size="42" text-anchor="start" fill="#151B26" font-weight="700">L</text>
+<circle cx="450.0" cy="455.0" r="10.0" fill="#151B26" stroke="#151B26" stroke-width="3"/>
+<text x="478.0" y="485.0" font-size="42" text-anchor="start" fill="#151B26" font-weight="700">M</text>
+<path d="M233.9,186.3 L238.3,175.1 L243.3,164.2 L248.8,153.5 L254.9,143.1 L261.6,133.1 L268.8,123.4 L276.4,114.1 L284.6,105.2 L293.1,96.8 L302.2,88.8 L311.6,81.3 L321.4,74.3 L331.5,67.9 L342.0,61.9 L352.8,56.5" fill="none" stroke="#4A5464" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="374.4,45.8 360.7,63.0 352.4,46.4" fill="#4A5464"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 0 900 400" width="900" height="400" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="20" y="0" width="900" height="400" fill="#FFFFFF"/>
+<line x1="40" y1="40" x2="618" y2="40" stroke="#8A93A3" stroke-width="5" stroke-linecap="round"/>
+<polygon points="640,40 618,51 618,29" fill="#8A93A3"/>
+<line x1="40" y1="360" x2="618" y2="360" stroke="#8A93A3" stroke-width="5" stroke-linecap="round"/>
+<polygon points="640,360 618,371 618,349" fill="#8A93A3"/>
+<text x="670" y="52" font-size="36" text-anchor="start" fill="#4A5464"><tspan font-style="italic">B</tspan> = 0,5 T</text><line x1="140" y1="300" x2="390" y2="300" stroke="#4A5464" stroke-width="3" stroke-linecap="round" stroke-dasharray="12 8"/>
+<line x1="140" y1="300" x2="469.1" y2="110" stroke="#151B26" stroke-width="8" stroke-linecap="butt"/>
+<polygon points="366.6,169.2 350.5,193.5 337.5,170.9" fill="#151B26"/>
+<path d="M 310 300 A 170 170 0 0 0 287.2 215" fill="none" stroke="#4A5464" stroke-width="3"/>
+<text x="325" y="278" font-size="36" text-anchor="start" fill="#151B26">30°</text><text x="278.5" y="175" font-size="36" text-anchor="end" fill="#151B26"><tspan font-style="italic">I</tspan> = 4 A</text><text x="485.1" y="102" font-size="36" text-anchor="start" fill="#151B26">ℓ = 0,6 m</text>
+</svg>

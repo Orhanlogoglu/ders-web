@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="520" fill="#FFFFFF"/>
+<text x="225.0" y="60.0" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">50 g buz</text>
+<path d="M115,120 L115,300 L335,300 L335,120" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="190.0" y="226.0" width="70.0" height="70.0" fill="#EAF4FC" stroke="#4A5464" stroke-width="3" rx="6"/>
+<line x1="204.0" y1="243.5" x2="221.5" y2="243.5" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<rect x="85.0" y="306.0" width="280.0" height="62.0" fill="#676B71" stroke="#151B26" stroke-width="3" rx="8"/>
+<text x="225.0" y="350.0" font-size="36" text-anchor="middle" fill="#FFFFFF" font-weight="700">Isıtıcı</text>
+<text x="225.0" y="440.0" font-size="38" text-anchor="middle" fill="#151B26">Buzun sıcaklığı:</text>
+<text x="225.0" y="495.0" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">0 °C</text>
+<text x="675.0" y="60.0" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">100 g buz</text>
+<path d="M565,120 L565,300 L785,300 L785,120" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="625.0" y="196.0" width="100.0" height="100.0" fill="#EAF4FC" stroke="#4A5464" stroke-width="3" rx="6"/>
+<line x1="645.0" y1="221.0" x2="670.0" y2="221.0" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<rect x="535.0" y="306.0" width="280.0" height="62.0" fill="#676B71" stroke="#151B26" stroke-width="3" rx="8"/>
+<text x="675.0" y="350.0" font-size="36" text-anchor="middle" fill="#FFFFFF" font-weight="700">Isıtıcı</text>
+<text x="675.0" y="440.0" font-size="38" text-anchor="middle" fill="#151B26">Buzun sıcaklığı:</text>
+<text x="675.0" y="495.0" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">0 °C</text>
+</svg>

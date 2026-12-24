@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 572" width="900" height="572" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="572" fill="#FFFFFF"/>
+<line x1="20" y1="10" x2="880" y2="10" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<text x="65.0" y="67.0" font-size="30" text-anchor="middle" fill="#151B26" font-weight="700" >Sıra</text>
+<text x="225.0" y="67.0" font-size="30" text-anchor="middle" fill="#151B26" font-weight="700" >Uygulama</text>
+<text x="610.0" y="67.0" font-size="30" text-anchor="middle" fill="#151B26" font-weight="700" >İşlevi</text>
+<line x1="20" y1="102" x2="880" y2="102" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<text x="65.0" y="159.0" font-size="28" text-anchor="middle" fill="#151B26" >1</text>
+<text x="122.0" y="158.0" font-size="28" text-anchor="start" fill="#151B26" >MR cihazı</text>
+<text x="352.0" y="141.0" font-size="28" text-anchor="start" fill="#151B26" >Süper iletken bobinler çok güçlü</text>
+<text x="352.0" y="175.0" font-size="28" text-anchor="start" fill="#151B26" >ve kararlı bir manyetik alan üretir.</text>
+<line x1="20" y1="194" x2="880" y2="194" stroke="#4A5464" stroke-width="1.5" stroke-linecap="round"/>
+<text x="65.0" y="251.0" font-size="28" text-anchor="middle" fill="#151B26" >2</text>
+<text x="122.0" y="233.0" font-size="28" text-anchor="start" fill="#151B26" >Parçacık</text>
+<text x="122.0" y="267.0" font-size="28" text-anchor="start" fill="#151B26" >hızlandırıcısı</text>
+<text x="352.0" y="233.0" font-size="28" text-anchor="start" fill="#151B26" >Süper iletken mıknatıslar parçacıkları</text>
+<text x="352.0" y="267.0" font-size="28" text-anchor="start" fill="#151B26" >hızlandıran elektrik alanı üretir.</text>
+<line x1="20" y1="286" x2="880" y2="286" stroke="#4A5464" stroke-width="1.5" stroke-linecap="round"/>
+<text x="65.0" y="343.0" font-size="28" text-anchor="middle" fill="#151B26" >3</text>
+<text x="122.0" y="342.0" font-size="28" text-anchor="start" fill="#151B26" >Hızlı tren</text>
+<text x="352.0" y="325.0" font-size="28" text-anchor="start" fill="#151B26" >Süper iletken mıknatıslar treni</text>
+<text x="352.0" y="359.0" font-size="28" text-anchor="start" fill="#151B26" >yoldan yukarıda tutar.</text>
+<line x1="20" y1="378" x2="880" y2="378" stroke="#4A5464" stroke-width="1.5" stroke-linecap="round"/>
+<text x="65.0" y="435.0" font-size="28" text-anchor="middle" fill="#151B26" >4</text>
+<text x="122.0" y="434.0" font-size="28" text-anchor="start" fill="#151B26" >Enerji iletimi</text>
+<text x="352.0" y="417.0" font-size="28" text-anchor="start" fill="#151B26" >Süper iletken kablo elektriği</text>
+<text x="352.0" y="451.0" font-size="28" text-anchor="start" fill="#151B26" >ısı kaybı olmadan taşır.</text>
+<line x1="20" y1="470" x2="880" y2="470" stroke="#4A5464" stroke-width="1.5" stroke-linecap="round"/>
+<text x="65.0" y="527.0" font-size="28" text-anchor="middle" fill="#151B26" >5</text>
+<text x="122.0" y="526.0" font-size="28" text-anchor="start" fill="#151B26" >Hassas ölçüm</text>
+<text x="352.0" y="509.0" font-size="28" text-anchor="start" fill="#151B26" >Süper iletken algılayıcılar çok zayıf</text>
+<text x="352.0" y="543.0" font-size="28" text-anchor="start" fill="#151B26" >manyetik alanları ölçer.</text>
+<line x1="20" y1="562" x2="880" y2="562" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="110" y1="10" x2="110" y2="562" stroke="#4A5464" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="340" y1="10" x2="340" y2="562" stroke="#4A5464" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="20" y="10" width="860" height="552" fill="none" stroke="#151B26" stroke-width="3"/>
+</svg>

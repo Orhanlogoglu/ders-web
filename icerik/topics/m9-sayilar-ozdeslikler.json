@@ -1,0 +1,237 @@
+{
+  "id": "m9-sayilar-ozdeslikler",
+  "title": "Cebirsel Özdeşlikler",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Cebirsel Özdeşlikler",
+      "subtitle": "Tam kare ve iki kare farkı özdeşliklerinin geometrik anlamı"
+    },
+    {
+      "type": "imageText",
+      "title": "(*a* + *b*)² neden *a*² + *b*² değildir?",
+      "image": "m9-sayilar-ozdeslik-alan-modeli.png",
+      "body": "Kenarı *a* + *b* olan bir karenin alanı 4 parçaya bölünür: bir *a*² karesi, bir *b*² karesi ve iki adet *a*·*b* dikdörtgeni. Bu yüzden (*a* + *b*)² = *a*² + 2*ab* + *b*² özdeşliği her gerçek sayı için geçerlidir."
+    },
+    {
+      "type": "formula",
+      "title": "Üç temel özdeşlik",
+      "formula": "(*a* + *b*)² = *a*² + 2*ab* + *b*²   |   (*a* − *b*)² = *a*² − 2*ab* + *b*²   |   *a*² − *b*² = (*a* − *b*)(*a* + *b*)",
+      "notes": [
+        "Özdeşlik, değişkenin aldığı tüm gerçek sayı değerleri için doğru olan eşitliktir.",
+        "İki kare farkı büyük sayıların çarpımını zihinden kolayca hesaplamayı sağlar."
+      ]
+    },
+    {
+      "type": "quickCheck",
+      "title": "Hızlı yoklama: zihinden iki kare farkı",
+      "question": "103² − 97² işleminin sonucu kaçtır?",
+      "options": [
+        "600",
+        "1200",
+        "36",
+        "2000"
+      ],
+      "answerIndex": 1,
+      "explanation": "(103 − 97)(103 + 97) = 6 · 200 = 1200."
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: toplam ve çarpımdan kareler toplamına",
+      "lead": "*x* + *y* = 7 ve *x*·*y* = 10 ise *x*² + *y*² kaçtır?",
+      "leadKind": "question",
+      "steps": [
+        "(*x* + *y*)² = *x*² + 2*xy* + *y*² özdeşliğini yazalım.",
+        "Bilinenleri yerine koyalım: 7² = *x*² + *y*² + 2 · 10.",
+        "49 = *x*² + *y*² + 20 → *x*² + *y*² = 29."
+      ]
+    },
+    {
+      "type": "quickCheck",
+      "title": "Düşündüren soru: ortak çarpan + iki kare farkı",
+      "question": "3*x*² − 27 ifadesinin çarpanlarına ayrılmış hâli hangisidir?",
+      "options": [
+        "3(*x* − 3)²",
+        "3(*x* − 3)(*x* + 3)",
+        "(3*x* − 9)(*x* + 3)",
+        "3(*x* − 9)(*x* + 9)"
+      ],
+      "answerIndex": 1,
+      "explanation": "Önce 3 ortak parantezine alınır: 3(*x*² − 9) = 3(*x* − 3)(*x* + 3)."
+    },
+    {
+      "type": "graph",
+      "title": "Grafik: kare alanı *A* = *x*²",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Kenar uzunluğu (cm)",
+        "yLabel": "Alan (cm²)",
+        "series": [
+          {
+            "name": "x²",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                3,
+                9
+              ],
+              [
+                4,
+                16
+              ],
+              [
+                5,
+                25
+              ]
+            ]
+          }
+        ],
+        "note": "Kenar uzunluğu arttıkça alan doğrusal değil karesel artar."
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "(*a* ± *b*)² = *a*² ± 2*ab* + *b*².",
+        "*a*² − *b*² = (*a* − *b*)(*a* + *b*).",
+        "Çarpanlara ayırmada ilk adım her zaman ortak çarpan parantezidir."
+      ]
+    },
+    {
+      "type": "title",
+      "title": "Yazılı Soruları",
+      "subtitle": "Açık uçlu pekiştirme ve değerlendirme soruları"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 1",
+      "difficulty": "standard",
+      "question": "Alan modeli kullanarak (2*x* + 3)² ifadesini açınız ve *x* = 5 için değerini hesaplayınız.",
+      "image": "m9-sayilar-ozdeslik-alan-modeli.png",
+      "solution": [
+        "(2*x* + 3)² = (2*x*)² + 2·(2*x*)·3 + 3² = 4*x*² + 12*x* + 9.",
+        "*x* = 5 için: 4·25 + 12·5 + 9 = 100 + 60 + 9 = 169.",
+        "Kontrol: (2·5 + 3)² = 13² = 169."
+      ],
+      "answer": "4*x*² + 12*x* + 9; *x* = 5 için 169"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 2",
+      "difficulty": "medium",
+      "question": "*a* − *b* = 6 ve *a*·*b* = 8 olduğuna göre *a*² + *b*² toplamını bulunuz.",
+      "solution": [
+        "(*a* − *b*)² = *a*² − 2*ab* + *b*² özdeşliğini kullanalım.",
+        "6² = *a*² + *b*² − 2·8 → 36 = *a*² + *b*² − 16.",
+        "*a*² + *b*² = 36 + 16 = 52."
+      ],
+      "answer": "52"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 3",
+      "difficulty": "medium",
+      "question": "Kenar uzunluğu 45 cm olan kare şeklindeki bir kartonun köşesinden kenarı 15 cm olan kare kesilip atılıyor. Kalan bölgenin alanını iki kare farkı özdeşliğiyle hesaplayınız.",
+      "solution": [
+        "Kalan alan = 45² − 15².",
+        "İki kare farkı: (45 − 15)(45 + 15) = 30 · 60.",
+        "Sonuç: 1800 cm²."
+      ],
+      "answer": "1800 cm²"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 4",
+      "difficulty": "hard",
+      "question": "*x* + 1/*x* = 5 olduğuna göre *x*² + 1/*x*² değerini bulunuz.",
+      "solution": [
+        "Eşitliğin her iki yanının karesini alalım: (*x* + 1/*x*)² = 5².",
+        "Açılım: *x*² + 2·*x*·(1/*x*) + 1/*x*² = 25.",
+        "*x*·(1/*x*) = 1 olduğundan *x*² + 2 + 1/*x*² = 25 → *x*² + 1/*x*² = 23."
+      ],
+      "answer": "23"
+    }
+  ],
+  "questions": [
+    {
+      "id": "m9-ozdeslik-q1",
+      "stem": "(*x* − 4)² ifadesinin açılımı hangisidir?",
+      "options": [
+        "*x*² − 16",
+        "*x*² − 8*x* + 16",
+        "*x*² + 8*x* + 16",
+        "*x*² − 4*x* + 16"
+      ],
+      "answerIndex": 1,
+      "explanation": "(*x* − 4)² = *x*² − 2·4·*x* + 4² = *x*² − 8*x* + 16.",
+      "kind": "example",
+      "story": "Bir 9. sınıf öğrencisi cebirsel özdeşlikler konusundaki 1. alıştırmayı çözüyor.",
+      "solutionSteps": [
+        "(*x* − 4)² = *x*² − 2·4·*x* + 4² = *x*² − 8*x* + 16."
+      ]
+    },
+    {
+      "id": "m9-ozdeslik-q2",
+      "stem": "52² − 48² işleminin sonucu kaçtır?",
+      "options": [
+        "400",
+        "200",
+        "16",
+        "4000"
+      ],
+      "answerIndex": 0,
+      "explanation": "(52 − 48)(52 + 48) = 4 · 100 = 400.",
+      "kind": "example",
+      "story": "Bir 9. sınıf öğrencisi cebirsel özdeşlikler konusundaki 2. alıştırmayı çözüyor.",
+      "solutionSteps": [
+        "(52 − 48)(52 + 48) = 4 · 100 = 400."
+      ]
+    },
+    {
+      "id": "m9-ozdeslik-q3",
+      "stem": "*a* + *b* = 9 ve *a*² − *b*² = 27 ise *a* − *b* kaçtır?",
+      "options": [
+        "2",
+        "3",
+        "6",
+        "18"
+      ],
+      "answerIndex": 1,
+      "explanation": "*a*² − *b*² = (*a* − *b*)(*a* + *b*) → 27 = (*a* − *b*)·9 → *a* − *b* = 3.",
+      "kind": "example",
+      "story": "Bir 9. sınıf öğrencisi cebirsel özdeşlikler konusundaki 3. alıştırmayı çözüyor.",
+      "solutionSteps": [
+        "*a*² − *b*² = (*a* − *b*)(*a* + *b*) → 27 = (*a* − *b*)·9 → *a* − *b* = 3."
+      ]
+    },
+    {
+      "id": "m9-ozdeslik-q4",
+      "stem": "(*x*² − 16) / (*x* + 4) ifadesinin en sade hâli hangisidir (*x* ≠ −4)?",
+      "options": [
+        "*x* + 4",
+        "*x* − 4",
+        "*x* − 12",
+        "4 − *x*"
+      ],
+      "answerIndex": 1,
+      "explanation": "(*x* − 4)(*x* + 4) / (*x* + 4) = *x* − 4.",
+      "kind": "example",
+      "story": "Bir 9. sınıf öğrencisi cebirsel özdeşlikler konusundaki 4. alıştırmayı çözüyor.",
+      "solutionSteps": [
+        "(*x* − 4)(*x* + 4) / (*x* + 4) = *x* − 4."
+      ]
+    }
+  ]
+}

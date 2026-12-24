@@ -1,0 +1,438 @@
+{
+  "id": "g12-atom-fizigine-giris-atom-kavraminin-tarihsel",
+  "title": "Atom Kavramının Tarihsel Gelişimi",
+  "reviewed": false,
+  "slides": [
+    {
+      "type": "title",
+      "title": "Atom Kavramının Tarihsel Gelişimi",
+      "subtitle": "Bölünmez küreden elektron bulutuna",
+      "image": "g12-atom-fizigine-giris-gaz-tupleri.jpg"
+    },
+    {
+      "type": "imageText",
+      "title": "Her element kendi rengini verir",
+      "image": "g12-atom-fizigine-giris-alev-testi.jpg",
+      "body": "Havai fişeklerin renkleri, sokak lambalarının sarı ışığı rastgele değildir. Fotoğraftaki alevlerde yakıt yanarken farklı metal tuzları ısıtılıyor; her tuz alevi kendi rengine boyar: pembe-kırmızı, turuncu, sarı, yeşil, mor gibi.\n\nAtomlar bu renkleri neden ve nasıl yayar? Cevap, atomun içini anlamamızı sağlayan modellerin hikâyesindedir."
+    },
+    {
+      "type": "steps",
+      "title": "Atom modelleri",
+      "steps": [
+        "Dalton: içi dolu, bölünemeyen küre.",
+        "Thomson: artı yüklü küreye gömülü elektronlar.",
+        "Rutherford: küçük çekirdek ve çevresinde elektronlar.",
+        "Bohr: belirli yörüngelerde elektronlar."
+      ],
+      "webScene": {
+        "scene": "atomModels",
+        "beats": [
+          {
+            "phase": "dalton",
+            "caption": "Dalton: içi dolu, bölünemeyen küre."
+          },
+          {
+            "phase": "thomson",
+            "caption": "Thomson: artı yüklü küreye gömülü elektronlar."
+          },
+          {
+            "phase": "rutherford",
+            "caption": "Rutherford: küçük çekirdek ve çevresinde elektronlar."
+          },
+          {
+            "phase": "bohr",
+            "caption": "Bohr: belirli yörüngelerde elektronlar."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: elektrik yükü ve elektriksel alan",
+      "recallFrom": [
+        "g11-elektrik-elektriksel-kuvvet"
+      ],
+      "steps": [
+        "Aynı cins yükler birbirini iter, zıt cins yükler çeker.",
+        "Elektriksel alan: yüklü bir cismin çevresinde, başka yüklere kuvvet uyguladığı bölge.",
+        "Alan çizgileri + yükten çıkar, − yüke girer; alanın yönü pozitif yüke etki eden kuvvetin yönüdür."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Thomson elektronu buluyor",
+      "steps": [
+        "Katot ışını düz gider ve ekranda parlar.",
+        "Elektrik alanda artı levhaya sapar: ışın eksi yüklüdür."
+      ],
+      "webScene": {
+        "scene": "cathodeRay",
+        "beats": [
+          {
+            "phase": "duz",
+            "caption": "Katot ışını düz gider ve ekranda parlar."
+          },
+          {
+            "phase": "sap",
+            "caption": "Elektrik alanda artı levhaya sapar: ışın eksi yüklüdür."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Millikan temel yükü ölçüyor",
+      "steps": [
+        "Yüklü yağ damlası ağırlığıyla düşer.",
+        "Elektriksel kuvvet ağırlığı dengeleyince damla asılı kalır."
+      ],
+      "webScene": {
+        "scene": "millikanDrop",
+        "beats": [
+          {
+            "phase": "dus",
+            "caption": "Yüklü yağ damlası ağırlığıyla düşer."
+          },
+          {
+            "phase": "asili",
+            "caption": "Elektriksel kuvvet ağırlığı dengeleyince damla asılı kalır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Rutherford çekirdeği buluyor",
+      "steps": [
+        "Thomson modeline göre alfa tanecikleri düz geçmeliydi.",
+        "Çok azı geri döndü: atomun ortasında küçük, ağır bir çekirdek vardır."
+      ],
+      "webScene": {
+        "scene": "rutherfordScatter",
+        "beats": [
+          {
+            "phase": "beklenen",
+            "caption": "Thomson modeline göre alfa tanecikleri düz geçmeliydi."
+          },
+          {
+            "phase": "gozlenen",
+            "caption": "Çok azı geri döndü: atomun ortasında küçük, ağır bir çekirdek vardır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Rutherford modelinin eksiği",
+      "steps": [
+        "Klasik fiziğe göre dolanan elektron ışıma yapıp enerji kaybetmeli, sonunda çekirdeğe düşmelidir.",
+        "Oysa atomlar kararlıdır.",
+        "Model, atomların neden yalnızca belirli renkler yaydığını da açıklayamaz.",
+        "Bu iki sorunu Bohr ele aldı."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Çizgi tayfı",
+      "steps": [
+        "Beyaz ışığın tayfı süreklidir.",
+        "Uyarılmış gazın tayfı ince çizgilerden oluşur."
+      ],
+      "webScene": {
+        "scene": "atomSpectrum",
+        "beats": [
+          {
+            "phase": "beyaz",
+            "caption": "Beyaz ışığın tayfı süreklidir."
+          },
+          {
+            "phase": "gaz",
+            "caption": "Uyarılmış gazın tayfı ince çizgilerden oluşur."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Bohr'un kabulleri",
+      "steps": [
+        "Elektron çekirdeğin çevresinde yalnızca belirli (izinli) yörüngelerde dolanır.",
+        "İzinli yörüngede dolanan elektron ışıma yapmaz; atomun enerjisi değişmez.",
+        "Her yörüngenin belirli bir enerjisi vardır: enerji seviyeleri *n* = 1, 2, 3 … diye numaralanır.",
+        "Çekirdekten uzaklaştıkça yörünge yarıçapı ve elektronun enerjisi artar.",
+        "Elektron bir seviyeden ötekine geçerken seviye farkı kadar enerji alır ya da verir.",
+        "Model hidrojende başarılıdır; çok elektronlu atomların spektrumlarını açıklamakta yetersiz kalır."
+      ],
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Bohr modeli: uyarılma ve ışıma",
+      "steps": [
+        "Temel hâldeki elektron en düşük enerjili yörüngededir.",
+        "Atom enerji alınca elektron üst yörüngeye çıkar.",
+        "Elektron geri inerken foton yayılır."
+      ],
+      "webScene": {
+        "scene": "bohrOrbits",
+        "beats": [
+          {
+            "phase": "temel",
+            "caption": "Temel hâldeki elektron en düşük enerjili yörüngededir."
+          },
+          {
+            "phase": "uyar",
+            "caption": "Atom enerji alınca elektron üst yörüngeye çıkar."
+          },
+          {
+            "phase": "isima",
+            "caption": "Elektron geri inerken foton yayılır."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Atom nasıl uyarılır?",
+      "steps": [
+        "Foton, seviye farkına tam eşitse soğurulur.",
+        "Eşit değilse soğurulmadan geçer.",
+        "Elektron ise enerjisinin gereken kadarını verip geçer."
+      ],
+      "webScene": {
+        "scene": "levelJumps",
+        "beats": [
+          {
+            "phase": "tam",
+            "caption": "Foton, seviye farkına tam eşitse soğurulur."
+          },
+          {
+            "phase": "eksik",
+            "caption": "Eşit değilse soğurulmadan geçer."
+          },
+          {
+            "phase": "elektron",
+            "caption": "Elektron ise enerjisinin gereken kadarını verip geçer."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "formula",
+      "title": "Yayılan fotonun enerjisi",
+      "formula": "*E*(foton) = *E*(üst) − *E*(alt)",
+      "notes": [
+        "*E*(üst), *E*(alt): iki seviyenin enerjisi (eV)",
+        "Seviye farkı büyükse fotonun frekansı büyük, dalga boyu kısadır.",
+        "İyonlaşma: elektronun atomdan tamamen kopması; foton enerjisi iyonlaşma enerjisine eşit ya da ondan büyük olmalıdır."
+      ],
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Modern atom teorisi: elektron bulutu",
+      "steps": [
+        "Elektron için kesin yörünge değil, bulunma olasılığı vardır."
+      ],
+      "webScene": {
+        "scene": "atomModels",
+        "beats": [
+          {
+            "phase": "bulut",
+            "caption": "Elektron için kesin yörünge değil, bulunma olasılığı vardır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Modern teorinin temelleri",
+      "steps": [
+        "**Belirsizlik ilkesi:** Heisenberg (1927): elektronun konumu ve momentumu aynı anda tam olarak ölçülemez.",
+        "**Olasılık dalgası:** elektron dalga gibi davranır; dalga, elektronun bir yerde bulunma olasılığını anlatır.",
+        "**Schrödinger denklemi:** Schrödinger (1926): elektronun dalga davranışını anlatan denklem.",
+        "**Elektron bulutu:** elektronun bulunma olasılığının yüksek olduğu bölge; kesin yörünge çizilmez.",
+        "**Kuantum sayıları:** elektronun atomdaki durumunu belirtir: baş, açısal momentum, manyetik ve spin."
+      ],
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Kuarktan atoma",
+      "steps": [
+        "Temel parçacıklar: kuarklar ve elektron.",
+        "Kuarklar proton ve nötronu oluşturur.",
+        "Güçlü kuvvet nükleonları çekirdekte tutar.",
+        "Elektromanyetik kuvvet elektronları çekirdeğe bağlar."
+      ],
+      "webScene": {
+        "scene": "atomBuild",
+        "beats": [
+          {
+            "phase": "kuark",
+            "caption": "Temel parçacıklar: kuarklar ve elektron."
+          },
+          {
+            "phase": "nukleon",
+            "caption": "Kuarklar proton ve nötronu oluşturur."
+          },
+          {
+            "phase": "cekirdek",
+            "caption": "Güçlü kuvvet nükleonları çekirdekte tutar."
+          },
+          {
+            "phase": "atom",
+            "caption": "Elektromanyetik kuvvet elektronları çekirdeğe bağlar."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Atom fiziğinde Türk bilim insanları",
+      "steps": [
+        "**Feza Gürsey (1921–1992):** kuramsal fizikçi; temel parçacıkların simetrileri üzerine Yale Üniversitesi'nde çalıştı.",
+        "**Asım Orhan Barut (1926–1994):** kuramsal fizikçi; kuantum mekaniğinde simetriler ve hidrojen atomu üzerine çalıştı.",
+        "**Behram N. Kurşunoğlu (1922–2003):** kuramsal fizikçi; Miami Üniversitesi'nde birleşik alan kuramı üzerine çalıştı."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: atom ustası",
+      "lead": "Seç, dengele, uyar.",
+      "steps": [
+        "**Kim buldu?** Deneyleri bilim insanlarıyla eşleştirin.",
+        "**Damlayı durdur:** elektrik alanı ayarlayın.",
+        "**Fotonu seç:** elektronu istenen seviyeye çıkarın."
+      ],
+      "webSim": {
+        "simulation": "atomGame",
+        "start": {}
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Thomson elektronu, Millikan temel yükü, Rutherford çekirdeği ortaya koydu.",
+        "Bohr: elektron belirli enerji seviyelerinde bulunur; geçişlerde foton soğurulur ya da yayılır.",
+        "Çizgi tayfı, enerji seviyelerinin kanıtıdır.",
+        "Modern teori: elektronun yeri olasılıkla anlatılır.",
+        "Kuarklar nükleonları, nükleonlar çekirdeği, çekirdek ve elektronlar atomu oluşturur."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "g12-atom-fizigine-giris-atom-kavraminin-tarihsel-ornek-1",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Efe, tahtaya Rutherford atom modelini çiziyor: ortada küçük bir çekirdek, çevresinde dolanan elektronlar. Öğretmeni, bu modelin bazı gözlemleri açıklayamadığı için yerini Bohr modeline bıraktığını söylüyor.",
+      "stem": "Rutherford modelinin açıklayamadığı gözlem hangisidir?",
+      "options": [
+        "Atomların yalnızca belirli renklerde (belirli enerjilerde) ışık yayması",
+        "Alfa parçacıklarının çoğunun altın levhadan sapmadan geçmesi",
+        "Atomun kütlesinin çok küçük bir bölgede toplanmış olması",
+        "Çok az sayıda alfa parçacığının levhadan geri dönmesi"
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "Saçılma deneyindeki üç gözlem (çoğunun sapmadan geçmesi, kütlenin çekirdekte toplanması, az sayıda geri dönme) Rutherford modelinin dayanağıdır.",
+        "Rutherford modelinde elektron her yarıçapta dolanabilir; enerjisi sürekli değişebilir.",
+        "Bu yüzden model, atomların yalnızca belirli enerjilerde ışık yaymasını (çizgi spektrumunu) açıklayamaz. Bunu Bohr'un enerji seviyeleri açıklar."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g12-atom-fizigine-giris-atom-kavraminin-tarihsel-ornek-2",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Melis, kurgusal bir atomun enerji seviyelerini inceliyor: temel hâl 0 eV, üst seviyeler 1,8 eV, 3,0 eV ve 4,4 eV. Bir tüpteki atomların hepsi 3,0 eV seviyesine uyarılıyor.",
+      "stem": "Atomlar temel hâle dönerken aşağıdaki enerjilerin hangisinde foton yayılmaz?",
+      "options": [
+        "1,2 eV",
+        "1,8 eV",
+        "3,0 eV",
+        "4,4 eV"
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "Atom 3,0 eV seviyesinden temel hâle doğrudan ya da 1,8 eV seviyesine uğrayarak döner.",
+        "Geçişler: 3,0 → 0 (3,0 eV), 3,0 → 1,8 (1,2 eV) ve 1,8 → 0 (1,8 eV).",
+        "4,4 eV seviyesine hiç çıkılmadığı için 4,4 eV'luk foton yayılmaz."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g12-atom-fizigine-giris-atom-kavraminin-tarihsel-ornek-3",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Kaan, laboratuvarda kinetik enerjisi 4,0 eV olan elektronları temel hâldeki gaz atomlarına gönderiyor. Atomların üst seviyeleri 2,5 eV, 3,5 eV ve 5,0 eV; iyonlaşma enerjisi 6,0 eV'tur.",
+      "stem": "Bir atomla çarpışan elektronun çarpışmadan sonraki kinetik enerjisi aşağıdakilerden hangisi olamaz?",
+      "options": [
+        "0,5 eV",
+        "1,0 eV",
+        "1,5 eV",
+        "4,0 eV"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Elektron atomu uyarmazsa enerjisini korur: 4,0 eV olabilir.",
+        "Atomu 2,5 eV seviyesine uyarırsa 4,0 − 2,5 = 1,5 eV, 3,5 eV seviyesine uyarırsa 4,0 − 3,5 = 0,5 eV kalır.",
+        "5,0 eV seviyesine enerjisi yetmez. 1,0 eV, 5,0 − 4,0 farkıdır; elektronda kalabilecek bir enerji değildir."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g12-atom-fizigine-giris-atom-kavraminin-tarihsel-ornek-4",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Zeynep, okul panosu için Bohr modeli ile modern atom teorisini karşılaştıran bir afiş hazırlıyor. Afişin “modern teori” sütununa yazacağı cümleyi seçmesi gerekiyor.",
+      "stem": "Aşağıdakilerden hangisi modern atom teorisine göre doğrudur?",
+      "options": [
+        "Elektron çekirdeğin çevresinde belirli çembersel yörüngelerde kesin bir hızla dolanır.",
+        "Gelişmiş aletlerle elektronun konumu ve momentumu aynı anda tam olarak ölçülebilir.",
+        "Elektronun belirli bir bölgede bulunma olasılığı bilinebilir; kesin yörüngesi çizilemez.",
+        "Atomda enerji seviyeleri yoktur; elektron her enerjiyi alabilir."
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Belirli çembersel yörüngeler Bohr modeline aittir; modern teori bu fikri bırakmıştır.",
+        "Belirsizlik ilkesine göre konum ve momentum aynı anda tam olarak belirlenemez; bu aletlerin kusuru değildir.",
+        "Modern teori enerji seviyelerini korur; elektronun yerini olasılıkla (elektron bulutu) anlatır. Cevap: üçüncü seçenek."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g12-atom-fizigine-giris-atom-kavraminin-tarihsel-ornek-5",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Arda, bir belgeselde Thomson'ın katot ışını tüpündeki katodu farklı metallerden yapıp deneyi tekrarladığını izliyor. Thomson her seferinde katot ışını parçacıkları için aynı yük/kütle (*e*/*m*) oranını buluyor.",
+      "stem": "Bu sonuçtan hangi çıkarım yapılabilir?",
+      "options": [
+        "Her metalin elektronunun kütlesi farklıdır.",
+        "Elektronlar bütün atomların yapısında bulunan ortak parçacıklardır.",
+        "Atomun pozitif yükü küçük bir çekirdekte toplanmıştır.",
+        "Elektrik yükü en küçük bir yükün tam katları biçimindedir."
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Katodun metali değişse de *e*/*m* aynı çıkıyorsa, hangi metalden gelirse gelsin parçacıklar aynıdır.",
+        "Öyleyse elektronlar bütün atomlarda bulunan ortak parçacıklardır.",
+        "Çekirdeği Rutherford'un saçılma deneyi, temel yükü Millikan'ın yağ damlası deneyi ortaya koymuştur."
+      ],
+      "difficulty": 2
+    }
+  ]
+}

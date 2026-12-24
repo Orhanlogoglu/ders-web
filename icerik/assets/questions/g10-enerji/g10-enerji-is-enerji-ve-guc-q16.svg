@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1163 340" width="1163" height="340" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="1163" height="340" fill="#FFFFFF"/>
+<polygon points="40,270 192,270 192,182" fill="#DCD7CB" stroke="#151B26" stroke-width="4" stroke-linejoin="round"/>
+<text x="204.4204710660612" y="240.0" font-size="36" text-anchor="start" fill="#151B26">1 m</text>
+<text x="99" y="197" font-size="36" text-anchor="middle" fill="#151B26" transform="rotate(-30.0 99 197)">2 m</text>
+<text x="116.2102355330306" y="322" font-size="44" text-anchor="middle" fill="#151B26" font-weight="700">K</text>
+<polygon points="297,270 638,270 638,182" fill="#DCD7CB" stroke="#151B26" stroke-width="4" stroke-linejoin="round"/>
+<text x="650.2430055323139" y="240.0" font-size="36" text-anchor="start" fill="#151B26">1 m</text>
+<text x="459" y="193" font-size="36" text-anchor="middle" fill="#151B26" transform="rotate(-14.5 459 193)">4 m</text>
+<text x="467.8317382991875" y="322" font-size="44" text-anchor="middle" fill="#151B26" font-weight="700">L</text>
+<polygon points="743,270 1048,270 1048,94" fill="#DCD7CB" stroke="#151B26" stroke-width="4" stroke-linejoin="round"/>
+<text x="1060.0839476644362" y="196.0" font-size="36" text-anchor="start" fill="#151B26">2 m</text>
+<text x="879" y="153" font-size="36" text-anchor="middle" fill="#151B26" transform="rotate(-30.0 879 153)">4 m</text>
+<text x="895.663476598375" y="322" font-size="44" text-anchor="middle" fill="#151B26" font-weight="700">M</text>
+<line x1="20" y1="270" x2="1093.0839476644362" y2="270" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+</svg>

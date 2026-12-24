@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" width="900" height="540" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="540" fill="#FFFFFF"/>
+<rect x="30" y="110" width="420" height="360" fill="#E6EEF8"/>
+<rect x="450" y="110" width="420" height="360" fill="#EFEADF"/>
+<line x1="30.0" y1="110.0" x2="30.0" y2="470.0" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="90.0" y1="110.0" x2="90.0" y2="470.0" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="150.0" y1="110.0" x2="150.0" y2="470.0" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="210.0" y1="110.0" x2="210.0" y2="470.0" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="270.0" y1="110.0" x2="270.0" y2="470.0" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="330.0" y1="110.0" x2="330.0" y2="470.0" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="390.0" y1="110.0" x2="390.0" y2="470.0" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="450.0" y1="110.0" x2="450.0" y2="470.0" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="510.0" y1="110.0" x2="510.0" y2="470.0" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="570.0" y1="110.0" x2="570.0" y2="470.0" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="630.0" y1="110.0" x2="630.0" y2="470.0" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="690.0" y1="110.0" x2="690.0" y2="470.0" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="750.0" y1="110.0" x2="750.0" y2="470.0" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="810.0" y1="110.0" x2="810.0" y2="470.0" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="870.0" y1="110.0" x2="870.0" y2="470.0" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="30.0" y1="110.0" x2="870.0" y2="110.0" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="30.0" y1="170.0" x2="870.0" y2="170.0" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="30.0" y1="230.0" x2="870.0" y2="230.0" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="30.0" y1="290.0" x2="870.0" y2="290.0" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="30.0" y1="350.0" x2="870.0" y2="350.0" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="30.0" y1="410.0" x2="870.0" y2="410.0" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="30.0" y1="470.0" x2="870.0" y2="470.0" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="90.0" y1="110.0" x2="90.0" y2="470.0" stroke="#151B26" stroke-width="6" stroke-linecap="butt"/>
+<line x1="270.0" y1="110.0" x2="270.0" y2="470.0" stroke="#151B26" stroke-width="6" stroke-linecap="butt"/>
+<line x1="450.0" y1="110.0" x2="450.0" y2="470.0" stroke="#151B26" stroke-width="6" stroke-linecap="butt"/>
+<line x1="570.0" y1="110.0" x2="570.0" y2="470.0" stroke="#151B26" stroke-width="6" stroke-linecap="butt"/>
+<line x1="690.0" y1="110.0" x2="690.0" y2="470.0" stroke="#151B26" stroke-width="6" stroke-linecap="butt"/>
+<line x1="810.0" y1="110.0" x2="810.0" y2="470.0" stroke="#151B26" stroke-width="6" stroke-linecap="butt"/>
+<line x1="120.0" y1="290.0" x2="218.0" y2="290.0" stroke="#0066E6" stroke-width="6" stroke-linecap="round"/><polygon points="240.0,290.0 218.0,302.1 218.0,277.9" fill="#0066E6"/>
+<line x1="582.0" y1="290.0" x2="656.0" y2="290.0" stroke="#0066E6" stroke-width="6" stroke-linecap="round"/><polygon points="678.0,290.0 656.0,302.1 656.0,277.9" fill="#0066E6"/>
+<text x="450.0" y="58.0" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700" >1 kare = 1 cm</text>
+<text x="240.0" y="522.0" font-size="38" text-anchor="middle" fill="#151B26" >Derin bölge</text>
+<text x="660.0" y="522.0" font-size="38" text-anchor="middle" fill="#151B26" >Sığ bölge</text>
+</svg>

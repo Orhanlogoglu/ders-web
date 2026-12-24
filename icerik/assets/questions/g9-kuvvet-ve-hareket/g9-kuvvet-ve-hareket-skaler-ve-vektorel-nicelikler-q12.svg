@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="300" fill="#FFFFFF"/>
+<line x1="20.0" y1="20.0" x2="880.0" y2="20.0" stroke="#151B26" stroke-width="3"/>
+<line x1="20.0" y1="84.0" x2="880.0" y2="84.0" stroke="#151B26" stroke-width="3"/>
+<line x1="20.0" y1="148.0" x2="880.0" y2="148.0" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="20.0" y1="212.0" x2="880.0" y2="212.0" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="20.0" y1="276.0" x2="880.0" y2="276.0" stroke="#151B26" stroke-width="3"/>
+<line x1="20.0" y1="20.0" x2="20.0" y2="276.0" stroke="#151B26" stroke-width="3"/>
+<line x1="210.0" y1="20.0" x2="210.0" y2="276.0" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="520.0" y1="20.0" x2="520.0" y2="276.0" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="700.0" y1="20.0" x2="700.0" y2="276.0" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="880.0" y1="20.0" x2="880.0" y2="276.0" stroke="#151B26" stroke-width="3"/>
+<text x="115.0" y="65.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke" font-weight="700">Deneme</text>
+<text x="365.0" y="65.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke" font-weight="700">Yükler</text>
+<text x="610.0" y="65.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke" font-weight="700">Barış</text>
+<text x="790.0" y="65.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke" font-weight="700">Sude</text>
+<text x="115.0" y="129.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">1</text>
+<text x="365.0" y="129.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">1 kg + 2 kg</text>
+<text x="610.0" y="129.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">+6 N</text>
+<text x="790.0" y="129.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">+4 N</text>
+<text x="115.0" y="193.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">2</text>
+<text x="365.0" y="193.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">2 kg + 1 kg</text>
+<text x="610.0" y="193.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">+6 N</text>
+<text x="790.0" y="193.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">−4 N</text>
+<text x="115.0" y="257.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">3</text>
+<text x="365.0" y="257.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">1 kg + 2 kg</text>
+<text x="610.0" y="257.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">−6 N</text>
+<text x="790.0" y="257.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">+4 N</text>
+</svg>

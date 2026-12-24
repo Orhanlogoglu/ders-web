@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="420" fill="#FFFFFF"/>
+<text x="235" y="60" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">K</text>
+<line x1="90" y1="140" x2="209" y2="140" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="261" y1="140" x2="380" y2="140" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="90" y1="360" x2="380" y2="360" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="90" y1="140" x2="90" y2="241" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="90" y1="259" x2="90" y2="360" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="56" y1="241" x2="124" y2="241" stroke="#151B26" stroke-width="4" stroke-linecap="butt"/>
+<line x1="73" y1="259" x2="107" y2="259" stroke="#151B26" stroke-width="10" stroke-linecap="butt"/>
+<text x="38" y="237" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">+</text>
+<text x="140" y="262" font-size="36" text-anchor="start" fill="#151B26">Pil</text>
+<line x1="380" y1="140" x2="380" y2="220" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="380" y1="280" x2="380" y2="360" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<rect x="366" y="220" width="28" height="60" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<text x="336" y="262" font-size="36" text-anchor="end" fill="#151B26">Direnç</text>
+<polygon points="209,114 209,166 261,140" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<line x1="261" y1="114" x2="261" y2="166" stroke="#151B26" stroke-width="5" stroke-linecap="butt"/>
+<text x="205" y="204" font-size="36" text-anchor="middle" fill="#151B26">p</text>
+<text x="265" y="204" font-size="36" text-anchor="middle" fill="#151B26">n</text>
+<line x1="231" y1="104" x2="257" y2="78" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<polygon points="257,78 243,82 253,92" fill="#151B26"/>
+<line x1="257" y1="104" x2="283" y2="78" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<polygon points="283,78 269,82 279,92" fill="#151B26"/>
+<text x="215" y="102" font-size="36" text-anchor="end" fill="#151B26">LED</text>
+<text x="685" y="60" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">L</text>
+<line x1="540" y1="140" x2="659" y2="140" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="711" y1="140" x2="830" y2="140" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="540" y1="360" x2="830" y2="360" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="540" y1="140" x2="540" y2="241" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="540" y1="259" x2="540" y2="360" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="506" y1="241" x2="574" y2="241" stroke="#151B26" stroke-width="4" stroke-linecap="butt"/>
+<line x1="523" y1="259" x2="557" y2="259" stroke="#151B26" stroke-width="10" stroke-linecap="butt"/>
+<text x="488" y="237" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">+</text>
+<text x="590" y="262" font-size="36" text-anchor="start" fill="#151B26">Pil</text>
+<line x1="830" y1="140" x2="830" y2="220" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="830" y1="280" x2="830" y2="360" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<rect x="816" y="220" width="28" height="60" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<text x="786" y="262" font-size="36" text-anchor="end" fill="#151B26">Direnç</text>
+<polygon points="711,114 711,166 659,140" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<line x1="659" y1="114" x2="659" y2="166" stroke="#151B26" stroke-width="5" stroke-linecap="butt"/>
+<text x="715" y="204" font-size="36" text-anchor="middle" fill="#151B26">p</text>
+<text x="655" y="204" font-size="36" text-anchor="middle" fill="#151B26">n</text>
+<line x1="681" y1="104" x2="707" y2="78" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<polygon points="707,78 693,82 703,92" fill="#151B26"/>
+<line x1="707" y1="104" x2="733" y2="78" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<polygon points="733,78 719,82 729,92" fill="#151B26"/>
+<text x="665" y="102" font-size="36" text-anchor="end" fill="#151B26">LED</text>
+<line x1="450" y1="20" x2="450" y2="410" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+</svg>

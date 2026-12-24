@@ -1,0 +1,253 @@
+{
+  "id": "m12-cember-denklemi",
+  "title": "Çemberin Analitik İncelenmesi",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Çemberin Analitik İncelenmesi",
+      "subtitle": "Standart çember denklemi, merkez ve yarıçap"
+    },
+    {
+      "type": "imageText",
+      "title": "Merkez (*a*, *b*) ve yarıçap *r*",
+      "image": "m12-matematik-cember-standart-denklem.png",
+      "body": "Merkezi *M*(*a*, *b*) ve yarıçapı *r* olan çemberin standart denklemi (*x* − *a*)² + (*y* − *b*)² = *r*² biçimindedir. Bu denklem iki nokta arası uzaklık formülünün doğrudan sonucudur."
+    },
+    {
+      "type": "formula",
+      "title": "Standart çember denklemi",
+      "formula": "(*x* − *a*)² + (*y* − *b*)² = *r*²",
+      "notes": [
+        "Merkezi orijinde olan çember: *x*² + *y*² = *r*².",
+        "Genel denklem tam kareye tamamlanarak merkez ve yarıçap bulunur."
+      ]
+    },
+    {
+      "type": "quickCheck",
+      "title": "Hızlı yoklama: merkez ve yarıçap",
+      "question": "(*x* − 3)² + (*y* + 2)² = 25 çemberinin merkezi ve yarıçapı nedir?",
+      "options": [
+        "(3, −2), *r* = 5",
+        "(−3, 2), *r* = 5",
+        "(3, −2), *r* = 25",
+        "(−3, −2), *r* = 5"
+      ],
+      "answerIndex": 0,
+      "explanation": "*a* = 3, *b* = −2, *r* = √25 = 5."
+    },
+    {
+      "type": "steps",
+      "title": "Çözümlü örnek: genel denklemden merkez ve yarıçap",
+      "lead": "*x*² + *y*² − 6*x* + 8*y* + 9 = 0 çemberinin merkez koordinatlarını ve yarıçapını tam kare yöntemiyle bulunuz.",
+      "leadKind": "question",
+      "steps": [
+        "*x* ve *y* terimlerini gruplayalım: (*x*² − 6*x*) + (*y*² + 8*y*) = −9.",
+        "Tam kareye tamamlayalım: (*x* − 3)² − 9 + (*y* + 4)² − 16 = −9.",
+        "(*x* − 3)² + (*y* + 4)² = 16 = 4².",
+        "Merkez *M*(3, −4), yarıçap *r* = 4 birim bulunur."
+      ]
+    },
+    {
+      "type": "claimCheck",
+      "title": "Yanılgı avı: her *x*² + *y*² + *Dx* + *Ey* + *F* = 0 çember midir?",
+      "prompt": "Çember denklemlerinde iki klasik tuzağı sınayalım.",
+      "items": [
+        {
+          "statement": "*x*² + *y*² − 4*x* + 10 = 0 denklemi gerçek düzlemde bir çember belirtir.",
+          "verdict": "false",
+          "explanation": "(*x* − 2)² + *y*² = −6 çıkar; iki karenin toplamı negatif olamayacağı için gerçek çözüm kümesi boştur!"
+        },
+        {
+          "statement": "(*x* − *a*)² + (*y* − *b*)² = *r*² denkleminde (*x* − 3)² + (*y* + 2)² = 25 çemberinin merkezi (3, −2) ve yarıçapı 5'tir.",
+          "verdict": "true",
+          "explanation": "İşaretler ters okunur (*a* = 3, *b* = −2) ve *r* = √25 = 5'tir."
+        }
+      ]
+    },
+    {
+      "type": "comparison",
+      "title": "Eksenlere teğet çember durumları",
+      "columns": [
+        "Teğetlik durumu",
+        "Yarıçap koşulu (*M*(*a*, *b*))"
+      ],
+      "rows": [
+        [
+          "*x* eksenine teğet",
+          "*r* = |*b*|"
+        ],
+        [
+          "*y* eksenine teğet",
+          "*r* = |*a*|"
+        ],
+        [
+          "Her iki eksene teğet",
+          "*r* = |*a*| = |*b*|"
+        ]
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "Grafik: merkez (0, 0), yarıçap 5 çemberinin üst yayı",
+      "graph": {
+        "kind": "line",
+        "xLabel": "x",
+        "yLabel": "y",
+        "series": [
+          {
+            "name": "√(25 − x²)",
+            "points": [
+              [
+                -5,
+                0
+              ],
+              [
+                -4,
+                3
+              ],
+              [
+                -3,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                4,
+                3
+              ],
+              [
+                5,
+                0
+              ]
+            ]
+          }
+        ],
+        "note": "Çember üzerindeki her noktanın merkeze uzaklığı r = 5'tir."
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "(*x* − *a*)² + (*y* − *b*)² = *r*².",
+        "Merkez (*a*, *b*), yarıçap *r* > 0."
+      ]
+    },
+    {
+      "type": "title",
+      "title": "Yazılı Soruları",
+      "subtitle": "Açık uçlu pekiştirme ve değerlendirme soruları"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 1",
+      "difficulty": "medium",
+      "question": "*x*² + *y*² − 4*x* + 6*y* − 3 = 0 çemberinin merkezini ve yarıçapını bulunuz.",
+      "solution": [
+        "Tam kareye tamamlayalım: (*x* − 2)² + (*y* + 3)² = 3 + 4 + 9 = 16.",
+        "Merkez (2, −3), yarıçap *r* = 4."
+      ],
+      "answer": "Merkez (2, −3), *r* = 4",
+      "image": "m12-matematik-cember-standart-denklem.png"
+    },
+    {
+      "type": "writtenQuestion",
+      "difficulty": "standard",
+      "question": "Merkezi *M*(−2, 5) olan ve *x* eksenine teğet olan çemberin standart denklemini yazınız.",
+      "solution": [
+        "*x* eksenine teğet çemberde *r* = |*b*| = |5| = 5.",
+        "Standart denklem: (*x* + 2)² + (*y* − 5)² = 25."
+      ],
+      "answer": "(*x* + 2)² + (*y* − 5)² = 25",
+      "title": "Yazılı Soru 2"
+    },
+    {
+      "type": "writtenQuestion",
+      "difficulty": "hard",
+      "question": "Çapının uç noktaları *A*(−1, 2) ve *B*(5, 10) olan çemberin standart denklemini bulunuz.",
+      "solution": [
+        "Merkez *M*, *AB*'nin orta noktasıdır: *M* = ((−1 + 5)/2, (2 + 10)/2) = (2, 6).",
+        "Yarıçap *r* = |*MA*| = √((2 − (−1))² + (6 − 2)²) = √(9 + 16) = 5.",
+        "Denklem: (*x* − 2)² + (*y* − 6)² = 25."
+      ],
+      "answer": "(*x* − 2)² + (*y* − 6)² = 25",
+      "title": "Yazılı Soru 3"
+    }
+  ],
+  "questions": [
+    {
+      "id": "m12-cember-denklemi-q1",
+      "kind": "example",
+      "story": "Öğrenci çemberin analitik i̇ncelenmesi konusundaki 1. uygulamayı çözüyor.",
+      "stem": "*x*² + *y*² = 49 çemberinin yarıçapı kaçtır?",
+      "options": [
+        "7",
+        "49",
+        "14",
+        "√7"
+      ],
+      "answerIndex": 0,
+      "explanation": "√49 = 7.",
+      "solutionSteps": [
+        "√49 = 7."
+      ]
+    },
+    {
+      "id": "m12-cember-denklemi-q2",
+      "kind": "example",
+      "story": "Öğrenci çemberin analitik i̇ncelenmesi konusundaki 2. uygulamayı çözüyor.",
+      "stem": "Merkezi (1, −4) ve yarıçapı 3 olan çemberin denklemi hangisidir?",
+      "options": [
+        "(*x* − 1)² + (*y* + 4)² = 9",
+        "(*x* + 1)² + (*y* − 4)² = 9",
+        "(*x* − 1)² + (*y* + 4)² = 3",
+        "(*x* − 1)² + (*y* − 4)² = 9"
+      ],
+      "answerIndex": 0,
+      "explanation": "(*x* − 1)² + (*y* + 4)² = 9.",
+      "solutionSteps": [
+        "(*x* − 1)² + (*y* + 4)² = 9."
+      ]
+    },
+    {
+      "id": "m12-cember-denklemi-q3",
+      "kind": "example",
+      "story": "Öğrenci çemberin analitik i̇ncelenmesi konusundaki 3. uygulamayı çözüyor.",
+      "stem": "(*x* + 5)² + *y*² = 16 çemberinin merkezi nedir?",
+      "options": [
+        "(5, 0)",
+        "(−5, 0)",
+        "(0, −5)",
+        "(−5, 4)"
+      ],
+      "answerIndex": 1,
+      "explanation": "(−5, 0).",
+      "solutionSteps": [
+        "(−5, 0)."
+      ]
+    },
+    {
+      "id": "m12-cember-denklemi-q4",
+      "kind": "example",
+      "story": "Öğrenci çemberin analitik i̇ncelenmesi konusundaki 4. uygulamayı çözüyor.",
+      "stem": "Merkezi (3, 4) olup *x*-eksenine teğet çemberin yarıçapı kaçtır?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "7"
+      ],
+      "answerIndex": 1,
+      "explanation": "*x*-eksenine uzaklık |*y*| = 4.",
+      "solutionSteps": [
+        "*x*-eksenine uzaklık |*y*| = 4."
+      ]
+    }
+  ]
+}

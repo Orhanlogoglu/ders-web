@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 366" width="900" height="366" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="366" fill="#FFFFFF"/>
+<rect x="8" y="8" width="884" height="70" fill="#E8EDF5" stroke="#151B26" stroke-width="3"/>
+<rect x="8" y="78" width="884" height="70" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<rect x="8" y="148" width="884" height="70" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<rect x="8" y="218" width="884" height="70" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<rect x="8" y="288" width="884" height="70" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<line x1="450.0" y1="8" x2="450.0" y2="358" stroke="#151B26" stroke-width="3"/>
+<text x="225.0" y="58" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">Potansiyel fark (V)</text>
+<text x="675.0" y="58" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">Akım (A)</text>
+<text x="225.0" y="128" font-size="38" text-anchor="middle" fill="#151B26">5</text>
+<text x="675.0" y="128" font-size="38" text-anchor="middle" fill="#151B26">0,25</text>
+<text x="225.0" y="198" font-size="38" text-anchor="middle" fill="#151B26">10</text>
+<text x="675.0" y="198" font-size="38" text-anchor="middle" fill="#151B26">0,50</text>
+<text x="225.0" y="268" font-size="38" text-anchor="middle" fill="#151B26">X</text>
+<text x="675.0" y="268" font-size="38" text-anchor="middle" fill="#151B26">0,75</text>
+<text x="225.0" y="338" font-size="38" text-anchor="middle" fill="#151B26">20</text>
+<text x="675.0" y="338" font-size="38" text-anchor="middle" fill="#151B26">1,00</text>
+</svg>

@@ -1,0 +1,246 @@
+{
+  "id": "m11-trig-denklemler",
+  "title": "Trigonometrik Denklemler",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Trigonometrik Denklemler",
+      "subtitle": "sin *x* = *a*, cos *x* = *a* ve tan *x* = *a* çözümleri"
+    },
+    {
+      "type": "imageText",
+      "title": "Trigonometrik denklemlerde genel çözüm",
+      "image": "m11-matematik-trig-denklem-iki-kok.png",
+      "body": "Trigonometrik fonksiyonlar periyodik olduğundan bir denklemin genellikle sonsuz çok kökü vardır. Bu kökler [0, 2π) aralığındaki esas çözümlere 2*k*π (veya tan için *k*π) eklenerek yazılır."
+    },
+    {
+      "type": "formula",
+      "title": "Genel çözüm kalıpları",
+      "formula": "sin *x* = sin α ⇒ *x* = α + 2*k*π veya π − α + 2*k*π   |   cos *x* = cos α ⇒ *x* = ±α + 2*k*π",
+      "notes": [
+        "tan *x* = tan α ⇒ *x* = α + *k*π (*k* ∈ ℤ).",
+        "|*a*| > 1 ise sin *x* = *a* denkleminin gerçek çözümü yoktur."
+      ]
+    },
+    {
+      "type": "quickCheck",
+      "title": "Hızlı yoklama: [0°, 360°) kök sayısı",
+      "question": "cos *x* = 1/2 denkleminin [0°, 360°) aralığında kaç kökü vardır?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answerIndex": 1,
+      "explanation": "60° ve 300° olmak üzere 2 kökü vardır."
+    },
+    {
+      "type": "steps",
+      "title": "Çözümlü örnek: [0, 2π) aralığında kök bulma",
+      "lead": "2·sin *x* − √3 = 0 denkleminin [0, 2π) aralığındaki tüm köklerini bulunuz.",
+      "leadKind": "question",
+      "steps": [
+        "sin *x* = √3/2 ⇒ referans açı α = π/3 (60°).",
+        "1. kök ailesi: *x* = π/3 + 2*k*π → *k* = 0 için *x*₁ = π/3.",
+        "2. kök ailesi: *x* = (π − π/3) + 2*k*π = 2π/3 + 2*k*π → *k* = 0 için *x*₂ = 2π/3.",
+        "Çözüm kümesi: {π/3, 2π/3}."
+      ]
+    },
+    {
+      "type": "claimCheck",
+      "title": "Yanılgı avı: iki kök ailesini unutmak",
+      "prompt": "cos *x* = 1/2 denklemini [0, 2π) aralığında çözen öğrencinin yanıtını değerlendirin.",
+      "items": [
+        {
+          "statement": "cos 60° = 1/2 olduğu için [0, 2π) aralığındaki tek kök π/3'tür.",
+          "verdict": "false",
+          "explanation": "Kosinüs 4. bölgede de pozitiftir: *x* = −π/3 + 2π = 5π/3 (300°) ikinci köktür!"
+        },
+        {
+          "statement": "sin *x* = 1,5 denkleminin gerçek sayılarda çözüm kümesi boş kümedir (∅).",
+          "verdict": "true",
+          "explanation": "Gerçek açılar için sin *x* yalnızca [−1, 1] aralığında değer alır."
+        }
+      ]
+    },
+    {
+      "type": "comparison",
+      "title": "Trigonometrik denklem kök aileleri (*k* ∈ ℤ)",
+      "columns": [
+        "Denklem",
+        "Genel çözüm"
+      ],
+      "rows": [
+        [
+          "sin *x* = sin α",
+          "*x* = α + 2*k*π  veya  *x* = (π − α) + 2*k*π"
+        ],
+        [
+          "cos *x* = cos α",
+          "*x* = α + 2*k*π  veya  *x* = −α + 2*k*π"
+        ],
+        [
+          "tan *x* = tan α",
+          "*x* = α + *k*π"
+        ]
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "Grafik: sin *x* = 1/2 denkleminin [0°, 360°] kökleri",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Açı (°)",
+        "yLabel": "sin x",
+        "series": [
+          {
+            "name": "sin x",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                30,
+                0.5
+              ],
+              [
+                90,
+                1
+              ],
+              [
+                150,
+                0.5
+              ],
+              [
+                180,
+                0
+              ]
+            ]
+          }
+        ],
+        "note": "sin x = 1/2 eşitliği 30° ve 150° açılarında sağlanır."
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "sin *x* = sin α için iki kök ailesi: α ve 180° − α.",
+        "cos *x* = cos α için iki kök ailesi: α ve −α."
+      ]
+    },
+    {
+      "type": "title",
+      "title": "Yazılı Soruları",
+      "subtitle": "Açık uçlu pekiştirme ve değerlendirme soruları"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 1",
+      "difficulty": "medium",
+      "question": "2·sin *x* − √3 = 0 denkleminin [0°, 360°) aralığındaki köklerini bulunuz.",
+      "solution": [
+        "sin *x* = √3/2 → *x* = 60° ve *x* = 180° − 60° = 120°."
+      ],
+      "answer": "{60°, 120°}",
+      "image": "m11-matematik-trig-denklem-iki-kok.png"
+    },
+    {
+      "type": "writtenQuestion",
+      "difficulty": "standard",
+      "question": "cos(2*x*) = 1/2 denkleminin [0, π) aralığındaki köklerini bulunuz.",
+      "solution": [
+        "cos(2*x*) = cos(π/3) ⇒ 2*x* = ±π/3 + 2*k*π.",
+        "*x* = π/6 + *k*π ve *x* = −π/6 + *k*π.",
+        "[0, π) aralığında: *k* = 0 → π/6; *k* = 1 (ikinci aile) → 5π/6."
+      ],
+      "answer": "{π/6, 5π/6}",
+      "title": "Yazılı Soru 2"
+    },
+    {
+      "type": "writtenQuestion",
+      "difficulty": "hard",
+      "question": "2·sin²*x* − sin *x* − 1 = 0 denkleminin [0, 2π) aralığındaki tüm köklerini bulunuz.",
+      "solution": [
+        "Çarpanlara ayırma: (2·sin *x* + 1)(sin *x* − 1) = 0.",
+        "sin *x* = 1 ⇒ *x* = π/2.",
+        "sin *x* = −1/2 ⇒ *x* = 7π/6 ve *x* = 11π/6.",
+        "Çözüm kümesi: {π/2, 7π/6, 11π/6}."
+      ],
+      "answer": "{π/2, 7π/6, 11π/6}",
+      "title": "Yazılı Soru 3"
+    }
+  ],
+  "questions": [
+    {
+      "id": "m11-trig-denklemler-q1",
+      "kind": "example",
+      "story": "Öğrenci trigonometrik denklemler konusundaki 1. uygulamayı çözüyor.",
+      "stem": "sin *x* = 2 denkleminin kaç gerçek kökü vardır?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "Sonsuz"
+      ],
+      "answerIndex": 0,
+      "explanation": "sin *x* ≤ 1 olduğundan çözüm yok.",
+      "solutionSteps": [
+        "sin *x* ≤ 1 olduğundan çözüm yok."
+      ]
+    },
+    {
+      "id": "m11-trig-denklemler-q2",
+      "kind": "example",
+      "story": "Öğrenci trigonometrik denklemler konusundaki 2. uygulamayı çözüyor.",
+      "stem": "tan *x* = 1 denkleminin [0°, 180°) aralığındaki kökü kaçtır?",
+      "options": [
+        "30°",
+        "45°",
+        "60°",
+        "135°"
+      ],
+      "answerIndex": 1,
+      "explanation": "45°.",
+      "solutionSteps": [
+        "45°."
+      ]
+    },
+    {
+      "id": "m11-trig-denklemler-q3",
+      "kind": "example",
+      "story": "Öğrenci trigonometrik denklemler konusundaki 3. uygulamayı çözüyor.",
+      "stem": "cos *x* = 0 denkleminin [0°, 360°) kökleri hangileridir?",
+      "options": [
+        "0°, 180°",
+        "90°, 270°",
+        "45°, 225°",
+        "60°, 300°"
+      ],
+      "answerIndex": 1,
+      "explanation": "90° ve 270°.",
+      "solutionSteps": [
+        "90° ve 270°."
+      ]
+    },
+    {
+      "id": "m11-trig-denklemler-q4",
+      "kind": "example",
+      "story": "Öğrenci trigonometrik denklemler konusundaki 4. uygulamayı çözüyor.",
+      "stem": "sin *x* = 1 denkleminin [0°, 360°) aralığında kaç kökü vardır?",
+      "options": [
+        "1",
+        "2",
+        "0",
+        "3"
+      ],
+      "answerIndex": 0,
+      "explanation": "Yalnızca 90°.",
+      "solutionSteps": [
+        "Yalnızca 90°."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,395 @@
+{
+  "id": "g9-kuvvet-ve-hareket-temel-ve-turetilmis-nicelikler",
+  "title": "Temel ve Türetilmiş Nicelikler",
+  "reviewed": false,
+  "exemptions": {
+    "graph": "Programda (FİZ.9.2.1) veri, grafik ya da simülasyon etkinliği yok; nicelikler tablo ve yapılandırılmış gridle sınıflandırılır."
+  },
+  "slides": [
+    {
+      "type": "title",
+      "title": "Temel ve Türetilmiş Nicelikler",
+      "subtitle": "Ölçmenin ortak dili: SI birim sistemi",
+      "image": "g9-kuvvet-ve-hareket-kilogram.jpg"
+    },
+    {
+      "type": "steps",
+      "title": "Bir günde neleri ölçeriz?",
+      "steps": [
+        "Terazi elmanın kütlesini ölçer: 2 kg.",
+        "Okula yürüyüş 20 dk sürer: zaman.",
+        "Termometre havanın sıcaklığını gösterir: 14 °C.",
+        "Su sayacı hacmi yazar: 12 m³. Bu birim metreden kurulur."
+      ],
+      "webScene": {
+        "scene": "measureDay",
+        "beats": [
+          {
+            "phase": "kutle",
+            "caption": "Terazi elmanın kütlesini ölçer: 2 kg."
+          },
+          {
+            "phase": "zaman",
+            "caption": "Okula yürüyüş 20 dk sürer: zaman."
+          },
+          {
+            "phase": "sicaklik",
+            "caption": "Termometre havanın sıcaklığını gösterir: 14 °C."
+          },
+          {
+            "phase": "hacim",
+            "caption": "Su sayacı hacmi yazar: 12 m³. Bu birim metreden kurulur."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "imageText",
+      "title": "Ölçmek ne demek?",
+      "body": "Ölçmek, bir niceliği aynı türden seçilmiş bir birimle karşılaştırmaktır. Her ölçüm sonucu bir sayı ve bir birimden oluşur: 1,5 m.\n\nEskiden karış, arşın, okka gibi yerel birimler kullanılırdı; aynı ad farklı yerlerde farklı büyüklük anlatabiliyordu.\n\nBugün ortak dil 1960'ta kabul edilen Uluslararası Birim Sistemi'dir (SI). Kilogram 2019'a kadar kapaktaki gibi bir metal silindirle tanımlanıyordu; 2019'dan beri bütün temel birimler, değerleri kesin olarak belirlenmiş yedi sabitle (ışık hızı, Planck sabiti gibi) tanımlanır."
+    },
+    {
+      "type": "steps",
+      "title": "Neden ortak birim?",
+      "steps": [
+        "Ali 7 karış, Lina 8 karış ölçtü: masa aynı, karışlar farklı.",
+        "Metre herkes için aynıdır: masa 1,4 m."
+      ],
+      "webScene": {
+        "scene": "unitCompare",
+        "beats": [
+          {
+            "phase": "karis",
+            "caption": "Ali 7 karış, Lina 8 karış ölçtü: masa aynı, karışlar farklı."
+          },
+          {
+            "phase": "metre",
+            "caption": "Metre herkes için aynıdır: masa 1,4 m."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Nicelik, birim ve SI",
+      "steps": [
+        "**Nicelik:** Ölçülebilen ve sayıyla ifade edilebilen özellik: uzunluk, kütle, zaman, sıcaklık.",
+        "**Birim:** Ölçmede karşılaştırma için seçilen standart büyüklük: metre, kilogram, saniye.",
+        "**Değer:** Sayı ve birim birlikte yazılır: 1,5 m. Birim yazılmazsa ölçüm anlaşılmaz.",
+        "**SI:** Uluslararası Birim Sistemi; yedi temel birime dayanır, bütün dünyada aynı tanımları kullanır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "SI'nin yedi temel niceliği",
+      "steps": [
+        "Uzunluk, kütle, zaman ve sıcaklık günlük hayatta en çok ölçtüklerimizdir.",
+        "Elektrik akımı, madde miktarı ve ışık şiddetiyle yedi olur."
+      ],
+      "webScene": {
+        "scene": "siSeven",
+        "beats": [
+          {
+            "phase": "dort",
+            "caption": "Uzunluk, kütle, zaman ve sıcaklık günlük hayatta en çok ölçtüklerimizdir."
+          },
+          {
+            "phase": "uc",
+            "caption": "Elektrik akımı, madde miktarı ve ışık şiddetiyle yedi olur."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Temel nicelik, türetilmiş nicelik",
+      "steps": [
+        "**Uzlaşma:** Hangi niceliklerin temel olacağı SI'de uzlaşmayla seçilmiştir; öbürleri bunlardan tanımlanır.",
+        "**Temel nicelik:** SI'nin birbirinden bağımsız kabul ettiği yedi nicelikten biri: uzunluk, kütle, zaman.",
+        "**Türetilmiş nicelik:** Temel niceliklerden çarpma ya da bölmeyle elde edilen nicelik: sürat = yol / zaman.",
+        "**Ayırt edici özellik:** Türetilmiş niceliğin birimi temel birimlerden kurulur: m/s, kg/m³, m².",
+        "**Dikkat:** Ağırlık dinamometreyle doğrudan ölçülür ama bir kuvvettir; birimi newton (N) türetilmiş bir birimdir."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Türetilmiş nicelik kuralım",
+      "steps": [
+        "Alan = uzunluk · uzunluk. Birimi m².",
+        "Hacim = taban alanı · yükseklik. Birimi m³.",
+        "Sürat = yol / zaman. Birimi m/s.",
+        "Özkütle = kütle / hacim. Birimi g/cm³ ya da kg/m³."
+      ],
+      "webScene": {
+        "scene": "derivedBuild",
+        "beats": [
+          {
+            "phase": "alan",
+            "caption": "Alan = uzunluk · uzunluk. Birimi m²."
+          },
+          {
+            "phase": "hacim",
+            "caption": "Hacim = taban alanı · yükseklik. Birimi m³."
+          },
+          {
+            "phase": "surat",
+            "caption": "Sürat = yol / zaman. Birimi m/s."
+          },
+          {
+            "phase": "ozkutle",
+            "caption": "Özkütle = kütle / hacim. Birimi g/cm³ ya da kg/m³."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "formula",
+      "title": "Türetilmiş nicelik nasıl kurulur?",
+      "formula": "*d* = *m* / *V*",
+      "notes": [
+        "*d*: özkütle (kg/m³)",
+        "*m*: kütle (kg, temel birim)",
+        "*V*: hacim (m³, türetilmiş birim)",
+        "1 g/cm³ = 1000 kg/m³",
+        "Türetilmiş niceliğin birimi, tanımındaki birimlerin çarpımı ya da bölümüdür."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Newton, joule, watt",
+      "steps": [
+        "1 N, 1 kg kütleye 1 m/s² ivme kazandıran kuvvettir.",
+        "1 J, 1 N kuvvetle 1 m boyunca yapılan iştir.",
+        "1 W, saniyede 1 J enerji aktarmaktır."
+      ],
+      "webScene": {
+        "scene": "unitChain",
+        "beats": [
+          {
+            "phase": "newton",
+            "caption": "1 N, 1 kg kütleye 1 m/s² ivme kazandıran kuvvettir."
+          },
+          {
+            "phase": "joule",
+            "caption": "1 J, 1 N kuvvetle 1 m boyunca yapılan iştir."
+          },
+          {
+            "phase": "watt",
+            "caption": "1 W, saniyede 1 J enerji aktarmaktır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "SI ön ekleri",
+      "steps": [
+        "kilo bin kat, mega milyon kat büyütür.",
+        "santi yüzde bir, mili binde bir, mikro milyonda birdir."
+      ],
+      "webScene": {
+        "scene": "prefixLadder",
+        "beats": [
+          {
+            "phase": "buyuk",
+            "caption": "kilo bin kat, mega milyon kat büyütür."
+          },
+          {
+            "phase": "kucuk",
+            "caption": "santi yüzde bir, mili binde bir, mikro milyonda birdir."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "1 m² kaç cm²?",
+      "steps": [
+        "İki kenar da 100 cm: 1 m² = 10 000 cm².",
+        "Üç kenar da 100 cm: 1 m³ = 1 000 000 cm³."
+      ],
+      "webScene": {
+        "scene": "squareUnits",
+        "beats": [
+          {
+            "phase": "alan",
+            "caption": "İki kenar da 100 cm: 1 m² = 10 000 cm²."
+          },
+          {
+            "phase": "hacim",
+            "caption": "Üç kenar da 100 cm: 1 m³ = 1 000 000 cm³."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Birimle denklemi sına",
+      "steps": [
+        "İki yanın birimi aynıysa denklem doğru olabilir.",
+        "Birimler tutmuyorsa denklem kesinlikle yanlıştır."
+      ],
+      "webScene": {
+        "scene": "unitCheck",
+        "beats": [
+          {
+            "phase": "dogru",
+            "caption": "İki yanın birimi aynıysa denklem doğru olabilir."
+          },
+          {
+            "phase": "yanlis",
+            "caption": "Birimler tutmuyorsa denklem kesinlikle yanlıştır."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: ölçü ustası",
+      "lead": "Seç, tart, ölç.",
+      "steps": [
+        "**Hangi grup?** Doğru niceliği seçin.",
+        "**Birimi kur:** niceliğin birimini bulun.",
+        "**Ön eki çevir:** teraziyi dengeleyin.",
+        "**Depoyu tasarla:** yüksekliği hacimden bulun."
+      ],
+      "webSim": {
+        "simulation": "quantityGame",
+        "start": {}
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Her ölçüm sonucu sayı ve birimden oluşur; bilimde ortak dil SI'dir.",
+        "SI'nin yedi temel niceliği: uzunluk, kütle, zaman, elektrik akımı, sıcaklık, madde miktarı, ışık şiddeti.",
+        "Türetilmiş nicelikler temel niceliklerden çarpma ya da bölmeyle elde edilir: alan, hacim, özkütle, sürat.",
+        "Türetilmiş birimler temel birimlerle yazılabilir: 1 N = 1 kg·m/s², 1 J = 1 N·m.",
+        "Ön ekler birimin büyüklüğünü değiştirir: 1 km = 1000 m, 1 mm = 0,001 m.",
+        "Bir niceliğin doğrudan ölçülmesi onu temel yapmaz: ağırlık ve sürat türetilmiştir."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "g9-kuvvet-ve-hareket-temel-ve-turetilmis-nicelikler-ornek-1",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Alper bisiklet turunun sonunda bisiklet bilgisayarının ekranına bakıyor. Ekranda süre 45 dk, alınan yol 13,5 km, ortalama sürat 18 km/h ve hava sıcaklığı 24 °C yazıyor.",
+      "stem": "Ekrandaki niceliklerden hangileri temel niceliktir?",
+      "options": [
+        "Süre ve alınan yol",
+        "Süre, alınan yol ve sıcaklık",
+        "Alınan yol ve ortalama sürat",
+        "Süre, alınan yol ve ortalama sürat"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Süre bir zamandır; zaman SI'nin temel niceliklerindendir.",
+        "Alınan yol bir uzunluktur; uzunluk temel niceliktir.",
+        "Sıcaklık da temel niceliktir; SI birimi kelvindir. Ekranda °C ile yazılması bunu değiştirmez.",
+        "Ortalama sürat = alınan yol / süre; uzunluk ve zamandan türetilir.",
+        "Temel nicelikler: süre, alınan yol ve sıcaklık."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-temel-ve-turetilmis-nicelikler-ornek-2",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Emre bahçede 10 L su alan kovayı musluktan dolduruyor ve kovanın 20 saniyede dolduğunu ölçüyor. Musluktan birim zamanda akan su hacmine debi denir.",
+      "stem": "Debinin SI birimi nedir ve debi nasıl bir niceliktir?",
+      "options": [
+        "m³/s – türetilmiş",
+        "L/s – türetilmiş",
+        "m³/s – temel",
+        "m³ – türetilmiş"
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "Debi = hacim / zaman.",
+        "Hacmin SI birimi m³, zamanın SI birimi s'dir; debinin SI birimi m³/s olur.",
+        "Litre günlük hayatta kullanılır ama SI birimi değildir.",
+        "Debi hacim ve zamandan türetildiği için türetilmiş niceliktir."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-temel-ve-turetilmis-nicelikler-ornek-3",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Dilara evden okula 1,2 km yürüyor ve yürüyüşü 15 dakika sürüyor. Fizik defterine bu değerleri SI birimleriyle yazmak istiyor.",
+      "stem": "Dilara hangi değerleri yazmalıdır?",
+      "options": [
+        "1,2 m ve 15 s",
+        "120 m ve 90 s",
+        "1200 m ve 15 s",
+        "1200 m ve 900 s"
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "Uzunluğun SI birimi metre, zamanınki saniyedir.",
+        "1 km = 1000 m olduğundan 1,2 km = 1200 m.",
+        "1 dakika = 60 s olduğundan 15 dakika = 15 · 60 s = 900 s."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-temel-ve-turetilmis-nicelikler-ornek-4",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Melike sınıftaki gridi doldurduktan sonra çıkış kartına üç yargı yazıyor. Öğretmeni yargıları sınıfla birlikte değerlendirecek.",
+      "statements": [
+        "Işık şiddeti (cd) temel bir niceliktir.",
+        "Özkütle (kg/m³) türetilmiş bir niceliktir; birimi kütle ve uzunluk birimlerinden kurulur.",
+        "Elektrik akımı (A), yük ve zamandan tanımlandığı için türetilmiş bir niceliktir."
+      ],
+      "stem": "Buna göre, I, II ve III yargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I, II ve III"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "I. Doğru: ışık şiddeti SI'nin yedi temel niceliğinden biridir; birimi kandeladır (cd).",
+        "II. Doğru: özkütle = kütle / hacim; birimi kg/m³ kütle ve uzunluk birimlerinden kurulur.",
+        "III. Yanlış: elektrik akımı SI'de temel niceliktir; amper (A) temel birimdir.",
+        "Doğru yargılar I ve II'dir."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-temel-ve-turetilmis-nicelikler-ornek-5",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Ufuk'un telefon şarj aletinin üzerinde çıkış akımı 2000 mA olarak yazıyor. Ufuk bu değeri amper cinsinden yazmak istiyor.",
+      "stem": "Şarj aletinin çıkış akımı kaç amperdir?",
+      "options": [
+        "0,002",
+        "0,2",
+        "2",
+        "20"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Mili, binde bir demektir: 1 mA = 0,001 A.",
+        "2000 mA = 2000 · 0,001 A = 2 A.",
+        "Küçük birimden büyük birime geçerken sayı küçülür; 2000 sayısı 1000'e bölünür."
+      ],
+      "difficulty": 1
+    }
+  ]
+}

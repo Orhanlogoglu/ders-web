@@ -1,0 +1,170 @@
+{
+  "id": "b11-sinir-ve-endokrin",
+  "title": "Sinir ve Endokrin Sistem",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Sinir ve Endokrin Sistem",
+      "subtitle": "Nöron, impuls iletimi, hormonlar ve homeostazi"
+    },
+    {
+      "type": "imageText",
+      "title": "Hızlı ve yavaş denetim: Sinir & Endokrin",
+      "image": "biyoloji-genel-hucre-ve-organeller.png",
+      "body": "Sinir sistemi nöronlar üzerinden elektrokimyasal impulslarla çok hızlı ve kısa süreli tepki verir. Endokrin sistem ise kana salgılanan hormonlarla daha yavaş ama uzun süreli düzenleme (homeostazi) sağlar."
+    },
+    {
+      "type": "formula",
+      "title": "Ya hep ya hiç prensibi",
+      "formula": "Uyarı ≥ Eşik değer ⇒ Maksimum impuls   |   Uyarı < Eşik değer ⇒ İmpuls yok",
+      "notes": [
+        "Miyelin kılıf impuls iletim hızını büyük ölçüde artırır.",
+        "İnsülin kan şekerini düşürür, glukagon yükseltir."
+      ]
+    },
+    {
+      "type": "quickCheck",
+      "title": "Hızlı yoklama: kan şekeri hormonu",
+      "question": "Yükselen kan şekerini normal düzeye düşüren hormon hangisidir?",
+      "options": [
+        "Glukagon",
+        "Adrenalin",
+        "İnsülin",
+        "Tiroksin"
+      ],
+      "answerIndex": 2,
+      "explanation": "İnsülin kan şekerini düşürür."
+    },
+    {
+      "type": "graph",
+      "title": "Grafik: yemek sonrası insülinle kan şekerinin normale dönmesi",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Süre (saat)",
+        "yLabel": "Kan şekeri (mg/dL)",
+        "series": [
+          {
+            "name": "Glikoz",
+            "points": [
+              [
+                0,
+                90
+              ],
+              [
+                1,
+                145
+              ],
+              [
+                2,
+                115
+              ],
+              [
+                3,
+                95
+              ],
+              [
+                4,
+                90
+              ]
+            ]
+          }
+        ],
+        "note": "Pankreastan salgılanan insülin kan şekerini dengeye getirir (homeostazi)."
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Sinir sistemi hızlı/kısa, endokrin sistem yavaş/uzun sürelidir.",
+        "Miyelin kılıf impuls iletimini hızlandırır."
+      ]
+    },
+    {
+      "type": "title",
+      "title": "Yazılı Soruları",
+      "subtitle": "Açık uçlu pekiştirme ve değerlendirme soruları"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 1",
+      "difficulty": "medium",
+      "question": "Sinir sistemi ile endokrin sistem arasındaki iki temel farkı yazınız.",
+      "image": "biyoloji-genel-hucre-ve-organeller.png",
+      "solution": [
+        "Sinir sistemi nöronlarla hızlı ve kısa süreli; endokrin sistem kan yoluyla hormonlarla yavaş ve uzun süreli etki eder."
+      ],
+      "answer": "İletim yolu (nöron/kan) ve hız/süre farkı"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b11-sinir-ve-endokrin-q1",
+      "kind": "example",
+      "story": "Öğrenci sinir ve endokrin sistem konusundaki 1. soruyu çözüyor.",
+      "stem": "İmpuls iletimini hızlandıran yapı hangisidir?",
+      "options": [
+        "Miyelin kılıf",
+        "Ribozom",
+        "Koful",
+        "Hücre duvarı"
+      ],
+      "answerIndex": 0,
+      "explanation": "Miyelin kılıf.",
+      "solutionSteps": [
+        "Miyelin kılıf."
+      ]
+    },
+    {
+      "id": "b11-sinir-ve-endokrin-q2",
+      "kind": "example",
+      "story": "Öğrenci sinir ve endokrin sistem konusundaki 2. soruyu çözüyor.",
+      "stem": "Refleks merkezi hangisidir?",
+      "options": [
+        "Omurilik",
+        "Beyincik",
+        "Hipofiz",
+        "Pankreas"
+      ],
+      "answerIndex": 0,
+      "explanation": "Omurilik.",
+      "solutionSteps": [
+        "Omurilik."
+      ]
+    },
+    {
+      "id": "b11-sinir-ve-endokrin-q3",
+      "kind": "example",
+      "story": "Öğrenci sinir ve endokrin sistem konusundaki 3. soruyu çözüyor.",
+      "stem": "Denge ve kas koordinasyonunu hangi beyin bölümü sağlar?",
+      "options": [
+        "Beyincik",
+        "Omurilik soğanı",
+        "Hipotalamus",
+        "Talamus"
+      ],
+      "answerIndex": 0,
+      "explanation": "Beyincik.",
+      "solutionSteps": [
+        "Beyincik."
+      ]
+    },
+    {
+      "id": "b11-sinir-ve-endokrin-q4",
+      "kind": "example",
+      "story": "Öğrenci sinir ve endokrin sistem konusundaki 4. soruyu çözüyor.",
+      "stem": "Hormonlar hedef organa nasıl taşınır?",
+      "options": [
+        "Kan yoluyla",
+        "Sinir telleriyle",
+        "Sindirim kanalıyla",
+        "Soluk borusuyla"
+      ],
+      "answerIndex": 0,
+      "explanation": "Kan dolaşımıyla.",
+      "solutionSteps": [
+        "Kan dolaşımıyla."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" width="900" height="460" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="460" fill="#FFFFFF"/>
+<text x="185.0" y="84.4" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">Akım (yaklaşık)</text>
+<text x="615.0" y="84.4" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">Olası etki</text>
+<text x="185.0" y="164.4" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">1 mA'den az</text>
+<text x="615.0" y="164.4" font-size="40" text-anchor="middle" fill="#151B26">Genellikle hissedilmez.</text>
+<text x="185.0" y="244.4" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">1 mA</text>
+<text x="615.0" y="244.4" font-size="40" text-anchor="middle" fill="#151B26">Hissedilir.</text>
+<text x="185.0" y="324.4" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">6–30 mA</text>
+<text x="615.0" y="324.4" font-size="40" text-anchor="middle" fill="#151B26">Teli bırakamayabilir.</text>
+<text x="185.0" y="404.4" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">50–150 mA</text>
+<text x="615.0" y="404.4" font-size="40" text-anchor="middle" fill="#151B26">Ölümcül olabilir.</text>
+<line x1="20" y1="110" x2="880" y2="110" stroke="#151B26" stroke-width="3" stroke-linecap="butt"/>
+<line x1="20" y1="190" x2="880" y2="190" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="20" y1="270" x2="880" y2="270" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="20" y1="350" x2="880" y2="350" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="350" y1="30" x2="350" y2="430" stroke="#151B26" stroke-width="3" stroke-linecap="butt"/>
+<rect x="20" y="30" width="860" height="400" rx="0" fill="none" stroke="#151B26" stroke-width="3"/>
+</svg>

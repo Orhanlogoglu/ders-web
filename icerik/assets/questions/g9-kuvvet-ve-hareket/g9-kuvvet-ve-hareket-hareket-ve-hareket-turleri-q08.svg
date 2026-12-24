@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" width="900" height="460" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="460" fill="#FFFFFF"/>
+<line x1="50.0" y1="330.0" x2="850.0" y2="330.0" stroke="#151B26" stroke-width="3"/>
+<line x1="70.0" y1="318.0" x2="70.0" y2="342.0" stroke="#151B26" stroke-width="3"/>
+<text x="70.0" y="386.0" font-size="36" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">−3</text>
+<line x1="146.0" y1="318.0" x2="146.0" y2="342.0" stroke="#151B26" stroke-width="3"/>
+<text x="146.0" y="386.0" font-size="36" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">−2</text>
+<line x1="222.0" y1="318.0" x2="222.0" y2="342.0" stroke="#151B26" stroke-width="3"/>
+<text x="222.0" y="386.0" font-size="36" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">−1</text>
+<line x1="298.0" y1="318.0" x2="298.0" y2="342.0" stroke="#151B26" stroke-width="3"/>
+<text x="298.0" y="386.0" font-size="36" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">0</text>
+<line x1="374.0" y1="318.0" x2="374.0" y2="342.0" stroke="#151B26" stroke-width="3"/>
+<text x="374.0" y="386.0" font-size="36" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">1</text>
+<line x1="450.0" y1="318.0" x2="450.0" y2="342.0" stroke="#151B26" stroke-width="3"/>
+<text x="450.0" y="386.0" font-size="36" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">2</text>
+<line x1="526.0" y1="318.0" x2="526.0" y2="342.0" stroke="#151B26" stroke-width="3"/>
+<text x="526.0" y="386.0" font-size="36" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">3</text>
+<line x1="602.0" y1="318.0" x2="602.0" y2="342.0" stroke="#151B26" stroke-width="3"/>
+<text x="602.0" y="386.0" font-size="36" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">4</text>
+<line x1="678.0" y1="318.0" x2="678.0" y2="342.0" stroke="#151B26" stroke-width="3"/>
+<text x="678.0" y="386.0" font-size="36" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">5</text>
+<line x1="754.0" y1="318.0" x2="754.0" y2="342.0" stroke="#151B26" stroke-width="3"/>
+<text x="754.0" y="386.0" font-size="36" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">6</text>
+<line x1="830.0" y1="318.0" x2="830.0" y2="342.0" stroke="#151B26" stroke-width="3"/>
+<text x="830.0" y="386.0" font-size="36" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">7</text>
+<text x="850.0" y="440.0" font-size="36" text-anchor="end" fill="#4A5464" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">Konum (m)</text>
+<rect x="270.0" y="284.0" width="56.0" height="28.0" rx="6" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<circle cx="284.0" cy="318.0" r="7.0" fill="#151B26" stroke="#151B26" stroke-width="1"/>
+<circle cx="312.0" cy="318.0" r="7.0" fill="#151B26" stroke="#151B26" stroke-width="1"/>
+<line x1="298.0" y1="110.0" x2="730.0" y2="110.0" stroke="#151B26" stroke-width="6"/><polygon points="754.0,110.0 728.0,122.5 728.0,97.5" fill="#151B26"/>
+<text x="526.0" y="88.0" font-size="36" text-anchor="middle" fill="#4A5464" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">1. bölüm</text>
+<line x1="754.0" y1="200.0" x2="170.0" y2="200.0" stroke="#151B26" stroke-width="6"/><polygon points="146.0,200.0 172.0,187.5 172.0,212.5" fill="#151B26"/>
+<text x="450.0" y="250.0" font-size="36" text-anchor="middle" fill="#4A5464" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">2. bölüm</text>
+<line x1="298.0" y1="110.0" x2="298.0" y2="282.0" stroke="#676B71" stroke-width="2" stroke-dasharray="8 8"/>
+<line x1="754.0" y1="110.0" x2="754.0" y2="200.0" stroke="#676B71" stroke-width="2" stroke-dasharray="8 8"/>
+<line x1="146.0" y1="200.0" x2="146.0" y2="318.0" stroke="#676B71" stroke-width="2" stroke-dasharray="8 8"/>
+</svg>

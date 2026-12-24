@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 410" width="1200" height="410" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="1200" height="410" fill="#FFFFFF"/>
+<rect x="20" y="20" width="1160" height="60" fill="#F1EEE6" stroke="none"/>
+<text x="70" y="62" font-size="30" text-anchor="middle" fill="#151B26" font-weight="600">Satır</text>
+<text x="140" y="62" font-size="30" text-anchor="start" fill="#151B26" font-weight="600">Alan</text>
+<text x="360" y="62" font-size="30" text-anchor="start" fill="#151B26" font-weight="600">Fiber optik kablonun kullanımı</text>
+<line x1="20" y1="80" x2="1180" y2="80" stroke="#4A5464" stroke-width="2.5" stroke-linecap="butt"/>
+<text x="70" y="124" font-size="30" text-anchor="middle" fill="#151B26">1</text>
+<text x="140" y="124" font-size="30" text-anchor="start" fill="#151B26">Haberleşme</text>
+<text x="360" y="124" font-size="24" text-anchor="start" fill="#151B26">İnternet, telefon ve televizyon sinyallerini taşır</text>
+<line x1="20" y1="144" x2="1180" y2="144" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<text x="70" y="188" font-size="30" text-anchor="middle" fill="#151B26">2</text>
+<text x="140" y="188" font-size="30" text-anchor="start" fill="#151B26">Tıp</text>
+<text x="360" y="188" font-size="24" text-anchor="start" fill="#151B26">Endoskopta vücudun içini görmek için geniş kesi gerekir</text>
+<line x1="20" y1="208" x2="1180" y2="208" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<text x="70" y="252" font-size="30" text-anchor="middle" fill="#151B26">3</text>
+<text x="140" y="252" font-size="30" text-anchor="start" fill="#151B26">Aydınlatma</text>
+<text x="360" y="252" font-size="24" text-anchor="start" fill="#151B26">Işığı ulaşılması zor yerlere taşır</text>
+<line x1="20" y1="272" x2="1180" y2="272" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<text x="70" y="316" font-size="30" text-anchor="middle" fill="#151B26">4</text>
+<text x="140" y="316" font-size="30" text-anchor="start" fill="#151B26">Algılayıcı</text>
+<text x="360" y="316" font-size="24" text-anchor="start" fill="#151B26">Köprüdeki gerilmeyi ışıktaki değişimden ölçer</text>
+<line x1="20" y1="336" x2="1180" y2="336" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<text x="70" y="380" font-size="30" text-anchor="middle" fill="#151B26">5</text>
+<text x="140" y="380" font-size="30" text-anchor="start" fill="#151B26">Taşıt</text>
+<text x="360" y="380" font-size="24" text-anchor="start" fill="#151B26">Elektriksel parazitten etkilenmeyen veri hattı olur</text>
+</svg>

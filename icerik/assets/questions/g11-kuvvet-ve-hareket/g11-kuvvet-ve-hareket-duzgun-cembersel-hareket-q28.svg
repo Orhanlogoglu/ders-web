@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="500" fill="#FFFFFF"/>
+<circle cx="420" cy="270" r="170" fill="none" stroke="#676B71" stroke-width="3" stroke-dasharray="12 10"/>
+<circle cx="420" cy="270" r="7" fill="#151B26" stroke="#151B26" stroke-width="3"/>
+<text x="400" y="255" font-size="40" text-anchor="end" fill="#151B26" font-weight="700">O</text>
+<circle cx="590" cy="270" r="18" fill="#F3D9A4" stroke="#151B26" stroke-width="3"/>
+<text x="622" y="300" font-size="40" text-anchor="start" fill="#151B26">K</text>
+<circle cx="420" cy="100" r="18" fill="#F3D9A4" stroke="#151B26" stroke-width="3"/>
+<text x="450" y="80" font-size="40" text-anchor="start" fill="#151B26">L</text>
+<line x1="590" y1="252" x2="590.0" y2="164.0" stroke="#0066E6" stroke-width="6" stroke-linecap="round"/>
+<polygon points="590,140 603.0,164.0 577.0,164.0" fill="#0066E6" stroke="#0066E6" stroke-width="1" stroke-linejoin="round"/>
+<text x="610" y="190" font-size="40" text-anchor="start" fill="#0066E6"><tspan font-style="italic">v</tspan>₁</text>
+<line x1="402" y1="100" x2="314.0" y2="100.0" stroke="#0066E6" stroke-width="6" stroke-linecap="round"/>
+<polygon points="290,100 314.0,87.0 314.0,113.0" fill="#0066E6" stroke="#0066E6" stroke-width="1" stroke-linejoin="round"/>
+<text x="346" y="75" font-size="40" text-anchor="middle" fill="#0066E6"><tspan font-style="italic">v</tspan>₂</text>
+</svg>

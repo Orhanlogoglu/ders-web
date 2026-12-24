@@ -1,0 +1,252 @@
+{
+  "id": "m10-fonksiyon-temel-ozellikler",
+  "title": "Fonksiyon Kavramı ve Nitel Özellikler",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Fonksiyon Kavramı ve Nitel Özellikler",
+      "subtitle": "Tanım kümesi, görüntü kümesi, bire bir, örten ve artanlık"
+    },
+    {
+      "type": "imageText",
+      "title": "Fonksiyon olma şartı ve düşey doğru testi",
+      "image": "m10-matematik-fonksiyon-dikey-yatay-test.png",
+      "body": "Tanım kümesindeki her eleman değer kümesinde tam olarak bir elemanla eşleşiyorsa bu bağıntı fonksiyondur. Grafikte herhangi bir düşey doğru grafiği en fazla bir noktada kesiyorsa fonksiyon belirtir."
+    },
+    {
+      "type": "formula",
+      "title": "Bire bir ve örtenlik",
+      "formula": "*f*(*x*₁) = *f*(*x*₂) ⇒ *x*₁ = *x*₂ (bire bir)   |   Görüntü = Değer kümesi (örten)",
+      "notes": [
+        "Çift fonksiyon: *f*(−*x*) = *f*(*x*) (*y*-eksenine göre simetrik).",
+        "Tek fonksiyon: *f*(−*x*) = −*f*(*x*) (orijine göre simetrik)."
+      ]
+    },
+    {
+      "type": "quickCheck",
+      "title": "Hızlı yoklama: çift fonksiyon",
+      "question": "Aşağıdaki fonksiyonlardan hangisi çift fonksiyondur?",
+      "options": [
+        "*f*(*x*) = *x*³",
+        "*f*(*x*) = *x*² + 5",
+        "*f*(*x*) = 2*x* + 1",
+        "*f*(*x*) = *x*³ − *x*"
+      ],
+      "answerIndex": 1,
+      "explanation": "(*−x*)² + 5 = *x*² + 5 olduğundan çifttir."
+    },
+    {
+      "type": "steps",
+      "title": "Çözümlü örnek: tanım, sıfır ve tek-çift testi",
+      "lead": "*f*(*x*) = *x*³ − 4*x* fonksiyonunun sıfırlarını bulunuz ve tek/çift olma durumunu belirleyiniz.",
+      "leadKind": "question",
+      "steps": [
+        "Sıfırlar (*f*(*x*) = 0): *x*(*x*² − 4) = *x*(*x* − 2)(*x* + 2) = 0.",
+        "Kökler: *x* = −2, *x* = 0 ve *x* = 2.",
+        "Tek-çift testi: *f*(−*x*) = (−*x*)³ − 4(−*x*) = −*x*³ + 4*x* = −*f*(*x*).",
+        "*f*(−*x*) = −*f*(*x*) sağlandığından tek fonksiyondur (orijine göre simetrik)."
+      ]
+    },
+    {
+      "type": "claimCheck",
+      "title": "Yanılgı avı: her fonksiyon ya tek ya çift midir?",
+      "prompt": "Fonksiyonların bire birliği ve tek/çift olmasıyla ilgili iki ifadeyi sınayalım.",
+      "items": [
+        {
+          "statement": "Her fonksiyon mutlaka ya tek fonksiyondur ya da çift fonksiyondur.",
+          "verdict": "false",
+          "explanation": "Örneğin *f*(*x*) = *x*² + *x* için *f*(−*x*) = *x*² − *x* ne *f*(*x*)'e ne −*f*(*x*)'e eşittir; ne tek ne çifttir."
+        },
+        {
+          "statement": "Bir grafiğe çizilen herhangi bir düşey doğru grafiği en çok 1 noktada kesiyorsa bağıntı fonksiyondur.",
+          "verdict": "true",
+          "explanation": "Düşey doğru testi her girdinin en çok bir çıktısı olduğunu doğrular."
+        }
+      ]
+    },
+    {
+      "type": "comparison",
+      "title": "Düşey doğru testi vs Yatay doğru testi",
+      "columns": [
+        "Test",
+        "Neyi kontrol eder?",
+        "Koşul"
+      ],
+      "rows": [
+        [
+          "Düşey doğru testi",
+          "Bağıntı fonksiyon mu?",
+          "Her düşey doğru grafiği en çok 1 kez kesmeli"
+        ],
+        [
+          "Yatay doğru testi",
+          "Fonksiyon bire bir mi?",
+          "Her yatay doğru grafiği en çok 1 kez kesmeli"
+        ]
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "Grafik: çift fonksiyon *f*(*x*) = *x*² simetrisi",
+      "graph": {
+        "kind": "line",
+        "xLabel": "x",
+        "yLabel": "f(x)",
+        "series": [
+          {
+            "name": "x²",
+            "points": [
+              [
+                -3,
+                9
+              ],
+              [
+                -2,
+                4
+              ],
+              [
+                -1,
+                1
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                3,
+                9
+              ]
+            ]
+          }
+        ],
+        "note": "f(−x) = f(x) olduğu için grafik y-eksenine göre simetriktir."
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Her *x* için tek bir *f*(*x*) değeri olmalıdır (düşey doğru testi).",
+        "Yatay doğru testi bire birliği kontrol eder.",
+        "Çift fonksiyon *y*-eksenine, tek fonksiyon orijine göre simetriktir."
+      ]
+    },
+    {
+      "type": "title",
+      "title": "Yazılı Soruları",
+      "subtitle": "Açık uçlu pekiştirme ve değerlendirme soruları"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 1",
+      "difficulty": "standard",
+      "question": "*f*(*x*) = 2*x* − 3 fonksiyonu *A* = {−1, 0, 2, 4} tanım kümesinde tanımlıdır. Görüntü kümesi *f*(*A*)'yı bulunuz.",
+      "solution": [
+        "*f*(−1) = −5, *f*(0) = −3, *f*(2) = 1, *f*(4) = 5."
+      ],
+      "answer": "{−5, −3, 1, 5}",
+      "image": "m10-matematik-fonksiyon-dikey-yatay-test.png"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 2",
+      "difficulty": "medium",
+      "question": "*f*(*x*) = *x*³ − 4*x* fonksiyonunun tek mi çift mi olduğunu cebirsel olarak gösteriniz.",
+      "solution": [
+        "*f*(−*x*) = (−*x*)³ − 4(−*x*) = −*x*³ + 4*x* = −(*x*³ − 4*x*) = −*f*(*x*).",
+        "Dolayısıyla tek fonksiyondur."
+      ],
+      "answer": "Tek fonksiyondur"
+    },
+    {
+      "type": "writtenQuestion",
+      "difficulty": "hard",
+      "question": "*f*: ℝ → ℝ çift bir fonksiyon ve *f*(3) = 7 olduğuna göre 2·*f*(−3) − *f*(3) işleminin sonucunu bulunuz. Ayrıca *f*(0) hakkında ne söylenebilir?",
+      "solution": [
+        "Çift fonksiyonda *f*(−*x*) = *f*(*x*) olduğundan *f*(−3) = *f*(3) = 7.",
+        "2·7 − 7 = 7 bulunur.",
+        "Çift fonksiyonlarda *f*(0) herhangi bir gerçek sayı olabilir (tek fonksiyonlarda *f*(0) = 0 zorunludur)."
+      ],
+      "answer": "7; *f*(0) herhangi bir gerçek sayı olabilir",
+      "title": "Yazılı Soru 3"
+    }
+  ],
+  "questions": [
+    {
+      "id": "m10-fonksiyon-temel-ozellikler-q1",
+      "kind": "example",
+      "story": "Öğrenci fonksiyon kavramı ve nitel özellikler konusundaki 1. uygulamayı çözüyor.",
+      "stem": "*f*(*x*) = 3*x* + 2 için *f*(4) kaçtır?",
+      "options": [
+        "10",
+        "12",
+        "14",
+        "16"
+      ],
+      "answerIndex": 2,
+      "explanation": "3·4 + 2 = 14.",
+      "solutionSteps": [
+        "3·4 + 2 = 14."
+      ]
+    },
+    {
+      "id": "m10-fonksiyon-temel-ozellikler-q2",
+      "kind": "example",
+      "story": "Öğrenci fonksiyon kavramı ve nitel özellikler konusundaki 2. uygulamayı çözüyor.",
+      "stem": "Hangisi tek fonksiyondur?",
+      "options": [
+        "*x*²",
+        "*x*³",
+        "*x*² + 1",
+        "5"
+      ],
+      "answerIndex": 1,
+      "explanation": "(−*x*)³ = −*x*³.",
+      "solutionSteps": [
+        "(−*x*)³ = −*x*³."
+      ]
+    },
+    {
+      "id": "m10-fonksiyon-temel-ozellikler-q3",
+      "kind": "example",
+      "story": "Öğrenci fonksiyon kavramı ve nitel özellikler konusundaki 3. uygulamayı çözüyor.",
+      "stem": "Düşey doğru bir grafiği 2 noktada kesiyorsa bu grafik fonksiyon mudur?",
+      "options": [
+        "Evet",
+        "Hayır",
+        "Sadece doğrusal ise",
+        "Bire bir ise"
+      ],
+      "answerIndex": 1,
+      "explanation": "Bir *x* değerine iki *y* karşılık gelemez.",
+      "solutionSteps": [
+        "Bir *x* değerine iki *y* karşılık gelemez."
+      ]
+    },
+    {
+      "id": "m10-fonksiyon-temel-ozellikler-q4",
+      "kind": "example",
+      "story": "Öğrenci fonksiyon kavramı ve nitel özellikler konusundaki 4. uygulamayı çözüyor.",
+      "stem": "Sabit *f*(*x*) = 7 için *f*(100) kaçtır?",
+      "options": [
+        "100",
+        "7",
+        "700",
+        "0"
+      ],
+      "answerIndex": 1,
+      "explanation": "Her *x* için sonuç 7'dir.",
+      "solutionSteps": [
+        "Her *x* için sonuç 7'dir."
+      ]
+    }
+  ]
+}

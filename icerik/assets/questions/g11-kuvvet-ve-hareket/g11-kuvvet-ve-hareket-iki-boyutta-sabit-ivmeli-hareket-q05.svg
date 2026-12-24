@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="420" fill="#FFFFFF"/>
+<rect x="30.0" y="130.0" width="230.0" height="250.0" rx="0" fill="#E6DCC8" stroke="#151B26" stroke-width="3"/>
+<path d="M 264 380 q 15 -12 30 0 t 30 0 q 15 -12 30 0 t 30 0 q 15 -12 30 0 t 30 0 q 15 -12 30 0 t 30 0 q 15 -12 30 0 t 30 0 q 15 -12 30 0 t 30 0 q 15 -12 30 0 t 30 0 q 15 -12 30 0 t 30 0 q 15 -12 30 0 t 30 0 q 15 -12 30 0 t 30 0" fill="none" stroke="#0066E6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 260 114 Q 450.0 114 640 380" fill="none" stroke="#4A5464" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 9"/>
+<circle cx="260.0" cy="114.0" r="15" fill="#F3D9A4" stroke="#151B26" stroke-width="3"/>
+<line x1="278.0" y1="114.0" x2="395.0" y2="114.0" stroke="#0066E6" stroke-width="6" stroke-linecap="round"/>
+<polygon points="410.0,114.0 387.2,103.8 387.2,124.2" fill="#0066E6"/>
+<text x="344.0" y="96.0" font-size="40" text-anchor="middle" fill="#0066E6">6 m/s</text>
+</svg>

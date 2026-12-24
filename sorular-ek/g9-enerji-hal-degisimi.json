@@ -1,0 +1,238 @@
+{
+  "konu": "g9-enerji-hal-degisimi",
+  "sorular": [
+    {
+      "id": "g9-enerji-hal-degisimi-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:hal-degisimleri"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.4.3"
+      ],
+      "verified": true,
+      "story": "Elif, kırılmış saf buzu bir kaba koyup ocakta ısıtıyor. Kabın içindeki termometre, buz erirken 0 °C'yi gösteriyor.",
+      "ifadeler": [
+        {
+          "ifade": "Buz erirken karışım ısı alır.",
+          "dogru": true,
+          "gerekce": "Ocak karışıma ısı vermeyi sürdürür; erime ısı alınarak gerçekleşir."
+        },
+        {
+          "ifade": "Buz erirken ocaktan alınan ısı karışımın sıcaklığını artırmayı sürdürür.",
+          "dogru": false,
+          "gerekce": "Saf buz erirken sıcaklık 0 °C'de sabit kalır; alınan ısı sıcaklığı artırmaz, hâl değişimine gider."
+        },
+        {
+          "ifade": "Buzun erirken aldığı ısı, tanecikler arasındaki bağların zayıflamasına gider ve iç enerjiyi artırır.",
+          "dogru": true,
+          "gerekce": "Alınan ısı taneciklerin potansiyel enerjisini artırır; ortalama kinetik enerji değişmediği için sıcaklık sabittir, iç enerji artar."
+        }
+      ]
+    },
+    {
+      "id": "g9-enerji-hal-degisimi-dy2",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:grafik-ve-isi"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.4.3"
+      ],
+      "verified": true,
+      "story": "Burak, 100 g saf X katısını sabit güçlü bir ısıtıcıyla ısıtıyor. Sıcaklık–verilen ısı grafiğinde X'in sıcaklığı 50 °C'de sabit kalıyor; bu yatay bölüm 2 kcal'de başlıyor, 6 kcal'de bitiyor.",
+      "ifadeler": [
+        {
+          "ifade": "Yatay bölümde verilen ısı kaybolur, çünkü sıcaklık artmaz.",
+          "dogru": false,
+          "gerekce": "Isı kaybolmaz; hâl değişimine harcanır ve iç enerjiyi artırır."
+        },
+        {
+          "ifade": "Yatay bölümde X maddesi katı ve sıvı hâllerinin birlikte bulunduğu hâldedir.",
+          "dogru": true,
+          "gerekce": "Sıcaklığın sabit kaldığı bölüm erimedir; erime sırasında katı ve sıvı birlikte bulunur."
+        },
+        {
+          "ifade": "X'in erime ısısı 4 cal/g'dır.",
+          "dogru": false,
+          "gerekce": "Yatay bölümde alınan ısı 6 kcal − 2 kcal = 4 kcal = 4000 cal; *L* = 4000 cal / 100 g = 40 cal/g olur."
+        }
+      ]
+    },
+    {
+      "id": "g9-enerji-hal-degisimi-dy3",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:grafik-ve-isi"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.9.4.3"
+      ],
+      "verified": true,
+      "ifade": "*Q* = *m*·*L* bağıntısında Δ*T* yoktur, çünkü hâl değişimi sırasında sıcaklık değişmez.",
+      "dogru": true,
+      "gerekce": "Hâl değişiminde alınan ya da verilen ısı yalnız kütleye ve maddenin *L* değerine bağlıdır; sıcaklık sabit olduğundan Δ*T* terimi bulunmaz."
+    },
+    {
+      "id": "g9-enerji-hal-degisimi-dy4",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:etkenler-ornekler"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.4.3"
+      ],
+      "verified": true,
+      "story": "Mert, yüksek bir yaylada çay demliyor. Bir gün sonra evde düdüklü tencerede yemek pişiyor; kışın da evin önündeki buzlu yola tuz serpiliyor.",
+      "ifadeler": [
+        {
+          "ifade": "Yaylada açık hava basıncı düşük olduğundan su 100 °C'nin altında kaynar.",
+          "dogru": true,
+          "gerekce": "Basınç azalınca kaynama sıcaklığı düşer."
+        },
+        {
+          "ifade": "Düdüklü tencerede basınç arttığından su 100 °C'nin altında kaynar.",
+          "dogru": false,
+          "gerekce": "Basınç arttığında kaynama sıcaklığı yükselir; düdüklü tencerede su yaklaşık 120 °C'de kaynar."
+        },
+        {
+          "ifade": "Yola serpilen tuz, buzun erime sıcaklığını 0 °C'nin üzerine çıkarır.",
+          "dogru": false,
+          "gerekce": "Tuz karışınca erime–donma sıcaklığı 0 °C'nin altına iner; bu yüzden buz daha düşük sıcaklıklarda da erir."
+        }
+      ]
+    },
+    {
+      "id": "g9-enerji-hal-degisimi-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:hal-degisimleri"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.4.3"
+      ],
+      "verified": true,
+      "stem": "Islak çamaşır 25 °C'de kuruyor, ocaktaki su ise kaynıyor. Buharlaşma ile kaynama arasındaki farkı, gerçekleştikleri sıcaklık ve gerçekleştikleri yer bakımından yazınız.",
+      "ornekYanit": "Buharlaşma her sıcaklıkta olur ve sıvının yüzeyinde gerçekleşir. Kaynama ise belirli bir sıcaklıkta olur ve sıvının her yerinde kabarcıklarla gerçekleşir.",
+      "puanlama": [
+        {
+          "olcut": "Buharlaşmanın her sıcaklıkta gerçekleştiğini yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Buharlaşmanın sıvının yüzeyinde olduğunu yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Kaynamanın belirli bir sıcaklıkta gerçekleştiğini yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Kaynamanın sıvının her yerinde kabarcıklarla olduğunu yazıyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g9-enerji-hal-degisimi-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:grafik-ve-isi"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.4.3"
+      ],
+      "verified": true,
+      "stem": "0 °C'deki 300 g saf buz, ısı kaybı olmadan 0 °C'deki suya dönüştürülüyor. Buzun erime ısısı 80 cal/g'dır. Gereken ısıyı kcal cinsinden hesaplayınız ve bu sırada karışımın sıcaklığının nasıl değiştiğini yazınız.",
+      "ornekYanit": "Erime sırasında *Q* = *m*·*L* = 300 g · 80 cal/g = 24 000 cal = 24 kcal ısı gerekir. Bu sırada karışımın sıcaklığı 0 °C'de sabit kalır.",
+      "puanlama": [
+        {
+          "olcut": "*Q* = *m*·*L* bağıntısını kullanıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Isıyı 24 000 cal ya da 24 kcal olarak (cal ve kcal arasında doğru çevirerek) buluyor.",
+          "puan": 2
+        },
+        {
+          "olcut": "Sıcaklığın 0 °C'de sabit kaldığını yazıyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "300*80/1000",
+        "expected": 24
+      }
+    },
+    {
+      "id": "g9-enerji-hal-degisimi-au3",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:grafik-ve-isi"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.9.4.3"
+      ],
+      "verified": true,
+      "stem": "200 g saf X katısı ısıtılıyor. Sıcaklık–verilen ısı grafiğindeki ilk yatay bölüm 5 kcal ile 13 kcal arasındadır. Bu bölümde hangi olayın gerçekleştiğini yazınız ve X'in erime ısısını cal/g cinsinden hesaplayınız.",
+      "ornekYanit": "Katı ısıtılırken sıcaklığın ilk kez sabit kaldığı bölüm erimedir; bu sırada madde katı ve sıvı birliktedir. Erime için alınan ısı 13 kcal − 5 kcal = 8 kcal = 8000 cal'dir. *L* = *Q* / *m* = 8000 cal / 200 g = 40 cal/g.",
+      "puanlama": [
+        {
+          "olcut": "Yatay bölümde erimenin gerçekleştiğini yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Yatay bölümde alınan ısıyı 13 kcal − 5 kcal = 8 kcal = 8000 cal buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "*L* = *Q* / *m* ile erime ısısını 40 cal/g buluyor.",
+          "puan": 2
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "(13-5)*1000/200",
+        "expected": 40
+      }
+    },
+    {
+      "id": "g9-enerji-hal-degisimi-au4",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:etkenler-ornekler"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.4.3"
+      ],
+      "verified": true,
+      "stem": "Kışın buzlu yollara tuz serpilir. Bu uygulamanın nedenini, tuzun buz–su karışımının erime sıcaklığı üzerindeki etkisini belirterek açıklayınız.",
+      "ornekYanit": "Tuz katılınca buz–su karışımı saf madde olmaktan çıkar ve erime–donma sıcaklığı 0 °C'nin altına iner. Bu yüzden buz, 0 °C'nin altındaki sıcaklıklarda da erir ve yol buzlanmaz.",
+      "puanlama": [
+        {
+          "olcut": "Tuz katılınca karışımın erime (donma) sıcaklığının 0 °C'nin altına indiğini yazıyor.",
+          "puan": 2
+        },
+        {
+          "olcut": "Bunun sonucunda buzun 0 °C'nin altındaki sıcaklıklarda da erediğini yazıyor.",
+          "puan": 2
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    }
+  ]
+}

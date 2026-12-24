@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="120 0 350 420" width="350" height="420" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="120" y="0" width="350" height="420" fill="#FFFFFF"/>
+<rect x="360" y="20" width="60" height="320" fill="#EFEBE2" stroke="#4A5464" stroke-width="4"/>
+<text x="390" y="390" font-size="36" text-anchor="middle" fill="#4A5464">duvar</text><circle cx="220" cy="180" r="80" fill="#FFFFFF" stroke="#0066E6" stroke-width="6"/>
+<text x="220" y="196" font-size="52" text-anchor="middle" fill="#0066E6">−</text><text x="220" y="70" font-size="36" text-anchor="middle" fill="#151B26">balon</text><line x1="220" y1="260" x2="220" y2="340" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+</svg>

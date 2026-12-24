@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 270" width="900" height="270" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="270" fill="#FFFFFF"/>
+<line x1="9.0" y1="9.0" x2="9.0" y2="261.0" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="51.0" y1="9.0" x2="51.0" y2="261.0" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="93.0" y1="9.0" x2="93.0" y2="261.0" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="135.0" y1="9.0" x2="135.0" y2="261.0" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="177.0" y1="9.0" x2="177.0" y2="261.0" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="219.0" y1="9.0" x2="219.0" y2="261.0" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="261.0" y1="9.0" x2="261.0" y2="261.0" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="303.0" y1="9.0" x2="303.0" y2="261.0" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="345.0" y1="9.0" x2="345.0" y2="261.0" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="387.0" y1="9.0" x2="387.0" y2="261.0" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="429.0" y1="9.0" x2="429.0" y2="261.0" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="471.0" y1="9.0" x2="471.0" y2="261.0" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="513.0" y1="9.0" x2="513.0" y2="261.0" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="555.0" y1="9.0" x2="555.0" y2="261.0" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="597.0" y1="9.0" x2="597.0" y2="261.0" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="639.0" y1="9.0" x2="639.0" y2="261.0" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="681.0" y1="9.0" x2="681.0" y2="261.0" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="723.0" y1="9.0" x2="723.0" y2="261.0" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="765.0" y1="9.0" x2="765.0" y2="261.0" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="807.0" y1="9.0" x2="807.0" y2="261.0" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="849.0" y1="9.0" x2="849.0" y2="261.0" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="891.0" y1="9.0" x2="891.0" y2="261.0" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="9.0" y1="9.0" x2="891.0" y2="9.0" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="9.0" y1="51.0" x2="891.0" y2="51.0" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="9.0" y1="93.0" x2="891.0" y2="93.0" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="9.0" y1="135.0" x2="891.0" y2="135.0" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="9.0" y1="177.0" x2="891.0" y2="177.0" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="9.0" y1="219.0" x2="891.0" y2="219.0" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="9.0" y1="261.0" x2="891.0" y2="261.0" stroke="#DCD7CB" stroke-width="2"/>
+<rect x="429.0" y="30.0" width="84.0" height="210.0" rx="6" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<line x1="429.0" y1="135.0" x2="33.0" y2="135.0" stroke="#CC1F3A" stroke-width="7"/><polygon points="9.0,135.0 35.0,122.0 35.0,148.0" fill="#CC1F3A"/>
+<line x1="513.0" y1="51.0" x2="825.0" y2="51.0" stroke="#CC1F3A" stroke-width="7"/><polygon points="849.0,51.0 823.0,64.0 823.0,38.0" fill="#CC1F3A"/>
+<line x1="513.0" y1="219.0" x2="699.0" y2="219.0" stroke="#CC1F3A" stroke-width="7"/><polygon points="723.0,219.0 697.0,232.0 697.0,206.0" fill="#CC1F3A"/>
+<text x="219.0" y="125.0" font-size="36" text-anchor="middle" fill="#CC1F3A" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke" font-weight="700">Ozan</text>
+<text x="681.0" y="41.0" font-size="36" text-anchor="middle" fill="#CC1F3A" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke" font-weight="700">Efe</text>
+<text x="618.0" y="209.0" font-size="36" text-anchor="middle" fill="#CC1F3A" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke" font-weight="700">Lale</text>
+</svg>

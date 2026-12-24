@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="520" fill="#FFFFFF"/>
+<rect x="30.0" y="20.0" width="840.0" height="480.0" rx="12" fill="#E8E3D6" stroke="#4A5464" stroke-width="3"/>
+<ellipse cx="450" cy="270" rx="300" ry="180" fill="none" stroke="#151B26" stroke-width="5"/>
+<polygon points="210.0,270.0 572.5,105.7 690.0,270.0" fill="none" stroke="#4A5464" stroke-width="3" stroke-linejoin="round"/>
+<line x1="210.0" y1="270.0" x2="690.0" y2="270.0" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<circle cx="210.0" cy="270.0" r="11.0" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<text x="210.0" y="326.0" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">K</text>
+<circle cx="690.0" cy="270.0" r="11.0" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<text x="690.0" y="326.0" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">L</text>
+<circle cx="572.5" cy="105.7" r="11" fill="#151B26"/>
+<text x="598.5" y="83.7" font-size="38" text-anchor="start" fill="#151B26">kalem</text>
+</svg>

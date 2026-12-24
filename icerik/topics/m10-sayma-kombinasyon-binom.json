@@ -1,0 +1,195 @@
+{
+  "id": "m10-sayma-kombinasyon-binom",
+  "title": "Kombinasyon ve Binom Açılımı",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Kombinasyon ve Binom Açılımı",
+      "subtitle": "Sırasız seçim (alt küme) ve Pascal üçgeni"
+    },
+    {
+      "type": "imageText",
+      "title": "Kombinasyon ve binom katsayıları",
+      "image": "m9-sayilar-ozdeslik-alan-modeli.png",
+      "body": "Sıranın önemsiz olduğu seçimlerde kombinasyon *C*(*n*, *r*) kullanılır. Binom açılımında (*a* + *b*)ⁿ ifadesinin katsayıları doğrudan Pascal üçgenindeki kombinasyon değerleridir.",
+      "beyondProgram": true
+    },
+    {
+      "type": "formula",
+      "title": "Kombinasyon ve Binom",
+      "formula": "*C*(*n*, *r*) = *n*! / (*r*!·(*n* − *r*)!)   |   *C*(*n*, *r*) = *C*(*n*, *n* − *r*)",
+      "notes": [
+        "(*a* + *b*)ⁿ açılımında *n* + 1 terim vardır.",
+        "Katsayılar toplamı *a* = *b* = 1 yazılınca 2ⁿ olur."
+      ],
+      "beyondProgram": true
+    },
+    {
+      "type": "quickCheck",
+      "title": "Hızlı yoklama: ekip seçimi",
+      "question": "6 kişilik sınıftan 2 kişilik nöbetçi ekibi kaç farklı biçimde seçilebilir?",
+      "options": [
+        "12",
+        "15",
+        "30",
+        "36"
+      ],
+      "answerIndex": 1,
+      "explanation": "*C*(6, 2) = (6 · 5) / 2 = 15."
+    },
+    {
+      "type": "graph",
+      "title": "Grafik: *C*(6, *r*) Pascal üçgeni simetrisi",
+      "graph": {
+        "kind": "line",
+        "xLabel": "r",
+        "yLabel": "C(6, r)",
+        "series": [
+          {
+            "name": "C(6, r)",
+            "points": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                6
+              ],
+              [
+                2,
+                15
+              ],
+              [
+                3,
+                20
+              ],
+              [
+                4,
+                15
+              ],
+              [
+                5,
+                6
+              ],
+              [
+                6,
+                1
+              ]
+            ]
+          }
+        ],
+        "note": "Binom katsayıları ortada tepe yapar ve iki yana simetriktir."
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Sıra önemsizse kombinasyon *C*(*n*, *r*) kullanılır.",
+        "*C*(*n*, *r*) = *C*(*n*, *n* − *r*).",
+        "(*a* + *b*)ⁿ açılımında *n* + 1 terim vardır."
+      ],
+      "beyondProgram": true
+    },
+    {
+      "type": "title",
+      "title": "Yazılı Soruları",
+      "subtitle": "Açık uçlu pekiştirme ve değerlendirme soruları"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 1",
+      "difficulty": "standard",
+      "question": "7 kişilik bir gruptan 3 kişilik bir komisyon kaç farklı biçimde seçilebilir?",
+      "solution": [
+        "*C*(7, 3) = (7 · 6 · 5) / (3 · 2 · 1) = 35."
+      ],
+      "answer": "35",
+      "image": "m9-sayilar-ozdeslik-alan-modeli.png"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 2",
+      "difficulty": "medium",
+      "question": "(*x* + 2)⁴ açılımındaki katsayılar toplamını ve sabit terimi bulunuz.",
+      "solution": [
+        "Katsayılar toplamı (*x* = 1): (1 + 2)⁴ = 81.",
+        "Sabit terim (*x* = 0): (0 + 2)⁴ = 16."
+      ],
+      "answer": "Katsayılar toplamı 81, sabit terim 16",
+      "beyondProgram": true
+    }
+  ],
+  "questions": [
+    {
+      "id": "m10-sayma-kombinasyon-binom-q1",
+      "kind": "example",
+      "story": "Öğrenci kombinasyon ve binom açılımı konusundaki 1. uygulamayı çözüyor.",
+      "stem": "*C*(5, 3) kaçtır?",
+      "options": [
+        "10",
+        "20",
+        "15",
+        "60"
+      ],
+      "answerIndex": 0,
+      "explanation": "*C*(5, 3) = *C*(5, 2) = 10.",
+      "solutionSteps": [
+        "*C*(5, 3) = *C*(5, 2) = 10."
+      ]
+    },
+    {
+      "id": "m10-sayma-kombinasyon-binom-q2",
+      "kind": "example",
+      "story": "Öğrenci kombinasyon ve binom açılımı konusundaki 2. uygulamayı çözüyor.",
+      "stem": "(*x* + *y*)⁵ açılımında kaç terim vardır?",
+      "options": [
+        "5",
+        "6",
+        "10",
+        "32"
+      ],
+      "answerIndex": 1,
+      "explanation": "*n* + 1 = 6 terim.",
+      "solutionSteps": [
+        "*n* + 1 = 6 terim."
+      ]
+    },
+    {
+      "id": "m10-sayma-kombinasyon-binom-q3",
+      "kind": "example",
+      "story": "Öğrenci kombinasyon ve binom açılımı konusundaki 3. uygulamayı çözüyor.",
+      "stem": "*C*(8, 0) + *C*(8, 8) kaçtır?",
+      "options": [
+        "0",
+        "2",
+        "8",
+        "16"
+      ],
+      "answerIndex": 1,
+      "explanation": "1 + 1 = 2.",
+      "solutionSteps": [
+        "1 + 1 = 2."
+      ]
+    },
+    {
+      "id": "m10-sayma-kombinasyon-binom-q4",
+      "kind": "example",
+      "story": "Öğrenci kombinasyon ve binom açılımı konusundaki 4. uygulamayı çözüyor.",
+      "stem": "Bir çember üzerindeki 5 noktadan kaç farklı doğru geçer?",
+      "options": [
+        "5",
+        "10",
+        "20",
+        "25"
+      ],
+      "answerIndex": 1,
+      "explanation": "*C*(5, 2) = 10.",
+      "solutionSteps": [
+        "*C*(5, 2) = 10."
+      ]
+    }
+  ]
+}

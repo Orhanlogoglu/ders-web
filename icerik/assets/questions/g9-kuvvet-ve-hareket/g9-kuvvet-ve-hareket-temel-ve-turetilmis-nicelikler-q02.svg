@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 540" width="700" height="540" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="700" height="540" fill="#FFFFFF"/>
+<line x1="40.0" y1="20.0" x2="660.0" y2="20.0" stroke="#151B26" stroke-width="3"/>
+<line x1="40.0" y1="82.0" x2="660.0" y2="82.0" stroke="#151B26" stroke-width="3"/>
+<line x1="40.0" y1="144.0" x2="660.0" y2="144.0" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="40.0" y1="206.0" x2="660.0" y2="206.0" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="40.0" y1="268.0" x2="660.0" y2="268.0" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="40.0" y1="330.0" x2="660.0" y2="330.0" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="40.0" y1="392.0" x2="660.0" y2="392.0" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="40.0" y1="454.0" x2="660.0" y2="454.0" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="40.0" y1="516.0" x2="660.0" y2="516.0" stroke="#151B26" stroke-width="3"/>
+<line x1="40.0" y1="20.0" x2="40.0" y2="516.0" stroke="#151B26" stroke-width="3"/>
+<line x1="380.0" y1="20.0" x2="380.0" y2="516.0" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="660.0" y1="20.0" x2="660.0" y2="516.0" stroke="#151B26" stroke-width="3"/>
+<text x="210.0" y="64.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke" font-weight="700">Nicelik</text>
+<text x="520.0" y="64.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke" font-weight="700">SI birimi</text>
+<text x="210.0" y="126.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">Uzunluk</text>
+<text x="520.0" y="126.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">m</text>
+<text x="210.0" y="188.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">Alan</text>
+<text x="520.0" y="188.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">m²</text>
+<text x="210.0" y="250.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">Kütle</text>
+<text x="520.0" y="250.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">kg</text>
+<text x="210.0" y="312.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">Hacim</text>
+<text x="520.0" y="312.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">m³</text>
+<text x="210.0" y="374.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">Zaman</text>
+<text x="520.0" y="374.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">s</text>
+<text x="210.0" y="436.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">Özkütle</text>
+<text x="520.0" y="436.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">kg/m³</text>
+<text x="210.0" y="498.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">Sürat</text>
+<text x="520.0" y="498.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">m/s</text>
+</svg>

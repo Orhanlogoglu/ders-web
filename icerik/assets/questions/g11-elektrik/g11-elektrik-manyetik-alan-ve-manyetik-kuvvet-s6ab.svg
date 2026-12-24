@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="120 -10 400 510" width="400" height="510" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="120" y="-10" width="400" height="510" fill="#FFFFFF"/>
+<text x="322" y="120" font-size="40" text-anchor="start" fill="#151B26"><tspan font-style="italic">I</tspan></text><text x="322" y="176" font-size="36" text-anchor="start" fill="#4A5464">tel</text><circle cx="300" cy="270" r="62" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<line x1="300" y1="60" x2="300" y2="420" stroke="#151B26" stroke-width="8" stroke-linecap="butt"/>
+<polygon points="300,60 286,92 314,92" fill="#151B26"/>
+<polygon points="300,221.6 312.4,270 287.6,270" fill="#CC1F3A" stroke="#CC1F3A" stroke-width="2"/>
+<polygon points="300,318.4 312.4,270 287.6,270" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<text x="300" y="30" font-size="36" text-anchor="middle" fill="#151B26">Kuzey</text><text x="300" y="484" font-size="36" text-anchor="middle" fill="#151B26">Güney</text><text x="390" y="282" font-size="36" text-anchor="start" fill="#151B26">Doğu</text><text x="210" y="282" font-size="36" text-anchor="end" fill="#151B26">Batı</text><text x="378" y="350" font-size="36" text-anchor="start" fill="#4A5464">pusula</text>
+</svg>

@@ -1,0 +1,363 @@
+{
+  "id": "g10-elektrik-ohm-yasasi",
+  "title": "Ohm Yasası",
+  "reviewed": false,
+  "slides": [
+    {
+      "type": "title",
+      "title": "Ohm Yasası",
+      "subtitle": "Potansiyel fark, akım ve direnç arasındaki ilişki",
+      "image": "g10-elektrik-ampul.jpg"
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: potansiyel fark, akım ve direnç",
+      "recallFrom": [
+        "g10-elektrik-basit-elektrik-devreleri",
+        "g10-elektrik-elektrik-akimi"
+      ],
+      "steps": [
+        "Potansiyel fark (*V*) yükleri hareket ettiren sebeptir; birimi volt (V), voltmetreyle ölçülür.",
+        "Elektrik akımı bir kesitten birim zamanda geçen yüktür: *I* = *q* / Δ*t*; birimi amper (A).",
+        "Direnç (*R*) akıma karşı koymadır; birimi ohm (Ω). Dar borunun su akışını azaltması gibi."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Gerilim artınca akım nasıl değişir?",
+      "steps": [
+        "4 Ω'luk dirence uygulanan gerilim artıyor: akım da aynı oranda artar, *V* / *I* hep 4 kalır.",
+        "*V*–*I* grafiğinde dik doğru büyük direnci gösterir.",
+        "Eksenler yer değiştirirse eğim 1 / *R* olur: bu kez dik doğru küçük dirençtir."
+      ],
+      "webScene": {
+        "scene": "ohmSweep",
+        "beats": [
+          {
+            "phase": "olc",
+            "caption": "4 Ω'luk dirence uygulanan gerilim artıyor: akım da aynı oranda artar, *V* / *I* hep 4 kalır."
+          },
+          {
+            "phase": "iki",
+            "caption": "*V*–*I* grafiğinde dik doğru büyük direnci gösterir."
+          },
+          {
+            "phase": "ters",
+            "caption": "Eksenler yer değiştirirse eğim 1 / *R* olur: bu kez dik doğru küçük dirençtir."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "formula",
+      "title": "Ohm Yasası",
+      "formula": "*V* = *I*·*R*",
+      "notes": [
+        "*V*: elemanın uçları arasındaki potansiyel fark (V)",
+        "*I*: elemandan geçen akım (A)",
+        "*R*: elemanın direnci (Ω)",
+        "1 Ω: uçları arasında 1 V varken içinden 1 A akım geçen direnç.",
+        "Sıcaklığı değişmeyen metal bir iletkenin direnci sabittir."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Genelleme",
+      "steps": [
+        "Direnç sabitken akım potansiyel farkla doğru orantılıdır.",
+        "Potansiyel fark sabitken akım dirençle ters orantılıdır.",
+        "Ohm Yasası her eleman için ayrı uygulanır: o elemanın *V*'si, *I*'sı ve *R*'si.",
+        "Dirençli bir elemanın uçları arasında potansiyel fark yoksa ondan akım geçmez.",
+        "Dirençsiz tel, uçları arasında potansiyel fark olmadan akım taşır; bir elemanı böyle telle köprülemek kısa devredir."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Telin direnci neye bağlı?",
+      "steps": [
+        "Boy 2 katına çıkınca direnç 2 katına çıkar.",
+        "Kesit alanı 2 katına çıkınca direnç yarıya iner.",
+        "Direnç maddenin cinsine de bağlıdır: bakır iyi iletir.",
+        "Çekilerek uzatılan tel aynı zamanda incelir: direnç 4 katına çıkar."
+      ],
+      "webScene": {
+        "scene": "wireResistance",
+        "beats": [
+          {
+            "phase": "boy",
+            "caption": "Boy 2 katına çıkınca direnç 2 katına çıkar."
+          },
+          {
+            "phase": "kesit",
+            "caption": "Kesit alanı 2 katına çıkınca direnç yarıya iner."
+          },
+          {
+            "phase": "madde",
+            "caption": "Direnç maddenin cinsine de bağlıdır: bakır iyi iletir."
+          },
+          {
+            "phase": "cek",
+            "caption": "Çekilerek uzatılan tel aynı zamanda incelir: direnç 4 katına çıkar."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "formula",
+      "title": "Direncin formülü ve öz direnç",
+      "formula": "*R* = *ρ*·*L* / *A*",
+      "notes": [
+        "*R*: telin direnci (Ω)",
+        "*ρ*: maddenin öz direnci (Ω·m)",
+        "*L*: telin boyu (m)",
+        "*A*: kesit alanı (m²)",
+        "Öz direnç maddenin ayırt edici özelliğidir: bakırda yaklaşık 1,7·10⁻⁸ Ω·m, demirde 1,0·10⁻⁷ Ω·m."
+      ],
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Reosta: ayarlanabilir direnç",
+      "steps": [
+        "Sürgü kayınca devredeki tel kısalır: direnç azalır, akım artar.",
+        "Sürgü ters yöne kayınca tel uzar: direnç artar, akım azalır."
+      ],
+      "webScene": {
+        "scene": "rheostatLamp",
+        "beats": [
+          {
+            "phase": "azalt",
+            "caption": "Sürgü kayınca devredeki tel kısalır: direnç azalır, akım artar."
+          },
+          {
+            "phase": "artir",
+            "caption": "Sürgü ters yöne kayınca tel uzar: direnç artar, akım azalır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Isınan lambanın direnci",
+      "steps": [
+        "Sabit direncin grafiği doğrudur; lambanınki tel ısındıkça yatıklaşır.",
+        "Sıcak metalde atomlar daha çok titreşir, elektronlar zor ilerler: direnç artar."
+      ],
+      "webScene": {
+        "scene": "bulbCurve",
+        "beats": [
+          {
+            "phase": "artir",
+            "caption": "Sabit direncin grafiği doğrudur; lambanınki tel ısındıkça yatıklaşır."
+          },
+          {
+            "phase": "neden",
+            "caption": "Sıcak metalde atomlar daha çok titreşir, elektronlar zor ilerler: direnç artar."
+          }
+        ],
+        "start": {}
+      },
+      "enrichment": true
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: akımı ayarla",
+      "lead": "Hesapla, ayarla, dene.",
+      "steps": [
+        "**Direnç:** istenen akım için direnci seçin.",
+        "**Grafik:** ölçülen noktadan yeni akımı bulun.",
+        "**Tel boyu:** ısıtıcının telini doğru boyda kesin.",
+        "**Kesit:** uzun telin direncini kesitini değiştirerek ayarlayın."
+      ],
+      "webSim": {
+        "simulation": "ohmGame",
+        "start": {}
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Ampermetre seri, voltmetre paralel bağlanır.",
+        "Direnç sabitken *V* ile *I* doğru orantılıdır: *V* = *I*·*R*.",
+        "*V*–*I* grafiğinin eğimi direnci verir.",
+        "Direnç tel boyu ile artar, kesit alanı ile azalır; maddeye ve sıcaklığa bağlıdır. Reosta direnci ayarlar."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "ohm-1",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Nazlı laboratuvarda 4 Ω'luk bir direnci 12 V'luk bir üretece bağlıyor. Üretecin iç direnci önemsizdir.",
+      "stem": "Dirençten geçen akım kaç amperdir?",
+      "options": [
+        "3",
+        "8",
+        "12",
+        "16",
+        "48"
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "*I* = *V* / *R*",
+        "*I* = 12 V / 4 Ω",
+        "*I* = 3 A"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "ohm-2",
+      "kind": "original",
+      "source": "Özgün (çıkmış soru tarzında)",
+      "story": "Onur bir iletkenin uçları arasındaki potansiyel farkı değiştirip akımı ölçüyor. Potansiyel farkın akıma göre grafiği verilmiştir.",
+      "stem": "İletkenin direnci kaç ohmdur?",
+      "options": [
+        "0,2",
+        "2",
+        "5",
+        "10",
+        "20"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "*V*–*I* grafiğinin eğimi direnci verir.",
+        "*R* = 10 V / 2 A",
+        "*R* = 5 Ω"
+      ],
+      "difficulty": 1,
+      "graph": {
+        "kind": "line",
+        "xLabel": "Akım (A)",
+        "yLabel": "Potansiyel fark (V)",
+        "series": [
+          {
+            "name": "*V*",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                2,
+                10
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false,
+        "xStep": 0.5
+      }
+    },
+    {
+      "id": "ohm-3",
+      "kind": "original",
+      "source": "Özgün (çıkmış soru tarzında)",
+      "story": "Melis 6 Ω'luk K ve 2 Ω'luk L dirençlerini ayrı ayrı 12 V'luk bir üretece bağlıyor. Her seferinde dirençten geçen akımı ampermetreyle ölçüyor.",
+      "stem": "K'den geçen akımın L'den geçen akıma oranı kaçtır?",
+      "options": [
+        "1/6",
+        "1/3",
+        "1",
+        "3",
+        "6"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "*I*(K) = 12 V / 6 Ω = 2 A",
+        "*I*(L) = 12 V / 2 Ω = 6 A",
+        "2 A / 6 A = 1/3"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "ohm-4",
+      "kind": "original",
+      "source": "Özgün (çıkmış soru tarzında)",
+      "story": "Barış'ın elindeki bakır telin direnci 6 Ω'dur. Aynı maddeden yapılmış ikinci bir telin boyu ilkinin 2 katı, kesit alanı 3 katıdır. İki tel aynı sıcaklıktadır.",
+      "stem": "Yeni telin direnci kaç ohmdur?",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "9",
+        "36"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Aynı maddeden ve aynı sıcaklıktaki tellerde direnç boyla doğru, kesit alanıyla ters orantılıdır.",
+        "Boy 2 katına çıktı: direnç 2 katına çıkar.",
+        "Kesit alanı 3 katına çıktı: direnç 3'te birine iner.",
+        "Yeni telin direnci: 6 Ω · 2 / 3 = 4 Ω"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "ohm-5",
+      "kind": "original",
+      "source": "Özgün (çıkmış soru tarzında)",
+      "story": "İrem bir reostayı, potansiyel farkı sabit bir üretecin uçlarına bağlıyor (iç direnç önemsiz). Sürgüyü kaydırarak reostanın direncini artırıyor.",
+      "stem": "Reostanın uçları arasındaki potansiyel fark ve reostadan geçen akım nasıl değişir?",
+      "options": [
+        "Akım artar, potansiyel fark değişmez.",
+        "Akım değişmez, potansiyel fark artar.",
+        "Akım değişmez, potansiyel fark azalır.",
+        "Akım ve potansiyel fark azalır.",
+        "Akım azalır, potansiyel fark değişmez."
+      ],
+      "answerIndex": 4,
+      "solutionSteps": [
+        "Reosta doğrudan üretecin uçlarına bağlı; uçlarındaki potansiyel fark üretecinkine eşittir ve değişmez.",
+        "*I* = *V* / *R*: *V* sabitken *R* artarsa *I* azalır."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "ohm-6",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Kaan bir direncin uçlarına 3 V uygulayınca 0,2 A akım geçtiğini ölçüyor. Direncin sıcaklığı deney boyunca değişmiyor.",
+      "stem": "Potansiyel fark 9 V'a çıkarılırsa akım kaç amper olur?",
+      "options": [
+        "0,2",
+        "0,6",
+        "1,8",
+        "15",
+        "45"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "*R* = 3 V / 0,2 A = 15 Ω",
+        "*I* = 9 V / 15 Ω = 0,6 A",
+        "Kısa yol: potansiyel fark 3 katına çıktı, akım da 3 katına çıkar."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "ohm-z1",
+      "kind": "original",
+      "source": "Özgün (çıkmış soru tarzında)",
+      "story": "Derya bir lambanın uçlarına 1,5 V uygulayınca 0,3 A, 12 V uygulayınca 0,6 A akım geçtiğini ölçüyor. Ölçümlerini bir tabloya yazıyor.",
+      "stem": "Lambanın direnci nasıl değişmiştir?",
+      "options": [
+        "Yarıya inmiştir.",
+        "Değişmemiştir.",
+        "2 katına çıkmıştır.",
+        "4 katına çıkmıştır.",
+        "8 katına çıkmıştır."
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "1,5 V'ta: *R* = 1,5 V / 0,3 A = 5 Ω",
+        "12 V'ta: *R* = 12 V / 0,6 A = 20 Ω",
+        "20 Ω / 5 Ω = 4: lambanın teli ısındıkça direnci artmıştır."
+      ],
+      "difficulty": 2,
+      "enrichment": true
+    }
+  ]
+}

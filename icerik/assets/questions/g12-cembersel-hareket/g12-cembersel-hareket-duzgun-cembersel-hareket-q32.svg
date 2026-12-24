@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="500" fill="#FFFFFF"/>
+<rect x="160" y="60" width="40" height="380" fill="#DCD7CB" stroke="#151B26" stroke-width="3"/>
+<rect x="620" y="60" width="40" height="380" fill="#DCD7CB" stroke="#151B26" stroke-width="3"/>
+<line x1="410.0" y1="100.0" x2="410.0" y2="440.0" stroke="#4A5464" stroke-width="4" stroke-linecap="round" stroke-dasharray="14 10"/>
+<text x="410" y="70" font-size="36" text-anchor="middle" fill="#151B26">dönme ekseni</text>
+<rect x="550" y="235" width="70" height="70" fill="#F6C98B" stroke="#151B26" stroke-width="4"/>
+<line x1="585.0" y1="270.0" x2="461.0" y2="270.0" stroke="#CC1F3A" stroke-width="6" stroke-linecap="round"/>
+<polygon points="435.0,270.0 461.0,257.0 461.0,283.0" fill="#CC1F3A"/>
+<text x="505" y="248" font-size="40" text-anchor="middle" fill="#CC1F3A"><tspan font-style="italic">N</tspan></text>
+<line x1="585.0" y1="270.0" x2="585.0" y2="146.0" stroke="#CC1F3A" stroke-width="6" stroke-linecap="round"/>
+<polygon points="585.0,120.0 598.0,146.0 572.0,146.0" fill="#CC1F3A"/>
+<text x="565" y="160" font-size="40" text-anchor="end" fill="#CC1F3A"><tspan font-style="italic">f</tspan></text>
+<line x1="585.0" y1="270.0" x2="585.0" y2="394.0" stroke="#CC1F3A" stroke-width="6" stroke-linecap="round"/>
+<polygon points="585.0,420.0 572.0,394.0 598.0,394.0" fill="#CC1F3A"/>
+<text x="565" y="390" font-size="40" text-anchor="end" fill="#CC1F3A"><tspan font-style="italic">m</tspan>·<tspan font-style="italic">g</tspan></text>
+<circle cx="585.0" cy="270.0" r="7" fill="#151B26" stroke="#151B26" stroke-width="5"/>
+</svg>

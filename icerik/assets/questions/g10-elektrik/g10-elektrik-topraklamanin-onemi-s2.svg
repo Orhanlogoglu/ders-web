@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 340" width="1040" height="340" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="1040" height="340" fill="#FFFFFF"/>
+<line x1="160" y1="70" x2="160" y2="158" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<line x1="124" y1="158" x2="196" y2="158" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<line x1="140" y1="182" x2="180" y2="182" stroke="#151B26" stroke-width="8" stroke-linecap="round"/>
+<line x1="160" y1="192" x2="160" y2="270" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<text x="204" y="154" font-size="34" text-anchor="start" fill="#151B26" font-weight="700">+</text>
+<text x="116" y="176" font-size="36" text-anchor="end" fill="#151B26">220 V</text>
+<line x1="160" y1="70" x2="230" y2="70" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<line x1="230" y1="70" x2="230" y2="70" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<rect x="230" y="51" width="120" height="38" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<text x="290" y="38" font-size="36" text-anchor="middle" fill="#151B26">Kaçak 40 Ω</text>
+<line x1="350" y1="70" x2="700" y2="70" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<circle cx="480" cy="70" r="8" fill="#151B26"/>
+<line x1="480" y1="70" x2="480" y2="135" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<rect x="461" y="135" width="38" height="70" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<line x1="480" y1="205" x2="480" y2="270" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<line x1="700" y1="70" x2="700" y2="135" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<rect x="681" y="135" width="38" height="70" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<line x1="700" y1="205" x2="700" y2="270" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<line x1="700" y1="270" x2="160" y2="270" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<text x="450" y="176" font-size="36" text-anchor="end" fill="#151B26">Tel</text>
+<text x="670" y="160" font-size="36" text-anchor="end" fill="#151B26">İnsan</text>
+<text x="670" y="200" font-size="36" text-anchor="end" fill="#151B26">2000 Ω</text>
+<text x="460" y="112" font-size="30" text-anchor="end" fill="#151B26">Gövde</text>
+<text x="430" y="312" font-size="32" text-anchor="middle" fill="#151B26">Toprak</text>
+<rect x="765" y="40" width="250" height="210" fill="none" stroke="#151B26" stroke-width="3"/>
+<line x1="900" y1="40" x2="900" y2="250" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="765" y1="110" x2="1015" y2="110" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="765" y1="180" x2="1015" y2="180" stroke="#4A5464" stroke-width="1.5" stroke-linecap="round"/>
+<text x="832" y="87" font-size="32" text-anchor="middle" fill="#151B26" font-weight="700">Durum</text>
+<text x="957" y="87" font-size="32" text-anchor="middle" fill="#151B26" font-weight="700">Tel</text>
+<text x="832" y="157" font-size="32" text-anchor="middle" fill="#151B26">I</text>
+<text x="957" y="157" font-size="32" text-anchor="middle" fill="#151B26">4 Ω</text>
+<text x="832" y="227" font-size="32" text-anchor="middle" fill="#151B26">II</text>
+<text x="957" y="227" font-size="32" text-anchor="middle" fill="#151B26">15 Ω</text>
+</svg>

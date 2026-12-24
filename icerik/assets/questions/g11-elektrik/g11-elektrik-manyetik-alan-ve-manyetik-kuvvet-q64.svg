@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="40 -30 440 350" width="440" height="350" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="40" y="-30" width="440" height="350" fill="#FFFFFF"/>
+<ellipse cx="100" cy="100" rx="12" ry="48" fill="none" stroke="#151B26" stroke-width="5"/>
+<ellipse cx="135.6" cy="100" rx="12" ry="48" fill="none" stroke="#151B26" stroke-width="5"/>
+<ellipse cx="171.1" cy="100" rx="12" ry="48" fill="none" stroke="#151B26" stroke-width="5"/>
+<ellipse cx="206.7" cy="100" rx="12" ry="48" fill="none" stroke="#151B26" stroke-width="5"/>
+<ellipse cx="242.2" cy="100" rx="12" ry="48" fill="none" stroke="#151B26" stroke-width="5"/>
+<ellipse cx="277.8" cy="100" rx="12" ry="48" fill="none" stroke="#151B26" stroke-width="5"/>
+<ellipse cx="313.3" cy="100" rx="12" ry="48" fill="none" stroke="#151B26" stroke-width="5"/>
+<ellipse cx="348.9" cy="100" rx="12" ry="48" fill="none" stroke="#151B26" stroke-width="5"/>
+<ellipse cx="384.4" cy="100" rx="12" ry="48" fill="none" stroke="#151B26" stroke-width="5"/>
+<ellipse cx="420" cy="100" rx="12" ry="48" fill="none" stroke="#151B26" stroke-width="5"/>
+<line x1="100" y1="148" x2="100" y2="230" stroke="#151B26" stroke-width="5" stroke-linecap="butt"/>
+<line x1="420" y1="148" x2="420" y2="230" stroke="#151B26" stroke-width="5" stroke-linecap="butt"/>
+<line x1="100" y1="230" x2="230" y2="230" stroke="#151B26" stroke-width="5" stroke-linecap="butt"/>
+<line x1="290" y1="230" x2="420" y2="230" stroke="#151B26" stroke-width="5" stroke-linecap="butt"/>
+<rect x="230" y="204" width="60" height="52" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<text x="260" y="243" font-size="34" text-anchor="middle" fill="#151B26"><tspan font-style="italic">I</tspan></text><line x1="60" y1="100" x2="460" y2="100" stroke="#4A5464" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 8"/>
+<circle cx="260" cy="100" r="9" fill="#151B26"/>
+<text x="260" y="178" font-size="40" text-anchor="middle" fill="#151B26" font-weight="bold">P</text><line x1="100" y1="22" x2="420" y2="22" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="100" y1="10" x2="100" y2="34" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<line x1="420" y1="10" x2="420" y2="34" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<text x="260" y="10" font-size="40" text-anchor="middle" fill="#4A5464">ℓ = 10 cm</text><text x="260" y="300" font-size="34" text-anchor="middle" fill="#151B26"><tspan font-style="italic">N</tspan> = 250 sarım, <tspan font-style="italic">I</tspan> = 2 A</text>
+</svg>

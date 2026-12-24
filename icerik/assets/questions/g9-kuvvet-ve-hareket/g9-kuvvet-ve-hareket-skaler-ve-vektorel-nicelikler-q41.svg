@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" width="920" height="360" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="920" height="360" fill="#FFFFFF"/>
+<line x1="20.0" y1="20.0" x2="900.0" y2="20.0" stroke="#151B26" stroke-width="3"/>
+<line x1="20.0" y1="84.0" x2="900.0" y2="84.0" stroke="#151B26" stroke-width="3"/>
+<line x1="20.0" y1="148.0" x2="900.0" y2="148.0" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="20.0" y1="212.0" x2="900.0" y2="212.0" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="20.0" y1="276.0" x2="900.0" y2="276.0" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="20.0" y1="340.0" x2="900.0" y2="340.0" stroke="#151B26" stroke-width="3"/>
+<line x1="20.0" y1="20.0" x2="20.0" y2="340.0" stroke="#151B26" stroke-width="3"/>
+<line x1="420.0" y1="20.0" x2="420.0" y2="340.0" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="900.0" y1="20.0" x2="900.0" y2="340.0" stroke="#151B26" stroke-width="3"/>
+<text x="220.0" y="65.3" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke" font-weight="700">Cihaz</text>
+<text x="660.0" y="65.3" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke" font-weight="700">Gösterdiği değer</text>
+<text x="220.0" y="129.3" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">Radar</text>
+<text x="660.0" y="129.3" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">100 km/h</text>
+<text x="220.0" y="193.3" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">Uçak göstergesi</text>
+<text x="660.0" y="193.3" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">800 km/h, doğuya</text>
+<text x="220.0" y="257.3" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">Bisiklet saati</text>
+<text x="660.0" y="257.3" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">6 m/s</text>
+<text x="220.0" y="321.3" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">Gemi kamerası</text>
+<text x="660.0" y="321.3" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">3 m/s, güneybatıya</text>
+</svg>

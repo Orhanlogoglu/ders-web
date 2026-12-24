@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 500" width="640" height="500" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="640" height="500" fill="#FFFFFF"/>
+<line x1="250.0" y1="40.0" x2="450.0" y2="40.0" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="272.0" y1="40.0" x2="250.0" y2="18.0" stroke="#151B26" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="302.0" y1="40.0" x2="280.0" y2="18.0" stroke="#151B26" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="332.0" y1="40.0" x2="310.0" y2="18.0" stroke="#151B26" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="362.0" y1="40.0" x2="340.0" y2="18.0" stroke="#151B26" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="392.0" y1="40.0" x2="370.0" y2="18.0" stroke="#151B26" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="422.0" y1="40.0" x2="400.0" y2="18.0" stroke="#151B26" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="350.0" y1="40.0" x2="350.0" y2="330.0" stroke="#4A5464" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="10 8"/>
+<text x="350.0" y="375.0" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">O</text>
+<circle cx="223.2" cy="311.9" r="20" fill="none" stroke="#4A5464" stroke-width="2.5" stroke-dasharray="8 6"/>
+<text x="223.2" y="375.0" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">K</text>
+<line x1="350.0" y1="40.0" x2="476.8" y2="311.9" stroke="#151B26" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="476.8" cy="311.9" r="20" fill="#676B71" stroke="#151B26" stroke-width="3"/>
+<text x="518.8" y="281.9" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">M</text>
+<line x1="476.8" y1="311.9" x2="476.8" y2="423.9" stroke="#C62828" stroke-width="5" stroke-linecap="round"/>
+<polygon points="476.8,441.9 468.7,423.9 484.9,423.9" fill="#C62828"/>
+<text x="468.8" y="483.9" font-size="40" text-anchor="middle" fill="#151B26"><tspan font-style="italic">F</tspan>₁</text>
+<line x1="476.8" y1="311.9" x2="519.0" y2="402.4" stroke="#C62828" stroke-width="5" stroke-linecap="round"/>
+<polygon points="526.6,418.7 511.6,405.8 526.3,398.9" fill="#C62828"/>
+<text x="540.6" y="440.7" font-size="40" text-anchor="start" fill="#151B26"><tspan font-style="italic">F</tspan>₂</text>
+<line x1="476.8" y1="311.9" x2="443.3" y2="327.5" stroke="#C62828" stroke-width="5" stroke-linecap="round"/>
+<polygon points="427.0,335.1 439.9,320.2 446.7,334.8" fill="#C62828"/>
+<text x="419.0" y="319.1" font-size="40" text-anchor="end" fill="#151B26"><tspan font-style="italic">F</tspan>₃</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="420" fill="#FFFFFF"/>
+<line x1="20.0" y1="20.0" x2="880.0" y2="20.0" stroke="#151B26" stroke-width="3"/>
+<line x1="20.0" y1="82.0" x2="880.0" y2="82.0" stroke="#151B26" stroke-width="3"/>
+<line x1="20.0" y1="144.0" x2="880.0" y2="144.0" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="20.0" y1="206.0" x2="880.0" y2="206.0" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="20.0" y1="268.0" x2="880.0" y2="268.0" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="20.0" y1="330.0" x2="880.0" y2="330.0" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="20.0" y1="392.0" x2="880.0" y2="392.0" stroke="#151B26" stroke-width="3"/>
+<line x1="20.0" y1="20.0" x2="20.0" y2="392.0" stroke="#151B26" stroke-width="3"/>
+<line x1="490.0" y1="20.0" x2="490.0" y2="392.0" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="880.0" y1="20.0" x2="880.0" y2="392.0" stroke="#151B26" stroke-width="3"/>
+<text x="255.0" y="64.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke" font-weight="700">Bilgi</text>
+<text x="685.0" y="64.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke" font-weight="700">Değer</text>
+<text x="255.0" y="126.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">Yolculuk süresi</text>
+<text x="685.0" y="126.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">3 sa</text>
+<text x="255.0" y="188.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">Göstergedeki değer</text>
+<text x="685.0" y="188.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">80 km/h</text>
+<text x="255.0" y="250.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">Konum (merkeze göre)</text>
+<text x="685.0" y="250.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">12 km doğuda</text>
+<text x="255.0" y="312.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">Depodaki yakıt</text>
+<text x="685.0" y="312.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">45 L</text>
+<text x="255.0" y="374.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">Rüzgârın kuvveti</text>
+<text x="685.0" y="374.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">300 N kuzeye</text>
+</svg>

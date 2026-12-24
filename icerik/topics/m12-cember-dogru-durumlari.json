@@ -1,0 +1,325 @@
+{
+  "id": "m12-cember-dogru-durumlari",
+  "title": "Doğru ile Çemberin Durumları",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Doğru ile Çemberin Durumları",
+      "subtitle": "Kesen, teğet ve dıştan geçme koşulları"
+    },
+    {
+      "type": "imageText",
+      "title": "Merkezin doğruya uzaklığı (*d*) ile yarıçap (*r*) kıyaslaması",
+      "image": "m12-matematik-cember-dogru-uc-durum.png",
+      "body": "Çember merkezinin doğruya olan dik uzaklığı *d* ile yarıçap *r* karşılaştırılır: *d* < *r* ise doğru çemberi 2 noktada keser, *d* = *r* ise teğettir, *d* > *r* ise kesmez."
+    },
+    {
+      "type": "formula",
+      "title": "Konum koşulları",
+      "formula": "*d* < *r* (kesen)   |   *d* = *r* (teğet)   |   *d* > *r* (kesmez)",
+      "notes": [
+        "Teğet değme noktasında yarıçap doğruya diktir (90°).",
+        "Ortak çözüm denkleminde Δ > 0 kesen, Δ = 0 teğet, Δ < 0 kesmez."
+      ]
+    },
+    {
+      "type": "quickCheck",
+      "title": "Hızlı yoklama: doğru-çember konumu",
+      "question": "Yarıçapı 6 birim olan bir çemberin merkezinin bir doğruya uzaklığı 6 birim ise doğru ile çemberin durumu nedir?",
+      "options": [
+        "İki noktada keser",
+        "Teğettir",
+        "Kesmez",
+        "Merkezden geçer"
+      ],
+      "answerIndex": 1,
+      "explanation": "*d* = *r* = 6 olduğundan teğettir."
+    },
+    {
+      "type": "steps",
+      "title": "Çözümlü örnek: teğetlik ve kiriş uzunluğu",
+      "lead": "Merkezi *M*(1, 2) ve yarıçapı *r* = 5 olan çember ile 3*x* + 4*y* + 4 = 0 doğrusunun birbirine göre durumunu ve kesiyorsa kiriş uzunluğunu bulunuz.",
+      "leadKind": "question",
+      "steps": [
+        "Merkezin doğruya uzaklığı: *d* = |3·1 + 4·2 + 4| / √(3² + 4²) = 15 / 5 = 3.",
+        "*d* = 3 < *r* = 5 olduğundan doğru çemberi iki farklı noktada keser.",
+        "Yarı kiriş uzunluğu Pisagor'dan: √(*r*² − *d*²) = √(25 − 9) = 4.",
+        "Toplam kiriş uzunluğu: 2 · 4 = 8 birim."
+      ]
+    },
+    {
+      "type": "claimCheck",
+      "title": "Yanılgı avı: *d* > *r* durumu",
+      "prompt": "Doğru ile çemberin durumlarını belirlerken merkezin doğruya uzaklığı *d* ile yarıçap *r* karşılaştırmasını sınayalım.",
+      "items": [
+        {
+          "statement": "*d* > *r* ise doğru çemberi iki noktada keser.",
+          "verdict": "false",
+          "explanation": "Tersidir! *d* > *r* iken doğru çemberin tamamen DIŞINDADIR (ortak nokta yok); iki noktada kesme koşulu *d* < *r*'dir."
+        },
+        {
+          "statement": "Doğru çembere teğetse merkezin doğruya uzaklığı tam yarıçapa eşittir (*d* = *r*) ve teğet yarıçapa diktir.",
+          "verdict": "true",
+          "explanation": "Tek ortak noktada yarıçap teğete 90° dik iner."
+        }
+      ]
+    },
+    {
+      "type": "comparison",
+      "title": "Doğru–Çember durum özeti",
+      "columns": [
+        "Uzaklık karşılaştırması",
+        "Ortak denklem Δ",
+        "Geometrik durum"
+      ],
+      "rows": [
+        [
+          "*d* > *r*",
+          "Δ < 0",
+          "Kesişmezler (0 nokta)"
+        ],
+        [
+          "*d* = *r*",
+          "Δ = 0",
+          "Teğet (1 nokta)"
+        ],
+        [
+          "*d* < *r*",
+          "Δ > 0",
+          "Kesen (2 nokta, kiriş = 2√(*r*² − *d*²))"
+        ]
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "Grafik: *y* = 5 doğrusunun *x*² + *y*² = 25 çemberine teğetliği",
+      "graph": {
+        "kind": "line",
+        "xLabel": "x",
+        "yLabel": "y (üst yarım çember & doğru)",
+        "series": [
+          {
+            "name": "y = √(25 − x²)",
+            "points": [
+              [
+                -5,
+                0
+              ],
+              [
+                -4,
+                3
+              ],
+              [
+                -3,
+                4
+              ],
+              [
+                -2,
+                4.58
+              ],
+              [
+                -1,
+                4.9
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                1,
+                4.9
+              ],
+              [
+                2,
+                4.58
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                4,
+                3
+              ],
+              [
+                5,
+                0
+              ]
+            ]
+          },
+          {
+            "name": "Teğet: y = 5",
+            "points": [
+              [
+                -5,
+                5
+              ],
+              [
+                -3,
+                5
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                5,
+                5
+              ]
+            ]
+          },
+          {
+            "name": "Kesen: y = 3",
+            "points": [
+              [
+                -5,
+                3
+              ],
+              [
+                -4,
+                3
+              ],
+              [
+                0,
+                3
+              ],
+              [
+                4,
+                3
+              ],
+              [
+                5,
+                3
+              ]
+            ]
+          }
+        ],
+        "note": "y = 5 doğrusu tek noktada teğet (d = r = 5); y = 3 doğrusu iki noktada keser (d = 3 < 5)."
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "*d* < *r* → 2 kesişim, *d* = *r* → teğet, *d* > *r* → kesişim yok.",
+        "Teğet noktasında yarıçap teğete diktir."
+      ]
+    },
+    {
+      "type": "title",
+      "title": "Yazılı Soruları",
+      "subtitle": "Açık uçlu pekiştirme ve değerlendirme soruları"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 1",
+      "difficulty": "medium",
+      "question": "*x*² + *y*² = 25 çemberi ile *y* = *x* + *k* doğrusu kaç noktada kesişir? *k* = 0 için inceleyiniz.",
+      "solution": [
+        "*y* = *x* yazılınca 2*x*² = 25 → *x* = ±5/√2.",
+        "İki farklı gerçek kök olduğundan doğru çemberi 2 noktada keser (merkezden geçer)."
+      ],
+      "answer": "2 noktada keser",
+      "image": "m12-matematik-cember-dogru-uc-durum.png"
+    },
+    {
+      "type": "writtenQuestion",
+      "difficulty": "standard",
+      "question": "*x*² + *y*² = 25 çemberine 3*x* + 4*y* + *k* = 0 doğrusunun teğet olması için *k*'nın alabileceği değerleri bulunuz.",
+      "solution": [
+        "Merkez *M*(0, 0), *r* = 5. Teğet koşulu *d* = *r*.",
+        "|3·0 + 4·0 + *k*| / √(3² + 4²) = 5 ⇒ |*k*| / 5 = 5 ⇒ |*k*| = 25.",
+        "*k* = 25 veya *k* = −25."
+      ],
+      "answer": "*k* = 25 veya *k* = −25",
+      "title": "Yazılı Soru 2"
+    },
+    {
+      "type": "writtenQuestion",
+      "difficulty": "hard",
+      "question": "(*x* − 2)² + (*y* + 1)² = 100 çemberi ile 6*x* − 8*y* + 40 = 0 doğrusunun ortak kirişinin uzunluğunu bulunuz.",
+      "solution": [
+        "Merkez *M*(2, −1), *r* = 10.",
+        "*d* = |6·2 − 8·(−1) + 40| / √(6² + (−8)²) = |12 + 8 + 40| / 10 = 60 / 10 = 6.",
+        "*d* = 6 < 10 ⇒ yarı kiriş = √(10² − 6²) = √64 = 8.",
+        "Kiriş uzunluğu = 2 · 8 = 16 birim."
+      ],
+      "answer": "16 birim",
+      "title": "Yazılı Soru 3"
+    }
+  ],
+  "questions": [
+    {
+      "id": "m12-cember-dogru-durumlari-q1",
+      "kind": "example",
+      "story": "Öğrenci doğru ile çemberin durumları konusundaki 1. uygulamayı çözüyor.",
+      "stem": "*d* > *r* ise doğru ile çemberin kaç ortak noktası vardır?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "Sonsuz"
+      ],
+      "answerIndex": 0,
+      "explanation": "Kesişmezler (0 nokta).",
+      "solutionSteps": [
+        "Kesişmezler (0 nokta)."
+      ]
+    },
+    {
+      "id": "m12-cember-dogru-durumlari-q2",
+      "kind": "example",
+      "story": "Öğrenci doğru ile çemberin durumları konusundaki 2. uygulamayı çözüyor.",
+      "stem": "*d* = *r* ise doğru çembere nasıldır?",
+      "options": [
+        "Kesen",
+        "Teğet",
+        "Dışta",
+        "Çap"
+      ],
+      "answerIndex": 1,
+      "explanation": "Teğettir.",
+      "solutionSteps": [
+        "Teğettir."
+      ]
+    },
+    {
+      "id": "m12-cember-dogru-durumlari-q3",
+      "kind": "example",
+      "story": "Öğrenci doğru ile çemberin durumları konusundaki 3. uygulamayı çözüyor.",
+      "stem": "Teğet noktasında yarıçap ile teğet arasındaki açı kaç derecedir?",
+      "options": [
+        "45°",
+        "60°",
+        "90°",
+        "180°"
+      ],
+      "answerIndex": 2,
+      "explanation": "90°.",
+      "solutionSteps": [
+        "90°."
+      ]
+    },
+    {
+      "id": "m12-cember-dogru-durumlari-q4",
+      "kind": "example",
+      "story": "Öğrenci doğru ile çemberin durumları konusundaki 4. uygulamayı çözüyor.",
+      "stem": "*x*² + *y*² = 16 çemberi ile *x* = 4 doğrusunun durumu nedir?",
+      "options": [
+        "Teğet",
+        "Kesen",
+        "Kesmez",
+        "Aynı şekil"
+      ],
+      "answerIndex": 0,
+      "explanation": "*d* = 4 = *r* → teğet.",
+      "solutionSteps": [
+        "*d* = 4 = *r* → teğet."
+      ]
+    }
+  ]
+}

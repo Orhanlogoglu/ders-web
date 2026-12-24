@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 274" width="900" height="274" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="274" fill="#FFFFFF"/>
+<text x="100" y="36" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">Kuvvet</text>
+<text x="350" y="36" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">Menzil</text>
+<text x="690" y="36" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">Taşıyıcı</text>
+<line x1="12" y1="60" x2="888" y2="60" stroke="#151B26" stroke-width="3" stroke-linecap="butt"/>
+<text x="100" y="106" font-size="36" text-anchor="middle" fill="#151B26">K</text>
+<text x="350" y="106" font-size="36" text-anchor="middle" fill="#151B26">çekirdek kadar</text>
+<text x="690" y="106" font-size="36" text-anchor="middle" fill="#151B26">gluon</text>
+<line x1="12" y1="128" x2="888" y2="128" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="100" y="174" font-size="36" text-anchor="middle" fill="#151B26">L</text>
+<text x="350" y="174" font-size="36" text-anchor="middle" fill="#151B26">sonsuz</text>
+<text x="690" y="174" font-size="36" text-anchor="middle" fill="#151B26">foton</text>
+<line x1="12" y1="196" x2="888" y2="196" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="100" y="242" font-size="36" text-anchor="middle" fill="#151B26">M</text>
+<text x="350" y="242" font-size="36" text-anchor="middle" fill="#151B26">çok kısa</text>
+<text x="690" y="242" font-size="36" text-anchor="middle" fill="#151B26">W ve Z bozonları</text>
+<rect x="12" y="4" width="876" height="266" fill="none" stroke="#151B26" stroke-width="3"/>
+</svg>

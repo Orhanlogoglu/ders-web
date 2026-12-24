@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 40 620 360" width="620" height="360" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="40" width="620" height="360" fill="#FFFFFF"/>
+<rect x="30" y="140" width="200" height="60" rx="10" fill="#FFFFFF" stroke="#CC1F3A" stroke-width="5"/>
+<text x="70" y="186" font-size="40" text-anchor="middle" fill="#CC1F3A">+</text><text x="130" y="186" font-size="40" text-anchor="middle" fill="#CC1F3A">+</text><text x="190" y="186" font-size="40" text-anchor="middle" fill="#CC1F3A">+</text><circle cx="430" cy="170" r="90" fill="#EFEBE2" stroke="#676B71" stroke-width="5"/>
+<text x="430" y="184" font-size="44" text-anchor="middle" fill="#151B26" font-weight="bold">K</text><circle cx="340" cy="170" r="9" fill="#151B26"/>
+<text x="300" y="150" font-size="40" text-anchor="end" fill="#151B26">a</text><circle cx="520" cy="170" r="9" fill="#151B26"/>
+<text x="550" y="150" font-size="40" text-anchor="start" fill="#151B26">b</text><line x1="430" y1="260" x2="430" y2="320" stroke="#4A5464" stroke-width="4" stroke-linecap="round"/>
+<line x1="380" y1="320" x2="480" y2="320" stroke="#4A5464" stroke-width="6" stroke-linecap="round"/>
+<text x="130" y="248" font-size="36" text-anchor="middle" fill="#4A5464">çubuk</text><text x="430" y="370" font-size="36" text-anchor="middle" fill="#4A5464">yalıtkan ayak</text>
+</svg>

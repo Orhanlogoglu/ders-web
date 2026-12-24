@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="9 -8 851 389" width="851" height="389" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="9" y="-8" width="851" height="389" fill="#FFFFFF"/>
+<circle cx="150" cy="190" r="115" fill="none" stroke="#151B26" stroke-width="7"/>
+<line x1="45" y1="190" x2="255" y2="190" stroke="#DCD7CB" stroke-width="3" stroke-linecap="round"/>
+<line x1="97.5" y1="280.9" x2="202.5" y2="99.1" stroke="#DCD7CB" stroke-width="3" stroke-linecap="round"/>
+<line x1="202.5" y1="280.9" x2="97.5" y2="99.1" stroke="#DCD7CB" stroke-width="3" stroke-linecap="round"/>
+<circle cx="150" cy="190" r="9" fill="#151B26"/>
+<rect x="205" y="95" width="40" height="36" rx="0" fill="#F8DDE2" stroke="#CC1F3A" stroke-width="4"/>
+<text x="225" y="122" font-size="30" text-anchor="middle" fill="#151B26" font-weight="bold">N</text><rect x="262" y="60" width="32" height="120" rx="0" fill="#EFEBE2" stroke="#676B71" stroke-width="4"/>
+<line x1="264" y1="72" x2="292" y2="82" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="264" y1="94" x2="292" y2="104" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="264" y1="116" x2="292" y2="126" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="264" y1="138" x2="292" y2="148" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="264" y1="160" x2="292" y2="170" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<text x="278" y="40" font-size="34" text-anchor="middle" fill="#4A5464">bobin</text><text x="150" y="350" font-size="36" text-anchor="middle" fill="#4A5464">çevre = 2 m</text><line x1="515.7" y1="250" x2="515.7" y2="80" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
+<line x1="601.4" y1="250" x2="601.4" y2="80" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
+<line x1="687.1" y1="250" x2="687.1" y2="80" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
+<text x="515.7" y="292" font-size="32" text-anchor="middle" fill="#151B26">0,5</text><text x="601.4" y="292" font-size="32" text-anchor="middle" fill="#151B26">1</text><text x="687.1" y="292" font-size="32" text-anchor="middle" fill="#151B26">1,5</text><line x1="430" y1="250" x2="430" y2="74" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<polygon points="430,48 421,70 439,70" fill="#151B26"/>
+<line x1="422" y1="165" x2="740" y2="165" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<polygon points="766,165 744,156 744,174" fill="#151B26"/>
+<text x="450" y="52" font-size="36" text-anchor="start" fill="#151B26"><tspan font-style="italic">ε</tspan></text><text x="778" y="177" font-size="36" text-anchor="start" fill="#151B26"><tspan font-style="italic">t</tspan> (s)</text><path d="M430,165 L498.6,165 L507.1,97 L515.7,165 L524.3,233 L532.9,165 L584.3,165 L592.9,97 L601.4,165 L610,233 L618.6,165 L670,165 L678.6,97 L687.1,165 L695.7,233 L704.3,165 L730,165" fill="none" stroke="#151B26" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,208 @@
+{
+  "id": "g12-enerji-surtunme-kuvvetinin-yaptigi-is",
+  "title": "Sürtünme Kuvvetinin Yaptığı İş",
+  "reviewed": false,
+  "questions": [],
+  "slides": [
+    {
+      "type": "title",
+      "title": "Sürtünme Kuvvetinin Yaptığı İş",
+      "subtitle": "Kayan cisim neden durur?",
+      "image": "g11-kuvvet-ve-hareket-lastik-sirti.jpg"
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: sürtünme ve iş",
+      "steps": [
+        "Kinetik sürtünme kuvveti: *f* = *k*·*N*; hareketin tersi yönündedir.",
+        "*k*: sürtünme katsayısı, *N*: yüzeyin tepki kuvveti.",
+        "İş: *W* = *F*·*d*. Kuvvet harekete tersse iş negatiftir.",
+        "Net kuvvetin yaptığı iş, kinetik enerji değişimine eşittir."
+      ],
+      "recallFrom": [
+        "g11-kuvvet-ve-hareket-surtunme-kuvveti",
+        "g10-enerji-is-enerji-ve-guc"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Kayan blok duruyor",
+      "steps": [
+        "4 N'luk sürtünme bloğu 9 m'de durdurur.",
+        "36 J'lük kinetik enerji ısıya dönüşür: yok olmaz."
+      ],
+      "webScene": {
+        "scene": "frictionWork",
+        "beats": [
+          {
+            "phase": "kay",
+            "caption": "4 N'luk sürtünme bloğu 9 m'de durdurur."
+          },
+          {
+            "phase": "isi",
+            "caption": "36 J'lük kinetik enerji ısıya dönüşür: yok olmaz."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "formula",
+      "title": "Sürtünmenin yaptığı iş",
+      "formula": "*W* = −*f*·*d* = −*k*·*N*·*d*",
+      "notes": [
+        "*f*: kinetik sürtünme kuvveti (N)",
+        "*d*: cismin yüzey üzerinde aldığı yol (m)",
+        "Eksi işareti: kuvvet harekete ters yöndedir, cismin mekanik enerjisi azalır.",
+        "Ortaya çıkan ısı: *Q* = *f*·*d*."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Hız iki katına çıkarsa durma yolu?",
+      "steps": [
+        "Kinetik enerji 4 katına çıktığı için durma yolu da 4 katına çıkar."
+      ],
+      "webScene": {
+        "scene": "brakeDistance",
+        "beats": [
+          {
+            "phase": "iki",
+            "caption": "Kinetik enerji 4 katına çıktığı için durma yolu da 4 katına çıkar."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Kinetik enerji–yol grafiği",
+      "steps": [
+        "Kinetik enerji yolla düzgün azalır; eğimin büyüklüğü sürtünme kuvvetidir."
+      ],
+      "webScene": {
+        "scene": "kineticPath",
+        "beats": [
+          {
+            "phase": "grafik",
+            "caption": "Kinetik enerji yolla düzgün azalır; eğimin büyüklüğü sürtünme kuvvetidir."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Eğik düzlemde sürtünmenin işi",
+      "steps": [
+        "Eğimde tepki kuvveti ağırlıktan küçüktür; sürtünme ona göre hesaplanır.",
+        "30 J'ün 20 J'ü ısıya dönüşür, 10 J kinetik enerji kalır."
+      ],
+      "webScene": {
+        "scene": "inclineFriction",
+        "beats": [
+          {
+            "phase": "kuvvet",
+            "caption": "Eğimde tepki kuvveti ağırlıktan küçüktür; sürtünme ona göre hesaplanır."
+          },
+          {
+            "phase": "enerji",
+            "caption": "30 J'ün 20 J'ü ısıya dönüşür, 10 J kinetik enerji kalır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Yazlık ve kışlık lastik",
+      "steps": [
+        "Karlı yolda sürtünme katsayısı yarıya inerse durma yolu iki katına çıkar."
+      ],
+      "webScene": {
+        "scene": "tyreSeasons",
+        "beats": [
+          {
+            "phase": "kar",
+            "caption": "Karlı yolda sürtünme katsayısı yarıya inerse durma yolu iki katına çıkar."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Sürtünmenin işi yola bağlıdır",
+      "steps": [
+        "Aynı iki nokta arasında uzun yoldan gidilirse daha çok enerji ısıya dönüşür."
+      ],
+      "webScene": {
+        "scene": "pathDependence",
+        "beats": [
+          {
+            "phase": "yol",
+            "caption": "Aynı iki nokta arasında uzun yoldan gidilirse daha çok enerji ısıya dönüşür."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Sürtünme pozitif iş yapabilir mi?",
+      "steps": [
+        "Kasada kaymayan koliyi statik sürtünme hızlandırır: yaptığı iş pozitiftir."
+      ],
+      "webScene": {
+        "scene": "staticFrictionWork",
+        "beats": [
+          {
+            "phase": "hizlan",
+            "caption": "Kasada kaymayan koliyi statik sürtünme hızlandırır: yaptığı iş pozitiftir."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Sürtünmeyi azaltmak enerji kazandırır",
+      "steps": [
+        "Yağ ve rulman, makinelerde ısıya dönüşen enerjiyi azaltır.",
+        "Havası az lastik daha çok yakıt harcatır.",
+        "Sürtünme, aşınma ve yağlamayı inceleyen bilim dalına triboloji denir.",
+        "Fren, tırmanma ve yürümede ise sürtünme gereklidir."
+      ],
+      "enrichment": true
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: tam zamanında dur",
+      "lead": "Hesapla, işaretle, dene.",
+      "steps": [
+        "**Hangisi?** Doğru yanıtı seçin.",
+        "**Durma yolu:** arabanın duracağı yere bayrağı dikin.",
+        "**Kuvveti ayarla:** bloğu çizgide durdurun.",
+        "**Katsayıyı bul:** zeminin sürtünme katsayısını bulun."
+      ],
+      "webSim": {
+        "simulation": "brakeGame",
+        "start": {}
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Kinetik sürtünme kayan cismin mekanik enerjisini azaltır: *W* = −*f*·*d*.",
+        "Azalan mekanik enerji ısıya dönüşür.",
+        "Yatay yolda ½·*m*·*v*² = *k*·*m*·*g*·*d*; durma yolu kütleye bağlı değildir.",
+        "Hız 2 katına çıkarsa durma yolu 4 katına çıkar.",
+        "Yaptığı iş alınan yolun uzunluğuna bağlıdır.",
+        "Kışlık lastik, buzlanma ve yağlama durma yolunu değiştirir."
+      ]
+    }
+  ]
+}

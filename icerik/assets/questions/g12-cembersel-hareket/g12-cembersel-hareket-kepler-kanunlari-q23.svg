@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="430" fill="#FFFFFF"/>
+<ellipse cx="150" cy="170" rx="126.0" ry="125.2" fill="none" stroke="#151B26" stroke-width="5"/>
+<line x1="136.0" y1="170.0" x2="150.0" y2="44.8" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="164.0" y1="170.0" x2="150.0" y2="44.8" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="136.0" y1="170.0" x2="164.0" y2="170.0" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<circle cx="136.0" cy="170.0" r="8" fill="#151B26"/>
+<circle cx="164.0" cy="170.0" r="8" fill="#151B26"/>
+<circle cx="150.0" cy="44.8" r="7" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<text x="150.0" y="355.2" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">Şekil I</text>
+<text x="150.0" y="403.2" font-size="38" text-anchor="middle" fill="#151B26"><tspan font-style="italic">d</tspan> = 2 cm</text>
+<ellipse cx="450" cy="170" rx="105.0" ry="99.0" fill="none" stroke="#151B26" stroke-width="5"/>
+<line x1="415.0" y1="170.0" x2="450.0" y2="71.0" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="485.0" y1="170.0" x2="450.0" y2="71.0" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="415.0" y1="170.0" x2="485.0" y2="170.0" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<circle cx="415.0" cy="170.0" r="8" fill="#151B26"/>
+<circle cx="485.0" cy="170.0" r="8" fill="#151B26"/>
+<circle cx="450.0" cy="71.0" r="7" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<text x="450.0" y="329.0" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">Şekil II</text>
+<text x="450.0" y="377.0" font-size="38" text-anchor="middle" fill="#151B26"><tspan font-style="italic">d</tspan> = 5 cm</text>
+<ellipse cx="750" cy="170" rx="84.0" ry="62.6" fill="none" stroke="#151B26" stroke-width="5"/>
+<line x1="694.0" y1="170.0" x2="750.0" y2="107.4" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="806.0" y1="170.0" x2="750.0" y2="107.4" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="694.0" y1="170.0" x2="806.0" y2="170.0" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<circle cx="694.0" cy="170.0" r="8" fill="#151B26"/>
+<circle cx="806.0" cy="170.0" r="8" fill="#151B26"/>
+<circle cx="750.0" cy="107.4" r="7" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<text x="750.0" y="292.6" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">Şekil III</text>
+<text x="750.0" y="340.6" font-size="38" text-anchor="middle" fill="#151B26"><tspan font-style="italic">d</tspan> = 8 cm</text>
+</svg>

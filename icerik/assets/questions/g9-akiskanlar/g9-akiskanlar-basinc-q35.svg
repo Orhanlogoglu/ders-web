@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 256" width="740" height="256" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="740" height="256" fill="#FFFFFF"/>
+<rect x="0" y="0" width="740" height="256" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<rect x="0" y="0" width="740" height="64" fill="#E6E1D6" stroke="#151B26" stroke-width="3"/>
+<line x1="0" y1="64" x2="740" y2="64" stroke="#151B26" stroke-width="2" stroke-linecap="round" />
+<line x1="0" y1="128" x2="740" y2="128" stroke="#151B26" stroke-width="2" stroke-linecap="round" />
+<line x1="0" y1="192" x2="740" y2="192" stroke="#151B26" stroke-width="2" stroke-linecap="round" />
+<text x="70.0" y="44" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">Cisim</text>
+<text x="70.0" y="108" font-size="38" text-anchor="middle" fill="#151B26">K</text>
+<text x="70.0" y="172" font-size="38" text-anchor="middle" fill="#151B26">L</text>
+<text x="70.0" y="236" font-size="38" text-anchor="middle" fill="#151B26">M</text>
+<line x1="140" y1="0" x2="140" y2="256" stroke="#151B26" stroke-width="2" stroke-linecap="round" />
+<text x="275.0" y="44" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">Ağırlık (N)</text>
+<text x="275.0" y="108" font-size="38" text-anchor="middle" fill="#151B26">60</text>
+<text x="275.0" y="172" font-size="38" text-anchor="middle" fill="#151B26">90</text>
+<text x="275.0" y="236" font-size="38" text-anchor="middle" fill="#151B26">40</text>
+<line x1="410" y1="0" x2="410" y2="256" stroke="#151B26" stroke-width="2" stroke-linecap="round" />
+<text x="575.0" y="44" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">Taban alanı (cm²)</text>
+<text x="575.0" y="108" font-size="38" text-anchor="middle" fill="#151B26">20</text>
+<text x="575.0" y="172" font-size="38" text-anchor="middle" fill="#151B26">50</text>
+<text x="575.0" y="236" font-size="38" text-anchor="middle" fill="#151B26">10</text>
+<rect x="0" y="0" width="740" height="256" fill="none" stroke="#151B26" stroke-width="3"/>
+</svg>

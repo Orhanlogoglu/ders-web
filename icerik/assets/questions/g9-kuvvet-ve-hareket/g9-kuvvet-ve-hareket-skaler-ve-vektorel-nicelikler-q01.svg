@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="420" fill="#FFFFFF"/>
+<line x1="20.0" y1="20.0" x2="880.0" y2="20.0" stroke="#151B26" stroke-width="3"/>
+<line x1="20.0" y1="82.0" x2="880.0" y2="82.0" stroke="#151B26" stroke-width="3"/>
+<line x1="20.0" y1="144.0" x2="880.0" y2="144.0" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="20.0" y1="206.0" x2="880.0" y2="206.0" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="20.0" y1="268.0" x2="880.0" y2="268.0" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="20.0" y1="330.0" x2="880.0" y2="330.0" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="20.0" y1="392.0" x2="880.0" y2="392.0" stroke="#151B26" stroke-width="3"/>
+<line x1="20.0" y1="20.0" x2="20.0" y2="392.0" stroke="#151B26" stroke-width="3"/>
+<line x1="380.0" y1="20.0" x2="380.0" y2="392.0" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="880.0" y1="20.0" x2="880.0" y2="392.0" stroke="#151B26" stroke-width="3"/>
+<text x="200.0" y="64.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke" font-weight="700">Bilgi</text>
+<text x="630.0" y="64.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke" font-weight="700">Değer</text>
+<text x="200.0" y="126.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">Sıcaklık</text>
+<text x="630.0" y="126.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">12 °C</text>
+<text x="200.0" y="188.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">Hava basıncı</text>
+<text x="630.0" y="188.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">1015 hPa</text>
+<text x="200.0" y="250.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">Rüzgâr</text>
+<text x="630.0" y="250.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">20 km/h, kuzeydoğudan</text>
+<text x="200.0" y="312.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">Yağış miktarı</text>
+<text x="630.0" y="312.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">4 mm</text>
+<text x="200.0" y="374.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">Gün ışığı süresi</text>
+<text x="630.0" y="374.7" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">9 sa 40 dk</text>
+</svg>

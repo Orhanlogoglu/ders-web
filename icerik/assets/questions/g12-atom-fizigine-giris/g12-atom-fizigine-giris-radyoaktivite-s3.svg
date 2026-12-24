@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 322" width="900" height="322" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="322" fill="#FFFFFF"/>
+<text x="97.0" y="71.0" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">Kaynak</text>
+<text x="282.0" y="71.0" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">Kâğıt</text>
+<text x="522.0" y="50.0" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">5 mm</text>
+<text x="522.0" y="92.0" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">alüminyum</text>
+<text x="777.0" y="50.0" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">5 cm</text>
+<text x="777.0" y="92.0" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">kurşun</text>
+<line x1="12" y1="114" x2="892" y2="114" stroke="#151B26" stroke-width="3"/>
+<text x="97.0" y="161.0" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">P</text>
+<text x="282.0" y="161.0" font-size="36" text-anchor="middle" fill="#151B26">durur</text>
+<text x="522.0" y="161.0" font-size="36" text-anchor="middle" fill="#151B26">durur</text>
+<text x="777.0" y="161.0" font-size="36" text-anchor="middle" fill="#151B26">durur</text>
+<line x1="12" y1="182" x2="892" y2="182" stroke="#4A5464" stroke-width="1.5"/>
+<text x="97.0" y="229.0" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">R</text>
+<text x="282.0" y="229.0" font-size="36" text-anchor="middle" fill="#151B26">geçer</text>
+<text x="522.0" y="229.0" font-size="36" text-anchor="middle" fill="#151B26">durur</text>
+<text x="777.0" y="229.0" font-size="36" text-anchor="middle" fill="#151B26">durur</text>
+<line x1="12" y1="250" x2="892" y2="250" stroke="#4A5464" stroke-width="1.5"/>
+<text x="97.0" y="297.0" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">S</text>
+<text x="282.0" y="297.0" font-size="36" text-anchor="middle" fill="#151B26">geçer</text>
+<text x="522.0" y="297.0" font-size="36" text-anchor="middle" fill="#151B26">geçer</text>
+<text x="777.0" y="297.0" font-size="36" text-anchor="middle" fill="#151B26">zayıflar</text>
+<rect x="12" y="4" width="880" height="314" fill="none" stroke="#151B26" stroke-width="3"/>
+</svg>

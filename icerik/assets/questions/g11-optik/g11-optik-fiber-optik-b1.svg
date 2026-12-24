@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="900" height="340" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="340" fill="#FFFFFF"/>
+<text x="225" y="45" font-size="36" text-anchor="middle" fill="#151B26" font-weight="600">Tasarım A</text>
+<rect x="20" y="70" width="410" height="70" fill="#D9D4C7" stroke="none"/>
+<rect x="20" y="140" width="410" height="110" fill="#E4EEF4" stroke="none"/>
+<rect x="20" y="250" width="410" height="70" fill="#D9D4C7" stroke="none"/>
+<line x1="20" y1="140" x2="430" y2="140" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<line x1="20" y1="250" x2="430" y2="250" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<text x="225" y="118" font-size="30" text-anchor="middle" fill="#151B26">kılıf (<tspan font-style="italic">n</tspan>₂ = 1,00)</text>
+<text x="225" y="203" font-size="30" text-anchor="middle" fill="#151B26">çekirdek (<tspan font-style="italic">n</tspan>₁ = 1,25)</text>
+<text x="225" y="298" font-size="30" text-anchor="middle" fill="#151B26">kılıf</text>
+<text x="675" y="45" font-size="36" text-anchor="middle" fill="#151B26" font-weight="600">Tasarım B</text>
+<rect x="470" y="70" width="410" height="70" fill="#D9D4C7" stroke="none"/>
+<rect x="470" y="140" width="410" height="110" fill="#E4EEF4" stroke="none"/>
+<rect x="470" y="250" width="410" height="70" fill="#D9D4C7" stroke="none"/>
+<line x1="470" y1="140" x2="880" y2="140" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<line x1="470" y1="250" x2="880" y2="250" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<text x="675" y="118" font-size="30" text-anchor="middle" fill="#151B26">kılıf (<tspan font-style="italic">n</tspan>₂ = 1,10)</text>
+<text x="675" y="203" font-size="30" text-anchor="middle" fill="#151B26">çekirdek (<tspan font-style="italic">n</tspan>₁ = 1,25)</text>
+<text x="675" y="298" font-size="30" text-anchor="middle" fill="#151B26">kılıf</text>
+</svg>

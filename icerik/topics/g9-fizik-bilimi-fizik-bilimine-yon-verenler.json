@@ -1,0 +1,392 @@
+{
+  "id": "g9-fizik-bilimi-fizik-bilimine-yon-verenler",
+  "title": "Fizik Bilimine Yön Verenler",
+  "reviewed": false,
+  "exemptions": {
+    "graph": "Programda (FİZ.9.1.3) veri, grafik ya da simülasyon etkinliği yok; konu bilim insanlarının çalışmalarını kavramsal olarak işler."
+  },
+  "slides": [
+    {
+      "type": "title",
+      "title": "Fizik Bilimine Yön Verenler",
+      "subtitle": "Bilim insanlarının deneyimlerinden öğrenmek",
+      "image": "g9-fizik-bilimi-opticae-thesaurus.jpg"
+    },
+    {
+      "type": "steps",
+      "title": "Zaman şeridi",
+      "steps": [
+        "İbnülheysem, Hazini ve Cezeri: ışık, ölçme ve makineler.",
+        "Galileo, Newton ve Einstein: hareket, ışık ve kütle çekimi."
+      ],
+      "webScene": {
+        "scene": "scientistLine",
+        "beats": [
+          {
+            "phase": "dogu",
+            "caption": "İbnülheysem, Hazini ve Cezeri: ışık, ölçme ve makineler."
+          },
+          {
+            "phase": "avrupa",
+            "caption": "Galileo, Newton ve Einstein: hareket, ışık ve kütle çekimi."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "İbnülheysem (yaklaşık 965–1040)",
+      "steps": [
+        "**Dönemi:** Basra'da doğdu, Kahire'de çalıştı; İslam dünyasında bilimin parladığı bir dönemde yaşadı.",
+        "**Çalışması:** Kitâbü'l-Menâzır (Optik Kitabı) adlı eserinde ışığı, yansımayı, kırılmayı ve görmeyi inceledi.",
+        "**Bakış açısı:** Görmenin, cisimlerden gelen ışığın göze girmesiyle olduğunu savundu.",
+        "**Çalışma biçimi:** Önceki görüşleri deneyle sınadı; karanlık odayla ışığın doğrular boyunca yayıldığını gösterdi.",
+        "**Etkisi:** Eseri Latinceye çevrildi; Avrupa'da optik çalışmalarını yüzyıllarca etkiledi."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "İbnülheysem'in karanlık odası",
+      "steps": [
+        "Işık doğrular boyunca yayıldığı için görüntü ters oluşur.",
+        "Fener yukarı çıkınca leke aşağı iner.",
+        "Delik büyüyünce görüntü bulanıklaşır."
+      ],
+      "webScene": {
+        "scene": "darkRoom",
+        "beats": [
+          {
+            "phase": "isin",
+            "caption": "Işık doğrular boyunca yayıldığı için görüntü ters oluşur."
+          },
+          {
+            "phase": "yukari",
+            "caption": "Fener yukarı çıkınca leke aşağı iner."
+          },
+          {
+            "phase": "delik",
+            "caption": "Delik büyüyünce görüntü bulanıklaşır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Hazini (12. yüzyıl)",
+      "steps": [
+        "**Dönemi:** Büyük Selçuklular döneminde Merv'de (bugünkü Türkmenistan'da) yaşadı ve çalıştı.",
+        "**Çalışması:** Mîzânü'l-Hikme (Hikmet Terazisi) adlı eserinde geliştirdiği duyarlı bir teraziyi ayrıntılı anlattı.",
+        "**Çalışma biçimi:** Cisimleri havada ve suda tartarak birçok maddenin özkütlesini buldu.",
+        "**Bakış açısı:** Doğru ölçmeye önem verdi; sonuçlarını tablolar hâlinde kaydetti.",
+        "**Etkisi:** Duyarlı ölçme araçlarının ve kayıt tutmanın bilimdeki önemini gösterdi."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Hazini'nin terazisi",
+      "steps": [
+        "Taş önce havada tartılır.",
+        "Suda daha hafif gelir.",
+        "Aradaki fark hacmi, hacim de özkütleyi verir."
+      ],
+      "webScene": {
+        "scene": "waterBalance",
+        "beats": [
+          {
+            "phase": "hava",
+            "caption": "Taş önce havada tartılır."
+          },
+          {
+            "phase": "su",
+            "caption": "Suda daha hafif gelir."
+          },
+          {
+            "phase": "hesap",
+            "caption": "Aradaki fark hacmi, hacim de özkütleyi verir."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "imageText",
+      "title": "Galileo: gözlem, deney ve ölçüm",
+      "image": "g9-fizik-bilimi-galileo-ay.jpg",
+      "body": "Galileo Galilei (1564–1642), geliştirdiği teleskopla Ay'daki dağları ve Jüpiter'in dört uydusunu gözledi; Ay çizimlerini 1610'da yayımladı.\n\nDüşen cisimleri incelemek için topları eğik düzlemde yuvarladı; aldıkları yolları ve süreleri ölçtü.\n\nGözlemi, deneyi ve matematiği birleştiren çalışma biçimi kendisinden sonraki fizikçilere yol gösterdi."
+    },
+    {
+      "type": "steps",
+      "title": "Galileo: eğik düzlemde ölçüm",
+      "steps": [
+        "Galileo topu eğik düzlemde yuvarlayıp yolu ve süreyi ölçtü.",
+        "Eşit sürelerde alınan yollar 1 : 3 : 5 : 7 oranındadır."
+      ],
+      "webScene": {
+        "scene": "galileoRamp",
+        "beats": [
+          {
+            "phase": "yuvarla",
+            "caption": "Galileo topu eğik düzlemde yuvarlayıp yolu ve süreyi ölçtü."
+          },
+          {
+            "phase": "oran",
+            "caption": "Eşit sürelerde alınan yollar 1 : 3 : 5 : 7 oranındadır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Isaac Newton",
+      "steps": [
+        "**Dönemi:** 17. ve 18. yüzyıllarda İngiltere'de yaşadı; Galileo'nun ve öncekilerin çalışmalarından yararlandı.",
+        "**Hareket ve kütle çekimi:** 1687'de yayımlanan Principia'da hareket yasalarını ve evrensel kütle çekimini açıkladı.",
+        "**Işık:** Beyaz ışığı prizmayla renklere ayırdı; renklerin beyaz ışıkta bulunduğunu deneylerle gösterdi.",
+        "**Çalışma biçimi:** Gözlem ve deneylerden genel yasalara ulaştı; yasalarını matematikle ifade etti.",
+        "**Etkisi:** Yerdeki ve gökteki hareketleri aynı yasalarla açıkladı; yasaları bugün de mühendislikte kullanılır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Newton: prizma deneyi",
+      "steps": [
+        "Mor en çok, kırmızı en az sapar.",
+        "Renkler birleşince yeniden beyaz ışık oluşur."
+      ],
+      "webScene": {
+        "scene": "prismNewton",
+        "beats": [
+          {
+            "phase": "ayir",
+            "caption": "Mor en çok, kırmızı en az sapar."
+          },
+          {
+            "phase": "birlestir",
+            "caption": "Renkler birleşince yeniden beyaz ışık oluşur."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Newton'ın dağı",
+      "steps": [
+        "Taş ne kadar hızlı atılırsa o kadar uzağa düşer.",
+        "Yeterince hızlı atılan taş yere hiç ulaşmaz, dolanır."
+      ],
+      "webScene": {
+        "scene": "newtonMountain",
+        "beats": [
+          {
+            "phase": "duser",
+            "caption": "Taş ne kadar hızlı atılırsa o kadar uzağa düşer."
+          },
+          {
+            "phase": "yorunge",
+            "caption": "Yeterince hızlı atılan taş yere hiç ulaşmaz, dolanır."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "imageText",
+      "title": "Albert Einstein (1879–1955)",
+      "image": "g9-fizik-bilimi-einstein.jpg",
+      "body": "1905'te özel görelilik kuramını ve ışıkla ilgili yeni fikirlerini yayımladı; 1915'te genel görelilik kuramını tamamladı.\n\nDüşünce deneyleri ve matematikle çalıştı. Kuramının öngördüğü, ışığın Güneş yakınında bükülmesi 1919'daki bir Güneş tutulmasında yapılan gözlemlerle desteklendi.\n\nFotoelektrik olayı açıklamasıyla 1921 Nobel Fizik Ödülü'nü aldı. Görelilik bugün uydu konum sistemlerinde kullanılır."
+    },
+    {
+      "type": "steps",
+      "title": "Yıldızın yeri neden kaydı?",
+      "steps": [
+        "Güneş gökyüzünün başka yerindeyken yıldızın yeri ölçülür.",
+        "1919 tutulmasında yıldızlar öngörüldüğü gibi kaymış göründü."
+      ],
+      "webScene": {
+        "scene": "starBending",
+        "beats": [
+          {
+            "phase": "uzak",
+            "caption": "Güneş gökyüzünün başka yerindeyken yıldızın yeri ölçülür."
+          },
+          {
+            "phase": "bukulme",
+            "caption": "1919 tutulmasında yıldızlar öngörüldüğü gibi kaymış göründü."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "İslam dünyasından bilim insanları",
+      "steps": [
+        "**Cezeri (12.–13. yüzyıl):** Su gücüyle çalışan otomatik makineler ve saatler tasarladı; tasarımlarını 1206'da yazdığı kitapta çizimleriyle anlattı.",
+        "**Farabi (9.–10. yüzyıl):** İhsâü'l-Ulûm adlı eserinde bilimleri sınıflandırdı; optik ve müzik de bu sınıflandırmada yer alır. Müzik üzerine eserinde sesin tizlik ve pestliğini, aralıkları inceledi. Boşluk (vakum) üzerine yazdığı risalede, boşluğu öne süren açıklamaları gözlemlerle tartıştı.",
+        "**İbn-i Sina (yaklaşık 980–1037):** Hareketi inceledi; fırlatılan cisimde hareketi sürdüren “meyl” (itki) adını verdiği bir etkinin bulunduğunu öne sürdü. Işığın hızı ne kadar büyük olursa olsun sonlu olduğunu savundu.",
+        "**Ortak yön:** Gözlemi ve düşünceyi sınıflandırdı, tasarladı, tartıştı; eserleri sonraki araştırmacılara yol gösterdi."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Türkiye'den fizikçiler",
+      "steps": [
+        "**Feza Gürsey (1921–1992):** İstanbul'da doğan Türk fizikçi; temel parçacıkların simetrilerini matematikle (grup kuramıyla) inceledi. Türkiye'de ve ABD'de araştırma yaptı.",
+        "**Asım Orhan Barut (1926–1994):** Malatya doğumlu Türk fizikçi; elektrodinamik ve temel parçacıklar üzerine kuramsal çalışmalar yaptı, ABD'de Colorado Üniversitesi'nde çalıştı.",
+        "**Ortak yön:** İkisi de doğayı matematikle ifade etti ve çalışmalarını uluslararası bilim topluluğuyla paylaştı."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Ortak nokta: kanıta dayanmak",
+      "formula": "Merak → soru → gözlem ve deney → kanıt → sonuç",
+      "notes": [
+        "İbnülheysem görüşleri deneyle sınadı; Hazini duyarlı ölçme araçları geliştirdi.",
+        "Galileo gözlem ve ölçümü, Newton deney ve matematiği birleştirdi; Einstein düşünce deneyleri kurdu.",
+        "Bu adımlar her zaman bu sırayla izlenmez; bilim insanı adımlar arasında gidip gelir.",
+        "Bilimsel bilgi kanıta dayanır; yeni kanıtlarla değişebilir ya da genişleyebilir."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: bilim insanının izinde",
+      "lead": "Onların deneylerini sen yap.",
+      "steps": [
+        "**Kimin işi?** Çalışmayı sahibiyle eşleştirin.",
+        "**Karanlık oda:** ışığın düşeceği yeri bulun.",
+        "**Hazini'nin terazisi:** özkütleyi bulun.",
+        "**Galileo'nun rampası:** zili doğru yere koyun."
+      ],
+      "webSim": {
+        "simulation": "scientistGame",
+        "start": {}
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "İbnülheysem ışığı ve görmeyi deneylerle inceledi; Hazini duyarlı terazilerle birçok maddenin özkütlesine ulaştı.",
+        "Galileo gözlem, deney ve ölçümü birleştirdi; Newton hareket ve kütle çekimi yasalarını ortaya koydu.",
+        "Einstein düşünce deneyleri ve matematikle görelilik kuramlarını geliştirdi.",
+        "Bilim insanlarının ortak yanı merak, kararlılık ve kanıta dayalı çalışmaktır.",
+        "Bilimsel bilgi kültürden kültüre aktarılarak gelişir; yeni kanıtlarla değişebilir.",
+        "Bilim insanlarının çalışmaları gözlükten uydu konum sistemlerine kadar bugünkü hayatımızı etkiler."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "g9-fizik-bilimi-fizik-bilimine-yon-verenler-ornek-1",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Sena sınıf panosu için bir zaman şeridi hazırlıyor. Şeride İbnülheysem, Galileo, Hazini ve Einstein'ı yaşadıkları döneme göre yerleştirecek.",
+      "stem": "Bilim insanlarının eskiden yeniye doğru sıralanışı hangisidir?",
+      "options": [
+        "Hazini – İbnülheysem – Galileo – Einstein",
+        "İbnülheysem – Hazini – Galileo – Einstein",
+        "İbnülheysem – Galileo – Hazini – Einstein",
+        "Galileo – İbnülheysem – Hazini – Einstein"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "İbnülheysem yaklaşık 965–1040 yıllarında, Hazini 12. yüzyılda yaşadı.",
+        "Galileo 1564–1642, Einstein 1879–1955 yılları arasında yaşadı.",
+        "Eskiden yeniye: İbnülheysem – Hazini – Galileo – Einstein."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g9-fizik-bilimi-fizik-bilimine-yon-verenler-ornek-2",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Arya, Galileo'nun teleskopla gördüğü Ay yüzeyini gece gece dikkatle çizdiğini öğreniyor. Galileo bu çizimleri sonra kitabında yayımlamış ve başkalarının da incelemesini sağlamıştır.",
+      "stem": "Bu bilgi, Galileo'nun hangi araştırma becerisine en iyi örnektir?",
+      "options": [
+        "Gözlemlerini düzenli kaydetme",
+        "Düşünce deneyi kurma",
+        "Gözlem yapmadan yalnızca eski kitaplara dayanma",
+        "Başkalarının görüşlerini sorgulamadan kabul etme"
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "Galileo gözlemlerini çizerek kaydetmiştir.",
+        "Kayıtları yayımlaması, başkalarının da bu gözlemleri incelemesini sağlamıştır.",
+        "Bu, araştırma becerilerinden gözlemleri düzenli kaydetmeye örnektir."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g9-fizik-bilimi-fizik-bilimine-yon-verenler-ornek-3",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Aylin sınıfta İbnülheysem'i canlandırıyor. Arkadaşları ona “Görmenin nasıl gerçekleştiğini nereden biliyorsun?” diye soruyor.",
+      "stem": "Aylin'in İbnülheysem'in çalışma biçimine en uygun yanıtı hangisidir?",
+      "options": [
+        "Eski düşünürlerin, gözden çıkan ışınların cisimlere ulaştığı görüşünü benimsedim.",
+        "Gözün yapısını düşündüm; deneye gerek duymadan akıl yoluyla bir sonuca vardım.",
+        "Çok sayıda insana nasıl gördüklerini sordum ve verdikleri yanıtları derledim.",
+        "Deneyler yaptım; görmenin, cisimden gelen ışığın göze girmesiyle olduğunu buldum."
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "İbnülheysem önceki görüşleri sorgulamadan benimsemedi; akıl yürütmeyle de yetinmedi.",
+        "Görüşlerini karanlık odadaki gibi deneylerle sınadı.",
+        "Görmenin, cisimlerden gelen ışığın göze girmesiyle olduğunu savundu; doğru yanıt deneye dayanan yanıttır."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g9-fizik-bilimi-fizik-bilimine-yon-verenler-ornek-4",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Mira'nın grubu İbnülheysem, Hazini ve Einstein'ın çalışmalarını inceledi. Grup, incelemesinin sonunda üç çıkarım yazdı.",
+      "statements": [
+        "Hazini'nin duyarlı bir teraziyle özkütle ölçmesi, iyi ölçme araçlarının bilimsel bilginin doğruluğunu artırdığını gösterir.",
+        "Einstein'ın kuramını düşünce deneyleri ve matematikle geliştirmesi, her bilimsel çalışmanın laboratuvarda yapılması gerektiğini gösterir.",
+        "İbnülheysem'in eserinin yüzyıllar sonra Avrupa'da okunması, bilimsel bilginin kültürler arasında aktarılarak geliştiğini gösterir."
+      ],
+      "stem": "Buna göre, I, II ve III ifadelerinden hangileri doğrudur?",
+      "options": [
+        "Yalnız III",
+        "I ve II",
+        "I ve III",
+        "II ve III"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "I. Doğru: duyarlı bir terazi daha doğru ölçüm sağlar; Hazini özkütleleri böyle ölçtü.",
+        "II. Yanlış: Einstein kuramını düşünce deneyleri ve matematikle geliştirdi; her bilimsel çalışma laboratuvarda yapılmaz.",
+        "III. Doğru: İbnülheysem'in eseri Latinceye çevrilip Avrupa'da okundu; bilgi kültürden kültüre aktarıldı.",
+        "Doğru olanlar: I ve III."
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "g9-fizik-bilimi-fizik-bilimine-yon-verenler-ornek-5",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Toprak okul laboratuvarında bir deney yapıyor. Ölçtüğü değerlerin beklediği sonuca uymadığını görünce ne yapacağını düşünüyor.",
+      "stem": "Bilimsel erdem açısından Toprak'ın yapması gereken hangisidir?",
+      "options": [
+        "Ölçümleri beklediği sonuca uyacak biçimde değiştirmek",
+        "Ölçümleri olduğu gibi kaydetmek; deneyi tekrarlayıp farkın nedenini araştırmak",
+        "Uymayan ölçümleri hiç yazmamak",
+        "Bir arkadaşının sonuçlarını kendi ölçümü gibi yazmak"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Bilimsel erdem, verileri dürüstçe kaydetmeyi gerektirir.",
+        "Beklenmeyen sonuç bir hatadan ya da yeni bir bilgiden kaynaklanabilir; deney tekrarlanıp neden araştırılır.",
+        "Verileri değiştirmek, silmek ya da başkasının sonucunu kendi sonucu gibi sunmak bilimsel erdeme aykırıdır."
+      ],
+      "difficulty": 1
+    }
+  ]
+}

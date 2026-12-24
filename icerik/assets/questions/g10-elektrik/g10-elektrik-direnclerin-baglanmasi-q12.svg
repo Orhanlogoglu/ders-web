@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="500" fill="#FFFFFF"/>
+<polyline points="220,140 780,140 780,440 220,440 220,140" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="560,140 560,440" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="560" cy="140" r="8" fill="#151B26"/>
+<circle cx="560" cy="440" r="8" fill="#151B26"/>
+<rect x="183.0" y="276.0" width="74" height="28" fill="#FFFFFF"/>
+<line x1="185.0" y1="282.0" x2="255.0" y2="282.0" stroke="#151B26" stroke-width="4" stroke-linecap="butt"/>
+<line x1="202.0" y1="298.0" x2="238.0" y2="298.0" stroke="#151B26" stroke-width="11" stroke-linecap="butt"/>
+<text x="271.0" y="274.0" font-size="34" text-anchor="middle" fill="#151B26" font-weight="700">+</text>
+<text x="170" y="305" font-size="38" text-anchor="end" fill="#151B26">Üreteç</text>
+<circle cx="390" cy="140" r="32" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<text x="390" y="152.24" font-size="34" text-anchor="middle" fill="#151B26" font-weight="700">A</text>
+<rect x="541.0" y="235.0" width="38" height="110" rx="0" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<text x="530" y="304" font-size="40" text-anchor="end" fill="#151B26">20 Ω</text>
+<rect x="761.0" y="235.0" width="38" height="110" rx="0" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<text x="750" y="304" font-size="40" text-anchor="end" fill="#151B26">30 Ω</text>
+</svg>

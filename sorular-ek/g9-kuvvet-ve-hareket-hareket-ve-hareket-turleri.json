@@ -1,0 +1,303 @@
+{
+  "konu": "g9-kuvvet-ve-hareket-hareket-ve-hareket-turleri",
+  "sorular": [
+    {
+      "id": "g9-kuvvet-ve-hareket-hareket-ve-hareket-turleri-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:referans"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.9.2.6"
+      ],
+      "verified": true,
+      "ifade": "Konum, bir cismin referans noktasına göre uzaklığı ve yönüdür; bu nedenle vektörel bir niceliktir.",
+      "dogru": true,
+      "gerekce": "Konumu belirtmek için hem uzaklık hem yön gerekir; bu yüzden konum vektöreldir."
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-hareket-ve-hareket-turleri-dy2",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:referans"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.2.6"
+      ],
+      "verified": true,
+      "ifade": "Hareketli bir trendeki yolcuya göre, peronda duran kişi durgundur.",
+      "dogru": false,
+      "gerekce": "Yolcuya göre peronda duran kişinin konumu zamanla değişir; yolcuya göre hareketlidir. Hareket, seçilen referans noktasına göre tanımlanır."
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-hareket-ve-hareket-turleri-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:referans"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.2.6"
+      ],
+      "verified": true,
+      "stem": "Bir otobüs düz yolda ilerlerken içinde oturan Pelin, yol kenarındaki bir ağaca bakıyor. Pelin'in otobüse göre ve ağaca göre hareket durumunu, ağacın Pelin'e göre hareket durumunu yazınız; sonra bu durumların neden farklı çıktığını açıklayınız.",
+      "ornekYanit": "Pelin otobüse göre durgundur, çünkü otobüsle birlikte gider. Ağaca göre hareketlidir; ağaç da Pelin'e göre hareketlidir, çünkü konumları zamanla değişir. Hareket referans noktasına göre tanımlandığı için seçilen referansa göre sonuç değişir.",
+      "puanlama": [
+        {
+          "olcut": "Pelin'in otobüse göre durgun olduğunu belirtiyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Pelin'in ağaca göre hareketli olduğunu belirtiyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Ağacın Pelin'e göre hareketli olduğunu belirtiyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Farkın nedeni olarak hareketin seçilen referans noktasına göre tanımlandığını belirtiyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-hareket-ve-hareket-turleri-dy3",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:yol"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.9.2.6"
+      ],
+      "verified": true,
+      "ifade": "Alınan yol skaler, yer değiştirme vektörel bir niceliktir.",
+      "dogru": true,
+      "gerekce": "Alınan yol yalnızca uzunluktur; yer değiştirmenin ise büyüklüğü ve yönü vardır."
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-hareket-ve-hareket-turleri-dy4",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:yol"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.2.6"
+      ],
+      "verified": true,
+      "ifade": "Evinden markete giden ve aynı yoldan evine dönen bir kişinin yer değiştirmesi, aldığı yola eşittir.",
+      "dogru": false,
+      "gerekce": "Kişi başladığı yere döndüğü için yer değiştirmesi sıfırdır; aldığı yol ise gidiş ve dönüşün toplamıdır."
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-hareket-ve-hareket-turleri-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:yol"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.2.6"
+      ],
+      "verified": true,
+      "stem": "Ali evinden 400 m doğudaki fırına, oradan 150 m batıdaki bakkala toplam 250 s'de yürüyor. Doğuyu + alarak Ali'nin aldığı yolu, yer değiştirmesini (büyüklük ve yön) ve ortalama sürati bulunuz.",
+      "ornekYanit": "Alınan yol: 400 m + 150 m = 550 m. Yer değiştirme: (+400 m) + (−150 m) = +250 m, yani 250 m doğuya. Ortalama sürat = 550 m / 250 s = 2,2 m/s.",
+      "puanlama": [
+        {
+          "olcut": "Alınan yolu 550 m buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Yer değiştirmenin büyüklüğünü 250 m buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Yer değiştirmenin yönünü doğu olarak belirtiyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Ortalama sürati toplam yolun toplam süreye oranı olarak hesaplıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Ortalama sürati 2,2 m/s buluyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "(400+150)/250",
+        "expected": 2.2
+      }
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-hareket-ve-hareket-turleri-dy5",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:hiz-ivme"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.2.6"
+      ],
+      "verified": true,
+      "ifade": "Virajı sabit süratle dönen bir aracın hızının yönü değiştiği için aracın ivmesi vardır.",
+      "dogru": true,
+      "gerekce": "İvme, hızdaki değişimin süreye oranıdır; hızın yönü değişirse sürat sabit olsa da ivme vardır."
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-hareket-ve-hareket-turleri-dy6",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:uygulama"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.2.6"
+      ],
+      "verified": true,
+      "story": "Bir yolda iki kamera arası 18 km'dir ve ortalama sürat denetimi yapılıyor; sürat sınırı 100 km/h'tir. Bir araç bu yolu 10 dakikada geçiyor.",
+      "ifadeler": [
+        {
+          "ifade": "Aracın ortalama sürati 108 km/h'tir.",
+          "dogru": true,
+          "gerekce": "10 dakika = 1/6 saattir; ortalama sürat = 18 km / (1/6 h) = 108 km/h."
+        },
+        {
+          "ifade": "Aracın ortalama sürati 18 km / 10 dakika = 1,8 km/h'tir.",
+          "dogru": false,
+          "gerekce": "Süre saate çevrilmelidir: 10 dakika = 1/6 saat. Doğru değer 18 km / (1/6 h) = 108 km/h'tir; 1,8 değeri km/dakika cinsindendir."
+        },
+        {
+          "ifade": "Araç bu yolda en az bir anda 108 km/h ya da daha yüksek süratle gitmiştir.",
+          "dogru": true,
+          "gerekce": "Ortalama sürat 108 km/h ise anlık sürat bütün anlarda 108 km/h'ten küçük olamaz; en az bir anda 108 km/h ya da daha büyüktür."
+        }
+      ]
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-hareket-ve-hareket-turleri-dy7",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:hiz-ivme"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.9.2.6"
+      ],
+      "verified": true,
+      "ifade": "Hız skaler, sürat vektörel bir niceliktir.",
+      "dogru": false,
+      "gerekce": "Sürat skalerdir (yönü yoktur); hız ise büyüklüğü ve yönü olan vektörel bir niceliktir."
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-hareket-ve-hareket-turleri-au3",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:hiz-ivme"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.2.6"
+      ],
+      "verified": true,
+      "stem": "Doğuya doğru giden bir tren 5 s'de hızını 10 m/s'den 20 m/s'ye çıkarıyor. Hızdaki değişimi, trenin ivmesinin büyüklüğünü ve yönünü bulunuz.",
+      "ornekYanit": "Hızdaki değişim 20 m/s − 10 m/s = 10 m/s'dir. İvme = hız değişimi / süre = 10 m/s / 5 s = 2 m/s². Tren hızlandığı için ivme hareketle aynı yönde, yani doğuyadır.",
+      "puanlama": [
+        {
+          "olcut": "Hızdaki değişimi 10 m/s buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "İvmeyi hız değişiminin süreye oranı olarak hesaplıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "İvmenin büyüklüğünü 2 m/s² buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "İvmenin yönünü doğu olarak belirtiyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "(20-10)/5",
+        "expected": 2
+      }
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-hareket-ve-hareket-turleri-dy8",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:turler"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.9.2.7"
+      ],
+      "verified": true,
+      "ifade": "Saatin yelkovanı titreşim hareketi yapar.",
+      "dogru": false,
+      "gerekce": "Yelkovan bir eksen çevresinde döner; bu dönme hareketidir. Titreşimde cisim bir denge konumunun iki yanında gidip gelir."
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-hareket-ve-hareket-turleri-dy9",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:turler"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.2.7"
+      ],
+      "verified": true,
+      "ifade": "Yuvarlanan bir bowling topu aynı anda hem öteleme hem dönme hareketi yapar.",
+      "dogru": true,
+      "gerekce": "Top yerde ilerlerken yer değiştirir (öteleme) ve kendi ekseni çevresinde döner (dönme)."
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-hareket-ve-hareket-turleri-au4",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:turler"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.2.7"
+      ],
+      "verified": true,
+      "stem": "Asansör kabininin yukarı çıkışı, vantilatör pervanesinin dönüşü ve gitar telinin çalınırken yaptığı hareket hangi hareket türlerine örnektir? Yuvarlanan bir bowling topunun aynı anda yaptığı iki hareket türünü de yazınız.",
+      "ornekYanit": "Asansör kabini öteleme, vantilatör pervanesi dönme, gitar teli titreşim yapar. Yuvarlanan bowling topu hem öteleme hem dönme hareketi yapar.",
+      "puanlama": [
+        {
+          "olcut": "Asansör kabininin hareketini öteleme olarak belirtiyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Vantilatör pervanesinin hareketini dönme olarak belirtiyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Gitar telinin hareketini titreşim olarak belirtiyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Bowling topunun öteleme ve dönme hareketlerini birlikte yaptığını belirtiyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    }
+  ]
+}

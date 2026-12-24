@@ -1,0 +1,333 @@
+{
+  "id": "g9-akiskanlar-basinc",
+  "title": "Basınç",
+  "reviewed": false,
+  "slides": [
+    {
+      "type": "title",
+      "title": "Basınç",
+      "subtitle": "Kuvvet hangi yüzeye dağılıyor?",
+      "image": "g9-akiskanlar-kar-raketi.jpg"
+    },
+    {
+      "type": "steps",
+      "title": "Neden batar, neden batmaz?",
+      "steps": [
+        "Botla yürüyen kişi kara gömülür.",
+        "Kar raketi takınca aynı kişi kar üstünde kalır: alan büyüdü.",
+        "Bilenmiş bıçak aynı kuvvetle kolayca keser: alan küçüldü."
+      ],
+      "webScene": {
+        "scene": "snowWalk",
+        "beats": [
+          {
+            "phase": "bot",
+            "caption": "Botla yürüyen kişi kara gömülür."
+          },
+          {
+            "phase": "raket",
+            "caption": "Kar raketi takınca aynı kişi kar üstünde kalır: alan büyüdü."
+          },
+          {
+            "phase": "bicak",
+            "caption": "Bilenmiş bıçak aynı kuvvetle kolayca keser: alan küçüldü."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: ağırlık, alan ve birimler",
+      "recallFrom": [
+        "g9-kuvvet-ve-hareket-temel-ve-turetilmis-nicelikler",
+        "g9-kuvvet-ve-hareket-dogadaki-temel-kuvvetler"
+      ],
+      "steps": [
+        "Ağırlığımız Dünya'nın kütle çekim kuvvetinden gelir; ağırlık bir kuvvettir, birimi newton (N).",
+        "Alan türetilmiş bir niceliktir: uzunluk · uzunluk → m².",
+        "Ön ek birimin büyüklüğünü değiştirir: 1 cm = 0,01 m, 1 mm = 0,001 m."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Temel kavramlar",
+      "steps": [
+        "**Kuvvet:** İtme ya da çekme etkisi; birimi newton (N).",
+        "**Basınca neden olan kuvvet (*F*):** Yüzeye dik kuvvet; başka düşey kuvvet yoksa yatay zemindeki cisimde ağırlığa eşittir.",
+        "**Yüzey alanı (*A*):** Kuvvetin dağıldığı temas yüzeyinin büyüklüğü; birimi m².",
+        "**Basınç (*P*):** Birim yüzeye dik olarak etki eden kuvvet.",
+        "**Pascal (Pa):** Basınç birimi; 1 m² yüzeye dik etki eden 1 N kuvvetin oluşturduğu basınç."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Basınç neye bağlı?",
+      "steps": [
+        "Alan sabitken kuvvet artarsa sünger daha çok çöker.",
+        "Kuvvet sabitken alan küçülürse sünger daha çok çöker.",
+        "Kuvvetin alana oranı aynıysa çökme de aynıdır."
+      ],
+      "webScene": {
+        "scene": "spongePress",
+        "beats": [
+          {
+            "phase": "kuvvet",
+            "caption": "Alan sabitken kuvvet artarsa sünger daha çok çöker."
+          },
+          {
+            "phase": "alan",
+            "caption": "Kuvvet sabitken alan küçülürse sünger daha çok çöker."
+          },
+          {
+            "phase": "oran",
+            "caption": "Kuvvetin alana oranı aynıysa çökme de aynıdır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "formula",
+      "title": "Basınç",
+      "formula": "*P* = *F* / *A*",
+      "notes": [
+        "*P*: basınç (Pa, pascal)",
+        "*F*: basınca neden olan (yüzeye dik) kuvvet (N)",
+        "*A*: yüzey alanı (m²)",
+        "1 Pa = 1 N/m²",
+        "Alan sabitken basınç kuvvetle doğru, kuvvet sabitken yüzey alanıyla ters orantılıdır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Basınç grafikleri",
+      "steps": [
+        "Alan sabitken basınç kuvvetle doğru orantılıdır.",
+        "Kuvvet sabitken basınç alanla ters orantılıdır."
+      ],
+      "webScene": {
+        "scene": "pressureCurves",
+        "beats": [
+          {
+            "phase": "kuvvet",
+            "caption": "Alan sabitken basınç kuvvetle doğru orantılıdır."
+          },
+          {
+            "phase": "alan",
+            "caption": "Kuvvet sabitken basınç alanla ters orantılıdır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Bloğu çevir, üst üste koy",
+      "steps": [
+        "20 N ağırlık 0,02 m² tabana binerse basınç 1000 Pa olur.",
+        "Dik çevirince taban yarıya iner, basınç 2 katına çıkar.",
+        "Üst üste koyunca ağırlık 2 katına çıkar, basınç da 2 katına çıkar."
+      ],
+      "webScene": {
+        "scene": "blockStack",
+        "beats": [
+          {
+            "phase": "yatik",
+            "caption": "20 N ağırlık 0,02 m² tabana binerse basınç 1000 Pa olur."
+          },
+          {
+            "phase": "dik",
+            "caption": "Dik çevirince taban yarıya iner, basınç 2 katına çıkar."
+          },
+          {
+            "phase": "ust",
+            "caption": "Üst üste koyunca ağırlık 2 katına çıkar, basınç da 2 katına çıkar."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Basıncı artırmak, azaltmak",
+      "steps": [
+        "Raptiye, çivi, bıçak: küçük alan, büyük basınç.",
+        "Geniş askı, palet, bina temeli: büyük alan, küçük basınç."
+      ],
+      "webScene": {
+        "scene": "pressDesign",
+        "beats": [
+          {
+            "phase": "artir",
+            "caption": "Raptiye, çivi, bıçak: küçük alan, büyük basınç."
+          },
+          {
+            "phase": "azalt",
+            "caption": "Geniş askı, palet, bina temeli: büyük alan, küçük basınç."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "imageText",
+      "title": "Palet mi, tekerlek mi?",
+      "image": "g9-akiskanlar-palet.jpg",
+      "body": "Fotoğraftaki paletli araç 1957'de Antarktika'da, Güney Kutbu'ndaki bir araştırma üssünde karda duruyor. Paletler aracın ağırlığını geniş bir yüzeye yayar; araç yumuşak karda batmadan ilerler.\n\nBina temelleri ve demiryolu traversleri de aynı fikirle çalışır: yük geniş bir alana dağıtılır, zemine yapılan basınç azalır."
+    },
+    {
+      "type": "steps",
+      "title": "Çivili yatak neden batmaz?",
+      "steps": [
+        "Tek çivide alan çok küçük: basınç balonu patlatır.",
+        "Ağırlık 1000 çiviye dağılınca her birine 0,6 N düşer."
+      ],
+      "webScene": {
+        "scene": "nailBed",
+        "beats": [
+          {
+            "phase": "tek",
+            "caption": "Tek çivide alan çok küçük: basınç balonu patlatır."
+          },
+          {
+            "phase": "cok",
+            "caption": "Ağırlık 1000 çiviye dağılınca her birine 0,6 N düşer."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: basıncı ayarla",
+      "lead": "Kuvveti ve alanı doğru seç.",
+      "steps": [
+        "**Artar mı, azalır mı?** Doğru yanıtı seçin.",
+        "**İnce buz:** buzu çatlatmayan en küçük tahtayı bulun.",
+        "**Süngeri bastır:** istenen basınca ulaşın."
+      ],
+      "webSim": {
+        "simulation": "pressureGame",
+        "start": {}
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Basınç, birim yüzeye dik etki eden kuvvettir: *P* = *F* / *A*.",
+        "Birimi pascaldır: 1 Pa = 1 N/m².",
+        "Alan sabitken basınç kuvvetle doğru orantılıdır.",
+        "Kuvvet sabitken basınç yüzey alanıyla ters orantılıdır.",
+        "Alanı küçültmek basıncı artırır (bıçak, çivi); büyütmek azaltır (kar raketi, palet).",
+        "Hesapta alanı m² cinsinden yazın: 1 cm² = 0,0001 m²."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "g9-akiskanlar-basinc-ornek-1",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Bahar, babaannesinin ekmek bıçağını kullanmadan önce bileme taşına sürttüğünü görüyor. Bilenmiş bıçak ekmeği ezmeden ve az kuvvetle kesiyor.",
+      "stem": "Bilemenin kesmeyi kolaylaştırmasının nedeni aşağıdakilerden hangisidir?",
+      "options": [
+        "Bıçağın ağırlığı artar; ekmeğe daha büyük kuvvet uygulanır.",
+        "Bıçağın ağzının yüzey alanı küçülür; aynı kuvvetle daha büyük basınç oluşur.",
+        "Bıçağın ağzının yüzey alanı büyür; kuvvet daha geniş yüzeye yayılır.",
+        "Basınç yalnızca kuvvete bağlı olduğundan bıçağın biçimi önemli değildir."
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Bileme bıçağın ağzını inceltir: temas yüzeyinin alanı küçülür.",
+        "*P* = *F* / *A*: kuvvet aynıyken alan küçülünce basınç artar.",
+        "Büyük basınç ekmeği ezmeden keser; bileme ağırlığı değiştirmez."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g9-akiskanlar-basinc-ornek-2",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Pınar, kütlesi 3 kg olan bir saksıyı balkondaki yatay rafa koyuyor. Saksının rafa değen tabanının alanı 150 cm²'dir.",
+      "stem": "Saksının rafa yaptığı basınç kaç Pa'dır?",
+      "options": [
+        "0,2",
+        "200",
+        "2000",
+        "20 000"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Ağırlık: *G* = 3 kg · 10 N/kg = 30 N",
+        "Alan: 150 cm² = 0,015 m²",
+        "*P* = 30 N / 0,015 m² = 2000 Pa"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g9-akiskanlar-basinc-ornek-3",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Koray, ağırlığı 20 N olan dikdörtgenler prizması biçimindeki bir tuğlanın kenarlarını 20 cm, 10 cm ve 5 cm olarak ölçüyor. Tuğlayı yatay zemine şekildeki üç farklı biçimde koyuyor.",
+      "stem": "Tuğlanın zemine yaptığı en küçük basınç kaç Pa'dır?",
+      "options": [
+        "1000",
+        "2000",
+        "4000",
+        "10 000"
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "Kuvvet (ağırlık) hep 20 N; basınç en büyük taban alanında en küçüktür.",
+        "En büyük taban 1. konumdadır: 20 cm × 10 cm = 200 cm² = 0,02 m²",
+        "*P* = 20 N / 0,02 m² = 1000 Pa"
+      ],
+      "difficulty": 2,
+      "image": "g9-akiskanlar-tugla.png"
+    },
+    {
+      "id": "g9-akiskanlar-basinc-ornek-4",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Lara'nın kütlesi 50 kg'dır; yürürken bir an ağırlığının yarısını alanı 1 cm² olan ince topuğuna veriyor. Hayvanat bahçesindeki 4000 kg kütleli fil ise dört ayağı üzerinde duruyor; her ayağının tabanı 0,1 m²'dir.",
+      "stem": "Lara'nın topuğunun zemine yaptığı basınç, filin zemine yaptığı basıncın kaç katıdır?",
+      "options": [
+        "0,04",
+        "6,25",
+        "25",
+        "50"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Fil: *G* = 40 000 N; toplam alan 4 · 0,1 m² = 0,4 m² → *P* = 100 000 Pa",
+        "Topuktaki kuvvet: Lara'nın ağırlığının yarısı, 500 N / 2 = 250 N",
+        "Topuk: *P* = 250 N / 0,0001 m² = 2 500 000 Pa",
+        "Oran: 2 500 000 Pa / 100 000 Pa = 25"
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "g9-akiskanlar-basinc-ornek-5",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Ufuk, kütlesi 40 kg olan bir sandığı yatay zemine koyuyor; sandığın zemine yaptığı basınç 800 Pa oluyor. Sonra sandığın üstüne kütlesi 20 kg olan bir kutu yerleştiriyor.",
+      "stem": "Sandığın zemine yaptığı basınç kaç Pa olur?",
+      "options": [
+        "400",
+        "800",
+        "1000",
+        "1200"
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "Sandığın tabanı: *A* = *F* / *P* = 400 N / 800 Pa = 0,5 m²",
+        "Yeni kuvvet: 400 N + 200 N = 600 N; taban alanı değişmez.",
+        "*P* = 600 N / 0,5 m² = 1200 Pa"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

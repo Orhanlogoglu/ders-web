@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 380" width="940" height="380" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="940" height="380" fill="#FFFFFF"/>
+<circle cx="140" cy="130" r="34" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<path d="M121.3,130 C130.7,105.7 135.3,105.7 140,130 S149.3,154.3 158.7,130" fill="none" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<path d="M248,74 A14,14 0 0 0 248,102 A14,14 0 0 0 248,130 A14,14 0 0 0 248,158 A14,14 0 0 0 248,186" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<path d="M352,74 A14,14 0 0 1 352,102 A14,14 0 0 1 352,130 A14,14 0 0 1 352,158 A14,14 0 0 1 352,186" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="294" y1="68" x2="294" y2="192" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="306" y1="68" x2="306" y2="192" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<path d="M548,74 A14,14 0 0 0 548,102 A14,14 0 0 0 548,130 A14,14 0 0 0 548,158 A14,14 0 0 0 548,186" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<path d="M652,74 A14,14 0 0 1 652,102 A14,14 0 0 1 652,130 A14,14 0 0 1 652,158 A14,14 0 0 1 652,186" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="594" y1="68" x2="594" y2="192" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="606" y1="68" x2="606" y2="192" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<path d="M140,96 L140,30 L248,30 L248,74" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M140,164 L140,230 L248,230 L248,186" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M352,74 L352,30 L548,30 L548,74" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M352,186 L352,230 L548,230 L548,186" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M652,74 L652,30 L790,30 L790,88" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M652,186 L652,230 L790,230 L790,172" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="772.0" y="88.0" width="36" height="84" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<text x="94" y="143" font-size="38" text-anchor="end" fill="#151B26"><tspan>25 V</tspan></text>
+<text x="832" y="143" font-size="38" text-anchor="start" fill="#151B26"><tspan>10 Ω</tspan></text>
+<text x="300" y="56" font-size="38" text-anchor="middle" fill="#151B26" font-weight="bold"><tspan>K</tspan></text>
+<text x="600" y="56" font-size="38" text-anchor="middle" fill="#151B26" font-weight="bold"><tspan>L</tspan></text>
+<text x="248" y="280" font-size="38" text-anchor="middle" fill="#151B26"><tspan>100</tspan></text>
+<text x="352" y="280" font-size="38" text-anchor="middle" fill="#151B26"><tspan>400</tspan></text>
+<text x="548" y="280" font-size="38" text-anchor="middle" fill="#151B26"><tspan>300</tspan></text>
+<text x="652" y="280" font-size="38" text-anchor="middle" fill="#151B26"><tspan>150</tspan></text>
+<text x="10" y="334" font-size="38" text-anchor="start" fill="#151B26"><tspan>Bobinlerin altındaki sayılar sarım sayısıdır.</tspan></text>
+</svg>

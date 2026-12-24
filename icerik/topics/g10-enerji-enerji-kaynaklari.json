@@ -1,0 +1,515 @@
+{
+  "id": "g10-enerji-enerji-kaynaklari",
+  "title": "Enerji Kaynakları",
+  "reviewed": false,
+  "slides": [
+    {
+      "type": "title",
+      "title": "Enerji Kaynakları",
+      "subtitle": "Yenilenebilen ve yenilenemeyen kaynaklar",
+      "image": "g10-enerji-ruzgar.jpg"
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: enerji biçimleri ve dönüşüm",
+      "recallFrom": [
+        "g10-enerji-enerji-bicimleri",
+        "g10-enerji-mekanik-enerji"
+      ],
+      "steps": [
+        "Başlıca enerji biçimleri: mekanik (kinetik + potansiyel), kimyasal, nükleer, ısı, ışık, ses, elektrik.",
+        "Enerji yoktan var olmaz, yok olmaz; yalnızca biçim değiştirir.",
+        "Yükseklik azalırken çekim potansiyel enerjisi kinetik enerjiye dönüşür."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "İki büyük grup",
+      "steps": [
+        "**Yenilenebilen kaynaklar:** Doğada sürekli yenilenir. Güneş, rüzgâr, akarsu, jeotermal, biyokütle, dalga.",
+        "**Yenilenemeyen kaynaklar:** Doğada sınırlı miktarda bulunur, kullandıkça azalır. Fosil yakıtlar ve uranyum.",
+        "**Fosil yakıtlar:** Kömür, petrol ve doğal gaz; canlı kalıntılarından milyonlarca yılda oluşmuştur.",
+        "**Kaynak seçimi:** Maliyet, süreklilik, çevreye etkisi ve ülkenin olanakları birlikte düşünülür."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Güneş",
+      "image": "g10-enerji-gunes-santrali.jpg",
+      "body": "Güneş panelleri ışık enerjisini doğrudan elektrik enerjisine dönüştürür. Yakıt gerekmez, çalışırken gaz salınmaz.\n\nTürkiye'nin güney bölgeleri bol güneş alır; aynı panel buralarda bir yılda daha çok elektrik üretir.\n\nGece ve bulutlu havada üretim düşer; geceleri pillerde depolanan enerji ya da şebeke kullanılır."
+    },
+    {
+      "type": "imageText",
+      "title": "Rüzgâr",
+      "image": "g10-enerji-ruzgar.jpg",
+      "body": "Rüzgârın kinetik enerjisi türbin kanatlarını döndürür; jeneratör bu hareketi elektrik enerjisine dönüştürür. Fotoğraf: Çanakkale'de, Ege kıyısında bir rüzgâr santrali.\n\nYakıt gerektirmez, sera gazı salmaz; ama rüzgâr her zaman aynı hızda esmez ve türbinler ancak rüzgârlı yerlere kurulabilir."
+    },
+    {
+      "type": "imageText",
+      "title": "Akarsu: hidroelektrik",
+      "image": "g10-enerji-ataturk-baraji.jpg",
+      "body": "Baraj gölündeki suyun çekim potansiyel enerjisi, su türbinlere inerken kinetik enerjiye, jeneratörde elektrik enerjisine dönüşür.\n\nFırat Nehri üzerindeki Atatürk Barajı Türkiye'nin en büyük barajlarındandır. Barajlar akarsu ekosistemini ve çevredeki yerleşimi de etkiler."
+    },
+    {
+      "type": "imageText",
+      "title": "Jeotermal",
+      "image": "g10-enerji-jeotermal.jpg",
+      "body": "Yer altındaki sıcak su ve buharın enerjisi elektrik üretiminde ve ısıtmada kullanılır.\n\nFotoğraf: Kızıldere'deki jeotermal santral tesisleri (Denizli–Aydın). Türkiye'nin ilk jeotermal elektrik santrali Kızıldere'de kurulmuştur."
+    },
+    {
+      "type": "imageText",
+      "title": "Kömür: termik santral",
+      "image": "g10-enerji-termik.jpg",
+      "body": "Kömürdeki kimyasal enerji yakılarak ısıya dönüştürülür; ısı suyu buhara çevirir, buhar türbini döndürür, jeneratör elektrik üretir.\n\nİstenen anda kesintisiz üretim yapılabilir; ama kaynak tükenir, yanma sırasında karbondioksit ve kirletici gazlar açığa çıkar.\n\nFotoğraf: yerli linyitle çalışan Afşin-Elbistan santrallerinden biri. Kulelerden çıkan beyaz bulut yoğuşmuş su buharıdır (su damlacıkları); karbondioksit görünmez."
+    },
+    {
+      "type": "steps",
+      "title": "Santraller elektriği nasıl üretir?",
+      "steps": [
+        "Rüzgâr kanatları, kanatlar jeneratörü döndürür.",
+        "Yüksekteki su inerken hızlanır ve türbini döndürür.",
+        "Kömürün ısısı suyu buharlaştırır; buhar türbini döndürür.",
+        "Isı bu kez uranyum çekirdeklerinin bölünmesinden gelir.",
+        "Güneş panelinde türbin yoktur: ışık doğrudan elektriğe dönüşür."
+      ],
+      "webScene": {
+        "scene": "powerPlants",
+        "beats": [
+          {
+            "phase": "ruzgar",
+            "caption": "Rüzgâr kanatları, kanatlar jeneratörü döndürür."
+          },
+          {
+            "phase": "su",
+            "caption": "Yüksekteki su inerken hızlanır ve türbini döndürür."
+          },
+          {
+            "phase": "termik",
+            "caption": "Kömürün ısısı suyu buharlaştırır; buhar türbini döndürür."
+          },
+          {
+            "phase": "nukleer",
+            "caption": "Isı bu kez uranyum çekirdeklerinin bölünmesinden gelir."
+          },
+          {
+            "phase": "gunes",
+            "caption": "Güneş panelinde türbin yoktur: ışık doğrudan elektriğe dönüşür."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Rüzgârın hızı neden bu kadar önemli?",
+      "steps": [
+        "Rüzgâr 2 kat hızlı eserse türbinin gücü yaklaşık 8 katına çıkar.",
+        "Türbin 3 m/s dolayında üretime başlar, tam güce ulaşır, fırtınada durdurulur."
+      ],
+      "webScene": {
+        "scene": "windPower",
+        "beats": [
+          {
+            "phase": "kup",
+            "caption": "Rüzgâr 2 kat hızlı eserse türbinin gücü yaklaşık 8 katına çıkar."
+          },
+          {
+            "phase": "egri",
+            "caption": "Türbin 3 m/s dolayında üretime başlar, tam güce ulaşır, fırtınada durdurulur."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "comparison",
+      "title": "Enerji kaynaklarını karşılaştıralım",
+      "columns": [
+        "Kaynak grubu",
+        "Üstün yanı",
+        "Sınırlılığı",
+        "Örnek"
+      ],
+      "rows": [
+        [
+          "Yenilenebilen",
+          "Tükenmez, çoğunda sera gazı salımı çok az",
+          "Hava ve mevsime bağlı olabilir; ilk kurulum maliyeti",
+          "Güneş, rüzgâr, akarsu, jeotermal"
+        ],
+        [
+          "Fosil yakıtlar",
+          "İstenen anda yüksek güçte kesintisiz üretim",
+          "Tükenir; yanarken CO₂ ve kirletici gaz salar",
+          "Kömür, petrol, doğal gaz"
+        ],
+        [
+          "Nükleer",
+          "Çalışırken sera gazı salmaz, kesintisiz üretim",
+          "Radyoaktif atık saklama ve yüksek güvenlik gerektirir",
+          "Uranyum"
+        ]
+      ],
+      "note": "Kaynak seçiminde süreklilik, maliyet, çevreye etkisi ve yerli kaynak birlikte tartılır."
+    },
+    {
+      "type": "steps",
+      "title": "Sera etkisi ve küresel ısınma",
+      "steps": [
+        "Sera gazları Dünya'nın yaydığı ısının bir kısmını tutar; bu doğal bir olaydır.",
+        "Fosil yakıtların yanması bu gazları artırır: daha çok ısı tutulur, ortalama sıcaklık yükselir."
+      ],
+      "webScene": {
+        "scene": "sunTrap",
+        "beats": [
+          {
+            "phase": "dogal",
+            "caption": "Sera gazları Dünya'nın yaydığı ısının bir kısmını tutar; bu doğal bir olaydır."
+          },
+          {
+            "phase": "artan",
+            "caption": "Fosil yakıtların yanması bu gazları artırır: daha çok ısı tutulur, ortalama sıcaklık yükselir."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: güç ve harcanan enerji",
+      "recallFrom": [
+        "g10-enerji-is-enerji-ve-guc"
+      ],
+      "steps": [
+        "Güç, birim zamanda yapılan iş ya da aktarılan enerjidir; birimi watt (W).",
+        "Bir cihazın harcadığı enerji: *W* = *P*·Δ*t*; güç ve çalışma süresi arttıkça artar.",
+        "Süreyi saniyeye çevirin: 1 dk = 60 s, 1 sa = 3600 s."
+      ]
+    },
+    {
+      "type": "comparison",
+      "title": "Aydınlatma: akkor, tasarruflu ve LED",
+      "subtitle": "Aynı parlaklıkta ışık veren üç ampulü karşılaştıralım.",
+      "columns": [
+        "Ampul türü",
+        "Yaklaşık güç",
+        "Öne çıkan özelliği",
+        "Dikkat"
+      ],
+      "rows": [
+        [
+          "Akkor",
+          "60 W",
+          "Tel ısınarak ışık verir; enerjinin çoğu ısıya gider",
+          "En çok elektrik harcar"
+        ],
+        [
+          "Tasarruflu (CFL)",
+          "15 W",
+          "Akkordan çok daha az enerji harcar",
+          "Az miktarda cıva içerir, çöpe atılmaz"
+        ],
+        [
+          "LED",
+          "10 W",
+          "En az ısınan ve en uzun ömürlü seçenek",
+          "Akkorun yaklaşık altıda biri kadar enerji harcar"
+        ]
+      ],
+      "note": "Aynı ışığı veren LED ampul, 60 W'lık akkor ampule göre her saatte büyük tasarruf sağlar."
+    },
+    {
+      "type": "steps",
+      "title": "Aynı ışık, farklı enerji",
+      "steps": [
+        "60 dk'da akkor 216 kJ, tasarruflu 54 kJ, LED 36 kJ harcar.",
+        "Akkor yerine LED kullanmak her saat 180 kJ kazandırır."
+      ],
+      "webScene": {
+        "scene": "bulbRace",
+        "beats": [
+          {
+            "phase": "sure",
+            "caption": "60 dk'da akkor 216 kJ, tasarruflu 54 kJ, LED 36 kJ harcar."
+          },
+          {
+            "phase": "fark",
+            "caption": "Akkor yerine LED kullanmak her saat 180 kJ kazandırır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Vampir cihazlar ve enerji etiketi",
+      "steps": [
+        "**Vampir cihaz:** Kapalı görünse de fişte takılı kaldıkça güç çekmeyi sürdüren cihaz (televizyon, şarj aleti).",
+        "**Çözüm:** Kullanılmayan cihazı fişten çekin ya da anahtarlı uzatma kablosuyla tamamen kapatın.",
+        "**Enerji etiketi:** Cihazın verimlilik sınıfını harfle (A en verimli) ve yıllık enerji tüketimini gösterir.",
+        "**Cihaz alırken:** Aynı işi gören cihazlardan verimlilik sınıfı yüksek olanı seçin.",
+        "**Millî servet:** Tasarruf, aile bütçesini ve ülkenin dışarıdan aldığı yakıta ödediği parayı korur."
+      ]
+    },
+    {
+      "type": "formula",
+      "beyondProgram": true,
+      "title": "Elektrik faturasındaki birim",
+      "formula": "*W* = *P*·Δ*t*",
+      "notes": [
+        "1 kWh: 1 kW gücündeki bir cihazın 1 sa çalışınca harcadığı enerji",
+        "1 kWh = 1000 W · 3600 s = 3 600 000 J",
+        "Elektrik sayacı ve fatura, harcanan enerjiyi kWh ile ölçer."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Elektrik sayacı ne sayar?",
+      "steps": [
+        "2 kW'lık ısıtıcı 15 dk'da 0,5 kWh harcar.",
+        "1 kWh ile LED ampul 100 sa, ısıtıcı yalnızca 0,5 sa çalışır."
+      ],
+      "webScene": {
+        "scene": "kettleMeter",
+        "beats": [
+          {
+            "phase": "sayac",
+            "caption": "2 kW'lık ısıtıcı 15 dk'da 0,5 kWh harcar."
+          },
+          {
+            "phase": "bir",
+            "caption": "1 kWh ile LED ampul 100 sa, ısıtıcı yalnızca 0,5 sa çalışır."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Güneşli evin bir günü",
+      "steps": [
+        "Gündüz panel evin ihtiyacından çoğunu üretir; fazlası pilde birikir.",
+        "Gece üretim yoktur; ev pilden ya da şebekeden beslenir."
+      ],
+      "webScene": {
+        "scene": "solarRoof",
+        "beats": [
+          {
+            "phase": "gunduz",
+            "caption": "Gündüz panel evin ihtiyacından çoğunu üretir; fazlası pilde birikir."
+          },
+          {
+            "phase": "gece",
+            "caption": "Gece üretim yoktur; ev pilden ya da şebekeden beslenir."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: enerji planı",
+      "lead": "Hesapla, ayarla, dene.",
+      "steps": [
+        "**LED:** hedef tasarruf için kaç ampul değişmeli?",
+        "**Sayaç** (ek bilgi): ısıtıcı kaç dakika çalışmalı?",
+        "**Güneş çatısı** (ek bilgi): eve kaç panel yeter?",
+        "**Şehir:** güneş ve rüzgârın açığını barajla kapatın."
+      ],
+      "webSim": {
+        "simulation": "energyPlanGame",
+        "start": {}
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Yenilenebilen kaynaklar: Güneş, rüzgâr, akarsu, jeotermal, biyokütle, dalga.",
+        "Yenilenemeyen kaynaklar: fosil yakıtlar (kömür, petrol, doğal gaz) ve uranyum.",
+        "Her kaynağın avantajı ve dezavantajı vardır; seçimde süreklilik, maliyet ve çevreye etkisi tartılır.",
+        "Fosil yakıtların yanmasıyla artan karbondioksit küresel ısınmaya yol açar.",
+        "Aynı ışığı veren LED, akkor ampulden çok daha az enerji harcar: *W* = *P*·Δ*t*.",
+        "Bekleme konumundaki cihazları kapatmak ve enerji etiketine bakmak tasarruf sağlar."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "ek-1",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Bir belediye, ilçenin elektriğini karşılamak için kullandıkça tükenmeyen bir kaynakla çalışan santral kurmak istiyor.",
+      "stem": "Aşağıdakilerden hangisi yenilenebilen bir enerji kaynağıdır?",
+      "options": [
+        "Kömür",
+        "Doğal gaz",
+        "Petrol",
+        "Jeotermal",
+        "Uranyum"
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "Kömür, doğal gaz ve petrol fosil yakıtlardır; oluşmaları milyonlarca yıl sürer.",
+        "Uranyum nükleer yakıttır; o da kullandıkça azalır.",
+        "Yer altındaki ısı sürekli yenilenir: jeotermal yenilenebilen bir kaynaktır."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "ek-2",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Bir adadaki rüzgâr santralinde türbinler, adada sık ve güçlü esen rüzgârla elektrik üretiyor.",
+      "stem": "Rüzgâr santrallerinin avantajı hangisidir?",
+      "options": [
+        "Yakıt gerektirmez",
+        "Her zaman aynı güçte üretim yapar",
+        "Her yere kurulabilir",
+        "Rüzgârsız havada da üretim yapar",
+        "Hiç bakım gerektirmez"
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "Rüzgârın hızı değişir; üretim de değişir.",
+        "Türbinler ancak rüzgârlı yerlere kurulabilir ve bakım ister.",
+        "Rüzgâr ücretsiz ve tükenmez bir kaynaktır: santral yakıt gerektirmez."
+      ],
+      "difficulty": 1,
+      "image": "g10-enerji-ruzgar.jpg"
+    },
+    {
+      "id": "ek-3",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Kahramanmaraş'taki Afşin-Elbistan santralleri, bölgeden çıkarılan linyit kömürünü yakarak elektrik üretiyor.",
+      "stem": "Kömürle çalışan termik santrallerin dezavantajı hangisidir?",
+      "options": [
+        "Gece üretim yapamaz",
+        "Rüzgâr olmadan çalışmaz",
+        "Kaynağı tükenir ve havaya karbondioksit salınır",
+        "Yalnızca akarsu kenarına kurulabilir",
+        "Elektrik üretemez, yalnızca ısıtma yapar"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Termik santral gece gündüz çalışabilir; rüzgâra bağlı değildir.",
+        "Kömür yenilenemeyen bir kaynaktır; kullandıkça azalır.",
+        "Yanma sırasında karbondioksit ve kirletici gazlar açığa çıkar."
+      ],
+      "difficulty": 1,
+      "image": "g10-enerji-termik.jpg"
+    },
+    {
+      "id": "ek-4",
+      "kind": "original",
+      "source": "Özgün (çıkmış soru tarzında)",
+      "story": "I. Güneş\nII. Doğal gaz\nIII. Biyokütle\nIV. Akarsu",
+      "stem": "Bunlardan hangileri yenilenebilen enerji kaynağıdır?",
+      "options": [
+        "Yalnız I",
+        "I ve IV",
+        "II ve III",
+        "I, II ve IV",
+        "I, III ve IV"
+      ],
+      "answerIndex": 4,
+      "solutionSteps": [
+        "I. Güneş: sürekli yenilenir. Yenilenebilen.",
+        "II. Doğal gaz: fosil yakıt. Yenilenemeyen.",
+        "III. Biyokütle (bitki ve hayvan atıkları): yeniden üretilebilir. Yenilenebilen.",
+        "IV. Akarsu: su döngüsüyle yenilenir. Yenilenebilen.",
+        "Cevap: I, III ve IV"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "ek-5",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Tarık'ın ailesi yeni bir buzdolabı alacak. Mağazada aynı büyüklükteki iki buzdolabının enerji etiketlerini karşılaştırıyorlar. K buzdolabının verimlilik sınıfı A, L'ninki D; L biraz daha ucuz.",
+      "stem": "Tarık'ın ailesine yapılabilecek en uygun öneri hangisidir?",
+      "options": [
+        "L'yi alsınlar; ucuz olan cihaz her zaman daha az enerji harcar.",
+        "K'yi alsınlar; yıllar boyunca daha az enerji harcar, aile bütçesi ve çevre için daha iyidir.",
+        "Hangisini aldıkları fark etmez; aynı büyüklükteki cihazlar aynı enerjiyi harcar.",
+        "L'yi alsınlar; sınıf harfi alfabede ilerledikçe cihaz daha az güç çeker.",
+        "Etikete bakmasınlar; etiket yalnızca cihazın boyutlarını gösterir."
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Enerji etiketi cihazın verimlilik sınıfını ve yıllık enerji tüketimini gösterir; A en verimli sınıftır.",
+        "Buzdolabı yıl boyunca fişte takılı çalışır; küçük bir güç farkı bile bir yılda büyük enerji farkı yapar.",
+        "K daha az enerji harcar: fatura düşer, santrallerin üretmesi gereken enerji azalır.",
+        "Cevap: K'yi almaları önerilir."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "ek-6",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Bir evin çatısındaki güneş panellerinin (anma gücü 4 kW) bir yaz günündeki gücü grafikteki gibi basitleştirilmiştir.",
+      "stem": "Paneller bu günde kaç kWh elektrik enerjisi üretir?",
+      "options": [
+        "12",
+        "18",
+        "24",
+        "36",
+        "48"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Enerji, güç–zaman grafiğinin altındaki alandır: *W* = *P*·Δ*t*.",
+        "Saat 6–10 arası üçgen: ½ · 4 sa · 3 kW = 6 kWh",
+        "Saat 10–14 arası dikdörtgen: 4 sa · 3 kW = 12 kWh",
+        "Saat 14–18 arası üçgen: ½ · 4 sa · 3 kW = 6 kWh",
+        "Toplam: 6 + 12 + 6 = 24 kWh"
+      ],
+      "difficulty": 2,
+      "graph": {
+        "kind": "line",
+        "xLabel": "Saat (sa)",
+        "yLabel": "Güç (kW)",
+        "series": [
+          {
+            "name": "*P*",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                6,
+                0
+              ],
+              [
+                10,
+                3
+              ],
+              [
+                14,
+                3
+              ],
+              [
+                18,
+                0
+              ],
+              [
+                24,
+                0
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false,
+        "xStep": 6,
+        "note": "Örnek veri (gerçek ölçüm değildir)."
+      },
+      "beyondProgram": true
+    }
+  ]
+}

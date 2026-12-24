@@ -1,0 +1,494 @@
+{
+  "id": "g9-kuvvet-ve-hareket-dogadaki-temel-kuvvetler",
+  "title": "Doğadaki Temel Kuvvetler",
+  "reviewed": false,
+  "exemptions": {
+    "graph": "Programda (FİZ.9.2.5) dört temel kuvvet görsellerle ve matematiksel model kullanılmadan karşılaştırılır; veri ya da grafik etkinliği yok."
+  },
+  "slides": [
+    {
+      "type": "title",
+      "title": "Doğadaki Temel Kuvvetler",
+      "subtitle": "Evrendeki bütün etkileşimlerin ardındaki dört kuvvet",
+      "image": "g9-kuvvet-ve-hareket-gunes.jpg"
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: kuvvet ne yapar?",
+      "steps": [
+        "Kuvvet cismi harekete geçirir, hızlandırır, yavaşlatır, durdurur.",
+        "Hareketin yönünü değiştirir.",
+        "Cismin biçimini değiştirir."
+      ],
+      "webScene": {
+        "scene": "forceEffects",
+        "beats": [
+          {
+            "phase": "hiz",
+            "caption": "Kuvvet cismi harekete geçirir, hızlandırır, yavaşlatır, durdurur."
+          },
+          {
+            "phase": "yon",
+            "caption": "Hareketin yönünü değiştirir."
+          },
+          {
+            "phase": "bicim",
+            "caption": "Cismin biçimini değiştirir."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Dokunarak ya da dokunmadan",
+      "steps": [
+        "İtme, çekme ve sürtünme dokunarak etki eder.",
+        "Dünya, elmaya dokunmadan onu çeker.",
+        "Yüklü balon kâğıtları dokunmadan çeker.",
+        "Mıknatıs, ataşı kartonun arkasından çeker."
+      ],
+      "webScene": {
+        "scene": "touchForces",
+        "beats": [
+          {
+            "phase": "temas",
+            "caption": "İtme, çekme ve sürtünme dokunarak etki eder."
+          },
+          {
+            "phase": "elma",
+            "caption": "Dünya, elmaya dokunmadan onu çeker."
+          },
+          {
+            "phase": "balon",
+            "caption": "Yüklü balon kâğıtları dokunmadan çeker."
+          },
+          {
+            "phase": "miknatis",
+            "caption": "Mıknatıs, ataşı kartonun arkasından çeker."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Dört temel kuvvet",
+      "steps": [
+        "**Kütle çekim kuvveti:** Kütlesi olan bütün cisimler arasındaki çekim.",
+        "**Elektromanyetik kuvvet:** Elektrik yüklü parçacıklar arasındaki çekme ya da itme; mıknatıslık da buna dâhildir.",
+        "**Güçlü nükleer kuvvet:** Atom çekirdeğindeki proton ve nötronları bir arada tutan kuvvet.",
+        "**Zayıf nükleer kuvvet:** Bazı radyoaktif dönüşümlerde parçacığın türünü değiştiren kuvvet.",
+        "**Ortak nokta:** Doğada gözlenen her kuvvet bu dördünden biridir ya da onlardan kaynaklanır."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Kütle çekim kuvveti",
+      "image": "g9-kuvvet-ve-hareket-dunya-ay.jpg",
+      "body": "Kütlesi olan her cisim diğerini çeker; kütle çekim kuvveti hiçbir zaman itmez.\n\nMenzili sonsuzdur ama dört kuvvetin en zayıfıdır: iki öğrenci arasındaki çekimi hissetmeyiz. Kütle Dünya kadar büyük olunca etkisi belirginleşir; ağırlığımız buradan gelir.\n\nAy'ı Dünya'nın, Dünya'yı Güneş'in çevresindeki yörüngede tutan kuvvet kütle çekimdir."
+    },
+    {
+      "type": "steps",
+      "title": "Her kütle çeker",
+      "steps": [
+        "İki öğrenci arasındaki çekim hissedilmeyecek kadar küçüktür.",
+        "Dünya'nın kütlesi çok büyük olduğundan ağırlığımızı hissederiz.",
+        "Ay'ı Dünya'nın çevresinde tutan da kütle çekimdir."
+      ],
+      "webScene": {
+        "scene": "gravityEverywhere",
+        "beats": [
+          {
+            "phase": "ogrenci",
+            "caption": "İki öğrenci arasındaki çekim hissedilmeyecek kadar küçüktür."
+          },
+          {
+            "phase": "dunya",
+            "caption": "Dünya'nın kütlesi çok büyük olduğundan ağırlığımızı hissederiz."
+          },
+          {
+            "phase": "yorunge",
+            "caption": "Ay'ı Dünya'nın çevresinde tutan da kütle çekimdir."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "imageText",
+      "title": "Elektromanyetik kuvvet",
+      "image": "g9-kuvvet-ve-hareket-pusula.jpg",
+      "body": "Aynı cins yükler birbirini iter, zıt cins yükler çeker. Menzili sonsuzdur. Mıknatısların etkisi de bu kuvvetin bir parçasıdır.\n\n1860'larda James Clerk Maxwell elektrik ve manyetizmayı tek bir kuramda birleştirdi; pusula iğnesini döndüren de, balonun saça yapışmasını sağlayan da aynı kuvvettir."
+    },
+    {
+      "type": "steps",
+      "title": "Yükler iter ve çeker",
+      "steps": [
+        "Aynı cins yükler birbirini iter.",
+        "Zıt cins yükler birbirini çeker.",
+        "Masanın kitabı itmesi ve sürtünme de elektromanyetik kökenlidir."
+      ],
+      "webScene": {
+        "scene": "chargesForces",
+        "beats": [
+          {
+            "phase": "itme",
+            "caption": "Aynı cins yükler birbirini iter."
+          },
+          {
+            "phase": "cekme",
+            "caption": "Zıt cins yükler birbirini çeker."
+          },
+          {
+            "phase": "temas",
+            "caption": "Masanın kitabı itmesi ve sürtünme de elektromanyetik kökenlidir."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Güçlü nükleer kuvvet",
+      "steps": [
+        "Protonlar birbirini iter; çekirdeğin dağılması beklenirdi.",
+        "Güçlü nükleer kuvvet proton ve nötronları bir arada tutar.",
+        "Menzili yaklaşık bir çekirdek boyudur."
+      ],
+      "webScene": {
+        "scene": "strongForce",
+        "beats": [
+          {
+            "phase": "itme",
+            "caption": "Protonlar birbirini iter; çekirdeğin dağılması beklenirdi."
+          },
+          {
+            "phase": "tutma",
+            "caption": "Güçlü nükleer kuvvet proton ve nötronları bir arada tutar."
+          },
+          {
+            "phase": "menzil",
+            "caption": "Menzili yaklaşık bir çekirdek boyudur."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Zayıf nükleer kuvvet",
+      "steps": [
+        "Bazı kararsız çekirdeklerde nötron protona dönüşür.",
+        "Güneş'te protonun nötrona dönüşmesi ilk adımdır."
+      ],
+      "webScene": {
+        "scene": "weakForce",
+        "beats": [
+          {
+            "phase": "donusum",
+            "caption": "Bazı kararsız çekirdeklerde nötron protona dönüşür."
+          },
+          {
+            "phase": "gunes",
+            "caption": "Güneş'te protonun nötrona dönüşmesi ilk adımdır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Hangi ölçekte hangi kuvvet baskın?",
+      "steps": [
+        "Çekirdekte güçlü nükleer kuvvet baskındır.",
+        "Atom ve moleküllerde elektromanyetik kuvvet baskındır.",
+        "Dokunma ve sürtünme elektromanyetik, ağırlık kütle çekimdir.",
+        "Gezegen ve yıldızlarda kütle çekim baskındır."
+      ],
+      "webScene": {
+        "scene": "forceScales",
+        "beats": [
+          {
+            "phase": "cekirdek",
+            "caption": "Çekirdekte güçlü nükleer kuvvet baskındır."
+          },
+          {
+            "phase": "atom",
+            "caption": "Atom ve moleküllerde elektromanyetik kuvvet baskındır."
+          },
+          {
+            "phase": "gunluk",
+            "caption": "Dokunma ve sürtünme elektromanyetik, ağırlık kütle çekimdir."
+          },
+          {
+            "phase": "gezegen",
+            "caption": "Gezegen ve yıldızlarda kütle çekim baskındır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Dört kuvvetin karşılaştırması",
+      "steps": [
+        "Her kuvvet başka bir özelliğe etki eder.",
+        "Kütle çekim ve elektromanyetik kuvvetin menzili sonsuzdur.",
+        "En güçlüsü güçlü nükleer, en zayıfı kütle çekimdir."
+      ],
+      "webScene": {
+        "scene": "fourForces",
+        "beats": [
+          {
+            "phase": "etki",
+            "caption": "Her kuvvet başka bir özelliğe etki eder."
+          },
+          {
+            "phase": "menzil",
+            "caption": "Kütle çekim ve elektromanyetik kuvvetin menzili sonsuzdur."
+          },
+          {
+            "phase": "siddet",
+            "caption": "En güçlüsü güçlü nükleer, en zayıfı kütle çekimdir."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "formula",
+      "title": "Şiddet sıralaması",
+      "formula": "Güçlü nükleer > Elektromanyetik > Zayıf nükleer > Kütle çekim",
+      "notes": [
+        "Sıralama, çekirdek boyutundaki (yaklaşık 10⁻¹⁵ m) bir uzaklıkta bulunan iki parçacık, örneğin iki proton için yapılır.",
+        "Kütle çekim en zayıftır ama hep çeker; büyük kütlelerde etkileri toplanır.",
+        "Elektriksel çekme ve itmeler çoğu zaman dengelenir; büyük cisimler genellikle yüksüzdür.",
+        "Nükleer kuvvetlerin menzili çok kısadır; çekirdeğin dışında hissedilmez."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Benzerlikler ve farklılıklar",
+      "steps": [
+        "**Benzerlik:** Dördü de cisimler ya da parçacıklar arasındaki etkileşimdir.",
+        "**Benzerlik:** Kütle çekim ve elektromanyetik kuvvetin menzili sonsuzdur.",
+        "**Benzerlik:** İki nükleer kuvvetin menzili çok kısadır; atom çekirdeğinde etkilidir.",
+        "**Fark – yön:** Kütle çekim yalnızca çeker; elektromanyetik kuvvet çekebilir de itebilir de.",
+        "**Fark – şiddet:** Güçlü nükleer kuvvet en güçlü, kütle çekim kuvveti en zayıftır.",
+        "**Fark – kaynak:** Kütle çekim kütleye, elektromanyetik kuvvet elektrik yüküne bağlıdır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Güneş'te dört kuvvet birlikte",
+      "steps": [
+        "Kütle çekim Güneş'i bir arada tutar.",
+        "Elektromanyetik kuvvet protonları birbirinden iter.",
+        "Zayıf nükleer kuvvet bir protonu nötrona dönüştürür.",
+        "Güçlü nükleer kuvvet helyum çekirdeğini bağlar, enerji açığa çıkar."
+      ],
+      "webScene": {
+        "scene": "sunForces",
+        "beats": [
+          {
+            "phase": "cekim",
+            "caption": "Kütle çekim Güneş'i bir arada tutar."
+          },
+          {
+            "phase": "itme",
+            "caption": "Elektromanyetik kuvvet protonları birbirinden iter."
+          },
+          {
+            "phase": "zayif",
+            "caption": "Zayıf nükleer kuvvet bir protonu nötrona dönüştürür."
+          },
+          {
+            "phase": "guclu",
+            "caption": "Güçlü nükleer kuvvet helyum çekirdeğini bağlar, enerji açığa çıkar."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Ay'ı neden kütle çekim tutar?",
+      "steps": [
+        "Dünya ve Ay'da artı ve eksi yükler neredeyse eşittir; elektriksel etkiler dengelenir.",
+        "Kütle çekim hep çeker; her parçanın katkısı toplanır."
+      ],
+      "webScene": {
+        "scene": "neutralGiants",
+        "beats": [
+          {
+            "phase": "yuk",
+            "caption": "Dünya ve Ay'da artı ve eksi yükler neredeyse eşittir; elektriksel etkiler dengelenir."
+          },
+          {
+            "phase": "kutle",
+            "caption": "Kütle çekim hep çeker; her parçanın katkısı toplanır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Kütle çekim ne kadar zayıf?",
+      "steps": [
+        "İki proton elektriksel olarak iter, kütleleriyle çeker.",
+        "İtme, çekimin yaklaşık 10³⁶ katıdır."
+      ],
+      "webScene": {
+        "scene": "protonDuel",
+        "beats": [
+          {
+            "phase": "kuvvet",
+            "caption": "İki proton elektriksel olarak iter, kütleleriyle çeker."
+          },
+          {
+            "phase": "oran",
+            "caption": "İtme, çekimin yaklaşık 10³⁶ katıdır."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: dört kuvvet",
+      "lead": "Olayın ardındaki kuvveti bul.",
+      "steps": [
+        "**Kim yapıyor?** Baskın kuvveti seçin.",
+        "**Özelliğinden tanı:** anlatılan kuvveti bulun.",
+        "**Ay'da tart** (ek bilgi): çantanın Ay'daki ağırlığını bulun."
+      ],
+      "webSim": {
+        "simulation": "fourForcesGame",
+        "start": {}
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Doğadaki bütün kuvvetler dört temel kuvvete dayanır: kütle çekim, elektromanyetik, güçlü ve zayıf nükleer.",
+        "Kütle çekim kütlesi olan her şeye etki eder, yalnızca çeker, menzili sonsuzdur ve en zayıftır.",
+        "Elektromanyetik kuvvet yüklü parçacıklara etki eder; çeker ya da iter, menzili sonsuzdur.",
+        "Güçlü nükleer kuvvet çekirdeği bir arada tutar; en güçlüdür, menzili çekirdek boyu kadardır.",
+        "Zayıf nükleer kuvvet parçacık dönüşümlerini sağlar; menzili çekirdekten de kısadır.",
+        "Şiddet sırası: güçlü nükleer > elektromanyetik > zayıf nükleer > kütle çekim."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "g9-kuvvet-ve-hareket-dogadaki-temel-kuvvetler-ornek-1",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Kaya buzdolabının kapısına mıknatıslı bir süs yapıştırıyor. Süs, Dünya'nın çekimine rağmen kapıdan düşmüyor.",
+      "stem": "Süsü kapıda tutan temel kuvvet hangisidir?",
+      "options": [
+        "Kütle çekim kuvveti",
+        "Zayıf nükleer kuvvet",
+        "Elektromanyetik kuvvet",
+        "Güçlü nükleer kuvvet"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Mıknatıslık elektromanyetik kuvvetin bir parçasıdır; mıknatıs süsü kapıya bastırır.",
+        "Süsün kaymasını önleyen sürtünme de elektromanyetik kökenlidir.",
+        "Kütle çekim süsü aşağı çeker; nükleer kuvvetler çekirdek ölçeğinin dışında etkisizdir."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-dogadaki-temel-kuvvetler-ornek-2",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Yaren bir müzede, fosillerin yaşının karbon-14 yöntemiyle bulunduğunu öğreniyor. Karbon-14 çekirdeğindeki bir nötron zamanla protona dönüşür ve çekirdek azot-14 olur.",
+      "stem": "Bu dönüşümden sorumlu temel kuvvet hangisidir?",
+      "options": [
+        "Kütle çekim kuvveti",
+        "Elektromanyetik kuvvet",
+        "Güçlü nükleer kuvvet",
+        "Zayıf nükleer kuvvet"
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "Bir parçacığın başka bir parçacığa dönüşmesi zayıf nükleer kuvvetle olur.",
+        "Güçlü nükleer kuvvet çekirdeği bir arada tutar ama nötronu protona dönüştürmez.",
+        "Kütle çekim ve elektromanyetik kuvvet parçacığın türünü değiştirmez."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-dogadaki-temel-kuvvetler-ornek-3",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Lara deniz kenarında suyun gün içinde yükselip alçaldığını gözlüyor. Öğretmeni bu gelgit olayının en çok Ay'ın etkisiyle oluştuğunu söylüyor; Ay, Dünya'dan yaklaşık 384 000 km uzaktadır.",
+      "stem": "Gelgite yol açan temel kuvvet ve bu olayı açıklayan özelliği hangisidir?",
+      "options": [
+        "Elektromanyetik kuvvettir; yalnızca yüklü cisimlere etki eder.",
+        "Kütle çekim kuvvetidir; menzili sonsuz olduğundan uzaktaki Ay'dan bile etki eder.",
+        "Güçlü nükleer kuvvettir; en güçlü kuvvet olduğu için uzaktan etki eder.",
+        "Kütle çekim kuvvetidir; menzili kısa olduğundan yalnızca kıyıda etki eder."
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Ay ile Dünya'daki su arasındaki etkileşim kütle çekimdir.",
+        "Kütle çekimin menzili sonsuzdur; 384 000 km uzaklıktan da etki eder.",
+        "Güçlü nükleer kuvvetin menzili çekirdek boyu kadardır; Dünya–Ay ölçeğinde etkisizdir."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-dogadaki-temel-kuvvetler-ornek-4",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Ilgaz, çekirdekteki iki proton arasındaki güçlü nükleer kuvvet ile elektromanyetik kuvveti karşılaştıran üç yargı yazıyor. Öğretmeni yargıları gerekçeleriyle değerlendirmesini istiyor.",
+      "statements": [
+        "İki kuvvet de çekirdekteki protonlar arasında etki eder.",
+        "İki kuvvetin de menzili sonsuzdur.",
+        "Çekirdek içindeki uzaklıkta güçlü nükleer kuvvet, elektromanyetik kuvvetten büyüktür."
+      ],
+      "stem": "Buna göre, I, II ve III yargılarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "I. Doğru: protonlar hem yüklüdür hem de çekirdeğin yapı taşıdır; iki kuvvet de etki eder.",
+        "II. Yanlış: elektromanyetik kuvvetin menzili sonsuzdur ama güçlü nükleer kuvvetinki çekirdek boyu kadardır.",
+        "III. Doğru: çekirdekte güçlü nükleer çekme elektriksel itmeden büyüktür; çekirdek dağılmaz.",
+        "Doğru yargılar I ve III'tür."
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-dogadaki-temel-kuvvetler-ornek-5",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Göktuğ masada yan yana duran iki elmanın birbirine doğru hareket etmediğini, oysa ikisinin de daldan yere düştüğünü düşünüyor. Bunun nedenini arkadaşlarına açıklamak istiyor.",
+      "stem": "Göktuğ'un yapması gereken açıklama hangisidir?",
+      "options": [
+        "Kütle çekim kuvveti çok zayıftır; ancak Dünya gibi çok büyük kütlelerde belirgin olur.",
+        "İki elma arasında kütle çekim kuvveti yoktur.",
+        "Elmalar arasındaki kütle çekim kuvveti iticidir ve Dünya'nın çekimini dengeler.",
+        "Kütle çekim kuvvetinin menzili birkaç santimetredir."
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "İki elma arasında da kütle çekim vardır ama kütleleri küçük olduğu için çok zayıftır.",
+        "Dünya'nın kütlesi çok büyüktür; elmaları belirgin biçimde çeker.",
+        "Kütle çekim hiçbir zaman itmez ve menzili sonsuzdur."
+      ],
+      "difficulty": 2
+    }
+  ]
+}

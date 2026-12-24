@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 370" width="900" height="370" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="370" fill="#FFFFFF"/>
+<line x1="90" y1="95" x2="810" y2="95" stroke="#0066E6" stroke-width="6" stroke-dasharray="14 10"/>
+<polygon points="826,95 806,84 806,106" fill="#0066E6"/>
+<text x="450" y="62" font-size="38" text-anchor="middle" fill="#0066E6" font-weight="700" >Hava: 340 m/s</text>
+<rect x="90" y="140" width="720" height="62" fill="#676B71"/>
+<text x="450" y="184" font-size="38" text-anchor="middle" fill="#FFFFFF" font-weight="700" >Çelik ray: 5100 m/s</text>
+<line x1="90" y1="95" x2="90" y2="140" stroke="#4A5464" stroke-width="2" />
+<line x1="810" y1="95" x2="810" y2="140" stroke="#4A5464" stroke-width="2" />
+<circle cx="90" cy="171" r="14" fill="#CC1F3A"/><circle cx="810" cy="171" r="14" fill="#CC1F3A"/>
+<text x="90" y="252" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700" >K</text>
+<text x="810" y="252" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700" >L</text>
+<line x1="90" y1="290" x2="810" y2="290" stroke="#151B26" stroke-width="3" />
+<polygon points="90,290 106,281 106,299" fill="#151B26"/>
+<polygon points="810,290 794,281 794,299" fill="#151B26"/>
+<line x1="90" y1="274" x2="90" y2="306" stroke="#151B26" stroke-width="3" />
+<line x1="810" y1="274" x2="810" y2="306" stroke="#151B26" stroke-width="3" />
+<text x="450" y="345" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700" >2550 m</text>
+</svg>

@@ -1,0 +1,245 @@
+{
+  "id": "m12-integral-belirsiz",
+  "title": "Belirsiz İntegral",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Belirsiz İntegral",
+      "subtitle": "Ters türev alma, integral sabiti C ve değişken değiştirme"
+    },
+    {
+      "type": "imageText",
+      "title": "Belirsiz integral = ters türev",
+      "image": "m12-matematik-belirsiz-integral-aile.png",
+      "body": "Türevi *f*(*x*) olan tüm fonksiyonlar ailesine *f*(*x*)'in belirsiz integrali denir: ∫ *f*(*x*) d*x* = *F*(*x*) + *C*. Sabitin türevi 0 olduğundan sonuca her zaman integral sabiti *C* eklenir."
+    },
+    {
+      "type": "formula",
+      "title": "Temel belirsiz integral kuralı",
+      "formula": "∫ *x*ⁿ d*x* = *x*ⁿ⁺¹ / (*n* + 1) + *C*   (*n* ≠ −1)",
+      "notes": [
+        "d/d*x* (∫ *f*(*x*) d*x*) = *f*(*x*).",
+        "Değişken değiştirme (*u* = *g*(*x*)) bileşke ifadelerin integralini kolaylaştırır."
+      ]
+    },
+    {
+      "type": "quickCheck",
+      "title": "Hızlı yoklama: belirsiz integral",
+      "question": "∫ (3*x*² + 4*x*) d*x* integrali hangisidir?",
+      "options": [
+        "*x*³ + 2*x*² + *C*",
+        "6*x* + 4 + *C*",
+        "*x*³ + 4*x*² + *C*",
+        "3*x*³ + 2*x*² + *C*"
+      ],
+      "answerIndex": 0,
+      "explanation": "3·(*x*³/3) + 4·(*x*²/2) + *C* = *x*³ + 2*x*² + *C*."
+    },
+    {
+      "type": "steps",
+      "title": "Çözümlü örnek: değişken değiştirme yöntemi",
+      "lead": "∫ 2*x*·(*x*² + 3)⁴ d*x* belirsiz integralini değişken değiştirerek hesaplayınız.",
+      "leadKind": "question",
+      "steps": [
+        "*u* = *x*² + 3 diyelim ⇒ d*u* = 2*x* d*x*.",
+        "İntegral doğrudan ∫ *u*⁴ d*u* biçimine dönüşür.",
+        "Kuvvet kuralı: *u*⁵ / 5 + *c*.",
+        "*u* yerine *x*² + 3 yazalım: (*x*² + 3)⁵ / 5 + *c*."
+      ]
+    },
+    {
+      "type": "claimCheck",
+      "title": "Yanılgı avı: integral sabiti +c neden şarttır?",
+      "prompt": "Belirsiz integralin kurallarıyla ilgili iki önemli ifadeyi değerlendirelim.",
+      "items": [
+        {
+          "statement": "∫ (*x* · (*x* + 1)) d*x* integrali (∫ *x* d*x*) · (∫ (*x* + 1) d*x*) şeklinde ayrı ayrı hesaplanabilir.",
+          "verdict": "false",
+          "explanation": "İntegral çarpım üzerine dağılmaz! Önce *x*² + *x* olarak açılıp terim terim integre edilmelidir: *x*³/3 + *x*²/2 + *c*."
+        },
+        {
+          "statement": "Türevleri aynı olan iki fonksiyon yalnızca bir sabit (+*c*) kadar farklılaşır.",
+          "verdict": "true",
+          "explanation": "Sabit sayının türevi 0 olduğundan tüm ilkel fonksiyon ailesi *F*(*x*) + *c* ile temsil edilir."
+        }
+      ]
+    },
+    {
+      "type": "comparison",
+      "title": "Türev vs Belirsiz integral",
+      "columns": [
+        "İşlem",
+        "Kuvvet kuralı",
+        "Sabit etkisi"
+      ],
+      "rows": [
+        [
+          "Türev (d/d*x*)",
+          "*x*ⁿ → *n*·*x*^(*n*−1)",
+          "Sabit yok olur (0)"
+        ],
+        [
+          "Belirsiz integral (∫)",
+          "*x*ⁿ → *x*^(*n*+1)/(*n*+1) + *c* (*n* ≠ −1)",
+          "Bilinmeyen +*c* sabiti doğar"
+        ]
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "Grafik: ∫ 2*x* d*x* = *x*² + *C* eğri ailesi (*C* = 0)",
+      "graph": {
+        "kind": "line",
+        "xLabel": "x",
+        "yLabel": "x²",
+        "series": [
+          {
+            "name": "x²",
+            "points": [
+              [
+                -2,
+                4
+              ],
+              [
+                -1,
+                1
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                4
+              ]
+            ]
+          }
+        ],
+        "note": "Farklı C değerleri aynı eğriyi dikey olarak kaydırır."
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "İntegral türevin ters işlemidir.",
+        "Belirsiz integralde + *C* sabiti unutulmamalıdır."
+      ]
+    },
+    {
+      "type": "title",
+      "title": "Yazılı Soruları",
+      "subtitle": "Açık uçlu pekiştirme ve değerlendirme soruları"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 1",
+      "difficulty": "standard",
+      "question": "*f*'(*x*) = 4*x* − 1 ve *f*(1) = 5 olduğuna göre *f*(*x*) fonksiyonunu bulunuz.",
+      "solution": [
+        "*f*(*x*) = ∫ (4*x* − 1) d*x* = 2*x*² − *x* + *C*.",
+        "*f*(1) = 2 − 1 + *C* = 5 → *C* = 4 → *f*(*x*) = 2*x*² − *x* + 4."
+      ],
+      "answer": "*f*(*x*) = 2*x*² − *x* + 4",
+      "image": "m12-matematik-belirsiz-integral-aile.png"
+    },
+    {
+      "type": "writtenQuestion",
+      "difficulty": "medium",
+      "question": "*f*'(*x*) = 3*x*² − 4*x* + 1 ve *f*(1) = 5 olduğuna göre *f*(2) değerini bulunuz.",
+      "solution": [
+        "*f*(*x*) = ∫ (3*x*² − 4*x* + 1) d*x* = *x*³ − 2*x*² + *x* + *c*.",
+        "*f*(1) = 1 − 2 + 1 + *c* = 5 ⇒ *c* = 5.",
+        "*f*(2) = 8 − 8 + 2 + 5 = 7."
+      ],
+      "answer": "7",
+      "title": "Yazılı Soru 2"
+    },
+    {
+      "type": "writtenQuestion",
+      "difficulty": "hard",
+      "question": "∫ (3*x*² + 2) / (*x*³ + 2*x* + 1)² d*x* belirsiz integralini değişken değiştirme ile hesaplayınız.",
+      "solution": [
+        "*u* = *x*³ + 2*x* + 1 ⇒ d*u* = (3*x*² + 2) d*x*.",
+        "İntegral: ∫ *u*⁻² d*u* = −*u*⁻¹ + *c* = −1/*u* + *c*.",
+        "Sonuç: −1 / (*x*³ + 2*x* + 1) + *c*."
+      ],
+      "answer": "−1 / (*x*³ + 2*x* + 1) + *c*",
+      "title": "Yazılı Soru 3"
+    }
+  ],
+  "questions": [
+    {
+      "id": "m12-integral-belirsiz-q1",
+      "kind": "example",
+      "story": "Öğrenci belirsiz i̇ntegral konusundaki 1. uygulamayı çözüyor.",
+      "stem": "∫ 5 d*x* nedir?",
+      "options": [
+        "0",
+        "5*x* + *C*",
+        "5 + *C*",
+        "*x*⁵ + *C*"
+      ],
+      "answerIndex": 1,
+      "explanation": "5*x* + *C*.",
+      "solutionSteps": [
+        "5*x* + *C*."
+      ]
+    },
+    {
+      "id": "m12-integral-belirsiz-q2",
+      "kind": "example",
+      "story": "Öğrenci belirsiz i̇ntegral konusundaki 2. uygulamayı çözüyor.",
+      "stem": "∫ *x*³ d*x* nedir?",
+      "options": [
+        "3*x*² + *C*",
+        "*x*⁴/4 + *C*",
+        "*x*⁴ + *C*",
+        "4*x*⁴ + *C*"
+      ],
+      "answerIndex": 1,
+      "explanation": "*x*⁴/4 + *C*.",
+      "solutionSteps": [
+        "*x*⁴/4 + *C*."
+      ]
+    },
+    {
+      "id": "m12-integral-belirsiz-q3",
+      "kind": "example",
+      "story": "Öğrenci belirsiz i̇ntegral konusundaki 3. uygulamayı çözüyor.",
+      "stem": "Belirsiz integralin sonucuna neden *C* eklenir?",
+      "options": [
+        "Sıfır olmasın diye",
+        "Sabitin türevi 0 olduğu için",
+        "Alanı artırmak için",
+        "Gerek yoktur"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sabitin türevi 0'dır.",
+      "solutionSteps": [
+        "Sabitin türevi 0'dır."
+      ]
+    },
+    {
+      "id": "m12-integral-belirsiz-q4",
+      "kind": "example",
+      "story": "Öğrenci belirsiz i̇ntegral konusundaki 4. uygulamayı çözüyor.",
+      "stem": "∫ 2*x* d*x* nedir?",
+      "options": [
+        "*x*² + *C*",
+        "2 + *C*",
+        "2*x*² + *C*",
+        "*x* + *C*"
+      ],
+      "answerIndex": 0,
+      "explanation": "*x*² + *C*.",
+      "solutionSteps": [
+        "*x*² + *C*."
+      ]
+    }
+  ]
+}

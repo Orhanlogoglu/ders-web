@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" width="820" height="300" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="820" height="300" fill="#FFFFFF"/>
+<path d="M364,74 A14,14 0 0 0 364,102 A14,14 0 0 0 364,130 A14,14 0 0 0 364,158 A14,14 0 0 0 364,186" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<path d="M476,74 A14,14 0 0 1 476,102 A14,14 0 0 1 476,130 A14,14 0 0 1 476,158 A14,14 0 0 1 476,186" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="414" y1="68" x2="414" y2="192" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="426" y1="68" x2="426" y2="192" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<circle cx="190" cy="130" r="34" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<path d="M171.3,130 C180.7,105.7 185.3,105.7 190,130 S199.3,154.3 208.7,130" fill="none" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<path d="M190,96 L190,30 L364,30 L364,74" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M190,164 L190,230 L364,230 L364,186" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M476,74 L476,30 L700,30 L700,88" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M476,186 L476,230 L700,230 L700,172" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="682.0" y="88.0" width="36" height="84" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<text x="408" y="280" font-size="38" text-anchor="end" fill="#151B26"><tspan font-style="italic">N</tspan><tspan>₁ = 500</tspan></text>
+<text x="432" y="280" font-size="38" text-anchor="start" fill="#151B26"><tspan font-style="italic">N</tspan><tspan>₂ = 100</tspan></text>
+<text x="144" y="118" font-size="38" text-anchor="end" fill="#151B26"><tspan font-style="italic">V</tspan><tspan>₁</tspan></text>
+<text x="144" y="160" font-size="38" text-anchor="end" fill="#151B26"><tspan font-style="italic">f</tspan><tspan>₁</tspan></text>
+<text x="742" y="143" font-size="38" text-anchor="start" fill="#151B26"><tspan font-style="italic">R</tspan></text>
+</svg>

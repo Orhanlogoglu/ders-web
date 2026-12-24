@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 500" width="700" height="500" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="700" height="500" fill="#FFFFFF"/>
+<polygon points="120,440 560,440 120,110" fill="#E9EDF2" stroke="#151B26" stroke-width="4"/>
+<g transform="translate(176,152) rotate(36.9)"><rect x="-30" y="-62" width="84" height="62" fill="#F3D9A4" stroke="#151B26" stroke-width="4"/></g>
+<text x="330" y="120" font-size="40" text-anchor="middle" fill="#151B26" font-weight="600">2 kg</text>
+<text x="410" y="260" font-size="40" text-anchor="middle" fill="#151B26" font-weight="600">10 m</text>
+<text x="455" y="428" font-size="40" text-anchor="middle" fill="#151B26" font-weight="600">37°</text>
+<text x="220" y="390" font-size="40" text-anchor="middle" fill="#151B26" font-weight="600"><tspan font-style="italic">k</tspan> = 0,5</text>
+</svg>

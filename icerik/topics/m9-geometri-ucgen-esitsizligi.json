@@ -1,0 +1,254 @@
+{
+  "id": "m9-geometri-ucgen-esitsizligi",
+  "title": "Üçgende Açı-Kenar Bağıntıları ve Üçgen Eşitsizliği",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Açı-Kenar Bağıntıları ve Üçgen Eşitsizliği",
+      "subtitle": "Hangi üç uzunluk bir üçgen oluşturur?"
+    },
+    {
+      "type": "imageText",
+      "title": "Üçgen eşitsizliği ne söyler?",
+      "image": "m9-geometrik-sekiller-ucgen-esitsizligi.png",
+      "body": "Bir üçgende herhangi bir kenar uzunluğu, diğer iki kenarın uzunlukları farkının mutlak değerinden büyük, toplamından küçüktür: |*b* − *a*| < *c* < *a* + *b*. Örneğin 3 cm, 4 cm ve 7 cm çubuklar uç uca tam kapanır; üçgen oluşturmaz."
+    },
+    {
+      "type": "formula",
+      "title": "Açı-kenar sıralaması",
+      "formula": "m(∠A) > m(∠B) > m(∠C)  ⇔  *a* > *b* > *c*",
+      "notes": [
+        "Bir üçgende büyük açının karşısında uzun kenar, küçük açının karşısında kısa kenar bulunur.",
+        "Dik üçgende en büyük açı 90° olduğu için en uzun kenar hipotenüstür."
+      ]
+    },
+    {
+      "type": "animation",
+      "title": "Üç çubuk üçgen oluşturur mu?",
+      "scene": "triangleInequality",
+      "beats": [
+        {
+          "phase": "collapse",
+          "caption": "3 + 4 = 7: iki kısa çubuk kapanır, tepe noktası oluşmaz."
+        },
+        {
+          "phase": "formValid",
+          "caption": "5 + 6 > 8: çubuklar havada birleşerek üçgen kurar."
+        },
+        {
+          "phase": "bounds",
+          "caption": "Üçüncü kenar daima farktan büyük, toplamdan küçüktür: 3 < c < 13."
+        }
+      ],
+      "start": {}
+    },
+    {
+      "type": "quickCheck",
+      "title": "Hızlı yoklama: hangi üçlü üçgen oluşturur?",
+      "question": "Aşağıdaki kenar uzunluklarından hangisiyle bir üçgen çizilebilir?",
+      "options": [
+        "2 cm, 3 cm, 6 cm",
+        "4 cm, 5 cm, 9 cm",
+        "5 cm, 7 cm, 11 cm",
+        "3 cm, 8 cm, 12 cm"
+      ],
+      "answerIndex": 2,
+      "explanation": "5 + 7 = 12 > 11 ve 7 − 5 = 2 < 11 olduğundan yalnızca (5, 7, 11) üçgen eşitsizliğini sağlar."
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: iki ortak üçgende kenar aralığı",
+      "lead": "Kenarları 6 cm, 9 cm, *x* olan bir üçgen ile kenarları 4 cm, 10 cm, *x* olan başka bir üçgen aynı *x* kenarını paylaşıyor. *x* kaç farklı tam sayı değeri alabilir?",
+      "leadKind": "question",
+      "steps": [
+        "Birinci üçgen için: |9 − 6| < *x* < 9 + 6 → 3 < *x* < 15.",
+        "İkinci üçgen için: |10 − 4| < *x* < 10 + 4 → 6 < *x* < 14.",
+        "İki aralığın kesişimi (alt sınırın büyüğü, üst sınırın küçüğü): 6 < *x* < 14.",
+        "Tam sayılar: 7, 8, 9, 10, 11, 12, 13 → 7 farklı tam sayı değeri."
+      ]
+    },
+    {
+      "type": "quickCheck",
+      "title": "Düşündüren soru: geniş açı koşulu",
+      "question": "ABC üçgeninde |AB| = 6 cm, |AC| = 8 cm ve m(∠A) > 90° ise |BC| = *x* en küçük hangi tam sayı değerini alabilir?",
+      "options": [
+        "9",
+        "10",
+        "11",
+        "13"
+      ],
+      "answerIndex": 2,
+      "explanation": "m(∠A) = 90° olsaydı *x* = √(6² + 8²) = 10 olurdu. Geniş açı olduğu için *x* > 10 olmalıdır; en küçük tam sayı 11'dir."
+    },
+    {
+      "type": "graph",
+      "title": "Grafik: üçüncü kenara göre çevre değişimi",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Üçüncü kenar x (cm)",
+        "yLabel": "Çevre (cm)",
+        "series": [
+          {
+            "name": "Çevre = 13 + x",
+            "points": [
+              [
+                4,
+                17
+              ],
+              [
+                6,
+                19
+              ],
+              [
+                8,
+                21
+              ],
+              [
+                10,
+                23
+              ],
+              [
+                12,
+                25
+              ]
+            ]
+          }
+        ],
+        "note": "5 cm ve 8 cm kenarlı üçgende x değeri 3 ile 13 arasında kalır."
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Üçgen eşitsizliği: |*b* − *a*| < *c* < *a* + *b*.",
+        "Büyük açı karşısında uzun kenar bulunur.",
+        "Açı 90°'den büyükse karşı kenar √(*a*² + *b*²)'den büyüktür."
+      ]
+    },
+    {
+      "type": "title",
+      "title": "Yazılı Soruları",
+      "subtitle": "Açık uçlu pekiştirme ve değerlendirme soruları"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 1",
+      "difficulty": "standard",
+      "question": "İki kenarı 7 cm ve 12 cm olan bir üçgenin üçüncü kenarının alabileceği en küçük ve en büyük tam sayı değerlerini bulunuz.",
+      "image": "m9-geometrik-sekiller-ucgen-esitsizligi.png",
+      "solution": [
+        "Üçgen eşitsizliği: |12 − 7| < *x* < 12 + 7 → 5 < *x* < 19.",
+        "En küçük tam sayı değeri 6 cm, en büyük tam sayı değeri 18 cm'dir."
+      ],
+      "answer": "En küçük 6 cm, en büyük 18 cm"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 2",
+      "difficulty": "medium",
+      "question": "Çevresi 24 cm olan bir üçgenin herhangi bir kenar uzunluğu en fazla kaç cm (tam sayı) olabilir?",
+      "solution": [
+        "Üçgen eşitsizliğine göre bir kenar diğer ikisinin toplamından küçüktür: *a* < *b* + *c*.",
+        "Her iki yana *a* eklenirse 2*a* < *a* + *b* + *c* = 24 → *a* < 12.",
+        "Dolayısıyla bir kenar en fazla 11 cm olabilir."
+      ],
+      "answer": "11 cm"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 3",
+      "difficulty": "medium",
+      "question": "ABC üçgeninde m(∠A) = 72° ve m(∠B) = 58°'dir. Üçgenin kenarlarını (*a*, *b*, *c*) küçükten büyüğe sıralayınız.",
+      "solution": [
+        "m(∠C) = 180° − (72° + 58°) = 50°.",
+        "Açılar: m(∠C) = 50° < m(∠B) = 58° < m(∠A) = 72°.",
+        "Büyük açı karşısında uzun kenar bulunduğundan *c* < *b* < *a*."
+      ],
+      "answer": "*c* < *b* < *a*"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 4",
+      "difficulty": "hard",
+      "question": "ABC üçgeninde |AB| = 5 cm, |AC| = 12 cm ve m(∠A) < 90° (dar açı) olduğuna göre |BC| = *x* kaç farklı tam sayı değeri alabilir?",
+      "solution": [
+        "Üçgen eşitsizliği: 12 − 5 < *x* < 12 + 5 → 7 < *x* < 17.",
+        "m(∠A) < 90° olduğundan *x*² < 5² + 12² = 169 → *x* < 13.",
+        "İki koşulun kesişimi: 7 < *x* < 13.",
+        "Tam sayılar: 8, 9, 10, 11, 12 → 5 farklı değer."
+      ],
+      "answer": "5 farklı tam sayı değeri (8, 9, 10, 11, 12)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "m9-esit-q1",
+      "stem": "Kenarları 6 cm, 10 cm ve *x* cm olan çeşitkenar bir üçgende *x* kaç farklı tam sayı değeri alabilir?",
+      "options": [
+        "11",
+        "9",
+        "10",
+        "8"
+      ],
+      "answerIndex": 1,
+      "explanation": "4 < *x* < 16 aralığında 11 tam sayı vardır; çeşitkenar olduğundan 6 ve 10 çıkarılır → 9 değer.",
+      "kind": "example",
+      "story": "Bir 9. sınıf öğrencisi üçgende açı-kenar bağıntıları ve üçgen eşitsizliği konusundaki 1. alıştırmayı çözüyor.",
+      "solutionSteps": [
+        "4 < *x* < 16 aralığında 11 tam sayı vardır; çeşitkenar olduğundan 6 ve 10 çıkarılır → 9 değer."
+      ]
+    },
+    {
+      "id": "m9-esit-q2",
+      "stem": "Bir dik üçgende hipotenüs dışındaki bir kenar hipotenüsten uzun olabilir mi?",
+      "options": [
+        "Evet, dar açılarda",
+        "Hayır, en büyük açı 90° olduğu için en uzun kenar hipotenüstür",
+        "Sadece ikizkenar dik üçgende",
+        "Kenarlara göre değişir"
+      ],
+      "answerIndex": 1,
+      "explanation": "Dik üçgende diğer iki açı 90°'den küçük olduğundan en uzun kenar her zaman hipotenüstür.",
+      "kind": "example",
+      "story": "Bir 9. sınıf öğrencisi üçgende açı-kenar bağıntıları ve üçgen eşitsizliği konusundaki 2. alıştırmayı çözüyor.",
+      "solutionSteps": [
+        "Dik üçgende diğer iki açı 90°'den küçük olduğundan en uzun kenar her zaman hipotenüstür."
+      ]
+    },
+    {
+      "id": "m9-esit-q3",
+      "stem": "Kenarları 8 cm ve 15 cm olan üçgende aradaki açı 90°'den büyükse üçüncü kenar en az kaç cm (tam sayı) olur?",
+      "options": [
+        "16",
+        "17",
+        "18",
+        "22"
+      ],
+      "answerIndex": 2,
+      "explanation": "8² + 15² = 17² → geniş açı için *x* > 17, yani en az 18.",
+      "kind": "example",
+      "story": "Bir 9. sınıf öğrencisi üçgende açı-kenar bağıntıları ve üçgen eşitsizliği konusundaki 3. alıştırmayı çözüyor.",
+      "solutionSteps": [
+        "8² + 15² = 17² → geniş açı için *x* > 17, yani en az 18."
+      ]
+    },
+    {
+      "id": "m9-esit-q4",
+      "stem": "Çevresi 30 cm olan bir üçgenin bir kenarı en fazla kaç cm (tam sayı) olabilir?",
+      "options": [
+        "15",
+        "14",
+        "16",
+        "13"
+      ],
+      "answerIndex": 1,
+      "explanation": "2*a* < 30 → *a* < 15 → en fazla 14 cm.",
+      "kind": "example",
+      "story": "Bir 9. sınıf öğrencisi üçgende açı-kenar bağıntıları ve üçgen eşitsizliği konusundaki 4. alıştırmayı çözüyor.",
+      "solutionSteps": [
+        "2*a* < 30 → *a* < 15 → en fazla 14 cm."
+      ]
+    }
+  ]
+}

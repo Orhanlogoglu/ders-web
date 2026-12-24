@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="30 30 780 320" width="780" height="320" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="30" y="30" width="780" height="320" fill="#FFFFFF"/>
+<line x1="60" y1="70" x2="718" y2="70" stroke="#8A93A3" stroke-width="5" stroke-linecap="round"/>
+<polygon points="740,70 718,81 718,59" fill="#8A93A3"/>
+<line x1="60" y1="330" x2="718" y2="330" stroke="#8A93A3" stroke-width="5" stroke-linecap="round"/>
+<polygon points="740,330 718,341 718,319" fill="#8A93A3"/>
+<text x="770" y="82" font-size="40" text-anchor="start" fill="#4A5464"><tspan font-style="italic">B</tspan></text><line x1="300" y1="200" x2="500" y2="200" stroke="#4A5464" stroke-width="4" stroke-linecap="round" stroke-dasharray="12 8"/>
+<circle cx="300" cy="200" r="30" fill="#FFFFFF" stroke="#151B26" stroke-width="5"/>
+<circle cx="300" cy="200" r="8.4" fill="#151B26"/>
+<circle cx="500" cy="200" r="30" fill="#FFFFFF" stroke="#151B26" stroke-width="5"/>
+<line x1="482" y1="182" x2="518" y2="218" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="482" y1="218" x2="518" y2="182" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<circle cx="400" cy="200" r="9" fill="#151B26"/>
+<text x="400" y="170" font-size="36" text-anchor="middle" fill="#4A5464">eksen</text><line x1="300" y1="270" x2="500" y2="270" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="300" y1="258" x2="300" y2="282" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<line x1="500" y1="258" x2="500" y2="282" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<text x="400" y="258" font-size="40" text-anchor="middle" fill="#4A5464"><tspan font-style="italic">b</tspan></text>
+</svg>

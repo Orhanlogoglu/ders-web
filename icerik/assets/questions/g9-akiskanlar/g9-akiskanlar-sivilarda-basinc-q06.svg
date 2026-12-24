@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 490" width="900" height="490" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="490" fill="#FFFFFF"/>
+<polygon points="165.0,400 315.0,400 381.1111111111111,190 98.88888888888889,190" fill="#D3E6F7" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<line x1="98.88888888888889" y1="190" x2="381.1111111111111" y2="190" stroke="#4F7FAF" stroke-width="3" stroke-linecap="round"/>
+<polyline points="80.0,130 165.0,400 315.0,400 400.0,130" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round"/>
+<text x="240" y="460" font-size="42" text-anchor="middle" fill="#151B26" font-weight="700">K</text>
+<polygon points="425.0,400 575.0,400 575.0,190 425.0,190" fill="#D3E6F7" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<line x1="425.0" y1="190" x2="575.0" y2="190" stroke="#4F7FAF" stroke-width="3" stroke-linecap="round"/>
+<polyline points="425.0,130 425.0,400 575.0,400 575.0,130" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round"/>
+<text x="500" y="460" font-size="42" text-anchor="middle" fill="#151B26" font-weight="700">L</text>
+<polygon points="675.0,400 825.0,400 793.8888888888889,190 706.1111111111111,190" fill="#D3E6F7" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<line x1="706.1111111111111" y1="190" x2="793.8888888888889" y2="190" stroke="#4F7FAF" stroke-width="3" stroke-linecap="round"/>
+<polyline points="715.0,130 675.0,400 825.0,400 785.0,130" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round"/>
+<text x="750" y="460" font-size="42" text-anchor="middle" fill="#151B26" font-weight="700">M</text>
+<line x1="60" y1="190" x2="880" y2="190" stroke="#676B71" stroke-width="2" stroke-linecap="round" stroke-dasharray="10 8"/>
+<line x1="20" y1="400" x2="880" y2="400" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="70" y1="190" x2="70" y2="400" stroke="#4A5464" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="56" y1="190" x2="84" y2="190" stroke="#4A5464" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="56" y1="400" x2="84" y2="400" stroke="#4A5464" stroke-width="2.5" stroke-linecap="round"/>
+<text x="44" y="308.3" font-size="38" text-anchor="end" fill="#4A5464"><tspan font-style="italic">h</tspan></text>
+</svg>

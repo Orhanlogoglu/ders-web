@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="470" fill="#FFFFFF"/>
+<polygon points="40,150 520,150 600,430 40,430" fill="#D3E6F7" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<line x1="40" y1="150" x2="520" y2="150" stroke="#4F7FAF" stroke-width="3" stroke-linecap="round"/>
+<polygon points="520,100 590,100 800,430 520,430" fill="#D8D1C2" stroke="#151B26" stroke-width="3" stroke-linejoin="round"/>
+<line x1="20" y1="430" x2="880" y2="430" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<text x="250" y="300" font-size="42" text-anchor="middle" fill="#4F7FAF">su</text>
+<text x="745" y="200" font-size="38" text-anchor="start" fill="#4A5464">baraj</text>
+<text x="745" y="245" font-size="38" text-anchor="start" fill="#4A5464">duvarı</text>
+</svg>

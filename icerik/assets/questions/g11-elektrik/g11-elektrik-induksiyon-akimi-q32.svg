@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" width="680" height="300" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="680" height="300" fill="#FFFFFF"/>
+<rect x="15" y="105" width="95" height="90" rx="0" fill="#DCE9FB" stroke="#151B26" stroke-width="4"/>
+<rect x="110" y="105" width="95" height="90" rx="0" fill="#F8DDE2" stroke="#151B26" stroke-width="4"/>
+<text x="62.5" y="165.12" font-size="42" text-anchor="middle" fill="#151B26" font-weight="700"><tspan>S</tspan></text>
+<text x="157.5" y="165.12" font-size="42" text-anchor="middle" fill="#151B26" font-weight="700"><tspan>N</tspan></text>
+<line x1="60" y1="70" x2="138" y2="70" stroke="#0066E6" stroke-width="6" stroke-linecap="round"/>
+<polygon points="160,70 136,83 136,57" fill="#0066E6" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="110" y="50" font-size="36" text-anchor="middle" fill="#0066E6"><tspan font-style="italic">v</tspan></text>
+<path d="M470,50 A45,100 0 0,1 470,250" fill="none" stroke="#151B26" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M470,50 A45,100 0 0,0 470,250" fill="none" stroke="#151B26" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="470" y="292" font-size="34" text-anchor="middle" fill="#4A5464"><tspan>halka</tspan></text>
+</svg>

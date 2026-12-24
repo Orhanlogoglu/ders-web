@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 275" width="310" height="275" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="310" height="275" fill="#FFFFFF"/>
+<circle cx="130" cy="150" r="110" fill="none" stroke="#4A5464" stroke-width="3" stroke-dasharray="10 8"/>
+<circle cx="130" cy="150" r="44" fill="#D9DEE6" stroke="#151B26" stroke-width="3"/>
+<text x="130" y="132" font-size="30" text-anchor="middle" fill="#151B26"><tspan font-style="italic">M</tspan></text>
+<line x1="130" y1="150" x2="240" y2="150" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<circle cx="130" cy="150" r="5" fill="#151B26" stroke="#151B26" stroke-width="1"/>
+<text x="185" y="138" font-size="30" text-anchor="middle" fill="#151B26"><tspan font-style="italic">r</tspan></text>
+<circle cx="240" cy="150" r="13" fill="#F6D6A8" stroke="#151B26" stroke-width="3"/>
+<text x="262" y="188" font-size="30" text-anchor="start" fill="#151B26">K</text>
+<line x1="240" y1="132" x2="240.0" y2="78.0" stroke="#0066E6" stroke-width="5" stroke-linecap="round"/><polygon points="240.0,62.0 248.8,78.0 231.2,78.0" fill="#0066E6"/>
+<text x="262" y="100" font-size="30" text-anchor="start" fill="#0066E6"><tspan font-style="italic">v</tspan></text>
+</svg>

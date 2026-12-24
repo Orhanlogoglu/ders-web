@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" width="900" height="460" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="460" fill="#FFFFFF"/>
+<text x="70" y="94" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">K</text>
+<rect x="130" y="69.0" width="480" height="22" rx="0" fill="#E6F0FC" stroke="#151B26" stroke-width="4"/>
+<text x="70" y="234" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">L</text>
+<rect x="130" y="182.0" width="220" height="76" rx="0" fill="#E6F0FC" stroke="#151B26" stroke-width="4"/>
+<text x="70" y="374" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">M</text>
+<rect x="130" y="322.0" width="480" height="76" rx="0" fill="#E6F0FC" stroke="#151B26" stroke-width="4"/>
+<text x="640" y="94" font-size="36" text-anchor="start" fill="#4A5464">uzun, dar</text>
+<text x="380" y="234" font-size="36" text-anchor="start" fill="#4A5464">kısa, geniş</text>
+<text x="640" y="374" font-size="36" text-anchor="start" fill="#4A5464">uzun, geniş</text>
+</svg>

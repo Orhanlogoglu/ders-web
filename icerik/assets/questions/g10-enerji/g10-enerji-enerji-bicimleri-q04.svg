@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="560" fill="#FFFFFF"/>
+<text x="136" y="438.3" font-size="38" text-anchor="end" fill="#4A5464" >0</text>
+<line x1="150" y1="328.8" x2="870" y2="328.8" stroke="#DCD7CB" stroke-width="2"/>
+<text x="136" y="342.1" font-size="38" text-anchor="end" fill="#4A5464" >20</text>
+<line x1="150" y1="232.5" x2="870" y2="232.5" stroke="#DCD7CB" stroke-width="2"/>
+<text x="136" y="245.8" font-size="38" text-anchor="end" fill="#4A5464" >40</text>
+<line x1="150" y1="136.2" x2="870" y2="136.2" stroke="#DCD7CB" stroke-width="2"/>
+<text x="136" y="149.6" font-size="38" text-anchor="end" fill="#4A5464" >60</text>
+<line x1="150" y1="40.0" x2="870" y2="40.0" stroke="#DCD7CB" stroke-width="2"/>
+<text x="136" y="53.3" font-size="38" text-anchor="end" fill="#4A5464" >80</text>
+<line x1="150" y1="40" x2="150" y2="425.0" stroke="#151B26" stroke-width="3"/>
+<line x1="150" y1="425.0" x2="870" y2="425.0" stroke="#151B26" stroke-width="3"/>
+<text x="0" y="0" font-size="38" text-anchor="middle" fill="#151B26" transform="translate(40,232.5) rotate(-90)">Pay (%)</text>
+<rect x="205.0" y="304.7" width="130" height="120.3" fill="#676B71"/>
+<text x="270.0" y="290.7" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" >25</text>
+<text x="270.0" y="497.9" font-size="38" text-anchor="middle" fill="#151B26" >Kinetik</text>
+<rect x="445.0" y="88.1" width="130" height="336.9" fill="#676B71"/>
+<text x="510.0" y="74.1" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" >70</text>
+<text x="510.0" y="497.9" font-size="38" text-anchor="middle" fill="#151B26" >Isı</text>
+<rect x="685.0" y="400.9" width="130" height="24.1" fill="#676B71"/>
+<text x="750.0" y="386.9" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" >5</text>
+<text x="750.0" y="475.1" font-size="38" text-anchor="middle" fill="#151B26" >Ses ve</text><text x="750.0" y="520.7" font-size="38" text-anchor="middle" fill="#151B26" >diğer</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="520" fill="#FFFFFF"/>
+<rect x="250.0" y="96.0" width="560.0" height="16.0" rx="0" fill="#4A5464" stroke="none" stroke-width="0"/>
+<rect x="250.0" y="428.0" width="560.0" height="16.0" rx="0" fill="#4A5464" stroke="none" stroke-width="0"/>
+<text x="290.0" y="84.0" font-size="40" text-anchor="middle" fill="#151B26">+</text>
+<text x="290.0" y="490.0" font-size="40" text-anchor="middle" fill="#151B26">−</text>
+<text x="375.0" y="84.0" font-size="40" text-anchor="middle" fill="#151B26">+</text>
+<text x="375.0" y="490.0" font-size="40" text-anchor="middle" fill="#151B26">−</text>
+<text x="460.0" y="84.0" font-size="40" text-anchor="middle" fill="#151B26">+</text>
+<text x="460.0" y="490.0" font-size="40" text-anchor="middle" fill="#151B26">−</text>
+<text x="545.0" y="84.0" font-size="40" text-anchor="middle" fill="#151B26">+</text>
+<text x="545.0" y="490.0" font-size="40" text-anchor="middle" fill="#151B26">−</text>
+<text x="630.0" y="84.0" font-size="40" text-anchor="middle" fill="#151B26">+</text>
+<text x="630.0" y="490.0" font-size="40" text-anchor="middle" fill="#151B26">−</text>
+<text x="715.0" y="84.0" font-size="40" text-anchor="middle" fill="#151B26">+</text>
+<text x="715.0" y="490.0" font-size="40" text-anchor="middle" fill="#151B26">−</text>
+<text x="800.0" y="84.0" font-size="40" text-anchor="middle" fill="#151B26">+</text>
+<text x="800.0" y="490.0" font-size="40" text-anchor="middle" fill="#151B26">−</text>
+<line x1="300.0" y1="125.0" x2="300.0" y2="189.0" stroke="#4A5464" stroke-width="4" stroke-linecap="round"/>
+<polygon points="300.0,205.0 310.0,185.0 290.0,185.0" fill="#4A5464" stroke="none" stroke-width="0"/>
+<line x1="470.0" y1="125.0" x2="470.0" y2="189.0" stroke="#4A5464" stroke-width="4" stroke-linecap="round"/>
+<polygon points="470.0,205.0 480.0,185.0 460.0,185.0" fill="#4A5464" stroke="none" stroke-width="0"/>
+<line x1="640.0" y1="125.0" x2="640.0" y2="189.0" stroke="#4A5464" stroke-width="4" stroke-linecap="round"/>
+<polygon points="640.0,205.0 650.0,185.0 630.0,185.0" fill="#4A5464" stroke="none" stroke-width="0"/>
+<line x1="780.0" y1="125.0" x2="780.0" y2="189.0" stroke="#4A5464" stroke-width="4" stroke-linecap="round"/>
+<polygon points="780.0,205.0 790.0,185.0 770.0,185.0" fill="#4A5464" stroke="none" stroke-width="0"/>
+<text x="505.0" y="180.0" font-size="40" text-anchor="middle" fill="#4A5464"><tspan font-weight="bold">E</tspan></text>
+<circle cx="130.0" cy="270.0" r="14.0" fill="#0066E6" stroke="#0066E6" stroke-width="1"/>
+<text x="130.0" y="330.0" font-size="36" text-anchor="middle" fill="#151B26">damla</text>
+<line x1="150.0" y1="270.0" x2="218.4" y2="270.0" stroke="#0066E6" stroke-width="5" stroke-linecap="round"/>
+<polygon points="236.0,270.0 214.0,259.0 214.0,281.0" fill="#0066E6" stroke="none" stroke-width="0"/>
+<text x="190.0" y="250.0" font-size="40" text-anchor="middle" fill="#0066E6"><tspan font-style="italic">v</tspan></text>
+<path d="M250.0,270.0 L260.0,270.0 L270.0,269.8 L280.0,269.6 L290.0,269.3 L300.0,268.9 L310.0,268.5 L320.0,267.9 L330.0,267.3 L340.0,266.6 L350.0,265.8 L360.0,264.9 L370.0,264.0 L380.0,262.9 L390.0,261.8 L400.0,260.5 L410.0,259.2 L420.0,257.9 L430.0,256.4 L440.0,254.8 L450.0,253.2 L460.0,251.5 L470.0,249.7 L480.0,247.8 L490.0,245.8 L500.0,243.7 L510.0,241.6 L520.0,239.4 L530.0,237.1 L540.0,234.7 L550.0,232.2 L560.0,229.6 L570.0,227.0 L580.0,224.3 L590.0,221.4 L600.0,218.5 L610.0,215.6 L620.0,212.5 L630.0,209.3 L640.0,206.1 L650.0,202.8 L660.0,199.4 L670.0,195.9 L680.0,192.3 L690.0,188.7 L700.0,184.9 L710.0,181.1 L720.0,177.2 L730.0,173.2 L740.0,169.1 L750.0,165.0 L760.0,160.7 L770.0,156.4 L780.0,152.0" fill="none" stroke="#151B26" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M250.0,270.0 L260.0,270.0 L270.0,270.2 L280.0,270.4 L290.0,270.7 L300.0,271.1 L310.0,271.5 L320.0,272.1 L330.0,272.7 L340.0,273.4 L350.0,274.2 L360.0,275.1 L370.0,276.0 L380.0,277.1 L390.0,278.2 L400.0,279.5 L410.0,280.8 L420.0,282.1 L430.0,283.6 L440.0,285.2 L450.0,286.8 L460.0,288.5 L470.0,290.3 L480.0,292.2 L490.0,294.2 L500.0,296.3 L510.0,298.4 L520.0,300.6 L530.0,302.9 L540.0,305.3 L550.0,307.8 L560.0,310.4 L570.0,313.0 L580.0,315.7 L590.0,318.6 L600.0,321.5 L610.0,324.4 L620.0,327.5 L630.0,330.7 L640.0,333.9 L650.0,337.2 L660.0,340.6 L670.0,344.1 L680.0,347.7 L690.0,351.3 L700.0,355.1 L710.0,358.9 L720.0,362.8 L730.0,366.8 L740.0,370.9 L750.0,375.0 L760.0,379.3 L770.0,383.6 L780.0,388.0" fill="none" stroke="#151B26" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="250.0" y1="270.0" x2="800.0" y2="270.0" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<path d="M250,270 L360,270 Q400,270 400,310 L400,415" fill="none" stroke="#151B26" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M250,270 A75,75 0 0 0 250,120" fill="none" stroke="#151B26" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="835.0" y="165.0" font-size="40" text-anchor="middle" fill="#151B26">K</text>
+<text x="835.0" y="284.0" font-size="40" text-anchor="middle" fill="#151B26">L</text>
+<text x="835.0" y="405.0" font-size="40" text-anchor="middle" fill="#151B26">M</text>
+<text x="432.0" y="400.0" font-size="40" text-anchor="middle" fill="#151B26">N</text>
+<text x="345.0" y="172.0" font-size="40" text-anchor="middle" fill="#151B26">P</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 290" width="620" height="290" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="620" height="290" fill="#FFFFFF"/>
+<line x1="20.0" y1="20.0" x2="20.0" y2="244.0" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="76.0" y1="20.0" x2="76.0" y2="244.0" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="132.0" y1="20.0" x2="132.0" y2="244.0" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="188.0" y1="20.0" x2="188.0" y2="244.0" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="244.0" y1="20.0" x2="244.0" y2="244.0" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="300.0" y1="20.0" x2="300.0" y2="244.0" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="356.0" y1="20.0" x2="356.0" y2="244.0" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="412.0" y1="20.0" x2="412.0" y2="244.0" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="468.0" y1="20.0" x2="468.0" y2="244.0" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="20.0" y1="20.0" x2="468.0" y2="20.0" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="20.0" y1="76.0" x2="468.0" y2="76.0" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="20.0" y1="132.0" x2="468.0" y2="132.0" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="20.0" y1="188.0" x2="468.0" y2="188.0" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="20.0" y1="244.0" x2="468.0" y2="244.0" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="412.0" y1="132.0" x2="152.0" y2="132.0" stroke="#CC1F3A" stroke-width="6"/><polygon points="132.0,132.0 154.0,122.0 154.0,142.0" fill="#CC1F3A"/>
+<text x="272.0" y="116.0" font-size="34" text-anchor="middle" fill="#CC1F3A" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke" font-weight="700" font-style="italic">F</text>
+<line x1="560.0" y1="150.0" x2="560.0" y2="76.0" stroke="#4A5464" stroke-width="4"/><polygon points="560.0,60.0 568.0,78.0 552.0,78.0" fill="#4A5464"/>
+<text x="560.0" y="48.0" font-size="28" text-anchor="middle" fill="#4A5464" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">Kuzey</text>
+<text x="20.0" y="288.0" font-size="30" text-anchor="start" fill="#4A5464" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">1 kare = 4 N</text>
+</svg>

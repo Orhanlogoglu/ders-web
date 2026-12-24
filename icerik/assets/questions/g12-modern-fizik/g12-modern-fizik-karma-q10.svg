@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="470" fill="#FFFFFF"/>
+<line x1="20.0" y1="260.0" x2="880.0" y2="260.0" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<rect x="480.0" y="70.0" width="380.0" height="190.0" rx="0" fill="#B9AE98" stroke="#151B26" stroke-width="3"/>
+<path d="M500,260 L500,140 Q500,110 530,110 L810,110 Q840,110 840,140 L840,260 Z" fill="#3A4250" stroke="#151B26" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="670.0" y="55.0" font-size="36" text-anchor="middle" fill="#151B26">tünel</text>
+<rect x="60.0" y="165.0" width="105.0" height="80.0" rx="10" fill="#E4EEF4" stroke="#151B26" stroke-width="3"/>
+<rect x="75.0" y="180.0" width="30.0" height="25.0" rx="0" fill="#FFFFFF" stroke="#151B26" stroke-width="2"/>
+<rect x="120.0" y="180.0" width="30.0" height="25.0" rx="0" fill="#FFFFFF" stroke="#151B26" stroke-width="2"/>
+<circle cx="85.0" cy="250.0" r="9.0" fill="#151B26" stroke="#151B26" stroke-width="3"/>
+<circle cx="140.0" cy="250.0" r="9.0" fill="#151B26" stroke="#151B26" stroke-width="3"/>
+<rect x="175.0" y="165.0" width="105.0" height="80.0" rx="10" fill="#E4EEF4" stroke="#151B26" stroke-width="3"/>
+<rect x="190.0" y="180.0" width="30.0" height="25.0" rx="0" fill="#FFFFFF" stroke="#151B26" stroke-width="2"/>
+<rect x="235.0" y="180.0" width="30.0" height="25.0" rx="0" fill="#FFFFFF" stroke="#151B26" stroke-width="2"/>
+<circle cx="200.0" cy="250.0" r="9.0" fill="#151B26" stroke="#151B26" stroke-width="3"/>
+<circle cx="255.0" cy="250.0" r="9.0" fill="#151B26" stroke="#151B26" stroke-width="3"/>
+<rect x="290.0" y="165.0" width="105.0" height="80.0" rx="10" fill="#E4EEF4" stroke="#151B26" stroke-width="3"/>
+<rect x="305.0" y="180.0" width="30.0" height="25.0" rx="0" fill="#FFFFFF" stroke="#151B26" stroke-width="2"/>
+<rect x="350.0" y="180.0" width="30.0" height="25.0" rx="0" fill="#FFFFFF" stroke="#151B26" stroke-width="2"/>
+<circle cx="315.0" cy="250.0" r="9.0" fill="#151B26" stroke="#151B26" stroke-width="3"/>
+<circle cx="370.0" cy="250.0" r="9.0" fill="#151B26" stroke="#151B26" stroke-width="3"/>
+<line x1="150.0" y1="135.0" x2="308.0" y2="135.0" stroke="#0066E6" stroke-width="5" stroke-linecap="butt"/>
+<polygon points="330.0,135.0 308.0,124.0 308.0,146.0" fill="#0066E6"/>
+<text x="240.0" y="115.0" font-size="40" text-anchor="middle" fill="#0066E6"><tspan font-style="italic">v</tspan></text>
+<line x1="60.0" y1="295.0" x2="60.0" y2="325.0" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="395.0" y1="295.0" x2="395.0" y2="325.0" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="227.5" y1="310.0" x2="77.0" y2="310.0" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<polygon points="63.0,310.0 77.0,317.0 77.0,303.0" fill="#4A5464"/>
+<line x1="227.5" y1="310.0" x2="378.0" y2="310.0" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<polygon points="392.0,310.0 378.0,303.0 378.0,317.0" fill="#4A5464"/>
+<text x="227.5" y="360.0" font-size="38" text-anchor="middle" fill="#151B26"><tspan font-style="italic">L</tspan></text>
+<line x1="500.0" y1="295.0" x2="500.0" y2="325.0" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="840.0" y1="295.0" x2="840.0" y2="325.0" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="670.0" y1="310.0" x2="517.0" y2="310.0" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<polygon points="503.0,310.0 517.0,317.0 517.0,303.0" fill="#4A5464"/>
+<line x1="670.0" y1="310.0" x2="823.0" y2="310.0" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<polygon points="837.0,310.0 823.0,303.0 823.0,317.0" fill="#4A5464"/>
+<text x="670.0" y="360.0" font-size="38" text-anchor="middle" fill="#151B26"><tspan font-style="italic">L</tspan></text>
+<text x="450.0" y="450.0" font-size="34" text-anchor="middle" fill="#4A5464">(boylar durgunken ölçülmüştür)</text>
+</svg>

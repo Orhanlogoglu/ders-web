@@ -1,0 +1,388 @@
+{
+  "id": "g12-modern-fizik-ozel-gorelilik",
+  "title": "Özel Görelilik",
+  "reviewed": false,
+  "slides": [
+    {
+      "type": "title",
+      "title": "Özel Görelilik",
+      "subtitle": "Işığın sürati herkes için aynı",
+      "image": "g12-modern-fizik-hizlandirici.jpg"
+    },
+    {
+      "type": "imageText",
+      "title": "Uydulardaki saatler",
+      "image": "g12-modern-fizik-gps-uydusu.jpg",
+      "body": "Görseldeki, yörüngedeki bir GPS uydusunun çizimidir (sanatçı canlandırması). Konum uyduları çok duyarlı saatlerle zaman sinyali gönderir; telefonumuz konumunu bu sinyallerin geliş sürelerinden bulur.\n\nUydudaki saatler yerdeki saatlerden farklı işler. Uydunun yüksek sürati saatini yavaşlatır (hareket eden saat yavaş işler); kütle çekimiyle ilgili ikinci etki ise saati hızlandırır ve daha büyüktür. Sonuçta uydu saati her gün yaklaşık 38 μs ileri gider.\n\nBu fark düzeltilmeseydi konum hatası her gün kilometrelerce büyürdü. Zaman, gözlemciye göre değişebilir mi?"
+    },
+    {
+      "type": "steps",
+      "title": "Esir düşüncesi",
+      "steps": [
+        "Ses bir ortamda ilerler; ışığın da bir ortamı olduğu sanılıyordu.",
+        "Evreni doldurduğu varsayılan bu ortama esir dendi."
+      ],
+      "webScene": {
+        "scene": "etherWind",
+        "beats": [
+          {
+            "phase": "ses",
+            "caption": "Ses bir ortamda ilerler; ışığın da bir ortamı olduğu sanılıyordu."
+          },
+          {
+            "phase": "esir",
+            "caption": "Evreni doldurduğu varsayılan bu ortama esir dendi."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: ışıkta girişim",
+      "recallFrom": [
+        "g12-dalga-mekanigi-dalgalarda-kirinim-girisim",
+        "g12-dalga-mekanigi-elektromanyetik-dalgalar"
+      ],
+      "steps": [
+        "Aynı kaynaktan gelen iki ışık dalgası üst üste binince girişim yapar.",
+        "Tepe ile tepe buluşursa dalgalar birbirini güçlendirir; tepe ile çukur buluşursa söndürür.",
+        "Çift yarıkta perdede aydınlık ve karanlık saçaklar oluşur.",
+        "Işığın boşluktaki sürati *c* ≈ 3·10⁸ m/s'dir."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Michelson–Morley deneyi (1887)",
+      "steps": [
+        "Işık birbirine dik iki koldan gidip döner ve girişim yapar.",
+        "Düzenek dönerken beklenen saçak kayması görülmedi."
+      ],
+      "webScene": {
+        "scene": "michelsonArms",
+        "beats": [
+          {
+            "phase": "yol",
+            "caption": "Işık birbirine dik iki koldan gidip döner ve girişim yapar."
+          },
+          {
+            "phase": "sonuc",
+            "caption": "Düzenek dönerken beklenen saçak kayması görülmedi."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Deney neden defalarca tekrarlandı?",
+      "steps": [
+        "Michelson 1881'de daha basit bir düzenekle denemiş, duyarlılığı yetersiz bulup düzeneği Morley ile geliştirmişti.",
+        "Sonuç dönemin beklentisine aykırıydı; önce ölçüm hatası ya da uygun olmayan koşullar düşünüldü.",
+        "Başka bilim insanları deneyi farklı aylarda, farklı yüksekliklerde ve daha duyarlı düzeneklerle yineledi.",
+        "Hiçbirinde esir rüzgârı güvenilir biçimde saptanamadı: sonuç koşullardan ya da aletten kaynaklanmıyordu.",
+        "Beklenmedik bir sonuç sabırla ve kararlılıkla sınanır; tek bir ölçümle kuram kurulmaz ya da terk edilmez."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Einstein'ın çözümü (1905)",
+      "image": "g9-fizik-bilimi-einstein.jpg",
+      "body": "1905'te Albert Einstein, “Hareketli Cisimlerin Elektrodinamiği Üzerine” adlı makalesinde özel görelilik kuramını yayımladı.\n\nKuram esir gerektirmez; iki temel varsayıma (postülaya) dayanır.\n\nBu iki postüladan, zamanın ve uzunluğun gözlemciye göre değiştiği sonucu çıkar."
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: eylemsizlik",
+      "recallFrom": [
+        "g11-kuvvet-ve-hareket-newton-in-hareket-yasalari"
+      ],
+      "steps": [
+        "Eylemsizlik: cismin hareket durumunu koruma eğilimi.",
+        "1. yasa (eylemsizlik): net kuvvet sıfırsa duran cisim durur, hareket eden cisim sabit hızla gider.",
+        "Ani frende yolcular eylemsizlikle hareketlerini sürdürdüğü için öne savrulur."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Özel göreliliğin iki postülası",
+      "steps": [
+        "**Eylemsiz gözlemci:** Durgun olan ya da sabit hızla (ivmesiz) hareket eden gözlemci.",
+        "**1. postüla (görelilik ilkesi):** Fizik yasaları bütün eylemsiz gözlemciler için aynıdır.",
+        "**1. postülanın sonucu:** Sarsıntısız, sabit hızla giden penceresiz bir vagonda hiçbir deney vagonun hareketini göstermez.",
+        "**2. postüla:** Işığın boşluktaki sürati *c*, kaynağın ve gözlemcinin hareketinden bağımsızdır.",
+        "**2. postülanın sonucu:** Giden gemiden ileri gönderilen ışık yerdeki gözlemciye göre de *c* ile gider, *c* + *v* ile değil."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Işık sürati herkes için aynıdır",
+      "steps": [
+        "Günlük süratlerde sürat toplanır: yerdeki gözlemci topu 30 m/s görür.",
+        "Işıkta toplama olmaz: herkes *c* ölçer."
+      ],
+      "webScene": {
+        "scene": "lightSpeedSame",
+        "beats": [
+          {
+            "phase": "top",
+            "caption": "Günlük süratlerde sürat toplanır: yerdeki gözlemci topu 30 m/s görür."
+          },
+          {
+            "phase": "isik",
+            "caption": "Işıkta toplama olmaz: herkes *c* ölçer."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Işık saati",
+      "steps": [
+        "Saatle birlikte giden gözlemci ışığı dümdüz görür.",
+        "Yerdeki gözlemci için yol uzundur; hareket eden saat yavaş işler."
+      ],
+      "webScene": {
+        "scene": "lightClock",
+        "beats": [
+          {
+            "phase": "icte",
+            "caption": "Saatle birlikte giden gözlemci ışığı dümdüz görür."
+          },
+          {
+            "phase": "disarida",
+            "caption": "Yerdeki gözlemci için yol uzundur; hareket eden saat yavaş işler."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Göreli zaman",
+      "steps": [
+        "**Öz zaman:** Olaya göre durgun olan gözlemcinin, olayın yanındaki saatle ölçtüğü süre.",
+        "**Zaman genişlemesi:** Hareket eden saati izleyen gözlemci, o saatin tik aralığını öz zamandan uzun ölçer.",
+        "**Karşılıklıdır:** Birbirine göre hareket eden iki eylemsiz gözlemci, birbirinin saatini yavaş işliyor ölçer.",
+        "**Ne zaman fark edilir?** Etki, sürat ışık süratine yaklaştıkça büyür; günlük süratlerde ölçülemeyecek kadar küçüktür.",
+        "**Kanıt:** Hızlandırıcılarda ışık süratine yakın giden kararsız parçacıklar, durgun olanlardan daha geç bozunur."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Sürat arttıkça zaman genişlemesi",
+      "steps": [
+        "Etki ancak ışık süratine yakın süratlerde büyür."
+      ],
+      "webScene": {
+        "scene": "timeDilation",
+        "beats": [
+          {
+            "phase": "egri",
+            "caption": "Etki ancak ışık süratine yakın süratlerde büyür."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Uzunluk kısalması",
+      "steps": [
+        "Cisme göre durgun gözlemci öz uzunluğu ölçer.",
+        "Hızla geçen cisim, hareket doğrultusunda kısa ölçülür."
+      ],
+      "webScene": {
+        "scene": "lengthContract",
+        "beats": [
+          {
+            "phase": "dur",
+            "caption": "Cisme göre durgun gözlemci öz uzunluğu ölçer."
+          },
+          {
+            "phase": "hizli",
+            "caption": "Hızla geçen cisim, hareket doğrultusunda kısa ölçülür."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "formula",
+      "title": "Zaman ve uzunluk bağıntıları",
+      "formula": "*t* = *t*₀ / √(1 − *v*²/*c*²)",
+      "notes": [
+        "*t*₀: öz zaman; *t*: hareketli saati izleyen gözlemcinin ölçtüğü süre",
+        "*L* = *L*₀·√(1 − *v*²/*c*²); *L*₀: öz uzunluk",
+        "*v* = 0,6·*c* için karekök 0,8 olur: süre 1,25 katına çıkar, boy 0,8 katına iner.",
+        "*v* = 0,8·*c* için karekök 0,6 olur: süre 5/3 katına çıkar, boy 0,6 katına iner."
+      ],
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Kütle–enerji eşdeğerliği",
+      "steps": [
+        "Tepkimede eksilen kütle enerjiye dönüşür.",
+        "*E* = *m*·*c*²: küçük bir kütle dev bir enerjidir."
+      ],
+      "webScene": {
+        "scene": "massToEnergy",
+        "beats": [
+          {
+            "phase": "fark",
+            "caption": "Tepkimede eksilen kütle enerjiye dönüşür."
+          },
+          {
+            "phase": "denklem",
+            "caption": "*E* = *m*·*c*²: küçük bir kütle dev bir enerjidir."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Kütle–enerji eşdeğerliği nerede görülür?",
+      "steps": [
+        "**Güneş:** Hidrojen çekirdekleri birleşip helyum olur; ürünlerin kütlesi biraz azdır, fark ışık olarak yayılır.",
+        "**Nükleer santral:** Uranyum çekirdekleri bölünür; kütledeki küçük azalma ısı olarak açığa çıkar.",
+        "**Madde ve karşıt madde:** Elektron ile pozitron karşılaşınca kütleleri tamamen gama ışınlarına dönüşür.",
+        "**Kimyasal tepkimeler:** Yanmada da kütle azalır ama azalma ölçülemeyecek kadar küçüktür."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: ışık hızına yakın",
+      "lead": "Hesapla, ayarla, dene.",
+      "steps": [
+        "**Hangisi?** Neyin değiştiğini, neyin değişmediğini seçin.",
+        "**Kimin saati?** Dünya'da geçen süreyi bulun.",
+        "**Gemiyi ölç:** hızla geçen geminin boyunu bulun."
+      ],
+      "webSim": {
+        "simulation": "relativityGame",
+        "start": {}
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Michelson–Morley deneyi (1887) esir rüzgârını saptayamadı; defalarca yinelenen deney esir düşüncesini sarstı.",
+        "1. postüla: fizik yasaları bütün eylemsiz gözlemciler için aynıdır.",
+        "2. postüla: ışığın boşluktaki sürati *c*, kaynağın ve gözlemcinin hareketinden bağımsızdır.",
+        "Hareket eden saat yavaş işler (zaman genişlemesi); hareket eden cisim hareket doğrultusunda kısa ölçülür.",
+        "Göreli etkiler yalnızca ışık süratine yakın süratlerde belirgindir.",
+        "Kütle ile enerji eşdeğerdir: *E* = *m*·*c*²; küçük bir kütle çok büyük bir enerjiye karşılık gelir."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "g12-modern-fizik-ozel-gorelilik-ornek-1",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Defne, düz rayda sarsıntısız ve sabit süratle giden bir trenin penceresiz vagonunda basit sarkaç deneyi yapıyor ve periyodu ölçüyor. Aynı sarkacı daha önce istasyonda, durgun bir masada da salındırmıştı.",
+      "stem": "Defne'nin trende ölçtüğü periyot, istasyonda ölçtüğüne göre nasıldır?",
+      "options": [
+        "Daha kısadır; trenin hareketi sarkacı hızlandırır.",
+        "Daha uzundur; hareket eden saatler yavaş işler.",
+        "Aynıdır; fizik yasaları bütün eylemsiz gözlemciler için aynıdır.",
+        "Trenin hareket yönüne göre bazen uzun, bazen kısa olur."
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Sabit hızla giden vagon da durgun istasyon da eylemsiz gözlem çerçevesidir.",
+        "Görelilik ilkesine göre fizik yasaları iki çerçevede de aynıdır; sarkaç vagonda da istasyondaki gibi salınır.",
+        "Sarkaç Defne'ye göre durgundur; zaman genişlemesi yalnızca sarkaca göre hareket eden bir gözlemcinin ölçümünde görülür.",
+        "Periyot aynıdır; Defne vagonun hareket ettiğini bu deneyle anlayamaz."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g12-modern-fizik-ozel-gorelilik-ornek-2",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Hakan, Michelson–Morley deneyinin sonraki yıllarda yılın farklı aylarında da tekrarlandığını okuyor. Dünya'nın Güneş çevresindeki hareketini düşünerek bunun nedenini bulmaya çalışıyor.",
+      "stem": "Deneyin farklı aylarda tekrarlanmasının nedeni aşağıdakilerden hangisidir?",
+      "options": [
+        "Işığın sürati mevsime göre değişir; yazın ve kışın farklı sonuç beklenir.",
+        "Dünya'nın hareket yönü yıl içinde değişir; bir ölçümde Dünya esire göre durgun olsa bile başka bir ayda olamaz.",
+        "Aynalar sıcaklıkla genleştiği için deney yalnızca kışın doğru sonuç verir.",
+        "Esir rüzgârı yalnızca bazı aylarda eser; deneyin o ayları yakalaması gerekir."
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Dünya, Güneş çevresinde dolanırken hareket yönü yıl boyunca değişir.",
+        "Deneyin yapıldığı gün Dünya esirle birlikte hareket ediyor olsaydı rüzgâr ölçülemezdi; altı ay sonra ise Dünya ters yönde hareket eder ve rüzgâr belirgin olmalıdır.",
+        "Farklı aylarda yapılan ölçümler de saçaklarda beklenen kaymayı göstermedi; sonuç bir rastlantı değildi.",
+        "Esir düşüncesine göre ışığın sürati mevsimle değil, Dünya'nın esire göre hareketiyle değişmeliydi."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g12-modern-fizik-ozel-gorelilik-ornek-3",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Astronot Efe, Dünya'ya göre ışık süratine yakın sabit süratle giden bir gemide, kendi saatine göre 10 dakika süren bir deney yapıyor. Dünya'daki kontrol merkezinde Lale, sinyallerin yolda geçen süresini de hesaba katarak deneyin süresini buluyor.",
+      "stem": "Lale'nin bulduğu süre için aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "10 dakikadan kısadır.",
+        "Tam 10 dakikadır.",
+        "Geminin Dünya'ya yaklaşıp uzaklaşmasına göre kısa ya da uzundur.",
+        "10 dakikadan uzundur."
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "Deney gemide, Efe'nin yanında olur; Efe'nin ölçtüğü 10 dakika öz zamandır.",
+        "Lale'ye göre gemi ve Efe'nin saati hareket etmektedir.",
+        "Hareket eden saat yavaş işler: Lale deneyin süresini öz zamandan, yani 10 dakikadan uzun bulur.",
+        "Sinyalin yolda geçen süresi hesaba katıldığı için sonuç geminin yaklaşıp uzaklaşmasına bağlı değildir."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g12-modern-fizik-ozel-gorelilik-ornek-4",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Zeynep, bir uzay istasyonunun yanından ışık süratine yakın sabit süratle geçen bir gemide. İstasyonun boyunu ve yüksekliğini ölçüyor; istasyonun boyu geminin hareket doğrultusunda, yüksekliği bu doğrultuya diktir. İstasyondakiler de aynı ölçümleri kendi cetvelleriyle yapıyor.",
+      "stem": "Zeynep'in ölçümleri, istasyondakilerin ölçümlerine göre nasıldır?",
+      "options": [
+        "Boyu kısa, yüksekliği aynı",
+        "İkisi de aynı; istasyon durgun olduğu için kısalma olmaz.",
+        "Boyu aynı, yüksekliği kısa",
+        "İkisi de kısa"
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "İstasyondakilere göre istasyon durgundur; onların ölçümleri öz uzunluklardır.",
+        "Zeynep'e göre gemi durgun, istasyon ters yönde hareket etmektedir.",
+        "Hareket eden cismin yalnızca hareket doğrultusundaki boyu kısa ölçülür: Zeynep istasyonun boyunu kısa ölçer.",
+        "Yükseklik harekete dik olduğu için değişmez."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g12-modern-fizik-ozel-gorelilik-ornek-5",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Mert, demir bir bloğu ocakta ısıtıyor. Kütle–enerji eşdeğerliğini öğrenen Mert, bloğun ısınınca kütlesinin değişip değişmediğini merak ediyor.",
+      "stem": "Isınan bloğun kütlesi için aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Azalır; ısınmak için blok kütlesinin bir kısmını harcar.",
+        "Değişmez; kütle ve enerji birbirinden bağımsızdır.",
+        "Çok az artar; ama artış terazide ölçülemeyecek kadar küçüktür.",
+        "Belirgin biçimde artar; ısınan blok terazide ağır gelir."
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Kütle–enerji eşdeğerliğine göre bir sisteme enerji verilince kütlesi artar.",
+        "Blok ocaktan enerji alır; kütlesi bu enerjiye eşdeğer miktarda artar.",
+        "*E* = *m*·*c*² bağıntısında *c*² çok büyüktür; ocaktan alınan enerjiye karşılık gelen kütle son derece küçüktür.",
+        "Bu yüzden kütle artışı terazide ölçülemez; ama sıfır değildir."
+      ],
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" width="900" height="380" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="380" fill="#FFFFFF"/>
+<text x="314" y="76" font-size="34" text-anchor="end" fill="#151B26"><tspan>giriş gücü</tspan></text>
+<rect x="330" y="38" width="440.0" height="56" fill="#0066E6" stroke="#0066E6" stroke-width="2"/>
+<text x="784.0" y="76" font-size="34" text-anchor="start" fill="#151B26"><tspan>500 W</tspan></text>
+<text x="314" y="164" font-size="34" text-anchor="end" fill="#151B26"><tspan>bobinlerde ısı</tspan></text>
+<rect x="330" y="126" width="44.0" height="56" fill="#CC1F3A" stroke="#CC1F3A" stroke-width="2"/>
+<text x="388.0" y="164" font-size="34" text-anchor="start" fill="#151B26"><tspan>50 W</tspan></text>
+<text x="314" y="252" font-size="34" text-anchor="end" fill="#151B26"><tspan>çekirdekte ısı</tspan></text>
+<rect x="330" y="214" width="22.0" height="56" fill="#CC1F3A" stroke="#CC1F3A" stroke-width="2"/>
+<text x="366.0" y="252" font-size="34" text-anchor="start" fill="#151B26"><tspan>25 W</tspan></text>
+<text x="314" y="340" font-size="34" text-anchor="end" fill="#151B26"><tspan>çıkış gücü</tspan></text>
+<text x="344" y="340" font-size="40" text-anchor="start" fill="#151B26" font-weight="700"><tspan>?</tspan></text>
+<line x1="330" y1="20" x2="330" y2="376" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,262 @@
+{
+  "konu": "g11-optik-kuresel-aynalar",
+  "sorular": [
+    {
+      "id": "g11-optik-kuresel-aynalar-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g11-optik-kuresel-aynalar-dy1",
+        "alt:kavramlar-ve-ozel-isinlar"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.11.3.3"
+      ],
+      "verified": true,
+      "story": "Eğrilik yarıçapı 40 cm olan çukur bir ayna ve asal eksene yakın, küçük açılı ışınlar düşünülüyor. Asal eksen üzerinde aynanın merkezi M ve odak noktası F işaretlenmiştir.",
+      "ifadeler": [
+        {
+          "ifade": "F noktası aynadan 20 cm uzaktadır.",
+          "dogru": true,
+          "gerekce": "*f* = *R* / 2 = 40 cm / 2 = 20 cm."
+        },
+        {
+          "ifade": "Asal eksene paralel gelen ışın, yansıdıktan sonra M noktasından geçer.",
+          "dogru": false,
+          "gerekce": "Asal eksene paralel gelen ışınlar yansıdıktan sonra F'den geçer. M aynadan 40 cm, F ise 20 cm uzaktadır."
+        },
+        {
+          "ifade": "M noktasına doğru gönderilen ışın, yansıdıktan sonra geldiği yol üzerinden geri döner.",
+          "dogru": true,
+          "gerekce": "M'ye yönelen ışın yüzeye dik çarpar; gelme açısı 0° olduğundan yansıma açısı da 0°'dir ve ışın geri döner."
+        }
+      ]
+    },
+    {
+      "id": "g11-optik-kuresel-aynalar-dy2",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g11-optik-kuresel-aynalar-dy2",
+        "alt:goruntu-olusumu"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.11.3.4"
+      ],
+      "verified": true,
+      "story": "Odak uzaklığı 12 cm olan çukur bir aynanın asal ekseni üzerinde, aynadan 18 cm uzakta küçük bir cisim bulunuyor. Ayna denklemi 1/*f* = 1/*d*ₒ + 1/*d*ᵢ kullanılacaktır.",
+      "ifadeler": [
+        {
+          "ifade": "Görüntü aynanın önünde, aynadan 36 cm uzaktadır.",
+          "dogru": true,
+          "gerekce": "1/*d*ᵢ = 1/12 − 1/18 = 1/36 olduğundan *d*ᵢ = 36 cm; sonuç pozitif olduğu için görüntü aynanın önündedir."
+        },
+        {
+          "ifade": "Görüntü sanaldır ve perdede toplanamaz.",
+          "dogru": false,
+          "gerekce": "*d*ᵢ pozitif çıktığı için görüntü gerçektir; ışınlar gerçekten kesişir ve görüntü perdede toplanır."
+        },
+        {
+          "ifade": "Cisim aynadan 6 cm uzağa getirilirse görüntü sanal, düz ve cisimden büyük olur.",
+          "dogru": true,
+          "gerekce": "6 cm < 12 cm olduğundan cisim F ile T arasındadır. 1/*d*ᵢ = 1/12 − 1/6 = −1/12 olduğundan *d*ᵢ = −12 cm; görüntü sanal, düz ve büyüktür."
+        }
+      ]
+    },
+    {
+      "id": "g11-optik-kuresel-aynalar-dy3",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g11-optik-kuresel-aynalar-dy3",
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.11.3.4"
+      ],
+      "verified": true,
+      "story": "Odak uzaklığının büyüklüğü 30 cm olan tümsek bir güvenlik aynasının önünde, aynadan 60 cm uzakta bir cisim duruyor. Tümsek ayna için ayna denkleminde *f* eksi alınır.",
+      "ifadeler": [
+        {
+          "ifade": "Görüntü aynanın arkasında, aynadan 20 cm uzaktadır.",
+          "dogru": true,
+          "gerekce": "1/*d*ᵢ = −1/30 − 1/60 = −3/60 = −1/20 olduğundan *d*ᵢ = −20 cm."
+        },
+        {
+          "ifade": "Görüntünün boyu cismin boyunun yarısıdır.",
+          "dogru": false,
+          "gerekce": "*h*ᵢ / *h*ₒ = 20 / 60 = 1/3; görüntü cismin üçte biri boyundadır."
+        },
+        {
+          "ifade": "Cisim aynaya 30 cm uzaklığa kadar yaklaştırılsa da görüntü sanal ve düz olur.",
+          "dogru": true,
+          "gerekce": "Tümsek aynada görüntü cismin konumu ne olursa olsun sanal, düz ve küçüktür; 30 cm'de 1/*d*ᵢ = −1/30 − 1/30 olduğundan *d*ᵢ = −15 cm."
+        }
+      ]
+    },
+    {
+      "id": "g11-optik-kuresel-aynalar-dy4",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.11.3.3"
+      ],
+      "verified": true,
+      "ifade": "Çukur aynada cisim F noktasındayken görüntü, aynadan 2*f* uzaklıkta oluşur.",
+      "dogru": false,
+      "gerekce": "Cisim F'deyken yansıyan ışınlar asal eksene paralel gider; ışınlar kesişmez ve görüntü oluşmaz."
+    },
+    {
+      "id": "g11-optik-kuresel-aynalar-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:kavramlar-ve-ozel-isinlar"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.11.3.3"
+      ],
+      "verified": true,
+      "stem": "Asal eksene yakın, küçük açılı ışınlar için, eğrilik yarıçapı 48 cm olan bir çukur ayna düşünün. (a) Aynanın odak uzaklığını bulun. (b) Asal eksene paralel gelen bir ışının yansıdıktan sonra asal ekseni aynadan kaç cm uzaklıkta kestiğini yazın. (c) Eğrilik yarıçapı aynı olan bir tümsek aynada, asal eksene paralel gelen ışının yansımasının uzantısının asal ekseni aynanın hangi tarafında ve kaç cm uzaklıkta kestiğini yazın.",
+      "ornekYanit": "(a) *f* = *R* / 2 = 48 cm / 2 = 24 cm. (b) Paralel ışın yansıdıktan sonra F'den geçer; asal ekseni aynadan 24 cm uzaklıkta keser. (c) Tümsek aynada uzantı aynanın arkasındaki F'den geçer; asal ekseni aynanın arkasında, 24 cm uzaklıkta keser.",
+      "puanlama": [
+        {
+          "olcut": "Odak uzaklığını *f* = *R* / 2 = 24 cm olarak bulur.",
+          "puan": 2
+        },
+        {
+          "olcut": "Çukur aynada paralel ışının asal ekseni aynadan 24 cm uzaklıktaki F noktasında kestiğini yazar.",
+          "puan": 2
+        },
+        {
+          "olcut": "Tümsek aynada uzantının asal ekseni aynanın arkasında, 24 cm uzaklıkta kestiğini yazar.",
+          "puan": 2
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "48/2",
+        "expected": 24
+      }
+    },
+    {
+      "id": "g11-optik-kuresel-aynalar-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:goruntu-olusumu"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.11.3.4"
+      ],
+      "verified": true,
+      "stem": "Asal eksene yakın, küçük açılı ışınlar için, odak uzaklığı 12 cm olan çukur bir aynanın önünde, aynadan 18 cm uzakta 4 cm boyunda bir cisim bulunuyor. Ayna denklemi 1/*f* = 1/*d*ₒ + 1/*d*ᵢ ve büyütme bağıntısı *h*ᵢ / *h*ₒ = *d*ᵢ / *d*ₒ kullanılacak; çukur aynada *f* pozitiftir, *d*ᵢ pozitifse görüntü aynanın önündedir. (a) Görüntünün aynaya uzaklığını bulun. (b) Görüntünün boyunu bulun. (c) Görüntünün gerçek mi sanal mı, düz mü ters mi olduğunu belirtin.",
+      "ornekYanit": "(a) 1/*d*ᵢ = 1/12 − 1/18 = 1/36 olduğundan *d*ᵢ = 36 cm. (b) *h*ᵢ = *h*ₒ · *d*ᵢ / *d*ₒ = 4 cm · 36 / 18 = 8 cm. (c) *d*ᵢ pozitif olduğundan görüntü gerçektir; cisim F ile M arasında olduğundan görüntü ters (ve büyük) oluşur.",
+      "puanlama": [
+        {
+          "olcut": "Görüntünün aynaya uzaklığını 36 cm bulur.",
+          "puan": 2
+        },
+        {
+          "olcut": "Görüntünün boyunu 8 cm bulur.",
+          "puan": 2
+        },
+        {
+          "olcut": "Görüntünün gerçek olduğunu belirtir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Görüntünün ters olduğunu belirtir.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "1/(1/12-1/18)",
+        "expected": 36
+      }
+    },
+    {
+      "id": "g11-optik-kuresel-aynalar-au3",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.11.3.4"
+      ],
+      "verified": true,
+      "stem": "Asal eksene yakın, küçük açılı ışınlar için, odak uzaklığının büyüklüğü 30 cm olan bir tümsek ayna alın. Ayna denkleminde tümsek ayna için *f* eksi alınır; *d*ᵢ eksi çıkarsa görüntü sanaldır. Aynanın önünde, aynadan 90 cm uzakta 60 cm boyunda bir cisim bulunuyor. (a) Görüntünün aynaya uzaklığını bulun. (b) Görüntünün boyunu bulun. (c) Görüntünün gerçek mi sanal mı, düz mü ters mi olduğunu belirtin.",
+      "ornekYanit": "(a) 1/*d*ᵢ = −1/30 − 1/90 = −4/90 olduğundan *d*ᵢ = −22,5 cm; görüntü aynanın 22,5 cm arkasındadır. (b) *h*ᵢ = *h*ₒ · |*d*ᵢ| / *d*ₒ = 60 cm · 22,5 / 90 = 15 cm. (c) *d*ᵢ eksi olduğundan görüntü sanaldır; tümsek aynada görüntü düzdür.",
+      "puanlama": [
+        {
+          "olcut": "Görüntünün aynaya uzaklığını 22,5 cm bulur.",
+          "puan": 2
+        },
+        {
+          "olcut": "Görüntünün boyunu 15 cm bulur.",
+          "puan": 2
+        },
+        {
+          "olcut": "Görüntünün sanal olduğunu belirtir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Görüntünün düz olduğunu belirtir.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "1/(1/30+1/90)",
+        "expected": 22.5
+      }
+    },
+    {
+      "id": "g11-optik-kuresel-aynalar-au4",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.11.3.3",
+        "FİZ.11.3.4"
+      ],
+      "verified": true,
+      "stem": "Asal eksene yakın, küçük açılı ışınlar için, odak uzaklığı 10 cm olan bir çukur aynanın önünde, aynadan 15 cm uzakta, asal eksene dik duran bir okun ucundan çıkan ışınları düşünün. (a) Ok ucundan çıkan, asal eksene paralel ışının yansıdıktan sonra hangi noktadan geçeceğini yazın. (b) Ok ucundan çıkıp aynanın tepe noktasına çarpan ışının nasıl yansıyacağını açıklayın. (c) Bu iki yansıyan ışının kesiştiği noktanın aynaya göre yerini ve asal eksene göre yerini belirtin; ok ucunun görüntüsünün aynadan uzaklığını çizimle ya da ayna denklemiyle bulun.",
+      "ornekYanit": "(a) Paralel ışın yansıdıktan sonra F'den geçer. (b) Tepe noktasına gelen ışın, asal eksenle yaptığı açıya eşit açıyla asal eksenin öbür yanına yansır. (c) Işınlar aynanın önünde, asal eksenin altında kesişir (görüntü gerçek ve ters). 1/*d*ᵢ = 1/10 − 1/15 = 1/30 olduğundan görüntü aynadan 30 cm uzaktadır.",
+      "puanlama": [
+        {
+          "olcut": "Paralel ışının yansıdıktan sonra F noktasından geçtiğini yazar.",
+          "puan": 2
+        },
+        {
+          "olcut": "Tepe noktasına gelen ışının asal eksenle yaptığı açıya eşit açıyla asal eksenin öbür yanına yansıdığını yazar.",
+          "puan": 2
+        },
+        {
+          "olcut": "Yansıyan ışınların aynanın önünde kesiştiğini yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Yansıyan ışınların asal eksenin altında kesiştiğini yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Görüntünün aynadan uzaklığını 30 cm bulur.",
+          "puan": 2
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "1/(1/10-1/15)",
+        "expected": 30
+      }
+    }
+  ]
+}

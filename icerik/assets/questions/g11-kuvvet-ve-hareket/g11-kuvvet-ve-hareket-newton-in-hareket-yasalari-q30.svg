@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="900" height="340" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="340" fill="#FFFFFF"/>
+<line x1="250.0" y1="30.0" x2="640.0" y2="30.0" stroke="#151B26" stroke-width="8" stroke-linecap="round"/>
+<line x1="420.0" y1="30.0" x2="420.0" y2="170.0" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<rect x="335.0" y="170.0" width="170.0" height="110.0" rx="5" fill="#F3D9A4" stroke="#151B26" stroke-width="3"/>
+<text x="420.0" y="238.3" font-size="38" text-anchor="middle" fill="#151B26">20 kg</text>
+<line x1="560.0" y1="170.0" x2="560.0" y2="265.0" stroke="#0066E6" stroke-width="6" stroke-linecap="round"/>
+<polygon points="560.0,280.0 570.2,257.2 549.8,257.2" fill="#0066E6"/>
+<text x="578.0" y="239.0" font-size="40" text-anchor="start" fill="#0066E6">2 m/s</text>
+</svg>

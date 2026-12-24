@@ -1,0 +1,292 @@
+{
+  "konu": "g9-fizik-bilimi-fizik-bilimine-yon-verenler",
+  "sorular": [
+    {
+      "id": "g9-fizik-bilimi-fizik-bilimine-yon-verenler-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:bilim-insani"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.1.3"
+      ],
+      "verified": true,
+      "story": "Sınıf panosundaki zaman şeridine Hazini (12. yüzyıl), Galileo (1564–1642) ve Einstein (1879–1955) yerleştirilmiştir.",
+      "ifadeler": [
+        {
+          "ifade": "Hazini, Galileo'dan önce yaşamıştır.",
+          "dogru": true,
+          "gerekce": "Hazini 12. yüzyılda, Galileo 1564–1642 yıllarında yaşadı; Hazini daha eskidir."
+        },
+        {
+          "ifade": "Einstein, Galileo'dan önce yaşamıştır.",
+          "dogru": false,
+          "gerekce": "Einstein 1879–1955, Galileo 1564–1642 yıllarında yaşadı; Galileo daha eskidir."
+        },
+        {
+          "ifade": "Galileo'nun yaşamı, Einstein doğmadan önce sona ermiştir.",
+          "dogru": true,
+          "gerekce": "Galileo 1642'de öldü, Einstein 1879'da doğdu."
+        }
+      ]
+    },
+    {
+      "id": "g9-fizik-bilimi-fizik-bilimine-yon-verenler-dy2",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:bilim-insani"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.9.1.3"
+      ],
+      "verified": true,
+      "ifade": "İbnülheysem, Galileo ve Einstein'dan hem İbnülheysem hem de Einstein, Galileo'dan önce yaşamıştır.",
+      "dogru": false,
+      "gerekce": "İbnülheysem (yaklaşık 965–1040) ve Hazini (12. yüzyıl) Galileo'dan (1564–1642) önce yaşadı; ancak bu konudaki Farabi (9.–10. yüzyıl), İbn-i Sina (yaklaşık 980–1037) ve Cezeri (12.–13. yüzyıl) de Galileo'dan önce yaşadı."
+    },
+    {
+      "id": "g9-fizik-bilimi-fizik-bilimine-yon-verenler-dy3",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ibnulheysem"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.9.1.3"
+      ],
+      "verified": true,
+      "ifade": "İbnülheysem, görmenin cisimlerden gelen ışığın göze girmesiyle olduğunu savundu.",
+      "dogru": true,
+      "gerekce": "İbnülheysem Kitâbü'l-Menâzır adlı eserinde görmeyi, cisimlerden gelen ışığın göze girmesiyle açıkladı."
+    },
+    {
+      "id": "g9-fizik-bilimi-fizik-bilimine-yon-verenler-dy4",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ibnulheysem"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.1.3"
+      ],
+      "verified": true,
+      "ifade": "Hazini, cisimleri yalnızca havada tartarak özkütle buldu.",
+      "dogru": false,
+      "gerekce": "Hazini cisimleri havada ve suda tartarak birçok maddenin özkütlesini buldu."
+    },
+    {
+      "id": "g9-fizik-bilimi-fizik-bilimine-yon-verenler-dy5",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:galileo-newton"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.9.1.3"
+      ],
+      "verified": true,
+      "ifade": "Galileo, teleskopla Ay'daki dağları ve Jüpiter'in dört uydusunu gözledi.",
+      "dogru": true,
+      "gerekce": "Galileo'nun geliştirdiği teleskopla Ay'daki dağları ve Jüpiter'in dört uydusunu gözlediği anlatılır."
+    },
+    {
+      "id": "g9-fizik-bilimi-fizik-bilimine-yon-verenler-dy6",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:galileo-newton"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.1.3"
+      ],
+      "verified": true,
+      "ifade": "Newton'un prizma deneyi, renklerin prizmanın camından geldiğini gösterir.",
+      "dogru": false,
+      "gerekce": "Newton beyaz ışığı prizmayla renklere ayırdı ve ters çevrilmiş prizmayla yeniden beyaz ışığa birleştirdi; renklerin beyaz ışıkta bulunduğunu gösterdi."
+    },
+    {
+      "id": "g9-fizik-bilimi-fizik-bilimine-yon-verenler-dy7",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:einstein-turk"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.1.3"
+      ],
+      "verified": true,
+      "ifade": "Einstein 1921 Nobel Fizik Ödülü'nü görelilik kuramı ile aldı.",
+      "dogru": false,
+      "gerekce": "Einstein 1921 Nobel Fizik Ödülü'nü fotoelektrik olayı açıklamasıyla aldı."
+    },
+    {
+      "id": "g9-fizik-bilimi-fizik-bilimine-yon-verenler-dy8",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:einstein-turk"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.1.3"
+      ],
+      "verified": true,
+      "ifade": "Feza Gürsey İstanbul'da, Asım Orhan Barut Malatya'da doğmuştur.",
+      "dogru": true,
+      "gerekce": "Feza Gürsey (1921–1992) İstanbul'da doğan, Asım Orhan Barut (1926–1994) Malatya doğumlu Türk fizikçidir."
+    },
+    {
+      "id": "g9-fizik-bilimi-fizik-bilimine-yon-verenler-dy9",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:cikarim"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.9.1.3"
+      ],
+      "verified": true,
+      "ifade": "“Büyük buluşlar bir anda, şans eseri ortaya çıkar.” çıkarımı, Galileo'nun ölçümlerini defalarca tekrarlaması ve Einstein'ın 1905'ten 1915'e kuramını geliştirmeye çalışması örnekleriyle desteklenir.",
+      "dogru": false,
+      "gerekce": "Bu örnekler buluşların uzun ve kararlı çalışmanın ürünü olduğunu gösterir; çıkarım kanıtlarla desteklenmez."
+    },
+    {
+      "id": "g9-fizik-bilimi-fizik-bilimine-yon-verenler-dy10",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:cikarim"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.9.1.3"
+      ],
+      "verified": true,
+      "ifade": "Bilimsel bilgi kanıta dayanır; yeni kanıtlarla değişebilir ya da genişleyebilir.",
+      "dogru": true,
+      "gerekce": "Bilimsel bilgi kanıtlara dayanır ve yeni kanıtlar bulundukça değişebilir ya da genişleyebilir."
+    },
+    {
+      "id": "g9-fizik-bilimi-fizik-bilimine-yon-verenler-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:bilim-insani"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.1.3"
+      ],
+      "verified": true,
+      "stem": "İbnülheysem, Galileo ve Einstein'ı eskiden yeniye doğru sıralayınız. Galileo'nun 1564–1642 yıllarında yaşadığını bilerek kaç yıl yaşadığını hesaplayınız.",
+      "ornekYanit": "Sıralama: İbnülheysem (yaklaşık 965–1040), Galileo (1564–1642), Einstein (1879–1955). Galileo'nun yaşı: 1642 − 1564 = 78 yıl.",
+      "puanlama": [
+        {
+          "olcut": "İbnülheysem, Galileo, Einstein sıralamasını yaşadıkları yıllara dayanarak doğru yapıyor.",
+          "puan": 3
+        },
+        {
+          "olcut": "Galileo'nun yaşam süresini 1642 − 1564 = 78 yıl olarak buluyor.",
+          "puan": 3
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "1642-1564",
+        "expected": 78
+      }
+    },
+    {
+      "id": "g9-fizik-bilimi-fizik-bilimine-yon-verenler-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ibnulheysem"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.1.3"
+      ],
+      "verified": true,
+      "stem": "İbnülheysem'in karanlık odasında (iğne delikli kutu, karşı yüzde yağlı kâğıt perde) el feneri yukarı çıkarılıyor. Perdedeki ışık lekesi hangi yönde hareket eder? Nedenini açıklayınız. Delik büyütülürse görüntüde ne değişir?",
+      "ornekYanit": "Leke aşağı iner. Işık doğrular boyunca yayılır; üstten gelen ışık delikte çaprazlanıp perdenin altına düşer. Delik büyürse görüntü bulanıklaşır.",
+      "puanlama": [
+        {
+          "olcut": "Lekenin aşağı indiğini belirtiyor.",
+          "puan": 2
+        },
+        {
+          "olcut": "Işığın doğrular boyunca yayıldığını söylüyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Işığın delikte çaprazlandığını (üstten gelenin altta görüldüğünü) söylüyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Deliğin büyümesiyle görüntünün bulanıklaştığını belirtiyor.",
+          "puan": 2
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g9-fizik-bilimi-fizik-bilimine-yon-verenler-au3",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:einstein-turk"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.9.1.3"
+      ],
+      "verified": true,
+      "stem": "Einstein'ın kuramının öngördüğü hangi olay 1919'da nasıl sınanmıştır? Görelilik bugün hangi teknolojide kullanılır?",
+      "ornekYanit": "Kuram, ışığın Güneş yakınında bükülmesini öngördü; bu, 1919'daki bir Güneş tutulmasında yapılan gözlemlerle desteklendi. Görelilik bugün uydu konum sistemlerinde kullanılır.",
+      "puanlama": [
+        {
+          "olcut": "Öngörüyü (ışığın Güneş yakınında bükülmesi) belirtiyor.",
+          "puan": 2
+        },
+        {
+          "olcut": "Öngörünün 1919'daki Güneş tutulmasında gözlemle desteklendiğini söylüyor.",
+          "puan": 2
+        },
+        {
+          "olcut": "Göreliliğin uydu konum sistemlerinde kullanıldığını belirtiyor.",
+          "puan": 2
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g9-fizik-bilimi-fizik-bilimine-yon-verenler-au4",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:cikarim"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.9.1.3"
+      ],
+      "verified": true,
+      "stem": "Bir öğrenci “Bilim insanı merak, soru, gözlem ve deney, kanıt, sonuç adımlarını hep bu sırayla, geri dönmeden izler.” diyor. Bu çıkarımı değerlendiriniz ve İbnülheysem'den kanıta dayanmaya bir örnek veriniz.",
+      "ornekYanit": "Çıkarım yanlıştır: bu adımlar her zaman bu sırayla izlenmez; bilim insanı adımlar arasında gidip gelir. Örnek: İbnülheysem önceki görüşleri deneyle sınadı.",
+      "puanlama": [
+        {
+          "olcut": "Çıkarımın yanlış olduğunu, adımların her zaman bu sırayla ve geri dönmeden izlenmediğini (bilim insanının adımlar arasında gidip geldiğini) belirtiyor.",
+          "puan": 4
+        },
+        {
+          "olcut": "İbnülheysem'in görüşleri deneyle sınadığını örnek veriyor.",
+          "puan": 2
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    }
+  ]
+}

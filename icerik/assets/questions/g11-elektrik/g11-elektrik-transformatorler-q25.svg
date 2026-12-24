@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 300" width="700" height="300" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="700" height="300" fill="#FFFFFF"/>
+<rect x="10" y="10" width="690" height="280" fill="none" stroke="#151B26" stroke-width="3"/>
+<rect x="10" y="10" width="690" height="70" fill="#E6E2D8" stroke="#151B26" stroke-width="3"/>
+<line x1="110" y1="10" x2="110" y2="290" stroke="#151B26" stroke-width="2" stroke-linecap="round"/>
+<line x1="260" y1="10" x2="260" y2="290" stroke="#151B26" stroke-width="2" stroke-linecap="round"/>
+<line x1="410" y1="10" x2="410" y2="290" stroke="#151B26" stroke-width="2" stroke-linecap="round"/>
+<line x1="560" y1="10" x2="560" y2="290" stroke="#151B26" stroke-width="2" stroke-linecap="round"/>
+<line x1="10" y1="80" x2="700" y2="80" stroke="#151B26" stroke-width="2" stroke-linecap="round"/>
+<line x1="10" y1="150" x2="700" y2="150" stroke="#151B26" stroke-width="2" stroke-linecap="round"/>
+<line x1="10" y1="220" x2="700" y2="220" stroke="#151B26" stroke-width="2" stroke-linecap="round"/>
+<text x="60.0" y="57.6" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700"></text>
+<text x="185.0" y="57.6" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700"><tspan font-style="italic">V</tspan><tspan>₁ (V)</tspan></text>
+<text x="335.0" y="57.6" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700"><tspan font-style="italic">I</tspan><tspan>₁ (A)</tspan></text>
+<text x="485.0" y="57.6" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700"><tspan font-style="italic">V</tspan><tspan>₂ (V)</tspan></text>
+<text x="630.0" y="57.6" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700"><tspan font-style="italic">I</tspan><tspan>₂ (A)</tspan></text>
+<text x="60.0" y="127.6" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700"><tspan>K</tspan></text>
+<text x="185.0" y="127.6" font-size="36" text-anchor="middle" fill="#151B26"><tspan>100</tspan></text>
+<text x="335.0" y="127.6" font-size="36" text-anchor="middle" fill="#151B26"><tspan>4,0</tspan></text>
+<text x="485.0" y="127.6" font-size="36" text-anchor="middle" fill="#151B26"><tspan>200</tspan></text>
+<text x="630.0" y="127.6" font-size="36" text-anchor="middle" fill="#151B26"><tspan>1,5</tspan></text>
+<text x="60.0" y="197.6" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700"><tspan>L</tspan></text>
+<text x="185.0" y="197.6" font-size="36" text-anchor="middle" fill="#151B26"><tspan>50</tspan></text>
+<text x="335.0" y="197.6" font-size="36" text-anchor="middle" fill="#151B26"><tspan>6,0</tspan></text>
+<text x="485.0" y="197.6" font-size="36" text-anchor="middle" fill="#151B26"><tspan>150</tspan></text>
+<text x="630.0" y="197.6" font-size="36" text-anchor="middle" fill="#151B26"><tspan>1,8</tspan></text>
+<text x="60.0" y="267.6" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700"><tspan>M</tspan></text>
+<text x="185.0" y="267.6" font-size="36" text-anchor="middle" fill="#151B26"><tspan>120</tspan></text>
+<text x="335.0" y="267.6" font-size="36" text-anchor="middle" fill="#151B26"><tspan>5,0</tspan></text>
+<text x="485.0" y="267.6" font-size="36" text-anchor="middle" fill="#151B26"><tspan>60</tspan></text>
+<text x="630.0" y="267.6" font-size="36" text-anchor="middle" fill="#151B26"><tspan>8,0</tspan></text>
+</svg>

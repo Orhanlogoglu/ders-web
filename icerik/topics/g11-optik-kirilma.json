@@ -1,0 +1,397 @@
+{
+  "id": "g11-optik-kirilma",
+  "title": "Kırılma",
+  "reviewed": false,
+  "slides": [
+    {
+      "type": "title",
+      "title": "Kırılma",
+      "subtitle": "Işık bir saydam ortamdan ötekine geçerken",
+      "image": "g11-optik-kirik-kalem.jpg"
+    },
+    {
+      "type": "imageText",
+      "title": "Kırık kalem, çöldeki “su”",
+      "image": "g11-optik-serap-yol.jpg",
+      "body": "Su dolu bardaktaki kalem kırık görünür. Sıcak bir günde asfalt yolun ya da çölün uzak kısmı suyla kaplıymış gibi parlar.\n\nİkisinin de nedeni aynıdır: ışık, bir ortamdan ötekine geçerken yön değiştirir."
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: dalgalarda kırılma",
+      "recallFrom": [
+        "g10-dalgalar-su-dalgalarinda-yansima",
+        "g11-optik-duzlem-aynalar"
+      ],
+      "steps": [
+        "Dalga derinden sığa geçerken sürati ve dalga boyu küçülür; ışın normale yaklaşır.",
+        "Sığdan derine geçerken sürat ve dalga boyu büyür; ışın normalden uzaklaşır.",
+        "Frekans değişmez; frekansı kaynak belirler. Dik gelen dalganın doğrultusu değişmez.",
+        "Gelme açısı, gelen ışın ile normal arasındaki açıdır; açılar yüzeyle değil, normalle ölçülür."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Kırılma ve kırma indisi",
+      "steps": [
+        "**Kırılma:** Işığın bir saydam ortamdan başka bir saydam ortama geçerken doğrultu değiştirmesi.",
+        "**Neden:** Işığın hızı ortamdan ortama değişir; doğrultu değişimi bu hız farkından kaynaklanır.",
+        "**Kırma indisi:** Işığın boşluktaki hızının ortamdaki hızına oranı; *n* ile gösterilir, birimsizdir.",
+        "**Kırılma açısı:** Kırılan ışın ile normal arasındaki açı, *r*.",
+        "**Dik gelen ışın:** Normal boyunca gelen ışın kırılmadan, doğrultusunu değiştirmeden geçer.",
+        "**Yansıma da var:** Sınıra gelen ışığın bir kısmı her zaman geri yansır."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Kırma indisi",
+      "formula": "*n* = *c* / *v*",
+      "notes": [
+        "*n*: ortamın kırma indisi (birimsiz)",
+        "*c*: ışığın boşluktaki hızı, yaklaşık 3 · 10⁸ m/s",
+        "*v*: ışığın ortamdaki hızı (m/s)",
+        "Hava ≈ 1; su ≈ 1,33; cam ≈ 1,5; elmas ≈ 2,4",
+        "Kırma indisi büyük olan ortam daha çok kırıcıdır; ışık orada daha yavaştır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Işık nasıl kırılır?",
+      "steps": [
+        "**Havadan suya:** ışık yavaşlar, normale yaklaşır.",
+        "**Nedeni:** dalga cephesinin suya önce giren ucu önce yavaşlar; demet döner.",
+        "**Sudan havaya:** ışık hızlanır, normalden uzaklaşır; aynı yolu ters yönde izler.",
+        "**Dik gelen ışın** yavaşlar ama doğrultusu değişmez.",
+        "Gelme açısı büyüdükçe kırılma açısı da büyür. Açıların oranı değişir, **sinüslerin oranı** hep aynı kalır."
+      ],
+      "webScene": {
+        "scene": "refractionLaw",
+        "beats": [
+          {
+            "phase": "havasu",
+            "caption": "**Havadan suya:** ışık yavaşlar, normale yaklaşır."
+          },
+          {
+            "phase": "neden",
+            "caption": "**Nedeni:** dalga cephesinin suya önce giren ucu önce yavaşlar; demet döner."
+          },
+          {
+            "phase": "suhava",
+            "caption": "**Sudan havaya:** ışık hızlanır, normalden uzaklaşır; aynı yolu ters yönde izler."
+          },
+          {
+            "phase": "dik",
+            "caption": "**Dik gelen ışın** yavaşlar ama doğrultusu değişmez."
+          },
+          {
+            "phase": "acilar",
+            "caption": "Gelme açısı büyüdükçe kırılma açısı da büyür. Açıların oranı değişir, **sinüslerin oranı** hep aynı kalır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "formula",
+      "title": "Snell yasası",
+      "formula": "*n*₁ · sin *i* = *n*₂ · sin *r*",
+      "notes": [
+        "*n*₁: ışığın geldiği ortamın kırma indisi",
+        "*n*₂: ışığın geçtiği ortamın kırma indisi",
+        "*i*: gelme açısı",
+        "*r*: kırılma açısı",
+        "*n*₂ > *n*₁ ise *r* < *i*: ışık normale yaklaşır; *n*₂ < *n*₁ ise normalden uzaklaşır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Sınır açısı ve tam yansıma",
+      "steps": [
+        "Çok kırıcı ortamdan az kırıcıya geçen ışık normalden uzaklaşır; bir kısmı da yansır.",
+        "Gelme açısı büyüdükçe çıkan ışın yüzeye yaklaşır. Çıkış açısı 90° olduğunda gelme açısı **sınır açısıdır**.",
+        "Gelme açısı sınır açısını geçince ışık çıkamaz: **tam yansıma**."
+      ],
+      "webScene": {
+        "scene": "criticalAngle",
+        "beats": [
+          {
+            "phase": "kucuk",
+            "caption": "Çok kırıcı ortamdan az kırıcıya geçen ışık normalden uzaklaşır; bir kısmı da yansır."
+          },
+          {
+            "phase": "sinir",
+            "caption": "Gelme açısı büyüdükçe çıkan ışın yüzeye yaklaşır. Çıkış açısı 90° olduğunda gelme açısı **sınır açısıdır**."
+          },
+          {
+            "phase": "tam",
+            "caption": "Gelme açısı sınır açısını geçince ışık çıkamaz: **tam yansıma**."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "formula",
+      "title": "Sınır açısı",
+      "formula": "sin *c* = *n*₂ / *n*₁",
+      "notes": [
+        "*c*: sınır açısı (bu bağıntıda ışık hızı değil)",
+        "*n*₁: ışığın bulunduğu, daha çok kırıcı ortamın indisi",
+        "*n*₂: ışığın geçmeye çalıştığı, daha az kırıcı ortamın indisi",
+        "Su–hava için *c* ≈ 49°, cam–hava için *c* ≈ 42°, elmas–hava için *c* ≈ 24°.",
+        "Gelme açısı sınır açısından büyükse ışık kırılmaz, tamamen yansır: tam yansıma.",
+        "Elmasın parıltısı ve fiber optik kablolar tam yansımayla açıklanır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Serap nasıl oluşur?",
+      "steps": [
+        "Yere yakın hava çok sıcaktır; sıcak havanın kırma indisi biraz daha küçüktür.",
+        "Aşağı inen ışın her katmanda normalden uzaklaşır, sonunda tam yansıyıp yukarı döner.",
+        "Göz ışını düz geri uzatır; gökyüzünün ya da ağacın görüntüsünü yerde, su varmış gibi görür."
+      ],
+      "webScene": {
+        "scene": "mirageRay",
+        "beats": [
+          {
+            "phase": "katman",
+            "caption": "Yere yakın hava çok sıcaktır; sıcak havanın kırma indisi biraz daha küçüktür."
+          },
+          {
+            "phase": "isin",
+            "caption": "Aşağı inen ışın her katmanda normalden uzaklaşır, sonunda tam yansıyıp yukarı döner."
+          },
+          {
+            "phase": "goruntu",
+            "caption": "Göz ışını düz geri uzatır; gökyüzünün ya da ağacın görüntüsünü yerde, su varmış gibi görür."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Paralel yüzlü ortamda kayma",
+      "steps": [
+        "Levhadan çıkan ışın gelen ışına paraleldir, ama yana kaymıştır.",
+        "Levha kalınlaştıkça kayma artar. Levhanın kırma indisi büyüdükçe de kayma artar.",
+        "Gelme açısı küçüldükçe kayma azalır; dik gelen ışın hiç kaymaz."
+      ],
+      "webScene": {
+        "scene": "parallelSlab",
+        "beats": [
+          {
+            "phase": "gecis",
+            "caption": "Levhadan çıkan ışın gelen ışına paraleldir, ama yana kaymıştır."
+          },
+          {
+            "phase": "kalinlik",
+            "caption": "Levha kalınlaştıkça kayma artar. Levhanın kırma indisi büyüdükçe de kayma artar."
+          },
+          {
+            "phase": "aci",
+            "caption": "Gelme açısı küçüldükçe kayma azalır; dik gelen ışın hiç kaymaz."
+          }
+        ],
+        "start": {}
+      },
+      "enrichment": true
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: ışığı kır",
+      "lead": "Önce hesaplayın, sonra deneyin.",
+      "steps": [
+        "**Gelme açısı:** ışın alttaki lambaya ulaşsın.",
+        "**Sınır açısı:** ışığı içeride tutan en küçük açıyı bulun.",
+        "**Dalgıç:** ışık suya doğru noktadan girsin."
+      ],
+      "webSim": {
+        "simulation": "refractionGame",
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Refraktometre",
+      "steps": [
+        "**Ne ölçer:** Bir sıvının kırma indisini; çoğu modelde sınır açısından yararlanılır.",
+        "**İlke:** Sıvıda çözünen madde arttıkça kırma indisi değişir; ölçekteki aydınlık–karanlık sınırı kayar.",
+        "**Kullanım alanları:** Meyve sularında şeker oranı, balda su oranı, antifriz ve deniz suyu tuzluluğu."
+      ],
+      "enrichment": true
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Işık, hızının farklı olduğu saydam ortamlar arasında geçerken kırılır; *n* = *c* / *v*.",
+        "Snell yasası: *n*₁ · sin *i* = *n*₂ · sin *r*; açılar normalle ölçülür.",
+        "Az kırıcıdan çok kırıcıya geçen ışık normale yaklaşır, tersinde normalden uzaklaşır.",
+        "Çok kırıcı ortamdan gelen ışık sınır açısından büyük açıyla gelirse tam yansır: sin *c* = *n*₂ / *n*₁.",
+        "Serap, elmasın parıltısı ve fiber optik tam yansımayla açıklanır."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "g11-optik-kirilma-ornek-1",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Alper kırma indisi 1,5 olan bir cam blokta ışığın hızını bulmak istiyor. Işığın boşluktaki hızını 3 · 10⁸ m/s alıyor.",
+      "stem": "Işığın camdaki hızı kaç m/s'dir?",
+      "options": [
+        "1,5 · 10⁸",
+        "2 · 10⁸",
+        "3 · 10⁸",
+        "4,5 · 10⁸"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "*n* = *c* / *v* → *v* = *c* / *n*",
+        "*v* = 3 · 10⁸ m/s / 1,5 = 2 · 10⁸ m/s"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g11-optik-kirilma-ornek-2",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Oktay havadan K ve L saydam ortamlarına ışın gönderiyor. Gelme ve kırılma açılarını ölçüp grafiğe geçiriyor.",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Gelme açısı (°)",
+        "yLabel": "Kırılma açısı (°)",
+        "series": [
+          {
+            "name": "K",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                20,
+                15.88
+              ],
+              [
+                40,
+                30.95
+              ],
+              [
+                60,
+                43.85
+              ],
+              [
+                80,
+                51.98
+              ]
+            ]
+          },
+          {
+            "name": "L",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                20,
+                12.34
+              ],
+              [
+                40,
+                23.69
+              ],
+              [
+                60,
+                32.77
+              ],
+              [
+                80,
+                37.99
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false,
+        "xStep": 20,
+        "yStep": 10
+      },
+      "stem": "Hangi ortamda ışığın hızı daha küçüktür?",
+      "options": [
+        "K'da; çünkü aynı gelme açısında K'daki kırılma açısı daha büyüktür.",
+        "K'da; çünkü K'nın grafiği daha yukarıdadır.",
+        "L'de; çünkü aynı gelme açısında L'deki kırılma açısı daha küçüktür.",
+        "İkisinde aynıdır; çünkü ikisinde de kırılma açısı gelme açısından küçüktür."
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Aynı gelme açısında daha küçük kırılma açısı, ışığın daha çok kırıldığını gösterir.",
+        "Grafikte L'nin eğrisi K'nınkinin altındadır: L'nin kırma indisi daha büyüktür.",
+        "*v* = *c* / *n* olduğundan ışık L'de daha yavaştır."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g11-optik-kirilma-ornek-3",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Dalgıç Nevra suyun altından yukarı doğru bir el feneri tutuyor. Suyun kırma indisi 1,33 ve su–hava sınır açısı yaklaşık 49°.",
+      "stem": "Fenerin ışığı su yüzeyine 60°'lik gelme açısıyla çarparsa ne olur?",
+      "options": [
+        "Işık havaya kırılarak çıkar ve normalden uzaklaşır.",
+        "Işık havaya kırılarak çıkar ve normale yaklaşır.",
+        "Işık yüzeyi yalayarak ilerler.",
+        "Işık havaya çıkamaz, tamamen suya geri yansır."
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "Işık çok kırıcı ortamdan (su) az kırıcı ortama (hava) geçmeye çalışıyor.",
+        "Gelme açısı sınır açısından büyük: 60° > 49°",
+        "Bu durumda ışık kırılmaz, tam yansır."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g11-optik-kirilma-ornek-4",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Berfin, ışık havadan suya geçerken “kırılma açısı gelme açısıyla doğru orantılıdır” hipotezini test ediyor. Gelme açısı 20°, 40°, 60° ve 80° iken kırılma açılarını 15°, 29°, 41° ve 48° ölçüyor.",
+      "stem": "Berfin'in verilerine göre hangisi doğrudur?",
+      "options": [
+        "Hipotez çürütülür; gelme açısı 4 katına çıkınca kırılma açısı 4 katına çıkmamıştır.",
+        "Hipotez doğrulanır; çünkü gelme açısı artınca kırılma açısı da artmıştır.",
+        "Hipotez doğrulanır; çünkü kırılma açıları gelme açılarından küçüktür.",
+        "Veriler hipotezi test etmeye uygun değildir; çünkü yalnızca dört ölçüm yapılmıştır."
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "Doğru orantı olsaydı 20°'de 15° ölçüldüğüne göre 80°'de 60° beklenirdi; ölçülen 48°.",
+        "*i* / *r* oranı 20 / 15 ≈ 1,33'ten 80 / 48 ≈ 1,67'ye değişiyor; oran sabit değil.",
+        "Sabit kalan, sinüslerin oranıdır: sin 80° / sin 48° ≈ 0,98 / 0,74 ≈ 1,33 (Snell yasası)."
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "g11-optik-kirilma-ornek-5",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Sevda kırma indisi 1,5 olan cam bir küpün içinden gelen lazer ışınının, küp–hava yüzeyine 30°'lik gelme açısıyla çarptığını ölçüyor. (sin 30° = 0,5; sin 49° ≈ 0,75)",
+      "stem": "Işın havaya kaç derecelik kırılma açısıyla çıkar?",
+      "options": [
+        "19",
+        "30",
+        "49",
+        "90"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Snell yasası: 1,5 · sin 30° = 1 · sin *r*",
+        "sin *r* = 1,5 · 0,5 = 0,75 → *r* ≈ 49°",
+        "Işık camdan havaya geçerken normalden uzaklaştı: 30°'den 49°'ye."
+      ],
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 804 444" width="804" height="444" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="804" height="444" fill="#FFFFFF"/>
+<line x1="12" y1="432" x2="12" y2="12" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="72" y1="432" x2="72" y2="12" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="132" y1="432" x2="132" y2="12" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="192" y1="432" x2="192" y2="12" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="252" y1="432" x2="252" y2="12" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="312" y1="432" x2="312" y2="12" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="372" y1="432" x2="372" y2="12" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="432" y1="432" x2="432" y2="12" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="492" y1="432" x2="492" y2="12" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="552" y1="432" x2="552" y2="12" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="612" y1="432" x2="612" y2="12" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="672" y1="432" x2="672" y2="12" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="732" y1="432" x2="732" y2="12" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="792" y1="432" x2="792" y2="12" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="12" y1="432" x2="792" y2="432" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="12" y1="372" x2="792" y2="372" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="12" y1="312" x2="792" y2="312" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="12" y1="252" x2="792" y2="252" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="12" y1="192" x2="792" y2="192" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="12" y1="132" x2="792" y2="132" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="12" y1="72" x2="792" y2="72" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="12" y1="12" x2="792" y2="12" stroke="#DCD7CB" stroke-width="2"/>
+<line x1="72.0" y1="372.0" x2="238.7" y2="260.9" stroke="#151B26" stroke-width="6"/>
+<polygon points="252.0,252.0 242.0,269.5 232.0,254.5" fill="#151B26"/>
+<text x="145.4" y="300.0" font-size="40" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke" font-weight="700">K</text>
+<line x1="492.0" y1="252.0" x2="325.3" y2="363.1" stroke="#151B26" stroke-width="6"/>
+<polygon points="312.0,372.0 322.0,354.5 332.0,369.5" fill="#151B26"/>
+<text x="418.6" y="350.0" font-size="40" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke" font-weight="700">L</text>
+<line x1="372.0" y1="192.0" x2="483.1" y2="25.3" stroke="#151B26" stroke-width="6"/>
+<polygon points="492.0,12.0 489.5,32.0 474.5,22.0" fill="#151B26"/>
+<text x="407.0" y="98.4" font-size="40" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke" font-weight="700">M</text>
+<line x1="672.0" y1="432.0" x2="560.9" y2="265.3" stroke="#151B26" stroke-width="6"/>
+<polygon points="552.0,252.0 569.5,262.0 554.5,272.0" fill="#151B26"/>
+<text x="587.0" y="371.6" font-size="40" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke" font-weight="700">N</text>
+<line x1="552.0" y1="72.0" x2="718.7" y2="183.1" stroke="#151B26" stroke-width="6"/>
+<polygon points="732.0,192.0 712.0,189.5 722.0,174.5" fill="#151B26"/>
+<text x="658.6" y="120.0" font-size="40" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke" font-weight="700">P</text>
+</svg>

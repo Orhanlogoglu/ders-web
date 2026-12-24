@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="520" fill="#FFFFFF"/>
+<line x1="120.0" y1="470.0" x2="700.0" y2="470.0" stroke="#4A5464" stroke-width="5" stroke-linecap="round"/>
+<line x1="120.0" y1="470.0" x2="600.0" y2="86.0" stroke="#151B26" stroke-width="6" stroke-linecap="round"/>
+<polyline points="270.0,470.0 270.0,467.5 269.9,464.9 269.8,462.4 269.7,459.9 269.5,457.4 269.2,454.8 269.0,452.3 268.6,449.8 268.3,447.3 267.9,444.8 267.4,442.3 266.9,439.8 266.4,437.4 265.8,434.9 265.2,432.4 264.6,430.0 263.9,427.6 263.1,425.2 262.4,422.7 261.5,420.3 260.7,418.0 259.8,415.6 258.9,413.3 257.9,410.9 256.9,408.6 255.8,406.3 254.7,404.0 253.6,401.8 252.4,399.5 251.2,397.3 250.0,395.1 248.7,392.9 247.4,390.7 246.0,388.6 244.6,386.5 243.2,384.4 241.7,382.3 240.2,380.3 238.7,378.3 237.1,376.3" fill="none" stroke="#4A5464" stroke-width="5" stroke-linejoin="round"/>
+<text x="290" y="452" font-size="40" text-anchor="start" fill="#151B26"><tspan font-style="italic">θ</tspan></text>
+<rect x="-60" y="-30" width="120" height="60" fill="#F6C98B" stroke="#151B26" stroke-width="4" transform="translate(381.3,222.6) rotate(-38.7)"/>
+<line x1="381.3" y1="222.6" x2="237.3" y2="222.6" stroke="#A65A00" stroke-width="6" stroke-linecap="round"/>
+<polygon points="211.3,222.6 237.3,209.6 237.3,235.6" fill="#A65A00"/>
+<text x="291.25914857336727" y="202.5739357167091" font-size="40" text-anchor="middle" fill="#A65A00"><tspan font-style="italic">a</tspan>ₘ</text>
+</svg>

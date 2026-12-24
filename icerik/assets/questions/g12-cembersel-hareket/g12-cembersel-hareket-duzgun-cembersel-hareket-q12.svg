@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" width="1000" height="500" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="1000" height="500" fill="#FFFFFF"/>
+<line x1="30.0" y1="390.0" x2="450.0" y2="390.0" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<path d="M 60 390 Q 240 160 420 390" fill="#E8E3D6" stroke="#151B26" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="190.0" y="225.0" width="100.0" height="36.0" rx="6" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<circle cx="212.0" cy="267.0" r="9.0" fill="#151B26" stroke="#151B26" stroke-width="2"/>
+<circle cx="268.0" cy="267.0" r="9.0" fill="#151B26" stroke="#151B26" stroke-width="2"/>
+<rect x="210.0" y="283.0" width="60.0" height="24.0" rx="3" fill="#676B71" stroke="#676B71" stroke-width="2"/>
+<text x="240.0" y="460.0" font-size="40" text-anchor="middle" fill="#4A5464">Tümsek</text>
+<text x="615.0" y="121.4" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">Sürat</text>
+<text x="615.0" y="167.4" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">(m/s)</text>
+<text x="855.0" y="121.4" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">Tepki</text>
+<text x="855.0" y="167.4" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">kuvveti (N)</text>
+<text x="615.0" y="244.4" font-size="40" text-anchor="middle" fill="#151B26">0</text>
+<text x="855.0" y="244.4" font-size="40" text-anchor="middle" fill="#151B26">5,0</text>
+<text x="615.0" y="324.4" font-size="40" text-anchor="middle" fill="#151B26">1</text>
+<text x="855.0" y="324.4" font-size="40" text-anchor="middle" fill="#151B26">4,0</text>
+<text x="615.0" y="404.4" font-size="40" text-anchor="middle" fill="#151B26">2</text>
+<text x="855.0" y="404.4" font-size="40" text-anchor="middle" fill="#151B26">?</text>
+<line x1="500.0" y1="190.0" x2="980.0" y2="190.0" stroke="#151B26" stroke-width="3" stroke-linecap="butt"/>
+<line x1="500.0" y1="270.0" x2="980.0" y2="270.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="500.0" y1="350.0" x2="980.0" y2="350.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="730.0" y1="70.0" x2="730.0" y2="430.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<rect x="500.0" y="70.0" width="480.0" height="360.0" rx="0" fill="none" stroke="#151B26" stroke-width="3"/>
+</svg>

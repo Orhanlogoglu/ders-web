@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 420" width="500" height="420" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="500" height="420" fill="#FFFFFF"/>
+<line x1="150" y1="50" x2="360" y2="50" stroke="#4A5464" stroke-width="4" stroke-linecap="round"/>
+<line x1="160" y1="50" x2="146" y2="32" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="190" y1="50" x2="176" y2="32" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="220" y1="50" x2="206" y2="32" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="250" y1="50" x2="236" y2="32" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="280" y1="50" x2="266" y2="32" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="310" y1="50" x2="296" y2="32" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="340" y1="50" x2="326" y2="32" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="250" y1="50" x2="250" y2="380" stroke="#4A5464" stroke-width="2" stroke-linecap="round" stroke-dasharray="10 8"/>
+<line x1="250" y1="50" x2="430.5" y2="289.6" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<circle cx="430.5" cy="289.6" r="40" fill="#F8DDE2" stroke="#CC1F3A" stroke-width="5"/>
+<text x="430.5" y="302.2" font-size="36" text-anchor="middle" fill="#151B26">+<tspan font-style="italic">q</tspan></text><path d="M 250 160 A 110 110 0 0 0 316.1996525467253 137.8499061052022" fill="none" stroke="#4A5464" stroke-width="3"/>
+<text x="260" y="210" font-size="36" text-anchor="start" fill="#151B26">37°</text><line x1="20" y1="150" x2="100" y2="150" stroke="#8A93A3" stroke-width="5" stroke-linecap="round"/>
+<polygon points="120,150 100,160 100,140" fill="#8A93A3"/>
+<line x1="20" y1="260" x2="100" y2="260" stroke="#8A93A3" stroke-width="5" stroke-linecap="round"/>
+<polygon points="120,260 100,270 100,250" fill="#8A93A3"/>
+<line x1="20" y1="370" x2="100" y2="370" stroke="#8A93A3" stroke-width="5" stroke-linecap="round"/>
+<polygon points="120,370 100,380 100,360" fill="#8A93A3"/>
+<text x="70" y="126" font-size="40" text-anchor="middle" fill="#4A5464"><tspan font-style="italic">E</tspan></text>
+</svg>

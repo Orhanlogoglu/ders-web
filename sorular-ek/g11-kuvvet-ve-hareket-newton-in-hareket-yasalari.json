@@ -1,0 +1,294 @@
+{
+  "konu": "g11-kuvvet-ve-hareket-newton-in-hareket-yasalari",
+  "sorular": [
+    {
+      "id": "g11-kuvvet-ve-hareket-newton-in-hareket-yasalari-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:eylemsizlik"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.11.1.4"
+      ],
+      "verified": true,
+      "story": "Sürtünmesi ve hava direnci önemsenmeyen bir hava masasında bir disk, ilk itişten sonra kendi hâline bırakılıyor.",
+      "ifade": "Disk, itiş kuvveti sona erdiği için kısa süre sonra durur.",
+      "dogru": false,
+      "gerekce": "Net kuvvet sıfırken cisim hareketini sürdürür; sürtünme yoksa disk sabit süratle gitmeye devam eder (Newton'ın birinci yasası)."
+    },
+    {
+      "id": "g11-kuvvet-ve-hareket-newton-in-hareket-yasalari-dy2",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:eylemsizlik"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.11.1.4"
+      ],
+      "verified": true,
+      "story": "Biri boş, diğeri dolu iki özdeş el arabası sürtünmesiz bir zeminde duruyor.",
+      "ifade": "Kütlesi büyük olan bir cismin hareket durumunu değiştirmek, kütlesi küçük olana göre daha zordur.",
+      "dogru": true,
+      "gerekce": "Eylemsizlik kütle büyüdükçe artar; aynı ivmeyi kazandırmak için daha büyük net kuvvet gerekir (*F*ₙₑₜ = *m*·*a*)."
+    },
+    {
+      "id": "g11-kuvvet-ve-hareket-newton-in-hareket-yasalari-dy3",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:eylemsizlik"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.11.1.4"
+      ],
+      "verified": true,
+      "story": "Başka cisimlerin çekim etkisinin ihmal edilebildiği boşlukta, motorları kapalı bir uzay aracı düz bir doğru boyunca sabit süratle ilerliyor.",
+      "ifade": "Aracın hareketini sürdürmesi için üzerinde ileri yönde bir net kuvvet bulunmalıdır.",
+      "dogru": false,
+      "gerekce": "Net kuvvet sıfırken de cisim sabit hızla hareketini sürdürür; kuvvet hareketi sürdürmek için değil, hızı değiştirmek için gerekir."
+    },
+    {
+      "id": "g11-kuvvet-ve-hareket-newton-in-hareket-yasalari-dy4",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g11-kuvvet-ve-hareket-newton-in-hareket-yasalari-dy4",
+        "alt:net-kuvvet-ve-ivme"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.11.1.4"
+      ],
+      "verified": true,
+      "story": "Sürtünmesi önemsenmeyen yatay bir masada duran 2 kg kütleli bir cisme, yatay doğrultuda sabit 6 N'luk net kuvvet uygulanıyor.",
+      "ifadeler": [
+        {
+          "ifade": "Cismin ivmesi 3 m/s²'dir.",
+          "dogru": true,
+          "gerekce": "*a* = *F*ₙₑₜ / *m* = 6 N / 2 kg = 3 m/s²."
+        },
+        {
+          "ifade": "Net kuvvet 12 N'a çıkarılırsa cismin ivmesi 3 katına çıkar.",
+          "dogru": false,
+          "gerekce": "İvme net kuvvetle doğru orantılıdır; net kuvvet 2 katına çıkınca ivme de 2 katına çıkar (6 m/s²)."
+        },
+        {
+          "ifade": "Aynı 6 N'luk net kuvvet 4 kg kütleli bir cisme uygulansaydı ivme 1,5 m/s² olurdu.",
+          "dogru": true,
+          "gerekce": "*a* = 6 N / 4 kg = 1,5 m/s²; ivme kütleyle ters orantılıdır."
+        }
+      ]
+    },
+    {
+      "id": "g11-kuvvet-ve-hareket-newton-in-hareket-yasalari-dy5",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.11.1.4"
+      ],
+      "verified": true,
+      "story": "Sürtünmesiz buzda durgun hâlde karşılıklı duran iki patenci birbirini itiyor.",
+      "ifade": "İtme sırasında iki patencinin birbirine uyguladığı kuvvetler birbirini dengelediği için patenciler hareket etmez.",
+      "dogru": false,
+      "gerekce": "Etki–tepki kuvvetleri farklı cisimlere (farklı patencilere) etki eder; bu yüzden birbirini dengelemez. Her patencinin net kuvveti vardır ve ikisi de hızlanır."
+    },
+    {
+      "id": "g11-kuvvet-ve-hareket-newton-in-hareket-yasalari-dy6",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g11-kuvvet-ve-hareket-newton-in-hareket-yasalari-dy6",
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.11.1.5"
+      ],
+      "verified": true,
+      "enrichment": true,
+      "story": "Buzda durgun duran 8 kg kütleli bir kızağa yatay düzlemde iki kuvvet etki ediyor: doğu yönüyle kuzeye doğru 37° açı yapan 40 N'luk kuvvet ve güneye doğru 24 N'luk kuvvet. Sürtünme önemsenmiyor; sin 37° = 0,6 ve cos 37° = 0,8 alınıyor.",
+      "ifadeler": [
+        {
+          "ifade": "Kuzey–güney doğrultusunda net kuvvet sıfırdır.",
+          "dogru": true,
+          "gerekce": "40 N'luk kuvvetin kuzey bileşeni 40 · 0,6 = 24 N'dur; güneye doğru 24 N ile birbirini dengeler."
+        },
+        {
+          "ifade": "Kızağın ivmesi 5 m/s²'dir.",
+          "dogru": false,
+          "gerekce": "40 N'un tamamı değil, yalnız doğu bileşeni (40 · 0,8 = 32 N) net kuvvettir; *a* = 32 N / 8 kg = 4 m/s²."
+        },
+        {
+          "ifade": "Kızak doğu yönünde hızlanır.",
+          "dogru": true,
+          "gerekce": "Net kuvvet doğuya 32 N'dur; ivme net kuvvetle aynı yöndedir."
+        }
+      ]
+    },
+    {
+      "id": "g11-kuvvet-ve-hareket-newton-in-hareket-yasalari-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:eylemsizlik"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.11.1.4"
+      ],
+      "verified": true,
+      "stem": "Sürtünmesi önemsenmeyen bir hava masasında ilk itişten sonra bırakılan bir disk, durmadan düzgün bir hareketle ilerler. Aynı disk pürüzlü bir masada ise bir süre sonra durur. Bu iki gözlemi, net kuvvet ve Newton'ın birinci yasasıyla açıklayın.",
+      "ornekYanit": "Hava masasında sürtünme olmadığından diske etki eden net kuvvet sıfırdır. Net kuvvet sıfırsa hız değişmez; disk sabit hızla ilerler (birinci yasa). Pürüzlü masada ise sürtünme kuvveti harekete zıt yönde etki eder; bu kuvvet net kuvvet olarak diski yavaşlatır ve durdurur.",
+      "puanlama": [
+        {
+          "olcut": "Hava masasında diske etki eden net kuvvetin sıfır olduğunu belirtir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Net kuvvet sıfır olduğundan diskin hızının değişmediğini belirtir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Pürüzlü masada sürtünme kuvvetinin harekete zıt yönde etki ettiğini belirtir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Sürtünme net kuvvet oluşturduğu için diskin yavaşlayıp durduğunu belirtir.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g11-kuvvet-ve-hareket-newton-in-hareket-yasalari-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:net-kuvvet-ve-ivme"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.11.1.4"
+      ],
+      "verified": true,
+      "stem": "Sürtünmesi ve hava direnci önemsenmeyen yatay bir rayda durgun hâldeki 2,5 kg kütleli bir araba, yatay ve sabit 10 N'luk net kuvvetle 3 s boyunca çekiliyor. Arabanın ivmesini ve 3 s sonundaki sürati bulun; işlemlerinizi gösterin.",
+      "ornekYanit": "İkinci yasadan *a* = *F*ₙₑₜ / *m* = 10 N / 2,5 kg = 4 m/s². Araba durgun hâlden başladığı için *v* = *a*·*t* = 4 m/s² · 3 s = 12 m/s.",
+      "puanlama": [
+        {
+          "olcut": "İvmeyi net kuvvetin kütleye oranı olarak (*a* = *F*ₙₑₜ / *m*) hesaplamaya başlar.",
+          "puan": 1
+        },
+        {
+          "olcut": "İvmeyi 4 m/s² bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Hızı ivme ile sürenin çarpımından (*v* = *a*·*t*) ya da eşdeğer bir işlemle hesaplar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Sürati 12 m/s bulur.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "(10/2.5)*3",
+        "expected": 12
+      }
+    },
+    {
+      "id": "g11-kuvvet-ve-hareket-newton-in-hareket-yasalari-au3",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.11.1.5"
+      ],
+      "verified": true,
+      "stem": "Yolcularıyla birlikte kütlesi 900 kg olan bir asansör kabini, halatla yukarı doğru 0,4 m/s² ivmeyle hızlandırılıyor. Halatın kütlesi, sürtünme ve hava direnci önemsenmiyor; *g* = 10 m/s² alınıyor. a) Kabine etki eden kuvvetleri ve yönlerini yazın. b) Halattaki gerilme kuvvetini bulun. c) Kabin sabit süratle yükselseydi gerilme kuvveti kaç N olurdu?",
+      "ornekYanit": "a) Ağırlık *m*·*g* = 9000 N aşağı yönlü; halat gerilmesi *T* yukarı yönlü. b) İvme yukarı yönlü olduğundan *T* − *m*·*g* = *m*·*a*; *T* = 900 kg · (10 m/s² + 0,4 m/s²) = 9360 N. c) Sabit süratte ivme ve net kuvvet sıfırdır; *T* = *m*·*g* = 9000 N.",
+      "puanlama": [
+        {
+          "olcut": "Ağırlığı aşağı yönlü bir kuvvet olarak belirtir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Halat gerilmesini yukarı yönlü bir kuvvet olarak belirtir.",
+          "puan": 1
+        },
+        {
+          "olcut": "İvme yukarı yönlü olduğundan *T* − *m*·*g* = *m*·*a* denklemini yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "(b) bölümünde gerilme kuvvetini 9360 N bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Sabit süratte ivmenin ve net kuvvetin sıfır olduğunu belirtir.",
+          "puan": 1
+        },
+        {
+          "olcut": "(c) bölümünde gerilme kuvvetini 9000 N bulur.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "900*(10+0.4)",
+        "expected": 9360
+      }
+    },
+    {
+      "id": "g11-kuvvet-ve-hareket-newton-in-hareket-yasalari-au4",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.11.1.5"
+      ],
+      "verified": true,
+      "stem": "Sürtünmesi önemsenmeyen yatay bir zeminde yan yana temas hâlinde duran 3 kg kütleli K ve 2 kg kütleli L kutularından K, L'ye doğru 15 N'luk yatay kuvvetle itiliyor. a) Kutuların ivmesini bulun. b) K'nin L'ye uyguladığı kuvveti bulun. c) L'nin K'ye uyguladığı kuvvetin büyüklüğünü ve yönünü belirtin.",
+      "ornekYanit": "a) Kutular birlikte hareket eder; toplam kütle 5 kg: *a* = 15 N / 5 kg = 3 m/s². b) L'ye yatayda yalnızca K'nin itmesi etki eder: *F* = *m*ₗ·*a* = 2 kg · 3 m/s² = 6 N. c) Üçüncü yasaya göre L de K'ye 6 N'luk kuvvet uygular; yönü K'nin itme yönünün tersidir.",
+      "puanlama": [
+        {
+          "olcut": "Kutuların birlikte, aynı ivmeyle hareket ettiğini belirterek toplam kütleyi (5 kg) kullanır.",
+          "puan": 1
+        },
+        {
+          "olcut": "İvmeyi 3 m/s² bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "İkinci yasayı L'ye (ya da eşdeğer olarak K'ye) uygulayarak etkileşme kuvvetini hesaplar.",
+          "puan": 1
+        },
+        {
+          "olcut": "K'nin L'ye uyguladığı kuvveti 6 N bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "L'nin K'ye uyguladığı kuvvetin büyüklüğünü 6 N olarak belirtir.",
+          "puan": 1
+        },
+        {
+          "olcut": "L'nin K'ye uyguladığı kuvvetin yönünün K'nin itme yönünün tersi olduğunu belirtir.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "2*(15/(3+2))",
+        "expected": 6
+      }
+    }
+  ]
+}

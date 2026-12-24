@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 290" width="800" height="290" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="800" height="290" fill="#FFFFFF"/>
+<line x1="30" y1="95" x2="354" y2="95" stroke="#4A5464" stroke-width="4" stroke-linecap="round"/>
+<polygon points="370,95 352,104 352,86" fill="#4A5464" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<rect x="125" y="30" width="150" height="130" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<path d="M143.75,30 A10.5,65 0 0,0 143.75,160" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M143.75,30 A10.5,65 0 0,1 143.75,160" fill="none" stroke="#4A5464" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<path d="M181.25,30 A10.5,65 0 0,0 181.25,160" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M181.25,30 A10.5,65 0 0,1 181.25,160" fill="none" stroke="#4A5464" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<path d="M218.75,30 A10.5,65 0 0,0 218.75,160" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M218.75,30 A10.5,65 0 0,1 218.75,160" fill="none" stroke="#4A5464" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<path d="M256.25,30 A10.5,65 0 0,0 256.25,160" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M256.25,30 A10.5,65 0 0,1 256.25,160" fill="none" stroke="#4A5464" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<text x="200" y="230" font-size="34" text-anchor="middle" fill="#151B26"><tspan>X: </tspan><tspan font-style="italic">N</tspan><tspan> sarım, 2</tspan><tspan font-style="italic">A</tspan></text>
+<text x="200" y="276" font-size="34" text-anchor="middle" fill="#4A5464"><tspan font-style="italic">B</tspan><tspan> → 3</tspan><tspan font-style="italic">B</tspan><tspan>, süre </tspan><tspan font-style="italic">t</tspan></text>
+<line x1="430" y1="95" x2="754" y2="95" stroke="#4A5464" stroke-width="4" stroke-linecap="round"/>
+<polygon points="770,95 752,104 752,86" fill="#4A5464" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<rect x="525" y="49" width="150" height="92" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<path d="M543.75,49 A10.5,46 0 0,0 543.75,141" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M543.75,49 A10.5,46 0 0,1 543.75,141" fill="none" stroke="#4A5464" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<path d="M581.25,49 A10.5,46 0 0,0 581.25,141" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M581.25,49 A10.5,46 0 0,1 581.25,141" fill="none" stroke="#4A5464" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<path d="M618.75,49 A10.5,46 0 0,0 618.75,141" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M618.75,49 A10.5,46 0 0,1 618.75,141" fill="none" stroke="#4A5464" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<path d="M656.25,49 A10.5,46 0 0,0 656.25,141" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M656.25,49 A10.5,46 0 0,1 656.25,141" fill="none" stroke="#4A5464" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<text x="600" y="230" font-size="34" text-anchor="middle" fill="#151B26"><tspan>Y: 3</tspan><tspan font-style="italic">N</tspan><tspan> sarım, </tspan><tspan font-style="italic">A</tspan></text>
+<text x="600" y="276" font-size="34" text-anchor="middle" fill="#4A5464"><tspan>2</tspan><tspan font-style="italic">B</tspan><tspan> → 0, süre 2</tspan><tspan font-style="italic">t</tspan></text>
+</svg>

@@ -1,0 +1,248 @@
+{
+  "id": "g12-kuvvet-ve-hareket-tork",
+  "title": "Tork",
+  "reviewed": false,
+  "questions": [],
+  "slides": [
+    {
+      "type": "title",
+      "title": "Tork",
+      "subtitle": "Kuvvetin döndürme etkisi",
+      "image": "g12-cembersel-hareket-zincirli-salincak.jpg"
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: kuvvet ve bileşenleri",
+      "steps": [
+        "Kuvvet vektördür: büyüklüğü, doğrultusu ve yönü vardır.",
+        "Yatayla *θ* açısı yapan kuvvetin yatay bileşeni *F*·cos *θ*, düşey bileşeni *F*·sin *θ*'dır.",
+        "sin 30° = 0,5; sin 37° = 0,6; sin 53° = 0,8; sin 90° = 1.",
+        "Net kuvvet cismin öteleme hareketini değiştirir. Döndürme etkisi için kuvvetin **nereye** uygulandığı da önemlidir."
+      ],
+      "recallFrom": [
+        "g11-kuvvet-ve-hareket-newton-in-hareket-yasalari"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Kapıyı nereden itmeli?",
+      "steps": [
+        "Kapı kolundan itince kapı kolayca açılır.",
+        "Aynı kuvvet menteşeye yakın uygulanınca kapı güçlükle döner.",
+        "Doğrultusu menteşeden geçen kuvvet kapıyı döndürmez."
+      ],
+      "webScene": {
+        "scene": "doorTorque",
+        "beats": [
+          {
+            "phase": "kol",
+            "caption": "Kapı kolundan itince kapı kolayca açılır."
+          },
+          {
+            "phase": "yakin",
+            "caption": "Aynı kuvvet menteşeye yakın uygulanınca kapı güçlükle döner."
+          },
+          {
+            "phase": "mentese",
+            "caption": "Doğrultusu menteşeden geçen kuvvet kapıyı döndürmez."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Tork nelere bağlıdır?",
+      "steps": [
+        "Kuvvet iki katına çıkınca tork iki katına çıkar.",
+        "Eksene uzaklık üç katına çıkınca tork üç katına çıkar.",
+        "Açı 90°'den 30°'ye inince tork yarıya düşer."
+      ],
+      "webScene": {
+        "scene": "torqueFactors",
+        "beats": [
+          {
+            "phase": "kuvvet",
+            "caption": "Kuvvet iki katına çıkınca tork iki katına çıkar."
+          },
+          {
+            "phase": "uzaklik",
+            "caption": "Eksene uzaklık üç katına çıkınca tork üç katına çıkar."
+          },
+          {
+            "phase": "aci",
+            "caption": "Açı 90°'den 30°'ye inince tork yarıya düşer."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "formula",
+      "title": "Torkun matematiksel modeli",
+      "formula": "*τ* = *F*·*d*·sin *θ*",
+      "notes": [
+        "*τ*: tork (N·m); vektörel bir niceliktir",
+        "*F*: kuvvet (N)",
+        "*d*: kuvvetin uygulandığı noktanın dönme eksenine uzaklığı (m)",
+        "*θ*: kuvvet ile kol arasındaki açı",
+        "Kuvvet kola dikse sin 90° = 1 olur: *τ* = *F*·*d*."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Kuvvet kola eğik uygulanırsa",
+      "steps": [
+        "Birinci yol: kuvvetin kola dik bileşenini al, uzaklıkla çarp.",
+        "İkinci yol: kuvvetin tamamını, eksene dik uzaklığıyla (kuvvet kolu) çarp. Sonuç aynıdır."
+      ],
+      "webScene": {
+        "scene": "torqueArm",
+        "beats": [
+          {
+            "phase": "bilesen",
+            "caption": "Birinci yol: kuvvetin kola dik bileşenini al, uzaklıkla çarp."
+          },
+          {
+            "phase": "kol",
+            "caption": "İkinci yol: kuvvetin tamamını, eksene dik uzaklığıyla (kuvvet kolu) çarp. Sonuç aynıdır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Tork açıyla nasıl değişir?",
+      "steps": [
+        "Açı 0°'den 180°'ye giderken tork önce artar, 90°'de en büyük olur, sonra azalır."
+      ],
+      "webScene": {
+        "scene": "torqueAngle",
+        "beats": [
+          {
+            "phase": "tara",
+            "caption": "Açı 0°'den 180°'ye giderken tork önce artar, 90°'de en büyük olur, sonra azalır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Torkun yönü",
+      "steps": [
+        "Saat yönünün tersine döndüren tork + sayılır; vektörü sayfadan dışa doğrudur.",
+        "Saat yönünde döndüren tork − sayılır; vektörü sayfadan içe doğrudur."
+      ],
+      "webScene": {
+        "scene": "torqueSign",
+        "beats": [
+          {
+            "phase": "ters",
+            "caption": "Saat yönünün tersine döndüren tork + sayılır; vektörü sayfadan dışa doğrudur."
+          },
+          {
+            "phase": "saat",
+            "caption": "Saat yönünde döndüren tork − sayılır; vektörü sayfadan içe doğrudur."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Birden çok kuvvetin toplam torku",
+      "steps": [
+        "Her kuvvetin torku ayrı bulunur, yönüne göre işaretlenir.",
+        "Torklar toplanır: net tork +15 N·m, çubuk saat yönünün tersine döner."
+      ],
+      "webScene": {
+        "scene": "netTorque",
+        "beats": [
+          {
+            "phase": "tek",
+            "caption": "Her kuvvetin torku ayrı bulunur, yönüne göre işaretlenir."
+          },
+          {
+            "phase": "toplam",
+            "caption": "Torklar toplanır: net tork +15 N·m, çubuk saat yönünün tersine döner."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Uzun kol, küçük kuvvet",
+      "steps": [
+        "Aynı somun için kolu iki kat uzun anahtarda yarısı kadar kuvvet yeter.",
+        "Bisiklet pedalında tork, kol yataydayken en büyük, düşeyken sıfırdır."
+      ],
+      "webScene": {
+        "scene": "toolsTorque",
+        "beats": [
+          {
+            "phase": "anahtar",
+            "caption": "Aynı somun için kolu iki kat uzun anahtarda yarısı kadar kuvvet yeter."
+          },
+          {
+            "phase": "pedal",
+            "caption": "Bisiklet pedalında tork, kol yataydayken en büyük, düşeyken sıfırdır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Kuvvet çifti: direksiyon",
+      "steps": [
+        "Tek elle uygulanan kuvvetin torku 3 N·m'dir.",
+        "İki elin eşit ve zıt kuvvetleri yalnızca döndürür: net kuvvet sıfır, tork 6 N·m."
+      ],
+      "webScene": {
+        "scene": "steeringCouple",
+        "beats": [
+          {
+            "phase": "tek",
+            "caption": "Tek elle uygulanan kuvvetin torku 3 N·m'dir."
+          },
+          {
+            "phase": "cift",
+            "caption": "İki elin eşit ve zıt kuvvetleri yalnızca döndürür: net kuvvet sıfır, tork 6 N·m."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: tork ustası",
+      "lead": "Hesapla, ayarla, dene.",
+      "steps": [
+        "**Ne olur?** Torkun nasıl değiştiğini seçin.",
+        "**Somunu sık:** kuvvetin uygulanacağı yeri sürükleyin.",
+        "**Açılı kuvvet:** gereken kuvveti bulun.",
+        "**Çarkı durdur:** iki torku dengeleyin."
+      ],
+      "webSim": {
+        "simulation": "torqueGame",
+        "start": {}
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Tork kuvvetin döndürme etkisidir; birimi N·m'dir.",
+        "*τ* = *F*·*d*·sin *θ*; kuvvet kola dikken tork en büyüktür.",
+        "Kuvvet kolu, eksenin kuvvet doğrultusuna dik uzaklığıdır.",
+        "Doğrultusu eksenden geçen kuvvetin torku sıfırdır.",
+        "Torklar yönlerine göre işaretlenip toplanır.",
+        "Aynı tork uzun kolla daha küçük kuvvetle elde edilir."
+      ]
+    }
+  ]
+}

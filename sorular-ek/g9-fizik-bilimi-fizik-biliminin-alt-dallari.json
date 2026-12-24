@@ -1,0 +1,283 @@
+{
+  "konu": "g9-fizik-bilimi-fizik-biliminin-alt-dallari",
+  "sorular": [
+    {
+      "id": "g9-fizik-bilimi-fizik-biliminin-alt-dallari-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:dallar"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.1.2"
+      ],
+      "verified": true,
+      "story": "Ali gece bisiklet sürüyor: pedal çevirdikçe tekerlek dönüyor, tekerleğe bağlı dinamo lambayı yakıyor, fren yapınca balatalar ısınıyor, arkadaki reflektör arabaların farlarını geri yansıtıyor.",
+      "ifadeler": [
+        {
+          "ifade": "Dinamonun lambayı yakması elektromanyetizmanın çalışma alanındadır.",
+          "dogru": true,
+          "gerekce": "Dinamoda dönen mıknatıs akım oluşturur, lamba yanar; bu elektrik ve manyetizma konusudur: elektromanyetizma."
+        },
+        {
+          "ifade": "Fren balatalarının sürtünmeyle ısınması optiğin çalışma alanındadır.",
+          "dogru": false,
+          "gerekce": "Balataların ısınması ısı ve sıcaklıkla ilgilidir: termodinamik. Optik ışığı ve görmeyi inceler."
+        },
+        {
+          "ifade": "Reflektörün ışığı geldiği yöne geri yansıtması optiğin çalışma alanındadır.",
+          "dogru": true,
+          "gerekce": "Işığın yansıması optiğin konusudur."
+        }
+      ]
+    },
+    {
+      "id": "g9-fizik-bilimi-fizik-biliminin-alt-dallari-dy2",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:dallar"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.1.2"
+      ],
+      "verified": true,
+      "ifade": "Tuzlu su ocağa taşınınca alevin sarıya boyanması nükleer fiziğin çalışma alanındadır.",
+      "dogru": false,
+      "gerekce": "Sodyum atomlarındaki elektronlar enerji düzeyleri arasında geçerken sarı ışık yayar: bu atom fiziğinin konusudur. Nükleer fizik çekirdeği inceler."
+    },
+    {
+      "id": "g9-fizik-bilimi-fizik-biliminin-alt-dallari-dy3",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:teknoloji"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.9.1.2"
+      ],
+      "verified": true,
+      "ifade": "Telefonun işlemci çipi yarı iletken katılardan yapıldığı için çip katı hâl fiziğine dayanır.",
+      "dogru": true,
+      "gerekce": "Yarı iletkenler ve katıların yapısı katı hâl fiziğinin çalışma alanındadır."
+    },
+    {
+      "id": "g9-fizik-bilimi-fizik-biliminin-alt-dallari-dy4",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:teknoloji"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.1.2"
+      ],
+      "verified": true,
+      "ifade": "Telefon kamerasındaki merceklerin ışığı kırarak görüntü oluşturması katı hâl fiziğinin çalışma alanındadır.",
+      "dogru": false,
+      "gerekce": "Işığın kırılması ve görüntü oluşumu optiğin konusudur. Katı hâl fiziği katıların yapısını ve yarı iletkenleri inceler."
+    },
+    {
+      "id": "g9-fizik-bilimi-fizik-biliminin-alt-dallari-dy5",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:dallar"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.1.2"
+      ],
+      "verified": true,
+      "ifade": "Güneş'in çekirdeklerin birleşmesiyle enerji üretmesi atom fiziğinin çalışma alanındadır.",
+      "dogru": false,
+      "gerekce": "Çekirdeklerin birleşmesi bir çekirdek tepkimesidir: nükleer fizik. Atom fiziği elektronların düzenini inceler."
+    },
+    {
+      "id": "g9-fizik-bilimi-fizik-biliminin-alt-dallari-dy6",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:yildirim"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.9.1.2"
+      ],
+      "verified": true,
+      "ifade": "Yıldırımda ışık anında görülür, ses ise çok daha yavaş yayılır; bu yüzden önce şimşek, sonra gök gürültüsü algılanır.",
+      "dogru": true,
+      "gerekce": "Işık ve ses aynı anda oluşsa da ışık anında görülür; ses çok daha yavaş yayılarak sonradan duyulur."
+    },
+    {
+      "id": "g9-fizik-bilimi-fizik-biliminin-alt-dallari-dy7",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:yildirim"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.1.2"
+      ],
+      "verified": true,
+      "ifade": "Yıldırım oluşmadan önce bulutun alt kısmı artı, yer ise eksi yüklenir.",
+      "dogru": false,
+      "gerekce": "Bulutun alt kısmı eksi, yer artı yüklenir; yükler bu iki yük arasında boşalarak yıldırım kanalını oluşturur."
+    },
+    {
+      "id": "g9-fizik-bilimi-fizik-biliminin-alt-dallari-dy8",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:simulasyon"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.9.1.2"
+      ],
+      "verified": true,
+      "ifade": "Simülasyonda sürtünme açılınca kızak her gidiş gelişte daha az yükselir ve sonunda durur.",
+      "dogru": true,
+      "gerekce": "Sürtünmeyle enerji ısıya dönüşür; bu yüzden kızak bırakıldığı yüksekliğe çıkamaz ve sonunda durur."
+    },
+    {
+      "id": "g9-fizik-bilimi-fizik-biliminin-alt-dallari-dy9",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:simulasyon"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.1.2"
+      ],
+      "verified": true,
+      "ifade": "Kızak simülasyonunda yüzeylerin ısınma miktarının incelenmesi, ısı ve sıcaklıkla ilgilenen termodinamiğin çalışma alanına girer.",
+      "dogru": true,
+      "gerekce": "Isınma, ısı ve sıcaklıkla ilgili bir olaydır; bu olayları inceleyen dal termodinamiktir. Kızağın hızının ve yüksekliğinin değişmesi ise mekaniğin konusudur."
+    },
+    {
+      "id": "g9-fizik-bilimi-fizik-biliminin-alt-dallari-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:dallar"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.1.2"
+      ],
+      "verified": true,
+      "stem": "Bir kartta “Tuzlu su ocağa taşınınca alev sarıya boyanır”, bir başka kartta “Ekrandaki LED’ler yarı iletken katılardan yapılır” yazıyor. Bu iki kartı fiziğin alt dallarına ayırınız ve ayırt edici özelliği açıklayınız.",
+      "ornekYanit": "Birinci kart atom fiziğine girer: sodyum atomlarındaki elektronlar enerji düzeyleri arasında geçerken sarı ışık yayar. İkinci kart katı hâl fiziğine girer: yarı iletken katıların yapısı incelenir. Ayırt edici özellik, maddenin hangi düzeyine baktığımızdır: elektronlara mı, katının yapısına mı.",
+      "puanlama": [
+        {
+          "olcut": "Birinci kartı atom fiziğine koyuyor ve elektronların düzey değiştirip ışık yaymasına dayandırıyor.",
+          "puan": 2
+        },
+        {
+          "olcut": "İkinci kartı katı hâl fiziğine koyuyor ve yarı iletken katılara dayandırıyor.",
+          "puan": 2
+        },
+        {
+          "olcut": "Ayırt edici özelliğin maddenin hangi düzeyine (elektron, katı yapı) bakıldığı olduğunu söylüyor.",
+          "puan": 2
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g9-fizik-bilimi-fizik-biliminin-alt-dallari-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:teknoloji"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.1.2"
+      ],
+      "verified": true,
+      "stem": "Bir akıllı telefonun kamerasındaki mercekleri, işlemci çipini ve antenini fiziğin alt dallarıyla eşleştiriniz; her birinin gerekçesini kısaca yazınız.",
+      "ornekYanit": "Kameradaki mercekler ışığı kırarak görüntü oluşturur: optik. İşlemci çipi yarı iletken katılardan yapılır: katı hâl fiziği. Anten radyo dalgalarıyla haberleşir: elektromanyetizma. Bir cihazda birden çok alt dal bir arada bulunur.",
+      "puanlama": [
+        {
+          "olcut": "Kamerayı optikle eşleştiriyor ve ışığı kırarak görüntü oluşturmasını gerekçe gösteriyor.",
+          "puan": 2
+        },
+        {
+          "olcut": "Çipi katı hâl fiziğiyle eşleştiriyor ve yarı iletken katılardan yapılmasını gerekçe gösteriyor.",
+          "puan": 2
+        },
+        {
+          "olcut": "Anteni elektromanyetizmayla eşleştiriyor ve radyo dalgalarıyla haberleşmesini gerekçe gösteriyor.",
+          "puan": 2
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g9-fizik-bilimi-fizik-biliminin-alt-dallari-au3",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:yildirim"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.1.2"
+      ],
+      "verified": true,
+      "stem": "Bir yıldırımda kanaldaki havanın çok ısınıp hızla genişlemesi ile atomların ışık yayması hangi alt dalların çalışma alanındadır? Aynı olayın birden çok alt dalla incelenebilmesini açıklayınız.",
+      "ornekYanit": "Havanın çok ısınıp genişlemesi ısı ve sıcaklıkla ilgilidir: termodinamik. Atomlardaki elektronların enerji düzeyi değiştirip ışık yayması atom fiziğinin konusudur. Yıldırım tek bir olaydır ama her evresine farklı yönden baktığımız için birden çok alt dalın çalışma alanına girer.",
+      "puanlama": [
+        {
+          "olcut": "Havanın ısınıp genişlemesini termodinamiğe koyuyor.",
+          "puan": 2
+        },
+        {
+          "olcut": "Atomların ışık yaymasını atom fiziğine koyuyor.",
+          "puan": 2
+        },
+        {
+          "olcut": "Aynı olayın evrelerine farklı yönden bakıldığı için birden çok alt dalın incelediğini belirtiyor.",
+          "puan": 2
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g9-fizik-bilimi-fizik-biliminin-alt-dallari-au4",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:simulasyon"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.1.2"
+      ],
+      "verified": true,
+      "stem": "Çanak biçimli pistte kayan kızağın simülasyonunda sürtünmeyi açınca ne gözlenir? Gözlemi hangi alt dallarla ilişkilendirirsiniz, nedenini açıklayınız.",
+      "ornekYanit": "Sürtünme açılınca kızak her gidiş gelişte daha az yükselir ve sonunda durur. Hız ve yüksekliğin değişmesi kuvvet ve hareketle ilgilidir: mekanik. Enerji ısıya dönüşür ve yüzeyler ısınır: termodinamik. Aynı düzenekte iki alt dal birlikte çalışır.",
+      "puanlama": [
+        {
+          "olcut": "Kızağın her gidiş gelişte daha az yükselip sonunda durduğunu belirtiyor.",
+          "puan": 2
+        },
+        {
+          "olcut": "Hız ve yüksekliğin değişmesini mekaniğe koyuyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Enerjinin ısıya dönüşmesini (ısınmayı) termodinamiğe koyuyor.",
+          "puan": 2
+        },
+        {
+          "olcut": "Aynı düzenekte iki alt dalın birlikte çalıştığını söylüyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    }
+  ]
+}

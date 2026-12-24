@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 530" width="900" height="530" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="530" fill="#FFFFFF"/>
+<text x="125.0" y="98.3" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" >Dalga</text>
+<text x="380.0" y="75.5" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" >Taneciğin</text><text x="380.0" y="121.1" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" >titreşimi</text>
+<text x="705.0" y="75.5" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" >Dalganın</text><text x="705.0" y="121.1" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" >ilerleme yönü</text>
+<text x="125.0" y="213.3" font-size="38" text-anchor="middle" fill="#151B26" >K</text>
+<text x="380.0" y="213.3" font-size="38" text-anchor="middle" fill="#151B26" ></text>
+<text x="705.0" y="213.3" font-size="38" text-anchor="middle" fill="#151B26" ></text>
+<text x="125.0" y="333.3" font-size="38" text-anchor="middle" fill="#151B26" >L</text>
+<text x="380.0" y="333.3" font-size="38" text-anchor="middle" fill="#151B26" ></text>
+<text x="705.0" y="333.3" font-size="38" text-anchor="middle" fill="#151B26" ></text>
+<text x="125.0" y="453.3" font-size="38" text-anchor="middle" fill="#151B26" >M</text>
+<text x="380.0" y="453.3" font-size="38" text-anchor="middle" fill="#151B26" ></text>
+<text x="705.0" y="453.3" font-size="38" text-anchor="middle" fill="#151B26" ></text>
+<line x1="30" y1="140" x2="870" y2="140" stroke="#151B26" stroke-width="3"/>
+<line x1="30" y1="260" x2="870" y2="260" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="30" y1="380" x2="870" y2="380" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="220" y1="30" x2="220" y2="500" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="540" y1="30" x2="540" y2="500" stroke="#4A5464" stroke-width="1.5"/>
+<rect x="30" y="30" width="840" height="470" fill="none" stroke="#151B26" stroke-width="3"/>
+<line x1="635.0" y1="200.0" x2="753.0" y2="200.0" stroke="#0066E6" stroke-width="6" stroke-linecap="round"/><polygon points="775.0,200.0 753.0,212.1 753.0,187.9" fill="#0066E6"/>
+<line x1="380.0" y1="200.0" x2="380.0" y2="176.0" stroke="#151B26" stroke-width="5" stroke-linecap="round"/><polygon points="380.0,158.0 389.9,176.0 370.1,176.0" fill="#151B26"/><line x1="380.0" y1="200.0" x2="380.0" y2="224.0" stroke="#151B26" stroke-width="5" stroke-linecap="round"/><polygon points="380.0,242.0 370.1,224.0 389.9,224.0" fill="#151B26"/>
+<line x1="635.0" y1="320.0" x2="753.0" y2="320.0" stroke="#0066E6" stroke-width="6" stroke-linecap="round"/><polygon points="775.0,320.0 753.0,332.1 753.0,307.9" fill="#0066E6"/>
+<line x1="380.0" y1="320.0" x2="338.0" y2="320.0" stroke="#151B26" stroke-width="5" stroke-linecap="round"/><polygon points="320.0,320.0 338.0,310.1 338.0,329.9" fill="#151B26"/><line x1="380.0" y1="320.0" x2="422.0" y2="320.0" stroke="#151B26" stroke-width="5" stroke-linecap="round"/><polygon points="440.0,320.0 422.0,329.9 422.0,310.1" fill="#151B26"/>
+<line x1="635.0" y1="440.0" x2="753.0" y2="440.0" stroke="#0066E6" stroke-width="6" stroke-linecap="round"/><polygon points="775.0,440.0 753.0,452.1 753.0,427.9" fill="#0066E6"/>
+<ellipse cx="380.0" cy="440.0" rx="42" ry="34" fill="none" stroke="#151B26" stroke-width="5"/>
+<polygon points="386.0,406.0 366.0,394.0 366.0,418.0" fill="#151B26"/>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="400" fill="#FFFFFF"/>
+<text x="450" y="52" font-size="36" text-anchor="middle" fill="#4A5464">dalgaların ilerleme yönü</text>
+<line x1="300" y1="85" x2="585.6" y2="85.0" stroke="#0066E6" stroke-width="5" stroke-linecap="butt"/>
+<polygon points="600.0,85.0 583.8,92.8 583.8,77.2" fill="#0066E6"/>
+<polyline points="60,130 60,370 840,370 840,130" fill="none" stroke="#151B26" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="60" y1="175" x2="840" y2="175" stroke="#4A5464" stroke-width="4" stroke-linecap="round"/>
+<rect x="330" y="285" width="240" height="85" fill="#DCD7CB" stroke="#151B26" stroke-width="3"/>
+<text x="450" y="340" font-size="36" text-anchor="middle" fill="#151B26">cam levha</text>
+<rect x="88" y="140" width="22" height="60" fill="#4A5464"/>
+<text x="99" y="122" font-size="36" text-anchor="start" fill="#4A5464">üreteç</text>
+<text x="205" y="265" font-size="44" text-anchor="middle" fill="#151B26" font-weight="700">K</text>
+<text x="450" y="240" font-size="44" text-anchor="middle" fill="#151B26" font-weight="700">L</text>
+<text x="705" y="265" font-size="44" text-anchor="middle" fill="#151B26" font-weight="700">M</text>
+</svg>

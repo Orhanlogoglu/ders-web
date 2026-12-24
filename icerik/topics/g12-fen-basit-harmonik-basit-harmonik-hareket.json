@@ -1,0 +1,1727 @@
+{
+  "id": "g12-fen-basit-harmonik-basit-harmonik-hareket",
+  "title": "Basit Harmonik Hareket",
+  "reviewed": false,
+  "slides": [
+    {
+      "type": "title",
+      "title": "Basit Harmonik Hareket",
+      "subtitle": "Denge noktası çevresinde gidip gelme",
+      "image": "g12-basit-harmonik-salincak.jpg"
+    },
+    {
+      "type": "imageText",
+      "title": "Gidip gelen hareketler",
+      "image": "g12-basit-harmonik-suspansiyon.jpg",
+      "body": "Salıncak, sarkaçlı saat, aracın süspansiyon yayı, titreşen gitar teli: hepsi bir denge noktasının iki yanında gidip gelir.\n\nEşit zaman aralıklarında kendini tekrar eden harekete periyodik hareket, denge noktası çevresinde gidip gelmeye salınım denir.\n\nGeri çağırıcı kuvvet uzanımla doğru orantılı ve hep denge noktasına doğruysa salınım basit harmonik harekettir."
+    },
+    {
+      "type": "steps",
+      "title": "Salınımı anlatan kavramlar",
+      "steps": [
+        "**Denge noktası (O):** geri çağırıcı kuvvetin sıfır olduğu nokta; cisim burada durgun bırakılırsa durur.",
+        "**Uzanım (*x*):** cismin denge noktasına göre konumu; yönü + ya da − işaretiyle gösterilir.",
+        "**Genlik (*A*):** uzanımın en büyük değeri; cisim −*A* ile +*A* arasında gidip gelir.",
+        "**Periyot (*T*):** bir tam salınımın süresi (s).",
+        "**Frekans (*f*):** 1 s'deki tam salınım sayısı (Hz); *f* = 1 / *T*.",
+        "**Geri çağırıcı kuvvet (*F*):** cismi hep denge noktasına doğru çeken, uzanımla orantılı kuvvet."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Yay sarkacı: geri çağırıcı kuvveti yay uygular",
+      "image": "g12-basit-harmonik-yay-sarkaci.png",
+      "body": ""
+    },
+    {
+      "type": "imageText",
+      "title": "Basit sarkaç",
+      "image": "g12-basit-harmonik-basit-sarkac.png",
+      "body": "*L* uzunluğundaki ipe asılı küçük bir cisim yana çekilip bırakılınca O denge noktasının iki yanında, K ile M arasında salınır.\n\nAğırlığın hareket doğrultusundaki (ipe dik) bileşeni cismi O'ya doğru çeker: geri çağırıcı kuvvet budur.\n\nKüçük açılarda (yaklaşık 10°'ye kadar) bu kuvvet uzanımla orantılıdır; hareket basit harmonik harekettir."
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: düzgün çembersel hareket",
+      "recallFrom": [
+        "g12-fen-cembersel-hareket-duzgun-cembersel-hareket"
+      ],
+      "steps": [
+        "Düzgün çembersel harekette sürat sabittir; hız çembere teğettir ve yönü sürekli değişir.",
+        "Periyot (*T*) bir tam turun süresi, frekans 1 s'deki tur sayısıdır: *f* = 1 / *T*.",
+        "Açısal hız *ω* = 2π / *T* = 2π·*f*; çizgisel hız *v* = *ω*·*r*.",
+        "Merkezcil ivme her an merkeze doğrudur: *a*ₘ = *ω*²·*r*."
+      ]
+    },
+    {
+      "type": "simulation",
+      "title": "Simülasyon: izdüşüm ve konum–zaman grafiği",
+      "simulation": "circularProjection",
+      "start": {
+        "period": 4
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Düzgün çembersel hareketten basit harmonik harekete",
+      "steps": [
+        "Çemberde sabit süratle dönen noktanın bir çap üzerindeki izdüşümü −*A* ile +*A* arasında gidip gelir.",
+        "Çemberin yarıçapı genliğe, bir turun süresi salınımın periyoduna eşittir.",
+        "Noktanın açısal hızı *ω* = 2π / *T*; basit harmonik hareketin bağıntılarında da bu *ω* kullanılır.",
+        "İzdüşümün sürati denge noktasında en büyük (*ω*·*A*), uç noktalarda sıfırdır.",
+        "İzdüşümün ivmesi, merkezcil ivmenin çap üzerindeki bileşenidir: hep denge noktasına doğru, uçlarda en büyük."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "İvme, kuvvet ve hız bağıntıları",
+      "formula": "*a* = −*ω*²·*x*",
+      "notes": [
+        "*ω*: açısal hız (rad/s)",
+        "*x*: uzanım (m)",
+        "*ω* = 2π / *T* = 2π·*f*",
+        "Geri çağırıcı kuvvet *F* = *m*·*a*; yay sarkacında *F* = −*k*·*x* (*k*: yay sabiti, N/m).",
+        "*v* = *ω*·√(*A*² − *x*²): sürat dengede en büyük, *v*ₘₐₓ = *ω*·*A*",
+        "*a*ₘₐₓ = *ω*²·*A*: ivme uçlarda en büyük; eksi işaret, ivmenin hep dengeye doğru olduğunu gösterir."
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "Konumun zamana göre değişimi",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Zaman (s)",
+        "yLabel": "Konum (m)",
+        "series": [
+          {
+            "name": "*x*",
+            "points": [
+              [
+                0.0,
+                0.2
+              ],
+              [
+                0.1,
+                0.1975
+              ],
+              [
+                0.2,
+                0.1902
+              ],
+              [
+                0.3,
+                0.1782
+              ],
+              [
+                0.4,
+                0.1618
+              ],
+              [
+                0.5,
+                0.1414
+              ],
+              [
+                0.6,
+                0.1176
+              ],
+              [
+                0.7,
+                0.0908
+              ],
+              [
+                0.8,
+                0.0618
+              ],
+              [
+                0.9,
+                0.0313
+              ],
+              [
+                1.0,
+                0.0
+              ],
+              [
+                1.1,
+                -0.0313
+              ],
+              [
+                1.2,
+                -0.0618
+              ],
+              [
+                1.3,
+                -0.0908
+              ],
+              [
+                1.4,
+                -0.1176
+              ],
+              [
+                1.5,
+                -0.1414
+              ],
+              [
+                1.6,
+                -0.1618
+              ],
+              [
+                1.7,
+                -0.1782
+              ],
+              [
+                1.8,
+                -0.1902
+              ],
+              [
+                1.9,
+                -0.1975
+              ],
+              [
+                2.0,
+                -0.2
+              ],
+              [
+                2.1,
+                -0.1975
+              ],
+              [
+                2.2,
+                -0.1902
+              ],
+              [
+                2.3,
+                -0.1782
+              ],
+              [
+                2.4,
+                -0.1618
+              ],
+              [
+                2.5,
+                -0.1414
+              ],
+              [
+                2.6,
+                -0.1176
+              ],
+              [
+                2.7,
+                -0.0908
+              ],
+              [
+                2.8,
+                -0.0618
+              ],
+              [
+                2.9,
+                -0.0313
+              ],
+              [
+                3.0,
+                0.0
+              ],
+              [
+                3.1,
+                0.0313
+              ],
+              [
+                3.2,
+                0.0618
+              ],
+              [
+                3.3,
+                0.0908
+              ],
+              [
+                3.4,
+                0.1176
+              ],
+              [
+                3.5,
+                0.1414
+              ],
+              [
+                3.6,
+                0.1618
+              ],
+              [
+                3.7,
+                0.1782
+              ],
+              [
+                3.8,
+                0.1902
+              ],
+              [
+                3.9,
+                0.1975
+              ],
+              [
+                4.0,
+                0.2
+              ],
+              [
+                4.1,
+                0.1975
+              ],
+              [
+                4.2,
+                0.1902
+              ],
+              [
+                4.3,
+                0.1782
+              ],
+              [
+                4.4,
+                0.1618
+              ],
+              [
+                4.5,
+                0.1414
+              ],
+              [
+                4.6,
+                0.1176
+              ],
+              [
+                4.7,
+                0.0908
+              ],
+              [
+                4.8,
+                0.0618
+              ],
+              [
+                4.9,
+                0.0313
+              ],
+              [
+                5.0,
+                0.0
+              ],
+              [
+                5.1,
+                -0.0313
+              ],
+              [
+                5.2,
+                -0.0618
+              ],
+              [
+                5.3,
+                -0.0908
+              ],
+              [
+                5.4,
+                -0.1176
+              ],
+              [
+                5.5,
+                -0.1414
+              ],
+              [
+                5.6,
+                -0.1618
+              ],
+              [
+                5.7,
+                -0.1782
+              ],
+              [
+                5.8,
+                -0.1902
+              ],
+              [
+                5.9,
+                -0.1975
+              ],
+              [
+                6.0,
+                -0.2
+              ],
+              [
+                6.1,
+                -0.1975
+              ],
+              [
+                6.2,
+                -0.1902
+              ],
+              [
+                6.3,
+                -0.1782
+              ],
+              [
+                6.4,
+                -0.1618
+              ],
+              [
+                6.5,
+                -0.1414
+              ],
+              [
+                6.6,
+                -0.1176
+              ],
+              [
+                6.7,
+                -0.0908
+              ],
+              [
+                6.8,
+                -0.0618
+              ],
+              [
+                6.9,
+                -0.0313
+              ],
+              [
+                7.0,
+                0.0
+              ],
+              [
+                7.1,
+                0.0313
+              ],
+              [
+                7.2,
+                0.0618
+              ],
+              [
+                7.3,
+                0.0908
+              ],
+              [
+                7.4,
+                0.1176
+              ],
+              [
+                7.5,
+                0.1414
+              ],
+              [
+                7.6,
+                0.1618
+              ],
+              [
+                7.7,
+                0.1782
+              ],
+              [
+                7.8,
+                0.1902
+              ],
+              [
+                7.9,
+                0.1975
+              ],
+              [
+                8.0,
+                0.2
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false,
+        "xStep": 1,
+        "yStep": 0.1,
+        "note": "Uç noktadan bırakılan cisim: *x* = *A*·cos(*ω*·*t*); *A* = 0,2 m, *T* = 4 s. Eğrinin zaman eksenini kestiği anlarda cisim dengeden geçer ve sürati en büyüktür."
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Konuma göre kuvvet, hız ve ivme",
+      "steps": [
+        "**Denge noktası (*x* = 0):** kuvvet ve ivme sıfır; sürat en büyük, *v*ₘₐₓ = *ω*·*A*.",
+        "**Uç noktalar (*x* = ±*A*):** sürat sıfır; kuvvet ve ivme en büyük, *a*ₘₐₓ = *ω*²·*A*.",
+        "**Dengeye yaklaşırken:** kuvvet ve ivme azalır, sürat artar.",
+        "**Uca giderken:** kuvvet ve ivme artar, sürat azalır.",
+        "**Yönler:** kuvvet ve ivme hep denge noktasına doğrudur; hız hareket yönündedir."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: hoparlörün zarı",
+      "lead": "Bir hoparlörün zarı tek bir ses tonunda 50 Hz frekansla, 2 mm genlikle basit harmonik hareket yapıyor. Zarın periyodunu, en büyük süratini ve en büyük ivmesini bulun (π = 3).",
+      "steps": [
+        "*T* = 1 / *f* = 1 / 50 Hz = 0,02 s",
+        "*ω* = 2π·*f* = 2 · 3 · 50 Hz = 300 rad/s",
+        "*v*ₘₐₓ = *ω*·*A* = 300 rad/s · 0,002 m = 0,6 m/s (zar dengeden geçerken)",
+        "*a*ₘₐₓ = *ω*²·*A* = (300 rad/s)² · 0,002 m = 180 m/s² (zar uç noktadayken)",
+        "Zar dengeden 1 mm uzaktayken ivme bunun yarısıdır: 90 m/s²."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Deney: periyot neye bağlı?",
+      "steps": [
+        "**Düzenek:** ipe asılı küçük top (basit sarkaç) ve tavana asılı yaya takılan kütle (yay sarkacı).",
+        "**Değiştirilen:** her denemede tek bir değişken: ip boyu, kütle, genlik ya da yay sabiti.",
+        "**Sabit tutulanlar:** öteki bütün değişkenler. Sarkaçta açı küçük (yaklaşık 10°'den az) tutulur.",
+        "**Ölçüm:** 10 tam salınımın süresi ölçülüp 10'a bölünür; ölçüm hatası küçülür.",
+        "**Beklenen sonuç:** sarkaçta yalnızca ip boyu, yayda kütle ve yay sabiti periyodu değiştirir."
+      ]
+    },
+    {
+      "type": "simulation",
+      "title": "Simülasyon: basit sarkacın periyodu",
+      "simulation": "simplePendulum",
+      "start": {
+        "length": 1,
+        "mass": 0.5,
+        "amplitude": 8
+      }
+    },
+    {
+      "type": "simulation",
+      "title": "Simülasyon: yay sarkacının periyodu",
+      "simulation": "springPendulum",
+      "start": {
+        "stiffness": 40,
+        "mass": 0.4,
+        "amplitude": 0.06
+      }
+    },
+    {
+      "type": "formula",
+      "title": "Yay sarkacının periyodu",
+      "formula": "*T* = 2π·√(*m* / *k*)",
+      "notes": [
+        "*T*: periyot (s)",
+        "*m*: cismin kütlesi (kg)",
+        "*k*: yay sabiti (N/m)",
+        "Genliğe ve *g*'ye bağlı değildir; yay yatay da olsa düşey de olsa aynıdır.",
+        "Kütle 4 katına çıkarsa periyot 2 katına çıkar."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Basit sarkacın periyodu",
+      "formula": "*T* = 2π·√(*L* / *g*)",
+      "notes": [
+        "*L*: ip uzunluğu (m)",
+        "*g*: yer çekimi ivmesi (m/s²)",
+        "Kütleye ve küçük genliğe bağlı değildir.",
+        "Küçük açılarda (yaklaşık 10°'ye kadar) geçerlidir.",
+        "İp 4 katına uzarsa periyot 2 katına çıkar; *g*'nin küçük olduğu Ay'da periyot büyür."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Seri ve paralel bağlı yaylar",
+      "image": "g12-basit-harmonik-seri-paralel.png",
+      "body": "Seri (uç uca): 1 / *k*ₑ = 1 / *k*₁ + 1 / *k*₂. Eş değer yay, iki yaydan da yumuşaktır.\n\nParalel (yan yana): *k*ₑ = *k*₁ + *k*₂. Eş değer yay, iki yaydan da serttir.\n\nÖzdeş iki yay seride *k* / 2, paralelde 2·*k* eder. Cisim tek boyutta, yaylar doğrultusunda salınır."
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: seri mi, paralel mi?",
+      "lead": "Yay sabiti 50 N/m olan özdeş iki yay ve 1 kg kütleli bir blok var. Blok sürtünmesiz yatay düzlemde önce paralel, sonra seri bağlı yaylarla salındırılıyor. İki periyodu bulun (π = 3).",
+      "steps": [
+        "Paralel: *k*ₑ = 50 N/m + 50 N/m = 100 N/m",
+        "*T* = 2π·√(*m* / *k*ₑ) = 2 · 3 · √(1 kg / 100 N/m) = 6 · 0,1 s = 0,6 s",
+        "Seri: 1 / *k*ₑ = 1 / 50 + 1 / 50 = 2 / 50, yani *k*ₑ = 25 N/m",
+        "*T* = 6 · √(1 kg / 25 N/m) = 6 · 0,2 s = 1,2 s",
+        "Seri düzenek 4 kat yumuşak olduğundan periyodu √4 = 2 kat büyüktür."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Sönümlü salınım: gözlem ve deney",
+      "steps": [
+        "**Neden:** sürtünme ve hava direnci her salınımda mekanik enerjinin bir kısmını ısıya dönüştürür.",
+        "**Sonuç:** genlik giderek küçülür, periyot hemen hemen değişmez; cisim sonunda dengede durur.",
+        "**Deney:** düşey yay sarkacının cismine karton bir disk takın; arkaya koyduğunuz cetvelden genliği okuyun.",
+        "**Değişken:** diski büyütün; hava direnci artar, genlik daha çabuk küçülür.",
+        "**Günlük hayat:** amortisör yaylardaki salınımı söndürür; araç tümsekten sonra uzun süre sallanmaz, hemen durulur."
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "Rezonans",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Dış kuvvetin frekansı (Hz)",
+        "yLabel": "Genlik (cm)",
+        "series": [
+          {
+            "name": "Az sönüm",
+            "points": [
+              [
+                0.0,
+                1.0
+              ],
+              [
+                0.01,
+                1.0
+              ],
+              [
+                0.02,
+                1.002
+              ],
+              [
+                0.03,
+                1.004
+              ],
+              [
+                0.04,
+                1.006
+              ],
+              [
+                0.05,
+                1.01
+              ],
+              [
+                0.06,
+                1.015
+              ],
+              [
+                0.07,
+                1.02
+              ],
+              [
+                0.08,
+                1.026
+              ],
+              [
+                0.09,
+                1.033
+              ],
+              [
+                0.1,
+                1.041
+              ],
+              [
+                0.11,
+                1.051
+              ],
+              [
+                0.12,
+                1.061
+              ],
+              [
+                0.13,
+                1.072
+              ],
+              [
+                0.14,
+                1.085
+              ],
+              [
+                0.15,
+                1.098
+              ],
+              [
+                0.16,
+                1.113
+              ],
+              [
+                0.17,
+                1.13
+              ],
+              [
+                0.18,
+                1.148
+              ],
+              [
+                0.19,
+                1.168
+              ],
+              [
+                0.2,
+                1.189
+              ],
+              [
+                0.21,
+                1.213
+              ],
+              [
+                0.22,
+                1.238
+              ],
+              [
+                0.23,
+                1.266
+              ],
+              [
+                0.24,
+                1.297
+              ],
+              [
+                0.25,
+                1.33
+              ],
+              [
+                0.26,
+                1.367
+              ],
+              [
+                0.27,
+                1.408
+              ],
+              [
+                0.28,
+                1.452
+              ],
+              [
+                0.29,
+                1.501
+              ],
+              [
+                0.3,
+                1.556
+              ],
+              [
+                0.31,
+                1.616
+              ],
+              [
+                0.32,
+                1.684
+              ],
+              [
+                0.33,
+                1.76
+              ],
+              [
+                0.34,
+                1.845
+              ],
+              [
+                0.35,
+                1.943
+              ],
+              [
+                0.36,
+                2.054
+              ],
+              [
+                0.37,
+                2.181
+              ],
+              [
+                0.38,
+                2.33
+              ],
+              [
+                0.39,
+                2.504
+              ],
+              [
+                0.4,
+                2.712
+              ],
+              [
+                0.41,
+                2.961
+              ],
+              [
+                0.42,
+                3.266
+              ],
+              [
+                0.43,
+                3.647
+              ],
+              [
+                0.44,
+                4.13
+              ],
+              [
+                0.45,
+                4.757
+              ],
+              [
+                0.46,
+                5.585
+              ],
+              [
+                0.47,
+                6.684
+              ],
+              [
+                0.48,
+                8.068
+              ],
+              [
+                0.49,
+                9.461
+              ],
+              [
+                0.5,
+                10.0
+              ],
+              [
+                0.51,
+                9.115
+              ],
+              [
+                0.52,
+                7.565
+              ],
+              [
+                0.53,
+                6.141
+              ],
+              [
+                0.54,
+                5.041
+              ],
+              [
+                0.55,
+                4.218
+              ],
+              [
+                0.56,
+                3.598
+              ],
+              [
+                0.57,
+                3.12
+              ],
+              [
+                0.58,
+                2.743
+              ],
+              [
+                0.59,
+                2.44
+              ],
+              [
+                0.6,
+                2.193
+              ],
+              [
+                0.61,
+                1.986
+              ],
+              [
+                0.62,
+                1.813
+              ],
+              [
+                0.63,
+                1.664
+              ],
+              [
+                0.64,
+                1.536
+              ],
+              [
+                0.65,
+                1.424
+              ],
+              [
+                0.66,
+                1.326
+              ],
+              [
+                0.67,
+                1.239
+              ],
+              [
+                0.68,
+                1.162
+              ],
+              [
+                0.69,
+                1.093
+              ],
+              [
+                0.7,
+                1.031
+              ],
+              [
+                0.71,
+                0.974
+              ],
+              [
+                0.72,
+                0.923
+              ],
+              [
+                0.73,
+                0.876
+              ],
+              [
+                0.74,
+                0.834
+              ],
+              [
+                0.75,
+                0.794
+              ],
+              [
+                0.76,
+                0.758
+              ],
+              [
+                0.77,
+                0.725
+              ],
+              [
+                0.78,
+                0.693
+              ],
+              [
+                0.79,
+                0.665
+              ],
+              [
+                0.8,
+                0.638
+              ],
+              [
+                0.81,
+                0.613
+              ],
+              [
+                0.82,
+                0.589
+              ],
+              [
+                0.83,
+                0.567
+              ],
+              [
+                0.84,
+                0.546
+              ],
+              [
+                0.85,
+                0.527
+              ],
+              [
+                0.86,
+                0.509
+              ],
+              [
+                0.87,
+                0.491
+              ],
+              [
+                0.88,
+                0.475
+              ],
+              [
+                0.89,
+                0.46
+              ],
+              [
+                0.9,
+                0.445
+              ],
+              [
+                0.91,
+                0.431
+              ],
+              [
+                0.92,
+                0.418
+              ],
+              [
+                0.93,
+                0.405
+              ],
+              [
+                0.94,
+                0.393
+              ],
+              [
+                0.95,
+                0.382
+              ],
+              [
+                0.96,
+                0.371
+              ],
+              [
+                0.97,
+                0.361
+              ],
+              [
+                0.98,
+                0.351
+              ],
+              [
+                0.99,
+                0.342
+              ],
+              [
+                1.0,
+                0.333
+              ]
+            ]
+          },
+          {
+            "name": "Çok sönüm",
+            "points": [
+              [
+                0.0,
+                1.0
+              ],
+              [
+                0.01,
+                1.0
+              ],
+              [
+                0.02,
+                1.002
+              ],
+              [
+                0.03,
+                1.003
+              ],
+              [
+                0.04,
+                1.006
+              ],
+              [
+                0.05,
+                1.01
+              ],
+              [
+                0.06,
+                1.014
+              ],
+              [
+                0.07,
+                1.019
+              ],
+              [
+                0.08,
+                1.025
+              ],
+              [
+                0.09,
+                1.032
+              ],
+              [
+                0.1,
+                1.039
+              ],
+              [
+                0.11,
+                1.048
+              ],
+              [
+                0.12,
+                1.057
+              ],
+              [
+                0.13,
+                1.068
+              ],
+              [
+                0.14,
+                1.08
+              ],
+              [
+                0.15,
+                1.092
+              ],
+              [
+                0.16,
+                1.106
+              ],
+              [
+                0.17,
+                1.122
+              ],
+              [
+                0.18,
+                1.138
+              ],
+              [
+                0.19,
+                1.156
+              ],
+              [
+                0.2,
+                1.176
+              ],
+              [
+                0.21,
+                1.197
+              ],
+              [
+                0.22,
+                1.22
+              ],
+              [
+                0.23,
+                1.245
+              ],
+              [
+                0.24,
+                1.272
+              ],
+              [
+                0.25,
+                1.302
+              ],
+              [
+                0.26,
+                1.333
+              ],
+              [
+                0.27,
+                1.368
+              ],
+              [
+                0.28,
+                1.406
+              ],
+              [
+                0.29,
+                1.447
+              ],
+              [
+                0.3,
+                1.491
+              ],
+              [
+                0.31,
+                1.54
+              ],
+              [
+                0.32,
+                1.593
+              ],
+              [
+                0.33,
+                1.651
+              ],
+              [
+                0.34,
+                1.714
+              ],
+              [
+                0.35,
+                1.783
+              ],
+              [
+                0.36,
+                1.858
+              ],
+              [
+                0.37,
+                1.941
+              ],
+              [
+                0.38,
+                2.03
+              ],
+              [
+                0.39,
+                2.127
+              ],
+              [
+                0.4,
+                2.232
+              ],
+              [
+                0.41,
+                2.344
+              ],
+              [
+                0.42,
+                2.461
+              ],
+              [
+                0.43,
+                2.582
+              ],
+              [
+                0.44,
+                2.702
+              ],
+              [
+                0.45,
+                2.816
+              ],
+              [
+                0.46,
+                2.916
+              ],
+              [
+                0.47,
+                2.992
+              ],
+              [
+                0.48,
+                3.035
+              ],
+              [
+                0.49,
+                3.039
+              ],
+              [
+                0.5,
+                3.0
+              ],
+              [
+                0.51,
+                2.921
+              ],
+              [
+                0.52,
+                2.808
+              ],
+              [
+                0.53,
+                2.671
+              ],
+              [
+                0.54,
+                2.521
+              ],
+              [
+                0.55,
+                2.367
+              ],
+              [
+                0.56,
+                2.214
+              ],
+              [
+                0.57,
+                2.067
+              ],
+              [
+                0.58,
+                1.928
+              ],
+              [
+                0.59,
+                1.8
+              ],
+              [
+                0.6,
+                1.682
+              ],
+              [
+                0.61,
+                1.573
+              ],
+              [
+                0.62,
+                1.475
+              ],
+              [
+                0.63,
+                1.385
+              ],
+              [
+                0.64,
+                1.302
+              ],
+              [
+                0.65,
+                1.227
+              ],
+              [
+                0.66,
+                1.159
+              ],
+              [
+                0.67,
+                1.096
+              ],
+              [
+                0.68,
+                1.038
+              ],
+              [
+                0.69,
+                0.986
+              ],
+              [
+                0.7,
+                0.937
+              ],
+              [
+                0.71,
+                0.892
+              ],
+              [
+                0.72,
+                0.85
+              ],
+              [
+                0.73,
+                0.812
+              ],
+              [
+                0.74,
+                0.776
+              ],
+              [
+                0.75,
+                0.743
+              ],
+              [
+                0.76,
+                0.712
+              ],
+              [
+                0.77,
+                0.683
+              ],
+              [
+                0.78,
+                0.656
+              ],
+              [
+                0.79,
+                0.63
+              ],
+              [
+                0.8,
+                0.607
+              ],
+              [
+                0.81,
+                0.584
+              ],
+              [
+                0.82,
+                0.563
+              ],
+              [
+                0.83,
+                0.543
+              ],
+              [
+                0.84,
+                0.525
+              ],
+              [
+                0.85,
+                0.507
+              ],
+              [
+                0.86,
+                0.49
+              ],
+              [
+                0.87,
+                0.474
+              ],
+              [
+                0.88,
+                0.459
+              ],
+              [
+                0.89,
+                0.445
+              ],
+              [
+                0.9,
+                0.431
+              ],
+              [
+                0.91,
+                0.418
+              ],
+              [
+                0.92,
+                0.406
+              ],
+              [
+                0.93,
+                0.394
+              ],
+              [
+                0.94,
+                0.383
+              ],
+              [
+                0.95,
+                0.372
+              ],
+              [
+                0.96,
+                0.362
+              ],
+              [
+                0.97,
+                0.352
+              ],
+              [
+                0.98,
+                0.343
+              ],
+              [
+                0.99,
+                0.334
+              ],
+              [
+                1.0,
+                0.325
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false,
+        "xStep": 0.1,
+        "yStep": 2,
+        "note": "Hesaplanmış örnek eğri (ölçüm değildir). Dış kuvvetin frekansı doğal frekansa (0,5 Hz) eşitken genlik en büyük olur: rezonans. Salıncağı kendi periyoduyla itmek buna örnektir. Sönüm artınca tepe alçalır."
+      }
+    },
+    {
+      "type": "imageText",
+      "title": "Tasarım: Barton sarkaçları",
+      "image": "g12-basit-harmonik-barton-sarkaclari.png",
+      "body": "Gergin bir ipe farklı boylarda sarkaçlar asın; ağır toplu sürücü S ile P'nin boyu eşit olsun.\n\nS'yi salındırın: ip, onun salınımını ötekilere periyodik bir kuvvet olarak iletir.\n\nBeklenen: doğal frekansı S'ninkine eşit olan P en büyük genlikle salınır. Toplara kâğıt huni takarsanız sönüm artar, bu genlik küçülür."
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Basit harmonik hareket, düzgün çembersel hareketin çap üzerindeki izdüşümü gibidir; *ω* = 2π / *T*.",
+        "İvme uzanımla orantılı ve hep dengeye doğru: *a* = −*ω*²·*x*; sürat dengede en büyük (*ω*·*A*).",
+        "Yay sarkacı *T* = 2π·√(*m* / *k*), basit sarkaç *T* = 2π·√(*L* / *g*); genlik periyodu değiştirmez.",
+        "Seri yaylarda 1 / *k*ₑ = 1 / *k*₁ + 1 / *k*₂, paralel yaylarda *k*ₑ = *k*₁ + *k*₂.",
+        "Sönümlü salınımda genlik zamanla azalır; mekanik enerji ısıya dönüşür, periyot hemen hemen değişmez.",
+        "Dış kuvvetin frekansı doğal frekansa eşitse genlik en büyük olur: rezonans."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "g12-fen-basit-harmonik-basit-harmonik-hareket-ornek-1",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Yusuf, tavana asılı yaylı bir oyuncağı biraz aşağı çekip bırakıyor. Kronometreyle oyuncağın 10 s'de 20 tam salınım yaptığını sayıyor.",
+      "stem": "Oyuncağın periyodu ve frekansı nedir?",
+      "options": [
+        "0,25 s ve 4 Hz",
+        "0,5 s ve 2 Hz",
+        "1 s ve 1 Hz",
+        "2 s ve 0,5 Hz"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Periyot bir tam salınımın süresidir: *T* = *t* / *n* = 10 s / 20 = 0,5 s",
+        "*f* = 1 / *T* = 1 / 0,5 s = 2 Hz",
+        "Sağlama: 2 Hz · 10 s = 20 salınım. Süreyi salınım sayısına bölmek periyodu, salınım sayısını süreye bölmek frekansı verir."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g12-fen-basit-harmonik-basit-harmonik-hareket-ornek-2",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Mina, simülasyonda sürtünmesiz yatay düzlemde yaya bağlı bir cismi salındırıyor ve cismin denge noktasına göre konumunu zamana karşı çizdiriyor.",
+      "stem": "Cismin ivmesinin en büyük değeri kaç m/s²'dir? (π = 3)",
+      "options": [
+        "1",
+        "5",
+        "10",
+        "20"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Grafikten genlik *A* = 0,2 m, periyot *T* = 1,2 s okunur (tepe ile çukur arası 0,4 m, genliğin iki katıdır).",
+        "*ω* = 2π / *T* = 2 · 3 / 1,2 s = 5 rad/s",
+        "İvme uç noktalarda en büyüktür: *a*ₘₐₓ = *ω*²·*A* = (5 rad/s)² · 0,2 m",
+        "*a*ₘₐₓ = 5 m/s²"
+      ],
+      "difficulty": 2,
+      "graph": {
+        "kind": "line",
+        "xLabel": "Zaman (s)",
+        "yLabel": "Konum (m)",
+        "series": [
+          {
+            "name": "*x*",
+            "points": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.05,
+                0.0518
+              ],
+              [
+                0.1,
+                0.1
+              ],
+              [
+                0.15,
+                0.1414
+              ],
+              [
+                0.2,
+                0.1732
+              ],
+              [
+                0.25,
+                0.1932
+              ],
+              [
+                0.3,
+                0.2
+              ],
+              [
+                0.35,
+                0.1932
+              ],
+              [
+                0.4,
+                0.1732
+              ],
+              [
+                0.45,
+                0.1414
+              ],
+              [
+                0.5,
+                0.1
+              ],
+              [
+                0.55,
+                0.0518
+              ],
+              [
+                0.6,
+                0.0
+              ],
+              [
+                0.65,
+                -0.0518
+              ],
+              [
+                0.7,
+                -0.1
+              ],
+              [
+                0.75,
+                -0.1414
+              ],
+              [
+                0.8,
+                -0.1732
+              ],
+              [
+                0.85,
+                -0.1932
+              ],
+              [
+                0.9,
+                -0.2
+              ],
+              [
+                0.95,
+                -0.1932
+              ],
+              [
+                1.0,
+                -0.1732
+              ],
+              [
+                1.05,
+                -0.1414
+              ],
+              [
+                1.1,
+                -0.1
+              ],
+              [
+                1.15,
+                -0.0518
+              ],
+              [
+                1.2,
+                0.0
+              ],
+              [
+                1.25,
+                0.0518
+              ],
+              [
+                1.3,
+                0.1
+              ],
+              [
+                1.35,
+                0.1414
+              ],
+              [
+                1.4,
+                0.1732
+              ],
+              [
+                1.45,
+                0.1932
+              ],
+              [
+                1.5,
+                0.2
+              ],
+              [
+                1.55,
+                0.1932
+              ],
+              [
+                1.6,
+                0.1732
+              ],
+              [
+                1.65,
+                0.1414
+              ],
+              [
+                1.7,
+                0.1
+              ],
+              [
+                1.75,
+                0.0518
+              ],
+              [
+                1.8,
+                0.0
+              ],
+              [
+                1.85,
+                -0.0518
+              ],
+              [
+                1.9,
+                -0.1
+              ],
+              [
+                1.95,
+                -0.1414
+              ],
+              [
+                2.0,
+                -0.1732
+              ],
+              [
+                2.05,
+                -0.1932
+              ],
+              [
+                2.1,
+                -0.2
+              ],
+              [
+                2.15,
+                -0.1932
+              ],
+              [
+                2.2,
+                -0.1732
+              ],
+              [
+                2.25,
+                -0.1414
+              ],
+              [
+                2.3,
+                -0.1
+              ],
+              [
+                2.35,
+                -0.0518
+              ],
+              [
+                2.4,
+                0.0
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false,
+        "xStep": 0.3,
+        "yStep": 0.1
+      }
+    },
+    {
+      "id": "g12-fen-basit-harmonik-basit-harmonik-hareket-ornek-3",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Selin, okulun bilim şenliği için bir basit sarkaç kuruyor. Ziyaretçiler salınımları rahat saysın diye sarkacın bir tam salınımının 3 s sürmesini istiyor.",
+      "stem": "Selin ipin uzunluğunu kaç m yapmalıdır? (*g* = 10 m/s², π = 3)",
+      "options": [
+        "2,5",
+        "5",
+        "10",
+        "40"
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "*T* = 2π·√(*L* / *g*) → 3 s = 2 · 3 · √(*L* / 10)",
+        "√(*L* / 10) = 0,5 → *L* / 10 = 0,25",
+        "*L* = 2,5 m"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g12-fen-basit-harmonik-basit-harmonik-hareket-ornek-4",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Ozan, bir yayın ucuna 200 g'lık bir cisim asıp salındırıyor ve periyodu ölçüyor. Sonra bu yayla özdeş dört yayı yan yana (paralel) bağlayıp ucuna 1800 g'lık bir cisim asıyor.",
+      "stem": "İkinci düzeneğin periyodu, birincininkinin kaç katıdır?",
+      "options": [
+        "2/3",
+        "1",
+        "3/2",
+        "9/4"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Özdeş dört yay paralel: *k*ₑ = 4·*k*",
+        "Kütle 1800 g / 200 g = 9 katına çıktı.",
+        "*T* = 2π·√(*m* / *k*): *T*₂ / *T*₁ = √(9 / 4)",
+        "*T*₂ / *T*₁ = 3 / 2"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g12-fen-basit-harmonik-basit-harmonik-hareket-ornek-5",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Yasin, düşey asılı bir yay sarkacının cismine karton bir disk takıp cismi salındırıyor. Arkadaki cetvelden genliğin her salınımda biraz azaldığını görüyor.",
+      "stem": "Bu gözlemle ilgili aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Genlik azaldıkça periyot da belirgin biçimde kısalır.",
+        "Cismin mekanik enerjisi korunur; yalnızca genliği azalır.",
+        "Daha büyük bir disk takılırsa genlik daha yavaş azalır.",
+        "Mekanik enerjinin bir kısmı ısıya dönüştüğü için genlik azalır."
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "Hava direnci her salınımda mekanik enerjinin bir kısmını ısıya dönüştürür; genlik bu yüzden azalır.",
+        "Mekanik enerji korunmaz; azalan genlik bunun göstergesidir.",
+        "Büyük disk hava direncini artırır: genlik daha çabuk azalır.",
+        "Sönüm azken periyot hemen hemen değişmez; değişen genliktir."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g12-fen-basit-harmonik-basit-harmonik-hareket-ornek-6",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Ela, tavana asılı bir yayın üst ucunu küçük bir motorla periyodik olarak aşağı yukarı titretiyor. Yayın yay sabiti 90 N/m, ucundaki cismin kütlesi 100 g'dır.",
+      "stem": "Motorun frekansı kaç Hz olduğunda cismin salınım genliği en büyük olur? (π = 3)",
+      "options": [
+        "0,2",
+        "5",
+        "10",
+        "30"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Genlik, dış kuvvetin frekansı sistemin doğal frekansına eşitken en büyüktür: rezonans.",
+        "Doğal periyot: *T* = 2π·√(*m* / *k*) = 2 · 3 · √(0,1 kg / 90 N/m) = 6 · √(1 / 900) s",
+        "*T* = 6 / 30 s = 0,2 s; doğal frekans *f* = 1 / *T* = 5 Hz",
+        "Motor 5 Hz'de çalışırken genlik en büyük olur."
+      ],
+      "difficulty": 2
+    }
+  ]
+}

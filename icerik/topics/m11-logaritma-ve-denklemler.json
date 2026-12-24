@@ -1,0 +1,267 @@
+{
+  "id": "m11-logaritma-ve-denklemler",
+  "title": "Logaritma Fonksiyonu ve Denklemleri",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Logaritma Fonksiyonu ve Denklemleri",
+      "subtitle": "Üstel fonksiyonun tersi, logaritma özellikleri ve ln"
+    },
+    {
+      "type": "imageText",
+      "title": "Logaritma = üs bulma işlemi",
+      "image": "m11-matematik-ustel-logaritma-simetri.png",
+      "body": "Logaritma, üstel fonksiyonun tersidir: *a*ʸ = *x* ⇔ logₐ*x* = *y*. Taban *e* ≈ 2,718 olduğunda doğal logaritma ln *x* = logₑ*x* olarak yazılır."
+    },
+    {
+      "type": "formula",
+      "title": "Temel logaritma kuralları",
+      "formula": "logₐ(*x*·*y*) = logₐ*x* + logₐ*y*   |   logₐ(*x*/*y*) = logₐ*x* − logₐ*y*   |   logₐ(*x*ⁿ) = *n*·logₐ*x*",
+      "notes": [
+        "logₐ1 = 0 ve logₐ*a* = 1.",
+        "Tanım şartı: taban *a* > 0, *a* ≠ 1 ve iç *x* > 0."
+      ]
+    },
+    {
+      "type": "animation",
+      "title": "Üstel ve logaritmik fonksiyonların y = x simetrisi",
+      "scene": "expLogSymmetry",
+      "beats": [
+        {
+          "phase": "drawExp",
+          "caption": "y = 2ˣ grafiği (0, 1) ve (1, 2) noktalarından geçer."
+        },
+        {
+          "phase": "mirrorLine",
+          "caption": "Ters fonksiyon simetri ekseni y = x doğrusudur."
+        },
+        {
+          "phase": "reflectLog",
+          "caption": "(x, y) → (y, x) yansıması doğrudan y = log₂ x eğrisini verir."
+        }
+      ],
+      "start": {}
+    },
+    {
+      "type": "quickCheck",
+      "title": "Hızlı yoklama: logaritma değeri",
+      "question": "log₂32 + log₃27 işleminin sonucu kaçtır?",
+      "options": [
+        "7",
+        "8",
+        "9",
+        "15"
+      ],
+      "answerIndex": 1,
+      "explanation": "log₂(2⁵) + log₃(3³) = 5 + 3 = 8."
+    },
+    {
+      "type": "steps",
+      "title": "Çözümlü örnek: logaritmik eşitsizlikte taban uyarısı",
+      "lead": "log₁/₂(*x* − 3) > −2 eşitsizliğinin çözüm kümesini bulunuz.",
+      "leadKind": "question",
+      "steps": [
+        "Tanım koşulu: *x* − 3 > 0 ⇒ *x* > 3.",
+        "Taban 0 < 1/2 < 1 olduğundan eşitsizlik yön değiştirir: *x* − 3 < (1/2)⁻² = 4.",
+        "*x* < 7 bulunur.",
+        "Tanım koşuluyla kesişim: (3, 7)."
+      ]
+    },
+    {
+      "type": "claimCheck",
+      "title": "Yanılgı avı: logaritma tanım kümesi kontrolü",
+      "prompt": "log₂(*x*²) = 4 denklemini çözen iki öğrencinin yanıtlarını karşılaştıralım.",
+      "items": [
+        {
+          "statement": "2·log₂(*x*) = 4 ⇒ log₂(*x*) = 2 ⇒ tek çözüm *x* = 4'tür.",
+          "verdict": "false",
+          "explanation": "log₂(*x*²) ifadesinde *x* = −4 için de *x*² = 16 > 0 tanımlıdır! Doğru çözüm {*x* = −4, *x* = 4} olur."
+        },
+        {
+          "statement": "log₂ 8 · log₈ 2 = 1 özdeşliği *a*, *b* > 0 ve *a*, *b* ≠ 1 için daima geçerlidir.",
+          "verdict": "true",
+          "explanation": "Taban değiştirme kuralıyla (ln *b*/ln *a*)·(ln *a*/ln *b*) = 1 olur."
+        }
+      ]
+    },
+    {
+      "type": "comparison",
+      "title": "Üstel ve logaritmik denklemlerde kontrol listesi",
+      "columns": [
+        "Denklem",
+        "Ana adım",
+        "Zorunlu kontrol"
+      ],
+      "rows": [
+        [
+          "*a*^(u) = *a*^(v)",
+          "Üsleri eşitle (*u* = *v*)",
+          "Taban *a* > 0, *a* ≠ 1"
+        ],
+        [
+          "logₐ(*u*) = logₐ(*v*)",
+          "İçleri eşitle (*u* = *v*)",
+          "*u* > 0 ve *v* > 0"
+        ],
+        [
+          "logₐ(*u*) < *c* (0 < *a* < 1)",
+          "Yön çevir: *u* > *a*ᶜ",
+          "*u* > 0 kesişimi"
+        ]
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "Grafik: *y* = log₂*x* artışı",
+      "graph": {
+        "kind": "line",
+        "xLabel": "x",
+        "yLabel": "log₂x",
+        "series": [
+          {
+            "name": "log₂x",
+            "points": [
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                8,
+                3
+              ],
+              [
+                16,
+                4
+              ]
+            ]
+          }
+        ],
+        "note": "x iki katına çıktıkça log₂x yalnızca 1 birim artar."
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "*a*ʸ = *x* ⇔ logₐ*x* = *y*.",
+        "Çarpım toplama, bölüm farka dönüşür."
+      ]
+    },
+    {
+      "type": "title",
+      "title": "Yazılı Soruları",
+      "subtitle": "Açık uçlu pekiştirme ve değerlendirme soruları"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 1",
+      "difficulty": "medium",
+      "question": "log₂(*x* − 3) = 4 denklemini çözünüz.",
+      "solution": [
+        "*x* − 3 = 2⁴ = 16 → *x* = 19 (tanım şartı *x* > 3 sağlanır)."
+      ],
+      "answer": "*x* = 19",
+      "image": "m11-matematik-ustel-logaritma-simetri.png"
+    },
+    {
+      "type": "writtenQuestion",
+      "difficulty": "standard",
+      "question": "log₅(*x* + 2) + log₅(5) = 3 denklemini sağlayan *x* değerini bulunuz.",
+      "solution": [
+        "log₅(5) = 1 olduğundan log₅(*x* + 2) = 2.",
+        "*x* + 2 = 5² = 25 ⇒ *x* = 23 (tanım: 23 + 2 > 0 uygun)."
+      ],
+      "answer": "23",
+      "title": "Yazılı Soru 2"
+    },
+    {
+      "type": "writtenQuestion",
+      "difficulty": "hard",
+      "question": "Deprem büyüklüğü *M* = log₁₀(*I*/*I*₀) ile veriliyor. 7 büyüklüğündeki bir depremin genlik oranı *I*/*I*₀, 5 büyüklüğündeki depremin kaç katıdır?",
+      "solution": [
+        "*M* = 7 ⇒ *I*₇/*I*₀ = 10⁷; *M* = 5 ⇒ *I*₅/*I*₀ = 10⁵.",
+        "Oran: 10⁷ / 10⁵ = 10² = 100 kat."
+      ],
+      "answer": "100 kat",
+      "title": "Yazılı Soru 3"
+    }
+  ],
+  "questions": [
+    {
+      "id": "m11-logaritma-ve-denklemler-q1",
+      "kind": "example",
+      "story": "Öğrenci logaritma fonksiyonu ve denklemleri konusundaki 1. uygulamayı çözüyor.",
+      "stem": "log₅25 kaçtır?",
+      "options": [
+        "2",
+        "5",
+        "1/2",
+        "25"
+      ],
+      "answerIndex": 0,
+      "explanation": "5² = 25 → 2.",
+      "solutionSteps": [
+        "5² = 25 → 2."
+      ]
+    },
+    {
+      "id": "m11-logaritma-ve-denklemler-q2",
+      "kind": "example",
+      "story": "Öğrenci logaritma fonksiyonu ve denklemleri konusundaki 2. uygulamayı çözüyor.",
+      "stem": "ln(e³) kaçtır?",
+      "options": [
+        "1",
+        "3",
+        "e",
+        "0"
+      ],
+      "answerIndex": 1,
+      "explanation": "3·ln e = 3.",
+      "solutionSteps": [
+        "3·ln e = 3."
+      ]
+    },
+    {
+      "id": "m11-logaritma-ve-denklemler-q3",
+      "kind": "example",
+      "story": "Öğrenci logaritma fonksiyonu ve denklemleri konusundaki 3. uygulamayı çözüyor.",
+      "stem": "log₁₀1000 kaçtır?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "10"
+      ],
+      "answerIndex": 1,
+      "explanation": "10³ = 1000 → 3.",
+      "solutionSteps": [
+        "10³ = 1000 → 3."
+      ]
+    },
+    {
+      "id": "m11-logaritma-ve-denklemler-q4",
+      "kind": "example",
+      "story": "Öğrenci logaritma fonksiyonu ve denklemleri konusundaki 4. uygulamayı çözüyor.",
+      "stem": "log₂(*x* − 5) ifadesinin en geniş tanım kümesi nedir?",
+      "options": [
+        "(5, +∞)",
+        "[5, +∞)",
+        "(0, +∞)",
+        "ℝ"
+      ],
+      "answerIndex": 0,
+      "explanation": "*x* − 5 > 0 → *x* > 5.",
+      "solutionSteps": [
+        "*x* − 5 > 0 → *x* > 5."
+      ]
+    }
+  ]
+}

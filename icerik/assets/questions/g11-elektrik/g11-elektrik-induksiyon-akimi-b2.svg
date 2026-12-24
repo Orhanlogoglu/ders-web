@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 662 372" width="662" height="372" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="662" height="372" fill="#FFFFFF"/>
+<rect x="10" y="10" width="640" height="354" rx="0" fill="none" stroke="#151B26" stroke-width="3"/>
+<rect x="10" y="10" width="640" height="64" rx="0" fill="#E6E2D8" stroke="#151B26" stroke-width="3"/>
+<line x1="140" y1="10" x2="140" y2="364" stroke="#151B26" stroke-width="2" stroke-linecap="butt"/>
+<line x1="290" y1="10" x2="290" y2="364" stroke="#151B26" stroke-width="2" stroke-linecap="butt"/>
+<line x1="460" y1="10" x2="460" y2="364" stroke="#151B26" stroke-width="2" stroke-linecap="butt"/>
+<line x1="650" y1="10" x2="650" y2="364" stroke="#151B26" stroke-width="2" stroke-linecap="butt"/>
+<line x1="10" y1="74" x2="650" y2="74" stroke="#151B26" stroke-width="2" stroke-linecap="butt"/>
+<line x1="10" y1="132" x2="650" y2="132" stroke="#151B26" stroke-width="2" stroke-linecap="butt"/>
+<line x1="10" y1="190" x2="650" y2="190" stroke="#151B26" stroke-width="2" stroke-linecap="butt"/>
+<line x1="10" y1="248" x2="650" y2="248" stroke="#151B26" stroke-width="2" stroke-linecap="butt"/>
+<line x1="10" y1="306" x2="650" y2="306" stroke="#151B26" stroke-width="2" stroke-linecap="butt"/>
+<text x="75" y="55" font-size="34" text-anchor="middle" fill="#151B26" font-weight="700"><tspan>Deney</tspan></text>
+<text x="215" y="55" font-size="34" text-anchor="middle" fill="#151B26" font-weight="700"><tspan font-style="italic">N</tspan></text>
+<text x="375" y="55" font-size="34" text-anchor="middle" fill="#151B26" font-weight="700"><tspan>Δ</tspan><tspan font-style="italic">t</tspan><tspan> (s)</tspan></text>
+<text x="555" y="55" font-size="34" text-anchor="middle" fill="#151B26" font-weight="700"><tspan font-style="italic">ε</tspan><tspan> (V)</tspan></text>
+<text x="75" y="116" font-size="34" text-anchor="middle" fill="#151B26"><tspan>1</tspan></text>
+<text x="215" y="116" font-size="34" text-anchor="middle" fill="#151B26"><tspan>100</tspan></text>
+<text x="375" y="116" font-size="34" text-anchor="middle" fill="#151B26"><tspan>0,50</tspan></text>
+<text x="555" y="116" font-size="34" text-anchor="middle" fill="#151B26"><tspan>10</tspan></text>
+<text x="75" y="174" font-size="34" text-anchor="middle" fill="#151B26"><tspan>2</tspan></text>
+<text x="215" y="174" font-size="34" text-anchor="middle" fill="#151B26"><tspan>200</tspan></text>
+<text x="375" y="174" font-size="34" text-anchor="middle" fill="#151B26"><tspan>0,50</tspan></text>
+<text x="555" y="174" font-size="34" text-anchor="middle" fill="#151B26"><tspan>20</tspan></text>
+<text x="75" y="232" font-size="34" text-anchor="middle" fill="#151B26"><tspan>3</tspan></text>
+<text x="215" y="232" font-size="34" text-anchor="middle" fill="#151B26"><tspan>200</tspan></text>
+<text x="375" y="232" font-size="34" text-anchor="middle" fill="#151B26"><tspan>0,25</tspan></text>
+<text x="555" y="232" font-size="34" text-anchor="middle" fill="#151B26"><tspan>40</tspan></text>
+<text x="75" y="290" font-size="34" text-anchor="middle" fill="#151B26"><tspan>4</tspan></text>
+<text x="215" y="290" font-size="34" text-anchor="middle" fill="#151B26"><tspan>400</tspan></text>
+<text x="375" y="290" font-size="34" text-anchor="middle" fill="#151B26"><tspan>0,20</tspan></text>
+<text x="555" y="290" font-size="34" text-anchor="middle" fill="#151B26" font-weight="700"><tspan>?</tspan></text>
+<text x="75" y="348" font-size="34" text-anchor="middle" fill="#151B26"><tspan>5</tspan></text>
+<text x="215" y="348" font-size="34" text-anchor="middle" fill="#151B26" font-weight="700"><tspan>?</tspan></text>
+<text x="375" y="348" font-size="34" text-anchor="middle" fill="#151B26"><tspan>0,10</tspan></text>
+<text x="555" y="348" font-size="34" text-anchor="middle" fill="#151B26"><tspan>80</tspan></text>
+</svg>

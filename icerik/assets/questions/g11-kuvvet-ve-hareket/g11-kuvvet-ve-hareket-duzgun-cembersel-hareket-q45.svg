@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="400" fill="#FFFFFF"/>
+<circle cx="330.0" cy="205.0" r="170" fill="#EEF3FA" stroke="#151B26" stroke-width="3"/>
+<circle cx="330.0" cy="205.0" r="6" fill="#151B26" stroke="#151B26" stroke-width="3"/>
+<path d="M 233.0 373.0 A 194 194 0 0 1 145.5 264.9" fill="none" stroke="#4A5464" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="142.6,255.2 139.6,277.0 157.8,271.1" fill="#4A5464"/>
+<line x1="330.0" y1="205.0" x2="500.0" y2="205.0" stroke="#4A5464" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="500.0" cy="205.0" r="15" fill="#F3D9A4" stroke="#151B26" stroke-width="3"/>
+<text x="415.0" y="191.0" font-size="40" text-anchor="middle" fill="#151B26">1,5 m</text>
+<text x="526.0" y="219.0" font-size="40" text-anchor="start" fill="#151B26">Hakan</text>
+<text x="880.0" y="50.0" font-size="36" text-anchor="end" fill="#4A5464">Yukarıdan bakış</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="6 -24 650 499" width="650" height="499" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="6" y="-24" width="650" height="499" fill="#FFFFFF"/>
+<line x1="330" y1="40" x2="330" y2="300" stroke="#4A5464" stroke-width="5" stroke-linecap="butt" stroke-dasharray="12 9"/>
+<circle cx="60" cy="70" r="14" fill="#FFFFFF" stroke="#4A5464" stroke-width="3.5"/>
+<circle cx="60" cy="70" r="3.9" fill="#4A5464"/>
+<circle cx="160" cy="70" r="14" fill="#FFFFFF" stroke="#4A5464" stroke-width="3.5"/>
+<circle cx="160" cy="70" r="3.9" fill="#4A5464"/>
+<circle cx="60" cy="170" r="14" fill="#FFFFFF" stroke="#4A5464" stroke-width="3.5"/>
+<circle cx="60" cy="170" r="3.9" fill="#4A5464"/>
+<circle cx="160" cy="170" r="14" fill="#FFFFFF" stroke="#4A5464" stroke-width="3.5"/>
+<circle cx="160" cy="170" r="3.9" fill="#4A5464"/>
+<circle cx="60" cy="270" r="14" fill="#FFFFFF" stroke="#4A5464" stroke-width="3.5"/>
+<circle cx="60" cy="270" r="3.9" fill="#4A5464"/>
+<circle cx="160" cy="270" r="14" fill="#FFFFFF" stroke="#4A5464" stroke-width="3.5"/>
+<circle cx="160" cy="270" r="3.9" fill="#4A5464"/>
+<circle cx="500" cy="70" r="14" fill="#FFFFFF" stroke="#4A5464" stroke-width="3.5"/>
+<line x1="491.6" y1="61.6" x2="508.4" y2="78.4" stroke="#4A5464" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="491.6" y1="78.4" x2="508.4" y2="61.6" stroke="#4A5464" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="600" cy="70" r="14" fill="#FFFFFF" stroke="#4A5464" stroke-width="3.5"/>
+<line x1="591.6" y1="61.6" x2="608.4" y2="78.4" stroke="#4A5464" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="591.6" y1="78.4" x2="608.4" y2="61.6" stroke="#4A5464" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="500" cy="170" r="14" fill="#FFFFFF" stroke="#4A5464" stroke-width="3.5"/>
+<line x1="491.6" y1="161.6" x2="508.4" y2="178.4" stroke="#4A5464" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="491.6" y1="178.4" x2="508.4" y2="161.6" stroke="#4A5464" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="600" cy="170" r="14" fill="#FFFFFF" stroke="#4A5464" stroke-width="3.5"/>
+<line x1="591.6" y1="161.6" x2="608.4" y2="178.4" stroke="#4A5464" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="591.6" y1="178.4" x2="608.4" y2="161.6" stroke="#4A5464" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="500" cy="270" r="14" fill="#FFFFFF" stroke="#4A5464" stroke-width="3.5"/>
+<line x1="491.6" y1="261.6" x2="508.4" y2="278.4" stroke="#4A5464" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="491.6" y1="278.4" x2="508.4" y2="261.6" stroke="#4A5464" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="600" cy="270" r="14" fill="#FFFFFF" stroke="#4A5464" stroke-width="3.5"/>
+<line x1="591.6" y1="261.6" x2="608.4" y2="278.4" stroke="#4A5464" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="591.6" y1="278.4" x2="608.4" y2="261.6" stroke="#4A5464" stroke-width="3.5" stroke-linecap="round"/>
+<rect x="250" y="90" width="160" height="160" rx="0" fill="none" stroke="#151B26" stroke-width="8"/>
+<circle cx="290" cy="170" r="13" fill="#FFFFFF" stroke="#4A5464" stroke-width="3.5"/>
+<circle cx="290" cy="170" r="3.6" fill="#4A5464"/>
+<circle cx="370" cy="170" r="13" fill="#FFFFFF" stroke="#4A5464" stroke-width="3.5"/>
+<line x1="362.2" y1="162.2" x2="377.8" y2="177.8" stroke="#4A5464" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="362.2" y1="177.8" x2="377.8" y2="162.2" stroke="#4A5464" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="250" y1="342" x2="410" y2="342" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="250" y1="330" x2="250" y2="354" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<line x1="410" y1="330" x2="410" y2="354" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<text x="330" y="384" font-size="36" text-anchor="middle" fill="#4A5464">20 cm</text><text x="110" y="350" font-size="34" text-anchor="middle" fill="#4A5464">0,2 → 0,6 T</text><text x="550" y="350" font-size="34" text-anchor="middle" fill="#4A5464">0,2 → 0,4 T</text><text x="330" y="24" font-size="36" text-anchor="middle" fill="#151B26">Δ<tspan font-style="italic">t</tspan> = 0,1 s</text><text x="330" y="448" font-size="36" text-anchor="middle" fill="#151B26"><tspan font-style="italic">R</tspan> = 0,02 Ω</text>
+</svg>

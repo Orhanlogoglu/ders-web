@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" width="680" height="300" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="680" height="300" fill="#FFFFFF"/>
+<rect x="10" y="10" width="650" height="70" fill="#EFEBE2"/>
+<line x1="10" y1="10" x2="660" y2="10" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<line x1="10" y1="80" x2="660" y2="80" stroke="#4A5464" stroke-width="2" stroke-linecap="butt"/>
+<text x="60" y="57.6" font-size="36" text-anchor="middle" fill="#151B26">Tel</text><text x="190" y="57.6" font-size="36" text-anchor="middle" fill="#151B26">Akım</text><text x="365" y="57.6" font-size="36" text-anchor="middle" fill="#151B26">Uzaklık</text><text x="560" y="57.6" font-size="36" text-anchor="middle" fill="#151B26">Alan</text><text x="60" y="127.6" font-size="36" text-anchor="middle" fill="#151B26">K</text><text x="190" y="127.6" font-size="36" text-anchor="middle" fill="#151B26">2 A</text><text x="365" y="127.6" font-size="36" text-anchor="middle" fill="#151B26">4 cm</text><text x="560" y="127.6" font-size="36" text-anchor="middle" fill="#151B26">10 μT</text><line x1="10" y1="150" x2="660" y2="150" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<text x="60" y="197.6" font-size="36" text-anchor="middle" fill="#151B26">L</text><text x="190" y="197.6" font-size="36" text-anchor="middle" fill="#151B26">3 A</text><text x="365" y="197.6" font-size="36" text-anchor="middle" fill="#151B26">3 cm</text><text x="560" y="197.6" font-size="36" text-anchor="middle" fill="#151B26">20 μT</text><line x1="10" y1="220" x2="660" y2="220" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<text x="60" y="267.6" font-size="36" text-anchor="middle" fill="#151B26">M</text><text x="190" y="267.6" font-size="36" text-anchor="middle" fill="#151B26">6 A</text><text x="365" y="267.6" font-size="36" text-anchor="middle" fill="#151B26">4 cm</text><text x="560" y="267.6" font-size="36" text-anchor="middle" fill="#151B26">?</text><line x1="10" y1="290" x2="660" y2="290" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<line x1="110" y1="14" x2="110" y2="286" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="270" y1="14" x2="270" y2="286" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="460" y1="14" x2="460" y2="286" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+</svg>

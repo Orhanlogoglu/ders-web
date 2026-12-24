@@ -1,0 +1,523 @@
+{
+  "id": "g12-dalga-mekanigi-dalgalarda-kirinim-girisim",
+  "title": "Dalgalarda Kırınım, Girişim ve Doppler Olayı",
+  "reviewed": false,
+  "slides": [
+    {
+      "type": "title",
+      "title": "Dalgalarda Kırınım, Girişim ve Doppler Olayı",
+      "subtitle": "Dalgalar engelin arkasına nasıl geçer, nasıl birleşir?",
+      "image": "g12-dalga-mekanigi-kapak.jpg"
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: dalganın temel kavramları",
+      "steps": [
+        "Tepe en yüksek, çukur en alçak noktadır.",
+        "Dalga boyu (*λ*): ardışık iki tepe arasındaki uzaklık.",
+        "*v* = *λ*·*f*; sürati ortam, frekansı kaynak belirler.",
+        "Mendirek: limanı dalgalardan koruyan duvar."
+      ],
+      "recallFrom": [
+        "g10-dalgalar-dalgalarin-temel-kavramlari"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Dalgalar limana girince",
+      "steps": [
+        "Dalga boyu girişten kısaysa dalgalar düz ilerler; köşeler sakin kalır.",
+        "Dalga boyu girişten uzunsa dalgalar bütün limana yayılır."
+      ],
+      "webScene": {
+        "scene": "harborWaves",
+        "beats": [
+          {
+            "phase": "kisa",
+            "caption": "Dalga boyu girişten kısaysa dalgalar düz ilerler; köşeler sakin kalır."
+          },
+          {
+            "phase": "uzun",
+            "caption": "Dalga boyu girişten uzunsa dalgalar bütün limana yayılır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Su dalgalarında kırınım",
+      "steps": [
+        "Aralık dalga boyundan çok genişse dalga düz geçer.",
+        "Aralık dalga boyu kadar daralınca dalga her yöne yayılır. Buna kırınım denir.",
+        "Frekans artınca dalga boyu kısalır ve kırınım azalır."
+      ],
+      "webScene": {
+        "scene": "waterGap",
+        "beats": [
+          {
+            "phase": "genis",
+            "caption": "Aralık dalga boyundan çok genişse dalga düz geçer."
+          },
+          {
+            "phase": "dar",
+            "caption": "Aralık dalga boyu kadar daralınca dalga her yöne yayılır. Buna kırınım denir."
+          },
+          {
+            "phase": "frekans",
+            "caption": "Frekans artınca dalga boyu kısalır ve kırınım azalır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "formula",
+      "title": "Kırınım neye bağlıdır?",
+      "formula": "*λ* büyük, aralık dar → kırınım çok",
+      "notes": [
+        "Dalga boyu aralığa eşit ya da aralıktan büyükse kırınım belirgindir.",
+        "Aralıktan geçen dalganın sürati, frekansı ve dalga boyu değişmez; yalnızca yayılma doğrultusu değişir.",
+        "Ses, dalga boyu uzun olduğu için kapı aralığından köşeyi döner; ışık dönmez."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "İki dalga üst üste binerse",
+      "steps": [
+        "Tepe tepeyle buluşursa dalga güçlenir.",
+        "Tepe çukurla buluşursa dalgalar birbirini söndürür."
+      ],
+      "webScene": {
+        "scene": "waveSum",
+        "beats": [
+          {
+            "phase": "guclu",
+            "caption": "Tepe tepeyle buluşursa dalga güçlenir."
+          },
+          {
+            "phase": "sonuk",
+            "caption": "Tepe çukurla buluşursa dalgalar birbirini söndürür."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Su dalgalarında girişim",
+      "steps": [
+        "İki noktasal kaynağın halkaları üst üste biner.",
+        "Güçlenen noktalar dal, sönen noktalar düğüm çizgilerini oluşturur."
+      ],
+      "webScene": {
+        "scene": "rippleInterf",
+        "beats": [
+          {
+            "phase": "halka",
+            "caption": "İki noktasal kaynağın halkaları üst üste biner."
+          },
+          {
+            "phase": "cizgi",
+            "caption": "Güçlenen noktalar dal, sönen noktalar düğüm çizgilerini oluşturur."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Girişim desenini ne değiştirir?",
+      "steps": [
+        "Desende dal ve düğüm çizgileri sırayla dizilir.",
+        "Kaynaklar birbirinden uzaklaşınca çizgi sayısı artar.",
+        "Frekans artınca dalga boyu kısalır; çizgi sayısı yine artar."
+      ],
+      "webScene": {
+        "scene": "interfFactors",
+        "beats": [
+          {
+            "phase": "ilk",
+            "caption": "Desende dal ve düğüm çizgileri sırayla dizilir."
+          },
+          {
+            "phase": "uzak",
+            "caption": "Kaynaklar birbirinden uzaklaşınca çizgi sayısı artar."
+          },
+          {
+            "phase": "frekans",
+            "caption": "Frekans artınca dalga boyu kısalır; çizgi sayısı yine artar."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Dal mı, düğüm mü? Yol farkı",
+      "steps": [
+        "Yol farkı dalga boyunun tam katıysa nokta daldır.",
+        "Yol farkı yarım dalga boyu ya da tek katlarıysa nokta düğümdür."
+      ],
+      "webScene": {
+        "scene": "pathDifference",
+        "beats": [
+          {
+            "phase": "dal",
+            "caption": "Yol farkı dalga boyunun tam katıysa nokta daldır."
+          },
+          {
+            "phase": "dugum",
+            "caption": "Yol farkı yarım dalga boyu ya da tek katlarıysa nokta düğümdür."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: dalga leğeni",
+      "lead": "Hesapla, ayarla, dalgaları gönder.",
+      "steps": [
+        "**Hangisi?** Kırınımın ve girişimin nasıl değiştiğini seçin.",
+        "**Kırınımı yakala:** aralığı dalga boyuna eşitleyin.",
+        "**Sakin nokta:** şamandırayı birinci düğümde durdurun."
+      ],
+      "webSim": {
+        "simulation": "waterWaveGame",
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Işıkta girişim: Young'ın çift yarık deneyi",
+      "steps": [
+        "Tek renkli ışık birbirine yakın iki dar yarıktan geçer.",
+        "Perdede eşit aralıklı aydınlık ve karanlık saçaklar oluşur."
+      ],
+      "webScene": {
+        "scene": "youngSlits",
+        "beats": [
+          {
+            "phase": "gecis",
+            "caption": "Tek renkli ışık birbirine yakın iki dar yarıktan geçer."
+          },
+          {
+            "phase": "sacak",
+            "caption": "Perdede eşit aralıklı aydınlık ve karanlık saçaklar oluşur."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Saçak aralığını ne değiştirir?",
+      "steps": [
+        "Kırmızı ışığın dalga boyu uzundur; saçak aralığı maviden büyüktür.",
+        "Yarıklar birbirine yaklaşınca saçak aralığı büyür.",
+        "Perde uzaklaşınca saçak aralığı büyür."
+      ],
+      "webScene": {
+        "scene": "fringeFactors",
+        "beats": [
+          {
+            "phase": "renk",
+            "caption": "Kırmızı ışığın dalga boyu uzundur; saçak aralığı maviden büyüktür."
+          },
+          {
+            "phase": "aralik",
+            "caption": "Yarıklar birbirine yaklaşınca saçak aralığı büyür."
+          },
+          {
+            "phase": "perde",
+            "caption": "Perde uzaklaşınca saçak aralığı büyür."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "formula",
+      "title": "Saçak aralığı bağıntısı",
+      "formula": "Δ*x* = *λ*·*L* / *d*",
+      "notes": [
+        "Δ*x*: ardışık iki aydınlık saçağın arası",
+        "*λ*: ışığın dalga boyu",
+        "*L*: yarıklarla perde arasındaki uzaklık",
+        "*d*: iki yarığın arasındaki uzaklık",
+        "Işık şiddeti saçak aralığını değiştirmez, saçakları parlaklaştırır."
+      ],
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Işıkta kırınım: tek yarık",
+      "steps": [
+        "Ortadaki aydınlık saçak en geniş ve en parlak olandır.",
+        "Yarık daraldıkça saçaklar genişler.",
+        "Dalga boyu kısa olan mavi ışıkta saçaklar daralır."
+      ],
+      "webScene": {
+        "scene": "singleSlit",
+        "beats": [
+          {
+            "phase": "desen",
+            "caption": "Ortadaki aydınlık saçak en geniş ve en parlak olandır."
+          },
+          {
+            "phase": "dar",
+            "caption": "Yarık daraldıkça saçaklar genişler."
+          },
+          {
+            "phase": "renk",
+            "caption": "Dalga boyu kısa olan mavi ışıkta saçaklar daralır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "İki desen nasıl ayırt edilir?",
+      "steps": [
+        "Tek yarıkta orta saçak geniştir; çift yarıkta saçaklar eşit genişliktedir."
+      ],
+      "webScene": {
+        "scene": "slitCompare",
+        "beats": [
+          {
+            "phase": "kars",
+            "caption": "Tek yarıkta orta saçak geniştir; çift yarıkta saçaklar eşit genişliktedir."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Kırınım ağı",
+      "steps": [
+        "Çok sayıda yarık, tek renkli ışığı keskin noktalara ayırır.",
+        "Beyaz ışık renklerine ayrılır. CD yüzeyindeki renkler de böyle oluşur."
+      ],
+      "webScene": {
+        "scene": "gratingSpectrum",
+        "beats": [
+          {
+            "phase": "lazer",
+            "caption": "Çok sayıda yarık, tek renkli ışığı keskin noktalara ayırır."
+          },
+          {
+            "phase": "beyaz",
+            "caption": "Beyaz ışık renklerine ayrılır. CD yüzeyindeki renkler de böyle oluşur."
+          }
+        ],
+        "start": {}
+      },
+      "enrichment": true
+    },
+    {
+      "type": "steps",
+      "title": "Sabun köpüğündeki renkler",
+      "steps": [
+        "Zarın ön ve arka yüzeyinden yansıyan ışınlar girişim yapar.",
+        "Zarın kalınlığı değiştikçe güçlenen renk de değişir."
+      ],
+      "webScene": {
+        "scene": "thinFilm",
+        "beats": [
+          {
+            "phase": "isin",
+            "caption": "Zarın ön ve arka yüzeyinden yansıyan ışınlar girişim yapar."
+          },
+          {
+            "phase": "renk",
+            "caption": "Zarın kalınlığı değiştikçe güçlenen renk de değişir."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Işık tanecik mi, dalga mı?",
+      "steps": [
+        "Yalnızca tanecik olsaydı perdede iki şerit görülürdü.",
+        "Çok sayıda saçak görülmesi ışığın dalga gibi davrandığını gösterir."
+      ],
+      "webScene": {
+        "scene": "waveOrParticle",
+        "beats": [
+          {
+            "phase": "tanecik",
+            "caption": "Yalnızca tanecik olsaydı perdede iki şerit görülürdü."
+          },
+          {
+            "phase": "dalga",
+            "caption": "Çok sayıda saçak görülmesi ışığın dalga gibi davrandığını gösterir."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Doppler olayı",
+      "steps": [
+        "Yaklaşan aracın sesi ince, uzaklaşanınki kalın duyulur.",
+        "Uzaklaşan gökadaların ışığı kırmızıya kayar."
+      ],
+      "webScene": {
+        "scene": "dopplerWaves",
+        "beats": [
+          {
+            "phase": "ses",
+            "caption": "Yaklaşan aracın sesi ince, uzaklaşanınki kalın duyulur."
+          },
+          {
+            "phase": "isik",
+            "caption": "Uzaklaşan gökadaların ışığı kırmızıya kayar."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: saçak ustası",
+      "lead": "Hesapla, ayarla, ışığı aç.",
+      "steps": [
+        "**Hangisi?** Saçak aralığının nasıl değiştiğini seçin.",
+        "**Perdeyi yerleştir:** saçakları istenen aralığa getirin.",
+        "**Rengi bul:** desenden ışığın dalga boyunu bulun."
+      ],
+      "webSim": {
+        "simulation": "lightFringeGame",
+        "start": {}
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Kırınım: dalganın aralıktan geçerken ya da engelin kenarında yayılması.",
+        "Dalga boyu büyüdükçe ve aralık daraldıkça kırınım artar.",
+        "Girişim: iki dalganın üst üste binmesi. Dalda güçlenme, düğümde sönme olur.",
+        "Çift yarıkta saçaklar eşit aralıklıdır; dalga boyu ve perde uzaklığı artınca açılır, yarıklar uzaklaşınca sıklaşır.",
+        "Tek yarıkta orta saçak en geniş ve en parlaktır.",
+        "Girişim ve kırınım ışığın dalga gibi davrandığını gösterir."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "g12-dalga-mekanigi-dalgalarda-kirinim-girisim-ornek-1",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Mert odasında ders çalışırken koridordaki arkadaşı Burak'ın sesini aralık kalmış kapının ardından rahatça duyuyor. Burak kapının tam önünde durmadığı için Mert onu göremiyor.",
+      "stem": "Mert'in Burak'ı duyup görememesinin nedeni aşağıdakilerden hangisidir?",
+      "options": [
+        "Sesin dalga boyu kapı aralığına yakın olduğu için ses kırınıma uğrar; ışığın dalga boyu çok küçük olduğu için belirgin kırınım olmaz.",
+        "Ses havada ışıktan daha hızlı yayılır; bu yüzden aralıktan daha kolay geçer.",
+        "Işık kırınıma hiç uğramaz; yalnızca ses ve su dalgaları kırınıma uğrar.",
+        "Sesin dalga boyu ışığınkinden küçük olduğu için ses aralıktan daha kolay geçer."
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "Kırınım, dalga boyu aralığın genişliğine yakın ya da ondan büyükken belirgindir.",
+        "Konuşma sesinin dalga boyu metre ölçeğindedir: kapı aralığından geçince yayılır, köşeyi döner.",
+        "Görünür ışığın dalga boyu 400–700 nm'dir: aralıktan neredeyse düz geçer, Burak'ın görüntüsü Mert'e ulaşmaz.",
+        "Işık da kırınıma uğrar ama bunun belirgin olması için çok dar bir yarık gerekir. Ses ışıktan çok daha yavaştır."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g12-dalga-mekanigi-dalgalarda-kirinim-girisim-ornek-2",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Nisa, durgun bir havuzda iki elinde tuttuğu iki kalemin ucunu suya aynı anda ve aynı ritimle batırıp çıkarıyor. İki kaynaktan yayılan dalgaların arasında suyun neredeyse hiç kıpırdamadığı çizgiler görüyor.",
+      "stem": "Suyun kıpırdamadığı bu çizgilerin oluşma nedeni aşağıdakilerden hangisidir?",
+      "options": [
+        "İki dalga çarpışınca birbirini durdurur ve geri yansır.",
+        "Bu noktalarda bir kaynağın tepesi ile öbür kaynağın çukuru buluşur; dalgalar birbirini söndürür.",
+        "Bu noktalarda iki kaynağın tepeleri buluşur; tepeler birbirini düzleştirir.",
+        "Bu noktalara iki kaynaktan da hiç dalga ulaşmaz."
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "İki dalga aynı noktada üst üste biner: girişim.",
+        "Tepe ile çukur buluşunca suyu zıt yönlere itmeye çalışırlar; etkiler birbirini götürür, su kıpırdamaz.",
+        "Bu düğüm noktaları düğüm çizgileri boyunca dizilir. Tepe ile tepe buluşan yerlerde ise su en çok salınır.",
+        "Dalgalar birbirinin içinden geçip yayılmayı sürdürür; geri yansımaz."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g12-dalga-mekanigi-dalgalarda-kirinim-girisim-ornek-3",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Eda, tek yarık deneyinde kırmızı lazer kullanıyor; perdedeki merkezî aydınlık saçak çok dar olduğu için ölçmekte zorlanıyor. Öğretmeni üç değişiklik öneriyor:\nI. Daha dar bir yarık kullanmak\nII. Kırmızı lazer yerine mor lazer kullanmak\nIII. Perdeyi yarıktan uzaklaştırmak",
+      "stem": "Bu değişikliklerden hangileri tek başına yapıldığında merkezî aydınlık saçak genişler?",
+      "options": [
+        "Yalnız I",
+        "I ve II",
+        "I ve III",
+        "I, II ve III"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "I: Yarık daralırsa ışık daha çok kırınıma uğrar; desen genişler. Genişler.",
+        "II: Mor ışığın dalga boyu kırmızınınkinden küçüktür; desen daralır. Genişlemez.",
+        "III: Perde uzaklaştıkça yarıktan yayılan ışık daha geniş bir alana düşer. Genişler.",
+        "Cevap: I ve III"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g12-dalga-mekanigi-dalgalarda-kirinim-girisim-ornek-4",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Doktor, Selin'in boynundaki atardamarda kanın akışını Doppler ultrason cihazıyla inceliyor. Cihaz damara sabit frekanslı ses dalgaları gönderiyor ve hareket eden kan hücrelerinden yansıyan dalgaları algılıyor.",
+      "stem": "Cihazın kanın akış hızı hakkında bilgi vermesini sağlayan nedir?",
+      "options": [
+        "Yansıyan dalgaların sürati kanın akışına göre değişir; cihaz bu sürati ölçer.",
+        "Kan hücreleri ses dalgalarını soğurur; yansıyan dalgalar yalnızca daha zayıf olur.",
+        "Cihaz akış hızına göre farklı frekanslarda ses dalgaları gönderir.",
+        "Hareket eden hücrelerden yansıyan dalgaların frekansı gönderilen frekanstan farklıdır; fark akış hızına bağlıdır."
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "Cihaz hep aynı frekansla ses dalgası gönderir.",
+        "Cihaza yaklaşan hücrelerden yansıyan dalgaların frekansı büyür, uzaklaşanlardan yansıyanlarınki küçülür: Doppler olayı.",
+        "Akış ne kadar hızlıysa frekans farkı o kadar büyüktür; cihaz akış hızını bu farktan bulur.",
+        "Cihaz dalgaların süratinden ya da şiddetinden değil, frekans değişiminden yararlanır."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g12-dalga-mekanigi-dalgalarda-kirinim-girisim-ornek-5",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Ahmet'in köyü yüksek bir tepenin arkasında, vericiler ise tepenin öbür yanında. Köyde orta dalga radyo yayınları rahatça dinleniyor ama televizyon yayını hemen hiç alınamıyor. Orta dalga radyo dalgalarının dalga boyu yüzlerce metre, televizyon yayınlarında kullanılan dalgalarınki ise en çok birkaç metredir.",
+      "stem": "Bu durumun en uygun açıklaması aşağıdakilerden hangisidir?",
+      "options": [
+        "Televizyon yayını ses dalgalarıyla yapılır; ses dalgaları tepeyi aşamaz.",
+        "Dalga boyu büyük olan radyo dalgaları tepenin kenarında çok daha fazla kırınıma uğrayarak tepenin arkasına ulaşır.",
+        "Radyo dalgaları televizyon dalgalarından daha hızlı yayılır.",
+        "Televizyon dalgalarının frekansı küçük olduğu için engelin arkasına geçemez."
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Engel kenarındaki kırınım, dalga boyu büyüdükçe artar.",
+        "Yüzlerce metrelik radyo dalgaları tepenin kenarında yayılır ve arkadaki köye ulaşır.",
+        "En çok birkaç metrelik televizyon dalgaları tepenin kenarında çok az kırınıma uğrar; köy bu dalgaların gölgesinde kalır.",
+        "İkisi de elektromanyetik dalgadır, aynı süratle yayılır. Dalga boyu kısa olan televizyon dalgalarının frekansı büyüktür."
+      ],
+      "difficulty": 2
+    }
+  ]
+}

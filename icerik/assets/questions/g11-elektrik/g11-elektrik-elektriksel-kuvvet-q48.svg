@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 0 640 230" width="640" height="230" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="20" y="0" width="640" height="230" fill="#FFFFFF"/>
+<line x1="30" y1="120" x2="650" y2="120" stroke="#DCD7CB" stroke-width="2" stroke-linecap="round"/>
+<circle cx="80" cy="120" r="46" fill="#F8DDE2" stroke="#CC1F3A" stroke-width="5"/>
+<text x="80" y="132.6" font-size="36" text-anchor="middle" fill="#151B26">+4<tspan font-style="italic">q</tspan></text><circle cx="260" cy="120" r="46" fill="#DCE7FA" stroke="#0066E6" stroke-width="5"/>
+<text x="260" y="132.6" font-size="36" text-anchor="middle" fill="#151B26">−<tspan font-style="italic">q</tspan></text><circle cx="440" cy="120" r="9" fill="#151B26"/>
+<text x="440" y="96" font-size="40" text-anchor="middle" fill="#151B26" font-weight="bold">P</text><text x="80" y="40" font-size="40" text-anchor="middle" fill="#151B26" font-weight="bold">K</text><text x="260" y="40" font-size="40" text-anchor="middle" fill="#151B26" font-weight="bold">L</text><line x1="80" y1="210" x2="260" y2="210" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="80" y1="198" x2="80" y2="222" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<line x1="260" y1="198" x2="260" y2="222" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<text x="170" y="198" font-size="40" text-anchor="middle" fill="#4A5464"><tspan font-style="italic">d</tspan></text><line x1="260" y1="210" x2="440" y2="210" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="260" y1="198" x2="260" y2="222" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<line x1="440" y1="198" x2="440" y2="222" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<text x="350" y="198" font-size="40" text-anchor="middle" fill="#4A5464"><tspan font-style="italic">d</tspan></text>
+</svg>

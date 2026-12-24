@@ -1,0 +1,166 @@
+{
+  "id": "k11-tepkime-hizi",
+  "title": "Tepkime Hızı ve Katalizör",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Tepkime Hızı ve Katalizör",
+      "subtitle": "Çarpışma teorisi, aktivasyon enerjisi ve hız faktörleri"
+    },
+    {
+      "type": "imageText",
+      "title": "Aktivasyon enerjisi ve katalizör",
+      "image": "kimya-genel-ph-ve-denge.png",
+      "body": "Tepkimenin gerçekleşmesi için taneciklerin uygun geometride ve yeterli enerjiyle (aktivasyon enerjisi *E*ₐ) çarpışması gerekir. Katalizör, *E*ₐ değerini düşürerek tepkimeyi hızlandırır ancak tepkime ısısını (ΔH) değiştirmez."
+    },
+    {
+      "type": "formula",
+      "title": "Ortalama tepkime hızı",
+      "formula": "Hız = Δ[Ürün] / Δ*t* = −Δ[Giren] / Δ*t*",
+      "notes": [
+        "Sıcaklık, derişim ve temas yüzeyi arttıkça tepkime hızı artar.",
+        "Katalizör tepkimeden değişmeden çıkar."
+      ]
+    },
+    {
+      "type": "quickCheck",
+      "title": "Hızlı yoklama: katalizör etkisi",
+      "question": "Katalizör aşağıdakilerden hangisini değiştirir?",
+      "options": [
+        "Tepkime entalpisini (ΔH)",
+        "Aktivasyon enerjisini (*E*ₐ)",
+        "Ürün miktarını",
+        "Atom sayısını"
+      ],
+      "answerIndex": 1,
+      "explanation": "Katalizör yalnızca aktivasyon enerjisini düşürür."
+    },
+    {
+      "type": "graph",
+      "title": "Grafik: sıcaklık arttıkça tepkime hızının artışı",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Sıcaklık (°C)",
+        "yLabel": "Göreli hız",
+        "series": [
+          {
+            "name": "Hız",
+            "points": [
+              [
+                10,
+                1
+              ],
+              [
+                20,
+                2
+              ],
+              [
+                30,
+                4
+              ],
+              [
+                40,
+                8
+              ]
+            ]
+          }
+        ],
+        "note": "Sıcaklık artışı eşik enerjisini aşan tanecik sayısını hızla artırır."
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Sıcaklık, derişim, temas yüzeyi ve katalizör hızı artırır.",
+        "Katalizör *E*ₐ'yı düşürür, ΔH'ı değiştirmez."
+      ]
+    },
+    {
+      "type": "title",
+      "title": "Yazılı Soruları",
+      "subtitle": "Açık uçlu pekiştirme ve değerlendirme soruları"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 1",
+      "difficulty": "medium",
+      "question": "Bir tepkimede 20 s içinde ürün derişimi 0'dan 0,4 mol/L'ye çıkıyorsa ortalama oluşma hızı kaç mol/(L·s)'dir?",
+      "image": "kimya-genel-ph-ve-denge.png",
+      "solution": [
+        "Hız = 0,4 / 20 = 0,02 mol/(L·s)."
+      ],
+      "answer": "0,02 mol/(L·s)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "k11-tepkime-hizi-q1",
+      "kind": "example",
+      "story": "Öğrenci tepkime hızı ve katalizör konusundaki 1. soruyu çözüyor.",
+      "stem": "Aktivasyon enerjisi büyük olan tepkime nasıldır?",
+      "options": [
+        "Daha hızlı",
+        "Daha yavaş",
+        "Her zaman ekzotermik",
+        "Katalizörlü"
+      ],
+      "answerIndex": 1,
+      "explanation": "Eşik yüksekse tepkime yavaştır.",
+      "solutionSteps": [
+        "Eşik yüksekse tepkime yavaştır."
+      ]
+    },
+    {
+      "id": "k11-tepkime-hizi-q2",
+      "kind": "example",
+      "story": "Öğrenci tepkime hızı ve katalizör konusundaki 2. soruyu çözüyor.",
+      "stem": "Katı madde toz hâline getirilirse tepkime hızı ne olur?",
+      "options": [
+        "Azalır",
+        "Artar (temas yüzeyi büyür)",
+        "Değişmez",
+        "Durur"
+      ],
+      "answerIndex": 1,
+      "explanation": "Temas yüzeyi arttığı için hızlanır.",
+      "solutionSteps": [
+        "Temas yüzeyi arttığı için hızlanır."
+      ]
+    },
+    {
+      "id": "k11-tepkime-hizi-q3",
+      "kind": "example",
+      "story": "Öğrenci tepkime hızı ve katalizör konusundaki 3. soruyu çözüyor.",
+      "stem": "Katalizör ΔH değerini değiştirir mi?",
+      "options": [
+        "Evet",
+        "Hayır",
+        "Sadece endotermikte",
+        "Sadece gazlarda"
+      ],
+      "answerIndex": 1,
+      "explanation": "Değiştirmez.",
+      "solutionSteps": [
+        "Değiştirmez."
+      ]
+    },
+    {
+      "id": "k11-tepkime-hizi-q4",
+      "kind": "example",
+      "story": "Öğrenci tepkime hızı ve katalizör konusundaki 4. soruyu çözüyor.",
+      "stem": "Sıcaklık artışı hangi tepkimeleri hızlandırır?",
+      "options": [
+        "Yalnızca endotermik",
+        "Yalnızca ekzotermik",
+        "Tüm tepkimeleri",
+        "Hiçbirini"
+      ],
+      "answerIndex": 2,
+      "explanation": "Hem endotermik hem ekzotermik tüm tepkimeleri hızlandırır.",
+      "solutionSteps": [
+        "Hem endotermik hem ekzotermik tüm tepkimeleri hızlandırır."
+      ]
+    }
+  ]
+}

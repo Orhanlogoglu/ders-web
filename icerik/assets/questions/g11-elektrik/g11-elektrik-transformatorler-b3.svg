@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 270" width="620" height="270" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="620" height="270" fill="#FFFFFF"/>
+<rect x="8" y="8" width="604" height="254" fill="#FFFFFF" stroke="#151B26" stroke-width="5"/>
+<text x="310.0" y="64" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700"><tspan>Ray besleme transformatörü</tspan></text>
+<line x1="8" y1="86" x2="612" y2="86" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<text x="40" y="140" font-size="38" text-anchor="start" fill="#151B26" font-weight="700"><tspan>GİRİŞ</tspan></text>
+<text x="300" y="150" font-size="38" text-anchor="end" fill="#151B26"><tspan>240 V</tspan></text>
+<text x="560" y="150" font-size="38" text-anchor="end" fill="#151B26"><tspan>0,25 A</tspan></text>
+<text x="40" y="218" font-size="38" text-anchor="start" fill="#151B26" font-weight="700"><tspan>ÇIKIŞ</tspan></text>
+<text x="330" y="218" font-size="38" text-anchor="end" fill="#151B26"><tspan>12 V</tspan></text>
+<text x="580" y="218" font-size="38" text-anchor="end" fill="#151B26"><tspan>4,5 A</tspan></text>
+<line x1="8" y1="168" x2="612" y2="168" stroke="#DCD7CB" stroke-width="2" stroke-linecap="round"/>
+</svg>

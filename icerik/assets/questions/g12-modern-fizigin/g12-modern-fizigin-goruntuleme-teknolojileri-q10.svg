@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 561" width="900" height="561" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="561" fill="#FFFFFF"/>
+<text x="115.0" y="83.2" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">Hasta</text>
+<text x="535.0" y="83.2" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">Durum</text>
+<line x1="30" y1="109.8" x2="870" y2="109.8" stroke="#151B26" stroke-width="3" stroke-linecap="butt"/>
+<text x="115.0" y="185.8" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">K</text>
+<text x="535.0" y="163.0" font-size="38" text-anchor="middle" fill="#151B26">Hamile; bebeğin gelişimi</text>
+<text x="535.0" y="208.6" font-size="38" text-anchor="middle" fill="#151B26">izlenecek</text>
+<line x1="30" y1="235.2" x2="870" y2="235.2" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="115.0" y="311.2" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">L</text>
+<text x="535.0" y="288.4" font-size="38" text-anchor="middle" fill="#151B26">Düştü; bilek kemiğinde</text>
+<text x="535.0" y="334.0" font-size="38" text-anchor="middle" fill="#151B26">kırık şüphesi var</text>
+<line x1="30" y1="360.6" x2="870" y2="360.6" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="115.0" y="459.4" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">M</text>
+<text x="535.0" y="413.8" font-size="38" text-anchor="middle" fill="#151B26">Tümörlerin hücre etkinliği</text>
+<text x="535.0" y="459.4" font-size="38" text-anchor="middle" fill="#151B26">(glikoz kullanımı)</text>
+<text x="535.0" y="505.0" font-size="38" text-anchor="middle" fill="#151B26">görüntülenecek</text>
+<line x1="200" y1="30" x2="200" y2="531.6" stroke="#151B26" stroke-width="3" stroke-linecap="butt"/>
+<rect x="30" y="30" width="840" height="501.6" rx="0" fill="none" stroke="#151B26" stroke-width="3"/>
+</svg>

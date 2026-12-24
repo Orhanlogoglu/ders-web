@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 930 290" width="930" height="290" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="930" height="290" fill="#FFFFFF"/>
+<rect x="30" y="40" width="870" height="70" fill="#F1EEE6"/>
+<text x="165.0" y="86" font-size="34" text-anchor="middle" fill="#151B26" font-weight="600">Ampul</text>
+<text x="360.0" y="86" font-size="34" text-anchor="middle" fill="#151B26" font-weight="600">A</text>
+<text x="480.0" y="86" font-size="34" text-anchor="middle" fill="#151B26" font-weight="600">B</text>
+<text x="600.0" y="86" font-size="34" text-anchor="middle" fill="#151B26" font-weight="600">C</text>
+<text x="720.0" y="86" font-size="34" text-anchor="middle" fill="#151B26" font-weight="600">D</text>
+<text x="840.0" y="86" font-size="34" text-anchor="middle" fill="#151B26" font-weight="600">E</text>
+<line x1="30" y1="110" x2="900" y2="110" stroke="#4A5464" stroke-width="2.5" stroke-linecap="round"/>
+<text x="165.0" y="156" font-size="34" text-anchor="middle" fill="#151B26" font-weight="600">Işık akısı (lm)</text>
+<text x="360.0" y="156" font-size="34" text-anchor="middle" fill="#151B26">450</text>
+<text x="480.0" y="156" font-size="34" text-anchor="middle" fill="#151B26">806</text>
+<text x="600.0" y="156" font-size="34" text-anchor="middle" fill="#151B26">1600</text>
+<text x="720.0" y="156" font-size="34" text-anchor="middle" fill="#151B26">1100</text>
+<text x="840.0" y="156" font-size="34" text-anchor="middle" fill="#151B26">200</text>
+<text x="165.0" y="226" font-size="34" text-anchor="middle" fill="#151B26" font-weight="600">Güç (W)</text>
+<text x="360.0" y="226" font-size="34" text-anchor="middle" fill="#151B26">40</text>
+<text x="480.0" y="226" font-size="34" text-anchor="middle" fill="#151B26">8,5</text>
+<text x="600.0" y="226" font-size="34" text-anchor="middle" fill="#151B26">20</text>
+<text x="720.0" y="226" font-size="34" text-anchor="middle" fill="#151B26">10</text>
+<text x="840.0" y="226" font-size="34" text-anchor="middle" fill="#151B26">4</text>
+<line x1="300" y1="40" x2="300" y2="250" stroke="#DCD7CB" stroke-width="2" stroke-linecap="round"/>
+<line x1="420" y1="40" x2="420" y2="250" stroke="#DCD7CB" stroke-width="2" stroke-linecap="round"/>
+<line x1="540" y1="40" x2="540" y2="250" stroke="#DCD7CB" stroke-width="2" stroke-linecap="round"/>
+<line x1="660" y1="40" x2="660" y2="250" stroke="#DCD7CB" stroke-width="2" stroke-linecap="round"/>
+<line x1="780" y1="40" x2="780" y2="250" stroke="#DCD7CB" stroke-width="2" stroke-linecap="round"/>
+<rect x="30" y="40" width="870" height="210" fill="none" stroke="#4A5464" stroke-width="2.5"/>
+</svg>

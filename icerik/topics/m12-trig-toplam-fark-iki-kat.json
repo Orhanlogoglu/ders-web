@@ -1,0 +1,248 @@
+{
+  "id": "m12-trig-toplam-fark-iki-kat",
+  "title": "Toplam-Fark ve İki Kat Açı Formülleri",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Toplam-Fark ve İki Kat Açı Formülleri",
+      "subtitle": "sin(*a* ± *b*), cos(*a* ± *b*) ve sin 2*x*, cos 2*x*"
+    },
+    {
+      "type": "imageText",
+      "title": "Açı toplamı ve iki kat açı özdeşlikleri",
+      "image": "m12-matematik-toplam-fark-dikdortgen.png",
+      "body": "Toplam-fark formülleri 15° ve 75° gibi açıların kesin trigonometrik değerlerini 45° ± 30° üzerinden hesaplamayı sağlar. *a* = *b* alındığında iki kat açı formülleri elde edilir."
+    },
+    {
+      "type": "formula",
+      "title": "İki kat açı formülleri",
+      "formula": "sin 2*x* = 2·sin *x*·cos *x*   |   cos 2*x* = cos²*x* − sin²*x* = 2·cos²*x* − 1",
+      "notes": [
+        "sin(*a* + *b*) = sin *a*·cos *b* + cos *a*·sin *b*.",
+        "cos(*a* + *b*) = cos *a*·cos *b* − sin *a*·sin *b*."
+      ]
+    },
+    {
+      "type": "quickCheck",
+      "title": "Hızlı yoklama: sin 2*x*",
+      "question": "2 · sin 15° · cos 15° ifadesinin değeri kaçtır?",
+      "options": [
+        "1/2",
+        "√3/2",
+        "1",
+        "√2/2"
+      ],
+      "answerIndex": 0,
+      "explanation": "sin(2·15°) = sin 30° = 1/2."
+    },
+    {
+      "type": "steps",
+      "title": "Çözümlü örnek: sin 75° ve sin 2α hesabı",
+      "lead": "Toplam formülüyle sin 75° değerini tam köklü biçimde hesaplayınız.",
+      "leadKind": "question",
+      "steps": [
+        "75° = 45° + 30° olarak ayırıyoruz.",
+        "sin(45° + 30°) = sin 45°·cos 30° + cos 45°·sin 30°.",
+        "= (√2/2)·(√3/2) + (√2/2)·(1/2).",
+        "= (√6 + √2) / 4 bulunur."
+      ]
+    },
+    {
+      "type": "claimCheck",
+      "title": "Yanılgı avı: sin(a + b) = sin a + sin b mi?",
+      "prompt": "Toplam-fark ve iki kat açı formüllerinde en sık yapılan iki yanılgıyı sınayalım.",
+      "items": [
+        {
+          "statement": "sin(30° + 60°) = sin 30° + sin 60° eşitliği doğrudur.",
+          "verdict": "false",
+          "explanation": "Sol taraf sin 90° = 1; sağ taraf 1/2 + √3/2 ≈ 1,37 > 1! Sinüs doğrusal dağılmaz."
+        },
+        {
+          "statement": "cos(2*x*) ifadesi cos²*x* − sin²*x*, 2·cos²*x* − 1 ve 1 − 2·sin²*x* biçimlerinin üçüne de eşittir.",
+          "verdict": "true",
+          "explanation": "sin²*x* + cos²*x* = 1 özdeşliği kullanılarak birinden diğer ikisine geçilir."
+        }
+      ]
+    },
+    {
+      "type": "comparison",
+      "title": "Toplam-fark işaret kuralı",
+      "columns": [
+        "Formül",
+        "İşaret uyumu",
+        "İki kat açı sonucu (*a* = *b* = *x*)"
+      ],
+      "rows": [
+        [
+          "sin(*a* ± *b*)",
+          "Aynı işaret (± → ±)",
+          "sin 2*x* = 2·sin *x*·cos *x*"
+        ],
+        [
+          "cos(*a* ± *b*)",
+          "Ters işaret (± → ∓)",
+          "cos 2*x* = cos²*x* − sin²*x*"
+        ],
+        [
+          "tan(*a* ± *b*)",
+          "Pay aynı, payda ters",
+          "tan 2*x* = 2·tan *x* / (1 − tan²*x*)"
+        ]
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "Grafik: sin(2*x*) fonksiyonunun [0°, 180°] değişimi",
+      "graph": {
+        "kind": "line",
+        "xLabel": "x (°)",
+        "yLabel": "sin 2x",
+        "series": [
+          {
+            "name": "sin 2x",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                45,
+                1
+              ],
+              [
+                90,
+                0
+              ],
+              [
+                135,
+                -1
+              ],
+              [
+                180,
+                0
+              ]
+            ]
+          }
+        ],
+        "note": "sin 2x periyodu 180°'dir."
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "sin 2*x* = 2·sin *x*·cos *x*.",
+        "cos 2*x* = cos²*x* − sin²*x* = 1 − 2·sin²*x*."
+      ]
+    },
+    {
+      "type": "title",
+      "title": "Yazılı Soruları",
+      "subtitle": "Açık uçlu pekiştirme ve değerlendirme soruları"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 1",
+      "difficulty": "medium",
+      "question": "cos²15° − sin²15° ifadesinin değerini iki kat açı formülüyle bulunuz.",
+      "solution": [
+        "cos²15° − sin²15° = cos(2·15°) = cos 30° = √3/2."
+      ],
+      "answer": "√3/2",
+      "image": "m12-matematik-toplam-fark-dikdortgen.png"
+    },
+    {
+      "type": "writtenQuestion",
+      "difficulty": "standard",
+      "question": "cos 70°·cos 10° + sin 70°·sin 10° ifadesinin tam değerini bulunuz.",
+      "solution": [
+        "cos(*a* − *b*) = cos *a*·cos *b* + sin *a*·sin *b* formülüyle ifade cos(70° − 10°) = cos 60° olur.",
+        "cos 60° = 1/2."
+      ],
+      "answer": "1/2",
+      "title": "Yazılı Soru 2"
+    },
+    {
+      "type": "writtenQuestion",
+      "difficulty": "hard",
+      "question": "Dar açı α için sin α = 3/5 olduğuna göre sin(2α) ve cos(2α) değerlerini bulunuz.",
+      "solution": [
+        "3-4-5 üçgeninden cos α = 4/5.",
+        "sin(2α) = 2·sin α·cos α = 2·(3/5)·(4/5) = 24/25.",
+        "cos(2α) = 1 − 2·sin²α = 1 − 2·(9/25) = 7/25."
+      ],
+      "answer": "sin(2α) = 24/25, cos(2α) = 7/25",
+      "title": "Yazılı Soru 3"
+    }
+  ],
+  "questions": [
+    {
+      "id": "m12-trig-toplam-fark-iki-kat-q1",
+      "kind": "example",
+      "story": "Öğrenci toplam-fark ve i̇ki kat açı formülleri konusundaki 1. uygulamayı çözüyor.",
+      "stem": "sin 2*x* hangisine eşittir?",
+      "options": [
+        "2·sin *x*",
+        "2·sin *x*·cos *x*",
+        "sin²*x*",
+        "cos²*x* − sin²*x*"
+      ],
+      "answerIndex": 1,
+      "explanation": "2·sin *x*·cos *x*.",
+      "solutionSteps": [
+        "2·sin *x*·cos *x*."
+      ]
+    },
+    {
+      "id": "m12-trig-toplam-fark-iki-kat-q2",
+      "kind": "example",
+      "story": "Öğrenci toplam-fark ve i̇ki kat açı formülleri konusundaki 2. uygulamayı çözüyor.",
+      "stem": "sin 75° = sin(45° + 30°) açılımında hangi işaret vardır?",
+      "options": [
+        "+",
+        "−",
+        "·",
+        "/"
+      ],
+      "answerIndex": 0,
+      "explanation": "sin(*a* + *b*) toplam işareti taşır.",
+      "solutionSteps": [
+        "sin(*a* + *b*) toplam işareti taşır."
+      ]
+    },
+    {
+      "id": "m12-trig-toplam-fark-iki-kat-q3",
+      "kind": "example",
+      "story": "Öğrenci toplam-fark ve i̇ki kat açı formülleri konusundaki 3. uygulamayı çözüyor.",
+      "stem": "cos 2*x* + 2·sin²*x* kaçtır?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "−1"
+      ],
+      "answerIndex": 1,
+      "explanation": "(1 − 2·sin²*x*) + 2·sin²*x* = 1.",
+      "solutionSteps": [
+        "(1 − 2·sin²*x*) + 2·sin²*x* = 1."
+      ]
+    },
+    {
+      "id": "m12-trig-toplam-fark-iki-kat-q4",
+      "kind": "example",
+      "story": "Öğrenci toplam-fark ve i̇ki kat açı formülleri konusundaki 4. uygulamayı çözüyor.",
+      "stem": "2·sin 45°·cos 45° kaçtır?",
+      "options": [
+        "0",
+        "1",
+        "1/2",
+        "√2"
+      ],
+      "answerIndex": 1,
+      "explanation": "sin 90° = 1.",
+      "solutionSteps": [
+        "sin 90° = 1."
+      ]
+    }
+  ]
+}

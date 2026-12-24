@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="40 -30 430 300" width="430" height="300" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="40" y="-30" width="430" height="300" fill="#FFFFFF"/>
+<ellipse cx="100" cy="100" rx="12" ry="40" fill="none" stroke="#151B26" stroke-width="5"/>
+<ellipse cx="132.5" cy="100" rx="12" ry="40" fill="none" stroke="#151B26" stroke-width="5"/>
+<ellipse cx="165" cy="100" rx="12" ry="40" fill="none" stroke="#151B26" stroke-width="5"/>
+<ellipse cx="197.5" cy="100" rx="12" ry="40" fill="none" stroke="#151B26" stroke-width="5"/>
+<ellipse cx="230" cy="100" rx="12" ry="40" fill="none" stroke="#151B26" stroke-width="5"/>
+<ellipse cx="290" cy="100" rx="12" ry="40" fill="none" stroke="#151B26" stroke-width="5"/>
+<ellipse cx="322.5" cy="100" rx="12" ry="40" fill="none" stroke="#151B26" stroke-width="5"/>
+<ellipse cx="355" cy="100" rx="12" ry="40" fill="none" stroke="#151B26" stroke-width="5"/>
+<ellipse cx="387.5" cy="100" rx="12" ry="40" fill="none" stroke="#151B26" stroke-width="5"/>
+<ellipse cx="420" cy="100" rx="12" ry="40" fill="none" stroke="#151B26" stroke-width="5"/>
+<line x1="230" y1="140" x2="290" y2="140" stroke="#151B26" stroke-width="5" stroke-linecap="butt"/>
+<line x1="100" y1="140" x2="100" y2="230" stroke="#151B26" stroke-width="5" stroke-linecap="butt"/>
+<line x1="100" y1="230" x2="200" y2="230" stroke="#151B26" stroke-width="5" stroke-linecap="butt"/>
+<line x1="420" y1="140" x2="420" y2="230" stroke="#151B26" stroke-width="5" stroke-linecap="butt"/>
+<line x1="420" y1="230" x2="330" y2="230" stroke="#151B26" stroke-width="5" stroke-linecap="butt"/>
+<rect x="200" y="204" width="130" height="52" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<text x="265" y="243" font-size="34" text-anchor="middle" fill="#151B26"><tspan font-style="italic">I</tspan> sabit</text><line x1="100" y1="32" x2="230" y2="32" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="100" y1="20" x2="100" y2="44" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<line x1="230" y1="20" x2="230" y2="44" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<text x="165" y="20" font-size="40" text-anchor="middle" fill="#4A5464">ℓ</text><line x1="290" y1="32" x2="420" y2="32" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="290" y1="20" x2="290" y2="44" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<line x1="420" y1="20" x2="420" y2="44" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<text x="355" y="20" font-size="40" text-anchor="middle" fill="#4A5464">ℓ</text><text x="165" y="185" font-size="36" text-anchor="middle" fill="#4A5464"><tspan font-style="italic">N</tspan></text><text x="355" y="185" font-size="36" text-anchor="middle" fill="#4A5464"><tspan font-style="italic">N</tspan></text>
+</svg>

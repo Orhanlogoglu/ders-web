@@ -1,0 +1,570 @@
+{
+  "id": "g11-kuvvet-ve-hareket-iki-boyutta-sabit-ivmeli-hareket",
+  "title": "İki Boyutta Sabit İvmeli Hareket",
+  "reviewed": false,
+  "slides": [
+    {
+      "type": "title",
+      "title": "İki Boyutta Sabit İvmeli Hareket",
+      "subtitle": "Yatayda sabit hız, düşeyde serbest düşme",
+      "image": "g11-kuvvet-ve-hareket-fiskiye.jpg"
+    },
+    {
+      "type": "imageText",
+      "title": "Zıplayan topun izi",
+      "image": "g11-kuvvet-ve-hareket-kapak.jpg",
+      "body": "Fotoğraf, zıplayan bir topun eşit zaman aralıklarıyla çekilmiş görüntülerini üst üste gösteriyor. Top her sıçramada eğri bir yol çizer.\n\nTop yatayda yaklaşık eşit aralıklarla ilerler, düşeyde ise önce yavaşlayıp sonra hızlanır. Bu konuda iki doğrultudaki hareketi ayrı ayrı inceleyip birleştireceğiz."
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: sabit hızlı hareket ve serbest düşme",
+      "recallFrom": [
+        "g10-kuvvet-ve-hareket-sabit-hizli-hareket",
+        "g11-kuvvet-ve-hareket-serbest-dusme"
+      ],
+      "steps": [
+        "Sabit hızlı harekette eşit sürelerde eşit yol alınır; ivme sıfırdır: Δ*x* = *v*·*t*",
+        "Hava direnci önemsenmezse yere yakın her cisim aynı *g* ivmesiyle düşer; hesaplarda 10 m/s².",
+        "Yukarı atılan cismin hızı her saniye 10 m/s azalır; tepe noktasında hız bir an sıfırdır.",
+        "Yukarıyı + alırsak *a* = −10 m/s²: *v* = *v*₀ + *a*·*t*, Δ*y* = *v*₀·*t* + ½·*a*·*t*²"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Temel kavramlar",
+      "steps": [
+        "**Yörünge:** cismin hareket boyunca çizdiği yol; burada bir eğri.",
+        "**Yatay bileşen:** hızın yatay doğrultudaki kısmı; hava direnci yoksa değişmez.",
+        "**Düşey bileşen:** hızın düşey doğrultudaki kısmı; her saniye 10 m/s değişir.",
+        "**İvme:** yalnızca yer çekimi etkili olduğundan her an *g*, düşey ve aşağı doğru.",
+        "**Bağımsızlık:** yatay ve düşey hareket birbirini etkilemez; ortak olan yalnızca zamandır."
+      ]
+    },
+    {
+      "type": "animation",
+      "title": "Bırakılan ve fırlatılan bilyenin stroboskop görüntüsü",
+      "scene": "horizontalThrow",
+      "beats": [
+        {
+          "phase": "setup",
+          "caption": "K bırakılacak, L aynı anda yatay *v*ₓ = 6 m/s ile fırlatılacak. Yükseklik 3,2 m; hava direnci yok."
+        },
+        {
+          "phase": "fall",
+          "caption": "Görüntüler 0,2 s arayla. Aynı anda çekilen K ve L hep aynı yükseklikte: düşey hareketleri aynı."
+        },
+        {
+          "phase": "horizontal",
+          "caption": "L her 0,2 s'de yatayda 1,2 m ilerler; *v*ₓ okları aynı boyda: hızın yatay bileşeni değişmez."
+        },
+        {
+          "phase": "vertical",
+          "caption": "Düşey bileşen *v*ᵧ her 0,2 s'de 2 m/s artar, K'nin hızına hep eşit: ikisi de serbest düşer."
+        },
+        {
+          "phase": "land",
+          "caption": "İkisi yere aynı anda, 0,8 s'de değer: süreyi düşey hareket belirler. L bu sürede yatayda 4,8 m gider."
+        }
+      ],
+      "start": {}
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: vektörün bileşenleri",
+      "recallFrom": [
+        "g9-kuvvet-ve-hareket-vektorler"
+      ],
+      "steps": [
+        "Her vektör, biri yatay biri düşey iki dik vektörün toplamı olarak yazılabilir; bunlara bileşen denir.",
+        "Bileşkenin yatay bileşeni yatay bileşenlerin, düşey bileşeni düşey bileşenlerin toplamıdır.",
+        "Bileşenler dik olduğundan *R*² = (yatay bileşen)² + (düşey bileşen)².",
+        "Dik üçgende sin *θ* = karşı kenar / hipotenüs, cos *θ* = komşu kenar / hipotenüs. Bileşenleri kare saymadan, açıyla bulmamızı sağlar."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Hızı bileşenlerine ayırmak",
+      "steps": [
+        "Top yatayla *θ* açısı yapan *v*₀ hızıyla atılıyor. Bu hızı biri yatay, biri düşey iki parçaya ayıracağız.",
+        "Okun ucundan yatay eksene dik ineriz: yatay eksendeki parça yatay bileşen *vₓ*'tir.",
+        "Düşey eksene de dik çizeriz: düşey eksendeki parça düşey bileşen *v*ᵧ'dir.",
+        "Oluşan dik üçgende hipotenüs *v*₀'dır: *vₓ* = *v*₀·cos *θ* ve *v*ᵧ = *v*₀·sin *θ*.",
+        "Örnek: 10 m/s ve 37° için *vₓ* = 10·0,8 = 8 m/s, *v*ᵧ = 10·0,6 = 6 m/s.",
+        "Hızın büyüklüğü aynı kalıp açı büyürse düşey bileşen büyür, yatay bileşen küçülür."
+      ],
+      "webScene": {
+        "scene": "velocityComponents",
+        "beats": [
+          {
+            "phase": "hiz",
+            "caption": "Top yatayla *θ* açısı yapan *v*₀ hızıyla atılıyor. Bu hızı biri yatay, biri düşey iki parçaya ayıracağız."
+          },
+          {
+            "phase": "yatay",
+            "caption": "Okun ucundan yatay eksene dik ineriz: yatay eksendeki parça yatay bileşen *vₓ*'tir."
+          },
+          {
+            "phase": "dusey",
+            "caption": "Düşey eksene de dik çizeriz: düşey eksendeki parça düşey bileşen *v*ᵧ'dir."
+          },
+          {
+            "phase": "ucgen",
+            "caption": "Oluşan dik üçgende hipotenüs *v*₀'dır: *vₓ* = *v*₀·cos *θ* ve *v*ᵧ = *v*₀·sin *θ*."
+          },
+          {
+            "phase": "ornek",
+            "caption": "Örnek: 10 m/s ve 37° için *vₓ* = 10·0,8 = 8 m/s, *v*ᵧ = 10·0,6 = 6 m/s."
+          },
+          {
+            "phase": "aci",
+            "caption": "Hızın büyüklüğü aynı kalıp açı büyürse düşey bileşen büyür, yatay bileşen küçülür."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "formula",
+      "title": "Bileşenlerle hareket",
+      "formula": "*x* = *v*₀·cos *θ*·*t*",
+      "notes": [
+        "*x*: yatay yer değiştirme (m)",
+        "*y*: düşey yer değiştirme (m, yukarı +)",
+        "*v*₀: ilk hız (m/s)",
+        "*θ*: ilk hızın yatayla yaptığı açı",
+        "Yatayda ivme yok, yatay bileşen değişmez; düşeyde (yukarı +) düşey bileşen *t* anında *v*₀·sin *θ* − *g*·*t* olur.",
+        "*y* = *v*₀·sin *θ*·*t* − ½·*g*·*t*²",
+        "sin 37° = cos 53° = 0,6",
+        "cos 37° = sin 53° = 0,8"
+      ]
+    },
+    {
+      "type": "animation",
+      "title": "Eğik atılan topun stroboskop görüntüsü",
+      "scene": "obliqueThrow",
+      "beats": [
+        {
+          "phase": "setup",
+          "caption": "Top yerden *v*₀ = 10 m/s ile 37° açıyla atılacak. Bileşenler: *v*ₓ = 8 m/s, *v*₀ᵧ = 6 m/s. Hava direnci yok."
+        },
+        {
+          "phase": "rise",
+          "caption": "Görüntüler 0,2 s arayla. Yerdeki gölge eşit aralıklarla ilerler; cetveldeki gölge yükselirken yavaşlar."
+        },
+        {
+          "phase": "components",
+          "caption": "*v*ₓ okları hep aynı boyda, yerde aralıklar hep 1,6 m. *v*ᵧ ise her 0,2 s'de 2 m/s azalır."
+        },
+        {
+          "phase": "top",
+          "caption": "Tepede *v*ᵧ = 0 ama top durmuyor: hızı yalnızca *v*ₓ = 8 m/s. Tepe 0,6 s'de, 1,8 m yükseklikte."
+        },
+        {
+          "phase": "fall",
+          "caption": "İnerken *v*ᵧ aşağı yönde her 0,2 s'de 2 m/s artar, *v*ₓ yine 8 m/s. Top 1,2 s'de yere değer."
+        },
+        {
+          "phase": "symmetry",
+          "caption": "Eşit yükseklikte süratler eşit; çıkış da iniş de 0,6 s sürer. Top 1,2 s'de yatayda 9,6 m gider."
+        }
+      ],
+      "start": {}
+    },
+    {
+      "type": "steps",
+      "title": "Menzil ve atış açısı",
+      "steps": [
+        "Aynı 20 m/s hızla beş açı: menzil 45°'ye kadar artar, sonra azalır. En uzağa 45° gider: 40 m.",
+        "Menzil = yatay hız · uçuş süresi. Yatık atış hızlıdır ama erken düşer, dik atış uzun kalır ama yavaştır; 45° ikisini dengeler. *R* = *v*₀²·sin 2*θ* / *g*",
+        "Toplamı 90° olan iki açı aynı menzili verir: 37° ve 53° için 38,4 m. Dik atılan daha yükseğe çıkar ve daha geç düşer.",
+        "Topa atış doğrultusundaki cisim aynı anda bırakılırsa ikisi de doğrudan ½·*g*·*t*² kadar aşağı iner; bu yüzden karşılaşırlar."
+      ],
+      "webScene": {
+        "scene": "rangeAngles",
+        "beats": [
+          {
+            "phase": "acilar",
+            "caption": "Aynı 20 m/s hızla beş açı: menzil 45°'ye kadar artar, sonra azalır. En uzağa 45° gider: 40 m."
+          },
+          {
+            "phase": "neden",
+            "caption": "Menzil = yatay hız · uçuş süresi. Yatık atış hızlıdır ama erken düşer, dik atış uzun kalır ama yavaştır; 45° ikisini dengeler. *R* = *v*₀²·sin 2*θ* / *g*"
+          },
+          {
+            "phase": "tumler",
+            "caption": "Toplamı 90° olan iki açı aynı menzili verir: 37° ve 53° için 38,4 m. Dik atılan daha yükseğe çıkar ve daha geç düşer."
+          },
+          {
+            "phase": "karsilasma",
+            "caption": "Topa atış doğrultusundaki cisim aynı anda bırakılırsa ikisi de doğrudan ½·*g*·*t*² kadar aşağı iner; bu yüzden karşılaşırlar."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: topu hedefe ulaştır",
+      "lead": "Önce hesaplayın, sonra hız okunu ayarlayıp topu gönderin. Hava direnci önemsenmiyor.",
+      "steps": [
+        "**Uçurum:** yatay atışta gereken hızı bulun.",
+        "**İki yol:** aynı hedefe iki farklı açıyla ulaşın.",
+        "**Duvar:** engeli aşan açıyı seçin.",
+        "**Düşen hedef:** atışla aynı anda bırakılan hedefe ulaşın.",
+        "**Rastgele:** hızı ve açıyı siz seçin."
+      ],
+      "webSim": {
+        "simulation": "targetShotGame",
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: top nereye düşecek?",
+      "lead": "Atış belli. Düşeceği yeri hesaplayın, sepeti oraya koyun, sonra topu gönderin. Hava direnci önemsenmiyor.",
+      "steps": [
+        "**Yatay:** yüksekten yatay atılan topun düşeceği yeri bulun.",
+        "**Eğik:** yerden atılan topun menzilini hesaplayın.",
+        "**Yüksekten:** yukarı doğru eğik atılan top yere nerede değer?",
+        "**İki top:** karşılıklı, aynı anda atılan topların buluşacağı noktayı işaretleyin.",
+        "**Sekme (ek bilgi):** top esnek bir duvardan sekerse nereye düşer?"
+      ],
+      "webSim": {
+        "simulation": "landingPredictGame",
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Yüksekten açılı fırlatma",
+      "steps": [
+        "8 m yükseklikten 10 m/s hızla, 37° yukarı atış. Hızı bileşenlerine ayırırız: yatay 8 m/s, düşey 6 m/s.",
+        "Yatay hız hiç değişmez; düşey hız her saniye 10 m/s azalır, tepeden sonra aşağı yönde büyür.",
+        "Süreyi tepede bölelim: çıkış 0,6 s. Tepe yerden 9,8 m yukarıda; oradan düşüş 1,4 s. Toplam 2 s, yatayda 16 m.",
+        "Aynı atış yerden yapılsaydı 1,2 s sürer, 9,6 m öteye düşerdi. Yükseklik süreyi, dolayısıyla uzaklığı artırır."
+      ],
+      "webScene": {
+        "scene": "heightLaunch",
+        "beats": [
+          {
+            "phase": "bilesen",
+            "caption": "8 m yükseklikten 10 m/s hızla, 37° yukarı atış. Hızı bileşenlerine ayırırız: yatay 8 m/s, düşey 6 m/s."
+          },
+          {
+            "phase": "ucus",
+            "caption": "Yatay hız hiç değişmez; düşey hız her saniye 10 m/s azalır, tepeden sonra aşağı yönde büyür."
+          },
+          {
+            "phase": "sure",
+            "caption": "Süreyi tepede bölelim: çıkış 0,6 s. Tepe yerden 9,8 m yukarıda; oradan düşüş 1,4 s. Toplam 2 s, yatayda 16 m."
+          },
+          {
+            "phase": "karsilastir",
+            "caption": "Aynı atış yerden yapılsaydı 1,2 s sürer, 9,6 m öteye düşerdi. Yükseklik süreyi, dolayısıyla uzaklığı artırır."
+          }
+        ],
+        "start": {}
+      },
+      "enrichment": true
+    },
+    {
+      "type": "steps",
+      "title": "Hareket eden araçtan fırlatma",
+      "steps": [
+        "Ali 4 m/s sabit hızla giderken topu düşey yukarı 5 m/s ile atıyor. Yere göre top 4 m/s'lik yatay hızı da taşır; eğri bir yol çizip Ali'nin eline döner.",
+        "Ali'ye göre topun yatay hızı yok: top düz çıkar, düz iner.",
+        "Top havadayken kaykay hızlanırsa top yatay hızını korur, kaykay öne geçer: top ½·2·1² = 1 m arkaya düşer.",
+        "Kaykay yavaşlarsa tersi olur: top 1 m öne düşer."
+      ],
+      "webScene": {
+        "scene": "vehicleThrow",
+        "beats": [
+          {
+            "phase": "yer",
+            "caption": "Ali 4 m/s sabit hızla giderken topu düşey yukarı 5 m/s ile atıyor. Yere göre top 4 m/s'lik yatay hızı da taşır; eğri bir yol çizip Ali'nin eline döner."
+          },
+          {
+            "phase": "ali",
+            "caption": "Ali'ye göre topun yatay hızı yok: top düz çıkar, düz iner."
+          },
+          {
+            "phase": "hizlan",
+            "caption": "Top havadayken kaykay hızlanırsa top yatay hızını korur, kaykay öne geçer: top ½·2·1² = 1 m arkaya düşer."
+          },
+          {
+            "phase": "yavas",
+            "caption": "Kaykay yavaşlarsa tersi olur: top 1 m öne düşer."
+          }
+        ],
+        "start": {}
+      },
+      "enrichment": true
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: topu yakala",
+      "lead": "Önce hesaplayın, sonra oku ya da sepeti sürükleyip topu gönderin. *g* = 10 m/s².",
+      "steps": [
+        "**Bayrakta tut:** Ali topu tam bayrağın yanında tutsun.",
+        "**Hızlanan:** sepeti topun düşeceği yere, elin arkasına koyun.",
+        "**Yavaşlayan:** sepeti bu kez elin önüne koyun."
+      ],
+      "webSim": {
+        "simulation": "vehicleThrowGame",
+        "start": {}
+      },
+      "enrichment": true
+    },
+    {
+      "type": "steps",
+      "title": "Gezi balonundan atış",
+      "steps": [
+        "Balon 10 m/s sabit hızla yükseliyor. Sepetteki paketin de hızı vardır: yere göre 10 m/s, yukarı doğru.",
+        "40 m'de bırakılan paket hemen düşmez: 1 s daha yükselip 45 m'ye çıkar, sonra düşer. 4 s'de yere varır.",
+        "Balona göre 20 m/s aşağı atılırsa yere göre ilk hızı 10 m/s aşağıdır; 2 s'de yere varır.",
+        "Balona göre 15 m/s yatay atılan paketin düşeyde yine 10 m/s yukarı hızı vardır: 4 s'de, 60 m öteye düşer.",
+        "Her durumda atış hızına balonun hızı eklenir. Yatay hız, yere varma süresini değiştirmez."
+      ],
+      "webScene": {
+        "scene": "balloonThrow",
+        "beats": [
+          {
+            "phase": "yuksel",
+            "caption": "Balon 10 m/s sabit hızla yükseliyor. Sepetteki paketin de hızı vardır: yere göre 10 m/s, yukarı doğru."
+          },
+          {
+            "phase": "birak",
+            "caption": "40 m'de bırakılan paket hemen düşmez: 1 s daha yükselip 45 m'ye çıkar, sonra düşer. 4 s'de yere varır."
+          },
+          {
+            "phase": "dusey",
+            "caption": "Balona göre 20 m/s aşağı atılırsa yere göre ilk hızı 10 m/s aşağıdır; 2 s'de yere varır."
+          },
+          {
+            "phase": "yatay",
+            "caption": "Balona göre 15 m/s yatay atılan paketin düşeyde yine 10 m/s yukarı hızı vardır: 4 s'de, 60 m öteye düşer."
+          },
+          {
+            "phase": "ozet",
+            "caption": "Her durumda atış hızına balonun hızı eklenir. Yatay hız, yere varma süresini değiştirmez."
+          }
+        ],
+        "start": {}
+      },
+      "enrichment": true
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: balondan paket",
+      "lead": "Balon sabit hızla yükseliyor ya da alçalıyor; paket de bu hızı taşıyor. Önce hesaplayın, sonra bırakın. *g* = 10 m/s².",
+      "steps": [
+        "**Bırak:** paketin istenen sürede inmesi için yüksekliği ayarlayın.",
+        "**Düşey at:** balona göre atış hızını ve yönünü bulun.",
+        "**Yatay at:** sepeti paketin düşeceği yere koyun."
+      ],
+      "webSim": {
+        "simulation": "balloonGame",
+        "start": {}
+      },
+      "enrichment": true
+    },
+    {
+      "type": "steps",
+      "title": "Eğik düzleme atış",
+      "steps": [
+        "37° eğimli düzlemin tepesinden yatay 10 m/s atış. Eksenleri düzlem boyunca ve düzleme dik seçeriz; hız da ivme de ikiye ayrılır.",
+        "Top K'den çıkar, 1,5 s sonra L'de düzleme çarpar.",
+        "Düzleme dik doğrultuda top 6 m/s ile uzaklaşır, 8 m/s² ivmeyle döner: *t* = 2 · 6 / 8 = 1,5 s.",
+        "Düzlem boyunca ilk hız 8 m/s, ivme 6 m/s²: KL = 8 · 1,5 + ½ · 6 · 1,5² = 18,75 m."
+      ],
+      "webScene": {
+        "scene": "inclineThrow",
+        "beats": [
+          {
+            "phase": "eksen",
+            "caption": "37° eğimli düzlemin tepesinden yatay 10 m/s atış. Eksenleri düzlem boyunca ve düzleme dik seçeriz; hız da ivme de ikiye ayrılır."
+          },
+          {
+            "phase": "ucus",
+            "caption": "Top K'den çıkar, 1,5 s sonra L'de düzleme çarpar."
+          },
+          {
+            "phase": "dik",
+            "caption": "Düzleme dik doğrultuda top 6 m/s ile uzaklaşır, 8 m/s² ivmeyle döner: *t* = 2 · 6 / 8 = 1,5 s."
+          },
+          {
+            "phase": "boyunca",
+            "caption": "Düzlem boyunca ilk hız 8 m/s, ivme 6 m/s²: KL = 8 · 1,5 + ½ · 6 · 1,5² = 18,75 m."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: eğik düzlemde sepet",
+      "lead": "Önce hesaplayın, sonra sepeti ya da hız okunu sürükleyip topu gönderin. *g* = 10 m/s².",
+      "steps": [
+        "**Yatay atış:** topun düzlemde düşeceği yeri bulun.",
+        "**Hızı bul:** top sepete düşecek biçimde atış hızını seçin.",
+        "**Dik atış:** top düzleme dik atılınca nereye düşer?"
+      ],
+      "webSim": {
+        "simulation": "inclineThrowGame",
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Yalnızca yer çekimi etkisinde fırlatılan cisim iki boyutta sabit ivmeli hareket yapar; ivmesi her an *g*'dir.",
+        "İlk hız bileşenlerine ayrılır: yatay *v*₀·cos *θ*, düşey *v*₀·sin *θ*.",
+        "Yatay bileşen değişmez: yatayda sabit hızlı hareket, *x* = *v*₀·cos *θ*·*t*.",
+        "Düşeyde serbest düşme: düşey bileşen her saniye 10 m/s değişir, tepede sıfırdır.",
+        "İki hareket birbirinden bağımsızdır; ortak olan zamandır.",
+        "Aynı yükseklikten yatay fırlatılan ve bırakılan cisimler yere aynı anda değer."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "g11-kuvvet-ve-hareket-iki-boyutta-sabit-ivmeli-hareket-ornek-1",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Ömer'in dronu yerden yüksekte, yatay doğrultuda sabit hızla uçarken taşıdığı küçük bir paketi bırakıyor. Dron hızını ve yüksekliğini değiştirmeden uçmayı sürdürüyor. Hava direnci önemsenmiyor.",
+      "stem": "Paket yere değdiği anda dron pakete göre nerededir?",
+      "options": [
+        "Paketin ilerisinde; paket düz aşağı düşmüştür.",
+        "Paketin tam üstünde",
+        "Paketin gerisinde; paket dronu geçmiştir.",
+        "Paketin bırakıldığı noktanın tam üstünde"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Paket bırakıldığı anda dronun yatay hızına sahiptir.",
+        "Hava direnci olmadığından paketin hızının yatay bileşeni değişmez.",
+        "Paket ve dron yatayda her an aynı yoldadır; dron paketin tam üstündedir."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g11-kuvvet-ve-hareket-iki-boyutta-sabit-ivmeli-hareket-ornek-2",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Sena bahçeyi sularken hortumun ucunu yerden 0,8 m yükseklikte, yatay doğrultuda tutuyor. Su, hortumun ucunun tam altındaki noktadan 2 m ötede yere değiyor. Hava direnci önemsenmiyor.",
+      "stem": "Su hortumdan kaç m/s hızla çıkmaktadır?",
+      "options": [
+        "0,8",
+        "2,5",
+        "5",
+        "12,5"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Düşeyde su bırakılmış gibi düşer: 0,8 = ½ · 10 · *t*² → *t*² = 0,16 → *t* = 0,4 s",
+        "Yatayda hız sabittir: *v*₀ = *x* / *t* = 2 m / 0,4 s = 5 m/s"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g11-kuvvet-ve-hareket-iki-boyutta-sabit-ivmeli-hareket-ornek-3",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Baran halı sahada topa yerden, yatayla 53° açı yapacak biçimde 15 m/s hızla vuruyor. Hava direnci önemsenmiyor; sin 53° = 0,8 ve cos 53° = 0,6.",
+      "stem": "Top yörüngesinin en yüksek noktasındayken sürati kaç m/s'dir?",
+      "options": [
+        "0",
+        "9",
+        "12",
+        "15"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "En yüksek noktada hızın düşey bileşeni sıfırdır.",
+        "Yatay bileşen hareket boyunca değişmez: 15 · cos 53° = 15 · 0,6 = 9 m/s",
+        "Tepede sürat yalnızca yatay bileşendir: 9 m/s."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g11-kuvvet-ve-hareket-iki-boyutta-sabit-ivmeli-hareket-ornek-4",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Yusuf masadan yatay doğrultuda yuvarlanan bir bilyenin hız bileşenlerini video analiziyle çiziyor. Bilye masadan ayrıldıktan 0,3 s sonra yere değiyor; hız bileşenleri–zaman grafiği verilmiştir (düşeyde aşağı yön +). Hava direnci önemsenmiyor.",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Zaman (s)",
+        "yLabel": "Hız (m/s)",
+        "series": [
+          {
+            "name": "Yatay bileşen",
+            "points": [
+              [
+                0,
+                4
+              ],
+              [
+                0.3,
+                4
+              ]
+            ]
+          },
+          {
+            "name": "Düşey bileşen",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                0.3,
+                3
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false,
+        "xStep": 0.1,
+        "yStep": 1
+      },
+      "stem": "Bilyenin yere değdiği andaki sürati kaç m/s'dir?",
+      "options": [
+        "1",
+        "3",
+        "4",
+        "5"
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "Yere değerken yatay bileşen 4 m/s, düşey bileşen 3 m/s'dir.",
+        "Bileşenler birbirine diktir: sürat √(4² + 3²) = √25",
+        "Sürat 5 m/s"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g11-kuvvet-ve-hareket-iki-boyutta-sabit-ivmeli-hareket-ornek-5",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Halil bir topu yerden, yatayla 37° açı yapacak biçimde 20 m/s hızla atıyor. Hava direnci önemsenmiyor; sin 37° = 0,6 ve cos 37° = 0,8.",
+      "stem": "Topun çıkabileceği en büyük yükseklik kaç m'dir?",
+      "options": [
+        "7,2",
+        "12,8",
+        "14,4",
+        "20"
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "Hızın düşey bileşeni: 20 · sin 37° = 20 · 0,6 = 12 m/s",
+        "Tepede düşey bileşen sıfır: 0 = 12 − 10·*t* → *t* = 1,2 s",
+        "*h* = 12 · 1,2 − ½ · 10 · 1,2² = 14,4 − 7,2 = 7,2 m"
+      ],
+      "difficulty": 3
+    }
+  ]
+}

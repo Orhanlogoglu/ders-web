@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="420" fill="#FFFFFF"/>
+<line x1="414" y1="70" x2="414" y2="350" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="426" y1="70" x2="426" y2="350" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<path d="M360,138 A12,12 0 0 0 360,162 A12,12 0 0 0 360,186 A12,12 0 0 0 360,210 A12,12 0 0 0 360,234 A12,12 0 0 0 360,258 A12,12 0 0 0 360,282" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M480,94 A12,12 0 0 1 480,118 A12,12 0 0 1 480,142 A12,12 0 0 1 480,166" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M480,278 A12,12 0 0 1 480,302" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="326" y="110" font-size="36" text-anchor="end" fill="#151B26" font-weight="700"><tspan>Y</tspan></text>
+<text x="326" y="148" font-size="30" text-anchor="end" fill="#4A5464"><tspan>600 sarım</tspan></text>
+<text x="520" y="118" font-size="36" text-anchor="start" fill="#151B26" font-weight="700"><tspan>Z</tspan></text>
+<text x="520" y="156" font-size="30" text-anchor="start" fill="#4A5464"><tspan>300 sarım</tspan></text>
+<text x="520" y="284" font-size="36" text-anchor="start" fill="#151B26" font-weight="700"><tspan>X</tspan></text>
+<text x="520" y="322" font-size="30" text-anchor="start" fill="#4A5464"><tspan>100 sarım</tspan></text>
+</svg>

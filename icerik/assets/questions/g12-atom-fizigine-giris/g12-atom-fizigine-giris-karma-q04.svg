@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 510" width="900" height="510" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="510" fill="#FFFFFF"/>
+<text x="470.0" y="52.0" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">Z atomu</text>
+<line x1="290.0" y1="470.0" x2="640.0" y2="470.0" stroke="#151B26" stroke-width="4" stroke-linecap="butt"/>
+<text x="274.0" y="483.3" font-size="38" text-anchor="end" fill="#151B26">0 eV</text>
+<text x="656.0" y="483.3" font-size="38" text-anchor="start" fill="#4A5464">Temel hâl</text>
+<line x1="290.0" y1="363.5" x2="640.0" y2="363.5" stroke="#151B26" stroke-width="4" stroke-linecap="butt"/>
+<text x="274.0" y="376.8" font-size="38" text-anchor="end" fill="#151B26">2,1 eV</text>
+<line x1="290.0" y1="272.2" x2="640.0" y2="272.2" stroke="#151B26" stroke-width="4" stroke-linecap="butt"/>
+<text x="274.0" y="285.5" font-size="38" text-anchor="end" fill="#151B26">3,9 eV</text>
+<line x1="290.0" y1="186.0" x2="640.0" y2="186.0" stroke="#151B26" stroke-width="4" stroke-linecap="butt"/>
+<text x="274.0" y="199.3" font-size="38" text-anchor="end" fill="#151B26">5,6 eV</text>
+<line x1="290.0" y1="115.0" x2="640.0" y2="115.0" stroke="#151B26" stroke-width="4" stroke-linecap="butt" stroke-dasharray="14 10"/>
+<text x="274.0" y="128.3" font-size="38" text-anchor="end" fill="#151B26">7,0 eV</text>
+<text x="656.0" y="128.3" font-size="38" text-anchor="start" fill="#4A5464">İyonlaşma</text>
+</svg>

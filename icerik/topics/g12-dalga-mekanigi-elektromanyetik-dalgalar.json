@@ -1,0 +1,362 @@
+{
+  "id": "g12-dalga-mekanigi-elektromanyetik-dalgalar",
+  "title": "Elektromanyetik Dalgalar",
+  "reviewed": false,
+  "slides": [
+    {
+      "type": "title",
+      "title": "Elektromanyetik Dalgalar",
+      "subtitle": "Radyodan gama ışınlarına aynı dalga ailesi",
+      "image": "g12-dalga-mekanigi-radyo-teleskop.jpg"
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: alanlar ve dalgalar",
+      "steps": [
+        "Yüklü cismin çevresinde elektrik alan (*E*) vardır.",
+        "Akım geçen telin çevresinde manyetik alan (*B*) oluşur.",
+        "Değişen manyetik alan, bobinde gerilim oluşturur (indüksiyon).",
+        "Enine dalgada titreşim ilerleme yönüne diktir; *v* = *λ*·*f*."
+      ],
+      "recallFrom": [
+        "g11-elektrik-elektriksel-kuvvet",
+        "g11-elektrik-manyetik-alan-ve-manyetik-kuvvet",
+        "g11-elektrik-induksiyon-akimi",
+        "g10-dalgalar-dalgalarin-siniflandirilmasi"
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Maxwell ve elektromanyetik kuram",
+      "image": "g12-dalga-mekanigi-maxwell.jpg",
+      "body": "1860'larda James Clerk Maxwell, elektrik ve manyetizmayı tek bir kuramda birleştirdi: elektromanyetik kuramın kurucusu odur.\n\nKuramına göre değişen elektrik alan manyetik alan, değişen manyetik alan da elektrik alan oluşturur. Bu alanlar birlikte boşlukta dalga olarak ilerler.\n\nMaxwell bu dalgaların süratini ışığın süratine eşit buldu ve ışığın bir elektromanyetik dalga olduğunu öne sürdü."
+    },
+    {
+      "type": "steps",
+      "title": "Elektromanyetik dalga nasıl oluşur?",
+      "steps": [
+        "Durgun yük yalnızca elektrik alan oluşturur.",
+        "Sabit hızla giden yük manyetik alan da oluşturur ama dalga yaymaz.",
+        "İvmeli hareket eden yük elektromanyetik dalga yayar."
+      ],
+      "webScene": {
+        "scene": "emSource",
+        "beats": [
+          {
+            "phase": "durgun",
+            "caption": "Durgun yük yalnızca elektrik alan oluşturur."
+          },
+          {
+            "phase": "sabit",
+            "caption": "Sabit hızla giden yük manyetik alan da oluşturur ama dalga yaymaz."
+          },
+          {
+            "phase": "ivme",
+            "caption": "İvmeli hareket eden yük elektromanyetik dalga yayar."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Birbirine dik iki alan",
+      "steps": [
+        "Elektrik alan, manyetik alan ve ilerleme yönü birbirine diktir.",
+        "Dalga yük taşımaz ve boşlukta 3·10⁸ m/s ile yayılır."
+      ],
+      "webScene": {
+        "scene": "emFields",
+        "beats": [
+          {
+            "phase": "alan",
+            "caption": "Elektrik alan, manyetik alan ve ilerleme yönü birbirine diktir."
+          },
+          {
+            "phase": "foton",
+            "caption": "Dalga yük taşımaz ve boşlukta 3·10⁸ m/s ile yayılır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Elektromanyetik dalgaların ortak özellikleri",
+      "steps": [
+        "İvmeli yüklerden doğar, enine dalgadır.",
+        "Boşlukta da yayılır; hepsinin boşluktaki sürati *c* = 3·10⁸ m/s'dir.",
+        "Yük taşımaz; elektrik ve manyetik alanda sapmaz.",
+        "Enerji ve momentum taşır.",
+        "Yansır, kırılır, kırınıma uğrar ve girişim yapar."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Kuramdan deneye: Hertz",
+      "steps": [
+        "Maxwell kuramını 1860'larda kurdu, dalgaları kendisi göremedi.",
+        "Heinrich Hertz 1880'lerin sonunda kıvılcımla radyo dalgası üretti ve onu ayrı bir halkada algıladı.",
+        "Dalgaların ışık gibi yansıdığını ve kırıldığını gösterdi.",
+        "Frekans birimi hertz (Hz) adını ondan alır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Spektrum: uzun dalgalar",
+      "steps": [
+        "Radyo dalgaları en uzun olanlardır; yayın ve haberleşmede kullanılır.",
+        "Mikrodalgalar telefonda, radarda ve fırında iş görür.",
+        "Kızılötesi, sıcak cisimlerin yaydığı ışınımdır."
+      ],
+      "webScene": {
+        "scene": "spectrumLong",
+        "beats": [
+          {
+            "phase": "radyo",
+            "caption": "Radyo dalgaları en uzun olanlardır; yayın ve haberleşmede kullanılır."
+          },
+          {
+            "phase": "mikro",
+            "caption": "Mikrodalgalar telefonda, radarda ve fırında iş görür."
+          },
+          {
+            "phase": "kizil",
+            "caption": "Kızılötesi, sıcak cisimlerin yaydığı ışınımdır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Spektrum: kısa dalgalar",
+      "steps": [
+        "Görünür ışık spektrumun çok dar bir bölümüdür.",
+        "Morötesi görünür ışıktan daha enerjiktir; fazlası cilde zararlıdır.",
+        "X ışınları vücudun içini görüntüler.",
+        "Gama ışınları çekirdekten gelir; en yüksek enerjili ışınımdır."
+      ],
+      "webScene": {
+        "scene": "spectrumShort",
+        "beats": [
+          {
+            "phase": "gorunur",
+            "caption": "Görünür ışık spektrumun çok dar bir bölümüdür."
+          },
+          {
+            "phase": "mor",
+            "caption": "Morötesi görünür ışıktan daha enerjiktir; fazlası cilde zararlıdır."
+          },
+          {
+            "phase": "x",
+            "caption": "X ışınları vücudun içini görüntüler."
+          },
+          {
+            "phase": "gama",
+            "caption": "Gama ışınları çekirdekten gelir; en yüksek enerjili ışınımdır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Dalga boyu, frekans, enerji",
+      "steps": [
+        "Boşlukta sürat aynıdır; uzun dalganın frekansı küçüktür.",
+        "Dalga boyu kısaldıkça frekans ve foton enerjisi artar."
+      ],
+      "webScene": {
+        "scene": "waveFreqEnergy",
+        "beats": [
+          {
+            "phase": "uzun",
+            "caption": "Boşlukta sürat aynıdır; uzun dalganın frekansı küçüktür."
+          },
+          {
+            "phase": "kisa",
+            "caption": "Dalga boyu kısaldıkça frekans ve foton enerjisi artar."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "formula",
+      "title": "Dalga boyu ve frekans",
+      "formula": "*c* = *λ*·*f*",
+      "notes": [
+        "*c*: boşlukta ışık sürati, 3·10⁸ m/s",
+        "*λ*: dalga boyu (m), *f*: frekans (Hz)",
+        "*λ* ile *f* ters orantılıdır: biri iki katına çıkarsa öteki yarıya iner.",
+        "100 MHz'lik radyo dalgası: *λ* = 3·10⁸ / 10⁸ = 3 m."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Dalga cama girerse",
+      "steps": [
+        "Camda sürat ve dalga boyu azalır, frekans değişmez."
+      ],
+      "webScene": {
+        "scene": "mediumSpeed",
+        "beats": [
+          {
+            "phase": "cam",
+            "caption": "Camda sürat ve dalga boyu azalır, frekans değişmez."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "imageText",
+      "title": "Kızılötesi nasıl bulundu? Herschel",
+      "image": "g12-dalga-mekanigi-herschel.png",
+      "body": "1800'de William Herschel güneş ışığını prizmayla renklerine ayırdı ve her renge bir termometre koydu.\n\nEn çok ısınan termometre, kırmızının ötesinde, hiç ışık görünmeyen yerdeydi (3).\n\nGözün görmediği bu ışınıma bugün kızılötesi diyoruz.",
+      "enrichment": true
+    },
+    {
+      "type": "steps",
+      "title": "Bölgelerin sınırı kesin midir?",
+      "steps": [
+        "Spektrum kesintisizdir; komşu bölgeler birbirinin içine geçer.",
+        "X ve gama ışınlarının dalga boyları çakışabilir. Adı kaynağı belirler: X ışını elektronlardan, gama çekirdekten gelir.",
+        "Bölge adları insanların kullanım kolaylığı için koyduğu adlardır."
+      ],
+      "enrichment": true
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: dalga avcısı",
+      "lead": "Hesapla, ayarla, dinle.",
+      "steps": [
+        "**Hangisi?** İşe uygun dalgayı seçin.",
+        "**Dalgayı ölç:** cetveli dalga boyuna getirin.",
+        "**İstasyonu bul:** alıcının frekansını ayarlayın.",
+        "**Sinyali bekle:** uzaydan gelen sinyalin süresini bulun."
+      ],
+      "webSim": {
+        "simulation": "emWaveGame",
+        "start": {}
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "İvmeli yükler elektromanyetik dalga yayar.",
+        "*E*, *B* ve ilerleme yönü birbirine diktir: enine dalga.",
+        "Boşlukta hepsi *c* = 3·10⁸ m/s ile yayılır; *c* = *λ*·*f*.",
+        "Sıra: radyo, mikrodalga, kızılötesi, görünür, morötesi, X, gama. Frekans ve enerji bu sırada artar.",
+        "Başka ortama geçince frekans değişmez; sürat ve dalga boyu değişir."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "g12-dalga-mekanigi-elektromanyetik-dalgalar-ornek-1",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Kerem, bilim tarihi dersi için 1860'larda elektrik ve manyetizmayı tek bir kuramda birleştiren James Clerk Maxwell'i araştırıyor. Maxwell'in kuramından çıkan en önemli öngörüyü sunumuna yazmak istiyor.",
+      "stem": "Kerem sunumuna aşağıdakilerden hangisini yazmalıdır?",
+      "options": [
+        "Sabit süratle hareket eden yükler çevrelerine elektromanyetik dalga yayar.",
+        "Işık, boşlukta yayılamayan bir tanecik akımıdır.",
+        "Değişen elektrik ve manyetik alanlar boşlukta ışık süratiyle dalga olarak yayılır; ışık da bir elektromanyetik dalgadır.",
+        "Elektromanyetik dalgalar yalnızca metal teller boyunca ilerleyebilir."
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Maxwell'e göre değişen elektrik alan manyetik alanı, değişen manyetik alan elektrik alanı oluşturur.",
+        "Birbirini oluşturan alanlar boşlukta dalga olarak ilerler; hesapladığı sürat ışığın süratine eşitti.",
+        "Buradan ışığın bir elektromanyetik dalga olduğu sonucunu çıkardı.",
+        "Dalga yayan yük ivmeli hareket eden yüktür; sabit süratli yük dalga yaymaz."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g12-dalga-mekanigi-elektromanyetik-dalgalar-ornek-2",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Hastanede çalışan Pelin, aynı binada hem radyo dalgalarıyla haberleşen telsizlerin hem de X ışınlarıyla görüntü alan röntgen cihazlarının kullanıldığını fark ediyor. İki ışınımın neden aynı aileden sayıldığını merak ediyor.",
+      "stem": "Radyo dalgaları ile X ışınlarının ortak özelliği aşağıdakilerden hangisidir?",
+      "options": [
+        "Frekansları eşittir.",
+        "Dalga boyları eşittir.",
+        "İkisi de yayılmak için maddesel bir ortama gerek duyar.",
+        "Boşlukta aynı süratle yayılırlar."
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "İkisi de elektromanyetik dalgadır.",
+        "Bütün elektromanyetik dalgalar boşlukta aynı süratle, *c* ≈ 3·10⁸ m/s ile yayılır ve ortam gerektirmez.",
+        "Frekansları ve dalga boyları ise çok farklıdır: X ışınlarının frekansı radyo dalgalarınınkinden çok büyüktür."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g12-dalga-mekanigi-elektromanyetik-dalgalar-ornek-3",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Ozan, babasının balıkçı teknesindeki radarın yaklaşık 10 GHz frekanslı mikrodalgalar yaydığını okuyor. Mikrodalgaların havadaki sürati yaklaşık 3·10⁸ m/s'dir.",
+      "stem": "Bu mikrodalgaların dalga boyu kaç cm'dir?",
+      "options": [
+        "0,03",
+        "3",
+        "30",
+        "3000"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "*f* = 10 GHz = 10¹⁰ Hz",
+        "*λ* = *c* / *f* = 3·10⁸ m/s / 10¹⁰ Hz = 3·10⁻² m",
+        "*λ* = 3 cm",
+        "0,03 metre cinsinden sonuçtur; 30 ve 3000, GHz'i 10⁹ ya da 10⁷ ile çevirmekten çıkar."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g12-dalga-mekanigi-elektromanyetik-dalgalar-ornek-4",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Aslı, bulutlu bir yaz gününde güneş kremi sürmeden saatlerce sahilde kalıyor. Güneşin ısıtmasını pek hissetmediği hâlde akşam cildinin yandığını görüyor.",
+      "stem": "Aslı'nın cildinin yanmasına yol açan ışınım ve özelliği aşağıdakilerden hangisidir?",
+      "options": [
+        "Kızılötesi; frekansı görünür ışığınkinden büyüktür.",
+        "Morötesi; frekansı ve fotonlarının enerjisi görünür ışığınkinden büyüktür, bulutlardan da geçebilir.",
+        "Mikrodalga; cildin içindeki suyu ısıtır.",
+        "Morötesi; dalga boyu görünür ışığınkinden büyüktür."
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Güneş yanığına morötesi ışınım yol açar.",
+        "Morötesinin frekansı görünür ışığınkinden büyük, dalga boyu küçüktür; frekans büyüdükçe her bir fotonun enerjisi artar.",
+        "Morötesi ışınımın bir kısmı bulutlardan geçer; ısıtma hissi vermediği için fark edilmez.",
+        "Kızılötesinin frekansı görünür ışığınkinden küçüktür; ısıtır ama cildi yakmaz."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g12-dalga-mekanigi-elektromanyetik-dalgalar-ornek-5",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Orman yangını söndürüldükten sonra itfaiyeci Berk, toprağın altında için için yanan kökleri termal kamerayla arıyor. Kamera ekranında çevresinden sıcak olan yerler parlak renklerle görünüyor.",
+      "stem": "Termal kameranın algıladığı ışınım aşağıdakilerden hangisidir?",
+      "options": [
+        "Kızılötesi ışınım",
+        "Morötesi ışınım",
+        "X ışınları",
+        "Radyo dalgaları"
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "Her cisim sıcaklığına bağlı olarak ışınım yayar; oda sıcaklığındaki ve biraz daha sıcak cisimler en çok kızılötesi yayar.",
+        "Sıcak bölgeler daha çok kızılötesi yayar; kamera bunu algılayıp parlak renklerle gösterir.",
+        "Termal kamera kızılötesi ışınımı algılar."
+      ],
+      "difficulty": 1
+    }
+  ]
+}

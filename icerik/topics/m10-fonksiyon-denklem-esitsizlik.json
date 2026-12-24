@@ -1,0 +1,271 @@
+{
+  "id": "m10-fonksiyon-denklem-esitsizlik",
+  "title": "Fonksiyonlarla Denklem ve Eşitsizlik Problemleri",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Fonksiyonlarla Denklem ve Eşitsizlik Problemleri",
+      "subtitle": "Karesel, karekök ve rasyonel denklemler ile işaret tablosu"
+    },
+    {
+      "type": "imageText",
+      "title": "Grafik üzerinden denklem ve eşitsizlik okuma",
+      "image": "m10-matematik-isaret-tablosu-parabol.png",
+      "body": "*f*(*x*) = *g*(*x*) denkleminin gerçek kökleri, iki fonksiyonun grafiklerinin kesişim noktalarının *x* koordinatlarıdır. *f*(*x*) > *g*(*x*) eşitsizliği ise *f* grafiğinin *g* grafiğinin üstünde kaldığı aralıklardır."
+    },
+    {
+      "type": "formula",
+      "title": "Karesel denklem ve diskriminant",
+      "formula": "*a**x*² + *b**x* + *c* = 0   |   Δ = *b*² − 4*a**c*",
+      "notes": [
+        "Δ > 0 ise iki farklı gerçek kök; Δ = 0 ise çift katlı tek kök; Δ < 0 ise gerçek kök yoktur.",
+        "Karekök ve rasyonel denklemlerde bulunan kökler tanım kümesinde (kök içi ≥ 0, payda ≠ 0) mutlaka sınanır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Çözümlü örnek: karekök denklemi ve yabancı kök",
+      "lead": "√(*x* + 6) = *x* denkleminin gerçek sayılardaki çözüm kümesini bulunuz.",
+      "leadKind": "question",
+      "steps": [
+        "Tanım koşulu: *x* + 6 ≥ 0 ve sağ taraf karekök çıktısı olduğu için *x* ≥ 0 olmalıdır.",
+        "Her iki tarafın karesini alalım: *x* + 6 = *x*² ⇒ *x*² − *x* − 6 = 0.",
+        "Çarpanlara ayıralım: (*x* − 3)(*x* + 2) = 0 ⇒ *x* = 3 veya *x* = −2.",
+        "Sınama: *x* = 3 için √9 = 3 (doğru); *x* = −2 için √4 = 2 ≠ −2 (yabancı kök). Çözüm kümesi: {3}."
+      ]
+    },
+    {
+      "type": "quickCheck",
+      "title": "Hızlı yoklama: parabolün pozitif olduğu aralık",
+      "question": "*f*(*x*) = *x*² − 5*x* + 6 fonksiyonu hangi aralıkta *f*(*x*) < 0 olur?",
+      "options": [
+        "(−∞, 2)",
+        "(2, 3)",
+        "(3, +∞)",
+        "(−3, −2)"
+      ],
+      "answerIndex": 1,
+      "explanation": "Kökler *x* = 2 ve *x* = 3; baş katsayı +1 olduğu için kökler arasında yani (2, 3) aralığında negatiftir."
+    },
+    {
+      "type": "comparison",
+      "title": "Denklem türlerinde kritik denetim",
+      "columns": [
+        "Denklem türü",
+        "Çözüm adımı",
+        "Unutulmaması gereken kontrol"
+      ],
+      "rows": [
+        [
+          "Karesel (*a**x*² + *b**x* + *c* = 0)",
+          "Çarpanlara ayırma veya Δ",
+          "Eşitsizlikte baş katsayı işareti"
+        ],
+        [
+          "Karekök (√*A* = *B*)",
+          "Kare alma",
+          "*A* ≥ 0 ve *B* ≥ 0 (yabancı kök elemesi)"
+        ],
+        [
+          "Rasyonel (*P*/*Q* = 0 veya ≤ 0)",
+          "Pay ve payda kökleri",
+          "Paydayı 0 yapan kök asla dahil edilmez"
+        ]
+      ]
+    },
+    {
+      "type": "claimCheck",
+      "title": "Yanılgı avı: eşitsizlikte payda ile çarpılır mı?",
+      "prompt": "(*x* − 2)/(*x* + 1) ≥ 0 eşitsizliğini çözen iki öğrencinin yaklaşımını değerlendirin.",
+      "items": [
+        {
+          "statement": "Her iki tarafı (*x* + 1) ile çarparsam *x* − 2 ≥ 0 yani *x* ≥ 2 bulurum.",
+          "verdict": "false",
+          "explanation": "(*x* + 1)'in işareti *x*'e göre değişir; negatifken çarpma yön değiştirir. Ayrıca *x* < −1 için de kesir pozitiftir!"
+        },
+        {
+          "statement": "Pay kökü *x* = 2 dahil, payda kökü *x* = −1 hariç alınarak işaret tablosuyla (−∞, −1) ∪ [2, +∞) bulunur.",
+          "verdict": "true",
+          "explanation": "İşaret tablosu hem pozitif hem negatif payda durumlarını eksiksiz yakalar."
+        }
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "Grafik: *f*(*x*) = *x*² − 5*x* + 6 ve *f*(*x*) < 0 aralığı",
+      "graph": {
+        "kind": "line",
+        "xLabel": "x",
+        "yLabel": "f(x)",
+        "series": [
+          {
+            "name": "x² − 5x + 6",
+            "points": [
+              [
+                0,
+                6
+              ],
+              [
+                0.5,
+                3.75
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1.5,
+                0.75
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                2.5,
+                -0.25
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                3.5,
+                0.75
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                5,
+                6
+              ]
+            ]
+          }
+        ],
+        "note": "Grafik x = 2 ile x = 3 arasında x ekseninin altındadır (f(x) < 0)."
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "*f*(*x*) = *g*(*x*) kökleri grafik kesişimleridir; eşitsizliklerde işaret tablosu esastır.",
+        "Kare alma işlemi yabancı kök üretebilir; kökler denklemde denenmelidir.",
+        "Rasyonel eşitsizliklerde payda kökü çözüm kümesine asla dahil edilmez."
+      ]
+    },
+    {
+      "type": "title",
+      "title": "Yazılı Soruları",
+      "subtitle": "Açık uçlu pekiştirme ve değerlendirme soruları"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 1",
+      "difficulty": "standard",
+      "question": "*x*² − 7*x* + 10 ≤ 0 eşitsizliğini sağlayan tam sayıların toplamını bulunuz.",
+      "solution": [
+        "Çarpanlar: (*x* − 2)(*x* − 5) ≤ 0 → kökler 2 ve 5.",
+        "Baş katsayı pozitif olduğundan çözüm aralığı [2, 5]'tir.",
+        "Tam sayılar: 2, 3, 4, 5 → toplam 2 + 3 + 4 + 5 = 14."
+      ],
+      "answer": "14"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 2",
+      "difficulty": "medium",
+      "question": "√(2*x* + 3) = *x* denkleminin çözüm kümesini bulunuz.",
+      "solution": [
+        "Koşul: *x* ≥ 0.",
+        "Kare alalım: 2*x* + 3 = *x*² ⇒ *x*² − 2*x* − 3 = 0 ⇒ (*x* − 3)(*x* + 1) = 0.",
+        "*x* = 3 uygun (√9 = 3), *x* = −1 koşula aykırı (√1 = 1 ≠ −1)."
+      ],
+      "answer": "{3}"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 3",
+      "difficulty": "hard",
+      "question": "(*x*² − 9) / (*x* − 1) ≤ 0 eşitsizliğinin çözüm kümesini bulunuz.",
+      "solution": [
+        "Pay kökleri: *x* = −3 ve *x* = 3 (dahil). Payda kökü: *x* = 1 (hariç).",
+        "İşaret tablosu (+ ile başlar, sağdan sola): (3, +∞) artı, (1, 3) eksi, (−3, 1) artı, (−∞, −3) eksi.",
+        "≤ 0 olan bölgeler: (−∞, −3] ∪ (1, 3]."
+      ],
+      "answer": "(−∞, −3] ∪ (1, 3]"
+    }
+  ],
+  "questions": [
+    {
+      "id": "m10-fonksiyon-denklem-esitsizlik-q1",
+      "kind": "example",
+      "story": "İkinci dereceden eşitsizlik çözülüyor.",
+      "stem": "*x*² − 4 < 0 eşitsizliğini sağlayan kaç tam sayı vardır?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "answerIndex": 2,
+      "explanation": "−2 < *x* < 2 aralığındaki tam sayılar: −1, 0, 1 (3 tane).",
+      "solutionSteps": [
+        "−2 < *x* < 2 aralığındaki tam sayılar: −1, 0, 1 (3 tane)."
+      ]
+    },
+    {
+      "id": "m10-fonksiyon-denklem-esitsizlik-q2",
+      "kind": "example",
+      "story": "Karekök denklemi sınanıyor.",
+      "stem": "√(*x* + 2) = *x* denkleminin çözüm kümesi hangisidir?",
+      "options": [
+        "{−1, 2}",
+        "{2}",
+        "{−1}",
+        "∅"
+      ],
+      "answerIndex": 1,
+      "explanation": "*x*² − *x* − 2 = 0 ⇒ *x* = 2 veya −1; *x* ≥ 0 koşuluyla yalnızca {2}.",
+      "solutionSteps": [
+        "*x*² − *x* − 2 = 0 ⇒ *x* = 2 veya −1; *x* ≥ 0 koşuluyla yalnızca {2}."
+      ]
+    },
+    {
+      "id": "m10-fonksiyon-denklem-esitsizlik-q3",
+      "kind": "example",
+      "story": "Rasyonel eşitsizlik yorumlanıyor.",
+      "stem": "(*x* − 4)/(*x* − 1) ≤ 0 eşitsizliğini sağlayan en küçük tam sayı kaçtır?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answerIndex": 1,
+      "explanation": "Çözüm (1, 4] aralığıdır (1 paydayı sıfır yapar, hariç); en küçük tam sayı 2'dir.",
+      "solutionSteps": [
+        "Çözüm (1, 4] aralığıdır (1 paydayı sıfır yapar, hariç); en küçük tam sayı 2'dir."
+      ]
+    },
+    {
+      "id": "m10-fonksiyon-denklem-esitsizlik-q4",
+      "kind": "example",
+      "story": "Diskriminant koşulu uygulanıyor.",
+      "stem": "*x*² + 4*x* + *m* = 0 denkleminin gerçek kökü olmaması için *m* ne olmalıdır?",
+      "options": [
+        "*m* < 4",
+        "*m* = 4",
+        "*m* > 4",
+        "*m* > 16"
+      ],
+      "answerIndex": 2,
+      "explanation": "Δ = 16 − 4*m* < 0 ⇒ *m* > 4.",
+      "solutionSteps": [
+        "Δ = 16 − 4*m* < 0 ⇒ *m* > 4."
+      ]
+    }
+  ]
+}

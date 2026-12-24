@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 410" width="480" height="410" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="480" height="410" fill="#FFFFFF"/>
+<polygon points="40.0,390.0 380.0,390.0 380.0,50.0" fill="#E3E7EC" stroke="#151B26" stroke-width="4" stroke-linejoin="round"/>
+<path d="M40.0 390.0 L53.5 372.2 L67.0 354.9 L80.5 338.0 L94.0 321.6 L107.5 305.6 L121.0 290.1 L134.5 275.0 L148.0 260.4 L161.5 246.2 L175.0 232.5 L188.5 219.2 L202.0 206.4 L215.5 194.0 L229.0 182.1 L242.5 170.6 L256.0 159.6 L269.5 149.0 L283.0 138.9 L296.5 129.2 L310.0 120.0" fill="none" stroke="#676B71" stroke-width="3" stroke-dasharray="10 8"/>
+<circle cx="40.0" cy="390.0" r="12" fill="#F3D9A4" stroke="#151B26" stroke-width="3"/>
+<line x1="49.0" y1="377.0" x2="111.4" y2="293.8" stroke="#0066E6" stroke-width="6" stroke-linecap="round"/><polygon points="127.0,273.0 121.8,301.6 101.0,286.0" fill="#0066E6"/>
+<text x="44" y="240" font-size="38" text-anchor="start" fill="#0066E6" font-family="Noto Sans, DejaVu Sans, sans-serif"><tspan font-style="italic">v</tspan>₀</text>
+<text x="4" y="370" font-size="38" text-anchor="start" fill="#151B26" font-family="Noto Sans, DejaVu Sans, sans-serif">K</text>
+<circle cx="310.0" cy="117.0" r="12" fill="#F3D9A4" stroke="#151B26" stroke-width="3"/>
+<text x="302.0" y="94.0" font-size="38" text-anchor="end" fill="#151B26" font-family="Noto Sans, DejaVu Sans, sans-serif">L</text>
+<path d="M160.0 390.0 A120 120 0 0 0 124.9 305.1" fill="none" stroke="#151B26" stroke-width="2.5"/>
+<text x="168" y="368" font-size="38" text-anchor="start" fill="#151B26" font-family="Noto Sans, DejaVu Sans, sans-serif">45°</text>
+</svg>

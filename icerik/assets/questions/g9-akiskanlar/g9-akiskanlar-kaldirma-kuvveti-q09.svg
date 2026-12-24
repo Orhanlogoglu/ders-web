@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="560" fill="#FFFFFF"/>
+<line x1="60" y1="30" x2="500" y2="30" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<rect x="223" y="280" width="224" height="197" rx="0" fill="#D3E6F7" stroke="none" stroke-width="0"/>
+<line x1="223" y1="280" x2="447" y2="280" stroke="#4F7FAF" stroke-width="3" stroke-linecap="round"/>
+<path d="M 220 230 L 220 480 L 450 480 L 450 230" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="450,276 560,346 560,368 450,302" fill="#D3E6F7" stroke="#151B26" stroke-width="3" stroke-linejoin="round"/>
+<line x1="335" y1="30" x2="335" y2="55" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<rect x="303" y="55" width="64" height="110" rx="8" fill="#F4F2EC" stroke="#151B26" stroke-width="3"/>
+<line x1="321" y1="73.33333333333333" x2="349" y2="73.33333333333333" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="321" y1="91.66666666666666" x2="349" y2="91.66666666666666" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="321" y1="110.0" x2="349" y2="110.0" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="321" y1="128.33333333333331" x2="349" y2="128.33333333333331" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="321" y1="146.66666666666669" x2="349" y2="146.66666666666669" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<rect x="380" y="76.0" width="110" height="64" rx="8" fill="#FFFFFF" stroke="#4A5464" stroke-width="2.5"/>
+<text x="435" y="122.0" font-size="38" text-anchor="middle" fill="#151B26">3 N</text>
+<line x1="335" y1="165" x2="335" y2="195" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="335" y1="195" x2="335" y2="345" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<rect x="290" y="345" width="90" height="70" rx="0" fill="#7E848C" stroke="#151B26" stroke-width="3"/>
+<path d="M 556 368 Q 580 400 585 470" fill="none" stroke="#4F8FCF" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="523" y="430" width="154" height="47" rx="0" fill="#D3E6F7" stroke="none" stroke-width="0"/>
+<path d="M 520 370 L 520 480 L 680 480 L 680 370" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="600" y="530" font-size="38" text-anchor="middle" fill="#151B26">taşan su: 1,5 N</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 276" width="720" height="276" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="720" height="276" fill="#FFFFFF"/>
+<rect x="10" y="10" width="700" height="64" fill="#EEF2F6"/>
+<text x="135.0" y="54.6" font-size="36" text-anchor="middle" fill="#151B26" font-weight="bold">Parçacık</text>
+<text x="485.0" y="54.6" font-size="36" text-anchor="middle" fill="#151B26" font-weight="bold">De Broglie dalga boyu</text>
+<text x="135.0" y="118.6" font-size="36" text-anchor="middle" fill="#151B26">K</text>
+<text x="485.0" y="118.6" font-size="36" text-anchor="middle" fill="#151B26">0,20 nm</text>
+<text x="135.0" y="182.6" font-size="36" text-anchor="middle" fill="#151B26">L</text>
+<text x="485.0" y="182.6" font-size="36" text-anchor="middle" fill="#151B26">0,50 nm</text>
+<text x="135.0" y="246.6" font-size="36" text-anchor="middle" fill="#151B26">M</text>
+<text x="485.0" y="246.6" font-size="36" text-anchor="middle" fill="#151B26">0,10 nm</text>
+<line x1="10.0" y1="10.0" x2="710.0" y2="10.0" stroke="#151B26" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="10.0" y1="74.0" x2="710.0" y2="74.0" stroke="#151B26" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="10.0" y1="138.0" x2="710.0" y2="138.0" stroke="#151B26" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="10.0" y1="202.0" x2="710.0" y2="202.0" stroke="#151B26" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="10.0" y1="266.0" x2="710.0" y2="266.0" stroke="#151B26" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="10.0" y1="10.0" x2="10.0" y2="266.0" stroke="#151B26" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="260.0" y1="10.0" x2="260.0" y2="266.0" stroke="#151B26" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="710.0" y1="10.0" x2="710.0" y2="266.0" stroke="#151B26" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

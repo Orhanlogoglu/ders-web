@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" width="900" height="540" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="540" fill="#FFFFFF"/>
+<rect x="230.0" y="60.0" width="440.0" height="400.0" rx="0" fill="#F6F3EC" stroke="#4A5464" stroke-width="3" stroke-dasharray="12 8"/>
+<text x="450.0" y="110.0" font-size="36" text-anchor="middle" fill="#4A5464">alan bölgesi</text>
+<path d="M590.0,460.0 L589.8,452.7 L589.2,445.4 L588.3,438.1 L586.9,430.9 L585.2,423.8 L583.1,416.7 L580.7,409.8 L577.9,403.1 L574.7,396.4 L571.2,390.0 L567.4,383.8 L563.3,377.7 L558.8,371.9 L554.0,366.3 L549.0,361.0 L543.7,356.0 L538.1,351.2 L532.3,346.7 L526.2,342.6 L520.0,338.8 L513.6,335.3 L506.9,332.1 L500.2,329.3 L493.3,326.9 L486.2,324.8 L479.1,323.1 L471.9,321.7 L464.6,320.8 L457.3,320.2 L450.0,320.0 L442.7,320.2 L435.4,320.8 L428.1,321.7 L420.9,323.1 L413.8,324.8 L406.7,326.9 L399.8,329.3 L393.1,332.1 L386.4,335.3 L380.0,338.8 L373.8,342.6 L367.7,346.7 L361.9,351.2 L356.3,356.0 L351.0,361.0 L346.0,366.3 L341.2,371.9 L336.7,377.7 L332.6,383.8 L328.8,390.0 L325.3,396.4 L322.1,403.1 L319.3,409.8 L316.9,416.7 L314.8,423.8 L313.1,430.9 L311.7,438.1 L310.8,445.4 L310.2,452.7 L310.0,460.0" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="310.5,460.0 322.5,436.0 298.5,436.0" fill="#151B26" stroke="none" stroke-width="0"/>
+<line x1="590.0" y1="530.0" x2="590.0" y2="485.6" stroke="#0066E6" stroke-width="5" stroke-linecap="round"/>
+<polygon points="590.0,468.0 579.0,490.0 601.0,490.0" fill="#0066E6" stroke="none" stroke-width="0"/>
+<text x="560.0" y="515.0" font-size="40" text-anchor="end" fill="#0066E6"><tspan font-style="italic">v</tspan></text>
+<line x1="310.0" y1="470.0" x2="310.0" y2="514.4" stroke="#0066E6" stroke-width="5" stroke-linecap="round"/>
+<polygon points="310.0,532.0 321.0,510.0 299.0,510.0" fill="#0066E6" stroke="none" stroke-width="0"/>
+<text x="620.0" y="515.0" font-size="36" text-anchor="start" fill="#151B26">proton</text>
+</svg>

@@ -1,0 +1,353 @@
+{
+  "id": "g9-enerji-isil-denge",
+  "title": "Isıl Denge",
+  "reviewed": false,
+  "slides": [
+    {
+      "type": "title",
+      "title": "Isıl Denge",
+      "subtitle": "Sıcaklıklar eşitlenince",
+      "image": "g9-enerji-buzlu-su.jpg"
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: ısı, öz ısı ve ısı sığası",
+      "recallFrom": [
+        "g9-enerji-ic-enerji-isi-ve-sicaklik",
+        "g9-enerji-isi-oz-isi-isi-sigasi"
+      ],
+      "steps": [
+        "Isı kendiliğinden yüksek sıcaklıktaki maddeden düşük sıcaklıktakine akar.",
+        "Isı alan maddenin iç enerjisi artar; ısı veren maddenin iç enerjisi azalır.",
+        "*Q* = *m*·*c*·Δ*T*; Δ*T* = son sıcaklık − ilk sıcaklık.",
+        "Isı sığası *C* = *m*·*c*: aynı maddeden büyük cismin ısı sığası büyüktür."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Isıl denge nedir?",
+      "steps": [
+        "**Isıl denge:** Birbirine ısı aktarabilen cisimlerin sıcaklıkları eşitlenince net ısı akışının durması.",
+        "**Isının yönü:** Sıcak cisim ısı verir, soğuk cisim ısı alır; akış sıcaklıklar eşitlenene kadar sürer.",
+        "**Denge sıcaklığı:** İki cismin ilk sıcaklıkları arasında bir değerdir.",
+        "**Alınan = verilen:** Dışarıyla ısı alışverişi yoksa sıcak cismin verdiği ısı soğuğun aldığına eşittir.",
+        "**Eşit olan sıcaklıktır:** Isıl dengedeki cisimlerin iç enerjileri ve öz ısıları farklı olabilir."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Temas eden iki blok",
+      "steps": [
+        "Isı, sıcak K'den soğuk L'ye geçer.",
+        "Sıcaklıklar 40 °C'de eşitlenir: ısıl denge.",
+        "Isı sığası küçük olanın sıcaklığı daha çok değişir."
+      ],
+      "webScene": {
+        "scene": "touchBlocks",
+        "beats": [
+          {
+            "phase": "temas",
+            "caption": "Isı, sıcak K'den soğuk L'ye geçer."
+          },
+          {
+            "phase": "grafik",
+            "caption": "Sıcaklıklar 40 °C'de eşitlenir: ısıl denge."
+          },
+          {
+            "phase": "neden",
+            "caption": "Isı sığası küçük olanın sıcaklığı daha çok değişir."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Günlük hayatta ısıl denge",
+      "steps": [
+        "**Termometre:** Ölçtüğü maddeyle ısıl dengeye gelince onun sıcaklığını gösterir; bu yüzden biraz beklenir.",
+        "**Buzlu içecek:** İçecek buzlara ısı verir; buz erir, içecek soğur.",
+        "**Çorbadaki kaşık:** Bir süre sonra kaşık çorbayla aynı sıcaklığa gelir.",
+        "**Odadaki eşyalar:** Uzun süre sonra hepsi oda sıcaklığındadır; metal ile tahta da aynı sıcaklıktadır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Sıcak ve soğuk suyu karıştır",
+      "steps": [
+        "Kütleler eşitse denge tam ortadadır.",
+        "Sıcak su çoksa denge sıcağa yaklaşır.",
+        "Soğuk su çoksa denge soğuğa yaklaşır.",
+        "Yağın öz ısısı küçüktür; denge suya yaklaşır."
+      ],
+      "webScene": {
+        "scene": "mixWater",
+        "beats": [
+          {
+            "phase": "esit",
+            "caption": "Kütleler eşitse denge tam ortadadır."
+          },
+          {
+            "phase": "sicak",
+            "caption": "Sıcak su çoksa denge sıcağa yaklaşır."
+          },
+          {
+            "phase": "soguk",
+            "caption": "Soğuk su çoksa denge soğuğa yaklaşır."
+          },
+          {
+            "phase": "yag",
+            "caption": "Yağın öz ısısı küçüktür; denge suya yaklaşır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "formula",
+      "title": "Isıl dengenin matematiksel modeli",
+      "formula": "*Q*_{alınan} = *Q*_{verilen}",
+      "notes": [
+        "*Q*_{alınan}: soğuk maddenin aldığı ısı (cal)",
+        "*Q*_{verilen}: sıcak maddenin verdiği ısı (cal)",
+        "*m*₁·*c*₁·(*T*₁ − *T*) = *m*₂·*c*₂·(*T* − *T*₂)",
+        "*T*: denge sıcaklığı; *T*₁ sıcak, *T*₂ soğuk maddenin ilk sıcaklığı",
+        "Bağıntı, kap yalıtılmışsa, kabın aldığı ısı önemsenmiyorsa ve hâl değişimi yoksa geçerlidir.",
+        "1 cal = 4,2 J"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Denge bir tahterevalli gibi",
+      "steps": [
+        "Kütleler eşitse destek tam ortada durur.",
+        "Kütle 2 kat olunca destek ona yaklaşır."
+      ],
+      "webScene": {
+        "scene": "balancePoint",
+        "beats": [
+          {
+            "phase": "esit",
+            "caption": "Kütleler eşitse destek tam ortada durur."
+          },
+          {
+            "phase": "agir",
+            "caption": "Kütle 2 kat olunca destek ona yaklaşır."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Metal hangisi?",
+      "steps": [
+        "Sıcak metal soğuk suya atılır, denge beklenir.",
+        "Verilen ve alınan ısı eşitlenir, öz ısı bulunur."
+      ],
+      "webScene": {
+        "scene": "unknownMetal",
+        "beats": [
+          {
+            "phase": "at",
+            "caption": "Sıcak metal soğuk suya atılır, denge beklenir."
+          },
+          {
+            "phase": "hesap",
+            "caption": "Verilen ve alınan ısı eşitlenir, öz ısı bulunur."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: hâl değişimi",
+      "recallFrom": [
+        "g9-enerji-hal-degisimi"
+      ],
+      "steps": [
+        "Saf madde hâl değiştirirken sıcaklığı sabit kalır; alınan ısı iç enerjiyi artırır.",
+        "Erime, buharlaşma ve süblimleşmede madde ısı alır; donma, yoğuşma ve kırağılaşmada ısı verir.",
+        "Suyun erime sıcaklığı 0 °C'dir."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Suya buz atınca",
+      "steps": [
+        "Buz bitmezse denge 0 °C'dedir.",
+        "Buz biterse denge 0 °C'nin üstündedir."
+      ],
+      "webScene": {
+        "scene": "iceInWater",
+        "beats": [
+          {
+            "phase": "cok",
+            "caption": "Buz bitmezse denge 0 °C'dedir."
+          },
+          {
+            "phase": "az",
+            "caption": "Buz biterse denge 0 °C'nin üstündedir."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Buzlu suyun hesabı",
+      "steps": [
+        "Önce suyun verebileceği ısı buzu eritmeye yeter mi, bakılır.",
+        "Kalan ısı bütün suyu 7,5 °C'ye çıkarır."
+      ],
+      "webScene": {
+        "scene": "iceMath",
+        "beats": [
+          {
+            "phase": "erit",
+            "caption": "Önce suyun verebileceği ısı buzu eritmeye yeter mi, bakılır."
+          },
+          {
+            "phase": "kalan",
+            "caption": "Kalan ısı bütün suyu 7,5 °C'ye çıkarır."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: dengeyi bul",
+      "lead": "Verilen ısı alınan ısıya eşittir.",
+      "steps": [
+        "**Dengede ne olur?** Doğru yanıtı seçin.",
+        "**Karıştır:** denge sıcaklığını bulun.",
+        "**Banyo suyu:** eklenecek soğuk suyu bulun.",
+        "**Buzla soğut** (ek bilgi): gereken buzu bulun."
+      ],
+      "webSim": {
+        "simulation": "balanceTempGame",
+        "start": {}
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Sıcaklıkları farklı cisimler arasında ısı, sıcaktan soğuğa akar.",
+        "Sıcaklıklar eşitlenince net ısı akışı durur: ısıl denge.",
+        "Isıl dengede eşit olan sıcaklıktır; iç enerjiler ve öz ısılar farklı olabilir.",
+        "Yalıtılmış ortamda *Q*_{alınan} = *Q*_{verilen}.",
+        "Denge sıcaklığı ilk sıcaklıklar arasındadır; ısı sığası büyük olanınkine daha yakındır.",
+        "Termometre, ölçtüğü maddeyle ısıl dengeye gelince doğru değeri gösterir."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "g9-enerji-isil-denge-ornek-1",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Bulut, 30 °C'deki suyla dolu yalıtılmış bir kaba 70 °C'deki demir bir bilye atıyor. Bir süre sonra bilye ile su ısıl dengeye geliyor.",
+      "stem": "Denge sıcaklığı için hangisi kesinlikle doğrudur?",
+      "options": [
+        "Tam olarak 50 °C'dir.",
+        "30 °C ile 70 °C arasındadır.",
+        "100 °C'dir.",
+        "30 °C'dir; bilye suyun sıcaklığına iner, su ısınmaz."
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Isı, sıcak bilyeden soğuk suya akar: bilye soğur, su ısınır.",
+        "Sıcaklıklar eşitlenince akış durur; ortak sıcaklık 30 °C ile 70 °C arasındadır.",
+        "Tam değer kütlelere ve öz ısılara bağlıdır; bunlar verilmediği için 50 °C denemez."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g9-enerji-isil-denge-ornek-2",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Esra, yalıtılmış bir termos bardaktaki 150 g sıcak çaya 20 °C'deki 50 g su ekliyor. Karışımın sıcaklığını 65 °C ölçüyor; çayın öz ısısı suyunkine eşit alınıyor.",
+      "stem": "Çayın ilk sıcaklığı kaç °C'dir?",
+      "options": [
+        "65",
+        "80",
+        "110",
+        "200"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Suyun aldığı ısı: 50·*c*·(65 − 20) = 50·*c*·45",
+        "Çayın verdiği ısı: 150·*c*·(*T*₁ − 65)",
+        "Eşitle: 150·(*T*₁ − 65) = 2250 → *T*₁ − 65 = 15",
+        "*T*₁ = 80 °C"
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "g9-enerji-isil-denge-ornek-3",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Sevgi yalıtılmış bir kapta 80 °C'deki ve 20 °C'deki suları karıştırıp denge sıcaklıklarını not ediyor. 1. deneme: 100 g sıcak + 100 g soğuk su → 50 °C. 2. deneme: 100 g sıcak + 300 g soğuk su → 35 °C. 3. deneme: 300 g sıcak + 100 g soğuk su → 45 °C.",
+      "stem": "Sevgi hangi denemeyi yinelemelidir?",
+      "options": [
+        "1. denemeyi",
+        "2. denemeyi",
+        "3. denemeyi",
+        "Hiçbirini; üç sonuç da tutarlıdır"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "1. deneme: kütleler eşit, denge ilk sıcaklıkların ortalaması: 50 °C. Tutarlı.",
+        "2. deneme: 100·(80 − *T*) = 300·(*T* − 20) → *T* = 35 °C. Tutarlı.",
+        "3. deneme: sıcak su fazla, denge 80 °C'ye yakın olmalı: 300·(80 − *T*) = 100·(*T* − 20) → *T* = 65 °C.",
+        "Ölçülen 45 °C bununla uyuşmaz; 3. deneme yinelenmelidir."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g9-enerji-isil-denge-ornek-4",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Kemal, 40 °C'deki birkaç damla suyun sıcaklığını ölçmek için oda sıcaklığındaki (20 °C) büyük bir cam termometreyi damlalara daldırıyor. Termometre değişmeyi bırakınca 30 °C gösteriyor.",
+      "stem": "Bu ölçüm için hangisi doğrudur?",
+      "options": [
+        "Termometre bozuktur; ısıl dengede termometre suyun ilk sıcaklığını gösterir.",
+        "Isıl denge kurulmamıştır; termometre ile su farklı sıcaklıktadır.",
+        "Termometre suya soğuk vermiştir; suyun sıcaklığı değişmemiştir.",
+        "Isıl denge kurulmuştur; ama su termometreyi ısıtırken soğumuş, okunan değer ilk sıcaklığından düşüktür."
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "Termometre değişmeyi bırakınca su ile ısıl dengededir; ikisi de 30 °C'dedir.",
+        "Su çok az olduğu için termometreyi ısıtırken kendisi de belirgin biçimde soğumuştur.",
+        "Az miktardaki bir maddeyi ölçerken termometrenin ısı sığası küçük olmalıdır."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g9-enerji-isil-denge-ornek-5",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Umay, bir sürahi suya bol buz atıp karıştırıyor. Yarım saat sonra sürahide hâlâ buz parçaları var; ortam deniz seviyesindedir.",
+      "stem": "Sürahide buz varken suyun sıcaklığı için hangisi doğrudur?",
+      "options": [
+        "0 °C'ye iner ve buz bitene kadar orada kalır.",
+        "0 °C'nin altına iner, çünkü buz suya soğuk verir.",
+        "Suyun ilk sıcaklığı ile 0 °C'nin tam ortasında kalır.",
+        "Buz eridikçe yükselir, çünkü eriyen buz suya ısı verir."
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "Su buza ısı verir; buz bu ısıyı alarak erir.",
+        "Eriyen buzun sıcaklığı 0 °C'de sabittir; su 0 °C'ye inince aralarındaki net ısı akışı durur.",
+        "Buz ile su 0 °C'de ısıl dengededir; buz tamamen eriyene kadar sıcaklık 0 °C'de kalır."
+      ],
+      "difficulty": 2
+    }
+  ]
+}

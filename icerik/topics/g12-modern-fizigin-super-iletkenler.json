@@ -1,0 +1,383 @@
+{
+  "id": "g12-modern-fizigin-super-iletkenler",
+  "title": "Süper İletkenler",
+  "reviewed": false,
+  "slides": [
+    {
+      "type": "title",
+      "title": "Süper İletkenler",
+      "subtitle": "Sıfır direnç ve manyetik alanı dışlama",
+      "image": "g12-modern-fizigin-meissner-olayi.jpg"
+    },
+    {
+      "type": "imageText",
+      "title": "Havada duran mıknatıs",
+      "body": "Sıvı azotla soğutulmuş seramik bir diskin üstüne küçük, siyah bir mıknatıs bırakılıyor. Mıknatıs diske değmeden havada asılı kalıyor; itilince dönüyor ama düşmüyor.\n\nDisk ısındıkça mıknatıs yavaşça alçalıyor ve sonunda diske oturuyor.\n\nBu diskte olanları anlamak, MR cihazlarından hızlı trenlere ve parçacık hızlandırıcılarına kadar birçok teknolojinin anahtarıdır."
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: direnç ve sıcaklık",
+      "recallFrom": [
+        "g10-elektrik-ohm-yasasi",
+        "g9-enerji-isi-oz-isi-isi-sigasi"
+      ],
+      "steps": [
+        "Ohm Yasası: *V* = *I*·*R*; direncin birimi ohm (Ω).",
+        "Metal bir telin direnci ısındıkça artar.",
+        "Kelvin ölçeği mutlak sıfırdan (0 K) başlar; bölme aralığı Celsius'unkiyle aynıdır.",
+        "Buz yaklaşık 273 K'de erir, su 373 K'de kaynar."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Bir buluşun öyküsü",
+      "steps": [
+        "**1908:** Heike Kamerlingh Onnes helyumu sıvılaştırdı; yaklaşık 4 K sıcaklığa inmek mümkün oldu.",
+        "**1911:** Onnes, cıvanın direncinin yaklaşık 4 K'de birden sıfıra düştüğünü gördü: süper iletkenlik.",
+        "**1933:** Walther Meissner ve Robert Ochsenfeld, süper iletkenin manyetik alanı içinden dışladığını buldu.",
+        "**1986–1987:** seramik süper iletkenler bulundu; bazılarının kritik sıcaklığı sıvı azotun 77 K'inin üstündedir."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Direnç birden sıfıra düşer",
+      "steps": [
+        "Metal soğudukça direnci azalır ama sıfır olmaz.",
+        "Süper iletkenin direnci kritik sıcaklıkta birden sıfır olur."
+      ],
+      "webScene": {
+        "scene": "zeroResist",
+        "beats": [
+          {
+            "phase": "metal",
+            "caption": "Metal soğudukça direnci azalır ama sıfır olmaz."
+          },
+          {
+            "phase": "super",
+            "caption": "Süper iletkenin direnci kritik sıcaklıkta birden sıfır olur."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Kalıcı akım",
+      "steps": [
+        "Bakır halkada pil çıkarılınca akım hemen biter.",
+        "Süper iletken halkada akım azalmadan sürer."
+      ],
+      "webScene": {
+        "scene": "persistentCurrent",
+        "beats": [
+          {
+            "phase": "metal",
+            "caption": "Bakır halkada pil çıkarılınca akım hemen biter."
+          },
+          {
+            "phase": "super",
+            "caption": "Süper iletken halkada akım azalmadan sürer."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "formula",
+      "title": "Kelvin ve Celsius",
+      "formula": "*T* = *t* + 273",
+      "notes": [
+        "*T*: kelvin (K) cinsinden sıcaklık, *t*: °C cinsinden sıcaklık",
+        "Sıvı helyum: 4 K = −269 °C",
+        "Sıvı azot: 77 K = −196 °C",
+        "Kritik sıcaklığı 77 K'den büyük olan maddeleri soğutmak için ucuz olan sıvı azot yeter."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: manyetik alan",
+      "recallFrom": [
+        "g11-elektrik-manyetik-alan-ve-manyetik-kuvvet"
+      ],
+      "steps": [
+        "Aynı kutuplar iter, zıt kutuplar çeker.",
+        "Alan çizgileri dışarıda N'den çıkar, S'ye girer; sık oldukları yerde alan büyüktür.",
+        "Akım geçen tel çevresinde manyetik alan oluşturur; akım makarası çubuk mıknatıs gibi davranır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Meissner olayı",
+      "steps": [
+        "Kritik sıcaklığın üstünde manyetik alan maddenin içinden geçer.",
+        "Kritik sıcaklığın altında madde manyetik alanı dışlar.",
+        "Süper iletken mıknatısı iter; mıknatıs havada asılı kalır."
+      ],
+      "webScene": {
+        "scene": "meissnerEffect",
+        "beats": [
+          {
+            "phase": "ilik",
+            "caption": "Kritik sıcaklığın üstünde manyetik alan maddenin içinden geçer."
+          },
+          {
+            "phase": "soguk",
+            "caption": "Kritik sıcaklığın altında madde manyetik alanı dışlar."
+          },
+          {
+            "phase": "asili",
+            "caption": "Süper iletken mıknatısı iter; mıknatıs havada asılı kalır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Manyetik kaldırmalı tren (maglev)",
+      "steps": [
+        "Mıknatıslar treni yoldan kaldırır, tekerlek sürtünmesi kalkar.",
+        "Yoldaki bobinlerin kutupları değişerek treni ileri taşır."
+      ],
+      "webScene": {
+        "scene": "maglevTrain",
+        "beats": [
+          {
+            "phase": "kaldir",
+            "caption": "Mıknatıslar treni yoldan kaldırır, tekerlek sürtünmesi kalkar."
+          },
+          {
+            "phase": "it",
+            "caption": "Yoldaki bobinlerin kutupları değişerek treni ileri taşır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "imageText",
+      "title": "Gerçek bir deneme treni",
+      "image": "g12-modern-fizigin-maglev-tren.jpg",
+      "body": "Fotoğraftaki deneme treninde süper iletken mıknatıslar ile U biçimli kılavuz yolun duvarlarındaki bobinler arasındaki manyetik kuvvetler, belli bir süratten sonra treni yoldan yukarıda tutar: tekerlek sürtünmesi kalkar.\n\nKılavuz yoldaki bobinlerin kutupları sırayla değiştirilir: trenin önündeki kutuplar çeker, arkasındakiler iter; tren ileri doğru sürülür.\n\nSürtünme olmadığı için tren çok yüksek süratlere çıkabilir; süratin önündeki başlıca engel hava direncidir."
+    },
+    {
+      "type": "steps",
+      "title": "Süper iletkenler nerede kullanılır?",
+      "steps": [
+        "MR cihazında güçlü manyetik alan üretir.",
+        "Süper iletken kabloda enerji kaybı olmaz."
+      ],
+      "webScene": {
+        "scene": "superUses",
+        "beats": [
+          {
+            "phase": "mr",
+            "caption": "MR cihazında güçlü manyetik alan üretir."
+          },
+          {
+            "phase": "kablo",
+            "caption": "Süper iletken kabloda enerji kaybı olmaz."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Parçacık hızlandırıcıları: CERN",
+      "steps": [
+        "Süper iletken mıknatıslar hızlı parçacıkları halkada tutar."
+      ],
+      "webScene": {
+        "scene": "superUses",
+        "beats": [
+          {
+            "phase": "halka",
+            "caption": "Süper iletken mıknatıslar hızlı parçacıkları halkada tutar."
+          }
+        ],
+        "start": {}
+      },
+      "enrichment": true
+    },
+    {
+      "type": "steps",
+      "title": "Sınırlar ve gelecek",
+      "steps": [
+        "**Soğutma:** bilinen süper iletkenler ancak çok düşük sıcaklıkta çalışır; soğutma pahalı ve enerji ister.",
+        "**Malzeme:** seramik süper iletkenler kırılgandır; bunlardan uzun ve esnek tel yapmak zordur.",
+        "**Hedef:** oda sıcaklığında ve normal basınçta çalışan bir süper iletken bulmak bilimin büyük hedeflerindendir.",
+        "**Getirisi:** böyle bir malzeme kayıpsız enerji iletimini ve ucuz manyetik kaldırmayı mümkün kılardı."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: sıfır direnç",
+      "lead": "Hesapla, soğut, karşılaştır.",
+      "steps": [
+        "**Hangisi?** Süper iletkenin davranışını seçin.",
+        "**Soğut:** maddeyi kritik sıcaklığına getirin.",
+        "**Kaybı bul:** bakır kablonun yerine süper iletken kablo koyun."
+      ],
+      "webSim": {
+        "simulation": "superGame",
+        "start": {}
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Süper iletkenin direnci kritik sıcaklığın (*T*ₖ) altında tam sıfırdır; akım ısı kaybı olmadan geçer.",
+        "Süper iletken manyetik alanı içinden dışlar (Meissner olayı); mıknatıs üstünde havada asılı kalır.",
+        "Kritik sıcaklıklar çok düşüktür: sıvı helyum (4 K) ya da sıvı azot (77 K) ile soğutulur; *T* = *t* + 273.",
+        "MR, parçacık hızlandırıcıları ve hızlı trenler süper iletken bobinlerin güçlü manyetik alanını kullanır.",
+        "Hızlı trende manyetik kaldırma sürtünmeyi ortadan kaldırır; hızlandırıcıda manyetik alan parçacıkların yolunu büker."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "g12-modern-fizigin-super-iletkenler-ornek-1",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Burcu, bir süper iletken maddenin kritik sıcaklığının 35 K olduğunu okuyor. Bu sıcaklığı Celsius ölçeğiyle ifade etmek istiyor.",
+      "stem": "Maddenin kritik sıcaklığı kaç °C'dir?",
+      "options": [
+        "−308",
+        "−273",
+        "−238",
+        "238"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "*T* = *t* + 273 bağıntısından *t* = *T* − 273",
+        "*t* = 35 − 273 = −238",
+        "Kritik sıcaklık −238 °C'dir. −273 °C mutlak sıfırdır; eksi işaretini unutan 238 bulur."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g12-modern-fizigin-super-iletkenler-ornek-2",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Cem, bir laboratuvarda bir tel örneğinin direncinin sıcaklıkla değişimini gösteren grafiği inceliyor. Laboratuvarda soğutucu olarak yalnızca sıvı azot (77 K) var.",
+      "stem": "Tel sıvı azotla 77 K'e kadar soğutulursa aşağıdakilerden hangisi doğru olur?",
+      "options": [
+        "Direnci sıfır olur; sıvı azot her maddeyi süper iletken yapacak kadar soğuktur.",
+        "Direnci sıfır olur; çünkü 77 K telin kritik sıcaklığından büyüktür.",
+        "Direnci sonsuz büyük olur; tel yalıtkan hâle gelir.",
+        "Direnci sıfır olmaz; 77 K telin kritik sıcaklığının üstündedir."
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "Grafikte direnç 18 K'in altında sıfırdır: telin kritik sıcaklığı 18 K'dir.",
+        "Süper iletken olması için tel 18 K'in altına soğutulmalıdır.",
+        "77 K bundan yüksektir; grafikte 77 K'de direnç yaklaşık 0,46 Ω'dur, sıfır değildir.",
+        "Bu tel için sıvı helyum (yaklaşık 4 K) gerekir."
+      ],
+      "difficulty": 2,
+      "graph": {
+        "kind": "line",
+        "xLabel": "Sıcaklık (K)",
+        "yLabel": "Direnç (Ω)",
+        "series": [
+          {
+            "name": "Tel",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                18,
+                0
+              ],
+              [
+                18,
+                0.4
+              ],
+              [
+                77,
+                0.46
+              ],
+              [
+                140,
+                0.53
+              ],
+              [
+                200,
+                0.6
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false,
+        "xStep": 20,
+        "yStep": 0.1,
+        "note": "Örnek veri (gerçek ölçüm değildir)."
+      }
+    },
+    {
+      "id": "g12-modern-fizigin-super-iletkenler-ornek-3",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Feyza, bir parçacık hızlandırıcısında protonlar her turda biraz daha hızlandırılırken halkanın çevresindeki süper iletken mıknatısların akımının da adım adım artırıldığını öğreniyor. Halkanın yarıçapı ise hiç değişmiyor.",
+      "stem": "Mıknatısların akımının artırılmasının nedeni aşağıdakilerden hangisidir?",
+      "options": [
+        "Hızlanan protonları aynı halka üzerinde tutmak için daha güçlü manyetik alan gerekir.",
+        "Protonları hızlandıran manyetik alandır; alan güçlendikçe protonlar hızlanır.",
+        "Süper iletkenin direnci akım arttıkça azalır; enerji kaybı küçülür.",
+        "Akım artınca bobinler soğur ve kritik sıcaklığın altında kalır."
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "Manyetik kuvvet protonun hızının büyüklüğünü değil yönünü değiştirir; protonu halka üzerinde tutar.",
+        "Proton hızlandıkça yolunu aynı yarıçapta bükmek için daha büyük manyetik kuvvet, yani daha güçlü manyetik alan gerekir.",
+        "Daha güçlü alan için bobin akımı artırılır. Protonları hızlandıran elektrik alandır; süper iletkenin direnci zaten sıfırdır."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g12-modern-fizigin-super-iletkenler-ornek-4",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Bir şehirde iki trafo merkezi arasındaki 0,2 Ω dirençli bakır kablo 500 A akım taşıyor. Kablo, aynı akımı taşıyan süper iletken bir kabloyla değiştiriliyor; yeni kablonun soğutma sistemi 10 kW güç harcıyor.",
+      "stem": "Değişiklikten sonra kaybedilen güçteki azalma kaç kW'tır?",
+      "options": [
+        "10",
+        "40",
+        "50",
+        "60"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Bakır kabloda ısıya dönüşen güç: *P* = *I*²·*R* = (500 A)² · 0,2 Ω",
+        "*P* = 250 000 · 0,2 = 50 000 W = 50 kW",
+        "Süper iletken kabloda *R* = 0 olduğundan ısı kaybı yoktur; yalnızca soğutma 10 kW harcar.",
+        "Azalma: 50 kW − 10 kW = 40 kW. Soğutmayı unutan 50, soğutmayı ekleyen 60 bulur."
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "g12-modern-fizigin-super-iletkenler-ornek-5",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Gökçe, MR cihazlarındaki süper iletken bobinlerin sıvı helyumla soğutulduğunu öğreniyor. Bir arıza sonucu soğutma durursa bobinlerin sıcaklığının kritik sıcaklığın üstüne çıkabileceğini okuyor.",
+      "stem": "Bobinlerin sıcaklığı kritik sıcaklığın üstüne çıkarsa ne olur?",
+      "options": [
+        "Bobinlerin direnci sıfır kalır; manyetik alan değişmez.",
+        "Bobinler manyetik alanı daha güçlü dışlar; alan artar.",
+        "Bobinler yalıtkan olur; akım aynı kalır ama ısı oluşmaz.",
+        "Bobinler direnç kazanır; büyük akımın enerjisi ısıya dönüşür ve manyetik alan hızla zayıflar."
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "Kritik sıcaklığın üstünde madde süper iletkenliğini kaybeder; direnci sıfırdan büyük olur.",
+        "Bobinlerdeki çok büyük akım dirençli telde ısı üretir; enerji ısıya dönüşür, akım ve manyetik alan hızla azalır.",
+        "Bu yüzden MR cihazlarında soğutma sistemi sürekli denetlenir."
+      ],
+      "difficulty": 2
+    }
+  ]
+}

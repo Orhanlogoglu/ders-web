@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 890 410" width="890" height="410" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="890" height="410" fill="#FFFFFF"/>
+<line x1="270" y1="190" x2="270" y2="50" stroke="#DCD7CB" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 6"/>
+<text x="270" y="234" font-size="32" text-anchor="middle" fill="#151B26"></text>
+<line x1="420" y1="190" x2="420" y2="50" stroke="#DCD7CB" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 6"/>
+<text x="420" y="234" font-size="32" text-anchor="middle" fill="#151B26"></text>
+<line x1="570" y1="190" x2="570" y2="50" stroke="#DCD7CB" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 6"/>
+<text x="570" y="234" font-size="32" text-anchor="middle" fill="#151B26"></text>
+<line x1="720" y1="190" x2="720" y2="50" stroke="#DCD7CB" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 6"/>
+<text x="720" y="234" font-size="32" text-anchor="middle" fill="#151B26"></text>
+<line x1="120" y1="70" x2="760" y2="70" stroke="#DCD7CB" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 6"/>
+<text x="106" y="81" font-size="32" text-anchor="end" fill="#151B26"><tspan>12</tspan></text>
+<line x1="120" y1="310" x2="760" y2="310" stroke="#DCD7CB" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 6"/>
+<text x="106" y="321" font-size="32" text-anchor="end" fill="#151B26"><tspan>−12</tspan></text>
+<line x1="120" y1="340" x2="120" y2="38" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<polygon points="120,22 111,44 129,44" fill="#151B26" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<line x1="120" y1="190" x2="772" y2="190" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<polygon points="788,190 766,181 766,199" fill="#151B26" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="146" y="42" font-size="34" text-anchor="start" fill="#151B26"><tspan font-style="italic">ε</tspan><tspan> (V)</tspan></text>
+<text x="798" y="202" font-size="34" text-anchor="start" fill="#151B26"><tspan font-style="italic">t</tspan><tspan> (s)</tspan></text>
+<path d="M120,190 L123.75,185.29 L127.5,180.58 L131.25,175.9 L135,171.23 L138.75,166.59 L142.5,161.99 L146.25,157.43 L150,152.92 L153.75,148.47 L157.5,144.08 L161.25,139.76 L165,135.52 L168.75,131.37 L172.5,127.3 L176.25,123.33 L180,119.47 L183.75,115.71 L187.5,112.07 L191.25,108.54 L195,105.15 L198.75,101.88 L202.5,98.75 L206.25,95.76 L210,92.92 L213.75,90.22 L217.5,87.68 L221.25,85.3 L225,83.08 L228.75,81.02 L232.5,79.13 L236.25,77.42 L240,75.87 L243.75,74.51 L247.5,73.32 L251.25,72.31 L255,71.48 L258.75,70.83 L262.5,70.37 L266.25,70.09 L270,70 L273.75,70.09 L277.5,70.37 L281.25,70.83 L285,71.48 L288.75,72.31 L292.5,73.32 L296.25,74.51 L300,75.87 L303.75,77.42 L307.5,79.13 L311.25,81.02 L315,83.08 L318.75,85.3 L322.5,87.68 L326.25,90.22 L330,92.92 L333.75,95.76 L337.5,98.75 L341.25,101.88 L345,105.15 L348.75,108.54 L352.5,112.07 L356.25,115.71 L360,119.47 L363.75,123.33 L367.5,127.3 L371.25,131.37 L375,135.52 L378.75,139.76 L382.5,144.08 L386.25,148.47 L390,152.92 L393.75,157.43 L397.5,161.99 L401.25,166.59 L405,171.23 L408.75,175.9 L412.5,180.58 L416.25,185.29 L420,190 L423.75,194.71 L427.5,199.42 L431.25,204.1 L435,208.77 L438.75,213.41 L442.5,218.01 L446.25,222.57 L450,227.08 L453.75,231.53 L457.5,235.92 L461.25,240.24 L465,244.48 L468.75,248.63 L472.5,252.7 L476.25,256.67 L480,260.53 L483.75,264.29 L487.5,267.93 L491.25,271.46 L495,274.85 L498.75,278.12 L502.5,281.25 L506.25,284.24 L510,287.08 L513.75,289.78 L517.5,292.32 L521.25,294.7 L525,296.92 L528.75,298.98 L532.5,300.87 L536.25,302.58 L540,304.13 L543.75,305.49 L547.5,306.68 L551.25,307.69 L555,308.52 L558.75,309.17 L562.5,309.63 L566.25,309.91 L570,310 L573.75,309.91 L577.5,309.63 L581.25,309.17 L585,308.52 L588.75,307.69 L592.5,306.68 L596.25,305.49 L600,304.13 L603.75,302.58 L607.5,300.87 L611.25,298.98 L615,296.92 L618.75,294.7 L622.5,292.32 L626.25,289.78 L630,287.08 L633.75,284.24 L637.5,281.25 L641.25,278.12 L645,274.85 L648.75,271.46 L652.5,267.93 L656.25,264.29 L660,260.53 L663.75,256.67 L667.5,252.7 L671.25,248.63 L675,244.48 L678.75,240.24 L682.5,235.92 L686.25,231.53 L690,227.08 L693.75,222.57 L697.5,218.01 L701.25,213.41 L705,208.77 L708.75,204.1 L712.5,199.42 L716.25,194.71 L720,190" fill="none" stroke="#151B26" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="270" y="368" font-size="32" text-anchor="middle" fill="#151B26"><tspan>0,01</tspan></text>
+<text x="420" y="368" font-size="32" text-anchor="middle" fill="#151B26"><tspan>0,02</tspan></text>
+<text x="570" y="368" font-size="32" text-anchor="middle" fill="#151B26"><tspan>0,03</tspan></text>
+<text x="720" y="368" font-size="32" text-anchor="middle" fill="#151B26"><tspan>0,04</tspan></text>
+</svg>

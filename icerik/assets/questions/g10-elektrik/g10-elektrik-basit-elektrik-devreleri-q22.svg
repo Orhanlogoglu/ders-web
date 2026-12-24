@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 828 368" width="828" height="368" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="828" height="368" fill="#FFFFFF"/>
+<rect x="4" y="4" width="820" height="360" fill="none" stroke="#151B26" stroke-width="3"/>
+<line x1="144" y1="4" x2="144" y2="364" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="374" y1="4" x2="374" y2="364" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="594" y1="4" x2="594" y2="364" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="4" y1="76" x2="824" y2="76" stroke="#151B26" stroke-width="3" stroke-linecap="butt"/>
+<line x1="4" y1="148" x2="824" y2="148" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="4" y1="220" x2="824" y2="220" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="4" y1="292" x2="824" y2="292" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<text x="74" y="53" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">Devre</text>
+<text x="259" y="53" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">Anahtar</text>
+<text x="484" y="53" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">Tel</text>
+<text x="709" y="53" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">Lamba</text>
+<text x="74" y="125" font-size="36" text-anchor="middle" fill="#151B26">I</text>
+<text x="259" y="125" font-size="36" text-anchor="middle" fill="#151B26">kapalı</text>
+<text x="484" y="125" font-size="36" text-anchor="middle" fill="#151B26">sağlam</text>
+<text x="709" y="125" font-size="36" text-anchor="middle" fill="#151B26">sağlam</text>
+<text x="74" y="197" font-size="36" text-anchor="middle" fill="#151B26">II</text>
+<text x="259" y="197" font-size="36" text-anchor="middle" fill="#151B26">açık</text>
+<text x="484" y="197" font-size="36" text-anchor="middle" fill="#151B26">sağlam</text>
+<text x="709" y="197" font-size="36" text-anchor="middle" fill="#151B26">sağlam</text>
+<text x="74" y="269" font-size="36" text-anchor="middle" fill="#151B26">III</text>
+<text x="259" y="269" font-size="36" text-anchor="middle" fill="#151B26">kapalı</text>
+<text x="484" y="269" font-size="36" text-anchor="middle" fill="#151B26">kopuk</text>
+<text x="709" y="269" font-size="36" text-anchor="middle" fill="#151B26">sağlam</text>
+<text x="74" y="341" font-size="36" text-anchor="middle" fill="#151B26">IV</text>
+<text x="259" y="341" font-size="36" text-anchor="middle" fill="#151B26">kapalı</text>
+<text x="484" y="341" font-size="36" text-anchor="middle" fill="#151B26">sağlam</text>
+<text x="709" y="341" font-size="36" text-anchor="middle" fill="#151B26">kopuk</text>
+</svg>

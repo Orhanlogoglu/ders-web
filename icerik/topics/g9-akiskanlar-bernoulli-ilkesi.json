@@ -1,0 +1,408 @@
+{
+  "id": "g9-akiskanlar-bernoulli-ilkesi",
+  "title": "Bernoulli İlkesi",
+  "reviewed": false,
+  "exemptions": {
+    "formula": "Programda (FİZ.9.3.7) Bernoulli ilkesine ilişkin genellemenin kavramsal olarak verileceği ve matematiksel modelden kaçınılacağı belirtilir.",
+    "graph": "Programda (FİZ.9.3.7) ilke gösteri deneyleri ve görsel içeriklerle kavramsal olarak işlenir; matematiksel modelden kaçınıldığı için grafik etkinliği yoktur."
+  },
+  "slides": [
+    {
+      "type": "title",
+      "title": "Bernoulli İlkesi",
+      "subtitle": "Hızlanan akışkanın basıncı düşer",
+      "image": "g9-akiskanlar-yelkenli.jpg"
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: akışkanlar ve basınç",
+      "recallFrom": [
+        "g9-akiskanlar-basinc",
+        "g9-akiskanlar-acik-hava-basinci"
+      ],
+      "steps": [
+        "Akışkan, akabilen maddedir; sıvılar ve gazlar akışkandır.",
+        "Basınç, birim yüzeye dik olarak etki eden kuvvettir: *P* = *F* / *A*.",
+        "Açık hava basıncı hava katmanının ağırlığından doğar ve her yönde etki eder.",
+        "Hava, yüksek basınç alanından alçak basınç alanına doğru hareket eder."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Havada asılı top",
+      "steps": [
+        "Hava akımı topun ağırlığını dengeler.",
+        "Akımın içinde basınç küçüktür; dıştaki basınç topu akıma geri iter."
+      ],
+      "webScene": {
+        "scene": "ballJet",
+        "beats": [
+          {
+            "phase": "asili",
+            "caption": "Hava akımı topun ağırlığını dengeler."
+          },
+          {
+            "phase": "yana",
+            "caption": "Akımın içinde basınç küçüktür; dıştaki basınç topu akıma geri iter."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Borudan akan su",
+      "steps": [
+        "Su dururken üç tüpte de düzey aynıdır.",
+        "Dar yerde su hızlanır, basıncı düşer.",
+        "Akış artınca düzey farkı büyür."
+      ],
+      "webScene": {
+        "scene": "pipeFlow",
+        "beats": [
+          {
+            "phase": "durgun",
+            "caption": "Su dururken üç tüpte de düzey aynıdır."
+          },
+          {
+            "phase": "akis",
+            "caption": "Dar yerde su hızlanır, basıncı düşer."
+          },
+          {
+            "phase": "hizli",
+            "caption": "Akış artınca düzey farkı büyür."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Bernoulli ilkesi",
+      "steps": [
+        "**Bernoulli ilkesi:** Akışkanın sürati büyük olduğu yerde basıncı küçük, sürati küçük olduğu yerde basıncı büyüktür.",
+        "**Akışkan:** İlke hem sıvılar hem de gazlar için geçerlidir.",
+        "**Kesit:** Borunun daraldığı yerde akışkan hızlanır, basıncı azalır.",
+        "**Kuvvet:** Basınç farkı, cismi basıncın büyük olduğu yerden küçük olduğu yere doğru iter.",
+        "**Adı:** İlke, 1738'de yayımlanan Hydrodynamica kitabının yazarı Daniel Bernoulli'nin adını taşır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Hortumun ucunu daraltınca",
+      "steps": [
+        "2 cm² uçtan saniyede 400 cm³ su çıkar.",
+        "Aynı su 1 cm² uçtan 2 kat hızlı çıkar, uzağa gider."
+      ],
+      "webScene": {
+        "scene": "narrowHose",
+        "beats": [
+          {
+            "phase": "genis",
+            "caption": "2 cm² uçtan saniyede 400 cm³ su çıkar."
+          },
+          {
+            "phase": "dar",
+            "caption": "Aynı su 1 cm² uçtan 2 kat hızlı çıkar, uzağa gider."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Fırtınada çatı",
+      "steps": [
+        "Rüzgâr yokken iç ve dış basınç dengededir.",
+        "Üstte hızlı akan havanın basıncı küçülür; içteki basınç çatıyı yukarı iter."
+      ],
+      "webScene": {
+        "scene": "roofWind",
+        "beats": [
+          {
+            "phase": "durgun",
+            "caption": "Rüzgâr yokken iç ve dış basınç dengededir."
+          },
+          {
+            "phase": "firtina",
+            "caption": "Üstte hızlı akan havanın basıncı küçülür; içteki basınç çatıyı yukarı iter."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "imageText",
+      "title": "Fırtınada çatılar neden uçar?",
+      "image": "g9-akiskanlar-catisi-ucmus-ev.jpg",
+      "body": "Fırtına ya da hortumda çatının üstünden hava çok hızlı akar; çatının üstündeki basınç azalır.\n\nEvin içindeki durgun havanın basıncı daha büyük kalır; bu basınç farkı çatıyı yukarı iter.\n\nFotoğraftaki ev 2021'de ABD'de (Teksas) bir hortumda çatısını ve bazı dış duvarlarını kaybetti. Çatıların duvarlara sağlam bağlanması bu yüzden önemlidir."
+    },
+    {
+      "type": "steps",
+      "title": "Kâğıt, tren ve perde",
+      "steps": [
+        "Aralarına üflenen kâğıtlar birbirine yaklaşır.",
+        "Hızlı trenin yanında basınç düşer: sarı çizginin gerisinde bekleriz.",
+        "Rüzgâr duvar boyunca eserken perde dışarı savrulur."
+      ],
+      "webScene": {
+        "scene": "sideWind",
+        "beats": [
+          {
+            "phase": "kagit",
+            "caption": "Aralarına üflenen kâğıtlar birbirine yaklaşır."
+          },
+          {
+            "phase": "tren",
+            "caption": "Hızlı trenin yanında basınç düşer: sarı çizginin gerisinde bekleriz."
+          },
+          {
+            "phase": "perde",
+            "caption": "Rüzgâr duvar boyunca eserken perde dışarı savrulur."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Püskürtücü, yelkenli, yarış arabası",
+      "steps": [
+        "Hızlı hava basıncı düşürür, sıvı yükselir ve püskürür.",
+        "Yelkenin iki yüzündeki basınç farkı tekneyi iter.",
+        "Üstteki büyük basınç arabayı yola bastırır."
+      ],
+      "webScene": {
+        "scene": "bernoulliUses",
+        "beats": [
+          {
+            "phase": "puskurt",
+            "caption": "Hızlı hava basıncı düşürür, sıvı yükselir ve püskürür."
+          },
+          {
+            "phase": "yelken",
+            "caption": "Yelkenin iki yüzündeki basınç farkı tekneyi iter."
+          },
+          {
+            "phase": "yaris",
+            "caption": "Üstteki büyük basınç arabayı yola bastırır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Amacına göre sınıflayalım",
+      "steps": [
+        "**Havalanma sağlamak:** Uçak kanadı, helikopter pervanesi.",
+        "**Havalanmayı önlemek:** Yarış arabasının rüzgârlığı; aracı yola bastırır.",
+        "**Yön değiştirmek:** Yelkenlinin yelkeni, uçağın kanatçıkları.",
+        "**Sıvıyı yükseltmek ve püskürtmek:** Parfüm puarı, flit pompası, boya tabancası.",
+        "**Ortak nokta:** Hepsinde sürat farkı basınç farkı, basınç farkı da kuvvet oluşturur."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Uçak kanadı",
+      "steps": [
+        "Hava kanadın üstünden daha hızlı akar.",
+        "Alttaki büyük basınç kanadı yukarı iter.",
+        "Kanat havayı aşağı yönlendirir, hava da kanadı yukarı iter."
+      ],
+      "webScene": {
+        "scene": "wingFlow",
+        "beats": [
+          {
+            "phase": "akis",
+            "caption": "Hava kanadın üstünden daha hızlı akar."
+          },
+          {
+            "phase": "basinc",
+            "caption": "Alttaki büyük basınç kanadı yukarı iter."
+          },
+          {
+            "phase": "sapma",
+            "caption": "Kanat havayı aşağı yönlendirir, hava da kanadı yukarı iter."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Kanatçık ve pervane",
+      "steps": [
+        "Kanatçık eğilince taşıma kuvveti artar.",
+        "Helikopter pervanesi dönen bir kanattır."
+      ],
+      "webScene": {
+        "scene": "flapRotor",
+        "beats": [
+          {
+            "phase": "kanatcik",
+            "caption": "Kanatçık eğilince taşıma kuvveti artar."
+          },
+          {
+            "phase": "pervane",
+            "caption": "Helikopter pervanesi dönen bir kanattır."
+          }
+        ],
+        "start": {}
+      },
+      "enrichment": true
+    },
+    {
+      "type": "steps",
+      "title": "Falsolu top neden kıvrılır?",
+      "steps": [
+        "Dönmeyen topun iki yanında basınçlar eşittir.",
+        "Dönen top bir yanda havayı hızlandırır; basınç farkı yolunu kıvırır."
+      ],
+      "webScene": {
+        "scene": "spinningBall",
+        "beats": [
+          {
+            "phase": "duz",
+            "caption": "Dönmeyen topun iki yanında basınçlar eşittir."
+          },
+          {
+            "phase": "falso",
+            "caption": "Dönen top bir yanda havayı hızlandırır; basınç farkı yolunu kıvırır."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: akışı yönet",
+      "lead": "Hız ve basıncı birlikte düşün.",
+      "steps": [
+        "**Ne olur?** Doğru yanıtı seçin.",
+        "**Dar boru** (ek bilgi): suyun süratini bulun.",
+        "**Saksıyı sula** (ek bilgi): hortumun ucunu ayarlayın."
+      ],
+      "webSim": {
+        "simulation": "bernoulliGame",
+        "start": {}
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Akışkan dar kesitten geçerken hızlanır.",
+        "Bernoulli ilkesi: akışkanın hızlandığı yerde basıncı azalır.",
+        "İlke sıvılar ve gazlar için geçerlidir.",
+        "Basınç farkı cismi büyük basınçtan küçük basınca doğru iter: çatı uçar, top akımda kalır.",
+        "Uygulamalar amaçlarına göre sınıflanır: havalanma sağlama, havalanmayı önleme, yön değiştirme, püskürtme.",
+        "Uçaklar yalnızca Bernoulli ilkesiyle uçmaz; kanat havayı aşağı doğru da yönlendirir."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "g9-akiskanlar-bernoulli-ilkesi-ornek-1",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Işıl, iki boş içecek kutusunu düz bir masaya, aralarında 2 cm boşluk kalacak biçimde yan yana diziyor. Sonra bir pipetle iki kutunun arasındaki boşluğa güçlüce üflüyor.",
+      "stem": "Işıl üflerken kutular nasıl hareket eder?",
+      "options": [
+        "Birbirine yaklaşır.",
+        "Birbirinden uzaklaşır.",
+        "Yerinden kımıldamaz.",
+        "Biri yaklaşır, öbürü uzaklaşır."
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "Kutuların arasındaki hava hızlanır; orada basınç küçülür.",
+        "Kutuların dış yanlarındaki durgun havanın basıncı büyük kalır.",
+        "Basınç farkı kutuları içeri, yani birbirine doğru iter."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g9-akiskanlar-bernoulli-ilkesi-ornek-2",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Mete, rüzgârlı bir günde açık şemsiyesiyle yürürken şemsiyenin yukarı doğru çekildiğini hissediyor. Rüzgâr şemsiyenin kubbeli üst yüzeyinin üstünden hızla akıyor.",
+      "stem": "Şemsiyenin yukarı doğru çekilmesinin nedeni aşağıdakilerden hangisidir?",
+      "options": [
+        "Rüzgârlı havada şemsiyenin ağırlığı azalır.",
+        "Şemsiyenin üstünden hızla akan havanın basıncı, altındaki havanın basıncından küçüktür.",
+        "Hızlı akan hava şemsiyeyi yukarı doğru emer.",
+        "Şemsiyenin altındaki havanın basıncı, üstündekinden küçüktür."
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Hızlı akan havanın basıncı küçüktür: şemsiyenin üstünde basınç küçülür.",
+        "Altta hava daha yavaştır; basınç büyük kalır.",
+        "Basınç farkı şemsiyeyi büyük basınçtan küçük basınca, yani yukarı iter."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g9-akiskanlar-bernoulli-ilkesi-ornek-3",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Duru, Bernoulli ilkesinin kullanıldığı uygulamaları amaçlarına göre sınıflayan bir poster hazırlıyor. Posterinde “havalanmayı önleme” başlıklı bir bölüm var.",
+      "stem": "Aşağıdakilerden hangisi bu bölüme yazılmalıdır?",
+      "options": [
+        "Uçak kanadı",
+        "Flit pompası",
+        "Yelkenlinin yelkeni",
+        "Yarış arabasının rüzgârlığı"
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "Uçak kanadı havalanma sağlar.",
+        "Flit pompası sıvıyı yükseltip püskürtür; yelken teknenin yönünü ve hareketini sağlar.",
+        "Yarış arabasının rüzgârlığı basınç farkıyla aracı yola bastırır; havalanmayı önler."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g9-akiskanlar-bernoulli-ilkesi-ornek-4",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Sarp, yukarı doğru üfleyen saç kurutma makinesinin hava akımına bir pinpon topu bırakıyor. Makineyi biraz eğdiğinde topun düşmeden eğik akımın içinde kaldığını görüyor.",
+      "stem": "Topun akımın dışına düşmemesinin nedeni aşağıdakilerden hangisidir?",
+      "options": [
+        "Hava akımı topu yalnızca yukarı iter; topa yan yönde hiçbir kuvvet etki etmez.",
+        "Top çok hafif olduğu için yer çekimi kuvveti topu hiç etkilemez.",
+        "Akım tarafında hava hızlı akar, basınç küçük kalır; basınç farkı topu akıma iter.",
+        "Hızlı akan hava, topu bir mıknatıs gibi kendine doğru emer ve tutar."
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Top akımdan çıkmaya başlayınca topun akım tarafındaki hava hızlı, dış tarafındaki hava yavaş akar.",
+        "Hızlı akan havanın basıncı küçük, yavaş akan havanınki büyüktür.",
+        "Basınç farkı topu yeniden akıma doğru iter."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g9-akiskanlar-bernoulli-ilkesi-ornek-5",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Emre, bir dergide uçakların yalnızca kanadın üstünde hızlanan havanın oluşturduğu basınç farkıyla havalandığını okuyor. Fizik öğretmeni bu açıklamanın doğru ama eksik olduğunu söylüyor.",
+      "stem": "Öğretmenin eksik bulduğu nokta aşağıdakilerden hangisidir?",
+      "options": [
+        "Kanadın üstünde hava aslında daha yavaş akar.",
+        "Eğik duran kanat havayı aşağı doğru da yönlendirir; hava da kanadı yukarı iter.",
+        "Uçağı havada yalnızca motorun itme kuvveti tutar.",
+        "Kanadın altındaki basınç üstündekinden küçüktür."
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Kanadın üstünde hava hızlanır, basınç küçülür: açıklamanın bu kısmı doğrudur.",
+        "Ancak kanat havayı aşağı doğru yönlendirir; hava da kanadı yukarı iter.",
+        "Taşıma kuvveti bu iki etkiyle açıklanır; uçaklar yalnızca Bernoulli ilkesiyle uçmaz."
+      ],
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 470" width="940" height="470" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="940" height="470" fill="#FFFFFF"/>
+<text x="105.0" y="98.7" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">Deneme</text>
+<text x="280.0" y="76.8" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">Kütle</text>
+<text x="280.0" y="120.5" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">(kg)</text>
+<text x="470.0" y="76.8" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">Yarıçap</text>
+<text x="470.0" y="120.5" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">(m)</text>
+<text x="665.0" y="76.8" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">Sürat</text>
+<text x="665.0" y="120.5" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">(m/s)</text>
+<text x="840.0" y="76.8" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">Kuvvet</text>
+<text x="840.0" y="120.5" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">(N)</text>
+<text x="105.0" y="191.2" font-size="38" text-anchor="middle" fill="#151B26">1</text>
+<text x="280.0" y="191.2" font-size="38" text-anchor="middle" fill="#151B26">0,2</text>
+<text x="470.0" y="191.2" font-size="38" text-anchor="middle" fill="#151B26">0,4</text>
+<text x="665.0" y="191.2" font-size="38" text-anchor="middle" fill="#151B26">2</text>
+<text x="840.0" y="191.2" font-size="38" text-anchor="middle" fill="#151B26">2</text>
+<text x="105.0" y="266.2" font-size="38" text-anchor="middle" fill="#151B26">2</text>
+<text x="280.0" y="266.2" font-size="38" text-anchor="middle" fill="#151B26">0,4</text>
+<text x="470.0" y="266.2" font-size="38" text-anchor="middle" fill="#151B26">0,4</text>
+<text x="665.0" y="266.2" font-size="38" text-anchor="middle" fill="#151B26">2</text>
+<text x="840.0" y="266.2" font-size="38" text-anchor="middle" fill="#151B26">4</text>
+<text x="105.0" y="341.2" font-size="38" text-anchor="middle" fill="#151B26">3</text>
+<text x="280.0" y="341.2" font-size="38" text-anchor="middle" fill="#151B26">0,2</text>
+<text x="470.0" y="341.2" font-size="38" text-anchor="middle" fill="#151B26">0,8</text>
+<text x="665.0" y="341.2" font-size="38" text-anchor="middle" fill="#151B26">2</text>
+<text x="840.0" y="341.2" font-size="38" text-anchor="middle" fill="#151B26">1</text>
+<text x="105.0" y="416.2" font-size="38" text-anchor="middle" fill="#151B26">4</text>
+<text x="280.0" y="416.2" font-size="38" text-anchor="middle" fill="#151B26">0,2</text>
+<text x="470.0" y="416.2" font-size="38" text-anchor="middle" fill="#151B26">0,4</text>
+<text x="665.0" y="416.2" font-size="38" text-anchor="middle" fill="#151B26">4</text>
+<text x="840.0" y="416.2" font-size="38" text-anchor="middle" fill="#151B26">?</text>
+<line x1="20.0" y1="140.0" x2="920.0" y2="140.0" stroke="#151B26" stroke-width="3" stroke-linecap="butt"/>
+<line x1="20.0" y1="215.0" x2="920.0" y2="215.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="20.0" y1="290.0" x2="920.0" y2="290.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="20.0" y1="365.0" x2="920.0" y2="365.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="190.0" y1="30.0" x2="190.0" y2="440.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="370.0" y1="30.0" x2="370.0" y2="440.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="570.0" y1="30.0" x2="570.0" y2="440.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="760.0" y1="30.0" x2="760.0" y2="440.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<rect x="20.0" y="30.0" width="900.0" height="410.0" rx="0" fill="none" stroke="#151B26" stroke-width="3"/>
+</svg>

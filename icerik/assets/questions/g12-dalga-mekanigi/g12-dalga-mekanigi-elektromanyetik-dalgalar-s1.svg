@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 490" width="880" height="490" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="880" height="490" fill="#FFFFFF"/>
+<rect x="215" y="14" width="450" height="66" fill="#E4EAF3" stroke="#151B26" stroke-width="2.5"/>
+<text x="440" y="59" font-size="38" text-anchor="middle" fill="#151B26">Radyo dalgaları</text>
+<rect x="215" y="80" width="450" height="66" fill="#E3EFE0" stroke="#151B26" stroke-width="2.5"/>
+<text x="440" y="125" font-size="38" text-anchor="middle" fill="#151B26">Mikrodalga</text>
+<rect x="215" y="146" width="450" height="66" fill="#F3E3E1" stroke="#151B26" stroke-width="2.5"/>
+<text x="440" y="191" font-size="38" text-anchor="middle" fill="#151B26">Kızılötesi</text>
+<rect x="215" y="212" width="450" height="66" fill="#FBF3D2" stroke="#151B26" stroke-width="2.5"/>
+<text x="440" y="257" font-size="38" text-anchor="middle" fill="#151B26">Görünür ışık</text>
+<rect x="215" y="278" width="450" height="66" fill="#EBE1F3" stroke="#151B26" stroke-width="2.5"/>
+<text x="440" y="323" font-size="38" text-anchor="middle" fill="#151B26">Morötesi</text>
+<rect x="215" y="344" width="450" height="66" fill="#DCEDF1" stroke="#151B26" stroke-width="2.5"/>
+<text x="440" y="389" font-size="38" text-anchor="middle" fill="#151B26">X ışınları</text>
+<rect x="215" y="410" width="450" height="66" fill="#EFE3D7" stroke="#151B26" stroke-width="2.5"/>
+<text x="440" y="455" font-size="38" text-anchor="middle" fill="#151B26">Gama ışınları</text>
+<text x="95" y="129.0" font-size="46" text-anchor="middle" fill="#151B26" font-weight="700">K</text>
+<line x1="140" y1="113.0" x2="196" y2="113.0" stroke="#CC1F3A" stroke-width="5" stroke-linecap="round"/>
+<polygon points="212,113.0 192,102.0 192,124.0" fill="#CC1F3A"/>
+<text x="95" y="261.0" font-size="46" text-anchor="middle" fill="#151B26" font-weight="700">L</text>
+<line x1="140" y1="245.0" x2="196" y2="245.0" stroke="#CC1F3A" stroke-width="5" stroke-linecap="round"/>
+<polygon points="212,245.0 192,234.0 192,256.0" fill="#CC1F3A"/>
+<text x="95" y="393.0" font-size="46" text-anchor="middle" fill="#151B26" font-weight="700">M</text>
+<line x1="140" y1="377.0" x2="196" y2="377.0" stroke="#CC1F3A" stroke-width="5" stroke-linecap="round"/>
+<polygon points="212,377.0 192,366.0 192,388.0" fill="#CC1F3A"/>
+<line x1="730" y1="22" x2="730" y2="450" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<polygon points="730,468 718,444 742,444" fill="#151B26"/>
+<text x="800" y="245.0" font-size="38" text-anchor="middle" fill="#151B26" transform="rotate(90 800 245.0)">Frekans artar</text>
+</svg>

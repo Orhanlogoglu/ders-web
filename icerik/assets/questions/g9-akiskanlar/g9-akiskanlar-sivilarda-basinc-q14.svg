@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="520" fill="#FFFFFF"/>
+<line x1="30.0" y1="470.0" x2="870.0" y2="470.0" stroke="#676B71" stroke-width="6"/>
+<rect x="100.0" y="70.0" width="260.0" height="120.0" rx="6" fill="#FFFFFF" stroke="#151B26" stroke-width="5"/>
+<rect x="102.5" y="100.0" width="255.0" height="87.5" rx="0" fill="#7FB2E5" stroke="none" stroke-width="0"/>
+<line x1="100.0" y1="100.0" x2="360.0" y2="100.0" stroke="#0066E6" stroke-width="4" stroke-dasharray="10 8"/>
+<line x1="160.0" y1="190.0" x2="160.0" y2="470.0" stroke="#151B26" stroke-width="5"/>
+<line x1="300.0" y1="190.0" x2="300.0" y2="470.0" stroke="#151B26" stroke-width="5"/>
+<line x1="160.0" y1="330.0" x2="300.0" y2="330.0" stroke="#4A5464" stroke-width="4"/>
+<path d="M230,190 L230,440 L600,440 L600,300 L690,300" fill="none" stroke="#4A5464" stroke-width="14" stroke-linejoin="round"/>
+<rect x="540.0" y="230.0" width="140.0" height="240.0" rx="0" fill="none" stroke="#151B26" stroke-width="4"/>
+<line x1="690.0" y1="300.0" x2="690.0" y2="330.0" stroke="#0066E6" stroke-width="8"/>
+<text x="700.0" y="272.0" font-size="36" text-anchor="start" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">musluk</text>
+<line x1="100.0" y1="100.0" x2="410.0" y2="100.0" stroke="#0066E6" stroke-width="3" stroke-dasharray="10 8"/>
+<line x1="400.0" y1="285.0" x2="400.0" y2="118.0" stroke="#151B26" stroke-width="4"/><polygon points="400.0,100.0 410.0,120.0 390.0,120.0" fill="#151B26"/><line x1="400.0" y1="285.0" x2="400.0" y2="452.0" stroke="#151B26" stroke-width="4"/><polygon points="400.0,470.0 390.0,450.0 410.0,450.0" fill="#151B26"/>
+<text x="414.0" y="300.0" font-size="40" text-anchor="start" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke" font-weight="700">40 m</text>
+<line x1="690.0" y1="300.0" x2="830.0" y2="300.0" stroke="#151B26" stroke-width="3" stroke-dasharray="8 6"/>
+<line x1="820.0" y1="385.0" x2="820.0" y2="318.0" stroke="#151B26" stroke-width="4"/><polygon points="820.0,300.0 830.0,320.0 810.0,320.0" fill="#151B26"/><line x1="820.0" y1="385.0" x2="820.0" y2="452.0" stroke="#151B26" stroke-width="4"/><polygon points="820.0,470.0 810.0,450.0 830.0,450.0" fill="#151B26"/>
+<text x="840.0" y="400.0" font-size="48" text-anchor="start" fill="#CC1F3A" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke" font-weight="700">?</text>
+<text x="450.0" y="508.0" font-size="36" text-anchor="middle" fill="#4A5464" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">Şekil ölçekli değildir.</text>
+</svg>

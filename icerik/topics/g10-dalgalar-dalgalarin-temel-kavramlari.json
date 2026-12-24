@@ -1,0 +1,692 @@
+{
+  "id": "g10-dalgalar-dalgalarin-temel-kavramlari",
+  "title": "Dalgaların Temel Kavramları",
+  "reviewed": false,
+  "slides": [
+    {
+      "type": "title",
+      "title": "Dalgaların Temel Kavramları",
+      "subtitle": "Tepe, çukur, dalga boyu, frekans",
+      "image": "g10-dalgalar-deniz-dalgalari.jpg"
+    },
+    {
+      "type": "steps",
+      "title": "Dalgaları nerede görürüz?",
+      "steps": [
+        "**Meksika dalgası:** Tribündeki her seyirci yalnızca kalkıp oturur; ama dalga stadyumu dolaşır.",
+        "**Bayrak:** Rüzgârda kumaşın üzerinde kıvrımlar ilerler.",
+        "**Gitar teli:** Titreşen tel havada ses dalgası oluşturur.",
+        "**Yağmur:** Durgun suya düşen damlalar dışa doğru genişleyen halkalar oluşturur."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: salınım, periyot ve frekans",
+      "recallFrom": [
+        "g10-dalgalar-periyodik-hareketler"
+      ],
+      "steps": [
+        "Salınım: bir denge konumu çevresinde gidip gelme. Örnek: sarkaç, yay, gitar teli.",
+        "Genlik: cismin denge konumundan en çok uzaklaştığı mesafe.",
+        "Periyot (*T*) bir tam salınımın süresi (s); frekans (*f*) bir saniyedeki tam salınım sayısı (Hz).",
+        "Frekans periyodun tersidir: *f* = 1 / *T*."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Yağmur damlaları ve su halkaları",
+      "image": "g10-dalgalar-yagmur.jpg",
+      "body": "Her damla suyu aşağı iter; su yüzeyi titreşir ve bu titreşim halkalar hâlinde dışa yayılır.\n\nSu dışa doğru akmaz: yüzeydeki bir yaprak yerinde küçük daireler çizerek sallanır, dalgayla kıyıya gitmez.",
+      "style": "spotlight"
+    },
+    {
+      "type": "steps",
+      "title": "Dalga enerjiyi taşır, maddeyi taşımaz",
+      "steps": [
+        "El bir kez kalkıp inince ipte tek bir atma ilerler.",
+        "El sürekli titreşirse dalga dizisi oluşur.",
+        "İpteki bant yerinde titreşir; ilerleyen, enerjidir."
+      ],
+      "webScene": {
+        "scene": "waveTravels",
+        "beats": [
+          {
+            "phase": "atma",
+            "caption": "El bir kez kalkıp inince ipte tek bir atma ilerler."
+          },
+          {
+            "phase": "dizi",
+            "caption": "El sürekli titreşirse dalga dizisi oluşur."
+          },
+          {
+            "phase": "enerji",
+            "caption": "İpteki bant yerinde titreşir; ilerleyen, enerjidir."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Dalga nedir?",
+      "steps": [
+        "**Dalga:** Bir titreşimin ortam boyunca yayılması.",
+        "**Taşınan:** Dalga enerjiyi bir yerden başka bir yere taşır.",
+        "**Taşınmayan:** Ortamın tanecikleri dalgayla birlikte gitmez; yerlerinde titreşir.",
+        "**Atma:** Tek bir titreşimin oluşturduğu kısa dalga. Art arda atmalar dalga dizisi oluşturur."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Dalganın kısımları",
+      "steps": [
+        "Tepe, çukur ve denge konumu.",
+        "Dalga boyu (*λ*): ardışık iki tepe ya da iki çukur arası.",
+        "Genlik (*A*): tepenin ya da çukurun dengeye uzaklığı."
+      ],
+      "webScene": {
+        "scene": "waveParts",
+        "beats": [
+          {
+            "phase": "kisim",
+            "caption": "Tepe, çukur ve denge konumu."
+          },
+          {
+            "phase": "boy",
+            "caption": "Dalga boyu (*λ*): ardışık iki tepe ya da iki çukur arası."
+          },
+          {
+            "phase": "genlik",
+            "caption": "Genlik (*A*): tepenin ya da çukurun dengeye uzaklığı."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Zamanla ilgili kavramlar",
+      "steps": [
+        "**Periyot (*T*):** Kaynağın (ve ortamdaki her noktanın) bir tam titreşiminin süresi. Birimi saniye.",
+        "**Frekans (*f*):** Bir saniyedeki tam titreşim sayısı. Birimi hertz: 1 Hz saniyede bir titreşimdir.",
+        "**Ölçme:** Dalga boyu bir uzunluktur, cetvelle ölçülür; periyot ve frekans zamanla ilgilidir, kronometreyle bulunur.",
+        "**Frekansı belirleyen:** Dalganın kaynağı. Kaynak hızlı titreşirse frekans büyür."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Bir periyotta dalga ne kadar ilerler?",
+      "steps": [
+        "Kaynak bir tam titreşim yaparken dalga bir dalga boyu ilerler.",
+        "Sürat = *λ* / *T* = *λ*·*f*."
+      ],
+      "webScene": {
+        "scene": "waveSpeed",
+        "beats": [
+          {
+            "phase": "periyot",
+            "caption": "Kaynak bir tam titreşim yaparken dalga bir dalga boyu ilerler."
+          },
+          {
+            "phase": "hesap",
+            "caption": "Sürat = *λ* / *T* = *λ*·*f*."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "formula",
+      "title": "Dalganın yayılma sürati",
+      "formula": "*v* = *λ*·*f*",
+      "notes": [
+        "*v*: yayılma sürati (m/s)",
+        "*λ*: dalga boyu (m)",
+        "*f*: frekans (Hz)",
+        "Sürat ortama bağlıdır: aynı ipte frekans artarsa dalga boyu küçülür."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Frekans değişirse, ortam değişirse",
+      "steps": [
+        "Kaynak saniyede 2 kez titreşiyor.",
+        "Aynı ipte frekans 2 katına çıkarsa dalga boyu yarıya iner, sürat değişmez.",
+        "Dalga başka ipe geçerse frekans aynı kalır; sürat ve dalga boyu değişir."
+      ],
+      "webScene": {
+        "scene": "freqWavelength",
+        "beats": [
+          {
+            "phase": "once",
+            "caption": "Kaynak saniyede 2 kez titreşiyor."
+          },
+          {
+            "phase": "hizli",
+            "caption": "Aynı ipte frekans 2 katına çıkarsa dalga boyu yarıya iner, sürat değişmez."
+          },
+          {
+            "phase": "ortam",
+            "caption": "Dalga başka ipe geçerse frekans aynı kalır; sürat ve dalga boyu değişir."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Dalganın iki grafiği",
+      "steps": [
+        "Uzanım–konum grafiğinden dalga boyu okunur.",
+        "Uzanım–zaman grafiğinden periyot okunur."
+      ],
+      "webScene": {
+        "scene": "waveGraphs",
+        "beats": [
+          {
+            "phase": "konum",
+            "caption": "Uzanım–konum grafiğinden dalga boyu okunur."
+          },
+          {
+            "phase": "zaman",
+            "caption": "Uzanım–zaman grafiğinden periyot okunur."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "comparison",
+      "title": "Dalganın temel nicelikleri",
+      "columns": [
+        "Nicelik",
+        "Simgesi ve birimi",
+        "Neye bağlıdır?"
+      ],
+      "rows": [
+        [
+          "Periyot",
+          "*T* · saniye (s)",
+          "Yalnızca kaynağa"
+        ],
+        [
+          "Frekans",
+          "*f* · hertz (Hz)",
+          "Yalnızca kaynağa (*f* = 1 / *T*)"
+        ],
+        [
+          "Genlik",
+          "*A* · metre (m)",
+          "Dalgaya aktarılan enerjiye"
+        ],
+        [
+          "Yayılma sürati",
+          "*v* · m/s",
+          "Yalnızca ortama"
+        ],
+        [
+          "Dalga boyu",
+          "*λ* · metre (m)",
+          "Hem ortama hem kaynağa (*λ* = *v* / *f*)"
+        ]
+      ],
+      "note": "Aynı ortamda frekans değişince sürat değişmez; dalga boyu ters orantılı değişir."
+    },
+    {
+      "type": "steps",
+      "title": "Dalganın ipteki sürati neye bağlı?",
+      "steps": [
+        "İp daha çok gerilirse dalga hızlanır.",
+        "1 m'si daha ağır ipte dalga yavaşlar."
+      ],
+      "webScene": {
+        "scene": "stringTension",
+        "beats": [
+          {
+            "phase": "gergin",
+            "caption": "İp daha çok gerilirse dalga hızlanır."
+          },
+          {
+            "phase": "kalin",
+            "caption": "1 m'si daha ağır ipte dalga yavaşlar."
+          }
+        ],
+        "start": {}
+      },
+      "enrichment": true
+    },
+    {
+      "type": "formula",
+      "title": "Gergin ipte dalga sürati",
+      "formula": "*v* = √(*F* / *μ*)",
+      "enrichment": true,
+      "notes": [
+        "*v*: dalganın sürati (m/s)",
+        "*F*: ipi geren kuvvet (N)",
+        "*μ*: ipin bir metresinin kütlesi (kg/m)",
+        "İp daha çok gerilirse dalga hızlanır; bir metresinin kütlesi büyük (kalın) ipte yavaşlar."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Telli çalgılar",
+      "enrichment": true,
+      "image": "g10-dalgalar-saz.jpg",
+      "body": "Soldan sağa cura, çöğür, bağlama ve divan sazı. Uzun tel daha pes, kısa tel daha tiz ses verir.\n\nBurgu çevrilip tel daha çok gerilince ses tizleşir. Kalın tel, ince telden daha pes ses verir."
+    },
+    {
+      "type": "steps",
+      "title": "Yapıcı ve yıkıcı girişim",
+      "steps": [
+        "İki tepe üst üste gelince yükseklikler toplanır.",
+        "Eşit bir tepe ile çukur o an birbirini yok eder."
+      ],
+      "webScene": {
+        "scene": "pulseSuperposition",
+        "beats": [
+          {
+            "phase": "yapici",
+            "caption": "İki tepe üst üste gelince yükseklikler toplanır."
+          },
+          {
+            "phase": "yikici",
+            "caption": "Eşit bir tepe ile çukur o an birbirini yok eder."
+          }
+        ],
+        "start": {}
+      },
+      "enrichment": true
+    },
+    {
+      "type": "steps",
+      "title": "Atma ipin ucundan nasıl döner?",
+      "steps": [
+        "Sabit uçtan ters dönerek yansır.",
+        "Serbest uçtan ters dönmeden yansır."
+      ],
+      "webScene": {
+        "scene": "pulseReflection",
+        "beats": [
+          {
+            "phase": "sabit",
+            "caption": "Sabit uçtan ters dönerek yansır."
+          },
+          {
+            "phase": "serbest",
+            "caption": "Serbest uçtan ters dönmeden yansır."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: dalga ustası",
+      "lead": "Hesapla, ayarla, dalgayı gönder.",
+      "steps": [
+        "**Dalga boyu:** tepeleri değil, aralıkları sayın.",
+        "**Sürat:** dalganın 1 s'de varacağı yeri bulun.",
+        "**Kaynağı ayarla:** istenen dalga boyu için frekansı seçin.",
+        "**Girişim:** iki atmanın toplamını ayarlayın."
+      ],
+      "webSim": {
+        "simulation": "waveGame",
+        "start": {}
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Dalga, titreşimin ortamda yayılmasıdır; enerji taşınır, ortamın tanecikleri yerinde titreşir.",
+        "Tepe dalganın en yüksek, çukur en alçak noktasıdır; genlik bunların denge konumuna uzaklığıdır.",
+        "Dalga boyu ardışık iki tepe ya da iki çukur arasındaki uzaklıktır.",
+        "Periyot bir titreşimin süresi, frekans bir saniyedeki titreşim sayısıdır: *f* = 1 / *T*.",
+        "Yayılma sürati *v* = *λ* / *T* = *λ*·*f*; sürat ortama, frekans kaynağa bağlıdır."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "dal-t1",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Ece, ipte oluşturduğu dalganın fotoğrafını çekip kareli kâğıda ölçekli olarak çiziyor.",
+      "stem": "Dalganın dalga boyu ve genliği kaç santimetredir?",
+      "options": [
+        "*λ* = 80 cm, *A* = 20 cm",
+        "*λ* = 80 cm, *A* = 40 cm",
+        "*λ* = 160 cm, *A* = 20 cm",
+        "*λ* = 160 cm, *A* = 40 cm"
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "Ardışık iki tepe arası 8 kare: *λ* = 8 · 10 cm = 80 cm.",
+        "Tepenin denge konumuna (ortadaki yatay çizgiye) uzaklığı 2 kare.",
+        "*A* = 2 · 10 cm = 20 cm."
+      ],
+      "difficulty": 1,
+      "image": "g10-dalgalar-soru-milimetrik.png"
+    },
+    {
+      "id": "dal-t2",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Bir yayın ucu 2 saniyede 10 tam titreşim yaptırılıyor. Yayda ardışık iki tepe arası 0,4 m ölçülüyor.",
+      "stem": "Dalganın yayılma sürati kaç m/s'dir?",
+      "options": [
+        "0,2",
+        "0,8",
+        "2",
+        "4"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "*f* = 10 titreşim / 2 s = 5 Hz",
+        "*v* = *λ*·*f* = 0,4 m · 5 Hz",
+        "*v* = 2 m/s"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "dal-t3",
+      "kind": "original",
+      "source": "Özgün (çıkmış soru tarzında)",
+      "story": "Göl kıyısındaki iskelede oturan Mert, ayağının ucuyla suya saniyede 2 kez vurarak dalgalar oluşturuyor. Art arda gelen bir dalga tepesi ile çukur arasındaki yatay uzaklık 20 cm.",
+      "stem": "Dalgaların yayılma sürati kaç m/s'dir?",
+      "options": [
+        "0,1",
+        "0,2",
+        "0,4",
+        "0,8"
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "Art arda gelen tepe ile çukur arasındaki yatay uzaklık yarım dalga boyudur: *λ* / 2 = 20 cm.",
+        "*λ* = 40 cm = 0,4 m; ayak saniyede 2 kez vurduğundan *f* = 2 Hz.",
+        "*v* = *λ*·*f* = 0,4 m · 2 Hz = 0,8 m/s"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "dal-t4",
+      "kind": "original",
+      "source": "Özgün (çıkmış soru tarzında)",
+      "story": "Can aynı ipte önce saniyede 2, sonra saniyede 4 kez titreşim yaparak dalga oluşturuyor.",
+      "stem": "Frekans 2 katına çıkarılınca ne olur?",
+      "options": [
+        "Sürat 2 katına çıkar, dalga boyu değişmez",
+        "Dalga boyu yarıya iner, sürat değişmez",
+        "Dalga boyu 2 katına çıkar, sürat değişmez",
+        "Sürat ve dalga boyu değişmez"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Dalganın sürati ortama bağlıdır; ip aynı olduğundan sürat değişmez.",
+        "*v* = *λ*·*f*: *v* sabitken *f* 2 katına çıkarsa *λ* yarıya iner."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "dal-t5",
+      "kind": "original",
+      "source": "Özgün (çıkmış soru tarzında)",
+      "story": "Gölün ortasında yüzen bir mantar, kıyıya doğru ilerleyen dalgalar geçerken yalnızca aşağı yukarı sallanıyor.",
+      "stem": "Dalga ile ne taşınır?",
+      "options": [
+        "Enerji",
+        "Ortamın tanecikleri",
+        "Su kütlesi",
+        "Hem enerji hem ortamın tanecikleri"
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "Dalga geçerken ortamın tanecikleri yerlerinde titreşir; dalgayla ilerlemez.",
+        "Mantar yalnızca aşağı yukarı sallanır, kıyıya gitmez.",
+        "Dalga ile taşınan enerjidir."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "dal-t6",
+      "kind": "original",
+      "source": "Özgün (çıkmış soru tarzında)",
+      "story": "Bir iple oynayan çocukların oluşturduğu dalga 3 m/s süratle ilerliyor. Grafik, ipin bir andaki görünümünü gösteriyor.",
+      "stem": "Dalganın frekansı kaç hertzdir?",
+      "options": [
+        "0,5",
+        "1,5",
+        "2",
+        "4,5"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Grafikte ardışık iki tepe arası 1,5 m: *λ* = 1,5 m.",
+        "*f* = *v* / *λ* = 3 m/s / 1,5 m",
+        "*f* = 2 Hz"
+      ],
+      "difficulty": 2,
+      "graph": {
+        "kind": "line",
+        "xLabel": "Konum (m)",
+        "yLabel": "Yer değiştirme (cm)",
+        "series": [
+          {
+            "name": "İp",
+            "points": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.075,
+                6.1803
+              ],
+              [
+                0.15,
+                11.7557
+              ],
+              [
+                0.225,
+                16.1803
+              ],
+              [
+                0.3,
+                19.0211
+              ],
+              [
+                0.375,
+                20.0
+              ],
+              [
+                0.45,
+                19.0211
+              ],
+              [
+                0.525,
+                16.1803
+              ],
+              [
+                0.6,
+                11.7557
+              ],
+              [
+                0.675,
+                6.1803
+              ],
+              [
+                0.75,
+                0.0
+              ],
+              [
+                0.825,
+                -6.1803
+              ],
+              [
+                0.9,
+                -11.7557
+              ],
+              [
+                0.975,
+                -16.1803
+              ],
+              [
+                1.05,
+                -19.0211
+              ],
+              [
+                1.125,
+                -20.0
+              ],
+              [
+                1.2,
+                -19.0211
+              ],
+              [
+                1.275,
+                -16.1803
+              ],
+              [
+                1.35,
+                -11.7557
+              ],
+              [
+                1.425,
+                -6.1803
+              ],
+              [
+                1.5,
+                -0.0
+              ],
+              [
+                1.575,
+                6.1803
+              ],
+              [
+                1.65,
+                11.7557
+              ],
+              [
+                1.725,
+                16.1803
+              ],
+              [
+                1.8,
+                19.0211
+              ],
+              [
+                1.875,
+                20.0
+              ],
+              [
+                1.95,
+                19.0211
+              ],
+              [
+                2.025,
+                16.1803
+              ],
+              [
+                2.1,
+                11.7557
+              ],
+              [
+                2.175,
+                6.1803
+              ],
+              [
+                2.25,
+                0.0
+              ],
+              [
+                2.325,
+                -6.1803
+              ],
+              [
+                2.4,
+                -11.7557
+              ],
+              [
+                2.475,
+                -16.1803
+              ],
+              [
+                2.55,
+                -19.0211
+              ],
+              [
+                2.625,
+                -20.0
+              ],
+              [
+                2.7,
+                -19.0211
+              ],
+              [
+                2.775,
+                -16.1803
+              ],
+              [
+                2.85,
+                -11.7557
+              ],
+              [
+                2.925,
+                -6.1803
+              ],
+              [
+                3.0,
+                -0.0
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false,
+        "xStep": 0.75,
+        "yStep": 10
+      }
+    },
+    {
+      "id": "dal-t7",
+      "kind": "original",
+      "source": "Özgün (çıkmış soru tarzında)",
+      "story": "Dalga leğenindeki bir üretecin periyodu 0,2 s.",
+      "stem": "Kaynak 1 dakikada kaç tam titreşim yapar?",
+      "options": [
+        "5",
+        "12",
+        "30",
+        "300"
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "*f* = 1 / *T* = 1 / 0,2 s = 5 Hz: saniyede 5 titreşim.",
+        "1 dakika = 60 s",
+        "60 · 5 = 300 titreşim"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "dal-t8",
+      "kind": "original",
+      "source": "Özgün (çıkmış soru tarzında)",
+      "story": "Bir metresinin kütlesi 0,04 kg olan bir ip, 100 N'lık kuvvetle gerilerek iki direğe bağlanıyor.",
+      "stem": "İpteki dalganın sürati kaç m/s'dir?",
+      "options": [
+        "25",
+        "50",
+        "100",
+        "2500"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "*v* = √(*F* / *μ*) = √(100 N / 0,04 kg/m)",
+        "*v* = √2500",
+        "*v* = 50 m/s"
+      ],
+      "difficulty": 3,
+      "enrichment": true
+    }
+  ]
+}

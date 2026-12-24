@@ -1,0 +1,276 @@
+{
+  "konu": "g9-kuvvet-ve-hareket-temel-ve-turetilmis-nicelikler",
+  "sorular": [
+    {
+      "id": "g9-kuvvet-ve-hareket-temel-ve-turetilmis-nicelikler-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:nicelik"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.9.2.1"
+      ],
+      "verified": true,
+      "ifade": "Bir ölçüm sonucu yazılırken yalnızca sayıyı yazmak yeterlidir; birim yazılmasa da ölçüm anlaşılır.",
+      "dogru": false,
+      "gerekce": "Ölçüm sonucu sayı ve birimden oluşur; birim yazılmazsa ölçüm anlaşılmaz (örneğin 1,5 değil, 1,5 m)."
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-temel-ve-turetilmis-nicelikler-dy2",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:nicelik"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.9.2.1"
+      ],
+      "verified": true,
+      "ifade": "SI, yedi temel birime dayanan ve bütün dünyada aynı tanımları kullanan Uluslararası Birim Sistemi'dir.",
+      "dogru": true,
+      "gerekce": "SI, yedi temel niceliğe dayanır ve temel birimlerin tanımı her yerde aynıdır."
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-temel-ve-turetilmis-nicelikler-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:nicelik"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.9.2.1"
+      ],
+      "verified": true,
+      "stem": "“Okul 1,5 km uzaktadır” ölçümünde nicelik, değer ve birimi belirtiniz. Ölçmenin ne demek olduğunu bir cümleyle açıklayınız.",
+      "ornekYanit": "Nicelik uzunluktur, değer 1,5, birim kilometredir (km). Ölçmek, bir niceliği aynı türden seçilmiş bir birimle karşılaştırmaktır.",
+      "puanlama": [
+        {
+          "olcut": "Niceliğin uzunluk olduğunu belirtiyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Değerin 1,5 olduğunu belirtiyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Birimin kilometre (km) olduğunu belirtiyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Ölçmeyi, niceliği aynı türden bir birimle karşılaştırmak olarak tanımlıyor.",
+          "puan": 2
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-temel-ve-turetilmis-nicelikler-dy3",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:temel"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.2.1"
+      ],
+      "verified": true,
+      "story": "Bir kek tarifinde şunlar yazıyor: “250 g un, 200 mL süt; 180 °C fırında 40 dakika pişirin.”",
+      "ifadeler": [
+        {
+          "ifade": "Unun miktarı bir kütledir ve kütle temel bir niceliktir.",
+          "dogru": true,
+          "gerekce": "Kütle, SI'nin yedi temel niceliğinden biridir; birimi kilogramdır."
+        },
+        {
+          "ifade": "Sütün miktarı temel bir niceliktir.",
+          "dogru": false,
+          "gerekce": "Süt miktarı hacimdir; hacim uzunluk biriminden kurulan (m³) türetilmiş bir niceliktir."
+        },
+        {
+          "ifade": "Fırın sıcaklığının SI birimi santigrat derecedir (°C).",
+          "dogru": false,
+          "gerekce": "Sıcaklığın SI temel birimi kelvindir (K); °C SI temel birimi değildir."
+        }
+      ]
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-temel-ve-turetilmis-nicelikler-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:temel"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.2.1"
+      ],
+      "verified": true,
+      "stem": "Ağırlık dinamometreyle doğrudan ölçülür. Ağırlık temel bir nicelik midir? Nedenini ve birimini açıklayınız.",
+      "ornekYanit": "Ağırlık temel nicelik değildir; bir kuvvettir. Birimi newtondur (N) ve türetilmiştir; 1 N = 1 kg·m/s² olduğundan temel birimlerden kurulur.",
+      "puanlama": [
+        {
+          "olcut": "Ağırlığın temel değil, türetilmiş bir nicelik (bir kuvvet) olduğunu söylüyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Birimin newton (N) olduğunu yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "N'un temel birimlerden kurulduğunu (1 N = 1 kg·m/s²) belirtiyor.",
+          "puan": 2
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-temel-ve-turetilmis-nicelikler-dy4",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:onek"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.9.2.1"
+      ],
+      "verified": true,
+      "ifade": "1 mm = 0,001 m'dir.",
+      "dogru": true,
+      "gerekce": "Mili (m) ön eki binde bir demektir."
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-temel-ve-turetilmis-nicelikler-dy5",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:onek"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.2.1"
+      ],
+      "verified": true,
+      "ifade": "Bir rüzgâr türbininin 2 MW gücü, 2000 W demektir.",
+      "dogru": false,
+      "gerekce": "Mega (M) ön eki milyon kat demektir; 2 MW = 2 000 000 W."
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-temel-ve-turetilmis-nicelikler-au3",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:onek"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.2.1"
+      ],
+      "verified": true,
+      "stem": "Okul 1,5 km uzaktadır. Bu uzaklığı santimetre (cm) cinsinden yazınız; kilo ve santi ön eklerinin anlamlarını kullanınız.",
+      "ornekYanit": "Kilo bin kat, santi yüzde bir demektir. 1,5 km = 1500 m; 1 m = 100 cm olduğundan 1500 m = 150 000 cm.",
+      "puanlama": [
+        {
+          "olcut": "Kilo ön ekinin bin kat olduğunu belirtiyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Santi ön ekinin yüzde bir olduğunu belirtiyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "1,5 km'yi 1500 m olarak çeviriyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Sonucu 150 000 cm olarak birimiyle yazıyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "1.5*1000*100",
+        "expected": 150000
+      }
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-temel-ve-turetilmis-nicelikler-dy6",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:turetme"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.9.2.1"
+      ],
+      "verified": true,
+      "ifade": "Özkütle kütlenin hacme bölümüdür; bu yüzden SI birimi kg/m³'tür.",
+      "dogru": true,
+      "gerekce": "*d* = *m* / *V*; kütle birimi kg, hacim birimi m³ olduğundan özkütlenin birimi kg/m³'tür."
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-temel-ve-turetilmis-nicelikler-dy7",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:turetme"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.2.1"
+      ],
+      "verified": true,
+      "ifade": "Hacim, birimi uzunluk biriminden kurulduğu için temel bir niceliktir.",
+      "dogru": false,
+      "gerekce": "Hacim uzunluk · uzunluk · uzunluk ile elde edilir (m³); temel birimlerden kurulan nicelik türetilmiş niceliktir."
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-temel-ve-turetilmis-nicelikler-dy8",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:turetme"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.2.1"
+      ],
+      "verified": true,
+      "ifade": "1 N = 1 kg·m/s²'dir.",
+      "dogru": true,
+      "gerekce": "Kuvvet = kütle · ivme olduğundan newton, temel birimlerle kg·m/s² olarak yazılır."
+    },
+    {
+      "id": "g9-kuvvet-ve-hareket-temel-ve-turetilmis-nicelikler-au4",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:turetme"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.9.2.1"
+      ],
+      "verified": true,
+      "stem": "Bir sınıfın tabanının boyu 8 m, eni 6 m, yüksekliği 3 m'dir. Sınıfın hacmini birimiyle hesaplayınız ve hacim biriminin nasıl kurulduğunu açıklayınız.",
+      "ornekYanit": "Taban alanı = 8 m · 6 m = 48 m²; hacim = 48 m² · 3 m = 144 m³. Birimler de çarpılır: m · m · m = m³; hacim uzunluktan türetilmiş bir niceliktir.",
+      "puanlama": [
+        {
+          "olcut": "Hacmi 8 · 6 · 3 = 144 m³ olarak (taban alanı ara adımıyla ya da doğrudan) birimiyle yazıyor.",
+          "puan": 2
+        },
+        {
+          "olcut": "Birimin uzunluk birimlerinin çarpımından (m · m · m) kurulduğunu belirtiyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Hacmin türetilmiş bir nicelik olduğunu söylüyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "8*6*3",
+        "expected": 144
+      }
+    }
+  ]
+}

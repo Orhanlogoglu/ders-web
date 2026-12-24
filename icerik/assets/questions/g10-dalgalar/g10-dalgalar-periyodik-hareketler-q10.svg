@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 474" width="940" height="474" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="940" height="474" fill="#FFFFFF"/>
+<text x="220.0" y="81.3" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" >Deneme</text>
+<text x="472.5" y="81.3" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" >1</text>
+<text x="597.5" y="81.3" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" >2</text>
+<text x="722.5" y="81.3" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" >3</text>
+<text x="847.5" y="81.3" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" >4</text>
+<text x="220.0" y="157.3" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" >İp uzunluğu (cm)</text>
+<text x="472.5" y="157.3" font-size="38" text-anchor="middle" fill="#151B26" >100</text>
+<text x="597.5" y="157.3" font-size="38" text-anchor="middle" fill="#151B26" >25</text>
+<text x="722.5" y="157.3" font-size="38" text-anchor="middle" fill="#151B26" >100</text>
+<text x="847.5" y="157.3" font-size="38" text-anchor="middle" fill="#151B26" >25</text>
+<text x="220.0" y="233.3" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" >Top kütlesi (g)</text>
+<text x="472.5" y="233.3" font-size="38" text-anchor="middle" fill="#151B26" >50</text>
+<text x="597.5" y="233.3" font-size="38" text-anchor="middle" fill="#151B26" >50</text>
+<text x="722.5" y="233.3" font-size="38" text-anchor="middle" fill="#151B26" >200</text>
+<text x="847.5" y="233.3" font-size="38" text-anchor="middle" fill="#151B26" >200</text>
+<text x="220.0" y="309.3" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" >Bırakma açısı (°)</text>
+<text x="472.5" y="309.3" font-size="38" text-anchor="middle" fill="#151B26" >5</text>
+<text x="597.5" y="309.3" font-size="38" text-anchor="middle" fill="#151B26" >5</text>
+<text x="722.5" y="309.3" font-size="38" text-anchor="middle" fill="#151B26" >5</text>
+<text x="847.5" y="309.3" font-size="38" text-anchor="middle" fill="#151B26" >8</text>
+<text x="220.0" y="379.5" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" >10 salınımın</text><text x="220.0" y="425.1" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" >süresi (s)</text>
+<text x="472.5" y="402.3" font-size="38" text-anchor="middle" fill="#151B26" >19,9</text>
+<text x="597.5" y="402.3" font-size="38" text-anchor="middle" fill="#151B26" >9,9</text>
+<text x="722.5" y="402.3" font-size="38" text-anchor="middle" fill="#151B26" >19,9</text>
+<text x="847.5" y="402.3" font-size="38" text-anchor="middle" fill="#151B26" >9,9</text>
+<line x1="30" y1="106" x2="910" y2="106" stroke="#151B26" stroke-width="3"/>
+<line x1="30" y1="182" x2="910" y2="182" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="30" y1="258" x2="910" y2="258" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="30" y1="334" x2="910" y2="334" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="410" y1="30" x2="410" y2="444" stroke="#151B26" stroke-width="3"/>
+<line x1="535" y1="30" x2="535" y2="444" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="660" y1="30" x2="660" y2="444" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="785" y1="30" x2="785" y2="444" stroke="#4A5464" stroke-width="1.5"/>
+<rect x="30" y="30" width="880" height="414" fill="none" stroke="#151B26" stroke-width="3"/>
+</svg>

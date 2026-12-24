@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="420" fill="#FFFFFF"/>
+<text x="135.0" y="95.4" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">Ölçüm</text>
+<text x="345.0" y="95.4" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700"><tspan font-style="italic">R</tspan> (Ω)</text>
+<text x="555.0" y="95.4" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700"><tspan font-style="italic">V</tspan> (V)</text>
+<text x="765.0" y="95.4" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700"><tspan font-style="italic">I</tspan> (A)</text>
+<text x="135.0" y="177.4" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">1</text>
+<text x="345.0" y="177.4" font-size="40" text-anchor="middle" fill="#151B26">10</text>
+<text x="555.0" y="177.4" font-size="40" text-anchor="middle" fill="#151B26">6</text>
+<text x="765.0" y="177.4" font-size="40" text-anchor="middle" fill="#151B26">0,6</text>
+<text x="135.0" y="259.4" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">2</text>
+<text x="345.0" y="259.4" font-size="40" text-anchor="middle" fill="#151B26">20</text>
+<text x="555.0" y="259.4" font-size="40" text-anchor="middle" fill="#151B26">12</text>
+<text x="765.0" y="259.4" font-size="40" text-anchor="middle" fill="#151B26">0,6</text>
+<text x="135.0" y="341.4" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">3</text>
+<text x="345.0" y="341.4" font-size="40" text-anchor="middle" fill="#151B26">30</text>
+<text x="555.0" y="341.4" font-size="40" text-anchor="middle" fill="#151B26">6</text>
+<text x="765.0" y="341.4" font-size="40" text-anchor="middle" fill="#151B26">0,2</text>
+<line x1="30" y1="122" x2="870" y2="122" stroke="#151B26" stroke-width="3" stroke-linecap="butt"/>
+<line x1="30" y1="204" x2="870" y2="204" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="30" y1="286" x2="870" y2="286" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="240" y1="40" x2="240" y2="368" stroke="#151B26" stroke-width="3" stroke-linecap="butt"/>
+<line x1="450" y1="40" x2="450" y2="368" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="660" y1="40" x2="660" y2="368" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<rect x="30" y="40" width="840" height="328" rx="0" fill="none" stroke="#151B26" stroke-width="3"/>
+</svg>

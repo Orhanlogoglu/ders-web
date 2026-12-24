@@ -1,0 +1,362 @@
+{
+  "id": "g12-modern-fizik-compton-sacilmasi-ve-de-broglie",
+  "title": "Compton Saçılması ve De Broglie Dalga Boyu",
+  "reviewed": false,
+  "slides": [
+    {
+      "type": "title",
+      "title": "Compton Saçılması ve De Broglie Dalga Boyu",
+      "subtitle": "Işık tanecik, madde dalga gibi davranır",
+      "image": "g12-modern-fizik-elektron-kirinimi.jpg"
+    },
+    {
+      "type": "steps",
+      "title": "Röntgen odasında saçılan ışınlar",
+      "steps": [
+        "Röntgen çekilirken görevli paravanın arkasına geçer; hastanın vücudundan her yöne saçılan X-ışınlarından korunur.",
+        "Bu saçılmanın önemli bir kısmı Compton saçılmasıdır: X-ışını fotonları vücuttaki elektronlara çarpar, enerjilerinin bir kısmını bırakıp yön değiştirir.",
+        "Bir ışık dalgası bilardo topu gibi çarpışabilir mi? Bu konu ışığın ve maddenin ikili doğasını anlatıyor."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: foton ve momentum",
+      "recallFrom": [
+        "g12-modern-fizik-fotoelektrik-olayi",
+        "g12-cembersel-hareket-acisal-momentum"
+      ],
+      "steps": [
+        "Foton ışığın enerji paketidir: *E* = *h*·*f* = *h*·*c*/*λ*; enerjisi yalnızca frekansa bağlıdır.",
+        "Fotonun yükü ve durgun kütlesi yoktur; boşlukta her zaman *c* süratiyle gider.",
+        "Enerji taşıyan foton momentum da taşır; çarpıştığı taneciğe aktarabilir.",
+        "Çizgisel momentum: *p* = *m*·*v*; vektöreldir (kg·m/s)."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Compton saçılması",
+      "steps": [
+        "X-ışını fotonu durgun bir elektrona gelir.",
+        "Enerjisinin bir kısmını verir; dalga boyu uzar, elektron geri teper.",
+        "Saçılma açısı büyüdükçe dalga boyu daha çok uzar."
+      ],
+      "webScene": {
+        "scene": "comptonScatter",
+        "beats": [
+          {
+            "phase": "once",
+            "caption": "X-ışını fotonu durgun bir elektrona gelir."
+          },
+          {
+            "phase": "sonra",
+            "caption": "Enerjisinin bir kısmını verir; dalga boyu uzar, elektron geri teper."
+          },
+          {
+            "phase": "aci",
+            "caption": "Saçılma açısı büyüdükçe dalga boyu daha çok uzar."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Compton saçılmasının kavramları",
+      "steps": [
+        "**Gelen foton:** Enerjisi *h*·*f*, dalga boyu *λ* olan X-ışını fotonu.",
+        "**Saçılan foton:** Enerjisi azalmış, dalga boyu uzamış (*λ*′ > *λ*) ve yönü değişmiş foton.",
+        "**Geri tepen elektron:** Fotondan aldığı enerjiyle hareket eden elektron.",
+        "**Enerji korunumu:** Gelen fotonun enerjisi, saçılan fotonun enerjisi ile elektronun kinetik enerjisinin toplamıdır.",
+        "**Momentum korunumu:** Fotonun momentumu *h*/*λ*'dır; çarpışmadan önceki ve sonraki toplam momentum eşittir.",
+        "**Saçılma açısı:** Foton ne kadar geri saçılırsa elektrona o kadar çok enerji verir, dalga boyu o kadar uzar."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Dalga boyu ne kadar uzar?",
+      "formula": "*λ*′ − *λ* = (*h* / *m*·*c*)·(1 − cos *θ*)",
+      "notes": [
+        "*θ*: fotonun saçılma açısı; *m*: elektronun kütlesi",
+        "*h* / *m*·*c* ≈ 0,0024 nm: Compton dalga boyu",
+        "*θ* = 0° ise dalga boyu değişmez; *θ* = 180° ise en çok uzar.",
+        "Uzama, gelen ışığın dalga boyuna ve hedef maddeye bağlı değildir."
+      ],
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Fotoelektrik olay ve Compton saçılması",
+      "steps": [
+        "**Ortak yön 1:** İkisinde de ışık, enerjisi *h*·*f* olan fotonlar gibi davranır ve tek bir elektronla etkileşir.",
+        "**Ortak yön 2:** İkisi de ışığın dalga modeliyle açıklanamaz.",
+        "**Fotoelektrik olayda:** Foton tamamen soğurulur, enerjisi elektrona geçer; görünür ve morötesi ışıkta görülür.",
+        "**Compton saçılmasında:** Foton yok olmaz; enerjisinin bir kısmını verip saçılır. X ve gama ışınlarında belirgindir.",
+        "**Çıkarım:** Işık, enerji ve momentum taşıyan taneciklerden (fotonlardan) oluşur."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Işığın ikili doğası",
+      "steps": [
+        "**Dalga doğası:** Girişim, kırınım ve kutuplanma dalga modeliyle açıklanır.",
+        "**Tanecik doğası:** Fotoelektrik olay, Compton saçılması ve siyah cisim ışıması tanecik (foton) modeliyle açıklanır.",
+        "**İki modelle de:** Yansıma ve kırılma iki modelle de açıklanabilir.",
+        "**İkili doğa:** Işık yayılırken dalga gibi, madde ile enerji alışverişinde tanecik gibi davranır.",
+        "**Tamamlayıcılık:** Bir deneyde ya dalga ya tanecik yönü öne çıkar; iki model birbirini tamamlar."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Işık dalga gibi: çift yarık",
+      "steps": [
+        "İki yarıktan geçen dalgalar perdede üst üste biner.",
+        "Aydınlık ve karanlık saçaklar dalga modeliyle açıklanır."
+      ],
+      "webScene": {
+        "scene": "youngSlits",
+        "beats": [
+          {
+            "phase": "gecis",
+            "caption": "İki yarıktan geçen dalgalar perdede üst üste biner."
+          },
+          {
+            "phase": "sacak",
+            "caption": "Aydınlık ve karanlık saçaklar dalga modeliyle açıklanır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Işık tanecik gibi: fotoelektrik olay",
+      "steps": [
+        "Kırmızı foton elektronu sökemez.",
+        "Daha çok kırmızı foton da sökemez.",
+        "Tek bir mor foton yeter: ışık burada tanecik gibidir."
+      ],
+      "webScene": {
+        "scene": "photoEject",
+        "beats": [
+          {
+            "phase": "kirmizi",
+            "caption": "Kırmızı foton elektronu sökemez."
+          },
+          {
+            "phase": "parlak",
+            "caption": "Daha çok kırmızı foton da sökemez."
+          },
+          {
+            "phase": "mor",
+            "caption": "Tek bir mor foton yeter: ışık burada tanecik gibidir."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "De Broglie'nin fikri (1924)",
+      "steps": [
+        "Louis de Broglie, doktora tezinde cesur bir soru sordu: ışık hem dalga hem tanecik gibi davranıyorsa, elektron gibi tanecikler de dalga gibi davranamaz mı?",
+        "De Broglie'ye göre hareket eden her taneciğin bir dalga boyu vardır; bu dalga boyu taneciğin momentumuyla ters orantılıdır.",
+        "Fikir 1927'de doğrulandı: Davisson ve Germer nikel kristalinden saçılan, G. P. Thomson ince metal folyodan geçen elektronlarda kırınım gözledi. De Broglie 1929 Nobel Fizik Ödülü'nü aldı."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "De Broglie bağıntısı",
+      "formula": "*λ* = *h*/(*m*·*v*) = *h*/*p*",
+      "notes": [
+        "*λ*: taneciğin de Broglie dalga boyu (m)",
+        "*h*: Planck sabiti, yaklaşık 6,6·10⁻³⁴ J·s",
+        "*m*: kütle (kg); *v*: sürat (m/s); *p* = *m*·*v*: momentum (kg·m/s)",
+        "Momentum büyüdükçe dalga boyu küçülür; sürat artınca dalga boyu kısalır.",
+        "Aynı bağıntı ışık için de geçerlidir: fotonun momentumu *p* = *h*/*λ*'dır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Dalga boyu neye bağlı?",
+      "steps": [
+        "Hareket eden elektrona bir dalga eşlik eder.",
+        "Sürat artınca dalga boyu kısalır.",
+        "Büyük kütleli cisimlerde dalga boyu ölçülemeyecek kadar küçüktür."
+      ],
+      "webScene": {
+        "scene": "matterWaves",
+        "beats": [
+          {
+            "phase": "yavas",
+            "caption": "Hareket eden elektrona bir dalga eşlik eder."
+          },
+          {
+            "phase": "hizli",
+            "caption": "Sürat artınca dalga boyu kısalır."
+          },
+          {
+            "phase": "buyuk",
+            "caption": "Büyük kütleli cisimlerde dalga boyu ölçülemeyecek kadar küçüktür."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Elektron kırınımı",
+      "steps": [
+        "Folyodan geçen elektronlar halkalar oluşturur: dalga gibi davranırlar."
+      ],
+      "webScene": {
+        "scene": "electronRings",
+        "beats": [
+          {
+            "phase": "halka",
+            "caption": "Folyodan geçen elektronlar halkalar oluşturur: dalga gibi davranırlar."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Madde dalgaları nerede görülür?",
+      "steps": [
+        "**Elektron kırınımı:** İnce metal folyodan geçen elektronlar iç içe halkalar oluşturur (kapaktaki Thomson fotoğrafı).",
+        "**Elektron mikroskobu:** Elektronun dalga boyu ışığınkinden binlerce kat kısa olabilir; virüsler bile görülür.",
+        "**Günlük cisimler:** Bir futbol topunun dalga boyu ölçülemeyecek kadar küçüktür; dalga davranışı görülmez.",
+        "**Sonuç:** Hem ışığın hem maddenin ikili doğası vardır; hangisinin öne çıktığı deneye bağlıdır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: foton ve elektron",
+      "lead": "Hesapla, ayarla, dene.",
+      "steps": [
+        "**Dalga mı, tanecik mi?** Olayı açıklayan modeli seçin.",
+        "**Fotonu izle:** elektronun aldığı enerjiyi bulun.",
+        "**Dalga boyunu bul:** hızlanan elektronun dalga boyunu ayarlayın."
+      ],
+      "webSim": {
+        "simulation": "dualityGame",
+        "start": {}
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Compton saçılmasında X-ışını fotonu elektronla çarpışır; enerjisi azalır, dalga boyu uzar.",
+        "Çarpışmada enerji ve momentum korunur; foton yine ışık süratiyle gider.",
+        "Fotoelektrik olay ve Compton saçılması ışığın tanecik (foton) doğasını gösterir.",
+        "Işık ikili doğalıdır: girişim ve kırınımda dalga, madde ile etkileşimde tanecik gibi davranır.",
+        "De Broglie: hareket eden her taneciğin dalga boyu vardır, *λ* = *h*/(*m*·*v*).",
+        "Elektron kırınımı madde dalgalarını doğrular; günlük cisimlerin dalga boyu ölçülemeyecek kadar küçüktür."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "g12-modern-fizik-compton-sacilmasi-ve-de-broglie-ornek-1",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Okulun bilim gününde Elif, Compton saçılmasını anlatan bir animasyon izliyor. Animasyonda bir X-ışını fotonu durgun bir elektrona çarpıp yön değiştiriyor, elektron da hareket etmeye başlıyor.",
+      "stem": "Saçılan fotonun aşağıdaki niceliklerinden hangisi gelen fotonunkiyle <u>aynıdır</u>?",
+      "options": [
+        "Enerjisi",
+        "Frekansı",
+        "Dalga boyu",
+        "Boşluktaki sürati"
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "Foton elektrona enerji verdiği için saçılan fotonun enerjisi azalır.",
+        "*E* = *h*·*f* olduğundan frekansı küçülür, dalga boyu uzar.",
+        "Foton boşlukta her zaman ışık süratiyle gider; değişmeyen nicelik süratidir."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g12-modern-fizik-compton-sacilmasi-ve-de-broglie-ornek-2",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Kaan, ışığın ikili doğasını anlatan bir poster için günlük hayattan örnekler topluyor. Posterin “tanecik” sütununa yalnızca ışığın foton modeliyle açıklanan bir örnek yazacak.",
+      "stem": "Kaan bu sütuna aşağıdakilerden hangisini yazmalıdır?",
+      "options": [
+        "Sabun köpüğünün renkli görünmesi",
+        "Polarize güneş gözlüğünün yansımaları azaltması",
+        "Güneş pilinin ışıkla elektrik üretmesi",
+        "CD'nin yüzeyinde renklerin görünmesi"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Sabun köpüğündeki ve CD yüzeyindeki renkler girişimle açıklanır: dalga doğası.",
+        "Polarize gözlüğün yansımaları azaltması kutuplanmayla açıklanır: dalga doğası.",
+        "Güneş pilinde fotonlar enerjilerini elektronlara verir; bu, fotoelektrik olaydır ve tanecik modeliyle açıklanır."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g12-modern-fizik-compton-sacilmasi-ve-de-broglie-ornek-3",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Biyolog Selma, virüsleri incelemek için elektron mikroskobu kullanıyor. Mikroskobun elektronları hızlandıran gerilimini artırınca elektronların sürati artıyor.",
+      "stem": "Elektronların de Broglie dalga boyu nasıl değişir ve bu, görüntüyü nasıl etkiler?",
+      "options": [
+        "Uzar; daha küçük ayrıntılar görülebilir.",
+        "Kısalır; daha küçük ayrıntılar görülebilir.",
+        "Kısalır; daha az ayrıntı görülür.",
+        "Değişmez; görüntü yalnızca parlaklaşır."
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Sürat artınca elektronların momentumu artar.",
+        "*λ* = *h*/(*m*·*v*) olduğundan de Broglie dalga boyu kısalır.",
+        "Dalga boyu kısaldıkça kırınım azalır; ışık mikroskobunda olduğu gibi, mikroskop daha küçük ayrıntıları ayırt edebilir."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g12-modern-fizik-compton-sacilmasi-ve-de-broglie-ornek-4",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Yiğit, fotoelektrik olay ile Compton saçılmasını karşılaştıran bir tablo hazırlıyor. Tablonun son satırına yalnızca Compton saçılmasında görülen bir özelliği yazacak.",
+      "stem": "Yiğit bu satıra aşağıdakilerden hangisini yazmalıdır?",
+      "options": [
+        "Etkileşimden sonra enerjisi azalmış bir foton yoluna devam eder.",
+        "Foton tek bir elektronla etkileşir.",
+        "Olay, ışığın tanecik doğasını gösterir.",
+        "Foton enerjisinin tamamını elektrona verir ve yok olur."
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "İki olayda da foton tek bir elektronla etkileşir ve iki olay da ışığın tanecik doğasını gösterir.",
+        "Fotoelektrik olayda foton tamamen soğurulur, enerjisinin tamamı elektrona geçer.",
+        "Compton saçılmasında foton yok olmaz; enerjisinin bir kısmını verip saçılır. Yalnızca Compton'da görülen budur."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g12-modern-fizik-compton-sacilmasi-ve-de-broglie-ornek-5",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Deniz, bir bilgisayar benzetiminde parçacıkların de Broglie dalga boylarını karşılaştırıyor ve şunları not ediyor: I. Momentumu büyük olan parçacığın dalga boyu küçüktür. II. Aynı süratle giden iki parçacıktan kütlesi büyük olanın dalga boyu büyüktür. III. Bir parçacığın sürati artırılırsa dalga boyu kısalır. Süratler ışık süratine göre küçüktür.",
+      "stem": "Deniz'in notlarından hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve III",
+        "II ve III"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "De Broglie dalga boyu momentumla ters orantılıdır: *λ* = *h*/(*m*·*v*) = *h*/*p*.",
+        "I doğrudur: momentum büyüdükçe dalga boyu küçülür.",
+        "II yanlıştır: aynı süratte kütlesi büyük olanın momentumu büyük, dalga boyu küçüktür.",
+        "III doğrudur: sürat artınca momentum artar, dalga boyu kısalır. Doğru cevap I ve III'tür."
+      ],
+      "difficulty": 2
+    }
+  ]
+}

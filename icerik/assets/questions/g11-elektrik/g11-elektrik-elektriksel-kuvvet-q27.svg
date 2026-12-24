@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 444" width="540" height="444" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="540" height="444" fill="#FFFFFF"/>
+<rect x="24" y="40" width="24" height="380" fill="#4A5464" stroke="none" stroke-width="0"/>
+<rect x="492" y="40" width="24" height="380" fill="#4A5464" stroke="none" stroke-width="0"/>
+<line x1="66" y1="80" x2="461" y2="80" stroke="#DCD7CB" stroke-width="4" stroke-linecap="round"/>
+<polygon points="474,80 459,87.5 459,72.5" fill="#DCD7CB" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<line x1="66" y1="185" x2="461" y2="185" stroke="#DCD7CB" stroke-width="4" stroke-linecap="round"/>
+<polygon points="474,185 459,192.5 459,177.5" fill="#DCD7CB" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<line x1="66" y1="295" x2="461" y2="295" stroke="#DCD7CB" stroke-width="4" stroke-linecap="round"/>
+<polygon points="474,295 459,302.5 459,287.5" fill="#DCD7CB" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<line x1="66" y1="400" x2="461" y2="400" stroke="#DCD7CB" stroke-width="4" stroke-linecap="round"/>
+<polygon points="474,400 459,407.5 459,392.5" fill="#DCD7CB" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="110" y="66" font-size="36" text-anchor="middle" fill="#4A5464"><tspan font-style="italic">E</tspan></text>
+<circle cx="270" cy="130" r="34" fill="#EFEBE2" stroke="#676B71" stroke-width="5"/>
+<text x="270" y="142.6" font-size="36" text-anchor="middle" fill="#151B26" font-weight="bold">K</text>
+<circle cx="270" cy="240" r="34" fill="#EFEBE2" stroke="#676B71" stroke-width="5"/>
+<text x="270" y="252.6" font-size="36" text-anchor="middle" fill="#151B26" font-weight="bold">L</text>
+<circle cx="270" cy="350" r="34" fill="#EFEBE2" stroke="#676B71" stroke-width="5"/>
+<text x="270" y="362.6" font-size="36" text-anchor="middle" fill="#151B26" font-weight="bold">M</text>
+<line x1="312" y1="130" x2="387" y2="130" stroke="#CC1F3A" stroke-width="5" stroke-linecap="round"/>
+<polygon points="402,130 385,138.5 385,121.5" fill="#CC1F3A" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="358" y="164" font-size="36" text-anchor="middle" fill="#CC1F3A"><tspan font-style="italic">F</tspan></text>
+<line x1="228" y1="240" x2="153" y2="240" stroke="#CC1F3A" stroke-width="5" stroke-linecap="round"/>
+<polygon points="138,240 155,231.5 155,248.5" fill="#CC1F3A" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="182" y="276" font-size="36" text-anchor="middle" fill="#CC1F3A"><tspan font-style="italic">F</tspan></text>
+<text x="322" y="362" font-size="36" text-anchor="start" fill="#CC1F3A"><tspan font-style="italic">F</tspan> = 0</text>
+</svg>

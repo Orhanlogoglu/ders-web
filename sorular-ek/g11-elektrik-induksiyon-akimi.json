@@ -1,0 +1,292 @@
+{
+  "konu": "g11-elektrik-induksiyon-akimi",
+  "sorular": [
+    {
+      "id": "g11-elektrik-induksiyon-akimi-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g11-elektrik-induksiyon-akimi-dy1",
+        "alt:manyetik-aki-ve-induksiyon"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.11.2.10",
+        "FİZ.11.2.11"
+      ],
+      "verified": true,
+      "story": "Düzgün 0,4 T'lık manyetik alana dik duran, yüzey alanı 0,05 m² olan 200 sarımlı bir bobin vardır.",
+      "ifadeler": [
+        {
+          "ifade": "Bobinin bir sarımından geçen manyetik akı 0,02 Wb'dir.",
+          "dogru": true,
+          "gerekce": "*Φ* = *B*·*A* = 0,4 · 0,05 = 0,02 Wb."
+        },
+        {
+          "ifade": "Bobin alanda hareketsiz dururken 200 · 0,02 = 4 V indüksiyon gerilimi oluşur.",
+          "dogru": false,
+          "gerekce": "İndüksiyon gerilimi akının değişimine bağlıdır. Akı 0,02 Wb olsa da değişmiyorsa Δ*Φ* = 0'dır ve gerilim oluşmaz."
+        },
+        {
+          "ifade": "Bobin yüzeyi alana paralel olacak biçimde çevrilirse akı yarıya inip 0,01 Wb olur.",
+          "dogru": false,
+          "gerekce": "Yüzey alana paralel olunca yüzeyden alan çizgisi geçmez; akı yarıya değil sıfıra iner."
+        }
+      ]
+    },
+    {
+      "id": "g11-elektrik-induksiyon-akimi-dy2",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:manyetik-aki-ve-induksiyon"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.11.2.10"
+      ],
+      "verified": true,
+      "ifade": "1 T·m², 1 Wb'e eşittir.",
+      "dogru": true,
+      "gerekce": "Manyetik akının birimi weber'dir ve 1 Wb = 1 T·m²."
+    },
+    {
+      "id": "g11-elektrik-induksiyon-akimi-dy3",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:manyetik-aki-ve-induksiyon"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.11.2.11"
+      ],
+      "verified": true,
+      "ifade": "Bobinden geçen manyetik akı büyükse, akı değişmese de bobinde büyük bir indüksiyon gerilimi oluşur.",
+      "dogru": false,
+      "gerekce": "Gerilimi akının büyüklüğü değil değişim hızı belirler: *ε* = *N*·Δ*Φ* / Δ*t*. Akı ne kadar büyük olursa olsun sabitse gerilim oluşmaz."
+    },
+    {
+      "id": "g11-elektrik-induksiyon-akimi-dy4",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:manyetik-aki-ve-induksiyon"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.11.2.11"
+      ],
+      "verified": true,
+      "ifade": "Bobinden geçen akı azalırken de bobinde indüksiyon gerilimi oluşur.",
+      "dogru": true,
+      "gerekce": "Gerilim akının değişmesiyle oluşur; akının artması da azalması da Δ*Φ* ≠ 0 demektir."
+    },
+    {
+      "id": "g11-elektrik-induksiyon-akimi-dy5",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:alternatif-akim-ve-jenerator"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.11.2.12"
+      ],
+      "verified": true,
+      "ifade": "Şebeke elektriği 50 Hz'lik alternatif akımdır; akım saniyede 100 kez yön değiştirir.",
+      "dogru": true,
+      "gerekce": "50 Hz'te akım her tam salınımda iki kez yön değiştirir; saniyede 50 · 2 = 100 kez."
+    },
+    {
+      "id": "g11-elektrik-induksiyon-akimi-dy6",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:alternatif-akim-ve-jenerator"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.11.2.12"
+      ],
+      "verified": true,
+      "ifade": "Düzgün manyetik alanda dönen çerçevenin dönme hızı artırılırsa indüklenen gerilimin en büyük değeri azalır.",
+      "dogru": false,
+      "gerekce": "Hızlı dönüşte akı daha çabuk değişir; gerilimin en büyük değeri artar."
+    },
+    {
+      "id": "g11-elektrik-induksiyon-akimi-dy7",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.11.2.12"
+      ],
+      "verified": true,
+      "ifade": "Kayma halkaları yerine komütatör takılırsa dış devredeki akım alternatif akım olur.",
+      "dogru": false,
+      "gerekce": "Komütatör (yarım halka) her yarım turda dış devre bağlantısını ters çevirir; dış devrede akım hep aynı yönde, yani (titreşimli) doğru akım olur."
+    },
+    {
+      "id": "g11-elektrik-induksiyon-akimi-dy8",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.11.2.8",
+        "FİZ.11.2.11"
+      ],
+      "verified": true,
+      "ifade": "Motorda akım dışarıdan verilir ve dönme sonuçtur; jeneratörde ise dönme dışarıdan verilir ve akım sonuçtur.",
+      "dogru": true,
+      "gerekce": "Motorda pilin akımı çerçeveyi döndürür. Jeneratörde çerçeve dışarıdan döndürülür, akı değişir ve indüksiyon akımı oluşur."
+    },
+    {
+      "id": "g11-elektrik-induksiyon-akimi-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:manyetik-aki-ve-induksiyon"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.11.2.10"
+      ],
+      "verified": true,
+      "stem": "Kenarları 0,4 m ve 0,25 m olan dikdörtgen bir çerçeve, 0,8 T'lık düzgün manyetik alana dik yerleştirilmiştir. (a) Çerçeveden geçen manyetik akıyı bulun. (b) Çerçeve alana paralel olacak biçimde çevrilirse akı kaç Wb olur?",
+      "ornekYanit": "(a) *A* = 0,4 · 0,25 = 0,1 m²; *Φ* = *B*·*A* = 0,8 · 0,1 = 0,08 Wb. (b) Yüzey alana paralel olunca yüzeyden alan çizgisi geçmez; akı 0 Wb olur.",
+      "puanlama": [
+        {
+          "olcut": "*Φ* = *B*·*A* bağıntısını kullanır.",
+          "puan": 1
+        },
+        {
+          "olcut": "Yüzey alanını 0,1 m² bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "(a) için akıyı 0,08 Wb bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "(b) için akının sıfır olduğunu yazar.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "0.8*0.4*0.25",
+        "expected": 0.08
+      }
+    },
+    {
+      "id": "g11-elektrik-induksiyon-akimi-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:manyetik-aki-ve-induksiyon"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.11.2.10",
+        "FİZ.11.2.11"
+      ],
+      "verified": true,
+      "stem": "Düzgün 0,5 T'lık manyetik alan devre düzlemine diktir. Tek sarımlı, kapalı bir devrenin alanı, devrenin bir kısmı raylar üzerinde kaydırılırken 2 s'de düzgün olarak 0,2 m²'den 0,6 m²'ye çıkıyor. Devrenin toplam direnci 0,5 Ω'dur ve bu süre boyunca alan değişmez. (a) Akı değişimini, (b) indüksiyon gerilimini, (c) devreden geçen akımı bulun.",
+      "ornekYanit": "(a) Δ*Φ* = *B*·Δ*A* = 0,5 · (0,6 − 0,2) = 0,2 Wb. (b) *ε* = *N*·Δ*Φ* / Δ*t* = 1 · 0,2 / 2 = 0,1 V. (c) *I* = *ε* / *R* = 0,1 / 0,5 = 0,2 A.",
+      "puanlama": [
+        {
+          "olcut": "Akı değişimini 0,2 Wb bulur (ya da bunu içeren doğrudan hesabı kurar).",
+          "puan": 1
+        },
+        {
+          "olcut": "*ε* = *N*·Δ*Φ* / Δ*t* bağıntısında *N* = 1 alır.",
+          "puan": 1
+        },
+        {
+          "olcut": "İndüksiyon gerilimini 0,1 V bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Ohm yasasıyla akımı 0,2 A bulur.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "0.5*(0.6-0.2)/2/0.5",
+        "expected": 0.2
+      }
+    },
+    {
+      "id": "g11-elektrik-induksiyon-akimi-au3",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:alternatif-akim-ve-jenerator"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.11.2.11",
+        "FİZ.11.2.12"
+      ],
+      "verified": true,
+      "stem": "100 sarımlı, yüzey alanı 0,05 m² olan bir çerçeve, 0,2 T'lık düzgün manyetik alanda alana dik bir eksen etrafında düzgün olarak saniyede 50 tur yapıyor. Çerçeve yüzeyi alana dik olduğu andan alana paralel olduğu ana (çeyrek tur) geçerken oluşan ortalama indüksiyon gerilimini bulun.",
+      "ornekYanit": "Bir tur 1/50 = 0,02 s sürer; çeyrek tur Δ*t* = 0,005 s. Başta *Φ* = *B*·*A* = 0,2 · 0,05 = 0,01 Wb, sonda 0'dır: Δ*Φ* = 0,01 Wb. *ε* = *N*·Δ*Φ* / Δ*t* = 100 · 0,01 / 0,005 = 200 V.",
+      "puanlama": [
+        {
+          "olcut": "Çeyrek tur süresini 0,005 s bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Akı değişimini 0,01 Wb bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "*ε* = *N*·Δ*Φ* / Δ*t* bağıntısını yazıp değerleri yerine koyar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Ortalama gerilimi 200 V bulur.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "100*0.2*0.05/0.005",
+        "expected": 200
+      }
+    },
+    {
+      "id": "g11-elektrik-induksiyon-akimi-au4",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.11.2.8",
+        "FİZ.11.2.11"
+      ],
+      "verified": true,
+      "stem": "Elektrik motoru ve jeneratör (dinamo) benzer yapıdadır: mıknatıs kutupları arasında dönebilen bir tel çerçeve. (a) Motorda çerçevenin dönmesi nasıl sağlanır? (b) Jeneratörde akım nasıl oluşur? (c) Bisiklet dinamosunda hızlı pedal çevirince lambanın daha parlak yanmasını açıklayın.",
+      "ornekYanit": "(a) Motorda pil çerçeveye akım verir; karşılıklı kenarlara zıt yönlü kuvvet etki eder ve çerçeve döner. (b) Jeneratörde çerçeve dışarıdan döndürülür; çerçeveden geçen akı değişir ve indüksiyon akımı oluşur. (c) Hızlı döndürünce akı daha çabuk değişir; indüksiyon gerilimi artar ve lamba daha parlak yanar.",
+      "puanlama": [
+        {
+          "olcut": "Motorda dönmenin pilin verdiği akımla sağlandığını yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Jeneratörde çerçevenin dışarıdan döndürüldüğünü yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Jeneratörde çerçeveden geçen akının değişmesiyle akım oluştuğunu yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Hızlı dönüşte akının daha çabuk değiştiğini ve gerilimin arttığını yazar.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    }
+  ]
+}

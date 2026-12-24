@@ -1,0 +1,510 @@
+{
+  "id": "g9-akiskanlar-kaldirma-kuvveti",
+  "title": "Kaldırma Kuvveti",
+  "reviewed": false,
+  "slides": [
+    {
+      "type": "title",
+      "title": "Kaldırma Kuvveti",
+      "subtitle": "Sıvılar cisimleri yukarı iter",
+      "image": "g9-akiskanlar-buzdagi.jpg"
+    },
+    {
+      "type": "imageText",
+      "title": "Arşimet ve altın taç",
+      "image": "g9-akiskanlar-arsimet.jpg",
+      "body": "Anlatılan öyküye göre Siraküza Kralı II. Hieron, yaptırdığı tacın saf altından olup olmadığını Arşimet'e sordu (MÖ 3. yüzyıl).\n\nÖykü, Arşimet'ten yaklaşık iki yüzyıl sonra Romalı mimar Vitruvius'un kitabında anlatılır: taç ve aynı kütlede saf altın suya batırılınca farklı miktarda su taşırır.\n\nGörseldeki 16. yüzyıl ağaç baskısında Arşimet küvette, yanında taç var."
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: ağırlık ve zıt yönlü kuvvetler",
+      "recallFrom": [
+        "g9-kuvvet-ve-hareket-temel-ve-turetilmis-nicelikler",
+        "g9-kuvvet-ve-hareket-vektorler"
+      ],
+      "steps": [
+        "Ağırlık bir kuvvettir: dinamometreyle ölçülür, birimi newton (N).",
+        "Aynı doğrultudaki vektörlerde aynı yönlülerin büyüklükleri toplanır, zıt yönlülerinki çıkarılır.",
+        "Aynı doğrultudaki zıt yönlü iki kuvvetin büyüklükleri eşitse bileşke sıfırdır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Temel kavramlar",
+      "steps": [
+        "**Kaldırma kuvveti (*F*ₖ):** Sıvının, içine batan cisme uyguladığı yukarı yönlü kuvvet.",
+        "**Batan hacim (*V*):** Cismin sıvının içinde kalan bölümünün hacmi.",
+        "**Yer değiştiren sıvı:** Cisim batınca yerinden oynayan, taşırma kabında taşan sıvı.",
+        "**Görünür ağırlık:** Sıvının içindeki cisme bağlı dinamometrenin gösterdiği değer.",
+        "**Dinamometre:** Kuvveti ölçen araç; kaldırma kuvveti iki ölçümün farkıdır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Kaldırma kuvveti neye bağlı?",
+      "steps": [
+        "Suda dinamometre 1,0 N az gösterir: bu fark kaldırma kuvvetidir.",
+        "Aynı hacimde demirde de *F*ₖ 1,0 N: madde önemli değil.",
+        "Batan hacim 2 katına çıkınca *F*ₖ de 2 katına çıkar.",
+        "Yağda *F*ₖ daha küçüktür: sıvının yoğunluğu etkiler.",
+        "Tamamen battıktan sonra derinlik *F*ₖ'yi değiştirmez."
+      ],
+      "webScene": {
+        "scene": "springWater",
+        "beats": [
+          {
+            "phase": "daldir",
+            "caption": "Suda dinamometre 1,0 N az gösterir: bu fark kaldırma kuvvetidir."
+          },
+          {
+            "phase": "madde",
+            "caption": "Aynı hacimde demirde de *F*ₖ 1,0 N: madde önemli değil."
+          },
+          {
+            "phase": "hacim",
+            "caption": "Batan hacim 2 katına çıkınca *F*ₖ de 2 katına çıkar."
+          },
+          {
+            "phase": "sivi",
+            "caption": "Yağda *F*ₖ daha küçüktür: sıvının yoğunluğu etkiler."
+          },
+          {
+            "phase": "derin",
+            "caption": "Tamamen battıktan sonra derinlik *F*ₖ'yi değiştirmez."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "formula",
+      "title": "Kaldırma kuvveti",
+      "formula": "*F*ₖ = *V*·*d*·*g*",
+      "notes": [
+        "*F*ₖ: kaldırma kuvveti (N)",
+        "*V*: cismin batan hacmi (m³)",
+        "*d*: sıvının yoğunluğu (kg/m³)",
+        "*g*: yer çekimi ivmesi (10 N/kg)",
+        "Arşimet ilkesi: kaldırma kuvveti, yer değiştiren sıvının ağırlığına eşittir.",
+        "Cismin kütlesi, maddesi ve tamamen battıktan sonra derinliği bağıntıda yoktur."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Batan hacim ve kaldırma kuvveti",
+      "steps": [
+        "Suda batan her 100 cm³ için *F*ₖ 1 N artar.",
+        "Yağda doğru daha yatıktır; eğim *d*·*g* kadardır."
+      ],
+      "webScene": {
+        "scene": "buoyLines",
+        "beats": [
+          {
+            "phase": "su",
+            "caption": "Suda batan her 100 cm³ için *F*ₖ 1 N artar."
+          },
+          {
+            "phase": "yag",
+            "caption": "Yağda doğru daha yatıktır; eğim *d*·*g* kadardır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: sıvı basıncı",
+      "recallFrom": [
+        "g9-akiskanlar-sivilarda-basinc",
+        "g9-akiskanlar-basinc"
+      ],
+      "steps": [
+        "Durgun sıvı basıncı derinlikle artar: *P* = *h*·*d*·*g*.",
+        "Sıvı basıncı her yönde etki eder; aynı derinlikteki noktalarda basınç aynıdır.",
+        "Basınç birim yüzeye dik kuvvettir: *P* = *F* / *A*."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Kaldırma kuvveti nereden gelir?",
+      "steps": [
+        "Yan yüzlerdeki kuvvetler birbirini dengeler.",
+        "Alt yüz daha derindedir: yukarı iten kuvvet daha büyüktür.",
+        "Aradaki fark kaldırma kuvvetidir."
+      ],
+      "webScene": {
+        "scene": "buoySource",
+        "beats": [
+          {
+            "phase": "yan",
+            "caption": "Yan yüzlerdeki kuvvetler birbirini dengeler."
+          },
+          {
+            "phase": "altust",
+            "caption": "Alt yüz daha derindedir: yukarı iten kuvvet daha büyüktür."
+          },
+          {
+            "phase": "fark",
+            "caption": "Aradaki fark kaldırma kuvvetidir."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Yüzme, askıda kalma, batma",
+      "steps": [
+        "**Yüzme:** Cismin yoğunluğu sıvınınkinden küçüktür; cisim kısmen batar ve *F*ₖ = *G* olur.",
+        "**Askıda kalma:** Yoğunluklar eşittir; cisim tamamen batar ve sıvının içinde dengede kalır.",
+        "**Batma:** Cismin yoğunluğu büyüktür; tamamen batınca bile *F*ₖ < *G*, cisim dibe iner.",
+        "**Gemi:** Çelik gemi, içi boş biçimi sayesinde çok su yerinden oynatır; ortalama yoğunluğu sudan küçüktür.",
+        "**Denizaltı:** Depolarına su alıp boşaltarak ortalama yoğunluğunu değiştirir; batar, askıda kalır ya da yüzer."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Üç cisim suda",
+      "steps": [
+        "0,6 g/cm³: yüzer, *F*ₖ = *G*.",
+        "1,0 g/cm³: askıda kalır, *F*ₖ = *G*.",
+        "2,7 g/cm³: batar, *F*ₖ < *G*."
+      ],
+      "webScene": {
+        "scene": "threeBodies",
+        "beats": [
+          {
+            "phase": "yuz",
+            "caption": "0,6 g/cm³: yüzer, *F*ₖ = *G*."
+          },
+          {
+            "phase": "aski",
+            "caption": "1,0 g/cm³: askıda kalır, *F*ₖ = *G*."
+          },
+          {
+            "phase": "bat",
+            "caption": "2,7 g/cm³: batar, *F*ₖ < *G*."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Baskül ve taşırma kabı",
+      "steps": [
+        "Dinamometre azaldığı kadar baskül artar.",
+        "Taşan suyun ağırlığı kaldırma kuvvetine eşittir.",
+        "Yüzen cisim, ağırlığı kadar su taşırır."
+      ],
+      "webScene": {
+        "scene": "scaleAndCup",
+        "beats": [
+          {
+            "phase": "baskul",
+            "caption": "Dinamometre azaldığı kadar baskül artar."
+          },
+          {
+            "phase": "tasir",
+            "caption": "Taşan suyun ağırlığı kaldırma kuvvetine eşittir."
+          },
+          {
+            "phase": "yuzen",
+            "caption": "Yüzen cisim, ağırlığı kadar su taşırır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Tacı sınayalım",
+      "steps": [
+        "Taç ile altının kütlesi eşit olsun: terazi yetmez.",
+        "Aynı kütlede taç daha çok yer kaplıyorsa saf altın değildir."
+      ],
+      "webScene": {
+        "scene": "crownTest",
+        "beats": [
+          {
+            "phase": "kutle",
+            "caption": "Taç ile altının kütlesi eşit olsun: terazi yetmez."
+          },
+          {
+            "phase": "hacim",
+            "caption": "Aynı kütlede taç daha çok yer kaplıyorsa saf altın değildir."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Yüzen buz eriyince",
+      "steps": [
+        "Buzun onda dokuzu suyun altındadır.",
+        "Tatlı suda yüzen buz eriyince su düzeyi değişmez."
+      ],
+      "webScene": {
+        "scene": "iceMelt",
+        "beats": [
+          {
+            "phase": "oran",
+            "caption": "Buzun onda dokuzu suyun altındadır."
+          },
+          {
+            "phase": "erime",
+            "caption": "Tatlı suda yüzen buz eriyince su düzeyi değişmez."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "imageText",
+      "title": "Gemiler ve denizaltılar",
+      "image": "g9-akiskanlar-gemi.jpg",
+      "body": "Fotoğraftaki TCG Heybeliada, MİLGEM projesiyle Türkiye'de tasarlanıp üretilen Ada sınıfı bir korvettir. Çelik gövdesi çok su yerinden oynatır; kaldırma kuvveti ağırlığını dengeler.\n\nDenizaltılar depolarına su alıp boşaltarak ortalama yoğunluklarını değiştirir; böylece batar, askıda kalır ya da yüzer.\n\nYerli savaş gemileri denizdeki çıkarlarımızı korur; yurt içinde üretim dışa bağımlılığı azaltır, tasarruf ve yatırım stratejilerinin parçasıdır."
+    },
+    {
+      "type": "steps",
+      "title": "Gemi yük boşaltırsa",
+      "steps": [
+        "Yüzen gemide kaldırma kuvveti ağırlığa eşittir.",
+        "Yük indikçe gemi yükselir, batan hacim azalır.",
+        "Tatlı suda aynı gemi biraz daha çok batar."
+      ],
+      "webScene": {
+        "scene": "shipCargo",
+        "beats": [
+          {
+            "phase": "yuklu",
+            "caption": "Yüzen gemide kaldırma kuvveti ağırlığa eşittir."
+          },
+          {
+            "phase": "bosalt",
+            "caption": "Yük indikçe gemi yükselir, batan hacim azalır."
+          },
+          {
+            "phase": "nehir",
+            "caption": "Tatlı suda aynı gemi biraz daha çok batar."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Balık ve denizaltı",
+      "steps": [
+        "Balık, yüzme kesesiyle hacmini değiştirir.",
+        "Denizaltı, depolarındaki suyla ağırlığını değiştirir."
+      ],
+      "webScene": {
+        "scene": "fishAndSub",
+        "beats": [
+          {
+            "phase": "balik",
+            "caption": "Balık, yüzme kesesiyle hacmini değiştirir."
+          },
+          {
+            "phase": "denizalti",
+            "caption": "Denizaltı, depolarındaki suyla ağırlığını değiştirir."
+          }
+        ],
+        "start": {}
+      },
+      "enrichment": true
+    },
+    {
+      "type": "steps",
+      "title": "Denizlerdeki plastik atıklar",
+      "steps": [
+        "Okyanus akıntılarının topladığı bölgelerde yüzen plastik atıklar birikir; bunlara çöp adası denir.",
+        "Birçok plastiğin yoğunluğu deniz suyununkinden küçüktür; kaldırma kuvveti onları yüzeyde tutar.",
+        "Yüzen atıklar deniz canlılarına zarar verir; parçalanınca küçük plastikler besin zincirine karışır.",
+        "**Çözüm**: Yüzen bariyerler, kaldırma kuvvetiyle yüzeyde kalan plastikleri akıntıyla bir noktada toplar.",
+        "**Çözüm**: Atıklar su dolu havuza dökülür; PE ve PP gibi plastikler yüzer, PET, PVC ve cam batar; yüzenler toplanır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: su kaldırır",
+      "lead": "Batan hacmi ve yoğunluğu düşün.",
+      "steps": [
+        "**Yüzer mi?** Yoğunlukları karşılaştırın.",
+        "**Dinamometre:** sıvıdaki değeri bulun.",
+        "**Su çizgisi:** ne kadarı batar?",
+        "**Salı yükle:** en büyük yükü bulun."
+      ],
+      "webSim": {
+        "simulation": "buoyancyGame",
+        "start": {}
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Sıvı, içine batan cisme yukarı yönlü kaldırma kuvveti uygular.",
+        "*F*ₖ = *V*·*d*·*g*: batan hacim ve sıvının yoğunluğuyla doğru orantılıdır.",
+        "Arşimet ilkesi: kaldırma kuvveti, yer değiştiren sıvının ağırlığına eşittir.",
+        "Cismin maddesi ve tamamen battıktan sonra derinlik kaldırma kuvvetini değiştirmez.",
+        "Kaldırma kuvveti, alt ve üst yüzlere etki eden basınç kuvvetlerinin farkıdır.",
+        "Yüzen cisimde *F*ₖ = *G*; gemiler, denizaltılar ve plastik atıklar bu yüzden yüzer."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "g9-akiskanlar-kaldirma-kuvveti-ornek-1",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Kıvanç, karada zorlukla kaldırabildiği arkadaşını havuzun içinde kolayca kucağına alabiliyor. Arkadaşı sudan çıkınca onu yeniden ağır buluyor.",
+      "stem": "Arkadaşını suyun içinde daha kolay kaldırmasının nedeni aşağıdakilerden hangisidir?",
+      "options": [
+        "Su, arkadaşının vücuduna yukarı yönlü kaldırma kuvveti uygular.",
+        "Suyun içinde arkadaşının kütlesi azalır.",
+        "Suyun içinde yer çekimi kuvveti ortadan kalkar.",
+        "Su, arkadaşına aşağı yönlü bir kuvvet uygular."
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "Suyun içinde vücuda ağırlığın yanında yukarı yönlü kaldırma kuvveti de etki eder.",
+        "Kütle ve ağırlık değişmez; Kıvanç'ın uygulaması gereken kuvvet kaldırma kuvveti kadar azalır."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g9-akiskanlar-kaldirma-kuvveti-ornek-2",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Berk, kütlesi 600 g ve hacmi 1000 cm³ olan tahta bir bloğu suya bırakıyor. Blok bir süre sallandıktan sonra suda yüzerek dengede kalıyor.",
+      "stem": "Bloğun suyun dışında kalan hacmi kaç cm³'tür?",
+      "options": [
+        "40",
+        "400",
+        "600",
+        "1000"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Yüzen blokta *F*ₖ = *G* = 0,6 kg · 10 N/kg = 6 N",
+        "Batan hacim: *V* = 6 N / (1000 kg/m³ · 10 N/kg) = 0,0006 m³ = 600 cm³",
+        "Dışarıda kalan: 1000 cm³ − 600 cm³ = 400 cm³"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g9-akiskanlar-kaldirma-kuvveti-ornek-3",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Selda, hacmini bilmediği bir metal silindiri yoğunlukları farklı üç sıvıya sırayla tamamen batırıyor. Her sıvıda kaldırma kuvvetini ölçüp üç ölçümü sıvının yoğunluğuna göre grafiğe geçiriyor.",
+      "stem": "Silindirin hacmi kaç cm³'tür?",
+      "options": [
+        "0,2",
+        "200",
+        "240",
+        "2000"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Grafikten: *d* = 1,0 g/cm³ = 1000 kg/m³ iken *F*ₖ = 2,0 N",
+        "*V* = *F*ₖ / (*d*·*g*) = 2,0 N / (1000 kg/m³ · 10 N/kg) = 0,0002 m³",
+        "*V* = 200 cm³"
+      ],
+      "difficulty": 2,
+      "graph": {
+        "kind": "line",
+        "xLabel": "Sıvının yoğunluğu (g/cm³)",
+        "yLabel": "Kaldırma kuvveti (N)",
+        "series": [
+          {
+            "name": "Ölçüm",
+            "points": [
+              [
+                0.8,
+                1.6
+              ],
+              [
+                1.0,
+                2.0
+              ],
+              [
+                1.2,
+                2.4
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false,
+        "xStep": 0.2,
+        "yStep": 0.4
+      }
+    },
+    {
+      "id": "g9-akiskanlar-kaldirma-kuvveti-ornek-4",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "İpek, musluk suyu dolu bir bardağa bıraktığı çiğ yumurtanın dibe battığını görüyor. Suya kaşık kaşık tuz ekleyip karıştırdıkça yumurta yükselmeye başlıyor ve sonunda yüzüyor.",
+      "stem": "Tuz eklendikçe yumurtanın yükselmesinin nedeni aşağıdakilerden hangisidir?",
+      "options": [
+        "Suyun yoğunluğu artar; yumurtanın batan hacmi aynıyken kaldırma kuvveti büyür.",
+        "Yumurtanın kütlesi azalır.",
+        "Yumurtanın hacmi büyür.",
+        "Tuz, yumurtanın ağırlığını ortadan kaldırır."
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "Tuz yumurtanın kütlesini ve hacmini değiştirmez; suyun yoğunluğunu artırır.",
+        "*F*ₖ = *V*·*d*·*g*: *d* artınca kaldırma kuvveti büyür.",
+        "Kaldırma kuvveti ağırlığı geçince yumurta yükselir, yüzerken *F*ₖ = *G* olur."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g9-akiskanlar-kaldirma-kuvveti-ornek-5",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Tülin, müzede gördüğü bir heykelciğin küçük metal kopyasını dinamometreye asıyor; dinamometre havada 9 N gösteriyor. Heykelcik suya tamamen batırılınca dinamometre 8 N gösteriyor.",
+      "stem": "Heykelciğin yapıldığı maddenin yoğunluğu kaç g/cm³'tür?",
+      "options": [
+        "0,9",
+        "8",
+        "9",
+        "90"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "*F*ₖ = 9 N − 8 N = 1 N",
+        "*V* = 1 N / (1000 kg/m³ · 10 N/kg) = 0,0001 m³ = 100 cm³",
+        "*m* = 9 N / 10 N/kg = 0,9 kg = 900 g",
+        "*d* = 900 g / 100 cm³ = 9 g/cm³ (bronzun yoğunluğuna yakın)"
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "g9-akiskanlar-kaldirma-kuvveti-ornek-6",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Burcu, akvaryumdaki balığın yüzgeçlerini neredeyse hiç oynatmadan suyun ortasında durduğunu görüyor. Öğretmeni, balığın yüzme kesesindeki gaz miktarını değiştirebildiğini anlatıyor.",
+      "stem": "Balık yüzme kesesindeki gazı artırırsa ne olur?",
+      "options": [
+        "Balığın hacmi küçülür, kaldırma kuvveti artar ve balık yükselir.",
+        "Balığın kütlesi artar ve balık batar.",
+        "Kaldırma kuvveti değişmez; balık olduğu yerde kalır.",
+        "Balığın hacmi büyür, kaldırma kuvveti artar ve balık yükselir."
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "Kesedeki gaz artınca balığın hacmi, dolayısıyla batan hacmi büyür.",
+        "*F*ₖ = *V*·*d*·*g*: batan hacim artınca kaldırma kuvveti artar.",
+        "Kaldırma kuvveti ağırlığı geçince balık yükselir."
+      ],
+      "difficulty": 2,
+      "enrichment": true
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 930 472" width="930" height="472" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="930" height="472" fill="#FFFFFF"/>
+<rect x="20.0" y="20.0" width="890.0" height="72.0" fill="#F2EFE8" stroke="none" stroke-width="0"/>
+<line x1="20.0" y1="92.0" x2="910.0" y2="92.0" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="20.0" y1="164.0" x2="910.0" y2="164.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="20.0" y1="236.0" x2="910.0" y2="236.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="20.0" y1="308.0" x2="910.0" y2="308.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="20.0" y1="380.0" x2="910.0" y2="380.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="200.0" y1="20.0" x2="200.0" y2="452.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="420.0" y1="20.0" x2="420.0" y2="452.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="650.0" y1="20.0" x2="650.0" y2="452.0" stroke="#4A5464" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="20.0" y="20.0" width="890.0" height="432.0" fill="none" stroke="#151B26" stroke-width="3"/>
+<text x="110.0" y="69.3" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">Çubuk</text>
+<text x="310.0" y="69.3" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">Madde</text>
+<text x="535.0" y="69.3" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">Uzunluk</text>
+<text x="780.0" y="69.3" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">Kesit alanı</text>
+<text x="110.0" y="141.3" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">K</text>
+<text x="310.0" y="141.3" font-size="38" text-anchor="middle" fill="#151B26">bakır</text>
+<text x="535.0" y="141.3" font-size="38" text-anchor="middle" fill="#151B26">30 cm</text>
+<text x="780.0" y="141.3" font-size="38" text-anchor="middle" fill="#151B26">1 cm²</text>
+<text x="110.0" y="213.3" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">L</text>
+<text x="310.0" y="213.3" font-size="38" text-anchor="middle" fill="#151B26">bakır</text>
+<text x="535.0" y="213.3" font-size="38" text-anchor="middle" fill="#151B26">30 cm</text>
+<text x="780.0" y="213.3" font-size="38" text-anchor="middle" fill="#151B26">2 cm²</text>
+<text x="110.0" y="285.3" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">M</text>
+<text x="310.0" y="285.3" font-size="38" text-anchor="middle" fill="#151B26">demir</text>
+<text x="535.0" y="285.3" font-size="38" text-anchor="middle" fill="#151B26">30 cm</text>
+<text x="780.0" y="285.3" font-size="38" text-anchor="middle" fill="#151B26">2 cm²</text>
+<text x="110.0" y="357.3" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">N</text>
+<text x="310.0" y="357.3" font-size="38" text-anchor="middle" fill="#151B26">bakır</text>
+<text x="535.0" y="357.3" font-size="38" text-anchor="middle" fill="#151B26">60 cm</text>
+<text x="780.0" y="357.3" font-size="38" text-anchor="middle" fill="#151B26">2 cm²</text>
+<text x="110.0" y="429.3" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700">P</text>
+<text x="310.0" y="429.3" font-size="38" text-anchor="middle" fill="#151B26">demir</text>
+<text x="535.0" y="429.3" font-size="38" text-anchor="middle" fill="#151B26">60 cm</text>
+<text x="780.0" y="429.3" font-size="38" text-anchor="middle" fill="#151B26">1 cm²</text>
+</svg>

@@ -1,0 +1,483 @@
+{
+  "id": "g12-modern-fizigin-goruntuleme-teknolojileri",
+  "title": "Görüntüleme Teknolojileri",
+  "reviewed": false,
+  "exemptions": {
+    "graph": "Programda (12.6.1.1 b) görüntüleme cihazlarının çalışma ilkelerine yalnızca kısaca değinilir; veri ya da grafik etkinliği yoktur."
+  },
+  "slides": [
+    {
+      "type": "title",
+      "title": "Görüntüleme Teknolojileri",
+      "subtitle": "Görünmeyeni görmek: dalgalar, alanlar ve dedektörler",
+      "image": "g12-modern-fizigin-mr-cihazi.jpg"
+    },
+    {
+      "type": "imageText",
+      "title": "Vücudun içini kesmeden görmek",
+      "image": "g12-modern-fizigin-ultrason-goruntusu.jpg",
+      "body": "Hastanede kırık bir kemik röntgenle, anne karnındaki bebek ultrasonla izlenir. Gemiler deniz dibini sonarla, hava trafiği uçakları radarla bulur.\n\nHepsinde aynı fikir var: bir dalga gönderilir ya da cisimden gelen ışıma toplanır; dalganın madde ile etkileşimi ölçülür ve bilgisayar bunu görüntüye çevirir.\n\nBu cihazların her biri bir fizik buluşunun ürünüdür."
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: ses, ışık ve yankı",
+      "steps": [
+        "Ses mekanik dalgadır; boşlukta yayılmaz.",
+        "Elektromanyetik dalgalar boşlukta 3·10⁸ m/s ile yayılır.",
+        "Sesin engelden yansıyıp dönmesine yankı denir.",
+        "Spektrum: radyo, mikrodalga, kızılötesi, görünür, morötesi, X, gama."
+      ],
+      "recallFrom": [
+        "g12-dalga-mekanigi-elektromanyetik-dalgalar",
+        "g10-dalgalar-dalgalarin-yayilma-suratini",
+        "g10-dalgalar-su-dalgalarinda-yansima"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Hangi cihaz hangi dalgayı kullanır?",
+      "steps": [
+        "Ultrason ve sonar ses dalgasıyla, yani mekanik dalgayla çalışır.",
+        "Öteki cihazlar elektromanyetik dalgadan ya da alandan yararlanır."
+      ],
+      "webScene": {
+        "scene": "deviceWaves",
+        "beats": [
+          {
+            "phase": "mekanik",
+            "caption": "Ultrason ve sonar ses dalgasıyla, yani mekanik dalgayla çalışır."
+          },
+          {
+            "phase": "em",
+            "caption": "Öteki cihazlar elektromanyetik dalgadan ya da alandan yararlanır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Röntgen (X-ray)",
+      "steps": [
+        "X ışını kasın içinden geçer, kemikte soğurulur.",
+        "Bagaj taraması da aynı ilkeyle çalışır."
+      ],
+      "webScene": {
+        "scene": "xrayFilm",
+        "beats": [
+          {
+            "phase": "gec",
+            "caption": "X ışını kasın içinden geçer, kemikte soğurulur."
+          },
+          {
+            "phase": "bagaj",
+            "caption": "Bagaj taraması da aynı ilkeyle çalışır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Bilgisayarlı tomografi",
+      "steps": [
+        "X ışını tüpü hastanın çevresinde döner.",
+        "Bilgisayar ölçümleri birleştirip vücudun kesitini çizer."
+      ],
+      "webScene": {
+        "scene": "ctScan",
+        "beats": [
+          {
+            "phase": "don",
+            "caption": "X ışını tüpü hastanın çevresinde döner."
+          },
+          {
+            "phase": "kesit",
+            "caption": "Bilgisayar ölçümleri birleştirip vücudun kesitini çizer."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "MR görüntüleme",
+      "steps": [
+        "Güçlü manyetik alan hidrojen çekirdeklerini hizalar.",
+        "Radyo dalgası çekirdeklerin yönünü değiştirir.",
+        "Eski hâllerine dönerken yaydıkları sinyal görüntüye çevrilir."
+      ],
+      "webScene": {
+        "scene": "mriSpins",
+        "beats": [
+          {
+            "phase": "hizala",
+            "caption": "Güçlü manyetik alan hidrojen çekirdeklerini hizalar."
+          },
+          {
+            "phase": "radyo",
+            "caption": "Radyo dalgası çekirdeklerin yönünü değiştirir."
+          },
+          {
+            "phase": "sinyal",
+            "caption": "Eski hâllerine dönerken yaydıkları sinyal görüntüye çevrilir."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "PET görüntüleme",
+      "steps": [
+        "İşaretli glikoz, çok çalışan hücrelerde toplanır.",
+        "Pozitron ile elektron yok olur; zıt yönde iki gama ışını çıkar."
+      ],
+      "webScene": {
+        "scene": "petGamma",
+        "beats": [
+          {
+            "phase": "topla",
+            "caption": "İşaretli glikoz, çok çalışan hücrelerde toplanır."
+          },
+          {
+            "phase": "yokol",
+            "caption": "Pozitron ile elektron yok olur; zıt yönde iki gama ışını çıkar."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Sonar: sesle derinlik ölçmek",
+      "steps": [
+        "Yankının dönüş süresi derinliği verir.",
+        "Balık sürüsünün yankısı daha erken döner."
+      ],
+      "webScene": {
+        "scene": "sonarMap",
+        "beats": [
+          {
+            "phase": "dip",
+            "caption": "Yankının dönüş süresi derinliği verir."
+          },
+          {
+            "phase": "suru",
+            "caption": "Balık sürüsünün yankısı daha erken döner."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "formula",
+      "title": "Yankı ile uzaklık",
+      "formula": "*d* = *v*·*t* / 2",
+      "notes": [
+        "*v*: dalganın ortamdaki sürati",
+        "*t*: gidiş ve dönüş için geçen toplam süre",
+        "2'ye bölünür, çünkü dalga aynı yolu iki kez alır.",
+        "Ses suda yaklaşık 1500 m/s, radar dalgası havada 3·10⁸ m/s ile yayılır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Ultrason",
+      "steps": [
+        "Doku sınırlarından dönen yankılar algılanır.",
+        "Yankıların süresi ve şiddeti görüntüyü oluşturur."
+      ],
+      "webScene": {
+        "scene": "ultrasoundProbe",
+        "beats": [
+          {
+            "phase": "gonder",
+            "caption": "Doku sınırlarından dönen yankılar algılanır."
+          },
+          {
+            "phase": "goruntu",
+            "caption": "Yankıların süresi ve şiddeti görüntüyü oluşturur."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Ses nasıl üretilir ve algılanır?",
+      "steps": [
+        "Değişken gerilim kristali titreştirir, ses oluşur.",
+        "Dönen yankı kristali sıkıştırır, gerilim oluşur."
+      ],
+      "webScene": {
+        "scene": "piezoCrystal",
+        "beats": [
+          {
+            "phase": "ses",
+            "caption": "Değişken gerilim kristali titreştirir, ses oluşur."
+          },
+          {
+            "phase": "sinyal",
+            "caption": "Dönen yankı kristali sıkıştırır, gerilim oluşur."
+          }
+        ],
+        "start": {}
+      },
+      "enrichment": true
+    },
+    {
+      "type": "steps",
+      "title": "Radar",
+      "steps": [
+        "Mikrodalga uçaktan yansır; süreden uzaklık bulunur.",
+        "Dönen dalganın frekans farkından hız bulunur."
+      ],
+      "webScene": {
+        "scene": "radarSweep",
+        "beats": [
+          {
+            "phase": "uzaklik",
+            "caption": "Mikrodalga uçaktan yansır; süreden uzaklık bulunur."
+          },
+          {
+            "phase": "hiz",
+            "caption": "Dönen dalganın frekans farkından hız bulunur."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Radyo teleskobu",
+      "steps": [
+        "Dev çanak, gök cisimlerinin radyo dalgalarını odağa toplar.",
+        "Çok sayıda çanak birlikte tek dev teleskop gibi çalışır."
+      ],
+      "webScene": {
+        "scene": "radioDish",
+        "beats": [
+          {
+            "phase": "topla",
+            "caption": "Dev çanak, gök cisimlerinin radyo dalgalarını odağa toplar."
+          },
+          {
+            "phase": "dizi",
+            "caption": "Çok sayıda çanak birlikte tek dev teleskop gibi çalışır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Metal dedektörü",
+      "steps": [
+        "Bobinden geçen değişken akım, değişen bir manyetik alan oluşturur.",
+        "Alan metalde girdap akımları oluşturur.",
+        "Girdap akımlarının manyetik alanı bobine etki eder.",
+        "Cihaz bu değişimi algılar ve sesle uyarır."
+      ],
+      "webScene": {
+        "scene": "metalDetector",
+        "beats": [
+          {
+            "phase": "coil",
+            "caption": "Bobinden geçen değişken akım, değişen bir manyetik alan oluşturur."
+          },
+          {
+            "phase": "approach",
+            "caption": "Alan metalde girdap akımları oluşturur."
+          },
+          {
+            "phase": "reflect",
+            "caption": "Girdap akımlarının manyetik alanı bobine etki eder."
+          },
+          {
+            "phase": "signal",
+            "caption": "Cihaz bu değişimi algılar ve sesle uyarır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Termal kamera",
+      "steps": [
+        "Cisimlerin yaydığı kızılötesi ışınım renge çevrilir."
+      ],
+      "webScene": {
+        "scene": "thermalView",
+        "beats": [
+          {
+            "phase": "goster",
+            "caption": "Cisimlerin yaydığı kızılötesi ışınım renge çevrilir."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "LCD ve plazma ekran",
+      "steps": [
+        "Burulmuş sıvı kristal ışığı döndürür, piksel aydınlık olur.",
+        "Gerilim verilince ışık ikinci süzgeçte kalır, piksel kararır.",
+        "Plazma ekranda her hücre kendi ışığını üretir."
+      ],
+      "webScene": {
+        "scene": "lcdPlasma",
+        "beats": [
+          {
+            "phase": "acik",
+            "caption": "Burulmuş sıvı kristal ışığı döndürür, piksel aydınlık olur."
+          },
+          {
+            "phase": "kapali",
+            "caption": "Gerilim verilince ışık ikinci süzgeçte kalır, piksel kararır."
+          },
+          {
+            "phase": "plazma",
+            "caption": "Plazma ekranda her hücre kendi ışığını üretir."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: görüntüleme merkezi",
+      "lead": "Cihazı seç, yankıyı hesapla.",
+      "steps": [
+        "**Hangi cihaz?** İşe uygun cihazı seçin.",
+        "**Dibi bul:** sonarın yankısından derinliği işaretleyin.",
+        "**Uçağı izle:** radarın yankısından uzaklığı bulun."
+      ],
+      "webSim": {
+        "simulation": "imagingGame",
+        "start": {}
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Mekanik dalga kullananlar: ultrason ve sonar.",
+        "Elektromanyetik dalga ya da alan kullananlar: radar, radyo teleskobu, MR, röntgen, tomografi, metal dedektörü.",
+        "Yankı ile uzaklık: *d* = *v*·*t* / 2.",
+        "Röntgen ve tomografi iyonlaştırıcı ışınım kullanır; ultrason ve MR kullanmaz.",
+        "Metal dedektörü, metalde oluşan girdap akımlarını algılar."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "g12-modern-fizigin-goruntuleme-teknolojileri-ornek-1",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Deniz, bir belgeselde yarasaların zifiri karanlıkta uçarken engellere çarpmadığını izliyor. Yarasa kısa, çok tiz sesler çıkarıyor ve engellerden yansıyan yankıları kulaklarıyla algılıyor.",
+      "stem": "Aşağıdaki cihazlardan hangisi yarasanın kullandığı yönteme en çok benzeyen bir ilkeyle çalışır?",
+      "options": [
+        "Sonar",
+        "Termal kamera",
+        "Röntgen",
+        "PET"
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "Yarasa ses dalgası gönderir ve engelden yansıyan yankıyı algılar; yankının dönme süresi engelin uzaklığını verir.",
+        "Sonar da suya ses dalgası gönderir ve cisimlerden yansıyan yankıyı ölçer: ilke aynıdır.",
+        "Termal kamera da karanlıkta görür ama cisimlerin yaydığı kızılötesi ışımayı algılar; dalga göndermez.",
+        "Röntgen vücuttan geçen X ışınlarını, PET vücuttan çıkan gama ışınlarını ölçer; yankı kullanmazlar."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g12-modern-fizigin-goruntuleme-teknolojileri-ornek-2",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Selin, bir ultrason cihazının tanıtımını izliyor. Prob karaciğerdeki K ve L kistlerine ses atmaları gönderiyor; K kistinden gelen yankı, L kistinden gelen yankının iki katı sürede proba dönüyor. Ses dokunun her yerinde aynı süratle yayılıyor kabul ediliyor.",
+      "stem": "Buna göre aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "K kisti proba L kistinden daha yakındır.",
+        "İki kist probdan eşit uzaklıktadır; yankı süresi uzaklığa bağlı değildir.",
+        "Yankıyı oluşturan dalga, dokulardan yansıyan X ışınıdır.",
+        "K kisti probdan, L kistinin yaklaşık iki katı uzaklıktadır."
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "Ses kiste gidip geri döner; yankının dönme süresi gidip gelinen yolla orantılıdır.",
+        "Sürat aynı olduğundan süre iki katına çıkınca yol, dolayısıyla uzaklık da iki katına çıkar: K, L'den iki kat uzaktadır.",
+        "Geç dönen yankı daha uzaktaki bir sınırdan gelir. Ultrason ses dalgası kullanır; X ışını kullanan yöntem röntgendir."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g12-modern-fizigin-goruntuleme-teknolojileri-ornek-3",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Murat, bir filmde denizaltının çevresindeki gemileri ve kayalıkları sonarla bulduğunu görüyor. Hava trafiğinde kullanılan radarın neden su altında kullanılmadığını merak ediyor.",
+      "stem": "Su altında radar yerine sonar kullanılmasının nedeni aşağıdakilerden hangisidir?",
+      "options": [
+        "Ses dalgaları suda radyo dalgalarından daha hızlı yayılır.",
+        "Radyo dalgaları deniz suyunda çok çabuk soğurulur; ses dalgaları suda uzaklara yayılabilir.",
+        "Radyo dalgaları yayılmak için maddesel bir ortama gerek duyar.",
+        "Ses dalgaları elektromanyetik dalgadır; sudan etkilenmez."
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Radar radyo dalgası (mikrodalga) kullanır; tuzlu deniz suyu bu dalgaları kısa bir uzaklıkta soğurur, yankı geri dönemez.",
+        "Ses mekanik bir dalgadır; suda iyi yayılır ve uzaktaki cisimlerden yankı alınabilir.",
+        "Radyo dalgası suda da sesten çok daha hızlıdır; sonarın seçilme nedeni sürat değil, dalganın suda soğurulmamasıdır.",
+        "Radyo dalgaları ortam gerektirmez; ses ise elektromanyetik değil mekanik bir dalgadır."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g12-modern-fizigin-goruntuleme-teknolojileri-ornek-4",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Ahu, bir PET cihazının hastanın çevresini saran halka biçimli dedektörlerden oluştuğunu öğreniyor. Vücutta bir pozitron ile bir elektron yok olduğunda iki gama ışını birbirine zıt yönde çıkıyor; cihaz yalnızca halkanın iki ayrı noktasına aynı anda ulaşan gama ışınlarını kaydediyor.",
+      "stem": "İki gama ışınının aynı anda algılanması cihaza hangi bilgiyi verir?",
+      "options": [
+        "Gama ışınlarının enerjisinin iki katına çıktığını",
+        "Dokuların X ışınlarını ne kadar soğurduğunu",
+        "Yok olmanın, bu iki dedektörü birleştiren doğru üzerinde bir noktada gerçekleştiğini",
+        "Gama ışınlarının vücuttaki su moleküllerinden yansıdığını"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "İki gama ışını aynı noktadan, birbirine zıt yönde çıkar ve aynı anda iki dedektöre ulaşır.",
+        "Zıt yönde giden iki ışının yolu tek bir doğru oluşturur: yok olma bu doğrunun üzerinde bir yerde olmuştur.",
+        "Bu tür birçok doğru bilgisayarda kesiştirilerek işaretli maddenin toplandığı yer (ör. bir tümör) bulunur.",
+        "Gama ışınları yansımaz ve enerjileri değişmez; X ışınlarının soğurulmasını ölçen yöntemler röntgen ve tomografidir."
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "g12-modern-fizigin-goruntuleme-teknolojileri-ornek-5",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Kaan'ın eski LCD televizyonunun arka aydınlatması bozuluyor; ekran açıkken siyah görünüyor ama ses geliyor. Kaan ekrana yakından bir el feneri tuttuğunda, fenerin aydınlattığı bölgede görüntüyü soluk da olsa seçebiliyor.",
+      "stem": "Bu gözlem LCD ekranla ilgili aşağıdakilerden hangisini destekler?",
+      "options": [
+        "Her piksel kendi ışığını üretir; bozulan pikseller kararmıştır.",
+        "Sıvı kristaller ışık üretmez; başka bir kaynaktan gelen ışığın geçişini denetleyerek görüntü oluşturur.",
+        "Görüntüyü, fosfor kaplamaya çarpan morötesi ışık oluşturur.",
+        "Sıvı kristaller gerilim uygulanınca ısınıp ışık yayar."
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Arka aydınlatma bozulunca ekran kararıyor ama sıvı kristaller hâlâ görüntüye göre ayarlanıyor.",
+        "El fenerinin ışığı kullanılınca görüntü seçilebiliyor: görüntüyü sıvı kristaller oluşturur, ışığı ise ayrı bir kaynak verir.",
+        "Her hücresi kendi ışığını üreten, fosfor kaplamalı ekran plazma ekrandır; LCD'de sıvı kristaller ışık yaymaz, yalnızca süzer."
+      ],
+      "difficulty": 2
+    }
+  ]
+}

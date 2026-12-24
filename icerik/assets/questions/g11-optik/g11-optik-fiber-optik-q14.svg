@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" width="560" height="400" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="560" height="400" fill="#FFFFFF"/>
+<circle cx="200" cy="200" r="170" fill="#B8C0CC" stroke="#4A5464" stroke-width="3"/>
+<circle cx="200" cy="200" r="140" fill="#EADFB4" stroke="#4A5464" stroke-width="3"/>
+<circle cx="200" cy="200" r="100" fill="#D9D4C7" stroke="#4A5464" stroke-width="3"/>
+<circle cx="200" cy="200" r="55" fill="#E4EEF4" stroke="#4A5464" stroke-width="3"/>
+<line x1="319" y1="100" x2="440" y2="70" stroke="#151B26" stroke-width="2.5" stroke-linecap="butt"/>
+<circle cx="319" cy="100" r="5" fill="#151B26"/>
+<text x="475" y="83" font-size="40" text-anchor="start" fill="#151B26" font-weight="600">K</text>
+<line x1="317" y1="175" x2="440" y2="150" stroke="#151B26" stroke-width="2.5" stroke-linecap="butt"/>
+<circle cx="317" cy="175" r="5" fill="#151B26"/>
+<text x="475" y="163" font-size="40" text-anchor="start" fill="#151B26" font-weight="600">L</text>
+<line x1="276" y1="216" x2="440" y2="240" stroke="#151B26" stroke-width="2.5" stroke-linecap="butt"/>
+<circle cx="276" cy="216" r="5" fill="#151B26"/>
+<text x="475" y="253" font-size="40" text-anchor="start" fill="#151B26" font-weight="600">M</text>
+<line x1="220" y1="240" x2="440" y2="330" stroke="#151B26" stroke-width="2.5" stroke-linecap="butt"/>
+<circle cx="220" cy="240" r="5" fill="#151B26"/>
+<text x="475" y="343" font-size="40" text-anchor="start" fill="#151B26" font-weight="600">N</text>
+</svg>

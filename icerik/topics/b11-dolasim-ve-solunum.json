@@ -1,0 +1,161 @@
+{
+  "id": "b11-dolasim-ve-solunum",
+  "title": "Dolaşım ve Solunum Sistemi",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Dolaşım ve Solunum Sistemi",
+      "subtitle": "Kalp, damarlar, küçük-büyük dolaşım ve alveoller"
+    },
+    {
+      "type": "imageText",
+      "title": "Kalp ve gaz alışverişi",
+      "image": "biyoloji-genel-hucre-ve-organeller.png",
+      "body": "Küçük kan dolaşımı kanı sağ karıncıktan akciğerlere götürüp oksijenlendirir ve sol kulakçığa getirir. Büyük dolaşım ise temiz kanı sol karıncıktan tüm vücuda pompalar. Gaz değişimi alveollerde difüzyonla olur."
+    },
+    {
+      "type": "formula",
+      "title": "Kan damarları akış yönü",
+      "formula": "Kalp → Atardamar → Kılcal damar (madde değişimi) → Toplardamar → Kalp",
+      "notes": [
+        "Kan basıncı en yüksek atardamarda, akış hızı en yavaş kılcal damardadır."
+      ]
+    },
+    {
+      "type": "quickCheck",
+      "title": "Hızlı yoklama: madde değişimi",
+      "question": "Kan ile doku hücreleri arasındaki madde alışverişi hangi damarlarda gerçekleşir?",
+      "options": [
+        "Atardamar",
+        "Toplardamar",
+        "Kılcal damar",
+        "Aort"
+      ],
+      "answerIndex": 2,
+      "explanation": "Tek katlı epitelden oluşan kılcal damarlarda."
+    },
+    {
+      "type": "graph",
+      "title": "Grafik: damar türlerine göre kan basıncı düşüşü",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Damar (1: Atar, 2: Kılcal, 3: Toplar)",
+        "yLabel": "Basınç (mmHg)",
+        "series": [
+          {
+            "name": "Basınç",
+            "points": [
+              [
+                1,
+                120
+              ],
+              [
+                2,
+                35
+              ],
+              [
+                3,
+                10
+              ]
+            ]
+          }
+        ],
+        "note": "Kan basıncı atardamardan toplardamara doğru sürekli düşer."
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Küçük dolaşım: kalp ↔ akciğer; Büyük dolaşım: kalp ↔ vücut.",
+        "Alveollerde O₂ ve CO₂ değişimi difüzyonla olur."
+      ]
+    },
+    {
+      "type": "title",
+      "title": "Yazılı Soruları",
+      "subtitle": "Açık uçlu pekiştirme ve değerlendirme soruları"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 1",
+      "difficulty": "medium",
+      "question": "Kılcal damarlarda kan akış hızının en yavaş olmasının biyolojik önemini açıklayınız.",
+      "image": "biyoloji-genel-hucre-ve-organeller.png",
+      "solution": [
+        "Akışın yavaş olması kan ile doku sıvısı arasında oksijen, besin ve atık madde alışverişi için yeterli süre sağlar."
+      ],
+      "answer": "Madde alışverişi için yeterli süre sağlaması"
+    }
+  ],
+  "questions": [
+    {
+      "id": "b11-dolasim-ve-solunum-q1",
+      "kind": "example",
+      "story": "Öğrenci dolaşım ve solunum sistemi konusundaki 1. soruyu çözüyor.",
+      "stem": "Oksijeni kanda taşıyan pigment hangisidir?",
+      "options": [
+        "Hemoglobin",
+        "Klorofil",
+        "Melanin",
+        "Keratin"
+      ],
+      "answerIndex": 0,
+      "explanation": "Hemoglobin (alyuvarlarda).",
+      "solutionSteps": [
+        "Hemoglobin (alyuvarlarda)."
+      ]
+    },
+    {
+      "id": "b11-dolasim-ve-solunum-q2",
+      "kind": "example",
+      "story": "Öğrenci dolaşım ve solunum sistemi konusundaki 2. soruyu çözüyor.",
+      "stem": "Küçük kan dolaşımı kalbin hangi odacığından başlar?",
+      "options": [
+        "Sağ karıncık",
+        "Sol karıncık",
+        "Sağ kulakçık",
+        "Sol kulakçık"
+      ],
+      "answerIndex": 0,
+      "explanation": "Sağ karıncıktan.",
+      "solutionSteps": [
+        "Sağ karıncıktan."
+      ]
+    },
+    {
+      "id": "b11-dolasim-ve-solunum-q3",
+      "kind": "example",
+      "story": "Öğrenci dolaşım ve solunum sistemi konusundaki 3. soruyu çözüyor.",
+      "stem": "Akciğerlerde gaz değişiminin yapıldığı kesecikler nedir?",
+      "options": [
+        "Alveol",
+        "Nefron",
+        "Nöron",
+        "Villus"
+      ],
+      "answerIndex": 0,
+      "explanation": "Alveoller.",
+      "solutionSteps": [
+        "Alveoller."
+      ]
+    },
+    {
+      "id": "b11-dolasim-ve-solunum-q4",
+      "kind": "example",
+      "story": "Öğrenci dolaşım ve solunum sistemi konusundaki 4. soruyu çözüyor.",
+      "stem": "Vücuda temiz kanı pompalayan en büyük atardamar hangisidir?",
+      "options": [
+        "Aort",
+        "Akciğer atardamarı",
+        "Alt ana toplardamar",
+        "Kapı toplardamarı"
+      ],
+      "answerIndex": 0,
+      "explanation": "Aort.",
+      "solutionSteps": [
+        "Aort."
+      ]
+    }
+  ]
+}

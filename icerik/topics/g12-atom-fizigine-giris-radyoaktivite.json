@@ -1,0 +1,498 @@
+{
+  "id": "g12-atom-fizigine-giris-radyoaktivite",
+  "title": "Radyoaktivite",
+  "reviewed": false,
+  "slides": [
+    {
+      "type": "title",
+      "title": "Radyoaktivite",
+      "subtitle": "Kararsız çekirdekler, ışımalar ve nükleer enerji",
+      "image": "g12-atom-fizigine-giris-geiger-sayaci.jpg"
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: çekirdek ve temel kuvvetler",
+      "recallFrom": [
+        "g12-atom-fizigine-giris-buyuk-patlama-ve-evrenin-olusumu"
+      ],
+      "steps": [
+        "Proton (uud) +*e* yüklü, nötron (udd) yüksüzdür; ikisi de üç kuarktan oluşur.",
+        "Güçlü nükleer kuvvet çekirdekteki nükleonları bir arada tutar; menzili çekirdek kadardır.",
+        "Zayıf nükleer kuvvet beta bozunmasından sorumludur; menzili çok kısadır.",
+        "Pozitron elektronun karşıt parçacığıdır, yükü +*e*; ikisi karşılaşınca yok olur."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Röntgen ve X ışınları",
+      "image": "g12-atom-fizigine-giris-rontgen-el.jpg",
+      "body": "Wilhelm Conrad Röntgen 1895'te siyah kartonla kaplı bir katot ışını tüpüyle çalışırken, tüpten çıkan görünmez bir ışımanın uzaktaki bir ekranı parlattığını fark etti. Bu ışımaya X ışınları adını verdi.\n\nX ışınları yumuşak dokudan geçer, kemikte daha çok soğurulur; fotoğraftaki ilk görüntülerden birinde eşinin el kemikleri ve yüzüğü seçiliyor. Röntgen 1901'de ilk Nobel Fizik Ödülü'nü aldı.\n\nX ışınları çekirdekten değil elektronlardan kaynaklanır: hızlı elektronlar hedefte yavaşlarken ve hedef atomların iç elektronları seviye değiştirirken oluşur."
+    },
+    {
+      "type": "imageText",
+      "title": "Becquerel ve Curie'ler",
+      "image": "g12-atom-fizigine-giris-marie-curie.jpg",
+      "body": "1896'da Henri Becquerel, uranyum tuzlarının ışık görmeden de fotoğraf plakasını kararttığını buldu: uranyum kendiliğinden ışıma yapıyordu.\n\nMarie Curie bu olaya radyoaktivite adını verdi; Pierre Curie ile 1898'de polonyum ve radyumu buldu. 1903'te fizik, 1911'de kimya dalında Nobel ödülü aldı."
+    },
+    {
+      "type": "steps",
+      "title": "Çekirdeği anlatan kavramlar",
+      "steps": [
+        "**Nükleon:** çekirdekteki proton ve nötronların ortak adı.",
+        "**Atom numarası (*Z*):** çekirdekteki proton sayısı; elementi belirler.",
+        "**Kütle numarası (*A*):** proton ve nötron sayılarının toplamı: *A* = *Z* + *N*.",
+        "**Nötron sayısı (*N*):** *N* = *A* − *Z*.",
+        "**Gösterim:** kütle numarası sol üstte, atom numarası sol altta yazılır: ¹⁴₆C.",
+        "**İzotop:** atom numarası aynı, kütle numarası farklı çekirdekler: ¹²₆C ve ¹⁴₆C."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Çekirdeği ne bir arada tutar?",
+      "steps": [
+        "Güçlü nükleer kuvvet, protonların itmesine üstün gelir.",
+        "Çok büyük çekirdekte itme ağır basar; çekirdek kararsızdır."
+      ],
+      "webScene": {
+        "scene": "nucleusForces",
+        "beats": [
+          {
+            "phase": "kucuk",
+            "caption": "Güçlü nükleer kuvvet, protonların itmesine üstün gelir."
+          },
+          {
+            "phase": "buyuk",
+            "caption": "Çok büyük çekirdekte itme ağır basar; çekirdek kararsızdır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Kararlı çekirdekler",
+      "steps": [
+        "Çekirdek büyüdükçe kararlı kalmak için daha çok nötron gerekir."
+      ],
+      "webScene": {
+        "scene": "stabilityBand",
+        "beats": [
+          {
+            "phase": "band",
+            "caption": "Çekirdek büyüdükçe kararlı kalmak için daha çok nötron gerekir."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Alfa, beta ve gama ışıması",
+      "steps": [
+        "Alfa ışımasında çekirdekten bir helyum çekirdeği çıkar.",
+        "Beta ışımasında bir nötron protona dönüşür, elektron çıkar.",
+        "Gama ışımasında yalnızca enerji çıkar."
+      ],
+      "webScene": {
+        "scene": "decayTypes",
+        "beats": [
+          {
+            "phase": "alfa",
+            "caption": "Alfa ışımasında çekirdekten bir helyum çekirdeği çıkar."
+          },
+          {
+            "phase": "beta",
+            "caption": "Beta ışımasında bir nötron protona dönüşür, elektron çıkar."
+          },
+          {
+            "phase": "gama",
+            "caption": "Gama ışımasında yalnızca enerji çıkar."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Işınların özellikleri",
+      "steps": [
+        "**Alfa (α):** helyum çekirdeği (⁴₂He), yükü +2*e*. Bir kâğıt yaprağıyla durur; iyonlaştırma etkisi en büyüktür.",
+        "**Beta eksi (β⁻):** çekirdekten çıkan elektron, yükü −*e*. Birkaç milimetrelik alüminyumla durur.",
+        "**Beta artı (β⁺):** çekirdekten çıkan pozitron, yükü +*e*. Bir elektronla karşılaşınca ikisi de yok olur.",
+        "**Gama (γ):** yüksek enerjili foton; yüksüz ve kütlesiz. Kalın kurşun ya da beton ancak zayıflatır.",
+        "**Giricilik:** gama > beta > alfa.",
+        "**İyonlaştırma:** alfa > beta > gama."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Işınlar neden geçemez?",
+      "steps": [
+        "Giricilik sırası: gama, beta, alfa."
+      ],
+      "webScene": {
+        "scene": "raysStop",
+        "beats": [
+          {
+            "phase": "engel",
+            "caption": "Giricilik sırası: gama, beta, alfa."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Yarı ömür",
+      "steps": [
+        "Yarı ömür: çekirdeklerin yarısının bozunması için geçen süre.",
+        "Kalan miktar her yarı ömürde yarıya iner."
+      ],
+      "webScene": {
+        "scene": "halfLife",
+        "beats": [
+          {
+            "phase": "say",
+            "caption": "Yarı ömür: çekirdeklerin yarısının bozunması için geçen süre."
+          },
+          {
+            "phase": "egri",
+            "caption": "Kalan miktar her yarı ömürde yarıya iner."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Fisyon ve zincirleme tepkime",
+      "steps": [
+        "Ağır çekirdek nötronla ikiye bölünür.",
+        "Çıkan nötronlar yeni bölünmeler başlatır.",
+        "Denetim çubukları tepkimeyi sabit tutar."
+      ],
+      "webScene": {
+        "scene": "fissionSplit",
+        "beats": [
+          {
+            "phase": "bol",
+            "caption": "Ağır çekirdek nötronla ikiye bölünür."
+          },
+          {
+            "phase": "zincir",
+            "caption": "Çıkan nötronlar yeni bölünmeler başlatır."
+          },
+          {
+            "phase": "denetim",
+            "caption": "Denetim çubukları tepkimeyi sabit tutar."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Füzyon",
+      "steps": [
+        "Hafif çekirdekler birleşip daha ağır bir çekirdek oluşturur.",
+        "Güneş'in ve yıldızların enerjisi füzyondan gelir."
+      ],
+      "webScene": {
+        "scene": "fusionJoin",
+        "beats": [
+          {
+            "phase": "birles",
+            "caption": "Hafif çekirdekler birleşip daha ağır bir çekirdek oluşturur."
+          },
+          {
+            "phase": "gunes",
+            "caption": "Güneş'in ve yıldızların enerjisi füzyondan gelir."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Enerji nereden geliyor?",
+      "steps": [
+        "Tepkimeden sonra toplam kütle biraz azalır.",
+        "Eksilen kütle *E* = *m*·*c*² kadar enerjiye dönüşür."
+      ],
+      "webScene": {
+        "scene": "massToEnergy",
+        "beats": [
+          {
+            "phase": "fark",
+            "caption": "Tepkimeden sonra toplam kütle biraz azalır."
+          },
+          {
+            "phase": "denklem",
+            "caption": "Eksilen kütle *E* = *m*·*c*² kadar enerjiye dönüşür."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Nükleer santral nasıl çalışır?",
+      "steps": [
+        "Fisyonun ısısı suyu buharlaştırır.",
+        "Buhar türbini, türbin jeneratörü döndürür.",
+        "Buhar soğutulup yeniden suya çevrilir."
+      ],
+      "webScene": {
+        "scene": "powerPlant",
+        "beats": [
+          {
+            "phase": "isi",
+            "caption": "Fisyonun ısısı suyu buharlaştırır."
+          },
+          {
+            "phase": "turbin",
+            "caption": "Buhar türbini, türbin jeneratörü döndürür."
+          },
+          {
+            "phase": "sogut",
+            "caption": "Buhar soğutulup yeniden suya çevrilir."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Nükleer enerjinin iki yüzü",
+      "steps": [
+        "**Yararı:** az yakıtla çok enerji üretir; çalışırken karbondioksit salmaz.",
+        "**Yararı:** gece gündüz, hava durumundan bağımsız çalışır.",
+        "**Sakıncası:** atıkları çok uzun süre güvenle saklanmalıdır.",
+        "**Sakıncası:** kaza riski düşüktür ama etkisi büyük olabilir (Çernobil 1986, Fukuşima 2011).",
+        "**Sakıncası:** kurulması pahalı ve uzun sürer."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Türkiye'de nükleer enerji",
+      "steps": [
+        "Mersin'deki Akkuyu Nükleer Güç Santrali Türkiye'nin ilk nükleer santralidir.",
+        "Dört üniteli olarak tasarlandı; her ünitenin gücü 1200 MW, toplamı 4800 MW'tır.",
+        "Aralık 2026'da birinci ünite, elektrik üretimine başlamaya hazırlanıyor.",
+        "Nükleer alandaki denetimi Nükleer Düzenleme Kurumu (NDK) yapar."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Radyasyonun iki türü",
+      "steps": [
+        "İyonize olmayan radyasyon atomdan elektron koparamaz.",
+        "İyonize radyasyon elektron koparır, hücrelere zarar verebilir."
+      ],
+      "webScene": {
+        "scene": "ionizingRays",
+        "beats": [
+          {
+            "phase": "etmez",
+            "caption": "İyonize olmayan radyasyon atomdan elektron koparamaz."
+          },
+          {
+            "phase": "eder",
+            "caption": "İyonize radyasyon elektron koparır, hücrelere zarar verebilir."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Radyasyondan nasıl korunuruz?",
+      "steps": [
+        "Kaynağın yanında kısa süre kalın.",
+        "Kaynaktan uzaklaşın.",
+        "Araya kurşun ya da kalın beton koyun."
+      ],
+      "webScene": {
+        "scene": "radProtect",
+        "beats": [
+          {
+            "phase": "sure",
+            "caption": "Kaynağın yanında kısa süre kalın."
+          },
+          {
+            "phase": "uzak",
+            "caption": "Kaynaktan uzaklaşın."
+          },
+          {
+            "phase": "engel",
+            "caption": "Araya kurşun ya da kalın beton koyun."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Radyasyon kaynakları ve kullanım alanları",
+      "steps": [
+        "**Doğal kaynaklar:** radon gazı, kozmik ışınlar, toprak ve yapı malzemeleri, besinlerdeki potasyum-40.",
+        "**Yapay kaynaklar:** tıbbi görüntüleme (röntgen, tomografi), nükleer tesisler, bazı endüstriyel cihazlar.",
+        "**İyonlaştırıcı radyasyon:** atomlardan elektron koparabilecek enerjide ışıma: X ışınları, alfa, beta, gama.",
+        "**Tıp:** teşhiste radyoaktif izleyiciler ve PET; kanser tedavisinde ışın tedavisi.",
+        "**Endüstri:** tıbbi malzemelerin ve besinlerin ışınlanması, kaynak dikişlerinin denetimi, kalınlık ölçümü.",
+        "**Bilim:** karbon-14 ile arkeolojik buluntuların yaş tayini."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Barış için: Hiroşima ve Nagazaki",
+      "steps": [
+        "Atom bombasında zincirleme fisyon tepkimesi denetimsizdir; çok kısa sürede çok büyük enerji açığa çıkar.",
+        "6 ve 9 Ağustos 1945'te Hiroşima ve Nagazaki'ye atılan atom bombaları iki kenti yerle bir etti.",
+        "Patlamalarda ve sonraki aylarda yüz binden fazla insan hayatını kaybetti.",
+        "Hayatta kalanlarda radyasyona bağlı hastalıklar ve kanser yıllarca sürdü.",
+        "1968'de imzaya açılan Nükleer Silahların Yayılmasını Önleme Antlaşması bu silahların yayılmasını sınırlamayı amaçlar.",
+        "Nükleer silahsızlanma, bu yıkımın bir daha yaşanmaması ve dünya barışı için önemlidir."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Çekirdeğin öyküsündeki bilim insanları",
+      "steps": [
+        "**Câbir bin Hayyân (8. yüzyıl):** maddenin en küçük parçasında büyük bir enerji bulunduğunu düşündüğü aktarılır.",
+        "**Marie ve Pierre Curie:** radyoaktivite, polonyum ve radyum.",
+        "**Lise Meitner ve Otto Hahn:** uranyumun bölünmesi (1938–1939).",
+        "**Behram Kurşunoğlu (1922–2003):** kuramsal fizikçi; kütle çekimi ile elektromanyetizmayı birleştirmeye çalışan bir kuram geliştirdi."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: çekirdek ustası",
+      "lead": "Seç, say, dengele.",
+      "steps": [
+        "**Hangisi?** Işınları özelliklerinden tanıyın.",
+        "**Nötronları say:** tepkime denklemini denkleştirin.",
+        "**Reaktörü dengele:** gücü sabit tutun."
+      ],
+      "webSim": {
+        "simulation": "nuclearGame",
+        "start": {}
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Kararsız çekirdekler ışıma yapar. α: *Z* 2, *A* 4 azalır. β⁻: *Z* 1 artar. γ: ikisi de değişmez.",
+        "Giricilik sırası: gama, beta, alfa.",
+        "Fisyon ağır çekirdeği böler, füzyon hafif çekirdekleri birleştirir; eksilen kütle *E* = *m*·*c*² ile enerjiye dönüşür.",
+        "Santralde fisyonun ısısı buhar üretir; denetim çubukları gücü sabit tutar.",
+        "İyonize radyasyondan korunma: kısa süre, uzak mesafe, engel."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "g12-atom-fizigine-giris-radyoaktivite-ornek-1",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Mert, evindeki duman dedektörünün içinde çok az miktarda amerikyum-241 bulunduğunu ve bu maddenin alfa ışıması yaptığını öğreniyor. Dedektörün yanında durmanın tehlikeli olup olmadığını merak ediyor.",
+      "stem": "Dedektörün kutusunun dışında alfa ışınlarından etkilenilmemesinin nedeni nedir?",
+      "options": [
+        "Alfa ışınları yüksüzdür, bu yüzden insana etki etmez.",
+        "Alfa ışınları çok az girici olduğundan ince bir katmanla, hatta birkaç santimetre havayla durdurulur.",
+        "Alfa ışınları yalnızca karanlıkta yayılır.",
+        "Amerikyum bir kez ışıma yapınca hemen kararlı hâle gelir."
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Alfa parçacığı +2*e* yüklü bir helyum çekirdeğidir; yüksüz değildir.",
+        "Girme gücü çok düşüktür: kâğıt, plastik kutu ya da birkaç santimetrelik hava onu durdurur.",
+        "Bu yüzden kutu dışındakiler etkilenmez; ama alfa kaynağı yutulur ya da solunursa zararlıdır."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g12-atom-fizigine-giris-radyoaktivite-ornek-2",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Nisa, bir belgeselde polonyum-210 (²¹⁰₈₄Po) çekirdeğinin alfa ışıması yaparak başka bir çekirdeğe dönüştüğünü izliyor.",
+      "stem": "Oluşan çekirdeğin kütle numarası ve atom numarası sırasıyla nedir?",
+      "options": [
+        "206 ve 82",
+        "206 ve 80",
+        "210 ve 82",
+        "214 ve 86"
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "Alfa ışımasında çekirdekten ⁴₂He ayrılır.",
+        "Kütle numarası 4 azalır: 210 − 4 = 206. Atom numarası 2 azalır: 84 − 2 = 82.",
+        "Oluşan çekirdek ²⁰⁶₈₂Pb'dir (kurşun-206)."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g12-atom-fizigine-giris-radyoaktivite-ornek-3",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Hastanede çalışan teyzesi, Ayşe'ye PET taramasında karbon-11 gibi β⁺ ışıması yapan çekirdeklerin kullanıldığını anlatıyor. Ayşe, ¹¹₆C çekirdeği β⁺ ışıması yaptığında hangi çekirdeğin oluştuğunu bulmak istiyor.",
+      "stem": "Oluşan çekirdek hangisidir?",
+      "options": [
+        "⁷₄Be",
+        "¹⁰₅B",
+        "¹¹₅B",
+        "¹¹₇N"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "β⁺ ışımasında bir proton nötrona dönüşür ve bir pozitron çıkar.",
+        "Kütle numarası değişmez (11), atom numarası 1 azalır: 6 − 1 = 5.",
+        "Oluşan çekirdek ¹¹₅B'dir (bor-11). ¹¹₇N β⁻ ile, ⁷₄Be alfa ile oluşurdu."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g12-atom-fizigine-giris-radyoaktivite-ornek-4",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Elif'in sınıfı, nükleer santrallerin nasıl elektrik ürettiğini araştırıyor. Elif bulduklarını bir enerji dönüşüm zinciriyle özetlemek istiyor.",
+      "stem": "Nükleer santraldeki enerji dönüşümlerinin sırası hangisidir?",
+      "options": [
+        "Kimyasal enerji → ısı → hareket enerjisi → elektrik enerjisi",
+        "Nükleer enerji → elektrik enerjisi → ısı → hareket enerjisi",
+        "Nükleer enerji → hareket enerjisi → ısı → elektrik enerjisi",
+        "Nükleer enerji → ısı → hareket enerjisi → elektrik enerjisi"
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "Reaktörde çekirdeklerin fisyonuyla nükleer enerji açığa çıkar ve suyu ısıtır.",
+        "Oluşan buhar türbini döndürür: ısı hareket enerjisine dönüşür.",
+        "Türbine bağlı jeneratör hareket enerjisini elektrik enerjisine çevirir. Kömür santralinde ise başlangıç kimyasal enerjidir."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g12-atom-fizigine-giris-radyoaktivite-ornek-5",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Koray, uranyum-238'in (²³⁸₉₂U) bir dizi alfa ve β⁻ bozunmasından sonra radyum-226'ya (²²⁶₈₈Ra) dönüştüğünü okuyor. Bu aradaki bozunmaları saymak istiyor.",
+      "stem": "Bu dönüşümde kaç alfa ve kaç β⁻ bozunması vardır?",
+      "options": [
+        "2 alfa ve 0 β⁻",
+        "3 alfa ve 0 β⁻",
+        "3 alfa ve 2 β⁻",
+        "6 alfa ve 2 β⁻"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Kütle numarasını yalnızca alfa bozunması değiştirir: (238 − 226) / 4 = 3 alfa.",
+        "3 alfa atom numarasını 6 azaltır: 92 − 6 = 86.",
+        "Radyumun atom numarası 88: 88 − 86 = 2 β⁻ bozunması gerekir. Cevap: 3 alfa ve 2 β⁻."
+      ],
+      "difficulty": 3
+    }
+  ]
+}

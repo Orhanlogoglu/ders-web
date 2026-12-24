@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="520" fill="#FFFFFF"/>
+<polyline points="190,150 690,150 690,450 190,450 190,150" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="153.0" y="286.0" width="74" height="28" fill="#FFFFFF"/>
+<line x1="155.0" y1="292.0" x2="225.0" y2="292.0" stroke="#151B26" stroke-width="4" stroke-linecap="butt"/>
+<line x1="172.0" y1="308.0" x2="208.0" y2="308.0" stroke="#151B26" stroke-width="11" stroke-linecap="butt"/>
+<text x="241.0" y="284.0" font-size="34" text-anchor="middle" fill="#151B26" font-weight="700">+</text>
+<text x="140" y="315" font-size="38" text-anchor="end" fill="#151B26">Üreteç</text>
+<circle cx="320" cy="150" r="32" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<text x="320" y="162.24" font-size="34" text-anchor="middle" fill="#151B26" font-weight="700">A</text>
+<rect x="445.0" y="131.0" width="110" height="38" rx="0" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<line x1="440" y1="190" x2="545.0230947019188" y2="119.98460353205412" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<polygon points="560,110 540.0,112.5 550.0,127.5" fill="#151B26"/>
+<text x="500" y="88" font-size="40" text-anchor="middle" fill="#151B26">Reosta</text>
+<rect x="671.0" y="245.0" width="38" height="110" rx="0" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<text x="650" y="314" font-size="40" text-anchor="end" fill="#151B26"><tspan font-style="italic">R</tspan></text>
+<polyline points="690,210 820,210 820,390 690,390" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="690" cy="210" r="8" fill="#151B26"/>
+<circle cx="690" cy="390" r="8" fill="#151B26"/>
+<circle cx="820" cy="300" r="32" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<text x="820" y="312.24" font-size="34" text-anchor="middle" fill="#151B26" font-weight="700">V</text>
+</svg>

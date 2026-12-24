@@ -1,0 +1,235 @@
+{
+  "id": "g12-enerji-yay-sabiti",
+  "title": "Yay Sabiti",
+  "reviewed": false,
+  "questions": [],
+  "slides": [
+    {
+      "type": "title",
+      "title": "Yay Sabiti",
+      "subtitle": "Bir yay ne kadar serttir?",
+      "image": "g10-dalgalar-yay.jpg"
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: kuvvet ve denge",
+      "steps": [
+        "Kuvvet vektördür; birimi newtondur (N).",
+        "Asılı duran cisimde yukarı ve aşağı kuvvetler eşittir.",
+        "Ağırlık: *G* = *m*·*g*; 100 g'lık cismin ağırlığı yaklaşık 1 N'dur.",
+        "Dinamometre, yayın uzamasından yararlanarak kuvvet ölçer."
+      ],
+      "recallFrom": [
+        "g11-kuvvet-ve-hareket-newton-in-hareket-yasalari"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Yaya ağırlık asalım",
+      "steps": [
+        "Her 1 N'luk ağırlık yayı 2 cm daha uzatır.",
+        "Kuvvetin uzamaya oranı hep aynıdır. Bu oran yay sabitidir."
+      ],
+      "webScene": {
+        "scene": "hookeSpring",
+        "beats": [
+          {
+            "phase": "as",
+            "caption": "Her 1 N'luk ağırlık yayı 2 cm daha uzatır."
+          },
+          {
+            "phase": "oran",
+            "caption": "Kuvvetin uzamaya oranı hep aynıdır. Bu oran yay sabitidir."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Kuvvet–uzanım grafiği",
+      "steps": [
+        "Grafik başlangıçtan geçen bir doğrudur; eğimi yay sabitini verir.",
+        "Y yayının grafiği daha diktir: aynı kuvvetle daha az uzar, daha serttir."
+      ],
+      "webScene": {
+        "scene": "hookeGraph",
+        "beats": [
+          {
+            "phase": "ciz",
+            "caption": "Grafik başlangıçtan geçen bir doğrudur; eğimi yay sabitini verir."
+          },
+          {
+            "phase": "sert",
+            "caption": "Y yayının grafiği daha diktir: aynı kuvvetle daha az uzar, daha serttir."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "formula",
+      "title": "Hooke yasası",
+      "formula": "*F* = *k*·*x*",
+      "notes": [
+        "*F*: yaya uygulanan kuvvet (N)",
+        "*k*: yay sabiti (N/m); yayın sertliğini gösterir",
+        "*x*: uzanım, yayın doğal boyundan farkı (m)",
+        "*k* yayın özelliğidir; kuvvete ve uzanıma bağlı değildir.",
+        "Uzanım metreye çevrilir: 5 cm = 0,05 m."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Yayın kuvveti hep dengeye doğrudur",
+      "steps": [
+        "Yay gerilince cismi geri çeker.",
+        "Yay sıkışınca cismi geri iter.",
+        "Doğal boyundaki yay kuvvet uygulamaz."
+      ],
+      "webScene": {
+        "scene": "springRestoring",
+        "beats": [
+          {
+            "phase": "ger",
+            "caption": "Yay gerilince cismi geri çeker."
+          },
+          {
+            "phase": "sikis",
+            "caption": "Yay sıkışınca cismi geri iter."
+          },
+          {
+            "phase": "denge",
+            "caption": "Doğal boyundaki yay kuvvet uygulamaz."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Her işe ayrı yay",
+      "steps": [
+        "Tükenmez kalemin yayı yumuşaktır: 300 N/m.",
+        "Otomobil yayı yüz kat daha serttir: 30 000 N/m."
+      ],
+      "webScene": {
+        "scene": "springUses",
+        "beats": [
+          {
+            "phase": "kalem",
+            "caption": "Tükenmez kalemin yayı yumuşaktır: 300 N/m."
+          },
+          {
+            "phase": "araba",
+            "caption": "Otomobil yayı yüz kat daha serttir: 30 000 N/m."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Yay ikiye kesilirse",
+      "steps": [
+        "6 N'luk ağırlık bütün yayı 6 cm uzatır.",
+        "Yarım yay aynı ağırlıkla 3 cm uzar: yay sabiti iki katına çıkar."
+      ],
+      "webScene": {
+        "scene": "springCut",
+        "beats": [
+          {
+            "phase": "butun",
+            "caption": "6 N'luk ağırlık bütün yayı 6 cm uzatır."
+          },
+          {
+            "phase": "yarim",
+            "caption": "Yarım yay aynı ağırlıkla 3 cm uzar: yay sabiti iki katına çıkar."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Yayları birlikte kullanmak",
+      "steps": [
+        "Seri bağlı yaylar daha çok uzar: eşdeğer yay daha yumuşaktır.",
+        "Paralel bağlı yaylar yükü paylaşır: eşdeğer yay daha serttir."
+      ],
+      "webScene": {
+        "scene": "springCombos",
+        "beats": [
+          {
+            "phase": "seri",
+            "caption": "Seri bağlı yaylar daha çok uzar: eşdeğer yay daha yumuşaktır."
+          },
+          {
+            "phase": "paralel",
+            "caption": "Paralel bağlı yaylar yükü paylaşır: eşdeğer yay daha serttir."
+          }
+        ],
+        "start": {}
+      },
+      "enrichment": true
+    },
+    {
+      "type": "formula",
+      "title": "Eşdeğer yay sabiti",
+      "formula": "1/*k* = 1/*k*₁ + 1/*k*₂ (seri),  *k* = *k*₁ + *k*₂ (paralel)",
+      "notes": [
+        "Seri: kuvvetler eşit, uzamalar toplanır.",
+        "Paralel: uzamalar eşit, kuvvetler toplanır.",
+        "Özdeş iki yay seri bağlanırsa *k*/2, paralel bağlanırsa 2*k* olur.",
+        "Karışık bağlamada önce paralel (ya da seri) grup tek yaya indirgenir."
+      ],
+      "enrichment": true
+    },
+    {
+      "type": "steps",
+      "title": "Yayı çok gerersek",
+      "steps": [
+        "Esneklik sınırı aşılınca grafik eğrilir ve yay eski boyuna dönemez."
+      ],
+      "webScene": {
+        "scene": "elasticLimit",
+        "beats": [
+          {
+            "phase": "sinir",
+            "caption": "Esneklik sınırı aşılınca grafik eğrilir ve yay eski boyuna dönemez."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: yay ustası",
+      "lead": "Hesapla, ayarla, dene.",
+      "steps": [
+        "**Hangisi?** Doğru yanıtı seçin.",
+        "**Uzamayı bul:** yayın ucunun ineceği yeri işaretleyin.",
+        "**Yayı seç:** gereken yay sabitini ayarlayın.",
+        "**Grafiği çiz:** doğrunun eğimini yaya uydurun."
+      ],
+      "webSim": {
+        "simulation": "springGame",
+        "start": {}
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Esnek yayda kuvvet uzanımla doğru orantılıdır: *F* = *k*·*x*.",
+        "Yay sabiti *k*, kuvvet–uzanım grafiğinin eğimidir; birimi N/m'dir.",
+        "*k* büyüdükçe yay sertleşir.",
+        "Yayın kuvveti hep denge konumuna doğrudur.",
+        "Seri bağlama yumuşatır, paralel bağlama sertleştirir.",
+        "Hooke yasası esneklik sınırına kadar geçerlidir."
+      ]
+    }
+  ]
+}

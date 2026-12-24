@@ -1,0 +1,706 @@
+{
+  "id": "g12-fen-modern-fizik-fotoelektrik-olayi",
+  "title": "Fotoelektrik Olayı",
+  "reviewed": false,
+  "slides": [
+    {
+      "type": "title",
+      "title": "Fotoelektrik Olayı",
+      "subtitle": "Işık metalden elektron söker",
+      "image": "g12-modern-fizik-kapak.jpg"
+    },
+    {
+      "type": "imageText",
+      "title": "Elinizi uzatınca akan musluk",
+      "image": "g12-modern-fizik-fotoselli-musluk.jpg",
+      "body": "Görseldeki krom musluk, henüz lavaboya takılmamış algılayıcılı (fotoselli) bir musluktur. Bu tür musluklarda elinizi uzatınca su akar, çekince durur. Asansör kapıları ve bazı otomatik kapılar da sizi ışıkla algılar.\n\nMusluğun içinde, küçük bir pencerenin arkasındaki verici kızılötesi ışık gönderir. Elinizden yansıyan ışık ışığa duyarlı algılayıcıya düşünce devreden geçen akım değişir ve su akar.\n\nIşığın bir maddeden elektron sökmesine ya da serbest bırakmasına fotoelektrik olay denir."
+    },
+    {
+      "type": "imageText",
+      "title": "Hertz'in gözlemi (1887)",
+      "body": "1887'de Heinrich Hertz, elektromanyetik dalgaları ürettiği ve algıladığı deneylerinde ilginç bir şey fark etti: alıcıdaki kıvılcım aralığına morötesi ışık düşünce kıvılcım daha kolay çakıyordu.\n\nHertz bu etkiyi inceleyip yayımladı ama nedenini açıklayamadı. Kısa süre sonra Wilhelm Hallwachs, morötesi ışık düşen negatif yüklü çinko levhanın yükünü kaybettiğini gösterdi.\n\nElektronun bulunmasından (1897) kısa süre sonra, ışığın metalden söktüğü taneciklerin elektron olduğu anlaşıldı."
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: Planck hipotezi",
+      "recallFrom": [
+        "g12-fen-modern-fizik-kuantum-fizigine-giris"
+      ],
+      "steps": [
+        "Planck (1900): ışıma enerjisi sürekli değil, paketler hâlinde yayılır ve soğurulur.",
+        "Frekansı *f* olan ışımanın bir paketinin enerjisi *h*·*f*'dir; *h* ≈ 6,6·10⁻³⁴ J·s.",
+        "Enerji kesiklidir: *h*·*f*'nin tam katları olabilir, arası olamaz."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Foton",
+      "steps": [
+        "**Foton:** Işığın enerji paketi. Işık, sayısız fotonun oluşturduğu bir akım gibi düşünülebilir.",
+        "**Fotonun enerjisi:** *E* = *h*·*f*; yalnızca frekansa bağlıdır. Mor fotonun enerjisi kırmızınınkinden büyüktür.",
+        "**Yükü ve durgun kütlesi yok:** Foton boşlukta her zaman *c* süratiyle gider.",
+        "**Momentumu var:** Enerji taşıyan foton momentum da taşır; çarpıştığı taneciğe aktarabilir.",
+        "**Işık şiddeti:** Birim zamanda gelen foton sayısıyla artar; bir fotonun enerjisini değiştirmez.",
+        "**Elektronvolt:** 1 eV, bir elektronun 1 V'luk potansiyel farkında kazandığı enerjidir: 1 eV = 1,6·10⁻¹⁹ J."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Fotonun enerjisi",
+      "formula": "*E* = *h*·*f* = *h*·*c*/*λ*",
+      "notes": [
+        "*E*: fotonun enerjisi (J ya da eV)",
+        "*h*: Planck sabiti, yaklaşık 6,6·10⁻³⁴ J·s ya da 4,1·10⁻¹⁵ eV·s",
+        "*f*: frekans (Hz)",
+        "*λ*: dalga boyu (m)",
+        "*h*·*c* = 1240 eV·nm: dalga boyu nm ile yazılınca enerji doğrudan eV çıkar.",
+        "1 eV = 1,6·10⁻¹⁹ J",
+        "Dalga boyu 2 katına çıkarsa fotonun enerjisi yarıya iner."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: elektrik akımı",
+      "recallFrom": [
+        "g10-elektrik-elektrik-akimi"
+      ],
+      "steps": [
+        "Elektrik akımı bir kesitten birim zamanda geçen yüktür: *I* = *q* / Δ*t*; birimi amper (A).",
+        "Metal tellerde yükü elektronlar taşır; dış devrede − uçtan + uca giderler.",
+        "Akımın yönü geleneksel olarak dış devrede + uçtan − uca alınır; elektronların hareketine zıttır."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Fotosel düzeneği",
+      "image": "g12-modern-fizik-fotosel.png",
+      "body": "Havası boşaltılmış cam tüpte ışığa duyarlı metal katot ve anot vardır. Katoda yeterli frekansta ışık düşünce elektronlar sökülür.\n\nSökülen elektronlar (fotoelektronlar) anoda gider; devreden akım geçer ve ampermetre bunu gösterir.\n\nÜreteç ters bağlanırsa anot elektronları geri iter; ters gerilim büyüdükçe akım azalır."
+    },
+    {
+      "type": "steps",
+      "title": "Fotoelektrik olayın kavramları",
+      "steps": [
+        "**Fotoelektron:** Işığın metalden söktüğü elektron.",
+        "**Eşik enerjisi (*W*₀):** Metalden bir elektron sökmek için gereken en küçük enerji; metalin cinsine bağlıdır.",
+        "**Eşik frekansı (*f*₀):** Elektron sökebilen ışığın en küçük frekansı; *W*₀ = *h*·*f*₀.",
+        "**Maksimum kinetik enerji (*E*ₖ,ₘₐₖₛ):** Sökülen en hızlı elektronların kinetik enerjisi.",
+        "**Durdurma gerilimi (*V*ₛ):** En hızlı elektronları da durdurup akımı sıfırlayan ters gerilim.",
+        "**Doyma akımı:** Sökülen bütün elektronlar anoda ulaşınca akımın aldığı en büyük değer."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Deneyin sonuçları",
+      "steps": [
+        "Eşik frekansının altındaki ışık, şiddeti ne olursa olsun elektron sökmez.",
+        "Eşiğin üstündeki ışık, çok zayıf olsa bile elektronu beklemeden, hemen söker.",
+        "Işık şiddeti artınca sökülen elektron sayısı ve doyma akımı artar; *E*ₖ,ₘₐₖₛ değişmez.",
+        "Frekans artınca *E*ₖ,ₘₐₖₛ ve durdurma gerilimi artar.",
+        "Dalga modeli ilk iki sonucu açıklayamaz: ona göre yeterince şiddetli her ışık bir süre sonra elektron sökmeliydi."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Einstein'ın açıklaması (1905)",
+      "image": "g9-fizik-bilimi-einstein.jpg",
+      "body": "Einstein, Planck'ın paket fikrini ışığın kendisine uyguladı: ışık, enerjisi *h*·*f* olan fotonlardan oluşur.\n\nBir foton enerjisinin tamamını tek bir elektrona verir. Bu enerjinin *W*₀ kadarı elektronu metalden koparmaya harcanır, kalanı elektronun kinetik enerjisi olur.\n\nAçıklama deneylerle doğrulandı. Einstein, 1921 Nobel Fizik Ödülü'nü özellikle fotoelektrik olayın yasasını bulduğu için aldı."
+    },
+    {
+      "type": "formula",
+      "title": "Einstein'ın fotoelektrik denklemi",
+      "formula": "*E*ₖ,ₘₐₖₛ = *h*·*f* − *W*₀ = *e*·*V*ₛ",
+      "notes": [
+        "*h*·*f*: gelen fotonun enerjisi; *W*₀ = *h*·*f*₀: metalin eşik enerjisi",
+        "*E*ₖ,ₘₐₖₛ: sökülen en hızlı elektronların kinetik enerjisi",
+        "*e*: elektronun yükü, 1,6·10⁻¹⁹ C; *V*ₛ: durdurma gerilimi (V)",
+        "*h*·*f* < *W*₀ ise elektron sökülmez; *h*·*f* = *W*₀ ise elektron kinetik enerjisiz sökülür.",
+        "*E*ₖ,ₘₐₖₛ eV ile yazılırsa *V*ₛ volt ile sayıca ona eşittir: 1,5 eV ↔ 1,5 V.",
+        "Denklemde ışık şiddeti yok: şiddet yalnızca sökülen elektron sayısını değiştirir."
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "Farklı metaller için *E*ₖ,ₘₐₖₛ–*f* grafiği",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Frekans (10¹⁴ Hz)",
+        "yLabel": "*E*ₖ,ₘₐₖₛ (eV)",
+        "series": [
+          {
+            "name": "Potasyum",
+            "points": [
+              [
+                5.565,
+                0.0
+              ],
+              [
+                6.0,
+                0.18
+              ],
+              [
+                7.0,
+                0.593
+              ],
+              [
+                8.0,
+                1.007
+              ],
+              [
+                9.0,
+                1.42
+              ],
+              [
+                10.0,
+                1.833
+              ],
+              [
+                11.0,
+                2.247
+              ],
+              [
+                12.0,
+                2.66
+              ],
+              [
+                13.0,
+                3.073
+              ],
+              [
+                14.0,
+                3.487
+              ],
+              [
+                15.0,
+                3.9
+              ]
+            ]
+          },
+          {
+            "name": "Kalsiyum",
+            "points": [
+              [
+                7.016,
+                0.0
+              ],
+              [
+                8.0,
+                0.407
+              ],
+              [
+                9.0,
+                0.82
+              ],
+              [
+                10.0,
+                1.233
+              ],
+              [
+                11.0,
+                1.647
+              ],
+              [
+                12.0,
+                2.06
+              ],
+              [
+                13.0,
+                2.473
+              ],
+              [
+                14.0,
+                2.887
+              ],
+              [
+                15.0,
+                3.3
+              ]
+            ]
+          },
+          {
+            "name": "Çinko",
+            "points": [
+              [
+                10.403,
+                0.0
+              ],
+              [
+                11.0,
+                0.247
+              ],
+              [
+                12.0,
+                0.66
+              ],
+              [
+                13.0,
+                1.073
+              ],
+              [
+                14.0,
+                1.487
+              ],
+              [
+                15.0,
+                1.9
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false,
+        "xStep": 1,
+        "yStep": 1,
+        "note": "Simülasyondaki eşik enerjileriyle hesaplandı: potasyum 2,3 eV, kalsiyum 2,9 eV, çinko 4,3 eV. Doğrular paraleldir; frekans 10¹⁴ Hz artınca *E*ₖ,ₘₐₖₛ yaklaşık 0,41 eV artar."
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Grafikten ne okunur?",
+      "steps": [
+        "**Eğim:** Planck sabiti *h*; bütün metallerde aynıdır, doğrular bu yüzden paraleldir.",
+        "**Frekans eksenini kestiği yer:** Metalin eşik frekansı *f*₀.",
+        "**Eşik enerjisi:** *W*₀ = *h*·*f*₀; doğrusu daha sağda olan metalin eşik enerjisi daha büyüktür.",
+        "**Aynı frekansta:** Eşik enerjisi küçük metalden sökülen elektronların *E*ₖ,ₘₐₖₛ değeri büyüktür.",
+        "**Işık şiddeti:** Grafiği değiştirmez; yalnızca sökülen elektron sayısını değiştirir."
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "Akım–gerilim grafiği",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Anot–katot gerilimi (V)",
+        "yLabel": "Akım (mA)",
+        "series": [
+          {
+            "name": "I: mor ışık",
+            "points": [
+              [
+                -3.0,
+                0.0
+              ],
+              [
+                -0.8,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ],
+              [
+                3.0,
+                1.0
+              ]
+            ]
+          },
+          {
+            "name": "II: mor ışık, 2 kat şiddet",
+            "points": [
+              [
+                -3.0,
+                0.0
+              ],
+              [
+                -0.8,
+                0.0
+              ],
+              [
+                0.0,
+                2.0
+              ],
+              [
+                3.0,
+                2.0
+              ]
+            ]
+          },
+          {
+            "name": "III: morötesi ışık, foton sayısı I ile aynı",
+            "points": [
+              [
+                -3.0,
+                0.0
+              ],
+              [
+                -1.42,
+                0.0
+              ],
+              [
+                0.0,
+                1.0
+              ],
+              [
+                3.0,
+                1.0
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false,
+        "xStep": 1,
+        "yStep": 0.5,
+        "note": "Potasyum katot, simülasyondaki basitleştirilmiş model. I ve II aynı frekansta (*V*ₛ = 0,8 V): şiddet iki katına çıkınca doyma akımı iki katına çıkar. III'te birim zamanda gelen foton sayısı I ile aynı, frekans büyük: doyma akımı aynı kalır, *V*ₛ = 1,42 V olur."
+      }
+    },
+    {
+      "type": "simulation",
+      "title": "Simülasyon: fotoelektrik olay",
+      "simulation": "photoelectric",
+      "start": {
+        "frequency": 7.5,
+        "intensity": 5,
+        "metal": 0,
+        "voltage": 1
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Deney: fotoelektrik olayı etkileyen değişkenler",
+      "steps": [
+        "**Düzenek:** Simülasyondaki fotosel: ışık kaynağı, metal katot, anot, ayarlı üreteç, ampermetre ve voltmetre.",
+        "**1. deneme:** Frekansı ve metali sabit tutup ışık şiddetini artırın; akımı ve durdurma gerilimini not edin.",
+        "**2. deneme:** Şiddeti ve metali sabit tutup frekansı artırın; *E*ₖ,ₘₐₖₛ–*f* grafiğini çizin.",
+        "**3. deneme:** Potasyumdan çinkoya geçin; eşik frekansının nasıl değiştiğine bakın.",
+        "**Beklenen sonuç:** Şiddet akımı, frekans *E*ₖ,ₘₐₖₛ'yi değiştirir; metal değişince doğru paralel kayar."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Günlük hayatta fotoelektrik olay",
+      "steps": [
+        "**Fotoselli musluk:** Elden yansıyan kızılötesi ışık algılayıcıya düşünce akım değişir, su akar. Dokunmak gerekmez: hijyen.",
+        "**Güneş pili:** Işık yarı iletkende elektronları serbest bırakır; ışık enerjisi doğrudan elektrik enerjisine dönüşür.",
+        "**Sokak lambası:** Işık algılayıcısı hava kararınca lambayı yakar, sabah söndürür.",
+        "**Kamera algılayıcısı:** Her piksele düşen fotonların serbest bıraktığı elektronlar sayılarak görüntü oluşur.",
+        "**Işık bariyeri:** Işın kesilince akım değişir; üretim bandında ürünleri sayar, kapıların sıkıştırmasını önler."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Olumsuz etki: sahte güneş gözlüğü",
+      "steps": [
+        "Morötesi fotonların enerjisi görünür ışığınkinden büyüktür; göz ve deri hücrelerindeki moleküllere zarar verebilir.",
+        "Kaliteli güneş gözlüğünün camı morötesi ışığı süzer.",
+        "Sahte gözlüğün koyu camı yalnızca görünür ışığı azaltır; karanlıkta göz bebeği büyür.",
+        "Büyüyen göz bebeğinden göze daha çok morötesi foton girer: sahte gözlük, gözlüksüz bakmaktan daha zararlıdır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Araştırma: teknolojide fotoelektrik olay",
+      "steps": [
+        "**Foto çoğaltıcı tüp:** Bir fotonun söktüğü elektron art arda elektrotlarda çoğaltılır; çok zayıf ışık bile ölçülür.",
+        "**Gece görüş aygıtı:** Az sayıdaki fotonun söktüğü elektronlar hızlandırılıp ekranda parlak bir görüntü oluşturur.",
+        "**Güneş pili ve dijital kamera:** Yarı iletkende ışığın serbest bıraktığı elektronlar akım oluşturur.",
+        "**Işık bariyeri:** Üretim bandında ürün sayma, garaj kapısında sıkışmayı önleme, asansör kapısı.",
+        "**Araştırma görevi:** Bir uygulama seçin; ışığın nereye düştüğünü, hangi akımın değiştiğini ve sonucu bir şemayla anlatın."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Tasarım: kendiliğinden yanan bahçe lambası",
+      "steps": [
+        "**Sorun:** Bahçe lambası gündüz boşuna yanıyor; elle açıp kapatmak unutuluyor.",
+        "**Fikir:** Işık algılayıcı gün ışığını ölçer; ışık azalınca lambayı yakan devreyi çalıştırır.",
+        "**Malzemeler:** Işık algılayıcı, pil, anahtar görevi gören bir devre elemanı, LED.",
+        "**Değişkenler:** Algılayıcının yeri ve yönü, ortamın ışığı, lambanın yanma eşiği.",
+        "**Sınama:** Algılayıcıyı elinizle örtün; lamba yanmalı. Elinizi çekince sönmeli.",
+        "**Geliştirme:** Gündüz güneş piliyle şarj olan, gece kendiliğinden yanan bir sürüm tasarlayın."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: morötesi ışık ve kalsiyum",
+      "lead": "Kalsiyumun eşik enerjisi 2,9 eV'tur. Kalsiyum katot, dalga boyu 200 nm olan morötesi ışıkla aydınlatılıyor. Fotonun enerjisini, *E*ₖ,ₘₐₖₛ'yi ve durdurma gerilimini bulun (*h*·*c* = 1240 eV·nm).",
+      "steps": [
+        "*E* = *h*·*c*/*λ* = 1240 eV·nm / 200 nm = 6,2 eV",
+        "*E*ₖ,ₘₐₖₛ = *h*·*f* − *W*₀ = 6,2 eV − 2,9 eV = 3,3 eV",
+        "*e*·*V*ₛ = *E*ₖ,ₘₐₖₛ olduğundan *V*ₛ = 3,3 V",
+        "Joule ile: 3,3 · 1,6·10⁻¹⁹ J ≈ 5,3·10⁻¹⁹ J",
+        "Işık şiddeti artırılırsa *V*ₛ değişmez; yalnızca doyma akımı artar."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: hangi ışık elektron söker?",
+      "lead": "Eşik enerjisi 2,3 eV olan potasyum levha sırayla kırmızı (620 nm), yeşil (496 nm) ve mor (400 nm) ışıkla aydınlatılıyor. Hangilerinde elektron sökülür; sökülenlerin *E*ₖ,ₘₐₖₛ değeri nedir? (*h*·*c* = 1240 eV·nm)",
+      "steps": [
+        "Kırmızı: *E* = 1240 eV·nm / 620 nm = 2,0 eV < 2,3 eV; elektron sökülmez, şiddet ne olursa olsun.",
+        "Yeşil: *E* = 1240 eV·nm / 496 nm = 2,5 eV; *E*ₖ,ₘₐₖₛ = 2,5 eV − 2,3 eV = 0,2 eV",
+        "Mor: *E* = 1240 eV·nm / 400 nm = 3,1 eV; *E*ₖ,ₘₐₖₛ = 3,1 eV − 2,3 eV = 0,8 eV",
+        "Eşik dalga boyu: *λ*₀ = 1240 eV·nm / 2,3 eV ≈ 539 nm; daha uzun dalga boylu ışık elektron sökmez."
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Işık, enerjisi *E* = *h*·*f* = *h*·*c*/*λ* olan fotonlardan oluşur; 1 eV = 1,6·10⁻¹⁹ J.",
+        "Elektron yalnızca fotonun enerjisi eşik enerjisini aşarsa sökülür; şiddet bunu değiştirmez.",
+        "Einstein denklemi: *E*ₖ,ₘₐₖₛ = *h*·*f* − *W*₀ ve *e*·*V*ₛ = *E*ₖ,ₘₐₖₛ.",
+        "*E*ₖ,ₘₐₖₛ–*f* grafiğinin eğimi *h*'dir; doğrunun frekans eksenini kestiği yer eşik frekansıdır.",
+        "Işık şiddeti doyma akımını artırır; frekans *E*ₖ,ₘₐₖₛ'yi ve durdurma gerilimini artırır.",
+        "Fotoselli musluk, güneş pili, foto çoğaltıcı tüp gibi uygulamalar araştırılıp yeni tasarımlara dönüştürülebilir."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "g12-fen-modern-fizik-fotoelektrik-olayi-ornek-1",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Bilim tarihi ödevi hazırlayan İrem, 1887'de Heinrich Hertz'in kıvılcım aralığına morötesi ışık düşünce kıvılcımın daha kolay çaktığını fark ettiğini okuyor. Hertz bu etkinin nedenini açıklayamamıştı.",
+      "stem": "Bu gözlemin bugünkü açıklaması aşağıdakilerden hangisidir?",
+      "options": [
+        "Morötesi ışık havayı ısıtır; sıcak havada kıvılcım daha kolay oluşur.",
+        "Morötesi ışık elektrotlara yük ekler; elektrotlar daha çok yüklenir.",
+        "Morötesi fotonlar elektrotların yüzeyinden elektron söker; serbest kalan elektronlar kıvılcımın oluşmasını kolaylaştırır.",
+        "Morötesi ışık elektrotları titreştirir; titreşen elektrotlar kıvılcım çıkarır."
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Morötesi fotonların enerjisi büyüktür; metal elektrotların eşik enerjisini aşabilir.",
+        "Fotonlar elektrotların yüzeyinden elektron söker: fotoelektrik olay.",
+        "Aralıkta serbest elektronların bulunması kıvılcımın oluşmasını kolaylaştırır. Işık yük eklemez; elektronları serbest bırakır."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g12-fen-modern-fizik-fotoelektrik-olayi-ornek-2",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Ev internetini taşıyan fiber optik kablolarda dalga boyu 1550 nm olan kızılötesi ışık kullanılıyor. Burak, bu ışığın bir fotonunun enerjisini *h*·*c* = 1240 eV·nm değeriyle hesaplamak istiyor.",
+      "stem": "Bir fotonun enerjisi kaç eV'tur?",
+      "options": [
+        "0,8",
+        "1,25",
+        "8,0",
+        "1922"
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "*E* = *h*·*c*/*λ* = 1240 eV·nm / 1550 nm",
+        "*E* = 0,8 eV",
+        "Görünür ışığın fotonları yaklaşık 1,8–3,1 eV'tur; kızılötesi fotonun enerjisi daha küçüktür.",
+        "1,25 oranı ters kurmaktan, 8,0 dalga boyunu 155 nm almaktan, 1922 bölmek yerine çarpmaktan çıkar."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g12-fen-modern-fizik-fotoelektrik-olayi-ornek-3",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Kerem, laboratuvarda eşik enerjisi 3,5·10⁻¹⁹ J olan bir metal levhayı frekansı 1,5·10¹⁵ Hz olan morötesi ışıkla aydınlatıyor. Sökülen elektronları durdurmak için gereken ters gerilimi bulacak.",
+      "stem": "Durdurma gerilimi kaç V'tur? (*h* = 6,6·10⁻³⁴ J·s, *e* = 1,6·10⁻¹⁹ C)",
+      "options": [
+        "2,2",
+        "4,0",
+        "6,2",
+        "6,4"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Fotonun enerjisi: *E* = *h*·*f* = 6,6·10⁻³⁴ J·s · 1,5·10¹⁵ Hz = 9,9·10⁻¹⁹ J",
+        "*E*ₖ,ₘₐₖₛ = 9,9·10⁻¹⁹ J − 3,5·10⁻¹⁹ J = 6,4·10⁻¹⁹ J",
+        "*V*ₛ = *E*ₖ,ₘₐₖₛ / *e* = 6,4·10⁻¹⁹ J / 1,6·10⁻¹⁹ C = 4,0 V",
+        "2,2 eşik enerjisinin eV değeri, 6,2 fotonun eV değeridir; 6,4 ise *e*'ye bölmeyi unutmaktan çıkar."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g12-fen-modern-fizik-fotoelektrik-olayi-ornek-4",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Nehir, fotoelektrik olay simülasyonunda X, Y ve Z metalleri için *E*ₖ,ₘₐₖₛ–*f* grafiğini çiziyor. Sonra üç katodu da frekansı 8,0·10¹⁴ Hz olan ışıkla ayrı ayrı aydınlatmak istiyor.",
+      "stem": "Bu ışık hangi metallerden elektron söker?",
+      "options": [
+        "Yalnız X",
+        "X ve Y",
+        "Y ve Z",
+        "X, Y ve Z"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Doğruların frekans eksenini kestiği yer eşik frekansıdır: X yaklaşık 5,6, Y yaklaşık 7,0, Z yaklaşık 9,0 (10¹⁴ Hz).",
+        "Işığın frekansı eşik frekansından büyükse elektron sökülür.",
+        "8,0·10¹⁴ Hz, X ve Y'nin eşik frekansından büyük, Z'ninkinden küçüktür.",
+        "Elektron X ve Y'den sökülür; Z'den sökülmez."
+      ],
+      "difficulty": 2,
+      "graph": {
+        "kind": "line",
+        "xLabel": "Frekans (10¹⁴ Hz)",
+        "yLabel": "*E*ₖ,ₘₐₖₛ (eV)",
+        "series": [
+          {
+            "name": "X",
+            "points": [
+              [
+                5.565,
+                0.0
+              ],
+              [
+                6.0,
+                0.18
+              ],
+              [
+                7.0,
+                0.593
+              ],
+              [
+                8.0,
+                1.007
+              ],
+              [
+                9.0,
+                1.42
+              ],
+              [
+                10.0,
+                1.833
+              ],
+              [
+                11.0,
+                2.247
+              ],
+              [
+                12.0,
+                2.66
+              ],
+              [
+                13.0,
+                3.073
+              ],
+              [
+                14.0,
+                3.487
+              ],
+              [
+                15.0,
+                3.9
+              ]
+            ]
+          },
+          {
+            "name": "Y",
+            "points": [
+              [
+                7.016,
+                0.0
+              ],
+              [
+                8.0,
+                0.407
+              ],
+              [
+                9.0,
+                0.82
+              ],
+              [
+                10.0,
+                1.233
+              ],
+              [
+                11.0,
+                1.647
+              ],
+              [
+                12.0,
+                2.06
+              ],
+              [
+                13.0,
+                2.473
+              ],
+              [
+                14.0,
+                2.887
+              ],
+              [
+                15.0,
+                3.3
+              ]
+            ]
+          },
+          {
+            "name": "Z",
+            "points": [
+              [
+                8.952,
+                0.0
+              ],
+              [
+                10.0,
+                0.433
+              ],
+              [
+                11.0,
+                0.847
+              ],
+              [
+                12.0,
+                1.26
+              ],
+              [
+                13.0,
+                1.673
+              ],
+              [
+                14.0,
+                2.087
+              ],
+              [
+                15.0,
+                2.5
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false,
+        "xStep": 1,
+        "yStep": 1
+      }
+    },
+    {
+      "id": "g12-fen-modern-fizik-fotoelektrik-olayi-ornek-5",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Sena, bir fotoselin katodunu dalga boyu 400 nm olan mor ışıkla aydınlatıyor ve durdurma gerilimini 0,8 V ölçüyor. Sonra ışık kaynağını değiştirip başka dalga boylarını deneyecek; *h*·*c* = 1240 eV·nm değerini kullanıyor.",
+      "stem": "Aşağıdaki dalga boylarından hangisindeki ışık bu katottan elektron <u>sökemez</u>?",
+      "options": [
+        "350 nm",
+        "450 nm",
+        "500 nm",
+        "600 nm"
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "400 nm'lik fotonun enerjisi: 1240 eV·nm / 400 nm = 3,1 eV; *E*ₖ,ₘₐₖₛ = 0,8 eV",
+        "Eşik enerjisi: *W*₀ = 3,1 eV − 0,8 eV = 2,3 eV",
+        "Eşik dalga boyu: *λ*₀ = 1240 eV·nm / 2,3 eV ≈ 539 nm; daha uzun dalga boylu ışık elektron sökemez.",
+        "600 nm'lik fotonun enerjisi yaklaşık 2,1 eV'tur, 2,3 eV'tan küçüktür: elektron sökemez. 500 nm'lik fotonunki yaklaşık 2,5 eV'tur."
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "g12-fen-modern-fizik-fotoelektrik-olayi-ornek-6",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Selin, hava kararınca kendiliğinden yanan bir bahçe lambası tasarlıyor. Devrede, üzerine düşen ışık azalınca lambayı yakan bir ışık algılayıcı kullanıyor; algılayıcıyı nereye koyacağına karar vermesi gerekiyor.",
+      "stem": "Lambanın düzgün çalışması için algılayıcı nereye konmalıdır?",
+      "options": [
+        "Lambanın hemen altına, lambanın ışığı doğrudan üzerine düşecek biçimde",
+        "Işık geçirmeyen kapalı bir kutunun içine",
+        "Gün ışığını alan ama lambanın ışığının düşmediği bir yere",
+        "Toprağın içine, yağmurdan korunacak biçimde"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Algılayıcı gün ışığını ölçmelidir; bu yüzden gün ışığını alan bir yerde olmalıdır.",
+        "Lambanın ışığı algılayıcıya düşerse lamba yanınca algılayıcı “gündüz” sanar ve lambayı söndürür; lamba yanıp söner.",
+        "Kapalı kutuda ya da toprakta algılayıcı hep karanlık görür; lamba gündüz de yanar.",
+        "Doğru yer: gün ışığını alan ama lambanın ışığının düşmediği bir yer."
+      ],
+      "difficulty": 2
+    }
+  ]
+}

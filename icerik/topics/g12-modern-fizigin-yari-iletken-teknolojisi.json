@@ -1,0 +1,417 @@
+{
+  "id": "g12-modern-fizigin-yari-iletken-teknolojisi",
+  "title": "Yarı İletken Teknolojisi",
+  "reviewed": false,
+  "slides": [
+    {
+      "type": "title",
+      "title": "Yarı İletken Teknolojisi",
+      "subtitle": "Kumdan çipe, ışıktan elektriğe",
+      "image": "g12-modern-fizigin-silisyum-dilim.jpg"
+    },
+    {
+      "type": "imageText",
+      "title": "Kumdan güneş paneline",
+      "image": "g12-modern-fizigin-gunes-paneli.jpg",
+      "body": "Fotoğraftaki güneş panellerinin hücreleri, telefonun işlemcisi, gece lambasındaki LED: hepsinin kalbinde yarı iletken bir malzeme, çoğunlukla silisyum vardır.\n\nSilisyum, kumun ana bileşeni olan silisyum dioksitten elde edilir; yer kabuğunda oksijenden sonra en bol bulunan elementtir.\n\nBir yarı iletkenin iletkenliği katkı, ışık, sıcaklık ve gerilimle denetlenebilir: elektroniğin temeli bu özelliktir."
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: akım ve direnç",
+      "recallFrom": [
+        "g10-elektrik-elektrik-akimi",
+        "g10-elektrik-ohm-yasasi"
+      ],
+      "steps": [
+        "Katılarda akımı elektronlar taşır; akımın yönü elektronların hareketine zıttır.",
+        "Ohm Yasası: *V* = *I*·*R*; direnç sabitken *V* ile *I* doğru orantılıdır.",
+        "Metal ısınınca atomları daha çok titreşir; elektronların sürüklenmesi zorlaşır, direnç artar."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "İletken, yalıtkan, yarı iletken",
+      "steps": [
+        "İletkende çok sayıda serbest elektron vardır.",
+        "Yalıtkanda elektronlar atomlara sıkıca bağlıdır.",
+        "Yarı iletkenin iletkenliği ısı, ışık ve katkıyla değişir."
+      ],
+      "webScene": {
+        "scene": "conductorTypes",
+        "beats": [
+          {
+            "phase": "iletken",
+            "caption": "İletkende çok sayıda serbest elektron vardır."
+          },
+          {
+            "phase": "yalitkan",
+            "caption": "Yalıtkanda elektronlar atomlara sıkıca bağlıdır."
+          },
+          {
+            "phase": "yari",
+            "caption": "Yarı iletkenin iletkenliği ısı, ışık ve katkıyla değişir."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Isınınca direnç ne olur?",
+      "steps": [
+        "Metalin direnci artar, yarı iletkeninki azalır."
+      ],
+      "webScene": {
+        "scene": "tempResistance",
+        "beats": [
+          {
+            "phase": "grafik",
+            "caption": "Metalin direnci artar, yarı iletkeninki azalır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Katkılama: n tipi ve p tipi",
+      "steps": [
+        "Saf silisyumda serbest elektron azdır.",
+        "Fosfor katılınca fazladan bir elektron serbest kalır.",
+        "Bor katılınca pozitif yük gibi davranan bir boşluk oluşur."
+      ],
+      "webScene": {
+        "scene": "dopingTypes",
+        "beats": [
+          {
+            "phase": "saf",
+            "caption": "Saf silisyumda serbest elektron azdır."
+          },
+          {
+            "phase": "n",
+            "caption": "Fosfor katılınca fazladan bir elektron serbest kalır."
+          },
+          {
+            "phase": "p",
+            "caption": "Bor katılınca pozitif yük gibi davranan bir boşluk oluşur."
+          }
+        ],
+        "start": {}
+      },
+      "enrichment": true
+    },
+    {
+      "type": "steps",
+      "title": "Diyot",
+      "steps": [
+        "Doğru yönde bağlı diyot akımı geçirir.",
+        "Pil ters çevrilince diyot akımı durdurur."
+      ],
+      "webScene": {
+        "scene": "diodeValve",
+        "beats": [
+          {
+            "phase": "dogru",
+            "caption": "Doğru yönde bağlı diyot akımı geçirir."
+          },
+          {
+            "phase": "ters",
+            "caption": "Pil ters çevrilince diyot akımı durdurur."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Diyotla doğrultma",
+      "steps": [
+        "Diyot, alternatif akımın yalnızca bir yönünü geçirir."
+      ],
+      "webScene": {
+        "scene": "rectifierWave",
+        "beats": [
+          {
+            "phase": "dogrult",
+            "caption": "Diyot, alternatif akımın yalnızca bir yönünü geçirir."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Transistör",
+      "steps": [
+        "Küçük akım yoksa büyük akım da geçmez.",
+        "Küçük akım, büyük akımın yolunu açar: anahtar.",
+        "Küçük akımdaki değişim büyük akımda görülür: yükselteç."
+      ],
+      "webScene": {
+        "scene": "transistorTap",
+        "beats": [
+          {
+            "phase": "kapali",
+            "caption": "Küçük akım yoksa büyük akım da geçmez."
+          },
+          {
+            "phase": "acik",
+            "caption": "Küçük akım, büyük akımın yolunu açar: anahtar."
+          },
+          {
+            "phase": "yukselt",
+            "caption": "Küçük akımdaki değişim büyük akımda görülür: yükselteç."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Tristör",
+      "steps": [
+        "Tristör tetiklenene kadar akım geçirmez.",
+        "Kısa bir tetikleme akımıyla iletime geçer.",
+        "Akım kesilene kadar iletmeyi sürdürür."
+      ],
+      "webScene": {
+        "scene": "thyristorLatch",
+        "beats": [
+          {
+            "phase": "bekle",
+            "caption": "Tristör tetiklenene kadar akım geçirmez."
+          },
+          {
+            "phase": "tetik",
+            "caption": "Kısa bir tetikleme akımıyla iletime geçer."
+          },
+          {
+            "phase": "kal",
+            "caption": "Akım kesilene kadar iletmeyi sürdürür."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Bütünleşik (entegre) devre",
+      "steps": [
+        "Çip, binlerce parçanın tek bir silisyum dilimde toplanmasıdır.",
+        "Transistörler açık ve kapalı durumlarıyla 1 ve 0 yazar."
+      ],
+      "webScene": {
+        "scene": "chipZoom",
+        "beats": [
+          {
+            "phase": "cip",
+            "caption": "Çip, binlerce parçanın tek bir silisyum dilimde toplanmasıdır."
+          },
+          {
+            "phase": "icerik",
+            "caption": "Transistörler açık ve kapalı durumlarıyla 1 ve 0 yazar."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "LED",
+      "steps": [
+        "LED, akım geçince ışık veren bir diyottur.",
+        "Işığın rengini yarı iletkenin cinsi belirler."
+      ],
+      "webScene": {
+        "scene": "ledPhoton",
+        "beats": [
+          {
+            "phase": "led",
+            "caption": "LED, akım geçince ışık veren bir diyottur."
+          },
+          {
+            "phase": "renk",
+            "caption": "Işığın rengini yarı iletkenin cinsi belirler."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Güneş pili",
+      "steps": [
+        "Güneş pili LED'in tersini yapar: ışıktan elektrik üretir.",
+        "Hücreler seri bağlanınca gerilimleri toplanır."
+      ],
+      "webScene": {
+        "scene": "solarCell",
+        "beats": [
+          {
+            "phase": "uret",
+            "caption": "Güneş pili LED'in tersini yapar: ışıktan elektrik üretir."
+          },
+          {
+            "phase": "panel",
+            "caption": "Hücreler seri bağlanınca gerilimleri toplanır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "formula",
+      "title": "Güneş panelinin gücü",
+      "formula": "*P* = *V*·*I*",
+      "notes": [
+        "*P*: panelin verdiği elektrik gücü (W)",
+        "*V*: panelin uçları arasındaki potansiyel fark (V)",
+        "*I*: panelden geçen akım (A)",
+        "Üretilen enerji: *E* = *P*·*t*. Güç watt, süre saat (h) alınırsa enerji watt-saat (Wh) çıkar.",
+        "1 Wh = 3600 J",
+        "Seri bağlı hücrelerin potansiyel farkları toplanır; panele düşen ışık artınca akım ve güç artar."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Yarı iletkenler neden önemli?",
+      "steps": [
+        "Telefon, bilgisayar, otomobil ve tıp cihazları yarı iletken devre elemanlarıyla çalışır.",
+        "LED lambalar akkor lambaya göre çok daha az enerji harcar.",
+        "Güneş pilleri yakıt kullanmadan elektrik üretir.",
+        "Bardeen, Brattain ve Shockley transistör çalışmalarıyla 1956 Nobel Fizik Ödülü'nü aldı.",
+        "Eskiyen aygıtlar geri dönüştürülmelidir; içlerinde değerli metaller vardır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: çip atölyesi",
+      "lead": "Hesapla, bağla, çalıştır.",
+      "steps": [
+        "**Hangisi?** İşe uygun devre elemanını seçin.",
+        "**Paneli kur:** cihaz için yeterli güneş hücresini bağlayın.",
+        "**LED'i koru:** doğru direnci bulun."
+      ],
+      "webSim": {
+        "simulation": "semiGame",
+        "start": {}
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Yarı iletkenin iletkenliği iletkenle yalıtkan arasındadır; ısınınca direnci azalır.",
+        "Katkılama iletkenliği artırır: n tipinde elektron, p tipinde boşluk çoğunluktadır.",
+        "Diyot akımı tek yönde geçirir.",
+        "Transistör anahtar ve yükselteç olarak kullanılır; tristör tetiklenince iletir.",
+        "Entegre devre çok sayıda elemanı tek çipte toplar.",
+        "LED elektrikten ışık, güneş pili ışıktan elektrik üretir."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "g12-modern-fizigin-yari-iletken-teknolojisi-ornek-1",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Emre, buzdolabının iç sıcaklığını ölçen sensörde, sıcaklık artınca direnci azalan yarı iletken bir eleman kullanıldığını öğreniyor. Buzdolabı çalışmaya başlayınca iç sıcaklık 20 °C'den 4 °C'ye düşüyor.",
+      "stem": "Bu sırada sensördeki yarı iletken elemanın direnci nasıl değişir?",
+      "options": [
+        "Azalır",
+        "Değişmez",
+        "Artar",
+        "Sıfıra iner"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Yarı iletken soğuyunca bağlarından kopan elektron sayısı azalır; yük taşıyıcı sayısı azalır.",
+        "Yük taşıyıcı azalınca direnç artar.",
+        "Soğuyunca direnci azalan madde metaldir; direnci sıfıra inen madde ise süper iletkendir."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g12-modern-fizigin-yari-iletken-teknolojisi-ornek-2",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Ilgın, bir elektronik dersinde saf germanyumun (dört değerlik elektronu) içine çok az miktarda arsenik (beş değerlik elektronu) katıldığını öğreniyor.",
+      "stem": "Elde edilen malzeme için aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "p tipi yarı iletkendir; çoğunluk yük taşıyıcısı boşluktur.",
+        "n tipi yarı iletkendir; malzeme bir bütün olarak negatif yüklüdür.",
+        "Yalıtkan olur; serbest elektron kalmaz.",
+        "n tipi yarı iletkendir; çoğunluk yük taşıyıcısı elektrondur."
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "Arseniğin dört değerlik elektronu komşu germanyum atomlarıyla bağ kurar; beşincisi bağa katılmaz, serbest kalır.",
+        "Serbest elektron sayısı artar: çoğunluk yük taşıyıcısı elektron olan n tipi yarı iletken oluşur.",
+        "Arsenik atomu nötrdür; malzeme bir bütün olarak yüksüzdür. Boşluk oluşturan (p tipi) katkı üç değerlik elektronlu atomdur."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g12-modern-fizigin-yari-iletken-teknolojisi-ornek-3",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Arda, oyuncak arabasının pil yuvasına, pillerin ters takılmasına karşı motorla seri bağlı bir diyot ekliyor. Piller doğru takılınca araba ileri gidiyor.",
+      "stem": "Piller ters takılırsa ne gözlenir?",
+      "options": [
+        "Motor çalışmaz; diyot ters yönde akım geçirmez.",
+        "Motor ters yönde döner; diyot akımın yönünü çevirir.",
+        "Motor daha hızlı döner; diyot akımı yükseltir.",
+        "Motor yine ileri yönde döner; diyot akımın yönünü düzeltir."
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "Diyot akımı yalnızca bir yönde geçirir; piller doğru takılınca diyot doğru yöndedir.",
+        "Piller ters takılınca diyot ters yönde kalır; devreden akım geçmez, motor çalışmaz.",
+        "Diyot olmasaydı motor ters yönde dönerdi. Akımı yükselten eleman transistördür; tek bir diyot akımın yönünü çeviremez."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g12-modern-fizigin-yari-iletken-teknolojisi-ornek-4",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Zeynep'in köy evindeki güneş paneli gündüz 5 saat boyunca 24 V potansiyel farkla 5 A akım veriyor; üretilen enerji aküde depolanıyor. Gece her biri 10 W güç çeken dört LED lamba yakılıyor.",
+      "stem": "Kayıplar yok sayılırsa aküdeki enerji bu lambaları en çok kaç saat yakabilir?",
+      "options": [
+        "3",
+        "12",
+        "15",
+        "60"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Panelin gücü: *P* = *V*·*I* = 24 V · 5 A = 120 W",
+        "Gündüz depolanan enerji: *E* = *P*·*t* = 120 W · 5 h = 600 Wh",
+        "Dört lambanın toplam gücü: 4 · 10 W = 40 W",
+        "Süre: *t* = *E* / *P* = 600 Wh / 40 W = 15 h. Gündüzün 5 saatini unutan 3, lamba sayısını unutan 60 bulur."
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "g12-modern-fizigin-yari-iletken-teknolojisi-ornek-5",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Ece, güneş pilli bir sulama sistemi tasarlıyor. Panelini bir ampermetreye bağlıyor, öğle saatinde farklı açılarda tutuyor ve panelin verdiği akımı ölçüyor.",
+      "stem": "Ece en büyük akımı hangi durumda ölçer?",
+      "options": [
+        "Panel güneş ışınlarına paralel tutulduğunda",
+        "Güneş ışınları panele dik geldiğinde",
+        "Panel gölgedeyken ısıtıldığında",
+        "Akım açıya bağlı değildir; her durumda aynıdır."
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Güneş pili ışık enerjisini elektrik enerjisine çevirir; akım panele düşen ışık miktarına bağlıdır.",
+        "Işınlar panele dik geldiğinde aynı panel yüzeyine en çok ışık düşer; akım en büyüktür.",
+        "Işınlara paralel tutulan panele hemen hemen hiç ışık düşmez; gölgede ısıtmak ise akım üretmez."
+      ],
+      "difficulty": 1
+    }
+  ]
+}

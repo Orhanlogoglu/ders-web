@@ -1,0 +1,518 @@
+{
+  "id": "g12-fen-cembersel-hareket-kutle-cekim-kuvveti",
+  "title": "Kütle Çekim Kuvveti",
+  "reviewed": false,
+  "slides": [
+    {
+      "type": "title",
+      "title": "Kütle Çekim Kuvveti",
+      "subtitle": "Elmayı düşüren, Ay'ı yörüngede tutan kuvvet",
+      "image": "g12-cembersel-hareket-dunya-ay.jpg"
+    },
+    {
+      "type": "imageText",
+      "title": "Ay neden düşmüyor?",
+      "body": "Ağaçtan kopan elma Dünya'ya düşer. Ay da Dünya tarafından çekilir; ama yanal sürati sayesinde yere ulaşmaz, Dünya'nın çevresinde dolanır.\n\nNewton, 1687'de yayımlanan Principia adlı eserinde cisimleri yere düşüren kuvvet ile Ay'ı ve gezegenleri yörüngede tutan kuvvetin aynı olduğunu gösterdi."
+    },
+    {
+      "type": "steps",
+      "title": "Temel kavramlar",
+      "steps": [
+        "**Kütle çekim kuvveti:** kütlesi olan her iki cisim birbirini çeker.",
+        "**Etki–tepki:** iki cisme etki eden çekim kuvvetleri eşit büyüklükte ve zıt yönlüdür.",
+        "**Kütle çekim alanı:** her kütle çevresinde bir çekim alanı oluşturur; alana giren kütle çekilir.",
+        "**Kütle çekim ivmesi (*g*):** alandaki birim kütleye etki eden kuvvet (N/kg = m/s²).",
+        "**Ağırlık:** cisme etki eden kütle çekim kuvveti; büyüklüğü *m*·*g*.",
+        "**Küçük kütleler:** iki öğrenci de birbirini çeker, ama bu kuvvet hissedilemeyecek kadar küçüktür."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "İki kütle birbirini çeker",
+      "image": "g12-cembersel-hareket-iki-kutle.png",
+      "body": "Kuvvet, iki cismin merkezlerini birleştiren doğru boyuncadır ve her cismi ötekine doğru çeker.\n\nKütleler farklı olsa da iki cisme etki eden kuvvetlerin büyüklüğü eşittir; küçük kütleli cismin ivmesi daha büyüktür."
+    },
+    {
+      "type": "formula",
+      "title": "Newton'ın evrensel çekim yasası",
+      "formula": "*F* = *G*·*m*₁·*m*₂ / *d*²",
+      "notes": [
+        "*F*: kütle çekim kuvveti (N)",
+        "*m*₁, *m*₂: cisimlerin kütleleri (kg)",
+        "*d*: kütle merkezleri arasındaki uzaklık (m)",
+        "*G* ≈ 6,67·10⁻¹¹ N·m²/kg²: evrensel çekim sabiti",
+        "Kütlelerden biri 2 katına çıkarsa *F* 2 katına çıkar; uzaklık 2 katına çıkarsa *F* dörtte birine iner."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: iki öğrenci arasındaki çekim",
+      "lead": "Kütleleri 50 kg ve 60 kg olan iki öğrenci, merkezleri arasında 1 m olacak biçimde yan yana duruyor. Aralarındaki kütle çekim kuvveti ne kadardır? (*G* = 6,67·10⁻¹¹ N·m²/kg²)",
+      "steps": [
+        "Öğrenciler küre gibi düşünülür: *F* = *G*·*m*₁·*m*₂ / *d*² = 6,67·10⁻¹¹ · 50 · 60 / 1²",
+        "*F* = 6,67·10⁻¹¹ · 3000 ≈ 2·10⁻⁷ N",
+        "50 kg'lık öğrencinin ağırlığı 500 N; çekim kuvveti bunun yaklaşık 2,5 milyarda biridir: hissedilmez.",
+        "Kütleleri çok büyük olduğu için çekim kuvveti ancak gök cisimleri arasında belirgindir."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "*g*'yi Dünya'nın kütlesi ve yarıçapıyla yazalım",
+      "steps": [
+        "Yüzeydeki *m* kütleli cisme etki eden çekim kuvveti cismin ağırlığıdır: *G*·*M*·*m* / *R*² = *m*·*g*.",
+        "*m* sadeleşir: *g* = *G*·*M* / *R*². Çekim ivmesi cismin kütlesine bağlı değildir.",
+        "*M* Dünya'nın kütlesi, *R* yarıçapıdır: kütle büyükse *g* büyük, yarıçap büyükse *g* küçük olur.",
+        "Yüzeyden *h* yükseklikte merkeze uzaklık *R* + *h*'dir: *g*′ = *G*·*M* / (*R* + *h*)².",
+        "*h* = *R* yüksekliğinde uzaklık 2 katına çıkar; *g* dörtte birine iner."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Kütle çekim ivmesi",
+      "formula": "*g* = *G*·*M* / *R*²",
+      "notes": [
+        "*g*: yüzeydeki kütle çekim ivmesi (m/s²)",
+        "*M*: gezegenin kütlesi (kg)",
+        "*R*: gezegenin yarıçapı (m)",
+        "Gezegenin dışında, merkezden *r* uzaklıkta: *g* = *G*·*M* / *r*²",
+        "1 N/kg = 1 m/s²"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: başka bir gezegende *g*",
+      "lead": "Bir gezegenin kütlesi Dünya'nınkinin 1/10'u, yarıçapı Dünya'nınkinin yarısıdır. Dünya'da *g* = 10 m/s² ise bu gezegenin yüzeyinde *g* kaçtır? Kütlesi 80 kg olan bir robotun orada ağırlığı ne olur?",
+      "steps": [
+        "*g* = *G*·*M* / *R*²: *g* kütleyle doğru, yarıçapın karesiyle ters orantılıdır.",
+        "Kütle 1/10 katı: *g* 1/10 katına iner; yarıçap 1/2 katı: *g* 4 katına çıkar.",
+        "*g*′ = 10 m/s² · (1/10) · 4 = 4 m/s²",
+        "Robotun kütlesi değişmez, 80 kg'dır; ağırlığı 80 kg · 4 m/s² = 320 N olur.",
+        "Bu değerler Mars'a yakındır: Mars yüzeyinde *g* yaklaşık 3,7 m/s²'dir."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Kürenin çekim alanı",
+      "image": "g12-cembersel-hareket-alan-cizgileri.png",
+      "body": "Homojen bir kürenin dışında alan çizgileri merkeze doğrudur; uzaklaştıkça seyrelir, alan zayıflar.\n\nKürenin içinde de çizgiler merkeze doğrudur ama merkeze yaklaştıkça azalır: dış katmanların çekimleri birbirini götürür.\n\nAlan en güçlü yüzeyde, merkezde sıfırdır."
+    },
+    {
+      "type": "steps",
+      "title": "Etkinlik: kürenin çekim alanını çizin",
+      "steps": [
+        "**Malzeme:** kâğıt, pergel, cetvel; kürenin kesiti olarak bir çember çizilir.",
+        "**Dışarıda:** çemberin dışından merkeze doğru, eşit açılarla 12 ok çizin; oklar uzakta seyrek kalır.",
+        "**İçeride:** okları farklı derinliklerde bitirin; merkeze yaklaştıkça daha az ok kalsın.",
+        "**Değişken:** merkeze uzaklık; çizgilerin sıklığı alanın şiddetini gösterir.",
+        "**Beklenen sonuç:** alan yüzeyde en güçlüdür; dışarıda 1/*r*² ile, içeride *r* ile orantılıdır."
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "Merkeze uzaklık ve kütle çekim ivmesi",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Merkeze uzaklık (km)",
+        "yLabel": "Kütle çekim ivmesi (m/s²)",
+        "series": [
+          {
+            "name": "*g*",
+            "points": [
+              [
+                0,
+                0.0
+              ],
+              [
+                1600,
+                2.5
+              ],
+              [
+                3200,
+                5.0
+              ],
+              [
+                4800,
+                7.5
+              ],
+              [
+                6400,
+                10.0
+              ],
+              [
+                8000,
+                6.4
+              ],
+              [
+                9600,
+                4.4444
+              ],
+              [
+                11200,
+                3.2653
+              ],
+              [
+                12800,
+                2.5
+              ],
+              [
+                14400,
+                1.9753
+              ],
+              [
+                16000,
+                1.6
+              ],
+              [
+                17600,
+                1.3223
+              ],
+              [
+                19200,
+                1.1111
+              ],
+              [
+                20800,
+                0.9467
+              ],
+              [
+                22400,
+                0.8163
+              ],
+              [
+                24000,
+                0.7111
+              ],
+              [
+                25600,
+                0.625
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false,
+        "xStep": 6400,
+        "yStep": 2,
+        "note": "Dünya homojen bir küre gibi düşünüldü: *R* = 6400 km, yüzeyde *g* = 10 m/s². İçeride *g* uzaklıkla doğru orantılı artar, dışarıda uzaklığın karesiyle ters orantılı azalır. (Gerçek Dünya'nın yoğunluğu merkeze doğru arttığı için iç kısımdaki eğri farklıdır.)"
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: merkezcil kuvvet",
+      "recallFrom": [
+        "g12-fen-cembersel-hareket-duzgun-cembersel-hareket"
+      ],
+      "steps": [
+        "Düzgün çembersel harekette hız çembere teğettir; merkezcil ivme her an merkeze doğrudur.",
+        "*F*ₘ = *m*·*v*² / *r*; merkezcil kuvvet ayrı bir kuvvet değildir, başka bir kuvvet bu görevi üstlenir.",
+        "*v* = 2π·*r* / *T*; *T*: bir tam turun süresi (periyot)."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Yapay uydular",
+      "image": "g12-cembersel-hareket-kapak.jpg",
+      "body": "Uluslararası Uzay İstasyonu yerden yaklaşık 400 km yükseklikte, yaklaşık 90 dakikada bir tur atar.\n\nİstasyonu yörüngede tutan merkezcil kuvveti Dünya'nın kütle çekim kuvveti sağlar. İstasyon ve içindekiler birlikte serbest düşer; bu yüzden astronotlar ağırlıksız görünür.\n\nO yükseklikte çekim ivmesi yüzeydekinin yaklaşık %90'ı kadardır."
+    },
+    {
+      "type": "steps",
+      "title": "Uydu, Ay ve gezegenler",
+      "steps": [
+        "Yörüngedeki cisim için gereken merkezcil kuvveti kütle çekim kuvveti sağlar.",
+        "Uydu sürekli Dünya'ya doğru düşer; yanal sürati yeterince büyük olduğundan yüzeye ulaşmaz.",
+        "Yakın yörüngedeki uydu daha hızlı dolanır ve periyodu daha kısadır; uzaktaki daha yavaştır.",
+        "Yer eş zamanlı uydu ekvatorun yaklaşık 36 000 km üstünde 24 saatte bir dolanır; yerden hep aynı yerde görünür.",
+        "Ay Dünya'nın çevresinde yaklaşık 27 günde dolanır; gezegenler de Güneş'in çevresinde aynı nedenle dolanır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Yörünge sürati ve periyodu",
+      "steps": [
+        "Çembersel yörüngedeki uyduda merkezcil kuvveti çekim sağlar: *G*·*M*·*m* / *r*² = *m*·*v*² / *r*",
+        "*v* = √(*G*·*M* / *r*): yörünge sürati uydunun kütlesine bağlı değildir.",
+        "*G*·*M* = *g*·*R*² yazılırsa *v* = √(*g*·*R*² / *r*)",
+        "Periyot: *T* = 2π·*r* / *v*; uzaktaki uydu hem daha yavaştır hem daha uzun yol alır."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Yörünge sürati ve kurtulma hızı",
+      "formula": "*v* = √(*G*·*M* / *r*)",
+      "notes": [
+        "*v*: çembersel yörünge sürati (m/s)",
+        "*r*: yörünge yarıçapı, merkeze uzaklık (m)",
+        "Kurtulma hızı: ½·*m*·*v*ₖᵤᵣ² = *G*·*M*·*m* / *R* → *v*ₖᵤᵣ = √(2·*G*·*M* / *R*) = √(2·*g*·*R*)",
+        "Yüzeye çok yakın yörüngede sürat √(*g*·*R*); kurtulma hızı bunun √2 katıdır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: uydunun sürati ve periyodu",
+      "lead": "Bir uydu, merkezden Dünya yarıçapının 4 katı uzaklıkta çembersel yörüngede dolanıyor. Uydunun süratini ve periyodunu bulun (*R* = 6400 km, *g* = 10 m/s², π = 3).",
+      "steps": [
+        "*r* = 4·*R* = 25 600 km = 2,56·10⁷ m",
+        "*v*² = *g*·*R*² / *r* = *g*·*R* / 4 = 10 · 6,4·10⁶ / 4 = 1,6·10⁷ → *v* = 4000 m/s",
+        "*T* = 2π·*r* / *v* = 2 · 3 · 2,56·10⁷ m / 4000 m/s = 38 400 s",
+        "*T* ≈ 10,7 saat: Dünya'ya yakın uydulardan yavaş, yer eş zamanlı uydudan hızlı dolanır."
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Kütle çekim potansiyel enerjisi",
+      "formula": "*E*ₚ = −*G*·*M*·*m* / *r*",
+      "notes": [
+        "*E*ₚ: kütle çekim potansiyel enerjisi (J)",
+        "*r*: kütle merkezleri arasındaki uzaklık (m)",
+        "Sıfır düzeyi sonsuz uzaklıktır; bu yüzden *E*ₚ her yerde negatiftir.",
+        "Cisim uzaklaştıkça *E*ₚ artar, sıfıra yaklaşır.",
+        "Yüzeye yakın küçük yüksekliklerde değişim yaklaşık *m*·*g*·*h*'dir."
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "Potansiyel enerji–uzaklık",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Merkeze uzaklık (km)",
+        "yLabel": "Potansiyel enerji (GJ)",
+        "series": [
+          {
+            "name": "*E*ₚ",
+            "points": [
+              [
+                6400,
+                -64.0
+              ],
+              [
+                8000,
+                -51.2
+              ],
+              [
+                9600,
+                -42.6667
+              ],
+              [
+                11200,
+                -36.5714
+              ],
+              [
+                12800,
+                -32.0
+              ],
+              [
+                14400,
+                -28.4444
+              ],
+              [
+                16000,
+                -25.6
+              ],
+              [
+                17600,
+                -23.2727
+              ],
+              [
+                19200,
+                -21.3333
+              ],
+              [
+                20800,
+                -19.6923
+              ],
+              [
+                22400,
+                -18.2857
+              ],
+              [
+                24000,
+                -17.0667
+              ],
+              [
+                25600,
+                -16.0
+              ],
+              [
+                27200,
+                -15.0588
+              ],
+              [
+                28800,
+                -14.2222
+              ],
+              [
+                30400,
+                -13.4737
+              ],
+              [
+                32000,
+                -12.8
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false,
+        "xStep": 6400,
+        "yStep": 8,
+        "note": "1000 kg'lık sonda; Dünya için *R* = 6400 km ve *g* = 10 m/s² alındı. Yüzeyde *E*ₚ = −64 GJ. Sonda uzaklaştıkça *E*ₚ artar ve sıfıra yaklaşır."
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Bağlanma ve kurtulma enerjisi",
+      "steps": [
+        "**Bağlanma enerjisi:** cismi bulunduğu yerden çekim alanının dışına (sonsuza) çıkarmak için gereken en küçük enerji.",
+        "**Yüzeyde duran cisim için:** bağlanma enerjisi |*E*ₚ| = *G*·*M*·*m* / *R*'dir.",
+        "**Kurtulma enerjisi:** yüzeyden fırlatılan cismin geri dönmemesi için sahip olması gereken en küçük kinetik enerji.",
+        "**Kurtulma hızı:** kurtulma enerjisine karşılık gelen fırlatma sürati; cismin kütlesine bağlı değildir.",
+        "**Dünya ve Ay:** kurtulma hızı Dünya'da yaklaşık 11,2 km/s, Ay'da yaklaşık 2,4 km/s'dir."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: kurtulma hızı",
+      "lead": "Bir gezegenin yüzeyinde *g* = 8 m/s², yarıçapı 4000 km'dir (sayılar örnek amaçlıdır). Yüzeyden fırlatılan bir sondanın kurtulma hızı nedir? 500 kg'lık sondanın kurtulma enerjisi ne kadardır?",
+      "steps": [
+        "*v*ₖᵤᵣ = √(2·*g*·*R*) = √(2 · 8 · 4·10⁶) = √(6,4·10⁷) = 8000 m/s = 8 km/s",
+        "Kurtulma enerjisi = *G*·*M*·*m* / *R* = *m*·*g*·*R* = 500 · 8 · 4·10⁶ = 1,6·10¹⁰ J",
+        "Denetim: ½·*m*·*v*ₖᵤᵣ² = ½ · 500 · 8000² = 1,6·10¹⁰ J",
+        "Kurtulma hızı sondanın kütlesine bağlı değildir; kurtulma enerjisi bağlıdır."
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "*F* = *G*·*m*₁·*m*₂ / *d*²; *G* çok küçük olduğundan çekim ancak gök cisimleri arasında belirgindir.",
+        "Yüzeyde *g* = *G*·*M* / *R*²; dışarıda uzaklığın karesiyle azalır, homojen kürenin içinde merkeze doğru doğrusal azalır.",
+        "Çembersel yörüngede *v* = √(*G*·*M* / *r*), *T* = 2π·*r* / *v*; uzaktaki uydu daha yavaştır.",
+        "*E*ₚ = −*G*·*M*·*m* / *r*; sıfır düzeyi sonsuz uzaklıktır.",
+        "Bağlanma enerjisi cismi sonsuza çıkarmak için gereken en küçük enerjidir.",
+        "Kurtulma hızı *v*ₖᵤᵣ = √(2·*G*·*M* / *R*); cismin kütlesine bağlı değildir."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "g12-fen-cembersel-hareket-kutle-cekim-kuvveti-ornek-1",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Gökhan, bir simülasyonda iki gök taşı arasındaki kütle çekim kuvvetini inceliyor. Gök taşlarının ikisinin de kütlesini 2 katına çıkarıyor, merkezleri arasındaki uzaklığı da 2 katına çıkarıyor.",
+      "stem": "Gök taşları arasındaki kütle çekim kuvveti için aşağıdakilerden hangisi doğrudur?",
+      "options": [
+        "Yarıya iner.",
+        "Değişmez.",
+        "2 katına çıkar.",
+        "4 katına çıkar."
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "*F* = *G*·*m*₁·*m*₂ / *d*²",
+        "Kütlelerin çarpımı 2 · 2 = 4 katına çıkar.",
+        "Uzaklığın karesi 2² = 4 katına çıkar.",
+        "*F* 4 / 4 = 1 katı olur: değişmez."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g12-fen-cembersel-hareket-kutle-cekim-kuvveti-ornek-2",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Aslı, bir bilim dergisinde kütlesi Dünya'nınkinin 8 katı, yarıçapı Dünya'nınkinin 2 katı olan kayalık bir gezegen okuyor (sayılar örnek amaçlıdır). Dünya yüzeyinde *g* = 10 m/s² alınıyor.",
+      "stem": "Bu gezegenin yüzeyinde kütle çekim ivmesi kaç m/s²'dir?",
+      "options": [
+        "5",
+        "20",
+        "40",
+        "80"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "*g* = *G*·*M* / *R*²: kütleyle doğru, yarıçapın karesiyle ters orantılıdır.",
+        "*g*′ = 10 m/s² · 8 / 2² = 10 m/s² · 8 / 4",
+        "*g*′ = 20 m/s²"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g12-fen-cembersel-hareket-kutle-cekim-kuvveti-ornek-3",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Gül, ödevi için Ay'ın kesitini bir çemberle çizip Ay'ın dışındaki kütle çekim alanını alan çizgileriyle göstermek istiyor. Ay'ı homojen bir küre kabul ediyor.",
+      "stem": "Gül, Ay'ın dışındaki alan çizgilerini nasıl çizmelidir?",
+      "options": [
+        "Ay'ın merkezine doğru yönelen, uzaklaştıkça seyrelen doğrular",
+        "Ay'ın merkezinden dışa doğru yönelen, uzaklaştıkça seyrelen doğrular",
+        "Ay'ın yüzeyine paralel, iç içe çemberler",
+        "Her yerde aynı sıklıkta, birbirine paralel doğrular"
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "Alan çizgisi, oraya konan bir kütleye etki eden kuvvetin yönünü gösterir.",
+        "Ay her kütleyi kendi merkezine doğru çeker: çizgiler merkeze doğrudur.",
+        "Alan uzaklığın karesiyle zayıflar: çizgiler uzaklaştıkça seyrelir."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g12-fen-cembersel-hareket-kutle-cekim-kuvveti-ornek-4",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Volkan, Ay yüzeyinden fırlatılacak iki sondanın planını inceliyor. İkinci sondanın kütlesi birincininkinin 2 katıdır; iki sonda da Ay'ın çekim alanından kurtulacak biçimde fırlatılacak.",
+      "stem": "İkinci sondanın kurtulma enerjisi ve kurtulma hızı, birinci sondanınkilerle nasıl karşılaştırılır?",
+      "options": [
+        "Kurtulma enerjisi aynı, kurtulma hızı yarısı",
+        "Kurtulma enerjisi de kurtulma hızı da 2 katı",
+        "Kurtulma enerjisi de kurtulma hızı da aynı",
+        "Kurtulma enerjisi 2 katı, kurtulma hızı aynı"
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "Kurtulma enerjisi yüzeydeki bağlanma enerjisine eşittir: *G*·*M*·*m* / *R*; sondanın kütlesiyle doğru orantılıdır.",
+        "Kütle 2 katı olduğundan kurtulma enerjisi de 2 katıdır.",
+        "Kinetik enerji ½·*m*·*v*² de kütleyle orantılıdır; *m* sadeleşir, kurtulma hızı kütleye bağlı değildir.",
+        "Kurtulma hızı iki sonda için aynıdır."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g12-fen-cembersel-hareket-kutle-cekim-kuvveti-ornek-5",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Mühendis Ferhat, kütlesi 72 kg olan bir ölçüm aygıtı hazırlıyor; aygıtın Dünya yüzeyindeki ağırlığı 720 N'dur. Aygıt, Dünya yüzeyinden Dünya'nın yarıçapının yarısı kadar (yaklaşık 3200 km) yükseklikte dolanacak insansız bir araştırma uydusuna yerleştirilecek.",
+      "stem": "Yörüngede aygıta etki eden kütle çekim kuvveti kaç N'dur?",
+      "options": [
+        "0",
+        "180",
+        "320",
+        "480"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Merkeze uzaklık *R* + *R* / 2 = 3·*R* / 2: uzaklık 3/2 katına çıkar.",
+        "Kuvvet uzaklığın karesiyle ters orantılıdır: (2/3)² = 4/9",
+        "*F* = 720 N · 4 / 9 = 320 N; aygıt uyduda ağırlıksız görünse de bu kuvvet etki eder, sıfır değildir."
+      ],
+      "difficulty": 3
+    },
+    {
+      "id": "g12-fen-cembersel-hareket-kutle-cekim-kuvveti-ornek-6",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Mühendis Melek, yüzeyinde *g* = 9 m/s² olan ve yarıçapı 4000 km olan bir gezegenin yüzeyine çok yakın, çembersel bir yörüngede dolanacak uyduyu planlıyor (sayılar örnek amaçlıdır; gezegenin atmosferi yok).",
+      "stem": "Uydunun yörünge sürati kaç km/s'dir?",
+      "options": [
+        "0,19",
+        "6",
+        "6,3",
+        "8,5"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Kütle çekim kuvveti merkezcil kuvveti sağlar: *m*·*g* = *m*·*v*² / *R*",
+        "*v*² = *g*·*R* = 9 m/s² · 4·10⁶ m = 3,6·10⁷ m²/s²",
+        "*v* = 6000 m/s = 6 km/s"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

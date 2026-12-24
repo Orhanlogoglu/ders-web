@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 340" width="860" height="340" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="860" height="340" fill="#FFFFFF"/>
+<line x1="40" y1="150" x2="226.0" y2="150.0" stroke="#151B26" stroke-width="8" stroke-linecap="round"/><polygon points="250,150 226.0,162.0 226.0,138.0" fill="#151B26"/>
+<rect x="260" y="50" width="34" height="200" fill="#FFE066" stroke="#151B26" stroke-width="4"/>
+<line x1="300" y1="150" x2="480" y2="150" stroke="#676B71" stroke-width="6" stroke-linecap="round" stroke-dasharray="14 12"/>
+<rect x="490" y="50" width="34" height="200" fill="#7FDDEB" stroke="#151B26" stroke-width="4"/>
+<line x1="530" y1="150" x2="740" y2="150" stroke="#676B71" stroke-width="6" stroke-linecap="round" stroke-dasharray="14 12"/>
+<line x1="760" y1="40" x2="760" y2="260" stroke="#151B26" stroke-width="10" stroke-linecap="round"/>
+<text x="130" y="120" font-size="34" text-anchor="middle" fill="#151B26" font-weight="600">beyaz ışık</text>
+<text x="277" y="300" font-size="34" text-anchor="middle" fill="#151B26" font-weight="600">sarı</text>
+<text x="507" y="300" font-size="34" text-anchor="middle" fill="#151B26" font-weight="600">cam göbeği</text>
+<text x="760" y="310" font-size="34" text-anchor="middle" fill="#151B26" font-weight="600">perde</text>
+</svg>

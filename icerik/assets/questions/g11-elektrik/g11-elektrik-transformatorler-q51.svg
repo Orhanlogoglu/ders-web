@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="420" fill="#FFFFFF"/>
+<line x1="474" y1="60" x2="474" y2="330" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="486" y1="60" x2="486" y2="330" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<path d="M418,94 A16,16 0 0 0 418,126 A16,16 0 0 0 418,158 A16,16 0 0 0 418,190 A16,16 0 0 0 418,222 A16,16 0 0 0 418,254 A16,16 0 0 0 418,286" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M542,158 A16,16 0 0 1 542,190 A16,16 0 0 1 542,222" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="418" y1="94" x2="338" y2="94" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<circle cx="338" cy="94" r="7" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<text x="318" y="107" font-size="36" text-anchor="end" fill="#151B26" font-weight="700"><tspan>P</tspan></text>
+<line x1="418" y1="190" x2="338" y2="190" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<circle cx="338" cy="190" r="7" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<text x="318" y="203" font-size="36" text-anchor="end" fill="#151B26" font-weight="700"><tspan>Q</tspan></text>
+<line x1="418" y1="286" x2="338" y2="286" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<circle cx="338" cy="286" r="7" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<text x="318" y="299" font-size="36" text-anchor="end" fill="#151B26" font-weight="700"><tspan>R</tspan></text>
+<text x="384" y="152.0" font-size="30" text-anchor="end" fill="#4A5464"><tspan>300 sarım</tspan></text>
+<text x="384" y="248.0" font-size="30" text-anchor="end" fill="#4A5464"><tspan>300 sarım</tspan></text>
+<circle cx="80" cy="190" r="34" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<path d="M61.3,190 C70.5,165.5 75.9,165.5 80,190 S89.5,214.5 98.7,190" fill="none" stroke="#151B26" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="124" y="203" font-size="36" text-anchor="start" fill="#151B26"><tspan>120 V</tspan></text>
+<line x1="80" y1="156" x2="80" y2="90" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<circle cx="80" cy="84" r="7" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<line x1="80" y1="224" x2="80" y2="290" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<circle cx="80" cy="296" r="7" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<path d="M542,158 L542,120 L740,120 L740,156" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="740" cy="190" r="34" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<line x1="715.962" y1="165.962" x2="764.038" y2="214.038" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<line x1="715.962" y1="214.038" x2="764.038" y2="165.962" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<path d="M740,224 L740,260 L542,260 L542,222" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="788" y="203" font-size="34" text-anchor="start" fill="#151B26"><tspan>lamba</tspan></text>
+<text x="641.0" y="310" font-size="32" text-anchor="middle" fill="#151B26"><tspan font-style="italic">N</tspan><tspan>₂ = 100</tspan></text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 510" width="900" height="510" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="510" fill="#FFFFFF"/>
+<line x1="149.6" y1="70.0" x2="149.6" y2="400" stroke="#DCD7CB" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 6"/>
+<line x1="386.4" y1="70.0" x2="386.4" y2="400" stroke="#DCD7CB" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 6"/>
+<line x1="682.4" y1="70.0" x2="682.4" y2="400" stroke="#DCD7CB" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 6"/>
+<line x1="860.0" y1="70.0" x2="860.0" y2="400" stroke="#DCD7CB" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 6"/>
+<line x1="120" y1="70.0" x2="860" y2="70.0" stroke="#DCD7CB" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 6"/>
+<line x1="120" y1="330.0" x2="860" y2="330.0" stroke="#DCD7CB" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 6"/>
+<line x1="120" y1="60.0" x2="120" y2="400" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="120" y1="400" x2="870" y2="400" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<polyline points="120,382 150,330 386,330 682,70 860,70" fill="none" stroke="#0066E6" stroke-width="5" stroke-linejoin="round"/>
+<text x="108" y="83.0" font-size="36" text-anchor="end" fill="#151B26">100</text>
+<text x="108" y="343.0" font-size="36" text-anchor="end" fill="#151B26">0</text>
+<text x="108" y="395.0" font-size="36" text-anchor="end" fill="#151B26">−20</text>
+<text x="149.6" y="444" font-size="36" text-anchor="middle" fill="#151B26">3</text>
+<text x="386.4" y="444" font-size="36" text-anchor="middle" fill="#151B26">27</text>
+<text x="682.4" y="444" font-size="36" text-anchor="middle" fill="#151B26">57</text>
+<text x="860.0" y="444" font-size="36" text-anchor="middle" fill="#151B26">75</text>
+<text x="120" y="36" font-size="36" text-anchor="start" fill="#151B26">Sıcaklık (°C)</text>
+<text x="500" y="492" font-size="36" text-anchor="middle" fill="#151B26">Zaman (dk)</text>
+<text x="179.6" y="378.0" font-size="40" text-anchor="start" fill="#151B26" font-weight="700">K</text>
+<text x="268.0" y="316.0" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">L</text>
+<text x="564.4" y="236.0" font-size="40" text-anchor="start" fill="#151B26" font-weight="700">M</text>
+<text x="771.2" y="54.0" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">N</text>
+</svg>

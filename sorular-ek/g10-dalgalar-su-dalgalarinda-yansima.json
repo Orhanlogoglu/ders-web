@@ -1,0 +1,569 @@
+{
+  "konu": "g10-dalgalar-su-dalgalarinda-yansima",
+  "sorular": [
+    {
+      "id": "g10-dalgalar-su-dalgalarinda-yansima-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:yansima"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.4.5"
+      ],
+      "verified": true,
+      "story": "Hakan, dalga leğeninde doğrusal dalgaları düz bir engele dik gönderiyor.",
+      "ifade": "Dik gelen dalga engelden yansıdıktan sonra geldiği doğrultuda geri döner.",
+      "dogru": true,
+      "gerekce": "Dik gelmede gelme açısı 0°'dir; yansıma açısı da 0° olduğundan yansıyan dalga aynı doğrultuda geri gider."
+    },
+    {
+      "id": "g10-dalgalar-su-dalgalarinda-yansima-dy2",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:yansima"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.4.5"
+      ],
+      "verified": true,
+      "story": "Ela, dalga leğeninde doğrusal dalgaları düz bir engele gönderiyor. Gelen ışın, engelin yüzeyine dik çizilen normalle 40° açı yapıyor.",
+      "ifade": "Yansıyan ışın, engelin yüzeyiyle 40° açı yapar.",
+      "dogru": false,
+      "gerekce": "Yansıma açısı normalle 40°'dir; yüzeyle yapılan açı 90° − 40° = 50°'dir. Açılar normalle ve yüzeyle ölçüldüğünde farklı değerler verir."
+    },
+    {
+      "id": "g10-dalgalar-su-dalgalarinda-yansima-dy3",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:yansima"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.4.5"
+      ],
+      "verified": true,
+      "story": "Frekansı 6 Hz olan bir üreteç, derinliği her yerde aynı olan bir leğende doğrusal dalgalar oluşturuyor; dalgalar düz bir engelden yansıyor.",
+      "ifade": "Yansıyan dalgaların frekansı 6 Hz'dir.",
+      "dogru": true,
+      "gerekce": "Yansımada frekans değişmez; frekansı kaynak belirler, yansıyan dalga gelen dalgayla aynı frekansa sahiptir."
+    },
+    {
+      "id": "g10-dalgalar-su-dalgalarinda-yansima-dy4",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g10-dalgalar-su-dalgalarinda-yansima-dy4",
+        "alt:kirilma-ve-yanki"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.4.5"
+      ],
+      "verified": true,
+      "story": "Dalga leğeninde sabit frekanslı bir üreteç, doğrusal dalgaları derin bölgeden sığ bölgeye sınıra eğik olarak gönderiyor.",
+      "ifadeler": [
+        {
+          "ifade": "Sığ bölgede dalga boyu derin bölgedekinden küçüktür.",
+          "dogru": true,
+          "gerekce": "Sığ bölgede sürat azalır; frekans sabit olduğundan *v* = *λ*·*f* gereği dalga boyu da küçülür."
+        },
+        {
+          "ifade": "Işın sığ bölgede normalden uzaklaşır.",
+          "dogru": false,
+          "gerekce": "Derinden sığa geçen dalga yavaşladığı için ışın normale yaklaşır; kırılma açısı gelme açısından küçüktür."
+        },
+        {
+          "ifade": "Dalgaların frekansı sığ bölgede derin bölgedekinden küçüktür.",
+          "dogru": false,
+          "gerekce": "Frekansı kaynak belirler; bölge değişince değişmez. Sığ bölgede değişen sürat ve dalga boyudur."
+        }
+      ]
+    },
+    {
+      "id": "g10-dalgalar-su-dalgalarinda-yansima-dy5",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.4.5"
+      ],
+      "verified": true,
+      "story": "Frekansı 5 Hz olan bir üreteç, K bölgesinde ardışık tepeler arası uzaklığı 4 cm, L bölgesinde 2 cm olan dalgalar oluşturuyor. Her bölgede sürat sabittir.",
+      "ifade": "Dalgaların L bölgesindeki sürati 10 cm/s'dir.",
+      "dogru": true,
+      "gerekce": "*v* = *λ*·*f* = 2 cm · 5 Hz = 10 cm/s; frekans her iki bölgede de 5 Hz'dir."
+    },
+    {
+      "id": "g10-dalgalar-su-dalgalarinda-yansima-dy6",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.4.5"
+      ],
+      "verified": true,
+      "story": "Doğrusal su dalgaları derin bölgeden sığ bölgeye sınıra dik olarak gönderiliyor.",
+      "ifade": "Dalgaların ilerleme doğrultusu sığ bölgede değişir.",
+      "dogru": false,
+      "gerekce": "Dik gelmede gelme açısı 0°'dir; ilerleme doğrultusu değişmez. Yalnızca sürat ve dalga boyu küçülür."
+    },
+    {
+      "id": "g10-dalgalar-su-dalgalarinda-yansima-dy7",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.4.5"
+      ],
+      "verified": true,
+      "story": "Sabit frekanslı bir üreteçle oluşturulan su dalgaları sığ bölgeden derin bölgeye geçiyor.",
+      "ifade": "Derin bölgede dalga boyu sığ bölgedekinden büyüktür.",
+      "dogru": true,
+      "gerekce": "Derin bölgede sürat büyüktür; frekans sabit olduğundan *λ* = *v* / *f* ile dalga boyu da büyür."
+    },
+    {
+      "id": "g10-dalgalar-su-dalgalarinda-yansima-dy8",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.10.4.5"
+      ],
+      "verified": true,
+      "story": "Bir öğrenci, aynı kaynağın su dalgalarının iki bölgede farklı süratle yayıldığını gözlüyor.",
+      "ifade": "Bu durumda dalgaların frekansı iki bölgede farklıdır.",
+      "dogru": false,
+      "gerekce": "Frekansı kaynak belirler ve değişmez. Sürat farkı, dalga boyunun da değişmesiyle (*v* = *λ*·*f*) uyumlu olur."
+    },
+    {
+      "id": "g10-dalgalar-su-dalgalarinda-yansima-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:yansima"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.4.5"
+      ],
+      "verified": true,
+      "stem": "Derinliği her yerde aynı olan bir dalga leğeninde frekansı 5 Hz olan bir üreteç, dalga boyu 2 cm olan doğrusal dalgalar oluşturuyor. Dalgalar düz bir engele, ilerleme doğrultusu engelin yüzeyiyle 25° açı yapacak biçimde geliyor ve engelden yansıyor. Gelme ve yansıma açıları engelin yüzeyine dik olan normalle ölçülür; her bölgede sürat sabittir.\na) Gelme açısını bulun.\nb) Yansıma açısını bulun.\nc) Gelen dalganın süratini ve yansıyan dalganın süratini bulun.",
+      "ornekYanit": "a) Normal yüzeye diktir: gelme açısı = 90° − 25° = 65°.\nb) Yansıma açısı gelme açısına eşittir: 65°.\nc) *v* = *λ*·*f* = 2 cm · 5 Hz = 10 cm/s; yansımada sürat değişmediğinden yansıyan dalganın sürati de 10 cm/s'dir.",
+      "puanlama": [
+        {
+          "olcut": "Gelme açısını normalle ölçüp 90° − 25° = 65° bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Yansıma açısını gelme açısına (kendi bulduğuna) eşit alır; doğru sonuç 65°'dir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Gelen dalganın süratini *v* = *λ*·*f* ile 10 cm/s hesaplar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Yansıyan dalganın süratinin gelen dalgayla aynı (10 cm/s) olduğunu yazar.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "2*5",
+        "expected": 10
+      }
+    },
+    {
+      "id": "g10-dalgalar-su-dalgalarinda-yansima-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:kirilma-ve-yanki"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.4.5"
+      ],
+      "verified": true,
+      "stem": "Dalga leğeninde derin bölgede dalgaların sürati 45 cm/s, ardışık dalga tepeleri arası uzaklık 9 cm'dir. Dalgalar sınıra eğik gelerek sürati 30 cm/s olan sığ bölgeye geçiyor; üreteç her iki bölgede de aynı frekansla çalışıyor ve her bölgede sürat sabittir.\na) Üretecin frekansını bulun.\nb) Sığ bölgedeki dalga boyunu bulun.\nc) Işın sığ bölgede normale mi yaklaşır, normalden mi uzaklaşır? Nedenini yazın.",
+      "ornekYanit": "a) *f* = *v*₁ / *λ*₁ = 45 cm/s / 9 cm = 5 Hz.\nb) Frekans sığ bölgede de 5 Hz'dir: *λ*₂ = *v*₂ / *f* = 30 cm/s / 5 Hz = 6 cm.\nc) Işın normale yaklaşır; çünkü dalga sığ bölgede yavaşlar (45 cm/s'den 30 cm/s'ye).",
+      "puanlama": [
+        {
+          "olcut": "Frekansı 5 Hz bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Sığ bölgedeki dalga boyunu, frekansı değişmeyen kabul ederek 6 cm bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Işının normale yaklaştığını yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Nedeni olarak sığ bölgede süratin azalmasını (dalganın yavaşlamasını) yazar.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "30/(45/9)",
+        "expected": 6
+      }
+    },
+    {
+      "id": "g10-dalgalar-su-dalgalarinda-yansima-au3",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.10.4.5"
+      ],
+      "verified": true,
+      "figure": {
+        "file": "g10-dalgalar-su-dalgalarinda-yansima-q43.svg",
+        "alt": "Biri yatay, biri dikey iki düz engel köşede dik açıyla birleşiyor. Işın 1. (yatay) engele sol üstten gelip normalle 30° açı yapıyor, sağ üste yansıyor ve 2. (dikey) engele çarpıp yukarı sola yansıyor. 2. engeldeki normal ile gelen ışın arasındaki açı “?” olarak yazılı."
+      },
+      "stem": "Dalga leğeninde birbirine dik iki düz engel şekildeki gibi yerleştirilmiş, derinlik her yerde aynıdır. Doğrusal bir dalganın ışını 1. engele normalle 30° açıyla gelip 1. engelden, ardından 2. engelden yansıyor. Işının ilerlediği düzlem şekil düzlemidir ve her açı, ilgili engelin yüzeyine dik olan normalle ölçülür.\na) Işının 2. engele gelme açısını (şekilde “?” ile gösterilen açı) bulun.\nb) 2. engelden yansıma açısını bulun.\nc) Son yansıyan ışının doğrultusunu ve yönünü ilk gelen ışınla karşılaştırın.",
+      "ornekYanit": "a) 1. engelde yansıma açısı da 30°'dir; ışın 1. engelin yüzeyiyle 60° yapar. Engeller dik olduğundan 2. engele gelme açısı 90° − 30° = 60°'dir.\nb) Yansıma açısı gelme açısına eşittir: 60°.\nc) Son yansıyan ışın ilk gelen ışına paraleldir ve zıt yönde ilerler.",
+      "puanlama": [
+        {
+          "olcut": "2. engele gelme açısını 60° bulur (engeller dik olduğundan iki gelme açısının toplamı 90° ya da geometrik başka bir yolla).",
+          "puan": 1
+        },
+        {
+          "olcut": "2. engelden yansıma açısını gelme açısına (kendi bulduğuna) eşit alır; doğru sonuç 60°'dir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Son yansıyan ışının ilk gelen ışına paralel olduğunu yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Son yansıyan ışının ilk gelen ışına zıt yönde ilerlediğini yazar.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "90-30",
+        "expected": 60
+      }
+    },
+    {
+      "id": "g10-dalgalar-su-dalgalarinda-yansima-au4",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.10.4.5"
+      ],
+      "verified": true,
+      "stem": "Sabit 5 Hz frekansla çalışan bir üreteç, derinlikleri farklı K, L ve M bölgelerinde ardışık tepeler arası uzaklığı sırasıyla 8 cm, 4 cm ve 6 cm olan dalgalar oluşturuyor. Her bölgede sürat sabittir.\na) K ve L bölgelerindeki dalga süratlerini bulun.\nb) Bölgeleri derinden sığa doğru sıralayın ve sıralamanızı gerekçelendirin.\nc) Dalgalar K bölgesinden L bölgesine eğik geçerse ışın normale mi yaklaşır, normalden mi uzaklaşır?",
+      "ornekYanit": "a) K'de *v* = 8 cm · 5 Hz = 40 cm/s; L'de *v* = 4 cm · 5 Hz = 20 cm/s.\nb) Sıralama K, M, L'dir: frekans sabit olduğundan dalga boyu büyük olan bölgede sürat büyüktür ve su dalgası derin bölgede hızlıdır.\nc) K'den L'ye geçerken dalga yavaşlar; ışın normale yaklaşır.",
+      "puanlama": [
+        {
+          "olcut": "K bölgesindeki süratı 40 cm/s bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "L bölgesindeki süratı 20 cm/s bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Bölgeleri derinden sığa K, M, L olarak sıralar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Gerekçe olarak sabit frekansta dalga boyu büyüdükçe süratin ve derinliğin büyüdüğünü yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "K'den L'ye geçen dalganın ışınının normale yaklaştığını yazar.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "4*5",
+        "expected": 20
+      }
+    },
+    {
+      "id": "g10-dalgalar-su-dalgalarinda-yansima-au5",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:yansima"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.4.5"
+      ],
+      "verified": true,
+      "stem": "Derinliği sabit dalga leğeninde doğrusal su dalgaları düz engele şekildeki gibi yayılma doğrultusu engelle 35° açı yapacak biçimde geliyor. (a) Dalganın gelme açısını ve yansıma açısını bulun. (b) Yansıyan dalganın yayılma doğrultusu düz engelle kaç derecelik açı yapar? Yansıma sonrası sürat, dalga boyu ve frekans değişir mi?",
+      "figure": {
+        "file": "g10-dalgalar-yazili-dalga-yansima-duz.png",
+        "alt": "Düz engele, engelle 35° açı yaparak gelen doğrusal dalga ve normal."
+      },
+      "ornekYanit": "(a) Gelme açısı, gelen dalganın yayılma doğrultusu ile engel normali (N) arasındaki açıdır. Normal engelle 90° yaptığından gelme açısı = 90° − 35° = 55°; yansıma kanunu gereği yansıma açısı = 55°. (b) Yansıyan dalganın engelle yaptığı açı = 90° − 55° = 35°. Yansıma aynı derinlikteki ortamda gerçekleştiğinden sürat (*v*), dalga boyu (*λ*) ve frekans (*f*) değişmez.",
+      "puanlama": [
+        {
+          "olcut": "Gelme açısını normale göre ölçüyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Gelme ve yansıma açılarını 55° buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Engelle yapılan açıyı 35° buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Sürat, dalga boyu ve frekansın değişmediğini yazıyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "90-35",
+        "expected": 55
+      }
+    },
+    {
+      "id": "g10-dalgalar-su-dalgalarinda-yansima-au6",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:kirilma-ve-yanki"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.4.5"
+      ],
+      "verified": true,
+      "stem": "Sabit frekanslı kaynağın ürettiği doğrusal su dalgaları farklı derinlikteki I, II ve III bölgelerinden geçerken üstten görünümde *λ*₁ = 6 cm, *λ*₂ = 3 cm ve *λ*₃ = 9 cm ölçülüyor. (a) Üç bölgenin su derinliklerini, yayılma süratlerini ve dalga frekanslarını karşılaştırın. (b) Kaynağın frekansı 4 Hz ise üç bölgedeki dalga süratlerini ayrı ayrı hesaplayın.",
+      "figure": {
+        "file": "g10-dalgalar-yazili-uc-ortam-legen.png",
+        "alt": "Üç bölgeli dalga leğeni: I. bölgede dalga boyu 6 cm, II. bölgede 3 cm, III. bölgede 9 cm."
+      },
+      "ornekYanit": "(a) Kaynak sabit olduğundan üç bölgede de frekans eşittir: *f*₁ = *f*₂ = *f*₃. *v* = *λ* · *f* ve *f* sabit olduğundan dalga boyu büyük olan bölge daha derin ve hızlıdır: III > I > II (hem derinlik hem sürat). (b) *f* = 4 Hz için: *v*₁ = 6 · 4 = 24 cm/s,  *v*₂ = 3 · 4 = 12 cm/s,  *v*₃ = 9 · 4 = 36 cm/s.",
+      "puanlama": [
+        {
+          "olcut": "Frekansların eşit olduğunu yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Derinlik ve sürat sırasını III > I > II yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "İki bölgenin süratini doğru buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Üçüncü bölgenin süratini doğru buluyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "9*4",
+        "expected": 36
+      }
+    },
+    {
+      "id": "g10-dalgalar-su-dalgalarinda-yansima-au7",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:yansima"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.4.5"
+      ],
+      "verified": true,
+      "stem": "Sabit derinlikli dalga leğeninde doğrusal su dalgaları bir çukur (parabolik) engele ve bir tümsek engele ayrı ayrı gönderiliyor. (a) Çukur engele gelen doğrusal su dalgaları yansıdıktan sonra nasıl bir biçim alır? (b) Tümsek engele gelen doğrusal su dalgaları yansıdıktan sonra nasıl yayılır?",
+      "ornekYanit": "(a) Çukur engelden yansıyan doğrusal dalgalar bükülerek engelin odak noktasında (F) toplanan dairesel dalgalara dönüşür. Odak noktasından geçtikten sonra ise odak noktasından çıkan dairesel dalgalar gibi büyüyerek yayılır. (b) Tümsek engelden yansıyan doğrusal dalgalar, engelin arkasındaki odak noktasından doğuyormuş gibi dağılan dairesel dalgalar hâlinde yayılır.",
+      "puanlama": [
+        {
+          "olcut": "Dalgaların dairesel olduğunu yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Çukur engelde odakta toplandığını yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Tümsek engelde dağıldığını yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Arkadaki odaktan çıkıyor gibi olduğunu yazıyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g10-dalgalar-su-dalgalarinda-yansima-au8",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:kirilma-ve-yanki"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.4.5"
+      ],
+      "verified": true,
+      "stem": "Derin ortamdan sığ ortama, ayırma yüzeyine eğik biçimde giren doğrusal su dalgalarını inceleyin. (a) Dalga sığ ortama geçtiğinde yayılma doğrultusu normale yaklaşır mı, normalden uzaklaşır mı? Sürat ve dalga boyu nasıl değişir? (b) Aynı dalga ayırma yüzeyine dik (gelme açısı 0°) gelseydi yön değiştirir miydi? Dalga boyu değişir miydi?",
+      "figure": {
+        "file": "g10-dalgalar-kirilma.png",
+        "alt": "Derin bölgeden sığ bölgeye eğik geçen doğrusal dalganın kırılması."
+      },
+      "ornekYanit": "(a) Sığ ortamda dalganın yayılma sürati azalır; dalga tepesinin sığa ilk giren ucu geride kaldığından yayılma doğrultusu normale yaklaşır. Frekans sabit, sürat azaldığı için dalga boyu da küçülür. (b) Yüzeye dik gelen dalganın tüm noktaları sığ ortama aynı anda girdiğinden yön değiştirmez (doğrultusu kırılmaz). Ancak sürati yine azaldığı için dalga boyu küçülür (tepeler birbirine yaklaşır).",
+      "puanlama": [
+        {
+          "olcut": "Işının normale yaklaştığını yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Sürat ve dalga boyunun küçüldüğünü yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Dik gelişte yön değişmediğini yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Dik gelişte de dalga boyunun küçüldüğünü yazıyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g10-dalgalar-su-dalgalarinda-yansima-au9",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:yansima"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.4.5"
+      ],
+      "verified": true,
+      "stem": "Sabit derinlikli bir dalga leğenine birbirine dik (aralarında 90° açı bulunan) iki düz engel yerleştirilmiştir. 1. engele normalle 30° gelme açısıyla gelen doğrusal dalga önce 1. engelden, ardından 2. engelden yansıyor. (a) Dalganın 2. engele gelme açısı ve 2. engelden yansıma açısı kaç derecedir? (b) 2. engelden yansıyan dalganın yayılma yönü ilk gelen dalganın yönüne göre nasıldır?",
+      "ornekYanit": "(a) 1. engelde gelme açısı 30° ise yansıma açısı da 30° olur; dolayısıyla yansıyan doğrultu 1. engelle 60° açı yapar. İki engel dik (90°) olduğundan oluşan dik üçgende dalga 2. engele 30° açıyla çarpar; 2. engelin normaliyle yaptığı gelme açısı = 90° − 30° = 60°. Yansıma kanunu gereği 2. engelden yansıma açısı da 60° olur. (b) İki ardışık yansıma sonucunda dalga toplam 180° döner; yani ilk geldiği doğrultuya paralel ve zıt yönde geri gider.",
+      "puanlama": [
+        {
+          "olcut": "İlk yansıma açısını 30° yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "İkinci engele gelme açısını 60° buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "İkinci yansıma açısını 60° buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Dalganın paralel ve zıt yönde döndüğünü yazıyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "90-30",
+        "expected": 60
+      }
+    },
+    {
+      "id": "g10-dalgalar-su-dalgalarinda-yansima-au10",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:kirilma-ve-yanki"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.10.4.5"
+      ],
+      "verified": true,
+      "stem": "Derin bölgeden sığ bölgeye geçen bir su dalgasının derin bölgedeki sürati 45 cm/s, sığ bölgedeki sürati 15 cm/s'dir. Sığ bölgede ardışık 6 dalga tepesi arasındaki uzaklık 25 cm ölçülüyor. (a) Dalganın sığ bölgedeki dalga boyunu ve kaynağın frekansını bulun. (b) Dalganın derin bölgedeki dalga boyu kaç santimetredir?",
+      "ornekYanit": "(a) 6 dalga tepesi arasında 6 − 1 = 5 dalga boyu vardır: 5 · *λ*(sığ) = 25 cm → *λ*(sığ) = 5 cm. Kaynağın frekansı: *f* = *v*(sığ) / *λ*(sığ) = 15 / 5 = 3 Hz. (b) Frekans her iki ortamda aynı (3 Hz) olduğundan derin bölgedeki dalga boyu: *λ*(derin) = *v*(derin) / *f* = 45 / 3 = 15 cm.",
+      "puanlama": [
+        {
+          "olcut": "6 tepe arasında 5 dalga boyu olduğunu yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Sığda dalga boyunu 5 cm buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Frekansı 3 Hz buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Derinde dalga boyunu 15 cm buluyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "45/(15/(25/5))",
+        "expected": 15
+      }
+    },
+    {
+      "id": "g10-dalgalar-su-dalgalarinda-yansima-au11",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:kirilma-ve-yanki"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.10.4.5"
+      ],
+      "verified": true,
+      "stem": "Bir dalga leğenine üstten bakıldığında ileri doğru hareket eden doğrusal dalga tepelerinin sol ucunun geride kalıp büküldüğü ve tepelerin giderek sıklaştığı gözleniyor. (a) Leğenin tabanı hangi tarafa doğru sığlaşmaktadır? Fiziksel gerekçesiyle açıklayın. (b) Su dalgalarının sığ ortamda yön değiştirmesi neden ışığın havadan suya geçerken kırılmasına benzetilir?",
+      "ornekYanit": "(a) Dalga tepelerinin geride kaldığı ve sıklaştığı bölgede dalga daha yavaş ilerlemektedir. Su dalgaları sığ ortamda yavaşladığından leğenin tabanı sol tarafa doğru sığlaşmaktadır. (b) Her iki dalga olayında da dalga, yayılma süratinin daha düşük olduğu ortama eğik girdiğinde frekansı sabit kalır, dalga boyu küçülür ve yayılma doğrultusu normale yaklaşır.",
+      "puanlama": [
+        {
+          "olcut": "Geride kalan ucun yavaş olduğunu yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Sol tarafın sığ olduğunu yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Frekansın iki olayda da değişmediğini yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Yavaş ortamda normale yaklaşıldığını yazıyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    }
+  ]
+}

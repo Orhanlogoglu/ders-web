@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 570" width="760" height="570" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="760" height="570" fill="#FFFFFF"/>
+<line x1="130" y1="470" x2="710" y2="470" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<line x1="130" y1="470" x2="130" y2="90" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<line x1="223.3" y1="470" x2="223.3" y2="480" stroke="#151B26" stroke-width="3" stroke-linecap="butt"/>
+<text x="223.3" y="516" font-size="36" text-anchor="middle" fill="#151B26">1</text><line x1="316.7" y1="470" x2="316.7" y2="480" stroke="#151B26" stroke-width="3" stroke-linecap="butt"/>
+<text x="316.7" y="516" font-size="36" text-anchor="middle" fill="#151B26">2</text><line x1="410" y1="470" x2="410" y2="480" stroke="#151B26" stroke-width="3" stroke-linecap="butt"/>
+<text x="410" y="516" font-size="36" text-anchor="middle" fill="#151B26">3</text><line x1="503.3" y1="470" x2="503.3" y2="480" stroke="#151B26" stroke-width="3" stroke-linecap="butt"/>
+<text x="503.3" y="516" font-size="36" text-anchor="middle" fill="#151B26">4</text><line x1="596.7" y1="470" x2="596.7" y2="480" stroke="#151B26" stroke-width="3" stroke-linecap="butt"/>
+<text x="596.7" y="516" font-size="36" text-anchor="middle" fill="#151B26">5</text><line x1="690" y1="470" x2="690" y2="480" stroke="#151B26" stroke-width="3" stroke-linecap="butt"/>
+<text x="690" y="516" font-size="36" text-anchor="middle" fill="#151B26">6</text><line x1="120" y1="380" x2="130" y2="380" stroke="#151B26" stroke-width="3" stroke-linecap="butt"/>
+<text x="114" y="392" font-size="36" text-anchor="end" fill="#151B26">10</text><line x1="120" y1="290" x2="130" y2="290" stroke="#151B26" stroke-width="3" stroke-linecap="butt"/>
+<text x="114" y="302" font-size="36" text-anchor="end" fill="#151B26">20</text><line x1="120" y1="200" x2="130" y2="200" stroke="#151B26" stroke-width="3" stroke-linecap="butt"/>
+<text x="114" y="212" font-size="36" text-anchor="end" fill="#151B26">30</text><line x1="120" y1="110" x2="130" y2="110" stroke="#151B26" stroke-width="3" stroke-linecap="butt"/>
+<text x="114" y="122" font-size="36" text-anchor="end" fill="#151B26">40</text><text x="410" y="566" font-size="36" text-anchor="middle" fill="#151B26">Uzaklık (cm)</text><text x="34" y="76" font-size="36" text-anchor="start" fill="#151B26">Kuvvet (N)</text><polyline points="218.7,111 223.3,146 228,176.1 232.7,202.2 237.3,225 242,245 246.7,262.6 251.3,278.3 256,292.2 260.7,304.7 265.3,315.9 270,326 274.7,335.1 279.3,343.4 284,351 288.7,357.9 293.3,364.2 298,370 302.7,375.3 307.3,380.2 312,384.8 316.7,389 321.3,392.9 326,396.5 330.7,399.9 335.3,403.1 340,406 344.7,408.8 349.3,411.3 354,413.8 358.7,416 363.3,418.2 368,420.2 372.7,422.1 377.3,423.9 382,425.6 386.7,427.2 391.3,428.7 396,430.1 400.7,431.5 405.3,432.8 410,434 414.7,435.2 419.3,436.3 424,437.3 428.7,438.4 433.3,439.3 438,440.2 442.7,441.1 447.3,442 452,442.8 456.7,443.6 461.3,444.3 466,445 470.7,445.7 475.3,446.3 480,447 484.7,447.6 489.3,448.1 494,448.7 498.7,449.2 503.3,449.8 508,450.2 512.7,450.7 517.3,451.2 522,451.6 526.7,452.1 531.3,452.5 536,452.9 540.7,453.3 545.3,453.6 550,454 554.7,454.3 559.3,454.7 564,455 568.7,455.3 573.3,455.6 578,455.9 582.7,456.2 587.3,456.5 592,456.8 596.7,457 601.3,457.3 606,457.5 610.7,457.8 615.3,458 620,458.2 624.7,458.5 629.3,458.7 634,458.9 638.7,459.1 643.3,459.3 648,459.5 652.7,459.7 657.3,459.9 662,460 666.7,460.2 671.3,460.4 676,460.5 680.7,460.7 685.3,460.8 690,461 694.7,461.1" fill="none" stroke="#CC1F3A" stroke-width="5"/>
+<circle cx="223.3" cy="146" r="10" fill="#CC1F3A" stroke="#CC1F3A" stroke-width="2"/>
+<line x1="223.3" y1="146" x2="223.3" y2="470" stroke="#4A5464" stroke-width="2" stroke-linecap="round" stroke-dasharray="8 6"/>
+<line x1="223.3" y1="146" x2="130" y2="146" stroke="#4A5464" stroke-width="2" stroke-linecap="round" stroke-dasharray="8 6"/>
+<text x="243.3" y="132" font-size="40" text-anchor="start" fill="#151B26" font-weight="bold">P</text>
+</svg>

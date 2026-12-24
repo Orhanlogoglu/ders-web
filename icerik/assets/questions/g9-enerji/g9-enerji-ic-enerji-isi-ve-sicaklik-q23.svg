@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 994 436" width="994" height="436" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="994" height="436" fill="#FFFFFF"/>
+<rect x="2" y="2" width="700" height="72" fill="#EFEDE6" stroke="#151B26" stroke-width="2.5"/>
+<text x="352.0" y="52.0" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">Özellik</text>
+<rect x="702" y="2" width="290" height="72" fill="#EFEDE6" stroke="#151B26" stroke-width="2.5"/>
+<text x="847.0" y="52.0" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">Nicelik</text>
+<rect x="2" y="74" width="700" height="72" fill="#FFFFFF" stroke="#151B26" stroke-width="2.5"/>
+<text x="352.0" y="124.0" font-size="40" text-anchor="middle" fill="#151B26" font-weight="400">1. Termometreyle ölçülür</text>
+<rect x="702" y="74" width="290" height="72" fill="#FFFFFF" stroke="#151B26" stroke-width="2.5"/>
+<text x="847.0" y="124.0" font-size="40" text-anchor="middle" fill="#151B26" font-weight="400">Sıcaklık</text>
+<rect x="2" y="146" width="700" height="72" fill="#FFFFFF" stroke="#151B26" stroke-width="2.5"/>
+<text x="352.0" y="196.0" font-size="40" text-anchor="middle" fill="#151B26" font-weight="400">2. Sıcaklık farkıyla aktarılır</text>
+<rect x="702" y="146" width="290" height="72" fill="#FFFFFF" stroke="#151B26" stroke-width="2.5"/>
+<text x="847.0" y="196.0" font-size="40" text-anchor="middle" fill="#151B26" font-weight="400">Isı</text>
+<rect x="2" y="218" width="700" height="72" fill="#FFFFFF" stroke="#151B26" stroke-width="2.5"/>
+<text x="352.0" y="268.0" font-size="40" text-anchor="middle" fill="#151B26" font-weight="400">3. Taneciklerin toplam enerjisi</text>
+<rect x="702" y="218" width="290" height="72" fill="#FFFFFF" stroke="#151B26" stroke-width="2.5"/>
+<text x="847.0" y="268.0" font-size="40" text-anchor="middle" fill="#151B26" font-weight="400">İç enerji</text>
+<rect x="2" y="290" width="700" height="72" fill="#FFFFFF" stroke="#151B26" stroke-width="2.5"/>
+<text x="352.0" y="340.0" font-size="40" text-anchor="middle" fill="#151B26" font-weight="400">4. Cisimde bulunur</text>
+<rect x="702" y="290" width="290" height="72" fill="#FFFFFF" stroke="#151B26" stroke-width="2.5"/>
+<text x="847.0" y="340.0" font-size="40" text-anchor="middle" fill="#151B26" font-weight="400">Isı</text>
+<rect x="2" y="362" width="700" height="72" fill="#FFFFFF" stroke="#151B26" stroke-width="2.5"/>
+<text x="352.0" y="412.0" font-size="40" text-anchor="middle" fill="#151B26" font-weight="400">5. Birimi cal'dir</text>
+<rect x="702" y="362" width="290" height="72" fill="#FFFFFF" stroke="#151B26" stroke-width="2.5"/>
+<text x="847.0" y="412.0" font-size="40" text-anchor="middle" fill="#151B26" font-weight="400">İç enerji</text>
+</svg>

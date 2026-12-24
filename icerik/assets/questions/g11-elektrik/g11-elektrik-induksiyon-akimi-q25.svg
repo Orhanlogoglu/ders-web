@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="800" height="400" fill="#FFFFFF"/>
+<line x1="230" y1="330" x2="230" y2="70" stroke="#DCD7CB" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 6"/>
+<text x="230" y="374" font-size="32" text-anchor="middle" fill="#151B26"><tspan font-style="italic">t</tspan></text>
+<line x1="330" y1="330" x2="330" y2="70" stroke="#DCD7CB" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 6"/>
+<text x="330" y="374" font-size="32" text-anchor="middle" fill="#151B26"><tspan>2</tspan><tspan font-style="italic">t</tspan></text>
+<line x1="430" y1="330" x2="430" y2="70" stroke="#DCD7CB" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 6"/>
+<text x="430" y="374" font-size="32" text-anchor="middle" fill="#151B26"><tspan>3</tspan><tspan font-style="italic">t</tspan></text>
+<line x1="530" y1="330" x2="530" y2="70" stroke="#DCD7CB" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 6"/>
+<text x="530" y="374" font-size="32" text-anchor="middle" fill="#151B26"><tspan>4</tspan><tspan font-style="italic">t</tspan></text>
+<line x1="130" y1="245" x2="560" y2="245" stroke="#DCD7CB" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 6"/>
+<text x="116" y="256" font-size="32" text-anchor="end" fill="#151B26"><tspan font-style="italic">B</tspan><tspan>₀</tspan></text>
+<line x1="130" y1="160" x2="560" y2="160" stroke="#DCD7CB" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 6"/>
+<text x="116" y="171" font-size="32" text-anchor="end" fill="#151B26"><tspan>2</tspan><tspan font-style="italic">B</tspan><tspan>₀</tspan></text>
+<line x1="130" y1="75" x2="560" y2="75" stroke="#DCD7CB" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 6"/>
+<text x="116" y="86" font-size="32" text-anchor="end" fill="#151B26"><tspan>3</tspan><tspan font-style="italic">B</tspan><tspan>₀</tspan></text>
+<line x1="130" y1="330" x2="130" y2="58" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<polygon points="130,42 121,64 139,64" fill="#151B26" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<line x1="122" y1="330" x2="572" y2="330" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<polygon points="588,330 566,321 566,339" fill="#151B26" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="156" y="62" font-size="34" text-anchor="start" fill="#151B26"><tspan font-style="italic">B</tspan></text>
+<text x="598" y="342" font-size="34" text-anchor="start" fill="#151B26"><tspan font-style="italic">t</tspan></text>
+<path d="M130,245 L230,75 L430,245 L530,330" fill="none" stroke="#151B26" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="620" y="110" width="140" height="140" rx="0" fill="none" stroke="#151B26" stroke-width="6"/>
+<circle cx="650" cy="140" r="13" fill="#FFFFFF" stroke="#4A5464" stroke-width="3"/>
+<line x1="641.94" y1="131.94" x2="658.06" y2="148.06" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="641.94" y1="148.06" x2="658.06" y2="131.94" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<circle cx="730" cy="140" r="13" fill="#FFFFFF" stroke="#4A5464" stroke-width="3"/>
+<line x1="721.94" y1="131.94" x2="738.06" y2="148.06" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="721.94" y1="148.06" x2="738.06" y2="131.94" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<circle cx="650" cy="220" r="13" fill="#FFFFFF" stroke="#4A5464" stroke-width="3"/>
+<line x1="641.94" y1="211.94" x2="658.06" y2="228.06" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="641.94" y1="228.06" x2="658.06" y2="211.94" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<circle cx="730" cy="220" r="13" fill="#FFFFFF" stroke="#4A5464" stroke-width="3"/>
+<line x1="721.94" y1="211.94" x2="738.06" y2="228.06" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="721.94" y1="228.06" x2="738.06" y2="211.94" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<circle cx="690" cy="180" r="13" fill="#FFFFFF" stroke="#4A5464" stroke-width="3"/>
+<line x1="681.94" y1="171.94" x2="698.06" y2="188.06" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="681.94" y1="188.06" x2="698.06" y2="171.94" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<text x="690" y="290" font-size="32" text-anchor="middle" fill="#4A5464"><tspan>çerçeve</tspan></text>
+</svg>

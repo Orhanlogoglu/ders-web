@@ -1,0 +1,171 @@
+{
+  "id": "k12-elektroliz",
+  "title": "Elektroliz ve Korozyon",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Elektroliz ve Korozyon",
+      "subtitle": "Elektrik enerjisiyle istemsiz tepkimeler ve Faraday yasası"
+    },
+    {
+      "type": "imageText",
+      "title": "Elektroliz = elektrik enerjisi → kimyasal değişim",
+      "image": "kimya-genel-baglar-ve-tepkimeler.png",
+      "body": "Elektrolizde dışarıdan elektrik akımı verilerek kendiliğinden gerçekleşmeyen redoks tepkimeleri yürütülür. Devreden geçen yük *Q* = *I*·*t* ile toplanan madde miktarı doğru orantılıdır (1 mol e⁻ = 96 500 C)."
+    },
+    {
+      "type": "formula",
+      "title": "Faraday yasası",
+      "formula": "*Q* = *I* · *t*   |   1 Faraday = 1 mol e⁻ ≈ 96 500 C",
+      "notes": [
+        "Elektrolizde de anotta yükseltgenme, katotta indirgenme olur.",
+        "Korozyondan korunmada katodik koruma (kurban elektrot) kullanılır."
+      ]
+    },
+    {
+      "type": "quickCheck",
+      "title": "Hızlı yoklama: Faraday sabiti",
+      "question": "1 mol elektronun taşıdığı yaklaşık elektrik yükü kaç coulomb'dur?",
+      "options": [
+        "1000 C",
+        "96 500 C",
+        "6,02·10²³ C",
+        "1,6 C"
+      ],
+      "answerIndex": 1,
+      "explanation": "1 Faraday ≈ 96 500 C."
+    },
+    {
+      "type": "graph",
+      "title": "Grafik: sabit akımda katotta toplanan kütle artışı",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Süre (dk)",
+        "yLabel": "Toplanan kütle (g)",
+        "series": [
+          {
+            "name": "m (g)",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                10,
+                2
+              ],
+              [
+                20,
+                4
+              ],
+              [
+                30,
+                6
+              ],
+              [
+                40,
+                8
+              ]
+            ]
+          }
+        ],
+        "note": "Toplanan madde miktarı geçen yük (I·t) ile doğru orantılıdır."
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Elektroliz istemsiz tepkimeleri elektrikle yürütür.",
+        "*Q* = *I*·*t* ve 1 mol e⁻ = 96 500 C."
+      ]
+    },
+    {
+      "type": "title",
+      "title": "Yazılı Soruları",
+      "subtitle": "Açık uçlu pekiştirme ve değerlendirme soruları"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 1",
+      "difficulty": "medium",
+      "question": "Erimiş NaCl elektroliz edilirken devreden 193 A akım 500 s geçiriliyor. Katotta kaç mol Na metali toplanır?",
+      "image": "kimya-genel-baglar-ve-tepkimeler.png",
+      "solution": [
+        "*Q* = 193 · 500 = 96 500 C = 1 mol e⁻.",
+        "Na⁺ + e⁻ → Na olduğundan 1 mol Na toplanır."
+      ],
+      "answer": "1 mol Na"
+    }
+  ],
+  "questions": [
+    {
+      "id": "k12-elektroliz-q1",
+      "kind": "example",
+      "story": "Öğrenci elektroliz ve korozyon konusundaki 1. soruyu çözüyor.",
+      "stem": "Elektrolizde elektrik enerjisi hangi enerjiye dönüşür?",
+      "options": [
+        "Kimyasal enerjiye",
+        "Işık enerjisine",
+        "Ses enerjisine",
+        "Kinetik enerjiye"
+      ],
+      "answerIndex": 0,
+      "explanation": "Kimyasal enerjiye.",
+      "solutionSteps": [
+        "Kimyasal enerjiye."
+      ]
+    },
+    {
+      "id": "k12-elektroliz-q2",
+      "kind": "example",
+      "story": "Öğrenci elektroliz ve korozyon konusundaki 2. soruyu çözüyor.",
+      "stem": "Katodik korumada demiri korumak için hangi metal bağlanır?",
+      "options": [
+        "Demirden daha aktif bir metal (ör. Mg/Zn)",
+        "Altın",
+        "Platin",
+        "Bakır"
+      ],
+      "answerIndex": 0,
+      "explanation": "Daha aktif kurban elektrot.",
+      "solutionSteps": [
+        "Daha aktif kurban elektrot."
+      ]
+    },
+    {
+      "id": "k12-elektroliz-q3",
+      "kind": "example",
+      "story": "Öğrenci elektroliz ve korozyon konusundaki 3. soruyu çözüyor.",
+      "stem": "Elektrolizde indirgenme hangi elektrotta olur?",
+      "options": [
+        "Anot",
+        "Katot",
+        "Her ikisi",
+        "Hiçbiri"
+      ],
+      "answerIndex": 1,
+      "explanation": "Katotta.",
+      "solutionSteps": [
+        "Katotta."
+      ]
+    },
+    {
+      "id": "k12-elektroliz-q4",
+      "kind": "example",
+      "story": "Öğrenci elektroliz ve korozyon konusundaki 4. soruyu çözüyor.",
+      "stem": "*I* = 2 A akım 50 s geçerse yük kaç C'dir?",
+      "options": [
+        "25 C",
+        "52 C",
+        "100 C",
+        "200 C"
+      ],
+      "answerIndex": 2,
+      "explanation": "2 · 50 = 100 C.",
+      "solutionSteps": [
+        "2 · 50 = 100 C."
+      ]
+    }
+  ]
+}

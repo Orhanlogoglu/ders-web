@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="900" height="480" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="480" fill="#FFFFFF"/>
+<text x="180.0" y="84.4" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">Lamba sayısı</text>
+<text x="455.0" y="84.4" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700"><tspan font-style="italic">I</tspan>ₐₙₐ (A)</text>
+<text x="725.0" y="84.4" font-size="40" text-anchor="middle" fill="#151B26" font-weight="700">İnce tel</text>
+<text x="180.0" y="164.4" font-size="40" text-anchor="middle" fill="#151B26">1</text>
+<text x="455.0" y="164.4" font-size="40" text-anchor="middle" fill="#151B26">0,5</text>
+<text x="725.0" y="164.4" font-size="40" text-anchor="middle" fill="#151B26">ılık</text>
+<text x="180.0" y="244.4" font-size="40" text-anchor="middle" fill="#151B26">2</text>
+<text x="455.0" y="244.4" font-size="40" text-anchor="middle" fill="#151B26">1,0</text>
+<text x="725.0" y="244.4" font-size="40" text-anchor="middle" fill="#151B26">sıcak</text>
+<text x="180.0" y="324.4" font-size="40" text-anchor="middle" fill="#151B26">3</text>
+<text x="455.0" y="324.4" font-size="40" text-anchor="middle" fill="#151B26">1,5</text>
+<text x="725.0" y="324.4" font-size="40" text-anchor="middle" fill="#151B26">çok sıcak</text>
+<text x="180.0" y="404.4" font-size="40" text-anchor="middle" fill="#151B26">4</text>
+<text x="455.0" y="404.4" font-size="40" text-anchor="middle" fill="#151B26">2,0</text>
+<text x="725.0" y="404.4" font-size="40" text-anchor="middle" fill="#151B26">eridi</text>
+<line x1="30" y1="110" x2="870" y2="110" stroke="#151B26" stroke-width="3" stroke-linecap="butt"/>
+<line x1="30" y1="190" x2="870" y2="190" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="30" y1="270" x2="870" y2="270" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="30" y1="350" x2="870" y2="350" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="330" y1="30" x2="330" y2="430" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<line x1="580" y1="30" x2="580" y2="430" stroke="#4A5464" stroke-width="1.5" stroke-linecap="butt"/>
+<rect x="30" y="30" width="840" height="400" rx="0" fill="none" stroke="#151B26" stroke-width="3"/>
+</svg>

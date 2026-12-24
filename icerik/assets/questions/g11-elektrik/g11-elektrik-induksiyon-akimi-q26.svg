@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 400" width="700" height="400" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="700" height="400" fill="#FFFFFF"/>
+<line x1="280" y1="330" x2="280" y2="70" stroke="#DCD7CB" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 6"/>
+<text x="280" y="374" font-size="32" text-anchor="middle" fill="#151B26"><tspan font-style="italic">t</tspan></text>
+<line x1="430" y1="330" x2="430" y2="70" stroke="#DCD7CB" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 6"/>
+<text x="430" y="374" font-size="32" text-anchor="middle" fill="#151B26"><tspan>2</tspan><tspan font-style="italic">t</tspan></text>
+<line x1="580" y1="330" x2="580" y2="70" stroke="#DCD7CB" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 6"/>
+<text x="580" y="374" font-size="32" text-anchor="middle" fill="#151B26"><tspan>3</tspan><tspan font-style="italic">t</tspan></text>
+<line x1="130" y1="210" x2="620" y2="210" stroke="#DCD7CB" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 6"/>
+<text x="116" y="221" font-size="32" text-anchor="end" fill="#151B26"><tspan font-style="italic">Φ</tspan><tspan>₀</tspan></text>
+<line x1="130" y1="90" x2="620" y2="90" stroke="#DCD7CB" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 6"/>
+<text x="116" y="101" font-size="32" text-anchor="end" fill="#151B26"><tspan>2</tspan><tspan font-style="italic">Φ</tspan><tspan>₀</tspan></text>
+<line x1="130" y1="330" x2="130" y2="58" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<polygon points="130,42 121,64 139,64" fill="#151B26" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<line x1="122" y1="330" x2="632" y2="330" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<polygon points="648,330 626,321 626,339" fill="#151B26" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="156" y="62" font-size="34" text-anchor="start" fill="#151B26"><tspan font-style="italic">Φ</tspan></text>
+<text x="658" y="342" font-size="34" text-anchor="start" fill="#151B26"><tspan font-style="italic">t</tspan></text>
+<path d="M130,330 L430,90 L580,330" fill="none" stroke="#0066E6" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M130,330 L280,90 L580,90" fill="none" stroke="#A65A00" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="452" y="74" font-size="38" text-anchor="start" fill="#0066E6" font-weight="700"><tspan>K</tspan></text>
+<text x="246" y="120" font-size="38" text-anchor="middle" fill="#A65A00" font-weight="700"><tspan>L</tspan></text>
+</svg>

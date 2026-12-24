@@ -1,0 +1,375 @@
+{
+  "id": "g10-enerji-enerji-bicimleri",
+  "title": "Enerji Biçimleri",
+  "reviewed": false,
+  "slides": [
+    {
+      "type": "title",
+      "title": "Enerji Biçimleri",
+      "subtitle": "Enerji yok olmaz, biçim değiştirir",
+      "image": "g10-enerji-havai-fisek.jpg"
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: enerji, iş ve ısı",
+      "recallFrom": [
+        "g10-enerji-is-enerji-ve-guc",
+        "g9-enerji-ic-enerji-isi-ve-sicaklik"
+      ],
+      "steps": [
+        "Enerji iş yapabilme yeteneğidir; birimi joule (J).",
+        "Kuvvet cismi yer değiştirirken iş yapar; iş, aktarılan enerjidir: *W* = *F*·Δ*x*.",
+        "İç enerji, taneciklerin kinetik ve potansiyel enerjilerinin toplamıdır.",
+        "Isı, sıcaklık farkı nedeniyle aktarılan enerjidir; madde ısı içermez, iç enerjiye sahiptir."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Başlıca enerji biçimleri",
+      "steps": [
+        "**Mekanik enerji:** Kinetik (hareket) ve potansiyel (konum ya da şekil) enerjinin toplamı.",
+        "**Kimyasal enerji:** Yakıtlarda, besinlerde ve pillerde depolanmış enerji.",
+        "**Elektrik enerjisi:** Elektrik akımıyla taşınan enerji.",
+        "**Isı:** Sıcaklık farkı nedeniyle bir cisimden ötekine aktarılan enerji.",
+        "**Işık ve ses enerjisi:** Işığın ve sesin taşıdığı enerji.",
+        "**Nükleer enerji:** Atom çekirdeklerinde depolanmış enerji."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Mekanik enerjinin bileşenleri",
+      "steps": [
+        "**Kinetik enerji:** Hareket eden cismin enerjisi; hız arttıkça artar.",
+        "**Çekim potansiyel enerjisi:** Yerden yüksekteki cismin konumundan gelen enerji; yükseklik arttıkça artar.",
+        "**Esneklik potansiyel enerjisi:** Gerilmiş ya da sıkışmış yay, bükülmüş sırık gibi cisimlerde depolanan enerji.",
+        "**Hesaplama:** Kinetik ve çekim potansiyel enerjisinin bağıntıları Mekanik Enerji konusunda."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Güneş: enerjimizin kaynağı",
+      "image": "g10-enerji-gunes.jpg",
+      "body": "Güneş'in merkezinde hafif atom çekirdekleri birleşir; açığa çıkan nükleer enerji ışık ve ısı olarak uzaya yayılır.\n\nBitkiler bu ışığı kimyasal enerjiye çevirir. Rüzgâr, yağmur ve akarsular da enerjisini Güneş'ten alır.\n\nFotoğraf aşırı morötesi ışıkta çekildi; renkler yapaydır."
+    },
+    {
+      "type": "imageText",
+      "title": "Şimşek",
+      "image": "g10-enerji-simsek.jpg",
+      "body": "Bulutlarda biriken elektrik yükü bir anda boşalır.\n\nElektrik enerjisi çok kısa sürede ışık, ses (gök gürültüsü) ve ısıya dönüşür.",
+      "style": "spotlight"
+    },
+    {
+      "type": "comparison",
+      "title": "Enerji biçimlerini karşılaştıralım",
+      "subtitle": "Hepsinin birimi joule (J); peki nasıl depolanır ya da taşınırlar?",
+      "columns": [
+        "Enerji biçimi",
+        "Kaynağı / özelliği",
+        "Günlük örnek"
+      ],
+      "rows": [
+        [
+          "Mekanik",
+          "Hareket (kinetik) ve konum ya da şekil (potansiyel)",
+          "Koşan sporcu, gerilmiş yay"
+        ],
+        [
+          "Kimyasal ve nükleer",
+          "Maddenin içinde depolanır; tepkimeyle açığa çıkar",
+          "Besin, pil, Güneş"
+        ],
+        [
+          "Işık ve ses",
+          "Bir yerden başka bir yere dalgalarla taşınır",
+          "Güneş ışığı, gök gürültüsü"
+        ],
+        [
+          "Elektrik",
+          "Elektrik akımıyla iletkenlerden taşınır",
+          "Ev tesisatı, şimşek"
+        ],
+        [
+          "Isı",
+          "Sıcaklık farkıyla bir cisimden ötekine aktarılır",
+          "Sıcak çaydan ele aktarım"
+        ]
+      ],
+      "note": "Bütün biçimler birbirine dönüşebilir; gerçek dönüşümlerin çoğunda bir kısmı ısıya dönüşür."
+    },
+    {
+      "type": "formula",
+      "title": "Enerjinin korunumu",
+      "formula": "Toplam enerji = sabit",
+      "notes": [
+        "Enerji yoktan var olmaz, var olan enerji yok olmaz; yalnızca biçim değiştirir.",
+        "Çanak pistteki kızakta: potansiyel + kinetik + ısıya dönüşen enerji = başlangıçtaki potansiyel enerji",
+        "Sürtünme yoksa ısıya dönüşen enerji sıfırdır; mekanik enerji korunur.",
+        "Simülasyondaki üç çubuğun (*E*ₚ, *E*ₖ, Isı) toplamı hep aynıdır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Kurmalı araba: enerji zinciri",
+      "steps": [
+        "Kaslardaki kimyasal enerji, kurulan yayda esneklik potansiyel enerjisi olur.",
+        "Yay açılırken bu enerji arabanın kinetik enerjisine dönüşür.",
+        "Araba dururken kinetik enerji ısıya dönüşür; toplam çubuk hiç kısalmaz."
+      ],
+      "webScene": {
+        "scene": "windUpChain",
+        "beats": [
+          {
+            "phase": "kur",
+            "caption": "Kaslardaki kimyasal enerji, kurulan yayda esneklik potansiyel enerjisi olur."
+          },
+          {
+            "phase": "git",
+            "caption": "Yay açılırken bu enerji arabanın kinetik enerjisine dönüşür."
+          },
+          {
+            "phase": "dur",
+            "caption": "Araba dururken kinetik enerji ısıya dönüşür; toplam çubuk hiç kısalmaz."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Sırıkla atlama",
+      "steps": [
+        "Sporcu koşarken kimyasal enerji kinetik enerjiye dönüşür.",
+        "Bükülen sırıkta esneklik potansiyel enerjisi depolanır.",
+        "Sırık açılır, sporcu yükselir: çekim potansiyel enerjisi artar.",
+        "Düşerken yeniden kinetik enerji olur; minderde ısıya dönüşür."
+      ],
+      "webScene": {
+        "scene": "poleVaultChain",
+        "beats": [
+          {
+            "phase": "kos",
+            "caption": "Sporcu koşarken kimyasal enerji kinetik enerjiye dönüşür."
+          },
+          {
+            "phase": "buk",
+            "caption": "Bükülen sırıkta esneklik potansiyel enerjisi depolanır."
+          },
+          {
+            "phase": "yuksel",
+            "caption": "Sırık açılır, sporcu yükselir: çekim potansiyel enerjisi artar."
+          },
+          {
+            "phase": "in",
+            "caption": "Düşerken yeniden kinetik enerji olur; minderde ısıya dönüşür."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Sürtünme varsa enerji yok mu olur?",
+      "steps": [
+        "Sürtünme yokken kızak hep aynı yüksekliğe çıkar.",
+        "Sürtünme varken kızak gittikçe alçalır ama ısı aynı miktarda artar."
+      ],
+      "webScene": {
+        "scene": "bowlEnergy",
+        "beats": [
+          {
+            "phase": "surtunmesiz",
+            "caption": "Sürtünme yokken kızak hep aynı yüksekliğe çıkar."
+          },
+          {
+            "phase": "surtunmeli",
+            "caption": "Sürtünme varken kızak gittikçe alçalır ama ısı aynı miktarda artar."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Zıplayan topun enerjisi",
+      "steps": [
+        "Top her çarpmada biraz daha alçağa sıçrar: 100, 80, 64, 51 cm.",
+        "Azalan mekanik enerji ısı ve sese dönüşür; toplam 10 J kalır."
+      ],
+      "webScene": {
+        "scene": "bouncingBall",
+        "beats": [
+          {
+            "phase": "zipla",
+            "caption": "Top her çarpmada biraz daha alçağa sıçrar: 100, 80, 64, 51 cm."
+          },
+          {
+            "phase": "enerji",
+            "caption": "Azalan mekanik enerji ısı ve sese dönüşür; toplam 10 J kalır."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Verim: enerjinin ne kadarı işe yarıyor?",
+      "steps": [
+        "150 kJ'ün 120 kJ'ü yararlı işe, 30 kJ'ü ısıya gider: verim %80.",
+        "Art arda gelen dönüşümlerde verimler çarpılır."
+      ],
+      "webScene": {
+        "scene": "efficiencyFlow",
+        "beats": [
+          {
+            "phase": "motor",
+            "caption": "150 kJ'ün 120 kJ'ü yararlı işe, 30 kJ'ü ısıya gider: verim %80."
+          },
+          {
+            "phase": "zincir",
+            "caption": "Art arda gelen dönüşümlerde verimler çarpılır."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: enerjinin izini sür",
+      "lead": "Hesapla, ayarla, başlat.",
+      "steps": [
+        "**Eksik çubuk:** toplamı tutturan potansiyel enerjiyi bulun.",
+        "**Çanak pist:** kızak öbür kenarda kaç metreye çıkar?",
+        "**Zıplayan top** (ek bilgi): 2. sıçramayı işaretleyin.",
+        "**Verim** (ek bilgi): gereken enerjiyi seçin."
+      ],
+      "webSim": {
+        "simulation": "energyChainGame",
+        "start": {}
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Başlıca enerji biçimleri: mekanik (kinetik + potansiyel), kimyasal, nükleer, ısı, ışık, ses ve elektrik.",
+        "Bütün biçimlerin birimi joule'dür ve birbirlerine dönüşebilirler.",
+        "Kimyasal, nükleer ve potansiyel enerji depolanmış enerjidir; ışık ve ses enerjisi dalgalarla taşınır.",
+        "Isı, sıcaklık farkı nedeniyle bir cisimden ötekine aktarılan enerjidir.",
+        "Enerji yoktan var olmaz, yok olmaz; yalnızca biçim değiştirir.",
+        "Gerçek dönüşümlerin çoğunda enerjinin bir kısmı ısıya dönüşür; toplam enerji yine değişmez."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "eb-1",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Pille çalışan bir el fenerinin düğmesine basılıyor ve fener yanıyor.",
+      "stem": "Fener yanarken gerçekleşen enerji dönüşümü hangisidir?",
+      "options": [
+        "Kimyasal → elektrik → ışık ve ısı",
+        "Elektrik → kimyasal → ışık",
+        "Işık → elektrik → kimyasal",
+        "Kinetik → elektrik → ışık",
+        "Nükleer → elektrik → ışık"
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "Pil, enerjiyi kimyasal enerji olarak depolar.",
+        "Devre kapanınca bu enerji elektrik enerjisine dönüşür.",
+        "Ampulde elektrik enerjisi ışığa ve bir miktar ısıya dönüşür."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "eb-2",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Zeynep, fizik defterine “içinde enerji saklanan şeyler” başlıklı bir liste yazıyor. Arkadaşı listedeki bir maddenin bu başlığa uymadığını söylüyor.",
+      "stem": "Aşağıdakilerden hangisi depolanmış bir enerji <u>değildir</u>?",
+      "options": [
+        "Gerilmiş yaydaki enerji",
+        "Baraj gölündeki suyun enerjisi",
+        "Benzindeki kimyasal enerji",
+        "Yuvarlanan topun hareket enerjisi",
+        "Raftaki kitabın konumundan kaynaklanan enerji"
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "Gerilmiş yay: esneklik potansiyel enerjisi (depolanmış).",
+        "Baraj gölü ve raftaki kitap: çekim potansiyel enerjisi (depolanmış).",
+        "Benzin: kimyasal enerji (depolanmış).",
+        "Yuvarlanan top: hareket ettiği için kinetik enerji; depolanmış değil."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "eb-3",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Atatürk Barajı'nda göldeki su, borulardan aşağıdaki türbinlere akıyor; türbinlere bağlı jeneratörler elektrik üretiyor.",
+      "stem": "Barajda elektrik üretilirken gerçekleşen enerji dönüşümü hangisidir?",
+      "options": [
+        "Kinetik → çekim potansiyel → elektrik",
+        "Çekim potansiyel → kinetik → elektrik",
+        "Kimyasal → kinetik → elektrik",
+        "Elektrik → kinetik → çekim potansiyel",
+        "Isı → kinetik → elektrik"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Yüksekteki göl suyunun çekim potansiyel enerjisi vardır.",
+        "Su aşağı akarken bu enerji kinetik enerjiye dönüşür ve türbinleri döndürür.",
+        "Türbine bağlı jeneratör hareket enerjisini elektrik enerjisine dönüştürür."
+      ],
+      "difficulty": 2,
+      "image": "g10-enerji-ataturk-baraji.jpg"
+    },
+    {
+      "id": "eb-4",
+      "kind": "original",
+      "source": "Özgün (çıkmış soru tarzında)",
+      "story": "Okçuluk antrenmanında Melis yayı gerip oku bırakıyor; ok hedef tahtasına saplanıp duruyor. Bu olay için şu yargılar veriliyor:\nI. Gerilen yayda esneklik potansiyel enerjisi depolanır.\nII. Yay düzelirken bu enerjinin bir kısmı okun kinetik enerjisine dönüşür.\nIII. Ok hedefte durunca kinetik enerjisi yok olur.",
+      "stem": "Yargılardan hangileri doğrudur?",
+      "options": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "I: Gerilen yay şekil değiştirmiştir; esneklik potansiyel enerjisi depolar. Doğru.",
+        "II: Yay düzelirken oku iter; depolanan enerjinin bir kısmı okun kinetik enerjisine dönüşür. Doğru.",
+        "III: Enerji yok olmaz; okun kinetik enerjisi ısıya ve sese dönüşür. Yanlış.",
+        "Cevap: I ve II"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "eb-5",
+      "kind": "original",
+      "source": "Özgün (çıkmış soru tarzında)",
+      "story": "Bir bahçe lambasının üstündeki küçük güneş paneli gündüz lambanın pilini şarj ediyor.",
+      "stem": "Bu düzenekteki enerji dönüşümü hangisidir?",
+      "options": [
+        "Kimyasal → ışık → elektrik",
+        "Isı → ışık → elektrik",
+        "Elektrik → ışık → kimyasal",
+        "Kinetik → elektrik → kimyasal",
+        "Işık → elektrik → kimyasal"
+      ],
+      "answerIndex": 4,
+      "solutionSteps": [
+        "Güneş paneli, Güneş ışığının enerjisini elektrik enerjisine dönüştürür.",
+        "Pil şarj olurken elektrik enerjisi pilde kimyasal enerji olarak depolanır.",
+        "Cevap: ışık → elektrik → kimyasal"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

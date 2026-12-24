@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-74 -102 768 524" width="768" height="524" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="-74" y="-102" width="768" height="524" fill="#FFFFFF"/>
+<polyline points="0,0 620,0" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0,390 620,390" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="0,0 0,390" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="380,0 380,390" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="620,0 620,390" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="380" cy="0" r="8" fill="#151B26"/>
+<circle cx="380" cy="390" r="8" fill="#151B26"/>
+<circle cx="115" cy="0" r="33" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<line x1="92" y1="-23" x2="138" y2="23" stroke="#151B26" stroke-width="4"/>
+<line x1="92" y1="23" x2="138" y2="-23" stroke="#151B26" stroke-width="4"/>
+<text x="115" y="-46" font-size="40" text-anchor="middle" fill="#151B26">K</text>
+<circle cx="380" cy="195" r="33" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<line x1="357" y1="172" x2="403" y2="218" stroke="#151B26" stroke-width="4"/>
+<line x1="357" y1="218" x2="403" y2="172" stroke="#151B26" stroke-width="4"/>
+<text x="334" y="209" font-size="40" text-anchor="end" fill="#151B26">L</text>
+<rect x="614" y="72" width="12" height="96" fill="#FFFFFF"/>
+<circle cx="620" cy="75" r="7" fill="#151B26"/><circle cx="620" cy="165" r="7" fill="#151B26"/>
+<line x1="620" y1="75" x2="662" y2="158" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<text x="596" y="134" font-size="40" text-anchor="end" fill="#151B26">S</text>
+<circle cx="620" cy="270" r="33" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<line x1="597" y1="247" x2="643" y2="293" stroke="#151B26" stroke-width="4"/>
+<line x1="597" y1="293" x2="643" y2="247" stroke="#151B26" stroke-width="4"/>
+<text x="574" y="284" font-size="40" text-anchor="end" fill="#151B26">M</text>
+<rect x="-37" y="181" width="74" height="28" fill="#FFFFFF"/>
+<line x1="-35" y1="187" x2="35" y2="187" stroke="#151B26" stroke-width="4"/>
+<line x1="-18" y1="203" x2="18" y2="203" stroke="#151B26" stroke-width="11"/>
+<text x="51" y="179" font-size="34" text-anchor="middle" fill="#151B26" font-weight="700">+</text>
+<text x="-50" y="210" font-size="40" text-anchor="end" fill="#151B26"></text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" width="900" height="540" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="540" fill="#FFFFFF"/>
+<rect x="60" y="50" width="500" height="430" rx="0" fill="#3D4655" stroke="#151B26" stroke-width="3"/>
+<rect x="110" y="110" width="160" height="140" rx="0" fill="#F7F3C6" stroke="#151B26" stroke-width="3"/>
+<text x="190" y="194" font-size="44" text-anchor="middle" fill="#151B26" font-weight="700">K</text>
+<rect x="370" y="240" width="130" height="240" rx="0" fill="#A8AFBB" stroke="#151B26" stroke-width="3"/>
+<text x="435" y="370" font-size="44" text-anchor="middle" fill="#151B26" font-weight="700">M</text>
+<text x="250" y="400" font-size="44" text-anchor="middle" fill="#FFFFFF" font-weight="700">L</text>
+<rect x="650" y="70" width="60" height="74" rx="0" fill="#F7F3C6" stroke="#151B26" stroke-width="2"/>
+<rect x="650" y="144" width="60" height="74" rx="0" fill="#D7D9DE" stroke="#151B26" stroke-width="2"/>
+<rect x="650" y="218" width="60" height="74" rx="0" fill="#A8AFBB" stroke="#151B26" stroke-width="2"/>
+<rect x="650" y="292" width="60" height="74" rx="0" fill="#6B7482" stroke="#151B26" stroke-width="2"/>
+<rect x="650" y="366" width="60" height="74" rx="0" fill="#3D4655" stroke="#151B26" stroke-width="2"/>
+<text x="735" y="122" font-size="36" text-anchor="start" fill="#151B26">Sıcak</text>
+<text x="735" y="432" font-size="36" text-anchor="start" fill="#151B26">Soğuk</text>
+</svg>

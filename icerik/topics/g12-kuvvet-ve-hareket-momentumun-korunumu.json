@@ -1,0 +1,301 @@
+{
+  "id": "g12-kuvvet-ve-hareket-momentumun-korunumu",
+  "title": "Momentumun Korunumu",
+  "reviewed": false,
+  "questions": [],
+  "slides": [
+    {
+      "type": "title",
+      "title": "Momentumun Korunumu",
+      "subtitle": "Çarpışmalar, patlamalar ve roketler",
+      "image": "g10-enerji-havai-fisek.jpg"
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: etki–tepki ve itme",
+      "steps": [
+        "A, B'ye kuvvet uygularsa B de A'ya eşit büyüklükte ve zıt yönde kuvvet uygular.",
+        "İki kuvvet aynı süre etki eder.",
+        "İtme momentum değişimine eşittir: *F*·Δ*t* = Δ*p*.",
+        "Kinetik enerji: *E*ₖ = ½·*m*·*v*²."
+      ],
+      "recallFrom": [
+        "g11-kuvvet-ve-hareket-newton-in-hareket-yasalari",
+        "g12-kuvvet-ve-hareket-itme-impuls-ve-momentum"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Toplam momentum neden değişmez?",
+      "steps": [
+        "Birbirini iten iki arabanın aldığı itmeler eşit ve zıttır.",
+        "Birinin kazandığı momentum ötekinin kaybettiğine eşittir: toplam sabit kalır."
+      ],
+      "webScene": {
+        "scene": "innerForces",
+        "beats": [
+          {
+            "phase": "temas",
+            "caption": "Birbirini iten iki arabanın aldığı itmeler eşit ve zıttır."
+          },
+          {
+            "phase": "grafik",
+            "caption": "Birinin kazandığı momentum ötekinin kaybettiğine eşittir: toplam sabit kalır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "formula",
+      "title": "Momentumun korunumu",
+      "formula": "*m*₁·*v*₁ + *m*₂·*v*₂ = *m*₁·*v*₁′ + *m*₂·*v*₂′",
+      "notes": [
+        "Koşul: sisteme etki eden net dış kuvvet sıfır olmalı ya da çarpışma süresinde önemsenmemeli.",
+        "*v*₁, *v*₂: önceki hızlar; *v*₁′, *v*₂′: sonraki hızlar",
+        "Hızlar yönlerine göre + ya da − yazılır.",
+        "İki boyutta yatay ve düşey momentumlar ayrı ayrı korunur."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Kenetlenen arabalar: esnek olmayan çarpışma",
+      "steps": [
+        "2 kg ve 6 m/s'lik araba duran 4 kg'lık arabaya kenetlenir: birlikte 2 m/s ile giderler.",
+        "Momentum korunur ama kinetik enerji 36 J'den 12 J'ye düşer."
+      ],
+      "webScene": {
+        "scene": "stickCollision",
+        "beats": [
+          {
+            "phase": "carp",
+            "caption": "2 kg ve 6 m/s'lik araba duran 4 kg'lık arabaya kenetlenir: birlikte 2 m/s ile giderler."
+          },
+          {
+            "phase": "enerji",
+            "caption": "Momentum korunur ama kinetik enerji 36 J'den 12 J'ye düşer."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Esnek çarpışma",
+      "steps": [
+        "Yaylı tamponlu arabalarda hafif olan geri seker.",
+        "Hem momentum hem kinetik enerji korunur."
+      ],
+      "webScene": {
+        "scene": "elasticCollision",
+        "beats": [
+          {
+            "phase": "carp",
+            "caption": "Yaylı tamponlu arabalarda hafif olan geri seker."
+          },
+          {
+            "phase": "hesap",
+            "caption": "Hem momentum hem kinetik enerji korunur."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Eşit kütleler: Newton beşiği",
+      "steps": [
+        "Eşit kütleli esnek çarpışmada toplar hızlarını değiştirir: bir top gelir, bir top çıkar.",
+        "İki top gelirse iki top çıkar; momentum ve enerji ancak böyle birlikte korunur."
+      ],
+      "webScene": {
+        "scene": "newtonCradle",
+        "beats": [
+          {
+            "phase": "bir",
+            "caption": "Eşit kütleli esnek çarpışmada toplar hızlarını değiştirir: bir top gelir, bir top çıkar."
+          },
+          {
+            "phase": "iki",
+            "caption": "İki top gelirse iki top çıkar; momentum ve enerji ancak böyle birlikte korunur."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Yayla ayrılan arabalar",
+      "steps": [
+        "Durgun iki araba yayla ayrılınca momentumları eşit ve zıt olur.",
+        "Toplam momentum sıfır kalır; kinetik enerji yaydan gelir."
+      ],
+      "webScene": {
+        "scene": "springApart",
+        "beats": [
+          {
+            "phase": "ayril",
+            "caption": "Durgun iki araba yayla ayrılınca momentumları eşit ve zıt olur."
+          },
+          {
+            "phase": "hesap",
+            "caption": "Toplam momentum sıfır kalır; kinetik enerji yaydan gelir."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Roket nasıl hızlanır?",
+      "steps": [
+        "Roket gazı aşağı, gaz roketi yukarı iter.",
+        "Roket havaya değil kendi gazına dayanır; boşlukta da hızlanır."
+      ],
+      "webScene": {
+        "scene": "rocketMotion",
+        "beats": [
+          {
+            "phase": "kalk",
+            "caption": "Roket gazı aşağı, gaz roketi yukarı iter."
+          },
+          {
+            "phase": "uzay",
+            "caption": "Roket havaya değil kendi gazına dayanır; boşlukta da hızlanır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "İki boyutta çarpışma",
+      "steps": [
+        "Birbirine dik gelen iki cisim kenetlenince eğik yönde gider.",
+        "Momentumlar vektörel toplanır: 10 kg·m/s, ortak hız 2 m/s."
+      ],
+      "webScene": {
+        "scene": "collision2D",
+        "beats": [
+          {
+            "phase": "carp",
+            "caption": "Birbirine dik gelen iki cisim kenetlenince eğik yönde gider."
+          },
+          {
+            "phase": "vektor",
+            "caption": "Momentumlar vektörel toplanır: 10 kg·m/s, ortak hız 2 m/s."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "İki boyutta parçalanma",
+      "steps": [
+        "Durgun cisim üç parçaya ayrılır; ikisinin hızı biliniyor.",
+        "Üç momentum kapalı bir üçgen oluşturur: üçüncü parça 2,5 m/s."
+      ],
+      "webScene": {
+        "scene": "explosion2D",
+        "beats": [
+          {
+            "phase": "dagil",
+            "caption": "Durgun cisim üç parçaya ayrılır; ikisinin hızı biliniyor."
+          },
+          {
+            "phase": "vektor",
+            "caption": "Üç momentum kapalı bir üçgen oluşturur: üçüncü parça 2,5 m/s."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Kütle merkezinin hareketi",
+      "steps": [
+        "Dış kuvvet yoksa kütle merkezi, çarpışmadan önce ve sonra aynı hızla gider."
+      ],
+      "webScene": {
+        "scene": "comMotion",
+        "beats": [
+          {
+            "phase": "carp",
+            "caption": "Dış kuvvet yoksa kütle merkezi, çarpışmadan önce ve sonra aynı hızla gider."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Balistik sarkaç",
+      "steps": [
+        "Top kum torbasına saplanırken momentum korunur.",
+        "Torba yükselirken mekanik enerji korunur; yükseklikten topun hızı bulunur."
+      ],
+      "webScene": {
+        "scene": "ballisticBag",
+        "beats": [
+          {
+            "phase": "carp",
+            "caption": "Top kum torbasına saplanırken momentum korunur."
+          },
+          {
+            "phase": "yuksel",
+            "caption": "Torba yükselirken mekanik enerji korunur; yükseklikten topun hızı bulunur."
+          }
+        ],
+        "start": {}
+      },
+      "enrichment": true
+    },
+    {
+      "type": "steps",
+      "title": "Uzayda geri dönüş",
+      "steps": [
+        "Astronot elindeki aleti gemiden uzağa fırlatınca kendisi gemiye doğru gider."
+      ],
+      "webScene": {
+        "scene": "astronautThrow",
+        "beats": [
+          {
+            "phase": "at",
+            "caption": "Astronot elindeki aleti gemiden uzağa fırlatınca kendisi gemiye doğru gider."
+          }
+        ],
+        "start": {}
+      },
+      "enrichment": true
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: çarpışma ustası",
+      "lead": "Hesapla, ayarla, dene.",
+      "steps": [
+        "**Hangisi?** Doğru yanıtı seçin.",
+        "**Kenetlen:** ortak hızı tutturan ilk hızı bulun.",
+        "**Yayı bırak:** sağdaki arabanın kütlesini seçin.",
+        "**İki boyut:** kenetlenen cisimlerin hız okunu çizin."
+      ],
+      "webSim": {
+        "simulation": "momentumGame",
+        "start": {}
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Net dış kuvvet sıfırsa toplam momentum korunur.",
+        "Esnek çarpışmada momentum ve kinetik enerji korunur.",
+        "Esnek olmayan çarpışmada momentum korunur, kinetik enerji azalır.",
+        "Durgun bir cisim parçalanınca momentumların vektörel toplamı sıfır kalır.",
+        "Roket, püskürttüğü gazın momentumuna karşılık ters yönde momentum kazanır.",
+        "İki boyutta her doğrultudaki momentum ayrı ayrı korunur."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" width="900" height="640" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="640" fill="#FFFFFF"/>
+<defs><clipPath id="c1"><rect x="40" y="20" width="520" height="600"/></clipPath></defs>
+<rect x="40" y="20" width="520" height="600" fill="#E6EEF8"/>
+<g clip-path="url(#c1)">
+<line x1="40" y1="220" x2="560" y2="220" stroke="#151B26" stroke-width="4"/>
+<line x1="40" y1="150" x2="560" y2="150" stroke="#151B26" stroke-width="4"/>
+<line x1="40" y1="80" x2="560" y2="80" stroke="#151B26" stroke-width="4"/>
+<path d="M171.7,356.0 A70,70 0 0 0 195.0,360 L405.0,360 A70,70 0 0 0 428.3,356.0" fill="none" stroke="#151B26" stroke-width="4"/>
+<path d="M148.3,422.0 A140,140 0 0 0 195.0,430 L405.0,430 A140,140 0 0 0 451.7,422.0" fill="none" stroke="#151B26" stroke-width="4"/>
+<path d="M125.0,488.0 A210,210 0 0 0 195.0,500 L405.0,500 A210,210 0 0 0 475.0,488.0" fill="none" stroke="#151B26" stroke-width="4"/>
+<path d="M101.7,554.0 A280,280 0 0 0 195.0,570 L405.0,570 A280,280 0 0 0 498.3,554.0" fill="none" stroke="#151B26" stroke-width="4"/>
+<rect x="40" y="279" width="155.0" height="22" fill="#8A93A3" stroke="#151B26" stroke-width="3"/><rect x="405.0" y="279" width="155.0" height="22" fill="#8A93A3" stroke="#151B26" stroke-width="3"/>
+</g>
+<rect x="40" y="20" width="520" height="600" fill="none" stroke="#151B26" stroke-width="4"/>
+<line x1="75" y1="150" x2="75" y2="220" stroke="#151B26" stroke-width="3"/><line x1="63" y1="150" x2="87" y2="150" stroke="#151B26" stroke-width="3"/><line x1="63" y1="220" x2="87" y2="220" stroke="#151B26" stroke-width="3"/>
+<text x="100" y="200" font-size="46" text-anchor="start" fill="#151B26" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round" paint-order="stroke"><tspan font-style="italic">λ</tspan></text>
+<line x1="195" y1="257" x2="405" y2="257" stroke="#151B26" stroke-width="3"/><line x1="195" y1="245" x2="195" y2="269" stroke="#151B26" stroke-width="3"/><line x1="405" y1="245" x2="405" y2="269" stroke="#151B26" stroke-width="3"/>
+<text x="300" y="240" font-size="46" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round" paint-order="stroke"><tspan font-style="italic">w</tspan></text>
+<text x="600" y="170" font-size="46" text-anchor="start" fill="#151B26" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round" paint-order="stroke"><tspan font-style="italic">λ</tspan> = 2 cm</text>
+<text x="600" y="250" font-size="46" text-anchor="start" fill="#151B26" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round" paint-order="stroke"><tspan font-style="italic">w</tspan> = 6 cm</text>
+<line x1="600" y1="330" x2="660" y2="330" stroke="#151B26" stroke-width="4"/><text x="675" y="345" font-size="40" text-anchor="start" fill="#151B26" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round" paint-order="stroke">tepe</text>
+<rect x="600" y="390" width="60" height="22" fill="#8A93A3" stroke="#151B26" stroke-width="3"/><text x="675" y="410" font-size="40" text-anchor="start" fill="#151B26" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round" paint-order="stroke">engel</text>
+</svg>

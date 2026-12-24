@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 450" width="900" height="450" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="450" fill="#FFFFFF"/>
+<text x="140.0" y="98.3" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" >Ortam</text>
+<text x="400.0" y="75.5" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" >Sesin sürati</text><text x="400.0" y="121.1" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" >(m/s)</text>
+<text x="710.0" y="75.5" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" >Işığın sürati</text><text x="710.0" y="121.1" font-size="38" text-anchor="middle" fill="#151B26" font-weight="700" >(km/s)</text>
+<text x="140.0" y="188.3" font-size="38" text-anchor="middle" fill="#151B26" >Boşluk</text>
+<text x="400.0" y="188.3" font-size="38" text-anchor="middle" fill="#151B26" >Yayılmaz</text>
+<text x="710.0" y="188.3" font-size="38" text-anchor="middle" fill="#151B26" >300 000</text>
+<text x="140.0" y="258.3" font-size="38" text-anchor="middle" fill="#151B26" >Hava</text>
+<text x="400.0" y="258.3" font-size="38" text-anchor="middle" fill="#151B26" >340</text>
+<text x="710.0" y="258.3" font-size="38" text-anchor="middle" fill="#151B26" >300 000</text>
+<text x="140.0" y="328.3" font-size="38" text-anchor="middle" fill="#151B26" >Su</text>
+<text x="400.0" y="328.3" font-size="38" text-anchor="middle" fill="#151B26" >1500</text>
+<text x="710.0" y="328.3" font-size="38" text-anchor="middle" fill="#151B26" >225 000</text>
+<text x="140.0" y="398.3" font-size="38" text-anchor="middle" fill="#151B26" >Cam</text>
+<text x="400.0" y="398.3" font-size="38" text-anchor="middle" fill="#151B26" >5000</text>
+<text x="710.0" y="398.3" font-size="38" text-anchor="middle" fill="#151B26" >200 000</text>
+<line x1="30" y1="140" x2="870" y2="140" stroke="#151B26" stroke-width="3"/>
+<line x1="30" y1="210" x2="870" y2="210" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="30" y1="280" x2="870" y2="280" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="30" y1="350" x2="870" y2="350" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="250" y1="30" x2="250" y2="420" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="550" y1="30" x2="550" y2="420" stroke="#4A5464" stroke-width="1.5"/>
+<rect x="30" y="30" width="840" height="390" fill="none" stroke="#151B26" stroke-width="3"/>
+</svg>

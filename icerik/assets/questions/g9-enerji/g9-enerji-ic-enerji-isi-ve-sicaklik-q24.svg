@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="400" fill="#FFFFFF"/>
+<rect x="55.0" y="100" width="190" height="200" fill="#BFD9F2"/>
+<polyline points="55.0,60 55.0,300 245.0,300 245.0,60" fill="none" stroke="#151B26" stroke-width="4"/>
+<circle cx="150" cy="112" r="13" fill="#B0267A"/>
+<text x="150" y="215" font-size="42" text-anchor="middle" fill="#151B26" font-weight="700">10 °C</text>
+<text x="150" y="365" font-size="44" text-anchor="middle" fill="#151B26" font-weight="700">K</text>
+<rect x="355.0" y="100" width="190" height="200" fill="#BFD9F2"/>
+<polyline points="355.0,60 355.0,300 545.0,300 545.0,60" fill="none" stroke="#151B26" stroke-width="4"/>
+<circle cx="450" cy="112" r="13" fill="#B0267A"/>
+<text x="450" y="215" font-size="42" text-anchor="middle" fill="#151B26" font-weight="700">30 °C</text>
+<text x="450" y="365" font-size="44" text-anchor="middle" fill="#151B26" font-weight="700">L</text>
+<rect x="655.0" y="100" width="190" height="200" fill="#BFD9F2"/>
+<polyline points="655.0,60 655.0,300 845.0,300 845.0,60" fill="none" stroke="#151B26" stroke-width="4"/>
+<circle cx="750" cy="112" r="13" fill="#B0267A"/>
+<text x="750" y="215" font-size="42" text-anchor="middle" fill="#151B26" font-weight="700">60 °C</text>
+<text x="750" y="365" font-size="44" text-anchor="middle" fill="#151B26" font-weight="700">M</text>
+</svg>

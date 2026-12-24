@@ -1,0 +1,469 @@
+{
+  "id": "g9-enerji-isi-oz-isi-isi-sigasi",
+  "title": "Isı, Öz Isı, Isı Sığası ve Sıcaklık Farkı Arasındaki İlişki",
+  "reviewed": false,
+  "slides": [
+    {
+      "type": "title",
+      "title": "Isı, Öz Isı, Isı Sığası ve Sıcaklık Farkı Arasındaki İlişki",
+      "subtitle": "Aynı ısı, farklı sıcaklık değişimi",
+      "image": "g9-enerji-kumsal.jpg"
+    },
+    {
+      "type": "steps",
+      "title": "Kum yakıyor, deniz serin",
+      "steps": [
+        "Aynı güneşte kum çok, deniz az ısınır.",
+        "Gece kum çabuk soğur, deniz ılık kalır."
+      ],
+      "webScene": {
+        "scene": "sandSea",
+        "beats": [
+          {
+            "phase": "gunduz",
+            "caption": "Aynı güneşte kum çok, deniz az ısınır."
+          },
+          {
+            "phase": "gece",
+            "caption": "Gece kum çabuk soğur, deniz ılık kalır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: ısı ve sıcaklık",
+      "recallFrom": [
+        "g9-enerji-ic-enerji-isi-ve-sicaklik",
+        "g9-kuvvet-ve-hareket-temel-ve-turetilmis-nicelikler"
+      ],
+      "steps": [
+        "Sıcaklık, taneciklerin ortalama kinetik enerjisinin göstergesidir; termometreyle ölçülür.",
+        "Sıcaklık SI'nin temel niceliklerinden biridir; SI birimi kelvindir (K).",
+        "Isı, sıcaklık farkı nedeniyle aktarılan enerjidir; birimi kalori (cal). Madde ısı içermez.",
+        "Isı alan maddenin iç enerjisi artar: sıcaklığı yükselir ya da hâli değişir.",
+        "**Not:** 1 cal = 4,2 J"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Üç sıcaklık ölçeği",
+      "steps": [
+        "Buz erirken 0 °C, 32 °F, 273 K.",
+        "Su kaynarken 100 °C, 212 °F, 373 K.",
+        "Kelvin ölçeği mutlak sıfırdan başlar: yaklaşık −273 °C."
+      ],
+      "webScene": {
+        "scene": "threeScales",
+        "beats": [
+          {
+            "phase": "buz",
+            "caption": "Buz erirken 0 °C, 32 °F, 273 K."
+          },
+          {
+            "phase": "kaynar",
+            "caption": "Su kaynarken 100 °C, 212 °F, 373 K."
+          },
+          {
+            "phase": "sifir",
+            "caption": "Kelvin ölçeği mutlak sıfırdan başlar: yaklaşık −273 °C."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Üç ölçek, üç kullanım",
+      "steps": [
+        "**Celsius (°C):** Buzun erimesi 0, suyun kaynaması 100 (deniz seviyesinde). Türkiye'de günlük hayatta kullanılır.",
+        "**Fahrenheit (°F):** Aynı noktalar 32 ve 212. ABD'de günlük hayatta kullanılır.",
+        "**Kelvin (K):** Aynı noktalar yaklaşık 273 ve 373. SI'daki sıcaklık birimi; ölçek mutlak sıfırdan (0 K) başlar.",
+        "**“Derece” yok:** Kelvin ölçeğinde derece denmez: 300 K, “300 kelvin” diye okunur."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Ölçekler arası dönüşüm",
+      "steps": [
+        "Kelvin için Celsius değerine 273 eklenir.",
+        "Fahrenheit için 1,8 ile çarpılır, 32 eklenir."
+      ],
+      "webScene": {
+        "scene": "scaleConvert",
+        "beats": [
+          {
+            "phase": "kelvin",
+            "caption": "Kelvin için Celsius değerine 273 eklenir."
+          },
+          {
+            "phase": "fahr",
+            "caption": "Fahrenheit için 1,8 ile çarpılır, 32 eklenir."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "imageText",
+      "title": "Cam laboratuvar termometresi",
+      "image": "g9-enerji-termometre.jpg",
+      "body": "Fotoğraftaki cam termometre sıvılıdır: ısınan sıvı genleşir, ince borudaki yüksekliği ölçekten okunur.\n\nBaşka çeşitler de var: Dijital termometre sıcaklıkla değişen bir elektriksel özelliği, temassız termometre cismin yaptığı ışımayı ölçer.\n\nAteş ölçer, fırın, laboratuvar ve meteoroloji termometrelerinin ölçme aralığı ve duyarlılığı kullanım amacına göre seçilir."
+    },
+    {
+      "type": "steps",
+      "title": "Öz ısı ve ısı sığası",
+      "steps": [
+        "**Isı (*Q*):** Sıcaklık farkı nedeniyle aktarılan enerji; birimi kalori (cal).",
+        "**Sıcaklık değişimi (Δ*T*):** Son sıcaklık − ilk sıcaklık; birimi °C.",
+        "**Öz ısı (*c*):** 1 g maddenin sıcaklığını 1 °C artırmak için gereken ısı. Maddenin cinsine bağlı, ayırt edicidir.",
+        "**Isı sığası (*C*):** Bir cismin sıcaklığını 1 °C artırmak için gereken ısı. Kütleye ve maddenin cinsine bağlıdır.",
+        "**Isı kapasitesi:** Isı sığası yerine kullanılabilen öteki ad.",
+        "**Not:** 1 cal = 4,2 J"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Eşit ısı, farklı ısınma",
+      "steps": [
+        "Eşit ısıda kütlesi küçük olan daha çok ısınır.",
+        "Eşit kütle ve eşit ısıda öz ısısı küçük olan daha çok ısınır."
+      ],
+      "webScene": {
+        "scene": "heatingRace",
+        "beats": [
+          {
+            "phase": "kutle",
+            "caption": "Eşit ısıda kütlesi küçük olan daha çok ısınır."
+          },
+          {
+            "phase": "madde",
+            "caption": "Eşit kütle ve eşit ısıda öz ısısı küçük olan daha çok ısınır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Verilerden ilişkiye",
+      "lead": "6 dakikada her kap 3000 cal ısı aldı.",
+      "steps": [
+        "100 g su 30 °C, 200 g su 15 °C ısındı: kütle 2 katı olunca Δ*T* yarıya indi.",
+        "100 g su 3 dakikada 15 °C, 6 dakikada 30 °C ısındı: Δ*T*, alınan ısıyla doğru orantılı.",
+        "Eşit kütlede su 30 °C, sıvı yağ 60 °C ısındı: maddenin cinsi önemli.",
+        "Genelleme: *Q*, kütleyle ve sıcaklık değişimiyle doğru orantılıdır; orantı sabiti maddeye bağlıdır.",
+        "**Not:** 1 cal = 4,2 J"
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Isının matematiksel modeli",
+      "formula": "*Q* = *m*·*c*·Δ*T*",
+      "notes": [
+        "*Q*: alınan ya da verilen ısı (cal; büyük değerlerde kcal)",
+        "*m*: kütle (g ya da kg)",
+        "*c*: öz ısı (cal/(g·°C) ya da kcal/(kg·°C))",
+        "Δ*T*: sıcaklık değişimi (°C)",
+        "1 cal/(g·°C) = 1 kcal/(kg·°C): sayı aynıdır.",
+        "Deneydeki suyun öz ısısı: 3000 cal / (100 g · 30 °C) = 1 cal/(g·°C).",
+        "1 cal = 4,2 J"
+      ]
+    },
+    {
+      "type": "formula",
+      "title": "Isı sığası",
+      "formula": "*C* = *m*·*c*",
+      "notes": [
+        "*C*: ısı sığası (cal/°C)",
+        "*m*: kütle (g ya da kg)",
+        "*c*: öz ısı",
+        "Isı sığası bilinen cisim için *Q* = *C*·Δ*T* yazılır.",
+        "Aynı maddeden büyük cismin ısı sığası büyüktür; öz ısısı aynıdır.",
+        "1 cal = 4,2 J"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Sıcaklık–ısı grafiği",
+      "steps": [
+        "Isı sığası küçük olanın doğrusu daha diktir.",
+        "Grafikten ısı sığası ve öz ısı bulunur."
+      ],
+      "webScene": {
+        "scene": "slopeLines",
+        "beats": [
+          {
+            "phase": "ciz",
+            "caption": "Isı sığası küçük olanın doğrusu daha diktir."
+          },
+          {
+            "phase": "oku",
+            "caption": "Grafikten ısı sığası ve öz ısı bulunur."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Öz ısı tablosu",
+      "steps": [
+        "Tablodaki değerler yaklaşıktır; suyunki en büyüktür.",
+        "Eşit kütlelere eşit ısı verilince bakır en çok ısınır."
+      ],
+      "webScene": {
+        "scene": "heatBars",
+        "beats": [
+          {
+            "phase": "tablo",
+            "caption": "Tablodaki değerler yaklaşıktır; suyunki en büyüktür."
+          },
+          {
+            "phase": "esit",
+            "caption": "Eşit kütlelere eşit ısı verilince bakır en çok ısınır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "İki tava",
+      "steps": [
+        "Kütle 2 katına çıkınca ısı sığası 2 katına çıkar, öz ısı değişmez.",
+        "Aynı sıcaklığa gelmek için büyük tava 2 kat ısı alır."
+      ],
+      "webScene": {
+        "scene": "panCapacity",
+        "beats": [
+          {
+            "phase": "siga",
+            "caption": "Kütle 2 katına çıkınca ısı sığası 2 katına çıkar, öz ısı değişmez."
+          },
+          {
+            "phase": "isi",
+            "caption": "Aynı sıcaklığa gelmek için büyük tava 2 kat ısı alır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Termostat nasıl çalışır?",
+      "steps": [
+        "İki metalden yapılmış şerit ısınınca bükülür ve devreyi açar.",
+        "Termostat sıcaklığı iki sınır arasında tutar."
+      ],
+      "webScene": {
+        "scene": "thermostatLoop",
+        "beats": [
+          {
+            "phase": "serit",
+            "caption": "İki metalden yapılmış şerit ısınınca bükülür ve devreyi açar."
+          },
+          {
+            "phase": "cevrim",
+            "caption": "Termostat sıcaklığı iki sınır arasında tutar."
+          }
+        ],
+        "start": {}
+      },
+      "enrichment": true
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: ısıyı ayarla",
+      "lead": "Kütleyi, öz ısıyı ve sıcaklık farkını birlikte düşün.",
+      "steps": [
+        "**Hangisi?** Öz ısıları karşılaştırın.",
+        "**Suyu ısıt:** gereken ısıyı bulun.",
+        "**Kaç derece?** Son sıcaklığı bulun."
+      ],
+      "webSim": {
+        "simulation": "heatDoseGame",
+        "start": {}
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Celsius ölçeği suyun donma ve kaynama noktalarına göre kurulur; Fahrenheit ölçeğinde bu noktalar 32 ve 212'dir.",
+        "Kelvin ölçeği mutlak sıfırdan (0 K) başlar; kelvin (K), SI'daki sıcaklık birimidir.",
+        "Öz ısı (*c*) maddenin cinsine bağlıdır ve ayırt edicidir; ısı sığası (*C* = *m*·*c*) kütleye de bağlıdır.",
+        "*Q* = *m*·*c*·Δ*T*: ısı, kütleyle ve sıcaklık değişimiyle doğru orantılıdır.",
+        "Eşit ısı alan eşit kütlelerde öz ısısı küçük olanın sıcaklığı daha çok değişir.",
+        "Suyun öz ısısı büyüktür (1 cal/(g·°C)): su geç ısınır, geç soğur.",
+        "1 cal = 4,2 J"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "g9-enerji-isi-oz-isi-isi-sigasi-ornek-1",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Ufuk, ABD'de yaşayan kuzeninin telefonundaki hava durumu uygulamasında bugün için “72” yazdığını görüyor. Kuzeni havanın tişörtle dışarı çıkılacak kadar güzel olduğunu söylüyor.",
+      "stem": "Uygulamadaki sıcaklık büyük olasılıkla hangi ölçekle verilmiştir?",
+      "options": [
+        "Fahrenheit",
+        "Celsius",
+        "Kelvin",
+        "Kalori"
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "72 °C olamaz: su 100 °C'de kaynar; 72 °C'lik havada yaşanamaz.",
+        "72 K olamaz: buz yaklaşık 273 K'de erir; 72 K çok daha soğuktur.",
+        "Fahrenheit ölçeğinde buz 32 °F'de erir, su 212 °F'de kaynar; 72 °F ılık bir hava olabilir. ABD'de günlük hayatta Fahrenheit kullanılır.",
+        "Kalori sıcaklığın değil, ısının (enerjinin) birimidir."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g9-enerji-isi-oz-isi-isi-sigasi-ornek-2",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Sinan, akvaryumundaki 20 kg suya bir ısıtıcıyla 40 kcal ısı veriyor. Suyun öz ısısı 1 kcal/(kg·°C)'dir; ısı kaybı önemsenmiyor.",
+      "stem": "Suyun sıcaklığı kaç °C artar?",
+      "options": [
+        "0,002",
+        "2",
+        "40",
+        "2000"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "*Q* = 40 kcal = 40 000 cal; *m* = 20 kg = 20 000 g",
+        "Δ*T* = *Q* / (*m*·*c*) = 40 000 cal / (20 000 g · 1 cal/(g·°C))",
+        "Δ*T* = 40 000 / 20 000 = 2 °C"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g9-enerji-isi-oz-isi-isi-sigasi-ornek-3",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Levent, K ve L sıvılarını 20 °C'den 30 °C'ye ısıtmak için gereken ısıyı farklı kütleler için ölçüyor. Sonuçlarını grafiğe geçiriyor; ısı kaybı önemsenmiyor.",
+      "stem": "L sıvısının öz ısısı kaç kcal/(kg·°C)'dir?",
+      "options": [
+        "0,05",
+        "0,5",
+        "1",
+        "5"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Grafikten: 2 kg L için 10 kcal gerekir; Δ*T* = 30 °C − 20 °C = 10 °C",
+        "*c* = *Q* / (*m*·Δ*T*) = 10 kcal / (2 kg · 10 °C)",
+        "*c* = 0,5 kcal/(kg·°C)"
+      ],
+      "difficulty": 2,
+      "graph": {
+        "kind": "line",
+        "xLabel": "Kütle (kg)",
+        "yLabel": "Gereken ısı (kcal)",
+        "series": [
+          {
+            "name": "K",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                0.5,
+                5
+              ],
+              [
+                1,
+                10
+              ],
+              [
+                1.5,
+                15
+              ],
+              [
+                2,
+                20
+              ]
+            ]
+          },
+          {
+            "name": "L",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                0.5,
+                2.5
+              ],
+              [
+                1,
+                5
+              ],
+              [
+                1.5,
+                7.5
+              ],
+              [
+                2,
+                10
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false,
+        "xStep": 0.5,
+        "yStep": 5
+      }
+    },
+    {
+      "id": "g9-enerji-isi-oz-isi-isi-sigasi-ornek-4",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Okan, öz ısının maddenin cinsine bağlı olduğunu bir deneyle göstermek istiyor. Elinde özdeş ısıtıcılar, su, sıvı yağ, terazi ve termometreler var.",
+      "stem": "Okan deneyinde neyi değiştirmeli, neleri sabit tutmalıdır?",
+      "options": [
+        "Sıvının kütlesini değiştirmeli; sıvının cinsini ve ısıtma süresini sabit tutmalı.",
+        "Isıtma süresini değiştirmeli; sıvının cinsini ve kütlesini sabit tutmalı.",
+        "Sıvının hem cinsini hem kütlesini değiştirmeli; ısıtıcıyı sabit tutmalı.",
+        "Sıvının cinsini değiştirmeli; kütleyi, ilk sıcaklığı, ısıtıcıyı ve süreyi sabit tutmalı."
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "Araştırılan, maddenin cinsinin etkisidir: bağımsız değişken sıvının cinsi olmalıdır.",
+        "Sıcaklık değişimi kütleye ve alınan ısıya da bağlıdır; bunlar sabit tutulmalıdır.",
+        "Özdeş ısıtıcılar eşit sürede eşit ısı verir; kütleler terazide eşitlenir."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g9-enerji-isi-oz-isi-isi-sigasi-ornek-5",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Yaren, ısı sığaları eşit iki cisim hazırlamak istiyor. Birinci cisim 1 kg sudur; suyun öz ısısı 1 cal/(g·°C)'dir. İkinci cisim, öz ısısı 0,1 kcal/(kg·°C) olan bir metal bloktur.",
+      "stem": "Metal bloğun kütlesi kaç kg olmalıdır?",
+      "options": [
+        "0,01",
+        "0,1",
+        "1",
+        "10"
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "Birimleri eşitle: 1 cal/(g·°C) = 1 kcal/(kg·°C)",
+        "Suyun ısı sığası: *C* = *m*·*c* = 1 kg · 1 kcal/(kg·°C) = 1 kcal/°C",
+        "Metal için: *m* · 0,1 kcal/(kg·°C) = 1 kcal/°C",
+        "*m* = 10 kg"
+      ],
+      "difficulty": 3
+    }
+  ]
+}

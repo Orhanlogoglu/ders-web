@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" width="640" height="340" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="640" height="340" fill="#FFFFFF"/>
+<line x1="110" y1="330" x2="110" y2="53" stroke="#151B26" stroke-width="9" stroke-linecap="round"/>
+<polygon points="110,25 125,55 95,55" fill="#151B26" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="70" y="190" font-size="40" text-anchor="middle" fill="#151B26"><tspan font-style="italic">I</tspan></text>
+<rect x="260" y="120" width="170" height="110" rx="0" fill="none" stroke="#151B26" stroke-width="6"/>
+<line x1="440" y1="175" x2="538" y2="175" stroke="#0066E6" stroke-width="6" stroke-linecap="round"/>
+<polygon points="560,175 536,188 536,162" fill="#0066E6" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<circle cx="500" cy="139.2" r="22.32" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="500" y="150" font-size="36" text-anchor="middle" fill="#0066E6"><tspan>(1)</tspan></text>
+<line x1="345" y1="112" x2="345" y2="60" stroke="#0066E6" stroke-width="6" stroke-linecap="round"/>
+<polygon points="345,38 358,62 332,62" fill="#0066E6" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<text x="395" y="66" font-size="36" text-anchor="middle" fill="#0066E6"><tspan>(2)</tspan></text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 794 300" width="794" height="300" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="794" height="300" fill="#FFFFFF"/>
+<rect x="2" y="2" width="160" height="74" fill="#E9ECF1" stroke="#151B26" stroke-width="3"/>
+<text x="82.0" y="52.0" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">Konum</text>
+<rect x="162" y="2" width="430" height="74" fill="#E9ECF1" stroke="#151B26" stroke-width="3"/>
+<text x="377.0" y="52.0" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">Panelin durumu</text>
+<rect x="592" y="2" width="200" height="74" fill="#E9ECF1" stroke="#151B26" stroke-width="3"/>
+<text x="692.0" y="52.0" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">Akım (A)</text>
+<rect x="2" y="76" width="160" height="74" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<text x="82.0" y="126.0" font-size="36" text-anchor="middle" fill="#151B26">K</text>
+<rect x="162" y="76" width="430" height="74" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<text x="377.0" y="126.0" font-size="36" text-anchor="middle" fill="#151B26">Işınlar panele dik</text>
+<rect x="592" y="76" width="200" height="74" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<text x="692.0" y="126.0" font-size="36" text-anchor="middle" fill="#151B26">3</text>
+<rect x="2" y="150" width="160" height="74" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<text x="82.0" y="200.0" font-size="36" text-anchor="middle" fill="#151B26">L</text>
+<rect x="162" y="150" width="430" height="74" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<text x="377.0" y="200.0" font-size="36" text-anchor="middle" fill="#151B26">Panel ışınlara eğik</text>
+<rect x="592" y="150" width="200" height="74" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<text x="692.0" y="200.0" font-size="36" text-anchor="middle" fill="#151B26">1,5</text>
+<rect x="2" y="224" width="160" height="74" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<text x="82.0" y="274.0" font-size="36" text-anchor="middle" fill="#151B26">M</text>
+<rect x="162" y="224" width="430" height="74" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<text x="377.0" y="274.0" font-size="36" text-anchor="middle" fill="#151B26">Panel gölgede</text>
+<rect x="592" y="224" width="200" height="74" fill="#FFFFFF" stroke="#151B26" stroke-width="3"/>
+<text x="692.0" y="274.0" font-size="36" text-anchor="middle" fill="#151B26">0,3</text>
+</svg>

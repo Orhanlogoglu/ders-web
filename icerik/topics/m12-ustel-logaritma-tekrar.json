@@ -1,0 +1,293 @@
+{
+  "id": "m12-ustel-logaritma-tekrar",
+  "title": "Üstel ve Logaritmik Fonksiyonlar (Tekrar ve Uygulama)",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Üstel ve Logaritmik Fonksiyonlar",
+      "subtitle": "12. sınıf 2018 programı: üstel-logaritma, ln ve modelleme tekrarı"
+    },
+    {
+      "type": "imageText",
+      "title": "Ters fonksiyon simetrisi: y = aˣ ve y = logₐ x",
+      "image": "m11-matematik-ustel-logaritma-simetri.png",
+      "body": "*a* > 0, *a* ≠ 1 için *f*(*x*) = *a*ˣ üstel fonksiyonunun tersi *f*⁻¹(*x*) = logₐ *x* (*x* > 0) logaritma fonksiyonudur. İki grafik *y* = *x* doğrusuna göre simetriktir; özellikle 10 tabanında log *x* ve *e* ≈ 2,718 tabanında ln *x* bilim ve mühendislikte temel rol oynar."
+    },
+    {
+      "type": "formula",
+      "title": "Logaritma kuralları ve taban değiştirme",
+      "formula": "logₐ(*x*·*y*) = logₐ *x* + logₐ *y*   |   logₐ(*x*/*y*) = logₐ *x* − logₐ *y*   |   logₐ *b* = ln *b* / ln *a*",
+      "notes": [
+        "logₐ(*x*ⁿ) = *n* · logₐ *x* ve logₐ *a* = 1, logₐ 1 = 0.",
+        "Tanım şartı: taban *a* > 0, *a* ≠ 1 ve iç ifade *x* > 0."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Çözümlü örnek: logaritmik denklem ve tanım denetimi",
+      "lead": "log₂(*x* − 1) + log₂(*x* + 1) = 3 denkleminin çözüm kümesini bulunuz.",
+      "leadKind": "question",
+      "steps": [
+        "Tanım koşulları: *x* − 1 > 0 ve *x* + 1 > 0 ⇒ *x* > 1 olmalıdır.",
+        "Çarpım kuralı: log₂((*x* − 1)(*x* + 1)) = 3 ⇒ *x*² − 1 = 2³ = 8.",
+        "*x*² = 9 ⇒ *x* = 3 veya *x* = −3.",
+        "*x* > 1 koşuluyla *x* = −3 elenir; çözüm kümesi {3}."
+      ]
+    },
+    {
+      "type": "quickCheck",
+      "title": "Hızlı yoklama: doğal logaritma",
+      "question": "ln(*e*⁵) − log₁₀(100) işleminin sonucu kaçtır?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "5"
+      ],
+      "answerIndex": 2,
+      "explanation": "ln(*e*⁵) = 5 ve log₁₀(10²) = 2 ⇒ 5 − 2 = 3."
+    },
+    {
+      "type": "comparison",
+      "title": "Logaritmik eşitsizlikte taban etkisi",
+      "columns": [
+        "Taban aralığı",
+        "Monotonluk",
+        "logₐ *u* < logₐ *v* (*u*, *v* > 0)"
+      ],
+      "rows": [
+        [
+          "*a* > 1 (ör. 2, *e*, 10)",
+          "Kesin artan",
+          "*u* < *v* (yön değişmez)"
+        ],
+        [
+          "0 < *a* < 1 (ör. 1/2, 1/3)",
+          "Kesin azalan",
+          "*u* > *v* (yön DEĞİŞİR!)"
+        ]
+      ]
+    },
+    {
+      "type": "claimCheck",
+      "title": "Yanılgı avı: log(x + y) ayrılır mı?",
+      "prompt": "Logaritma işlemlerinde en sık yapılan iki hatayı sınayalım.",
+      "items": [
+        {
+          "statement": "log₂(*x* + *y*) = log₂ *x* + log₂ *y* özdeşliği her pozitif *x*, *y* için doğrudur.",
+          "verdict": "false",
+          "explanation": "Toplam içerideyken ayrılmaz; *x* = 2, *y* = 6 için sol taraf log₂ 8 = 3, sağ taraf 1 + log₂ 6 ≈ 3,58 olur. Yalnızca çarpım toplama dönüşür."
+        },
+        {
+          "statement": "log₁/₂(*x*) > −3 eşitsizliğinin çözümü 0 < *x* < 8'dir.",
+          "verdict": "true",
+          "explanation": "Taban 1/2 < 1 olduğu için yön değişir: *x* < (1/2)⁻³ = 8; tanım şartı *x* > 0 ile 0 < *x* < 8."
+        }
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "Grafik: *y* = 2ˣ ile *y* = log₂ *x* simetrisi",
+      "graph": {
+        "kind": "line",
+        "xLabel": "x",
+        "yLabel": "y",
+        "series": [
+          {
+            "name": "y = 2ˣ",
+            "points": [
+              [
+                -2,
+                0.25
+              ],
+              [
+                -1,
+                0.5
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                2
+              ],
+              [
+                1.5,
+                2.83
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                2.5,
+                5.66
+              ],
+              [
+                3,
+                8
+              ]
+            ]
+          },
+          {
+            "name": "y = log₂ x",
+            "points": [
+              [
+                0.25,
+                -2
+              ],
+              [
+                0.5,
+                -1
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                3,
+                1.58
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                6,
+                2.58
+              ],
+              [
+                8,
+                3
+              ]
+            ]
+          }
+        ],
+        "note": "İki eğri y = x doğrusuna göre birbirinin yansımasıdır."
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "*y* = *a*ˣ ⇔ *x* = logₐ *y*; log *x* (taban 10) ve ln *x* (taban *e*).",
+        "Denklem çözümlerinde *x* > 0 (iç ifade pozitif) kontrolü zorunludur.",
+        "0 < *a* < 1 tabanlı eşitsizliklerde eşitsizlik yönü tersine döner."
+      ]
+    },
+    {
+      "type": "title",
+      "title": "Yazılı Soruları",
+      "subtitle": "Açık uçlu pekiştirme ve değerlendirme soruları"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 1",
+      "difficulty": "standard",
+      "question": "log₃ 27 + log₂(1/8) − ln(*e*²) işleminin sonucunu bulunuz.",
+      "solution": [
+        "log₃(3³) = 3, log₂(2⁻³) = −3, ln(*e*²) = 2.",
+        "3 + (−3) − 2 = −2."
+      ],
+      "answer": "−2"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 2",
+      "difficulty": "medium",
+      "question": "log₁/₃(*x* − 2) ≥ −2 eşitsizliğinin çözüm kümesini bulunuz.",
+      "solution": [
+        "Tanım koşulu: *x* − 2 > 0 ⇒ *x* > 2.",
+        "Taban 1/3 < 1 olduğundan yön değişir: *x* − 2 ≤ (1/3)⁻² = 9 ⇒ *x* ≤ 11.",
+        "Kesişim: (2, 11]."
+      ],
+      "answer": "(2, 11]"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 3",
+      "difficulty": "hard",
+      "question": "Bir bakteri kültürü *N*(*t*) = 500 · 2^(*t*/3) (*t* saat) biçiminde artmaktadır. Bakteri sayısı kaç saat sonra 8000 olur?",
+      "solution": [
+        "500 · 2^(*t*/3) = 8000 ⇒ 2^(*t*/3) = 16 = 2⁴.",
+        "*t*/3 = 4 ⇒ *t* = 12 saat."
+      ],
+      "answer": "12 saat"
+    }
+  ],
+  "questions": [
+    {
+      "id": "m12-ustel-logaritma-tekrar-q1",
+      "kind": "example",
+      "story": "Logaritma tanımı uygulanıyor.",
+      "stem": "log₂(*x* − 3) = 4 ise *x* kaçtır?",
+      "options": [
+        "11",
+        "13",
+        "19",
+        "21"
+      ],
+      "answerIndex": 2,
+      "explanation": "*x* − 3 = 2⁴ = 16 ⇒ *x* = 19.",
+      "solutionSteps": [
+        "*x* − 3 = 2⁴ = 16 ⇒ *x* = 19."
+      ]
+    },
+    {
+      "id": "m12-ustel-logaritma-tekrar-q2",
+      "kind": "example",
+      "story": "Taban değiştirme kullanılıyor.",
+      "stem": "log₃ 5 · log₅ 9 işleminin sonucu kaçtır?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answerIndex": 1,
+      "explanation": "(ln 5 / ln 3)·(ln 9 / ln 5) = log₃ 9 = 2.",
+      "solutionSteps": [
+        "(ln 5 / ln 3)·(ln 9 / ln 5) = log₃ 9 = 2."
+      ]
+    },
+    {
+      "id": "m12-ustel-logaritma-tekrar-q3",
+      "kind": "example",
+      "story": "Üstel denklem çözülüyor.",
+      "stem": "*e*^(2*x* − 6) = 1 ise *x* kaçtır?",
+      "options": [
+        "0",
+        "2",
+        "3",
+        "6"
+      ],
+      "answerIndex": 2,
+      "explanation": "2*x* − 6 = ln 1 = 0 ⇒ *x* = 3.",
+      "solutionSteps": [
+        "2*x* − 6 = ln 1 = 0 ⇒ *x* = 3."
+      ]
+    },
+    {
+      "id": "m12-ustel-logaritma-tekrar-q4",
+      "kind": "example",
+      "story": "Logaritmik eşitsizlik sınanıyor.",
+      "stem": "log₂(*x* − 1) < 3 eşitsizliğini sağlayan kaç tam sayı vardır?",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "answerIndex": 1,
+      "explanation": "0 < *x* − 1 < 8 ⇒ 1 < *x* < 9; tam sayılar 2..8 (7 tane).",
+      "solutionSteps": [
+        "0 < *x* − 1 < 8 ⇒ 1 < *x* < 9; tam sayılar 2..8 (7 tane)."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 776 232" width="776" height="232" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="776" height="232" fill="#FFFFFF"/>
+<rect x="8" y="8" width="760" height="72" fill="#EFEBE2" stroke="none" stroke-width="0"/>
+<line x1="8" y1="8" x2="768" y2="8" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<text x="83" y="56.6" font-size="36" text-anchor="middle" fill="#151B26">Makara</text>
+<text x="283" y="56.6" font-size="36" text-anchor="middle" fill="#151B26">Sarım sayısı</text>
+<text x="503" y="56.6" font-size="36" text-anchor="middle" fill="#151B26">Akım</text>
+<text x="683" y="56.6" font-size="36" text-anchor="middle" fill="#151B26">Boy</text>
+<line x1="8" y1="80" x2="768" y2="80" stroke="#4A5464" stroke-width="2" stroke-linecap="butt"/>
+<text x="83" y="128.6" font-size="36" text-anchor="middle" fill="#151B26">K</text>
+<text x="283" y="128.6" font-size="36" text-anchor="middle" fill="#151B26"><tspan font-style="italic">N</tspan></text>
+<text x="503" y="128.6" font-size="36" text-anchor="middle" fill="#151B26"><tspan font-style="italic">I</tspan></text>
+<text x="683" y="128.6" font-size="36" text-anchor="middle" fill="#151B26">ℓ</text>
+<line x1="8" y1="152" x2="768" y2="152" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<text x="83" y="200.6" font-size="36" text-anchor="middle" fill="#151B26">L</text>
+<text x="283" y="200.6" font-size="36" text-anchor="middle" fill="#151B26">3<tspan font-style="italic">N</tspan></text>
+<text x="503" y="200.6" font-size="36" text-anchor="middle" fill="#151B26"><tspan font-style="italic">I</tspan>/2</text>
+<text x="683" y="200.6" font-size="36" text-anchor="middle" fill="#151B26">2ℓ</text>
+<line x1="8" y1="224" x2="768" y2="224" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<line x1="158" y1="12" x2="158" y2="220" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="408" y1="12" x2="408" y2="220" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+<line x1="598" y1="12" x2="598" y2="220" stroke="#DCD7CB" stroke-width="2" stroke-linecap="butt"/>
+</svg>

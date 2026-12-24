@@ -1,0 +1,195 @@
+{
+  "konu": "g12-kuvvet-ve-hareket-tork",
+  "sorular": [
+    {
+      "id": "g12-kuvvet-ve-hareket-tork-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:tork-kavrami"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.12.1.1"
+      ],
+      "verified": true,
+      "stem": "Bir kapının kolu menteşeden 0,8 m uzaktadır. (a) Kola dik 15 N'luk kuvvetin torkunu bulun. (b) Aynı torku menteşeden 0,2 m uzakta elde etmek için kaç N gerekir? (c) Kapı kollarının neden menteşeden uzağa takıldığını açıklayın.",
+      "ornekYanit": "(a) *τ* = 15 · 0,8 = 12 N·m. (b) *F* = 12 / 0,2 = 60 N. (c) Eksene uzaklık arttıkça aynı tork daha küçük kuvvetle elde edilir; bu yüzden kol menteşeden uzağa takılır.",
+      "puanlama": [
+        {
+          "olcut": "Torku 12 N·m bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Kuvveti 60 N bulur.",
+          "puan": 2
+        },
+        {
+          "olcut": "Uzaklık arttıkça gereken kuvvetin azaldığını belirtir.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "15*0.8/0.2",
+        "expected": 60
+      }
+    },
+    {
+      "id": "g12-kuvvet-ve-hareket-tork-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:torkun-yonu-ve-toplami"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.12.1.1"
+      ],
+      "verified": true,
+      "stem": "Bir çark O ekseni çevresinde dönebiliyor. Eksenden 0,3 m uzakta, yarıçapa dik 40 N'luk kuvvet çarkı saat yönünde; eksenden 0,5 m uzakta, yarıçapa dik 30 N'luk kuvvet saat yönünün tersine döndürmeye çalışıyor. (a) Her kuvvetin torkunu bulun. (b) Net torku büyüklüğü ve yönüyle yazın. (c) Çarkın dönmemesi için 0,5 m uzaktaki kuvvet kaç N olmalıdır?",
+      "ornekYanit": "(a) 40 · 0,3 = 12 N·m (saat yönünde), 30 · 0,5 = 15 N·m (ters yönde). (b) 15 − 12 = 3 N·m, saat yönünün tersine. (c) *F* · 0,5 = 12 olmalı; *F* = 24 N.",
+      "puanlama": [
+        {
+          "olcut": "İki torku 12 N·m ve 15 N·m bulur.",
+          "puan": 2
+        },
+        {
+          "olcut": "Net torku 3 N·m ve saat yönünün tersine yazar.",
+          "puan": 2
+        },
+        {
+          "olcut": "Kuvveti 24 N bulur.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "40*0.3/0.5",
+        "expected": 24
+      }
+    },
+    {
+      "id": "g12-kuvvet-ve-hareket-tork-au3",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:torkun-kullanimi"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.12.1.1"
+      ],
+      "verified": true,
+      "stem": "Bisiklet pedalının kolu düşey durumdayken sürücü pedala düşey aşağı doğru basıyor. (a) Bu anda kuvvetin torku kaçtır, neden? (b) Tork hangi konumda en büyük olur?",
+      "ornekYanit": "(a) Kuvvetin doğrultusu dönme ekseninden geçer, kuvvet kolu sıfırdır; tork sıfırdır. (b) Kol yatay durumdayken kuvvet kola diktir, tork en büyük olur.",
+      "puanlama": [
+        {
+          "olcut": "Torkun sıfır olduğunu yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Gerekçeyi kuvvet doğrultusunun eksenden geçmesiyle açıklar.",
+          "puan": 2
+        },
+        {
+          "olcut": "Kolun yatay olduğu konumu belirtir.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g12-kuvvet-ve-hareket-tork-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g12-kuvvet-ve-hareket-tork-dy1",
+        "alt:tork-kavrami"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.12.1.1"
+      ],
+      "verified": true,
+      "story": "Selin, bir kapıya farklı noktalardan ve farklı açılarla kuvvet uygulayarak kapının dönmesini inceliyor.",
+      "ifadeler": [
+        {
+          "ifade": "Doğrultusu menteşeden geçen kuvvet, ne kadar büyük olursa olsun kapıyı döndürmez.",
+          "dogru": true,
+          "gerekce": "Kuvvet kolu sıfır olduğundan tork sıfırdır."
+        },
+        {
+          "ifade": "Aynı kuvvet aynı noktaya uygulanırken kapıyla yaptığı açı 90°'den 30°'ye inerse tork yarıya düşer.",
+          "dogru": true,
+          "gerekce": "sin 90° = 1, sin 30° = 0,5'tir."
+        },
+        {
+          "ifade": "Menteşeye uzaklık yarıya inerse aynı torku elde etmek için kuvvet de yarıya inmelidir.",
+          "dogru": false,
+          "gerekce": "*F*·*d* sabit kalmalıdır; uzaklık yarıya inince kuvvet iki katına çıkmalıdır."
+        }
+      ]
+    },
+    {
+      "id": "g12-kuvvet-ve-hareket-tork-dy2",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g12-kuvvet-ve-hareket-tork-dy2",
+        "alt:torkun-yonu-ve-toplami"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.12.1.1"
+      ],
+      "verified": true,
+      "story": "Bir çubuk ortasından geçen eksen çevresinde dönebiliyor. Çubuğun iki ucuna, çubuğa dik kuvvetler uygulanıyor.",
+      "ifadeler": [
+        {
+          "ifade": "İki uca aynı yönde eşit kuvvet uygulanırsa net tork sıfır olur.",
+          "dogru": true,
+          "gerekce": "Torklar eşit büyüklükte ve zıt yönlüdür."
+        },
+        {
+          "ifade": "İki uca zıt yönde eşit kuvvet uygulanırsa net tork sıfır olur.",
+          "dogru": false,
+          "gerekce": "İki kuvvet çubuğu aynı yönde döndürür; torklar toplanır."
+        },
+        {
+          "ifade": "Net tork vektörü dönme düzlemine diktir.",
+          "dogru": true,
+          "gerekce": "Sağ el kuralına göre tork dönme ekseni doğrultusundadır."
+        }
+      ]
+    },
+    {
+      "id": "g12-kuvvet-ve-hareket-tork-dy3",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g12-kuvvet-ve-hareket-tork-dy3",
+        "alt:torkun-kullanimi"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.12.1.1"
+      ],
+      "verified": true,
+      "story": "Bir tamirci farklı boylarda anahtarlarla çalışıyor ve kuvveti hep anahtar koluna dik uyguluyor.",
+      "ifadeler": [
+        {
+          "ifade": "Kolu iki kat uzun anahtarla aynı torku yarı kuvvetle elde eder.",
+          "dogru": true,
+          "gerekce": "*F*·*d* aynı kalır."
+        },
+        {
+          "ifade": "Kısa anahtarla aynı kuvveti uygularsa daha büyük tork elde eder.",
+          "dogru": false,
+          "gerekce": "Kuvvet kolu kısalınca tork azalır."
+        },
+        {
+          "ifade": "Torkun birimi N·m'dir.",
+          "dogru": true,
+          "gerekce": "Kuvvet (N) ile uzaklığın (m) çarpımıdır."
+        }
+      ]
+    }
+  ]
+}

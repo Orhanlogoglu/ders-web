@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 464 260" width="464" height="260" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="464" height="260" fill="#FFFFFF"/>
+<rect x="2" y="2" width="200" height="64" fill="#E8EDF3" stroke="#151B26" stroke-width="2"/>
+<text x="102" y="46" font-size="34" text-anchor="middle" fill="#151B26">F (N)</text>
+<rect x="202" y="2" width="260" height="64" fill="#E8EDF3" stroke="#151B26" stroke-width="2"/>
+<text x="332" y="46" font-size="34" text-anchor="middle" fill="#151B26">P (Pa)</text>
+<rect x="2" y="66" width="200" height="64" fill="#FFFFFF" stroke="#151B26" stroke-width="2"/>
+<text x="102" y="110" font-size="34" text-anchor="middle" fill="#151B26">10</text>
+<rect x="202" y="66" width="260" height="64" fill="#FFFFFF" stroke="#151B26" stroke-width="2"/>
+<text x="332" y="110" font-size="34" text-anchor="middle" fill="#151B26">20 000</text>
+<rect x="2" y="130" width="200" height="64" fill="#FFFFFF" stroke="#151B26" stroke-width="2"/>
+<text x="102" y="174" font-size="34" text-anchor="middle" fill="#151B26">20</text>
+<rect x="202" y="130" width="260" height="64" fill="#FFFFFF" stroke="#151B26" stroke-width="2"/>
+<text x="332" y="174" font-size="34" text-anchor="middle" fill="#151B26">40 000</text>
+<rect x="2" y="194" width="200" height="64" fill="#FFFFFF" stroke="#151B26" stroke-width="2"/>
+<text x="102" y="238" font-size="34" text-anchor="middle" fill="#151B26">40</text>
+<rect x="202" y="194" width="260" height="64" fill="#FFFFFF" stroke="#151B26" stroke-width="2"/>
+<text x="332" y="238" font-size="34" text-anchor="middle" fill="#151B26">80 000</text>
+
+</svg>

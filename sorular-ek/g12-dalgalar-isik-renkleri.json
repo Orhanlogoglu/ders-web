@@ -1,0 +1,193 @@
+{
+  "konu": "g12-dalgalar-isik-renkleri",
+  "sorular": [
+    {
+      "id": "g12-dalgalar-isik-renkleri-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:cisimlerin-rengi"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.12.3.6"
+      ],
+      "verified": true,
+      "stem": "Beyaz ışıkta mavi görünen bir araba, yalnızca kırmızı ışık veren bir lambanın altında nasıl görünür? Nedenini açıklayın.",
+      "ornekYanit": "Siyah (çok koyu) görünür. Mavi boya mavi ışığı yansıtır, kırmızı ışığı soğurur. Ortamda mavi ışık bulunmadığı için arabadan gözümüze ışık gelmez.",
+      "puanlama": [
+        {
+          "olcut": "Arabanın siyah ya da çok koyu görüneceğini yazar.",
+          "puan": 2
+        },
+        {
+          "olcut": "Mavi boyanın kırmızı ışığı soğurduğunu açıklar.",
+          "puan": 2
+        },
+        {
+          "olcut": "Ortamda yansıtılacak mavi ışık olmadığını belirtir.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g12-dalgalar-isik-renkleri-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:beyaz-isik-ve-renkler"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.12.3.6"
+      ],
+      "verified": true,
+      "stem": "Frekansı 6·10¹⁴ Hz olan ışığın boşluktaki dalga boyunu nanometre cinsinden bulun. Dalga boyu 400–440 nm mor, 440–495 nm mavi, 495–560 nm yeşil kabul edildiğine göre ışığın rengini yazın. (*c* = 3·10⁸ m/s)",
+      "ornekYanit": "*λ* = *c* / *f* = 3·10⁸ / (6·10¹⁴) = 5·10⁻⁷ m = 500 nm. Bu değer 495–560 nm aralığında olduğundan ışık yeşildir.",
+      "puanlama": [
+        {
+          "olcut": "*λ* = *c* / *f* bağıntısını kullanır.",
+          "puan": 2
+        },
+        {
+          "olcut": "500 nm sonucunu bulur.",
+          "puan": 2
+        },
+        {
+          "olcut": "Işığın yeşil olduğunu yazar.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "3e8/6e14*1e9",
+        "expected": 500
+      }
+    },
+    {
+      "id": "g12-dalgalar-isik-renkleri-au3",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:isik-karisimi"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.12.3.6"
+      ],
+      "verified": true,
+      "stem": "Kırmızı ve mavi ışık bir perdede üst üste bindiriliyor. Aynı renklerdeki iki filtre ise beyaz ışığın önüne art arda konuyor. İki durumda görülenleri karşılaştırın ve farkın nedenini açıklayın.",
+      "ornekYanit": "Işıklar perdede birleşince macenta görülür, çünkü göze hem kırmızı hem mavi ışık ulaşır. Filtreler art arda konunca ışık geçmez: kırmızı filtre yalnızca kırmızıyı geçirir, mavi filtre bu kırmızıyı soğurur. Işık karışımında renkler eklenir, filtrelerde renkler eksiltilir.",
+      "puanlama": [
+        {
+          "olcut": "Işık karışımında macenta görüldüğünü yazar.",
+          "puan": 2
+        },
+        {
+          "olcut": "Art arda filtrelerde ışık geçmediğini açıklar.",
+          "puan": 2
+        },
+        {
+          "olcut": "Birinde renklerin eklendiğini, ötekinde eksiltildiğini belirtir.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g12-dalgalar-isik-renkleri-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g12-dalgalar-isik-renkleri-dy1",
+        "alt:beyaz-isik-ve-renkler"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.12.3.6"
+      ],
+      "verified": true,
+      "story": "Beyaz ışık bir cam prizmadan geçirilerek tayfına ayrılıyor. Tayfın bir ucunda kırmızı, öteki ucunda mor renk bulunuyor.",
+      "ifadeler": [
+        {
+          "ifade": "Kırmızı ışığın dalga boyu mor ışığınkinden uzundur.",
+          "dogru": true,
+          "gerekce": "Kırmızı yaklaşık 700 nm, mor yaklaşık 400 nm'dir."
+        },
+        {
+          "ifade": "Mor ışığın foton enerjisi kırmızı ışığınkinden küçüktür.",
+          "dogru": false,
+          "gerekce": "Morun frekansı, dolayısıyla foton enerjisi daha büyüktür."
+        },
+        {
+          "ifade": "Mor ışık prizmada kırmızı ışıktan daha çok sapar.",
+          "dogru": true,
+          "gerekce": "Dalga boyu kısa olan ışık camda daha çok kırılır."
+        }
+      ]
+    },
+    {
+      "id": "g12-dalgalar-isik-renkleri-dy2",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g12-dalgalar-isik-renkleri-dy2",
+        "alt:cisimlerin-rengi"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.12.3.6"
+      ],
+      "verified": true,
+      "story": "Beyaz ışıkta kırmızı görünen bir elma ile beyaz görünen bir tabak, önce yeşil sonra kırmızı ışıkla aydınlatılıyor. Ortamda başka ışık bulunmuyor.",
+      "ifadeler": [
+        {
+          "ifade": "Yeşil ışıkta elma siyaha yakın görünür.",
+          "dogru": true,
+          "gerekce": "Elma yeşil ışığı soğurur."
+        },
+        {
+          "ifade": "Yeşil ışıkta tabak beyaz görünür.",
+          "dogru": false,
+          "gerekce": "Tabağa yalnızca yeşil ışık düştüğünden tabak yeşil görünür."
+        },
+        {
+          "ifade": "Kırmızı ışıkta elma ile tabak aynı renkte görünür.",
+          "dogru": true,
+          "gerekce": "İkisi de kırmızı ışığı yansıtır."
+        }
+      ]
+    },
+    {
+      "id": "g12-dalgalar-isik-renkleri-dy3",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g12-dalgalar-isik-renkleri-dy3",
+        "alt:isik-karisimi"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.12.3.6"
+      ],
+      "verified": true,
+      "story": "Bir sahnede kırmızı, yeşil ve mavi üç lamba beyaz perdeyi aynı yerden aydınlatıyor. Lambaların parlaklıkları eşittir ve istenen lamba kapatılabiliyor.",
+      "ifadeler": [
+        {
+          "ifade": "Üç lamba da açıkken perde beyaz görünür.",
+          "dogru": true,
+          "gerekce": "Üç ana ışık rengi birlikte beyazı verir."
+        },
+        {
+          "ifade": "Yalnızca mavi lamba kapatılırsa perde sarı görünür.",
+          "dogru": true,
+          "gerekce": "Kalan kırmızı ve yeşil ışık sarıyı oluşturur."
+        },
+        {
+          "ifade": "Yalnızca yeşil lamba kapatılırsa perde cam göbeği görünür.",
+          "dogru": false,
+          "gerekce": "Kalan kırmızı ve mavi ışık macentayı oluşturur."
+        }
+      ]
+    }
+  ]
+}

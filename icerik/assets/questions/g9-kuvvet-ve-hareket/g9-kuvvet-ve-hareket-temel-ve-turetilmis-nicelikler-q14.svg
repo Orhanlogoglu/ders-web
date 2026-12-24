@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 474" width="700" height="474" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="700" height="474" fill="#FFFFFF"/>
+<line x1="40" y1="20" x2="660" y2="20" stroke="#151B26" stroke-width="3"/>
+<line x1="40" y1="82" x2="660" y2="82" stroke="#151B26" stroke-width="3"/>
+<line x1="40" y1="144" x2="660" y2="144" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="40" y1="206" x2="660" y2="206" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="40" y1="268" x2="660" y2="268" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="40" y1="330" x2="660" y2="330" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="40" y1="392" x2="660" y2="392" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="40" y1="454" x2="660" y2="454" stroke="#151B26" stroke-width="3"/>
+<line x1="40" y1="20" x2="40" y2="454" stroke="#151B26" stroke-width="3"/>
+<line x1="364.76190476190476" y1="20" x2="364.76190476190476" y2="454" stroke="#4A5464" stroke-width="1.5"/>
+<line x1="660.0" y1="20" x2="660.0" y2="454" stroke="#151B26" stroke-width="3"/>
+<text x="202.4" y="60.3" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke" font-weight="700">Nicelik</text>
+<text x="512.4" y="60.3" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke" font-weight="700">Verilen birim</text>
+<text x="202.4" y="122.3" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">Uzunluk</text>
+<text x="512.4" y="122.3" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">km</text>
+<text x="202.4" y="184.3" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">Kütle</text>
+<text x="512.4" y="184.3" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">kg</text>
+<text x="202.4" y="246.3" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">Zaman</text>
+<text x="512.4" y="246.3" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">s</text>
+<text x="202.4" y="308.3" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">Sıcaklık</text>
+<text x="512.4" y="308.3" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">K</text>
+<text x="202.4" y="370.3" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">Elektrik akımı</text>
+<text x="512.4" y="370.3" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">mA</text>
+<text x="202.4" y="432.3" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">Madde miktarı</text>
+<text x="512.4" y="432.3" font-size="38" text-anchor="middle" fill="#151B26" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round" paint-order="stroke">mol</text>
+</svg>

@@ -1,0 +1,356 @@
+{
+  "id": "g12-modern-fizik-kuantum-fizigine-giris",
+  "title": "Kuantum Fiziğine Giriş",
+  "reviewed": false,
+  "slides": [
+    {
+      "type": "title",
+      "title": "Kuantum Fiziğine Giriş",
+      "subtitle": "Enerji paket paket",
+      "image": "g12-modern-fizik-kizgin-demir.jpg"
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: elektromanyetik spektrum",
+      "recallFrom": [
+        "g12-dalga-mekanigi-elektromanyetik-dalgalar"
+      ],
+      "steps": [
+        "Boşlukta bütün elektromanyetik dalgalar *c* süratiyle yayılır: *c* = *λ*·*f*.",
+        "Frekans büyüdükçe dalga boyu küçülür.",
+        "Frekansı artan sıra: radyo, mikrodalga, kızılötesi, görünür ışık, morötesi, X ışınları, gama ışınları.",
+        "Görünür ışık yaklaşık 400–700 nm'dir; kırmızıdan mora frekans artar. Sıcak cisimler kızılötesi yayar."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Isıtılan demirin rengi",
+      "steps": [
+        "Her cisim ışıma yapar; oda sıcaklığındaki cismin ışımasını göz göremez.",
+        "Isınan demir önce kırmızı, sonra turuncu parlar.",
+        "Çok sıcak demir sarımsı beyaz görünür."
+      ],
+      "webScene": {
+        "scene": "ironGlow",
+        "beats": [
+          {
+            "phase": "soguk",
+            "caption": "Her cisim ışıma yapar; oda sıcaklığındaki cismin ışımasını göz göremez."
+          },
+          {
+            "phase": "kirmizi",
+            "caption": "Isınan demir önce kırmızı, sonra turuncu parlar."
+          },
+          {
+            "phase": "beyaz",
+            "caption": "Çok sıcak demir sarımsı beyaz görünür."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Siyah cisim nedir?",
+      "steps": [
+        "Siyah cisim, üzerine düşen bütün ışığı soğuran ideal cisimdir.",
+        "Isıtılınca yaydığı ışıma yalnızca sıcaklığına bağlıdır."
+      ],
+      "webScene": {
+        "scene": "blackCavity",
+        "beats": [
+          {
+            "phase": "gir",
+            "caption": "Siyah cisim, üzerine düşen bütün ışığı soğuran ideal cisimdir."
+          },
+          {
+            "phase": "cik",
+            "caption": "Isıtılınca yaydığı ışıma yalnızca sıcaklığına bağlıdır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Siyah cismin ışıma eğrileri",
+      "steps": [
+        "Eğrinin tepesi, en çok yayılan dalga boyunu gösterir.",
+        "Sıcaklık artınca eğri yükselir, tepe kısa dalga boyuna kayar.",
+        "Güneş kadar sıcak bir cismin tepesi görünür bölgededir."
+      ],
+      "webScene": {
+        "scene": "blackbodyCurve",
+        "beats": [
+          {
+            "phase": "dort",
+            "caption": "Eğrinin tepesi, en çok yayılan dalga boyunu gösterir."
+          },
+          {
+            "phase": "bes",
+            "caption": "Sıcaklık artınca eğri yükselir, tepe kısa dalga boyuna kayar."
+          },
+          {
+            "phase": "alti",
+            "caption": "Güneş kadar sıcak bir cismin tepesi görünür bölgededir."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "formula",
+      "title": "Tepe dalga boyu ve sıcaklık",
+      "formula": "*λ*(tepe)·*T* ≈ 2,9·10⁶ nm·K",
+      "notes": [
+        "*λ*(tepe): ışımanın en büyük olduğu dalga boyu (nm)",
+        "*T*: cismin yüzey sıcaklığı (K)",
+        "İkisi ters orantılıdır: sıcaklık 2 katına çıkarsa tepe dalga boyu yarıya iner.",
+        "Güneş: 2,9·10⁶ / 5800 = 500 nm.",
+        "Bu bağıntıya Wien yasası denir."
+      ],
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Yıldızların rengi",
+      "steps": [
+        "Yıldızlar siyah cisme yakın ışır; renkleri yüzey sıcaklığını gösterir."
+      ],
+      "webScene": {
+        "scene": "starColors",
+        "beats": [
+          {
+            "phase": "yildiz",
+            "caption": "Yıldızlar siyah cisme yakın ışır; renkleri yüzey sıcaklığını gösterir."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Morötesi felaketi",
+      "steps": [
+        "Deneyde eğri bir tepe yapar ve kısa dalga boylarında sıfıra iner.",
+        "Klasik fizik ise kısa dalga boylarında sonsuz ışıma öngörür."
+      ],
+      "webScene": {
+        "scene": "uvCatastrophe",
+        "beats": [
+          {
+            "phase": "deney",
+            "caption": "Deneyde eğri bir tepe yapar ve kısa dalga boylarında sıfıra iner."
+          },
+          {
+            "phase": "klasik",
+            "caption": "Klasik fizik ise kısa dalga boylarında sonsuz ışıma öngörür."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "imageText",
+      "title": "Max Planck (1900)",
+      "image": "g12-modern-fizik-planck.jpg",
+      "body": "1900'de Max Planck, deneysel eğriye tam uyan bir bağıntı buldu. Bunun için klasik fizikte yeri olmayan bir varsayım yaptı.\n\nPlanck'a göre ışıma enerjisi sürekli değil, paketler hâlinde yayılır ve soğurulur. Frekansı *f* olan ışımanın bir paketinin enerjisi *h*·*f*'dir.\n\nEnerji paketi (kuantum) fikri kuantum fiziğinin başlangıcı sayılır. Planck 1918 Nobel Fizik Ödülü'nü aldı."
+    },
+    {
+      "type": "steps",
+      "title": "Rampa mı, merdiven mi?",
+      "steps": [
+        "Klasik fizikte enerji sürekli sayılır.",
+        "Planck'a göre enerji paket paket yayılır ve soğurulur."
+      ],
+      "webScene": {
+        "scene": "quantumStairs",
+        "beats": [
+          {
+            "phase": "rampa",
+            "caption": "Klasik fizikte enerji sürekli sayılır."
+          },
+          {
+            "phase": "merdiven",
+            "caption": "Planck'a göre enerji paket paket yayılır ve soğurulur."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "formula",
+      "title": "Planck hipotezi",
+      "formula": "*E* = *n*·*h*·*f*",
+      "notes": [
+        "*E*: yayılan ya da soğurulan ışıma enerjisi (J)",
+        "*n*: paket sayısı; 1, 2, 3 gibi bir tam sayı",
+        "*h*: Planck sabiti, yaklaşık 6,6·10⁻³⁴ J·s",
+        "*f*: ışımanın frekansı (Hz)",
+        "Frekans büyüdükçe bir paketin enerjisi büyür."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Paketler sorunu nasıl çözer?",
+      "steps": [
+        "Frekansı küçük ışığın paketi küçüktür; cisim bol bol yayar.",
+        "Frekansı büyük ışığın paketi büyüktür; cismin enerjisi çoğu zaman yetmez."
+      ],
+      "webScene": {
+        "scene": "quantaSize",
+        "beats": [
+          {
+            "phase": "kucuk",
+            "caption": "Frekansı küçük ışığın paketi küçüktür; cisim bol bol yayar."
+          },
+          {
+            "phase": "buyuk",
+            "caption": "Frekansı büyük ışığın paketi büyüktür; cismin enerjisi çoğu zaman yetmez."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: paket ustası",
+      "lead": "Hesapla, ayarla, dene.",
+      "steps": [
+        "**Hangisi?** Sıcaklık ve frekans değişince ne olduğunu seçin.",
+        "**Paketleri say:** yayılan enerjiyi paketlere bölün.",
+        "**Yıldızı ölç:** yıldızın sıcaklığını ışımasından bulun."
+      ],
+      "webSim": {
+        "simulation": "quantumGame",
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Çelişkiden yeni fiziğe",
+      "steps": [
+        "**1900:** Planck, ışıma enerjisinin paketler hâlinde yayıldığını varsaydı.",
+        "**1905:** Einstein, ışığın kendisinin de paketlerden (fotonlardan) oluştuğunu öne sürüp fotoelektrik olayı açıkladı.",
+        "**1913:** Bohr, atomdaki elektronun enerjisinin de kesikli olduğunu kabul eden atom modelini kurdu.",
+        "**1923–1924:** Compton saçılması fotonu doğruladı; de Broglie, maddenin de dalga özelliği olabileceğini önerdi.",
+        "**Sonuç:** Atom ve ışık ölçeğinde enerji kesiklidir; bu fikir kuantum fiziğinin temelidir."
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Siyah cisim üzerine düşen bütün ışımayı soğurur; yaydığı ışıma yalnızca sıcaklığına bağlıdır.",
+        "Sıcaklık artınca ışıma her dalga boyunda artar, tepe kısa dalga boyuna kayar: kırmızıdan beyaza.",
+        "Klasik fizik kısa dalga boylarında sınırsız ışıma öngördü; deney bunu yalanladı (morötesi felaketi).",
+        "Planck hipotezi: ışıma enerjisi *h*·*f* büyüklüğündeki paketlerin tam katlarıdır, *E* = *n*·*h*·*f*.",
+        "Enerjinin kesikli olduğu fikri kuantum fiziğini başlattı."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "g12-modern-fizik-kuantum-fizigine-giris-ornek-1",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Ayaz, astronomi kulübünde Güneş'in ışımasının bir siyah cisminkine çok benzediğini okuyor. Güneş'in sarımsı beyaz ve göz alıcı biçimde parlak olduğunu düşününce bu benzetme ona tuhaf geliyor.",
+      "stem": "Güneş'in siyah cisme benzetilmesinin nedeni aşağıdakilerden hangisidir?",
+      "options": [
+        "Güneş'in yüzeyi aslında koyu renklidir; parlak görünmesi atmosferden kaynaklanır.",
+        "Güneş üzerine düşen ışımayı neredeyse tamamen soğurur ve yaydığı ışımanın dağılımı yüzey sıcaklığına bağlıdır.",
+        "Güneş yalnızca görünür ışık yayar; siyah cisim de yalnızca görünür ışık yayar.",
+        "Siyah cisim ışıma yaymaz; Güneş de ışığının çoğunu yansıtır."
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Siyah cisim adını renginden değil, üzerine düşen bütün ışımayı soğurmasından alır.",
+        "Siyah cisim de ışıma yayar; yaydığı ışımanın dalga boylarına dağılımı yalnızca sıcaklığına bağlıdır.",
+        "Güneş üzerine düşen ışımayı neredeyse tamamen soğurur, kendi ışıması da yüzey sıcaklığına bağlıdır; bu yüzden siyah cisme benzetilir.",
+        "Güneş kızılötesinden morötesine kadar geniş bir aralıkta ışır; yalnızca görünür ışık yaymaz."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g12-modern-fizik-kuantum-fizigine-giris-ornek-2",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Hemşire Damla, çocuğun ateşini alnına dokundurmadan tuttuğu bir kızılötesi termometreyle ölçüyor. Termometre birkaç santimetre uzaktan bir saniyede sonuç veriyor.",
+      "stem": "Termometre sıcaklığı neyi ölçerek bulur?",
+      "options": [
+        "Alından yansıyan oda ışığını; sıcak deri ışığı daha çok yansıtır.",
+        "Alnın yaydığı görünür ışığı; ateşli bir alın karanlıkta parlar.",
+        "Alnın, sıcaklığına bağlı olarak yaydığı kızılötesi ışımayı; sıcaklık arttıkça bu ışıma artar.",
+        "Alından termometreye akan sıcak havayı; ısı yalnızca dokunarak ya da hava yoluyla aktarılır."
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Sıcaklığı mutlak sıfırın üstündeki her cisim ışıma yayar; insan vücudunun ışıması neredeyse tamamen kızılötesindedir.",
+        "Sıcaklık arttıkça her dalga boyunda ışıma şiddeti artar.",
+        "Termometre alnın yaydığı kızılötesi ışımayı ölçer ve bundan sıcaklığı bulur; dokunmaya gerek yoktur.",
+        "Vücut sıcaklığındaki deri görünür ışık yaymaz; gördüğümüz, deriden yansıyan ışıktır."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g12-modern-fizik-kuantum-fizigine-giris-ornek-3",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Efe, Planck'ın hipotezini sınıfta günlük hayattan bir benzetmeyle anlatmak istiyor. Enerjinin yalnızca belirli büyüklükteki paketlerin tam katları olabileceğini gösteren bir örnek arıyor.",
+      "stem": "Planck hipotezine en uygun benzetme aşağıdakilerden hangisidir?",
+      "options": [
+        "Musluktan bir kaba akan suyun miktarı",
+        "Bir rampada yukarı yürüyen kişinin yüksekliği",
+        "Isınan bir çaydanlıktaki suyun sıcaklığı",
+        "İçine yalnızca 1 TL'lik madeni para atılan bir kumbaradaki para"
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "Planck'a göre enerji, *h*·*f* büyüklüğündeki paketlerin tam katları olabilir: *h*·*f*, 2·*h*·*f*, 3·*h*·*f*, …",
+        "Musluktaki su, rampadaki yükseklik ve suyun sıcaklığı her ara değeri alabilir; bunlar sürekli değişir.",
+        "Kumbaradaki para yalnızca 1 TL'nin tam katları olabilir; 2,5 TL olamaz. Bu, kesikli enerjiye uygun bir benzetmedir."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g12-modern-fizik-kuantum-fizigine-giris-ornek-4",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Gizem, klasik fiziğin siyah cisim ışıması için yaptığı öngörüyü okuyor: dalga boyu kısaldıkça ışıma şiddeti sınırsız artmalıydı. Bu öngörü doğru olsaydı günlük hayatta neler olacağını düşünüyor.",
+      "stem": "Klasik öngörü doğru olsaydı aşağıdakilerden hangisi beklenirdi?",
+      "options": [
+        "Isıtılan her cisim, örneğin sıcak bir soba, çok büyük miktarda morötesi ve daha kısa dalga boylu ışıma yayardı.",
+        "Sıcak cisimler yalnızca kızılötesi yayar, hiç görünür ışık yaymazdı.",
+        "Cisimler ısıtıldıkça daha kırmızı görünürdü.",
+        "Hiçbir cisim ışıma yaymazdı; gördüğümüz ışık yalnızca yansımadan gelirdi."
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "Klasik öngörüde ışıma şiddeti dalga boyu kısaldıkça sınırsız artar.",
+        "Buna göre ısıtılan her cisim en çok kısa dalga boylarında, morötesi ve ötesinde ışıma yaymalıydı.",
+        "Sıcak bir soba bile tehlikeli miktarda morötesi ışıma yayardı; bu gözlenmez. Çelişkiye morötesi felaketi denir."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g12-modern-fizik-kuantum-fizigine-giris-ornek-5",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Tuna, sıcak bir cismin ışıma eğrisinin kısa dalga boylarında neden sıfıra indiğini Planck hipoteziyle açıklamaya çalışıyor. Paketin enerjisinin *h*·*f* olduğunu biliyor.",
+      "stem": "Bu durumun açıklaması aşağıdakilerden hangisidir?",
+      "options": [
+        "Kısa dalga boylu ışıma cismin içinde yansıyıp dışarı çıkamaz.",
+        "Kısa dalga boylu ışımanın paketleri çok küçük enerjilidir; cisim onları yaymaya gerek duymaz.",
+        "Kısa dalga boylu ışımanın bir paketi çok büyük enerjilidir; cismin ısıl enerjisi böyle paketleri oluşturmaya çoğu zaman yetmez.",
+        "Kısa dalga boylu ışımayı cisim siyah olduğu için hemen yeniden soğurur."
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Dalga boyu kısa olan ışımanın frekansı büyüktür; bir paketin enerjisi *h*·*f* de büyüktür.",
+        "Cismin ısıl enerjisi bu kadar büyük paketleri oluşturmaya çoğu zaman yetmez; bu yüzden kısa dalga boylarında çok az paket yayılır.",
+        "Eğri kısa dalga boylarında sıfıra iner; klasik fiziğin öngördüğü sınırsız artış olmaz."
+      ],
+      "difficulty": 2
+    }
+  ]
+}

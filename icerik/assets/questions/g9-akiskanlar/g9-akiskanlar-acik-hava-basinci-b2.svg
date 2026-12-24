@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 550" width="900" height="550" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="550" fill="#FFFFFF"/>
+<path d="M 100 260 L 120 470 L 300 470 L 320 260" fill="#CFE3F5" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="103" y1="260" x2="317" y2="260" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<rect x="196" y="40" width="28" height="370" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<path d="M 570 260 L 590 470 L 770 470 L 790 260" fill="#CFE3F5" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="573" y1="260" x2="787" y2="260" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<rect x="666" y="40" width="28" height="370" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<circle cx="680" cy="140" r="9" fill="#151B26"/>
+<text x="710" y="150" font-size="36" text-anchor="start" fill="#151B26" >delik</text>
+<text x="210" y="530" font-size="36" text-anchor="middle" fill="#151B26" >K</text>
+<text x="680" y="530" font-size="36" text-anchor="middle" fill="#151B26" >L</text>
+</svg>

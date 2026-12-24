@@ -1,0 +1,178 @@
+{
+  "id": "g12-enerji-enerjinin-korunumu",
+  "title": "Enerjinin Korunumu",
+  "reviewed": false,
+  "questions": [],
+  "slides": [
+    {
+      "type": "title",
+      "title": "Enerjinin Korunumu",
+      "subtitle": "Enerji yok olmaz, biçim değiştirir",
+      "image": "g10-enerji-lunapark.jpg"
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: enerji biçimleri",
+      "steps": [
+        "Kinetik enerji: ½·*m*·*v*².",
+        "Çekim potansiyel enerjisi: *m*·*g*·*h*.",
+        "Esneklik potansiyel enerjisi: ½·*k*·*x*².",
+        "Mekanik enerji: kinetik ve potansiyel enerjilerin toplamıdır.",
+        "Sürtünmeyle ısıya dönüşen enerji: *f*·*d*."
+      ],
+      "recallFrom": [
+        "g10-enerji-mekanik-enerji",
+        "g12-enerji-yayin-esneklik-potansiyel",
+        "g12-enerji-surtunme-kuvvetinin-yaptigi-is"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Sürtünmesiz ve sürtünmeli rampa",
+      "steps": [
+        "Sürtünme yoksa 100 J'lük potansiyel enerjinin tamamı kinetik enerjiye dönüşür.",
+        "Sürtünme varsa 36 J ısıya dönüşür; toplam enerji yine 100 J'dür."
+      ],
+      "webScene": {
+        "scene": "inclineEnergy",
+        "beats": [
+          {
+            "phase": "puruzsuz",
+            "caption": "Sürtünme yoksa 100 J'lük potansiyel enerjinin tamamı kinetik enerjiye dönüşür."
+          },
+          {
+            "phase": "puruzlu",
+            "caption": "Sürtünme varsa 36 J ısıya dönüşür; toplam enerji yine 100 J'dür."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "formula",
+      "title": "Enerjinin korunumu",
+      "formula": "*E*(ilk) = *E*(son) + *Q*",
+      "notes": [
+        "*E*: mekanik enerji (kinetik + çekim + esneklik)",
+        "*Q*: ısıya dönüşen enerji, *f*·*d*",
+        "Sürtünme yoksa *Q* = 0: mekanik enerji korunur.",
+        "Sürtünme varsa mekanik enerji azalır, toplam enerji yine korunur."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Hız treni",
+      "steps": [
+        "20 m'den durgun başlayan tren en altta 20 m/s'ye ulaşır.",
+        "İkinci tepedeki hız yalnızca yükseklik farkına bağlıdır."
+      ],
+      "webScene": {
+        "scene": "coasterEnergy",
+        "beats": [
+          {
+            "phase": "in",
+            "caption": "20 m'den durgun başlayan tren en altta 20 m/s'ye ulaşır."
+          },
+          {
+            "phase": "tepe",
+            "caption": "İkinci tepedeki hız yalnızca yükseklik farkına bağlıdır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Üç enerji bir arada",
+      "steps": [
+        "Yaydaki 8 J, topu 2 m yükseğe çıkarır.",
+        "Yolda 2 J ısıya dönüşürse top 1,5 m yükselir."
+      ],
+      "webScene": {
+        "scene": "springRamp",
+        "beats": [
+          {
+            "phase": "duz",
+            "caption": "Yaydaki 8 J, topu 2 m yükseğe çıkarır."
+          },
+          {
+            "phase": "puruzlu",
+            "caption": "Yolda 2 J ısıya dönüşürse top 1,5 m yükselir."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Güneşten tekerleğe",
+      "steps": [
+        "Enerji her adımda biçim değiştirir; bir kısmı ısıya dönüşür, toplam değişmez."
+      ],
+      "webScene": {
+        "scene": "solarCarChain",
+        "beats": [
+          {
+            "phase": "zincir",
+            "caption": "Enerji her adımda biçim değiştirir; bir kısmı ısıya dönüşür, toplam değişmez."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Çevremizdeki dönüşümler",
+      "steps": [
+        "Güneş paneli: ışık → elektrik.",
+        "Elektrikli araç: elektrik → kimyasal (batarya) → elektrik → hareket.",
+        "Elektrikli araç yavaşlarken motoru üreteç gibi çalışır: hareket → elektrik.",
+        "Isıtıcı: elektrik → ısı. Rüzgâr türbini: hareket → elektrik."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Sonsuza dek dönen makine olur mu?",
+      "steps": [
+        "Devridaim makinesi enerjinin korunumuna aykırıdır: sürtünme çarkı durdurur."
+      ],
+      "webScene": {
+        "scene": "perpetualWheel",
+        "beats": [
+          {
+            "phase": "cark",
+            "caption": "Devridaim makinesi enerjinin korunumuna aykırıdır: sürtünme çarkı durdurur."
+          }
+        ],
+        "start": {}
+      },
+      "enrichment": true
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: enerji rotası",
+      "lead": "Enerjiyi izle, hesapla, bırak.",
+      "steps": [
+        "**Hangisi?** Doğru dönüşümü seçin.",
+        "**Hız treni:** ikinci tepenin yüksekliğini ayarlayın.",
+        "**Pürüzlü rampa:** alttaki hızı bulun.",
+        "**Nerede durur?** Durma noktasına bayrağı dikin."
+      ],
+      "webSim": {
+        "simulation": "energyRouteGame",
+        "start": {}
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Enerji yoktan var olmaz, vardan yok olmaz; biçim değiştirir.",
+        "Sürtünme yoksa mekanik enerji korunur.",
+        "Sürtünme varsa: ilk mekanik enerji = son mekanik enerji + ısı.",
+        "Sürtünmesiz rayda hız yalnızca yükseklik farkına bağlıdır.",
+        "Dışarıdan enerji almadan sürekli iş yapan makine yapılamaz."
+      ]
+    }
+  ]
+}

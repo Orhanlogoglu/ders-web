@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 684 312" width="684" height="312" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="684" height="312" fill="#FFFFFF"/>
+<rect x="12" y="12" width="660" height="72" fill="#EEF4F8"/>
+<line x1="12.0" y1="12.0" x2="672.0" y2="12.0" stroke="#151B26" stroke-width="2.5" stroke-linecap="butt"/>
+<line x1="12.0" y1="84.0" x2="672.0" y2="84.0" stroke="#151B26" stroke-width="2.5" stroke-linecap="butt"/>
+<line x1="12.0" y1="156.0" x2="672.0" y2="156.0" stroke="#151B26" stroke-width="2.5" stroke-linecap="butt"/>
+<line x1="12.0" y1="228.0" x2="672.0" y2="228.0" stroke="#151B26" stroke-width="2.5" stroke-linecap="butt"/>
+<line x1="12.0" y1="300.0" x2="672.0" y2="300.0" stroke="#151B26" stroke-width="2.5" stroke-linecap="butt"/>
+<line x1="12.0" y1="12.0" x2="12.0" y2="300.0" stroke="#151B26" stroke-width="2.5" stroke-linecap="butt"/>
+<line x1="262.0" y1="12.0" x2="262.0" y2="300.0" stroke="#151B26" stroke-width="2.5" stroke-linecap="butt"/>
+<line x1="672.0" y1="12.0" x2="672.0" y2="300.0" stroke="#151B26" stroke-width="2.5" stroke-linecap="butt"/>
+<text x="137.0" y="62" font-size="36" text-anchor="middle" fill="#151B26">Metal</text>
+<text x="467.0" y="62" font-size="36" text-anchor="middle" fill="#151B26">Eşik enerjisi (eV)</text>
+<text x="137.0" y="134" font-size="36" text-anchor="middle" fill="#151B26">Potasyum</text>
+<text x="467.0" y="134" font-size="36" text-anchor="middle" fill="#151B26">2,3</text>
+<text x="137.0" y="206" font-size="36" text-anchor="middle" fill="#151B26">Kalsiyum</text>
+<text x="467.0" y="206" font-size="36" text-anchor="middle" fill="#151B26">2,9</text>
+<text x="137.0" y="278" font-size="36" text-anchor="middle" fill="#151B26">Çinko</text>
+<text x="467.0" y="278" font-size="36" text-anchor="middle" fill="#151B26">4,3</text>
+</svg>

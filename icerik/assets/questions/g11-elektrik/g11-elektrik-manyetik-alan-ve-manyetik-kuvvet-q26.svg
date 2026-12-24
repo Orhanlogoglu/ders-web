@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 270" width="620" height="270" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="620" height="270" fill="#FFFFFF"/>
+<line x1="120" y1="120" x2="500" y2="120" stroke="#DCD7CB" stroke-width="2" stroke-linecap="round" stroke-dasharray="8 8"/>
+<line x1="180" y1="170" x2="212" y2="70" stroke="#DCD7CB" stroke-width="4" stroke-linecap="round"/>
+<line x1="150" y1="70" x2="180" y2="170" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="159" y1="95" x2="168.2" y2="133.3" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<polygon points="171,145 160.9,133 174.5,129.8" fill="#151B26" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<line x1="242" y1="170" x2="274" y2="70" stroke="#DCD7CB" stroke-width="4" stroke-linecap="round"/>
+<line x1="212" y1="70" x2="242" y2="170" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="221" y1="95" x2="230.2" y2="133.3" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<polygon points="233,145 222.9,133 236.5,129.8" fill="#151B26" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<line x1="304" y1="170" x2="336" y2="70" stroke="#DCD7CB" stroke-width="4" stroke-linecap="round"/>
+<line x1="274" y1="70" x2="304" y2="170" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="283" y1="95" x2="292.2" y2="133.3" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<polygon points="295,145 284.9,133 298.5,129.8" fill="#151B26" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<line x1="366" y1="170" x2="398" y2="70" stroke="#DCD7CB" stroke-width="4" stroke-linecap="round"/>
+<line x1="336" y1="70" x2="366" y2="170" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="345" y1="95" x2="354.2" y2="133.3" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<polygon points="357,145 346.9,133 360.5,129.8" fill="#151B26" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<line x1="428" y1="170" x2="460" y2="70" stroke="#DCD7CB" stroke-width="4" stroke-linecap="round"/>
+<line x1="398" y1="70" x2="428" y2="170" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="407" y1="95" x2="416.2" y2="133.3" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<polygon points="419,145 408.9,133 422.5,129.8" fill="#151B26" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<line x1="460" y1="70" x2="490" y2="170" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="469" y1="95" x2="478.2" y2="133.3" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<polygon points="481,145 470.9,133 484.5,129.8" fill="#151B26" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<circle cx="120" cy="120" r="9" fill="#151B26" stroke="#151B26" stroke-width="1"/>
+<circle cx="500" cy="120" r="9" fill="#151B26" stroke="#151B26" stroke-width="1"/>
+<text x="120" y="206" font-size="40" text-anchor="middle" fill="#151B26" font-weight="bold">P</text>
+<text x="500" y="206" font-size="40" text-anchor="middle" fill="#151B26" font-weight="bold">R</text>
+<text x="330" y="40" font-size="40" text-anchor="middle" fill="#151B26"><tspan font-style="italic">I</tspan></text>
+</svg>

@@ -1,0 +1,1441 @@
+{
+  "id": "g12-fen-modern-fizik-kuantum-fizigine-giris",
+  "title": "Kuantum Fiziğine Giriş",
+  "reviewed": false,
+  "slides": [
+    {
+      "type": "title",
+      "title": "Kuantum Fiziğine Giriş",
+      "subtitle": "Enerji paket paket",
+      "image": "g12-modern-fizik-kizgin-demir.jpg"
+    },
+    {
+      "type": "imageText",
+      "title": "Isıtılan cismin rengi",
+      "image": "g10-elektrik-ampul.jpg",
+      "body": "Görseldeki akkor lambanın telleri karanlıkta turuncu-sarı parlıyor: içinden geçen akım teli ısıtır, sıcak tel ışık yayar. Kapaktaki örste dövülen demir de ısındıkça önce koyu kırmızı, sonra turuncu, en sonunda sarımsı beyaz parlar.\n\nSobanın yanında elinizi ısıtan ışımayı göremezsiniz: az sıcak cisimler daha çok, gözün göremediği kızılötesi yayar.\n\nCismin rengiyle sıcaklığı arasındaki bu ilişki, 1900'de fiziği değiştirecek bir sorunun kaynağıydı."
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: elektromanyetik spektrum",
+      "recallFrom": [
+        "g12-fen-dalga-mekanigi-elektromanyetik-dalgalar"
+      ],
+      "steps": [
+        "Boşlukta bütün elektromanyetik dalgalar *c* süratiyle yayılır: *c* = *λ*·*f*.",
+        "Frekans büyüdükçe dalga boyu küçülür.",
+        "Frekansı artan sıra: radyo, mikrodalga, kızılötesi, görünür ışık, morötesi, X ışınları, gama ışınları.",
+        "Görünür ışık yaklaşık 400–700 nm'dir; kırmızıdan mora frekans artar. Sıcak cisimler kızılötesi yayar."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Işımayla ilgili kavramlar",
+      "steps": [
+        "**Isıl ışıma:** Sıcaklığı mutlak sıfırın üstündeki her cismin yaydığı elektromanyetik ışıma.",
+        "**Siyah cisim:** Üzerine düşen bütün ışımayı soğuran ideal cisim; yaydığı ışıma yalnızca sıcaklığına bağlıdır.",
+        "**Siyah cisim modeli:** İçi oyuk bir kutunun küçük deliği; giren ışık içeride soğurulur, dışarı çıkamaz.",
+        "**Işıma şiddeti:** Cismin belirli bir dalga boyunda yaydığı ışımanın gücü; grafikte dikey eksendir.",
+        "**Tepe dalga boyu:** Işıma şiddetinin en büyük olduğu dalga boyu.",
+        "**Yıldızlar:** Siyah cisme yakın ışırlar; renkleri yüzey sıcaklıklarını gösterir."
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "Siyah cismin ışıma eğrileri",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Dalga boyu (nm)",
+        "yLabel": "Işıma şiddeti (göreli birim)",
+        "series": [
+          {
+            "name": "6000 K",
+            "points": [
+              [
+                100.0,
+                0.0
+              ],
+              [
+                150.0,
+                0.56
+              ],
+              [
+                200.0,
+                7.25
+              ],
+              [
+                250.0,
+                26.15
+              ],
+              [
+                300.0,
+                52.0
+              ],
+              [
+                350.0,
+                75.42
+              ],
+              [
+                400.0,
+                91.22
+              ],
+              [
+                450.0,
+                98.77
+              ],
+              [
+                500.0,
+                99.71
+              ],
+              [
+                550.0,
+                96.19
+              ],
+              [
+                600.0,
+                90.04
+              ],
+              [
+                650.0,
+                82.62
+              ],
+              [
+                700.0,
+                74.81
+              ],
+              [
+                750.0,
+                67.16
+              ],
+              [
+                800.0,
+                59.96
+              ],
+              [
+                850.0,
+                53.36
+              ],
+              [
+                900.0,
+                47.41
+              ],
+              [
+                950.0,
+                42.1
+              ],
+              [
+                1000.0,
+                37.39
+              ],
+              [
+                1050.0,
+                33.25
+              ],
+              [
+                1100.0,
+                29.6
+              ],
+              [
+                1150.0,
+                26.39
+              ],
+              [
+                1200.0,
+                23.57
+              ],
+              [
+                1250.0,
+                21.09
+              ],
+              [
+                1300.0,
+                18.91
+              ],
+              [
+                1350.0,
+                16.99
+              ],
+              [
+                1400.0,
+                15.3
+              ],
+              [
+                1450.0,
+                13.8
+              ],
+              [
+                1500.0,
+                12.48
+              ],
+              [
+                1550.0,
+                11.3
+              ],
+              [
+                1600.0,
+                10.26
+              ],
+              [
+                1650.0,
+                9.33
+              ],
+              [
+                1700.0,
+                8.5
+              ],
+              [
+                1750.0,
+                7.76
+              ],
+              [
+                1800.0,
+                7.1
+              ],
+              [
+                1850.0,
+                6.5
+              ],
+              [
+                1900.0,
+                5.96
+              ],
+              [
+                1950.0,
+                5.48
+              ],
+              [
+                2000.0,
+                5.04
+              ],
+              [
+                2050.0,
+                4.65
+              ],
+              [
+                2100.0,
+                4.29
+              ],
+              [
+                2150.0,
+                3.97
+              ],
+              [
+                2200.0,
+                3.68
+              ],
+              [
+                2250.0,
+                3.41
+              ],
+              [
+                2300.0,
+                3.16
+              ],
+              [
+                2350.0,
+                2.94
+              ],
+              [
+                2400.0,
+                2.74
+              ],
+              [
+                2450.0,
+                2.55
+              ],
+              [
+                2500.0,
+                2.38
+              ],
+              [
+                2550.0,
+                2.22
+              ],
+              [
+                2600.0,
+                2.08
+              ],
+              [
+                2650.0,
+                1.94
+              ],
+              [
+                2700.0,
+                1.82
+              ],
+              [
+                2750.0,
+                1.71
+              ],
+              [
+                2800.0,
+                1.6
+              ],
+              [
+                2850.0,
+                1.51
+              ],
+              [
+                2900.0,
+                1.42
+              ],
+              [
+                2950.0,
+                1.33
+              ],
+              [
+                3000.0,
+                1.26
+              ]
+            ]
+          },
+          {
+            "name": "5000 K",
+            "points": [
+              [
+                100.0,
+                0.0
+              ],
+              [
+                150.0,
+                0.02
+              ],
+              [
+                200.0,
+                0.66
+              ],
+              [
+                250.0,
+                3.84
+              ],
+              [
+                300.0,
+                10.51
+              ],
+              [
+                350.0,
+                19.14
+              ],
+              [
+                400.0,
+                27.45
+              ],
+              [
+                450.0,
+                33.91
+              ],
+              [
+                500.0,
+                38.02
+              ],
+              [
+                550.0,
+                39.92
+              ],
+              [
+                600.0,
+                40.07
+              ],
+              [
+                650.0,
+                38.98
+              ],
+              [
+                700.0,
+                37.09
+              ],
+              [
+                750.0,
+                34.73
+              ],
+              [
+                800.0,
+                32.16
+              ],
+              [
+                850.0,
+                29.54
+              ],
+              [
+                900.0,
+                26.99
+              ],
+              [
+                950.0,
+                24.56
+              ],
+              [
+                1000.0,
+                22.3
+              ],
+              [
+                1050.0,
+                20.22
+              ],
+              [
+                1100.0,
+                18.31
+              ],
+              [
+                1150.0,
+                16.59
+              ],
+              [
+                1200.0,
+                15.03
+              ],
+              [
+                1250.0,
+                13.62
+              ],
+              [
+                1300.0,
+                12.36
+              ],
+              [
+                1350.0,
+                11.23
+              ],
+              [
+                1400.0,
+                10.21
+              ],
+              [
+                1450.0,
+                9.3
+              ],
+              [
+                1500.0,
+                8.48
+              ],
+              [
+                1550.0,
+                7.74
+              ],
+              [
+                1600.0,
+                7.08
+              ],
+              [
+                1650.0,
+                6.48
+              ],
+              [
+                1700.0,
+                5.94
+              ],
+              [
+                1750.0,
+                5.45
+              ],
+              [
+                1800.0,
+                5.02
+              ],
+              [
+                1850.0,
+                4.62
+              ],
+              [
+                1900.0,
+                4.26
+              ],
+              [
+                1950.0,
+                3.93
+              ],
+              [
+                2000.0,
+                3.63
+              ],
+              [
+                2050.0,
+                3.36
+              ],
+              [
+                2100.0,
+                3.12
+              ],
+              [
+                2150.0,
+                2.89
+              ],
+              [
+                2200.0,
+                2.69
+              ],
+              [
+                2250.0,
+                2.5
+              ],
+              [
+                2300.0,
+                2.33
+              ],
+              [
+                2350.0,
+                2.17
+              ],
+              [
+                2400.0,
+                2.03
+              ],
+              [
+                2450.0,
+                1.89
+              ],
+              [
+                2500.0,
+                1.77
+              ],
+              [
+                2550.0,
+                1.66
+              ],
+              [
+                2600.0,
+                1.55
+              ],
+              [
+                2650.0,
+                1.46
+              ],
+              [
+                2700.0,
+                1.37
+              ],
+              [
+                2750.0,
+                1.29
+              ],
+              [
+                2800.0,
+                1.21
+              ],
+              [
+                2850.0,
+                1.14
+              ],
+              [
+                2900.0,
+                1.07
+              ],
+              [
+                2950.0,
+                1.01
+              ],
+              [
+                3000.0,
+                0.96
+              ]
+            ]
+          },
+          {
+            "name": "4000 K",
+            "points": [
+              [
+                100.0,
+                0.0
+              ],
+              [
+                150.0,
+                0.0
+              ],
+              [
+                200.0,
+                0.02
+              ],
+              [
+                250.0,
+                0.22
+              ],
+              [
+                300.0,
+                0.96
+              ],
+              [
+                350.0,
+                2.45
+              ],
+              [
+                400.0,
+                4.54
+              ],
+              [
+                450.0,
+                6.85
+              ],
+              [
+                500.0,
+                9.0
+              ],
+              [
+                550.0,
+                10.75
+              ],
+              [
+                600.0,
+                12.01
+              ],
+              [
+                650.0,
+                12.79
+              ],
+              [
+                700.0,
+                13.13
+              ],
+              [
+                750.0,
+                13.13
+              ],
+              [
+                800.0,
+                12.87
+              ],
+              [
+                850.0,
+                12.43
+              ],
+              [
+                900.0,
+                11.86
+              ],
+              [
+                950.0,
+                11.22
+              ],
+              [
+                1000.0,
+                10.54
+              ],
+              [
+                1050.0,
+                9.85
+              ],
+              [
+                1100.0,
+                9.17
+              ],
+              [
+                1150.0,
+                8.52
+              ],
+              [
+                1200.0,
+                7.9
+              ],
+              [
+                1250.0,
+                7.31
+              ],
+              [
+                1300.0,
+                6.76
+              ],
+              [
+                1350.0,
+                6.24
+              ],
+              [
+                1400.0,
+                5.77
+              ],
+              [
+                1450.0,
+                5.33
+              ],
+              [
+                1500.0,
+                4.92
+              ],
+              [
+                1550.0,
+                4.55
+              ],
+              [
+                1600.0,
+                4.21
+              ],
+              [
+                1650.0,
+                3.9
+              ],
+              [
+                1700.0,
+                3.61
+              ],
+              [
+                1750.0,
+                3.35
+              ],
+              [
+                1800.0,
+                3.1
+              ],
+              [
+                1850.0,
+                2.88
+              ],
+              [
+                1900.0,
+                2.68
+              ],
+              [
+                1950.0,
+                2.49
+              ],
+              [
+                2000.0,
+                2.32
+              ],
+              [
+                2050.0,
+                2.16
+              ],
+              [
+                2100.0,
+                2.01
+              ],
+              [
+                2150.0,
+                1.88
+              ],
+              [
+                2200.0,
+                1.76
+              ],
+              [
+                2250.0,
+                1.64
+              ],
+              [
+                2300.0,
+                1.54
+              ],
+              [
+                2350.0,
+                1.44
+              ],
+              [
+                2400.0,
+                1.35
+              ],
+              [
+                2450.0,
+                1.27
+              ],
+              [
+                2500.0,
+                1.19
+              ],
+              [
+                2550.0,
+                1.12
+              ],
+              [
+                2600.0,
+                1.05
+              ],
+              [
+                2650.0,
+                0.99
+              ],
+              [
+                2700.0,
+                0.93
+              ],
+              [
+                2750.0,
+                0.88
+              ],
+              [
+                2800.0,
+                0.83
+              ],
+              [
+                2850.0,
+                0.79
+              ],
+              [
+                2900.0,
+                0.74
+              ],
+              [
+                2950.0,
+                0.7
+              ],
+              [
+                3000.0,
+                0.66
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false,
+        "xStep": 500,
+        "yStep": 20,
+        "note": "Planck'ın bağıntısıyla hesaplanmış eğriler (ölçüm değildir). Görünür bölge yaklaşık 400–700 nm'dir. Sıcaklık artınca eğri her dalga boyunda yükselir, tepe kısa dalga boyuna kayar."
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Sıcaklık arttıkça",
+      "steps": [
+        "Her dalga boyunda ışıma şiddeti artar; eğrinin altındaki alan, yani toplam ışıma büyür.",
+        "Tepe noktası kısa dalga boyuna kayar: renk kırmızıdan turuncuya, sarıya, beyaza döner.",
+        "Oda sıcaklığındaki cisimlerin tepesi kızılötesindedir; termal kamera bu ışımayı görür.",
+        "Güneş'in yüzeyi yaklaşık 5800 K'dir; ışımasının tepesi görünür bölgededir.",
+        "Mavimsi yıldızlar, kırmızımsı yıldızlardan daha sıcaktır."
+      ]
+    },
+    {
+      "type": "graph",
+      "title": "Klasik fizik deneyle çelişiyor",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Dalga boyu (nm)",
+        "yLabel": "Işıma şiddeti (göreli birim)",
+        "series": [
+          {
+            "name": "Gözlenen eğri",
+            "points": [
+              [
+                100.0,
+                0.0
+              ],
+              [
+                150.0,
+                0.06
+              ],
+              [
+                200.0,
+                1.64
+              ],
+              [
+                250.0,
+                9.56
+              ],
+              [
+                300.0,
+                26.15
+              ],
+              [
+                350.0,
+                47.64
+              ],
+              [
+                400.0,
+                68.32
+              ],
+              [
+                450.0,
+                84.39
+              ],
+              [
+                500.0,
+                94.6
+              ],
+              [
+                550.0,
+                99.33
+              ],
+              [
+                600.0,
+                99.71
+              ],
+              [
+                650.0,
+                97.0
+              ],
+              [
+                700.0,
+                92.29
+              ],
+              [
+                750.0,
+                86.42
+              ],
+              [
+                800.0,
+                80.03
+              ],
+              [
+                850.0,
+                73.52
+              ],
+              [
+                900.0,
+                67.16
+              ],
+              [
+                950.0,
+                61.12
+              ],
+              [
+                1000.0,
+                55.49
+              ],
+              [
+                1050.0,
+                50.3
+              ],
+              [
+                1100.0,
+                45.57
+              ],
+              [
+                1150.0,
+                41.27
+              ],
+              [
+                1200.0,
+                37.39
+              ],
+              [
+                1250.0,
+                33.9
+              ],
+              [
+                1300.0,
+                30.76
+              ],
+              [
+                1350.0,
+                27.94
+              ],
+              [
+                1400.0,
+                25.41
+              ],
+              [
+                1450.0,
+                23.13
+              ],
+              [
+                1500.0,
+                21.09
+              ],
+              [
+                1550.0,
+                19.26
+              ],
+              [
+                1600.0,
+                17.61
+              ],
+              [
+                1650.0,
+                16.12
+              ],
+              [
+                1700.0,
+                14.78
+              ],
+              [
+                1750.0,
+                13.57
+              ],
+              [
+                1800.0,
+                12.48
+              ],
+              [
+                1850.0,
+                11.49
+              ],
+              [
+                1900.0,
+                10.6
+              ],
+              [
+                1950.0,
+                9.78
+              ],
+              [
+                2000.0,
+                9.04
+              ],
+              [
+                2050.0,
+                8.37
+              ],
+              [
+                2100.0,
+                7.76
+              ],
+              [
+                2150.0,
+                7.2
+              ],
+              [
+                2200.0,
+                6.69
+              ],
+              [
+                2250.0,
+                6.22
+              ],
+              [
+                2300.0,
+                5.8
+              ],
+              [
+                2350.0,
+                5.4
+              ],
+              [
+                2400.0,
+                5.04
+              ],
+              [
+                2450.0,
+                4.71
+              ],
+              [
+                2500.0,
+                4.41
+              ],
+              [
+                2550.0,
+                4.13
+              ],
+              [
+                2600.0,
+                3.87
+              ],
+              [
+                2650.0,
+                3.63
+              ],
+              [
+                2700.0,
+                3.41
+              ],
+              [
+                2750.0,
+                3.2
+              ],
+              [
+                2800.0,
+                3.01
+              ],
+              [
+                2850.0,
+                2.84
+              ],
+              [
+                2900.0,
+                2.67
+              ],
+              [
+                2950.0,
+                2.52
+              ],
+              [
+                3000.0,
+                2.38
+              ]
+            ]
+          },
+          {
+            "name": "Klasik öngörü",
+            "points": [
+              [
+                1018.9,
+                300.0
+              ],
+              [
+                1050.0,
+                266.05
+              ],
+              [
+                1100.0,
+                220.88
+              ],
+              [
+                1150.0,
+                184.9
+              ],
+              [
+                1200.0,
+                155.96
+              ],
+              [
+                1250.0,
+                132.46
+              ],
+              [
+                1300.0,
+                113.23
+              ],
+              [
+                1350.0,
+                97.36
+              ],
+              [
+                1400.0,
+                84.18
+              ],
+              [
+                1450.0,
+                73.16
+              ],
+              [
+                1500.0,
+                63.88
+              ],
+              [
+                1550.0,
+                56.03
+              ],
+              [
+                1600.0,
+                49.35
+              ],
+              [
+                1650.0,
+                43.63
+              ],
+              [
+                1700.0,
+                38.72
+              ],
+              [
+                1750.0,
+                34.48
+              ],
+              [
+                1800.0,
+                30.81
+              ],
+              [
+                1850.0,
+                27.61
+              ],
+              [
+                1900.0,
+                24.81
+              ],
+              [
+                1950.0,
+                22.37
+              ],
+              [
+                2000.0,
+                20.21
+              ],
+              [
+                2050.0,
+                18.31
+              ],
+              [
+                2100.0,
+                16.63
+              ],
+              [
+                2150.0,
+                15.13
+              ],
+              [
+                2200.0,
+                13.8
+              ],
+              [
+                2250.0,
+                12.62
+              ],
+              [
+                2300.0,
+                11.56
+              ],
+              [
+                2350.0,
+                10.6
+              ],
+              [
+                2400.0,
+                9.75
+              ],
+              [
+                2450.0,
+                8.98
+              ],
+              [
+                2500.0,
+                8.28
+              ],
+              [
+                2550.0,
+                7.65
+              ],
+              [
+                2600.0,
+                7.08
+              ],
+              [
+                2650.0,
+                6.56
+              ],
+              [
+                2700.0,
+                6.09
+              ],
+              [
+                2750.0,
+                5.65
+              ],
+              [
+                2800.0,
+                5.26
+              ],
+              [
+                2850.0,
+                4.9
+              ],
+              [
+                2900.0,
+                4.57
+              ],
+              [
+                2950.0,
+                4.27
+              ],
+              [
+                3000.0,
+                3.99
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false,
+        "xStep": 500,
+        "yStep": 50,
+        "note": "5000 K için hesaplanmış eğriler; Planck'ın bağıntısı gözlenen eğriye uyar. Uzun dalga boylarında klasik öngörü gözlenene yaklaşır; dalga boyu kısaldıkça sınırsız artar, yaklaşık 1000 nm'nin altında grafiğin üst sınırını aşar. Bu çelişkiye morötesi felaketi denir."
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Morötesi felaketi",
+      "steps": [
+        "Klasik fizikte ışıma enerjisi sürekli sayılır: cisim her miktarda enerjiyi yayabilir.",
+        "Bu varsayımla yapılan hesap, dalga boyu kısaldıkça ışıma şiddetinin sınırsız artacağını öngörür.",
+        "Deneyde ise eğri bir tepe yapar ve kısa dalga boylarında sıfıra iner.",
+        "Öngörü doğru olsaydı sıcak bir soba bile çok büyük miktarda morötesi ışıma yayardı; bu gözlenmez.",
+        "Klasik fiziğin çözemediği bu sorun, yeni bir fiziğe kapı araladı."
+      ]
+    },
+    {
+      "type": "imageText",
+      "title": "Planck hipotezi (1900)",
+      "image": "g12-modern-fizik-planck.jpg",
+      "body": "1900'de Max Planck, deneysel eğriye tam uyan bir bağıntı buldu. Bunun için klasik fizikte yeri olmayan bir varsayım yaptı.\n\nPlanck'a göre ışıma enerjisi sürekli değil, paketler hâlinde yayılır ve soğurulur. Frekansı *f* olan ışımanın bir paketinin enerjisi *h*·*f*'dir.\n\nEnerji paketi (kuantum) fikri kuantum fiziğinin başlangıcı sayılır. Planck 1918 Nobel Fizik Ödülü'nü aldı."
+    },
+    {
+      "type": "formula",
+      "title": "Planck hipotezi",
+      "formula": "*E* = *n*·*h*·*f*",
+      "notes": [
+        "*E*: yayılan ya da soğurulan ışıma enerjisi (J)",
+        "*n*: paket sayısı; 1, 2, 3, … tam sayıdır",
+        "*h*: Planck sabiti, yaklaşık 6,6·10⁻³⁴ J·s",
+        "*f*: ışımanın frekansı (Hz)",
+        "Bir paketin enerjisi *h*·*f*'dir: frekans büyüdükçe paket büyür.",
+        "Enerji kesiklidir: *h*·*f*'nin tam katları olabilir, arası olamaz. Rampa değil, merdiven gibi."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Paketler çelişkiyi nasıl çözer?",
+      "steps": [
+        "Kısa dalga boylu (frekansı büyük) ışımanın bir paketi çok büyük enerjilidir.",
+        "Cismin ısıl enerjisi bu büyük paketleri oluşturmaya çoğu zaman yetmez; kısa dalga boylarında ışıma bu yüzden azalır.",
+        "Uzun dalga boylarında paketler küçüktür; enerji sürekli gibi davranır, klasik öngörü deneye yaklaşır.",
+        "Sıcaklık artınca daha büyük paketler de oluşabilir: tepe kısa dalga boyuna kayar.",
+        "Planck'ın varsayımıyla hesaplanan eğri her sıcaklıkta deneyle uyuştu."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Etkinlik: ısıtılan telin rengi",
+      "steps": [
+        "**Düzenek:** Ayarlı güç kaynağına bağlı akkor lamba; yanında ışığı renklere ayıran bir prizma ya da optik ağ.",
+        "**Değiştirilen:** Gerilim adım adım artırılır; telin sıcaklığı yükselir.",
+        "**Gözlenen:** Telin rengi ve parlaklığı; tayfın mavi-mor ucunun ne kadar belirgin olduğu.",
+        "**Güvenlik:** Lamba ısınır; dokunmayın, gerilimi lambanın etiket değerinin üstüne çıkarmayın.",
+        "**Beklenen sonuç:** Tel önce koyu kırmızı, sonra turuncu ve beyazımsı parlar; tayf kısa dalga boylarına doğru genişler."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Çelişkiden yeni fiziğe",
+      "steps": [
+        "**1900:** Planck, ışıma enerjisinin paketler hâlinde yayıldığını varsaydı.",
+        "**1905:** Einstein, ışığın kendisinin de paketlerden (fotonlardan) oluştuğunu öne sürüp fotoelektrik olayı açıkladı.",
+        "**1913:** Bohr, atomdaki elektronun enerjisinin de kesikli olduğunu kabul eden atom modelini kurdu.",
+        "**1923–1924:** Compton saçılması fotonu doğruladı; de Broglie, maddenin de dalga özelliği olabileceğini önerdi.",
+        "**Sonuç:** Atom ve ışık ölçeğinde enerji kesiklidir; bu fikir kuantum fiziğinin temelidir."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Kuantum fiziğini doğuran olaylar",
+      "steps": [
+        "**Siyah cisim ışıması:** Klasik fizik kısa dalga boylarında sınırsız ışıma öngördü (morötesi felaketi).",
+        "**Fotoelektrik olay:** Eşik frekansının altındaki ışık, ne kadar şiddetli olursa olsun elektron sökmez.",
+        "**Çizgi tayfları:** Isıtılan gazlar her dalga boyunu değil, yalnızca belirli dalga boylarını yayar.",
+        "**Atomun kararlılığı:** Klasik fiziğe göre çekirdek çevresinde dolanan elektron ışıma yapıp çekirdeğe düşmeliydi.",
+        "**Compton saçılması:** Saçılan X-ışınlarının dalga boyu uzar; dalga modeli bunu açıklayamaz.",
+        "**Ortak çözüm:** Enerjinin ve ışığın paketler hâlinde (kuantumlu) olduğunu kabul etmek."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Örnek: ocaktaki ızgara",
+      "lead": "Elektrikli ocağın ızgarası düşük ayarda karanlıkta bile görünmez ama elinizi ısıtır; yüksek ayarda turuncu parlar. Bu iki durumu ışıma eğrisiyle açıklayın.",
+      "steps": [
+        "Düşük ayarda sıcaklık düşüktür: ışıma eğrisinin tepesi uzun dalga boyunda, kızılötesindedir.",
+        "Görünür bölgeye düşen ışıma çok azdır; göz fark etmez ama deri kızılötesini ısı olarak hisseder.",
+        "Yüksek ayarda sıcaklık artar: eğri her dalga boyunda yükselir, tepe kısa dalga boyuna kayar.",
+        "Görünür bölgenin kırmızı-turuncu ucuna düşen ışıma artık gözle görülür: ızgara turuncu parlar.",
+        "Tepe hâlâ kızılötesindedir: ızgaranın yaydığı enerjinin çoğu yine ısı olarak hissedilir."
+      ]
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Siyah cisim üzerine düşen bütün ışımayı soğurur; yaydığı ışıma yalnızca sıcaklığına bağlıdır.",
+        "Sıcaklık artınca ışıma her dalga boyunda artar, tepe kısa dalga boyuna kayar: kırmızıdan beyaza.",
+        "Klasik fizik kısa dalga boylarında sınırsız ışıma öngördü; deney bunu yalanladı (morötesi felaketi).",
+        "Planck hipotezi: ışıma enerjisi *h*·*f* büyüklüğündeki paketlerin tam katlarıdır, *E* = *n*·*h*·*f*.",
+        "Siyah cisim ışıması, fotoelektrik olay, çizgi tayfları ve atomun kararlılığı klasik fizikle açıklanamadı.",
+        "Enerjinin kesikli olduğu fikri kuantum fiziğini başlattı."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "g12-fen-modern-fizik-kuantum-fizigine-giris-ornek-1",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Ayaz, astronomi kulübünde Güneş'in ışımasının bir siyah cisminkine çok benzediğini okuyor. Güneş'in sarımsı beyaz ve göz alıcı biçimde parlak olduğunu düşününce bu benzetme ona tuhaf geliyor.",
+      "stem": "Güneş'in siyah cisme benzetilmesinin nedeni aşağıdakilerden hangisidir?",
+      "options": [
+        "Güneş'in yüzeyi aslında koyu renklidir; parlak görünmesi atmosferden kaynaklanır.",
+        "Güneş üzerine düşen ışımayı neredeyse tamamen soğurur ve yaydığı ışımanın dağılımı yüzey sıcaklığına bağlıdır.",
+        "Güneş yalnızca görünür ışık yayar; siyah cisim de yalnızca görünür ışık yayar.",
+        "Siyah cisim ışıma yaymaz; Güneş de ışığının çoğunu yansıtır."
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Siyah cisim adını renginden değil, üzerine düşen bütün ışımayı soğurmasından alır.",
+        "Siyah cisim de ışıma yayar; yaydığı ışımanın dalga boylarına dağılımı yalnızca sıcaklığına bağlıdır.",
+        "Güneş üzerine düşen ışımayı neredeyse tamamen soğurur, kendi ışıması da yüzey sıcaklığına bağlıdır; bu yüzden siyah cisme benzetilir.",
+        "Güneş kızılötesinden morötesine kadar geniş bir aralıkta ışır; yalnızca görünür ışık yaymaz."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g12-fen-modern-fizik-kuantum-fizigine-giris-ornek-2",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Hemşire Damla, çocuğun ateşini alnına dokundurmadan tuttuğu bir kızılötesi termometreyle ölçüyor. Termometre birkaç santimetre uzaktan bir saniyede sonuç veriyor.",
+      "stem": "Termometre sıcaklığı neyi ölçerek bulur?",
+      "options": [
+        "Alından yansıyan oda ışığını; sıcak deri ışığı daha çok yansıtır.",
+        "Alnın yaydığı görünür ışığı; ateşli bir alın karanlıkta parlar.",
+        "Alnın, sıcaklığına bağlı olarak yaydığı kızılötesi ışımayı; sıcaklık arttıkça bu ışıma artar.",
+        "Alından termometreye akan sıcak havayı; ısı yalnızca dokunarak ya da hava yoluyla aktarılır."
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Sıcaklığı mutlak sıfırın üstündeki her cisim ışıma yayar; insan vücudunun ışıması neredeyse tamamen kızılötesindedir.",
+        "Sıcaklık arttıkça her dalga boyunda ışıma şiddeti artar.",
+        "Termometre alnın yaydığı kızılötesi ışımayı ölçer ve bundan sıcaklığı bulur; dokunmaya gerek yoktur.",
+        "Vücut sıcaklığındaki deri görünür ışık yaymaz; gördüğümüz, deriden yansıyan ışıktır."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g12-fen-modern-fizik-kuantum-fizigine-giris-ornek-3",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Efe, Planck'ın hipotezini sınıfta günlük hayattan bir benzetmeyle anlatmak istiyor. Enerjinin yalnızca belirli büyüklükteki paketlerin tam katları olabileceğini gösteren bir örnek arıyor.",
+      "stem": "Planck hipotezine en uygun benzetme aşağıdakilerden hangisidir?",
+      "options": [
+        "Musluktan bir kaba akan suyun miktarı",
+        "Bir rampada yukarı yürüyen kişinin yüksekliği",
+        "Isınan bir çaydanlıktaki suyun sıcaklığı",
+        "İçine yalnızca 1 TL'lik madeni para atılan bir kumbaradaki para"
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "Planck'a göre enerji, *h*·*f* büyüklüğündeki paketlerin tam katları olabilir: *h*·*f*, 2·*h*·*f*, 3·*h*·*f*, …",
+        "Musluktaki su, rampadaki yükseklik ve suyun sıcaklığı her ara değeri alabilir; bunlar sürekli değişir.",
+        "Kumbaradaki para yalnızca 1 TL'nin tam katları olabilir; 2,5 TL olamaz. Bu, kesikli enerjiye uygun bir benzetmedir."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g12-fen-modern-fizik-kuantum-fizigine-giris-ornek-4",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Gizem, klasik fiziğin siyah cisim ışıması için yaptığı öngörüyü okuyor: dalga boyu kısaldıkça ışıma şiddeti sınırsız artmalıydı. Bu öngörü doğru olsaydı günlük hayatta neler olacağını düşünüyor.",
+      "stem": "Klasik öngörü doğru olsaydı aşağıdakilerden hangisi beklenirdi?",
+      "options": [
+        "Isıtılan her cisim, örneğin sıcak bir soba, çok büyük miktarda morötesi ve daha kısa dalga boylu ışıma yayardı.",
+        "Sıcak cisimler yalnızca kızılötesi yayar, hiç görünür ışık yaymazdı.",
+        "Cisimler ısıtıldıkça daha kırmızı görünürdü.",
+        "Hiçbir cisim ışıma yaymazdı; gördüğümüz ışık yalnızca yansımadan gelirdi."
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "Klasik öngörüde ışıma şiddeti dalga boyu kısaldıkça sınırsız artar.",
+        "Buna göre ısıtılan her cisim en çok kısa dalga boylarında, morötesi ve ötesinde ışıma yaymalıydı.",
+        "Sıcak bir soba bile tehlikeli miktarda morötesi ışıma yayardı; bu gözlenmez. Çelişkiye morötesi felaketi denir."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g12-fen-modern-fizik-kuantum-fizigine-giris-ornek-5",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Tuna, sıcak bir cismin ışıma eğrisinin kısa dalga boylarında neden sıfıra indiğini Planck hipoteziyle açıklamaya çalışıyor. Paketin enerjisinin *h*·*f* olduğunu biliyor.",
+      "stem": "Bu durumun açıklaması aşağıdakilerden hangisidir?",
+      "options": [
+        "Kısa dalga boylu ışıma cismin içinde yansıyıp dışarı çıkamaz.",
+        "Kısa dalga boylu ışımanın paketleri çok küçük enerjilidir; cisim onları yaymaya gerek duymaz.",
+        "Kısa dalga boylu ışımanın bir paketi çok büyük enerjilidir; cismin ısıl enerjisi böyle paketleri oluşturmaya çoğu zaman yetmez.",
+        "Kısa dalga boylu ışımayı cisim siyah olduğu için hemen yeniden soğurur."
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "Dalga boyu kısa olan ışımanın frekansı büyüktür; bir paketin enerjisi *h*·*f* de büyüktür.",
+        "Cismin ısıl enerjisi bu kadar büyük paketleri oluşturmaya çoğu zaman yetmez; bu yüzden kısa dalga boylarında çok az paket yayılır.",
+        "Eğri kısa dalga boylarında sıfıra iner; klasik fiziğin öngördüğü sınırsız artış olmaz."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g12-fen-modern-fizik-kuantum-fizigine-giris-ornek-6",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Can, kuantum fiziğinin hangi gözlemler yüzünden ortaya çıktığını anlatan bir zaman çizelgesi hazırlıyor. Çizelgeye klasik fiziğin açıklayamadığı olayları ekleyecek.",
+      "stem": "Aşağıdakilerden hangisi kuantum fiziğinin ortaya çıkmasına yol açan olaylardan biri <u>değildir</u>?",
+      "options": [
+        "Siyah cisim ışıması",
+        "Işığın düz aynada yansıması",
+        "Fotoelektrik olay",
+        "Isıtılan gazların yalnızca belirli dalga boylarında ışıma yapması"
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Siyah cisim ışıması, fotoelektrik olay ve gazların çizgi tayfları klasik fizikle açıklanamadı; kuantum fiziği bu olaylarla doğdu.",
+        "Işığın düz aynada yansıması klasik dalga modeliyle (ve ışın modeliyle) kolayca açıklanır.",
+        "Kuantum fiziğinin doğuşuna yol açan olaylardan biri olmayan: ışığın düz aynada yansıması."
+      ],
+      "difficulty": 1
+    }
+  ]
+}

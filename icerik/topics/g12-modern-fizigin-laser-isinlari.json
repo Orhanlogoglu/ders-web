@@ -1,0 +1,330 @@
+{
+  "id": "g12-modern-fizigin-laser-isinlari",
+  "title": "LASER Işınları",
+  "reviewed": false,
+  "slides": [
+    {
+      "type": "title",
+      "title": "LASER Işınları",
+      "subtitle": "Uyarılmış ışımayla yükseltilen ışık",
+      "image": "g12-modern-fizigin-laser-isinlari.jpg"
+    },
+    {
+      "type": "steps",
+      "title": "Market kasasından ameliyathaneye",
+      "steps": [
+        "Market kasasında barkodu okuyan kırmızı çizgi, inşaatta uzaklık ölçen cihaz, göz ameliyatında kullanılan ışın ve metal levhayı kesen makine: hepsi LASER ışığı kullanır.",
+        "LASER, İngilizce “Light Amplification by Stimulated Emission of Radiation” sözlerinin baş harfleridir: uyarılmış ışıma ile ışığın yükseltilmesi.",
+        "Işığın kaynağı yine atomlardır; fark, atomların ışığı nasıl yaydığındadır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: atom ve foton",
+      "steps": [
+        "**Enerji seviyeleri:** atomdaki elektron yalnızca belirli enerji seviyelerinde bulunur.",
+        "**Temel hâl:** elektronun en düşük seviyede olduğu kararlı durum; atomların çoğu bu hâldedir.",
+        "**Uyarılmış hâl:** elektronun enerji alıp bir üst seviyeye çıktığı durum.",
+        "**Foton:** ışığın enerji paketi; atomun yaydığı ya da soğurduğu fotonun enerjisi seviye farkına eşittir."
+      ],
+      "recallFrom": [
+        "g12-atom-fizigine-giris-atom-kavraminin-tarihsel",
+        "g12-modern-fizik-fotoelektrik-olayi"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Atom ışıkla nasıl etkileşir?",
+      "steps": [
+        "Soğurma: atom fotonu alır, elektron üst seviyeye çıkar.",
+        "Kendiliğinden ışıma: foton rastgele yönde çıkar.",
+        "Uyarılmış ışıma: bir foton girer, iki özdeş foton çıkar."
+      ],
+      "webScene": {
+        "scene": "photonProcesses",
+        "beats": [
+          {
+            "phase": "sogur",
+            "caption": "Soğurma: atom fotonu alır, elektron üst seviyeye çıkar."
+          },
+          {
+            "phase": "kendi",
+            "caption": "Kendiliğinden ışıma: foton rastgele yönde çıkar."
+          },
+          {
+            "phase": "uyar",
+            "caption": "Uyarılmış ışıma: bir foton girer, iki özdeş foton çıkar."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "formula",
+      "title": "Uyarılmış ışımada fotonun enerjisi",
+      "formula": "*E*(foton) = *E*(üst) − *E*(alt)",
+      "notes": [
+        "*E*(üst): uyarılmış seviyenin enerjisi",
+        "*E*(alt): elektronun indiği seviyenin enerjisi",
+        "Gelen foton ile salınan foton aynı seviye farkına karşılık gelir: enerjileri, dolayısıyla renkleri aynıdır.",
+        "Seviye farkı etkin ortamın cinsine bağlıdır: LASER'in rengini etkin ortam belirler."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Kısa tarih",
+      "steps": [
+        "**1917:** Albert Einstein uyarılmış ışımanın var olması gerektiğini kuramsal olarak gösterdi.",
+        "**1950'ler:** aynı ilke önce mikrodalgalarla çalışan düzeneklerde (MASER) kullanıldı.",
+        "**1960:** Theodore Maiman yakut kristaliyle ilk LASER'i çalıştırdı.",
+        "**Sonra:** gaz, yarı iletken (diyot) ve fiber LASER'ler geliştirildi; LASER günlük hayata girdi."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Pompalama ve nüfus terslenmesi",
+      "steps": [
+        "Normalde atomların çoğu alt seviyededir.",
+        "Pompa, atomların çoğunu üst seviyeye çıkarır."
+      ],
+      "webScene": {
+        "scene": "populationInv",
+        "beats": [
+          {
+            "phase": "normal",
+            "caption": "Normalde atomların çoğu alt seviyededir."
+          },
+          {
+            "phase": "ters",
+            "caption": "Pompa, atomların çoğunu üst seviyeye çıkarır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "LASER'in yapısı",
+      "steps": [
+        "Pompa, etkin ortamın atomlarını uyarır.",
+        "Fotonlar iki ayna arasında gidip gelirken çoğalır.",
+        "Işığın bir bölümü yarı geçirgen aynadan ışın olarak çıkar."
+      ],
+      "webScene": {
+        "scene": "laserCavity",
+        "beats": [
+          {
+            "phase": "pompa",
+            "caption": "Pompa, etkin ortamın atomlarını uyarır."
+          },
+          {
+            "phase": "cogal",
+            "caption": "Fotonlar iki ayna arasında gidip gelirken çoğalır."
+          },
+          {
+            "phase": "cik",
+            "caption": "Işığın bir bölümü yarı geçirgen aynadan ışın olarak çıkar."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "LASER ışığının farkı",
+      "steps": [
+        "Tek renklidir.",
+        "Dalgaları eş fazlıdır.",
+        "Dar, paralel ve yoğundur."
+      ],
+      "webScene": {
+        "scene": "laserLight",
+        "beats": [
+          {
+            "phase": "renk",
+            "caption": "Tek renklidir."
+          },
+          {
+            "phase": "faz",
+            "caption": "Dalgaları eş fazlıdır."
+          },
+          {
+            "phase": "yon",
+            "caption": "Dar, paralel ve yoğundur."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "LASER ışığının özellikleri",
+      "steps": [
+        "**Tek renkli:** fotonlar aynı enerjidedir; ışık çok dar bir dalga boyu aralığındadır.",
+        "**Eş fazlı (uyumlu):** dalgaların tepe ve çukurları birbiriyle uyum içinde ilerler.",
+        "**Yönlü ve paralel:** ışın çok az açılır; uzak bir yere küçük bir nokta olarak ulaşır.",
+        "**Yoğun:** enerji küçük bir alanda toplanır; mercekle odaklanınca maddeyi eritebilir ve kesebilir."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "LASER nerelerde kullanılır?",
+      "steps": [
+        "Işığın gidip dönme süresinden uzaklık ölçülür.",
+        "Fiber kabloda veriyi ışık atmaları taşır.",
+        "Odaklanan ışın metal keser, ameliyatta kullanılır."
+      ],
+      "webScene": {
+        "scene": "laserUses",
+        "beats": [
+          {
+            "phase": "olc",
+            "caption": "Işığın gidip dönme süresinden uzaklık ölçülür."
+          },
+          {
+            "phase": "fiber",
+            "caption": "Fiber kabloda veriyi ışık atmaları taşır."
+          },
+          {
+            "phase": "kes",
+            "caption": "Odaklanan ışın metal keser, ameliyatta kullanılır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "imageText",
+      "title": "LASER ile kesme",
+      "image": "g12-modern-fizigin-laser-kesim.jpg",
+      "body": "Fotoğrafta LASER kesme başlığı ahşap bir levhayı kesiyor. Işın bir mercekle çok küçük bir noktaya odaklanır; o noktada ahşap yanıp buharlaşır.\n\nIşını bilgisayar yönlendirir: kesim dar, düzgün ve hızlıdır. Parçaya dokunulmadığı için bıçak gibi aşınma olmaz.\n\nDaha yüksek güçlü LASER'ler aynı ilkeyle metal levhaları eritip keser; düşük güçte kumaş kesmede ve yazı kazımada kullanılır."
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: lazer atölyesi",
+      "lead": "Hesapla, ayarla, lazeri aç.",
+      "steps": [
+        "**Hangisi?** Lazerin parçalarını ve olaylarını tanıyın.",
+        "**Rengi seç:** seviye farkından dalga boyunu bulun.",
+        "**Lazer metre:** ışığın dönüş süresinden uzaklığı bulun."
+      ],
+      "webSim": {
+        "simulation": "laserGame",
+        "start": {}
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "LASER: uyarılmış ışıma ile ışığın yükseltilmesi.",
+        "Uyarılmış ışımada gelen foton, atomun aynı enerji, yön ve fazda ikinci bir foton salmasını sağlar.",
+        "Pompalama nüfus terslenmesi sağlar; aynalar fotonları ortamda gidip getirerek ışığı yükseltir.",
+        "LASER ışığı tek renkli, eş fazlı, yönlü ve yoğundur.",
+        "LASER sağlıkta, sanayide, iletişimde, ölçmede ve günlük hayatta (barkod, yazıcı) kullanılır."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "g12-modern-fizigin-laser-isinlari-ornek-1",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Pınar, bir bilim merkezinde kırmızı, yeşil ve mavi ışık veren üç LASER görüyor. Görevli, ziyaretçilere LASER'lerin renginin neden farklı olduğunu soruyor.",
+      "stem": "Bir LASER'in ışığının rengini en çok belirleyen aşağıdakilerden hangisidir?",
+      "options": [
+        "Pompanın gücü",
+        "Aynaların rengi",
+        "LASER tüpünün uzunluğu",
+        "Etkin ortamdaki atomların enerji seviyeleri arasındaki fark"
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "Uyarılmış ışımada salınan fotonun enerjisi, elektronun indiği iki seviye arasındaki enerji farkına eşittir.",
+        "Fotonun enerjisi ışığın rengini belirler; seviye farkı ise etkin ortamın cinsine bağlıdır.",
+        "Pompa gücü ışının gücünü etkiler, rengini değiştirmez; aynalar ve tüp boyu da rengi belirlemez."
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "g12-modern-fizigin-laser-isinlari-ornek-2",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Ozan, bir LASER simülasyonunda etkin ortamdaki atomları sayıyor. Pompa zayıfken atomların 700'ü alt seviyede, 300'ü üst seviyede bulunuyor.",
+      "stem": "Bu durumda ortama uygun enerjili fotonlar girerse ne gözlenir?",
+      "options": [
+        "Fotonların çoğu soğurulur; ışık yükselmez.",
+        "Her foton iki özdeş foton oluşturur; ışık hızla yükselir.",
+        "Atomların hepsi kendiliğinden ışıma yaparak LASER ışını oluşturur.",
+        "Fotonlar atomlarla etkileşmeden geçer; foton sayısı değişmez."
+      ],
+      "answerIndex": 0,
+      "solutionSteps": [
+        "Uygun enerjili bir foton alt seviyedeki atomla karşılaşırsa soğurulur, üst seviyedeki atomla karşılaşırsa uyarılmış ışımaya yol açar.",
+        "Alt seviyede daha çok atom olduğu için soğurma uyarılmış ışımadan daha sık olur; foton sayısı azalır.",
+        "Işığın yükselmesi için nüfus terslenmesi gerekir: üst seviyedeki atom sayısı alttakinden fazla olmalıdır. Pompa güçlendirilmelidir."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g12-modern-fizigin-laser-isinlari-ornek-3",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Hakan, bir LASER modelinde yarı geçirgen aynayı tam yansıtıcı bir aynayla değiştiriyor. Pompa çalışmayı sürdürüyor ve etkin ortamın içindeki ışık güçleniyor.",
+      "stem": "Bu değişiklikten sonra ne gözlenir?",
+      "options": [
+        "Işın her iki uçtan da çıkar.",
+        "Işık tek renkli olmaktan çıkar, beyaz görünür.",
+        "Pompa durur; ortamda foton kalmaz.",
+        "Ortamdaki ışık yükselir ama LASER ışını dışarı çıkamaz."
+      ],
+      "answerIndex": 3,
+      "solutionSteps": [
+        "İki ayna da tam yansıtıcı olunca fotonlar ortamın içinde gidip gelmeyi sürdürür; uyarılmış ışımayla çoğalırlar.",
+        "Işının dışarı çıkabilmesi için aynalardan birinin ışığın bir kısmını geçirmesi gerekir.",
+        "Tam yansıtıcı aynadan ışık geçmez: LASER ışını dışarı çıkamaz. Işığın rengi etkin ortama bağlıdır; aynadan etkilenmez."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g12-modern-fizigin-laser-isinlari-ornek-4",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Gizem, astronotların Ay yüzeyine bıraktığı yansıtıcılara Dünya'dan LASER ışını gönderildiğini ve geri dönen ışığın süresinden Ay'ın uzaklığının ölçüldüğünü okuyor. Aynı ölçümün güçlü bir projektörle yapılamadığını öğreniyor.",
+      "stem": "Bu ölçümde LASER'in seçilmesinin temel nedeni aşağıdakilerden hangisidir?",
+      "options": [
+        "LASER ışığı boşlukta projektör ışığından daha hızlı yayılır.",
+        "LASER ışını çok az açılır; çok uzakta bile küçük bir alanda toplanır ve yansıyan ışık algılanabilir.",
+        "LASER ışığı Ay'ın yüzeyinde ısıl etkiyle iz bırakır.",
+        "LASER ışığı yer çekiminden etkilenmez; projektör ışığı etkilenir."
+      ],
+      "answerIndex": 1,
+      "solutionSteps": [
+        "Bütün ışıklar boşlukta aynı süratle yayılır; fark sürat değildir.",
+        "Projektör ışığı geniş bir açıyla yayılır; Ay'a varana dek enerjisi çok büyük bir alana dağılır, yansıyan ışık ölçülemeyecek kadar zayıf kalır.",
+        "LASER ışını yönlü ve paraleldir, çok az açılır: yansıtıcıya ulaşan ve geri dönen ışık algılanabilecek kadardır."
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "g12-modern-fizigin-laser-isinlari-ornek-5",
+      "kind": "example",
+      "source": "Özgün",
+      "story": "Seda, bir atomun ışık yaymasının iki yolunu karşılaştırıyor: kendiliğinden ışıma ve uyarılmış ışıma. İki olayda da üst seviyedeki elektron alt seviyeye iniyor.",
+      "stem": "Aşağıdakilerden hangisi yalnızca uyarılmış ışımada görülür?",
+      "options": [
+        "Elektronun üst seviyeden alt seviyeye inmesi",
+        "Salınan fotonun enerjisinin iki seviye arasındaki farka eşit olması",
+        "Salınan fotonun, atoma gelen bir fotonla aynı yönde ve aynı fazda ilerlemesi",
+        "Atomdan bir foton salınması"
+      ],
+      "answerIndex": 2,
+      "solutionSteps": [
+        "İki olayda da elektron alt seviyeye iner ve enerjisi seviye farkına eşit bir foton salınır.",
+        "Kendiliğinden ışımada foton rastgele bir yönde ve zamanda çıkar.",
+        "Uyarılmış ışımada atomu gelen bir foton tetikler; salınan foton gelen fotonla aynı yönde ve aynı fazda ilerler. LASER ışığının eş fazlı ve yönlü olması buradan gelir."
+      ],
+      "difficulty": 3
+    }
+  ]
+}

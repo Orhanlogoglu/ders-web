@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 370" width="900" height="370" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="370" fill="#FFFFFF"/>
+<circle cx="230.0" cy="169.9" r="9.9" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<line x1="230.0" y1="179.8" x2="230.0" y2="214.0" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="230.0" y1="214.0" x2="218.3" y2="250.0" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="230.0" y1="214.0" x2="241.7" y2="250.0" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="230.0" y1="185.2" x2="215.6" y2="214.0" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="230.0" y1="185.2" x2="244.4" y2="214.0" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<text x="230.0" y="330.0" font-size="38" text-anchor="middle" fill="#4A5464">paraşüt kapalı</text>
+<circle cx="620.0" cy="174.9" r="9.9" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<line x1="620.0" y1="184.8" x2="620.0" y2="219.0" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="620.0" y1="219.0" x2="608.3" y2="255.0" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="620.0" y1="219.0" x2="631.7" y2="255.0" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="620.0" y1="190.2" x2="605.6" y2="219.0" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="620.0" y1="190.2" x2="634.4" y2="219.0" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<path d="M 524.0 105 A 96.0 75.0 0 0 1 716.0 105 Z" fill="#F3D9A4" stroke="#151B26" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="524.0" y1="105.0" x2="620.0" y2="193.0" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="581.6" y1="105.0" x2="620.0" y2="193.0" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="658.4" y1="105.0" x2="620.0" y2="193.0" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="716.0" y1="105.0" x2="620.0" y2="193.0" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<text x="620.0" y="330.0" font-size="38" text-anchor="middle" fill="#4A5464">paraşüt açık</text>
+</svg>

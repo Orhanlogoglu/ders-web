@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 440" width="700" height="440" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="700" height="440" fill="#FFFFFF"/>
+<rect x="60" y="24" width="330" height="18" fill="#EFEBE2" stroke="#4A5464" stroke-width="3"/>
+<line x1="70" y1="24" x2="56" y2="8" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="100" y1="24" x2="86" y2="8" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="130" y1="24" x2="116" y2="8" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="160" y1="24" x2="146" y2="8" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="190" y1="24" x2="176" y2="8" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="220" y1="24" x2="206" y2="8" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="250" y1="24" x2="236" y2="8" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="280" y1="24" x2="266" y2="8" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="310" y1="24" x2="296" y2="8" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="340" y1="24" x2="326" y2="8" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="370" y1="24" x2="356" y2="8" stroke="#4A5464" stroke-width="2" stroke-linecap="round"/>
+<line x1="110" y1="42" x2="110" y2="196" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="340" y1="42" x2="340" y2="196" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<circle cx="190" cy="110" r="17" fill="#FFFFFF" stroke="#4A5464" stroke-width="3"/>
+<line x1="179.5" y1="99.5" x2="200.5" y2="120.5" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="179.5" y1="120.5" x2="200.5" y2="99.5" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<circle cx="260" cy="110" r="17" fill="#FFFFFF" stroke="#4A5464" stroke-width="3"/>
+<line x1="249.5" y1="99.5" x2="270.5" y2="120.5" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="249.5" y1="120.5" x2="270.5" y2="99.5" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<circle cx="110" cy="316" r="17" fill="#FFFFFF" stroke="#4A5464" stroke-width="3"/>
+<line x1="99.5" y1="305.5" x2="120.5" y2="326.5" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="99.5" y1="326.5" x2="120.5" y2="305.5" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<circle cx="230" cy="316" r="17" fill="#FFFFFF" stroke="#4A5464" stroke-width="3"/>
+<line x1="219.5" y1="305.5" x2="240.5" y2="326.5" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="219.5" y1="326.5" x2="240.5" y2="305.5" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<circle cx="350" cy="316" r="17" fill="#FFFFFF" stroke="#4A5464" stroke-width="3"/>
+<line x1="339.5" y1="305.5" x2="360.5" y2="326.5" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="339.5" y1="326.5" x2="360.5" y2="305.5" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<rect x="90" y="196" width="270" height="40" fill="#EFEBE2" stroke="#151B26" stroke-width="4"/>
+<text x="225" y="226" font-size="32" text-anchor="middle" fill="#151B26">60 g</text>
+<line x1="170" y1="266" x2="276" y2="266" stroke="#4A5464" stroke-width="4" stroke-linecap="round"/>
+<polygon points="290,266 274,274 274,258" fill="#4A5464" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<line x1="90" y1="372" x2="360" y2="372" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="90" y1="360" x2="90" y2="384" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<line x1="360" y1="360" x2="360" y2="384" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<text x="225" y="414" font-size="40" text-anchor="middle" fill="#4A5464">0,5 m</text>
+<text x="450" y="110" font-size="40" text-anchor="start" fill="#151B26"><tspan font-style="italic">B</tspan> = 0,4 T</text>
+<text x="450" y="176" font-size="40" text-anchor="start" fill="#151B26"><tspan font-style="italic">I</tspan> = 2 A</text>
+</svg>

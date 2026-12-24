@@ -1,0 +1,172 @@
+{
+  "id": "k9-atom-yapisi",
+  "title": "Atomun Yapısı ve Temel Tanecikler",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Atomun Yapısı ve Temel Tanecikler",
+      "subtitle": "Proton, nötron, elektron ve izotop kavramları"
+    },
+    {
+      "type": "imageText",
+      "title": "Atom çekirdeği ve elektron katmanları",
+      "image": "kimya-genel-atom-ve-periyodik.png",
+      "body": "Atomun merkezindeki çekirdekte pozitif yüklü protonlar (p⁺) ve yüksüz nötronlar (n⁰) bulunur; negatif yüklü elektronlar (e⁻) katmanlarda yer alır. Bir elementin kimliğini proton sayısı (atom numarası Z) belirler."
+    },
+    {
+      "type": "formula",
+      "title": "Atom ve kütle numarası",
+      "formula": "Z = p⁺   |   A = p⁺ + n⁰   |   İyon yükü = p⁺ − e⁻",
+      "notes": [
+        "Nötr atomda p⁺ = e⁻.",
+        "İzotopların proton sayıları aynı, nötron sayıları farklıdır."
+      ]
+    },
+    {
+      "type": "quickCheck",
+      "title": "Hızlı yoklama: elektron sayısı",
+      "question": "Proton sayısı 12 olan Mg²⁺ iyonunun kaç elektronu vardır?",
+      "options": [
+        "12",
+        "10",
+        "14",
+        "2"
+      ],
+      "answerIndex": 1,
+      "explanation": "12 − e⁻ = +2 → e⁻ = 10."
+    },
+    {
+      "type": "graph",
+      "title": "Grafik: ilk 5 elementte kütle numarası artışı",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Atom No (Z)",
+        "yLabel": "Kütle No (A)",
+        "series": [
+          {
+            "name": "A",
+            "points": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                3,
+                7
+              ],
+              [
+                4,
+                9
+              ],
+              [
+                5,
+                11
+              ]
+            ]
+          }
+        ],
+        "note": "Proton sayısı arttıkça çekirdek kütlesi yaklaşık 2 kat hızla artar."
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Atom numarası (Z) = proton sayısı.",
+        "Kütle numarası (A) = p⁺ + n⁰.",
+        "İzotop atomların kimyasal özellikleri (nötr iken) aynıdır."
+      ]
+    },
+    {
+      "type": "title",
+      "title": "Yazılı Soruları",
+      "subtitle": "Açık uçlu pekiştirme ve değerlendirme soruları"
+    },
+    {
+      "type": "writtenQuestion",
+      "title": "Yazılı Soru 1",
+      "difficulty": "medium",
+      "question": "Kütle numarası 27, nötron sayısı 14 olan Al³⁺ iyonunun proton ve elektron sayılarını bulunuz.",
+      "image": "kimya-genel-atom-ve-periyodik.png",
+      "solution": [
+        "p⁺ = 27 − 14 = 13.",
+        "13 − e⁻ = +3 → e⁻ = 10."
+      ],
+      "answer": "13 proton, 10 elektron"
+    }
+  ],
+  "questions": [
+    {
+      "id": "k9-atom-yapisi-q1",
+      "kind": "example",
+      "story": "Öğrenci atomun yapısı ve temel tanecikler konusundaki 1. soruyu çözüyor.",
+      "stem": "Nötr atomda hangi iki tanecik sayısı eşittir?",
+      "options": [
+        "Proton ve nötron",
+        "Proton ve elektron",
+        "Nötron ve elektron",
+        "Hepsi"
+      ],
+      "answerIndex": 1,
+      "explanation": "p⁺ = e⁻.",
+      "solutionSteps": [
+        "p⁺ = e⁻."
+      ]
+    },
+    {
+      "id": "k9-atom-yapisi-q2",
+      "kind": "example",
+      "story": "Öğrenci atomun yapısı ve temel tanecikler konusundaki 2. soruyu çözüyor.",
+      "stem": "Atomun kimliğini hangi tanecik belirler?",
+      "options": [
+        "Elektron",
+        "Nötron",
+        "Proton",
+        "Kütle no"
+      ],
+      "answerIndex": 2,
+      "explanation": "Proton sayısı (Z).",
+      "solutionSteps": [
+        "Proton sayısı (Z)."
+      ]
+    },
+    {
+      "id": "k9-atom-yapisi-q3",
+      "kind": "example",
+      "story": "Öğrenci atomun yapısı ve temel tanecikler konusundaki 3. soruyu çözüyor.",
+      "stem": "Z = 8, A = 16 olan oksijenin kaç nötronu vardır?",
+      "options": [
+        "8",
+        "16",
+        "24",
+        "6"
+      ],
+      "answerIndex": 0,
+      "explanation": "16 − 8 = 8.",
+      "solutionSteps": [
+        "16 − 8 = 8."
+      ]
+    },
+    {
+      "id": "k9-atom-yapisi-q4",
+      "kind": "example",
+      "story": "Öğrenci atomun yapısı ve temel tanecikler konusundaki 4. soruyu çözüyor.",
+      "stem": "Cl⁻ iyonu 18 elektrona sahipse proton sayısı kaçtır?",
+      "options": [
+        "17",
+        "18",
+        "19",
+        "16"
+      ],
+      "answerIndex": 0,
+      "explanation": "p⁺ − 18 = −1 → p⁺ = 17.",
+      "solutionSteps": [
+        "p⁺ − 18 = −1 → p⁺ = 17."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="560" fill="#FFFFFF"/>
+<circle cx="450.0" cy="290.0" r="210.0" fill="#EFEBE2" stroke="#151B26" stroke-width="5"/>
+<circle cx="450.0" cy="290.0" r="140.0" fill="none" stroke="#4A5464" stroke-width="3" stroke-dasharray="10 8"/>
+<circle cx="450.0" cy="290.0" r="7.0" fill="#151B26" stroke="#151B26" stroke-width="1"/>
+<text x="472.0" y="276.0" font-size="36" text-anchor="start" fill="#151B26">O</text>
+<line x1="450.0" y1="290.0" x2="240.0" y2="290.0" stroke="#4A5464" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 8"/>
+<text x="380.0" y="274.0" font-size="36" text-anchor="middle" fill="#151B26">1,5 m</text>
+<line x1="450.0" y1="290.0" x2="450.0" y2="430.0" stroke="#4A5464" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 8"/>
+<text x="464.0" y="370.0" font-size="36" text-anchor="start" fill="#151B26">1 m</text>
+<circle cx="450.0" cy="80.0" r="9.0" fill="#151B26" stroke="#151B26" stroke-width="1"/>
+<line x1="450.0" y1="80.0" x2="320.8" y2="80.0" stroke="#CC1F3A" stroke-width="7" stroke-linecap="round"/>
+<polygon points="300.0,80.0 326.0,93.0 326.0,67.0" fill="#CC1F3A" stroke="none" stroke-width="0"/>
+<text x="370.0" y="60.0" font-size="38" text-anchor="middle" fill="#CC1F3A">80 N</text>
+<circle cx="450.0" cy="430.0" r="9.0" fill="#151B26" stroke="#151B26" stroke-width="1"/>
+<line x1="450.0" y1="430.0" x2="350.8" y2="430.0" stroke="#CC1F3A" stroke-width="7" stroke-linecap="round"/>
+<polygon points="330.0,430.0 356.0,443.0 356.0,417.0" fill="#CC1F3A" stroke="none" stroke-width="0"/>
+<text x="500.0" y="470.0" font-size="38" text-anchor="middle" fill="#CC1F3A">40 N</text>
+<circle cx="660.0" cy="290.0" r="9.0" fill="#151B26" stroke="#151B26" stroke-width="1"/>
+<line x1="660.0" y1="290.0" x2="570.8" y2="290.0" stroke="#CC1F3A" stroke-width="7" stroke-linecap="round"/>
+<polygon points="550.0,290.0 576.0,303.0 576.0,277.0" fill="#CC1F3A" stroke="none" stroke-width="0"/>
+<text x="678.0" y="352.0" font-size="38" text-anchor="start" fill="#CC1F3A">100 N</text>
+</svg>

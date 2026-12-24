@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="900" height="320" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="320" fill="#FFFFFF"/>
+<text x="450" y="52" font-size="36" text-anchor="middle" fill="#151B26">Foton enerjisi: 5,0 eV</text>
+<line x1="40.0" y1="86.0" x2="860.0" y2="86.0" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="40.0" y1="70.0" x2="40.0" y2="102.0" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<line x1="860.0" y1="70.0" x2="860.0" y2="102.0" stroke="#151B26" stroke-width="3" stroke-linecap="round"/>
+<rect x="40" y="130" width="705.2" height="100" fill="#CFE3FA" stroke="#151B26" stroke-width="3"/>
+<rect x="745.2" y="130" width="114.8" height="100" fill="#FBE3B4" stroke="#151B26" stroke-width="3"/>
+<text x="392.6" y="196" font-size="36" text-anchor="middle" fill="#151B26"><tspan font-style="italic">W</tspan>₀ = 4,3 eV</text>
+<text x="802.6" y="196" font-size="36" text-anchor="middle" fill="#151B26">?</text>
+<text x="392.6" y="290" font-size="36" text-anchor="middle" fill="#151B26">metalden koparma</text>
+</svg>

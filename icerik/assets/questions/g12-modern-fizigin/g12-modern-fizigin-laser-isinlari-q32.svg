@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" width="1000" height="470" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="1000" height="470" fill="#FFFFFF"/>
+<rect x="20" y="20" width="470" height="430" fill="none" stroke="#151B26" stroke-width="3"/>
+<rect x="510" y="20" width="470" height="430" fill="none" stroke="#151B26" stroke-width="3"/>
+<text x="255" y="70" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">Uygulama</text>
+<text x="745" y="70" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">Özellik</text>
+<line x1="20" y1="95" x2="490" y2="95" stroke="#151B26" stroke-width="3" stroke-linecap="butt"/>
+<line x1="510" y1="95" x2="980" y2="95" stroke="#151B26" stroke-width="3" stroke-linecap="butt"/>
+<text x="60" y="172" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">K</text>
+<text x="95" y="150" font-size="36" text-anchor="start" fill="#151B26">Ay'ın uzaklığının</text>
+<text x="95" y="192" font-size="36" text-anchor="start" fill="#151B26">ölçülmesi</text>
+<text x="550" y="172" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">1</text>
+<text x="585" y="150" font-size="36" text-anchor="start" fill="#151B26">Enerji küçük bir</text>
+<text x="585" y="192" font-size="36" text-anchor="start" fill="#151B26">noktada toplanır</text>
+<text x="60" y="272" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">L</text>
+<text x="95" y="250" font-size="36" text-anchor="start" fill="#151B26">Metal levha</text>
+<text x="95" y="292" font-size="36" text-anchor="start" fill="#151B26">kesme</text>
+<text x="550" y="272" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">2</text>
+<text x="585" y="250" font-size="36" text-anchor="start" fill="#151B26">Tek renkli ve yönlü</text>
+<text x="585" y="292" font-size="36" text-anchor="start" fill="#151B26">ışık lifte az dağılır</text>
+<text x="60" y="372" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">M</text>
+<text x="95" y="350" font-size="36" text-anchor="start" fill="#151B26">Fiber optik</text>
+<text x="95" y="392" font-size="36" text-anchor="start" fill="#151B26">iletişim</text>
+<text x="550" y="372" font-size="36" text-anchor="middle" fill="#151B26" font-weight="700">3</text>
+<text x="585" y="350" font-size="36" text-anchor="start" fill="#151B26">Işın çok az</text>
+<text x="585" y="392" font-size="36" text-anchor="start" fill="#151B26">açılır</text>
+</svg>

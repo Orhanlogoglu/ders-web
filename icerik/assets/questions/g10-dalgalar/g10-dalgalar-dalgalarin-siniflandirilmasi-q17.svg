@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" width="860" height="420" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="860" height="420" fill="#FFFFFF"/>
+<text x="40" y="82" font-size="36" text-anchor="start" fill="#151B26" font-weight="700">I</text>
+<polyline points="220.0,70 236.1,82 252.2,58 268.3,82 284.4,58 300.6,82 316.7,58 332.8,82 348.9,58 365.0,82 381.1,58 397.2,82 413.3,58 429.4,82 445.6,58 461.7,82 477.8,58 493.9,82 510.0,58 526.1,82 542.2,58 558.3,82 574.4,58 590.6,82 606.7,58 622.8,82 638.9,58 655.0,82 671.1,58 687.2,82 703.3,58 719.4,82 735.6,58 751.7,82 767.8,58 783.9,82 800.0,70" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="220" cy="70" r="9" fill="#151B26"/>
+<line x1="220" y1="70" x2="220.0" y2="36.0" stroke="#C8321E" stroke-width="5" stroke-linecap="round"/>
+<polygon points="220,22 227.7,36.0 212.3,36.0" fill="#C8321E"/>
+<line x1="220" y1="70" x2="220.0" y2="104.0" stroke="#C8321E" stroke-width="5" stroke-linecap="round"/>
+<polygon points="220,118 212.3,104.0 227.7,104.0" fill="#C8321E"/>
+<text x="40" y="212" font-size="36" text-anchor="start" fill="#151B26" font-weight="700">II</text>
+<polyline points="220.0,200 236.1,212 252.2,188 268.3,212 284.4,188 300.6,212 316.7,188 332.8,212 348.9,188 365.0,212 381.1,188 397.2,212 413.3,188 429.4,212 445.6,188 461.7,212 477.8,188 493.9,212 510.0,188 526.1,212 542.2,188 558.3,212 574.4,188 590.6,212 606.7,188 622.8,212 638.9,188 655.0,212 671.1,188 687.2,212 703.3,188 719.4,212 735.6,188 751.7,212 767.8,188 783.9,212 800.0,200" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="220" cy="200" r="9" fill="#151B26"/>
+<line x1="220" y1="200" x2="174.0" y2="200.0" stroke="#C8321E" stroke-width="5" stroke-linecap="round"/>
+<polygon points="160,200 174.0,192.3 174.0,207.7" fill="#C8321E"/>
+<line x1="220" y1="200" x2="266.0" y2="200.0" stroke="#C8321E" stroke-width="5" stroke-linecap="round"/>
+<polygon points="280,200 266.0,207.7 266.0,192.3" fill="#C8321E"/>
+<text x="40" y="342" font-size="36" text-anchor="start" fill="#151B26" font-weight="700">III</text>
+<polyline points="220.0,330 236.1,342 252.2,318 268.3,342 284.4,318 300.6,342 316.7,318 332.8,342 348.9,318 365.0,342 381.1,318 397.2,342 413.3,318 429.4,342 445.6,318 461.7,342 477.8,318 493.9,342 510.0,318 526.1,342 542.2,318 558.3,342 574.4,318 590.6,342 606.7,318 622.8,342 638.9,318 655.0,342 671.1,318 687.2,342 703.3,318 719.4,342 735.6,318 751.7,342 767.8,318 783.9,342 800.0,330" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="220" cy="330" r="9" fill="#151B26"/>
+<line x1="220" y1="330" x2="220.0" y2="296.0" stroke="#C8321E" stroke-width="5" stroke-linecap="round"/>
+<polygon points="220,282 227.7,296.0 212.3,296.0" fill="#C8321E"/>
+<line x1="220" y1="330" x2="220.0" y2="364.0" stroke="#C8321E" stroke-width="5" stroke-linecap="round"/>
+<polygon points="220,378 212.3,364.0 227.7,364.0" fill="#C8321E"/>
+</svg>

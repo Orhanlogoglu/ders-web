@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="120 100 460 400" width="460" height="400" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="120" y="100" width="460" height="400" fill="#FFFFFF"/>
+<line x1="350" y1="300" x2="350" y2="150" stroke="#4A5464" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 8"/>
+<line x1="200" y1="300" x2="350" y2="150" stroke="#4A5464" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 8"/>
+<line x1="500" y1="300" x2="350" y2="150" stroke="#4A5464" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 8"/>
+<circle cx="200" cy="300" r="30" fill="#FFFFFF" stroke="#151B26" stroke-width="5"/>
+<circle cx="200" cy="300" r="8.4" fill="#151B26"/>
+<circle cx="500" cy="300" r="30" fill="#FFFFFF" stroke="#151B26" stroke-width="5"/>
+<line x1="482" y1="282" x2="518" y2="318" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="482" y1="318" x2="518" y2="282" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<circle cx="350" cy="150" r="9" fill="#151B26"/>
+<text x="380" y="144" font-size="40" text-anchor="start" fill="#151B26" font-weight="bold">P</text><text x="200" y="378" font-size="36" text-anchor="middle" fill="#151B26">K (6 A)</text><text x="500" y="378" font-size="36" text-anchor="middle" fill="#151B26">L (6 A)</text><line x1="200" y1="432" x2="350" y2="432" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="200" y1="420" x2="200" y2="444" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<line x1="350" y1="420" x2="350" y2="444" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<text x="275" y="474" font-size="40" text-anchor="middle" fill="#4A5464"><tspan font-style="italic">d</tspan></text><line x1="350" y1="432" x2="500" y2="432" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="350" y1="420" x2="350" y2="444" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<line x1="500" y1="420" x2="500" y2="444" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<text x="425" y="474" font-size="40" text-anchor="middle" fill="#4A5464"><tspan font-style="italic">d</tspan></text><line x1="350" y1="150" x2="350" y2="300" stroke="#4A5464" stroke-width="3" stroke-linecap="round"/>
+<line x1="338" y1="150" x2="362" y2="150" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<line x1="338" y1="300" x2="362" y2="300" stroke="#4A5464" stroke-width="3" stroke-linecap="butt"/>
+<text x="364" y="239" font-size="40" text-anchor="start" fill="#4A5464"><tspan font-style="italic">d</tspan></text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="420" fill="#FFFFFF"/>
+<line x1="220.0" y1="40.0" x2="480.0" y2="40.0" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<line x1="350.0" y1="40.0" x2="350.0" y2="330.0" stroke="#4A5464" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="10 9"/>
+<line x1="350.0" y1="40.0" x2="530.0" y2="300.0" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<ellipse cx="350" cy="300" rx="180" ry="40" fill="none" stroke="#4A5464" stroke-width="3" stroke-dasharray="10 9"/>
+<circle cx="530.0" cy="300.0" r="22" fill="#F3D9A4" stroke="#151B26" stroke-width="3"/>
+<path d="M 350 130 A 90 90 0 0 0 401 114" fill="none" stroke="#151B26" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="386.0" y="176.0" font-size="40" text-anchor="middle" fill="#151B26"><tspan font-style="italic">θ</tspan></text>
+</svg>

@@ -1,0 +1,195 @@
+{
+  "konu": "g12-enerji-enerjinin-korunumu",
+  "sorular": [
+    {
+      "id": "g12-enerji-enerjinin-korunumu-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:mekanik-enerjinin-korunumu"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.12.2.5"
+      ],
+      "verified": true,
+      "stem": "3 kg'lık bir cisim sürtünmesiz rampada 5 m yükseklikten bırakılıyor, sonra yatay pürüzlü yolda 15 m gidip duruyor. (*g* = 10 m/s²) (a) Rampanın altındaki hızı bulun. (b) Yatay yoldaki sürtünme kuvvetini bulun. (c) Enerji dönüşümlerini sırayla yazın.",
+      "ornekYanit": "(a) *v*² = 2 · 10 · 5 = 100, *v* = 10 m/s. (b) 3 · 10 · 5 = 150 J = *f* · 15, *f* = 10 N. (c) Çekim potansiyel → kinetik → ısı.",
+      "puanlama": [
+        {
+          "olcut": "Hızı 10 m/s bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Sürtünme kuvvetini 10 N bulur.",
+          "puan": 2
+        },
+        {
+          "olcut": "Dönüşümleri sırayla yazar.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "3*10*5/15",
+        "expected": 10
+      }
+    },
+    {
+      "id": "g12-enerji-enerjinin-korunumu-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:mekanik-enerjinin-korunumu"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.12.2.5"
+      ],
+      "verified": true,
+      "stem": "Kütlesi 0,2 kg olan top 10 m/s hızla düşey yukarı atılıyor ve 4 m yükseliyor. (*g* = 10 m/s²) (a) Hava direnci olmasaydı kaç m yükselirdi? (b) Çıkışta kaç J ısıya dönüşmüştür? (c) Ortalama hava direncini bulun.",
+      "ornekYanit": "(a) *h* = 100 / 20 = 5 m. (b) ½ · 0,2 · 100 = 10 J; 0,2 · 10 · 4 = 8 J; ısı 2 J. (c) *f* = 2 / 4 = 0,5 N.",
+      "puanlama": [
+        {
+          "olcut": "Yüksekliği 5 m bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Isıyı 2 J bulur.",
+          "puan": 2
+        },
+        {
+          "olcut": "Hava direncini 0,5 N bulur.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "(10-8)/4",
+        "expected": 0.5
+      }
+    },
+    {
+      "id": "g12-enerji-enerjinin-korunumu-au3",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:enerji-donusumleri"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.12.2.5"
+      ],
+      "verified": true,
+      "stem": "Bir rüzgâr türbininin rüzgârdan evdeki lambaya kadar olan enerji dönüşümlerini yazın. Rüzgârdaki enerjinin tamamının neden ışığa dönüşmediğini enerjinin korunumuyla açıklayın.",
+      "ornekYanit": "Rüzgârın kinetik enerjisi → pervanenin kinetik enerjisi → elektrik enerjisi → ışık ve ısı. Rüzgârın bir kısmı pervaneden geçip gider; millerde, tellerde ve lambada enerjinin bir kısmı ısıya dönüşür. Toplam enerji değişmez.",
+      "puanlama": [
+        {
+          "olcut": "Dönüşüm sırasını yazar.",
+          "puan": 2
+        },
+        {
+          "olcut": "Isıya dönüşümü belirtir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Toplam enerjinin korunduğunu yazar.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g12-enerji-enerjinin-korunumu-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g12-enerji-enerjinin-korunumu-dy1",
+        "alt:mekanik-enerjinin-korunumu"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.12.2.5"
+      ],
+      "verified": true,
+      "story": "Bir çocuk sürtünmesiz sayılan bir kaydıraktan durgun hâlden kayıyor.",
+      "ifadeler": [
+        {
+          "ifade": "Kayarken potansiyel enerjisi azalır, kinetik enerjisi artar.",
+          "dogru": true,
+          "gerekce": "Yükseklik azalır, hız artar."
+        },
+        {
+          "ifade": "Alttaki hızı kütlesine bağlıdır.",
+          "dogru": false,
+          "gerekce": "*v*² = 2·*g*·*h*; kütle sadeleşir."
+        },
+        {
+          "ifade": "Mekanik enerjisi hareket boyunca değişmez.",
+          "dogru": true,
+          "gerekce": "Sürtünme olmadığından ısıya dönüşüm yoktur."
+        }
+      ]
+    },
+    {
+      "id": "g12-enerji-enerjinin-korunumu-dy2",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g12-enerji-enerjinin-korunumu-dy2",
+        "alt:mekanik-enerjinin-korunumu"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.12.2.5"
+      ],
+      "verified": true,
+      "story": "Aynı yükseklikten başlayan iki sürtünmesiz raydan biri dik, öteki yatıktır. Özdeş iki bilye rayların tepesinden aynı anda bırakılıyor.",
+      "ifadeler": [
+        {
+          "ifade": "Bilyelerin alttaki hızlarının büyüklükleri eşittir.",
+          "dogru": true,
+          "gerekce": "Hız yalnızca yükseklik farkına bağlıdır."
+        },
+        {
+          "ifade": "Bilyeler alta aynı anda ulaşır.",
+          "dogru": false,
+          "gerekce": "Dik rayda ivme büyük, yol kısadır; süre daha kısadır."
+        },
+        {
+          "ifade": "Yer çekiminin yaptığı işler eşittir.",
+          "dogru": true,
+          "gerekce": "İş *m*·*g*·*h*'dir, yola bağlı değildir."
+        }
+      ]
+    },
+    {
+      "id": "g12-enerji-enerjinin-korunumu-dy3",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g12-enerji-enerjinin-korunumu-dy3",
+        "alt:enerji-donusumleri"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.12.2.5"
+      ],
+      "verified": true,
+      "story": "Bir evde elektrikli ısıtıcı, LED lamba ve vantilatör çalışıyor. Aletler şebekeden elektrik enerjisi alıyor.",
+      "ifadeler": [
+        {
+          "ifade": "Isıtıcı elektrik enerjisini ısıya dönüştürür.",
+          "dogru": true,
+          "gerekce": "Rezistans telinden geçen akım teli ısıtır."
+        },
+        {
+          "ifade": "Vantilatör elektrik enerjisinin tamamını hareket enerjisine dönüştürür.",
+          "dogru": false,
+          "gerekce": "Motorun bir kısmı ısınır; enerjinin bir bölümü ısıya dönüşür."
+        },
+        {
+          "ifade": "Aletlerin aldığı toplam enerji, dönüştüğü enerjilerin toplamına eşittir.",
+          "dogru": true,
+          "gerekce": "Enerji korunur."
+        }
+      ]
+    }
+  ]
+}

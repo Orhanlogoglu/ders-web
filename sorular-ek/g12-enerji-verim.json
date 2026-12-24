@@ -1,0 +1,195 @@
+{
+  "konu": "g12-enerji-verim",
+  "sorular": [
+    {
+      "id": "g12-enerji-verim-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:verimin-hesaplanmasi"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.12.2.6"
+      ],
+      "verified": true,
+      "stem": "Bir asansör motoru 400 kg'lık kabini 15 m yukarı çıkarırken 80 000 J elektrik enerjisi kullanıyor. (*g* = 10 m/s²) (a) Kabinin kazandığı enerjiyi, (b) verimi, (c) ısıya dönüşen enerjiyi bulun.",
+      "ornekYanit": "(a) 400 · 10 · 15 = 60 000 J. (b) 60 000 / 80 000 = %75. (c) 80 000 − 60 000 = 20 000 J.",
+      "puanlama": [
+        {
+          "olcut": "Kazanılan enerjiyi 60 000 J bulur.",
+          "puan": 2
+        },
+        {
+          "olcut": "Verimi %75 bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Isıyı 20 000 J bulur.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "60000/80000*100",
+        "expected": 75
+      }
+    },
+    {
+      "id": "g12-enerji-verim-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:verimin-hesaplanmasi"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.12.2.6"
+      ],
+      "verified": true,
+      "stem": "Bir evde 60 W'lık akkor lamba ile aynı ışığı veren 9 W'lık LED lamba kullanılıyor. Lambalar günde 5 saat açık kalıyor. (a) Bir ayda (30 gün) sağlanan enerji tasarrufunu kWh olarak bulun. (b) Hangi lambanın ışık verimi daha büyüktür, neden?",
+      "ornekYanit": "(a) Fark 60 − 9 = 51 W = 0,051 kW; 0,051 · 5 · 30 = 7,65 kWh. (b) LED'in; aynı ışığı daha az elektrik enerjisiyle verir, akkor lambada enerjinin çoğu ısıya dönüşür.",
+      "puanlama": [
+        {
+          "olcut": "Güç farkını 51 W bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Tasarrufu 7,65 kWh bulur.",
+          "puan": 2
+        },
+        {
+          "olcut": "LED'in verimli olduğunu gerekçesiyle yazar.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "0.051*5*30",
+        "expected": 7.65
+      }
+    },
+    {
+      "id": "g12-enerji-verim-au3",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:verim-kavrami"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.12.2.6"
+      ],
+      "verified": true,
+      "stem": "\"Bu motorun verimi %110'dur\" diyen bir reklamı enerjinin korunumuna göre değerlendirin.",
+      "ornekYanit": "Verim %100'den büyük olsaydı motor, aldığından fazla enerji vermiş olurdu. Enerji yoktan var olamayacağından bu olanaksızdır. Gerçek motorlarda enerjinin bir kısmı ısıya dönüşür, verim %100'ün altındadır.",
+      "puanlama": [
+        {
+          "olcut": "Bir makineden alınan enerjinin ona verilen enerjiyi aşamayacağını yazar.",
+          "puan": 2
+        },
+        {
+          "olcut": "Enerjinin yoktan var olmadığını belirtir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Gerçek motorlarda ısıya dönüşümü belirtir.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g12-enerji-verim-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g12-enerji-verim-dy1",
+        "alt:verim-kavrami"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.12.2.6"
+      ],
+      "verified": true,
+      "story": "Bir motora saniyede 1000 J elektrik enerjisi veriliyor. Motor saniyede 700 J mekanik iş yapıyor.",
+      "ifadeler": [
+        {
+          "ifade": "Motorun verimi %70'tir.",
+          "dogru": true,
+          "gerekce": "700 / 1000 = 0,7."
+        },
+        {
+          "ifade": "Saniyede 300 J enerji yok olur.",
+          "dogru": false,
+          "gerekce": "300 J ısıya (ve sese) dönüşür; yok olmaz."
+        },
+        {
+          "ifade": "Motor 10 s'de 7000 J mekanik iş yapar.",
+          "dogru": true,
+          "gerekce": "700 · 10 = 7000 J."
+        }
+      ]
+    },
+    {
+      "id": "g12-enerji-verim-dy2",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g12-enerji-verim-dy2",
+        "alt:verimin-hesaplanmasi"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.12.2.6"
+      ],
+      "verified": true,
+      "story": "Bir yük, önce elle doğrudan, sonra gerçek bir hareketli makarayla aynı yüksekliğe çıkarılıyor.",
+      "ifadeler": [
+        {
+          "ifade": "Makara, gereken kuvveti azaltabilir.",
+          "dogru": true,
+          "gerekce": "Yük iki ip kolu tarafından taşınır."
+        },
+        {
+          "ifade": "Makarayla yapılan toplam iş, doğrudan yapılan işten küçüktür.",
+          "dogru": false,
+          "gerekce": "Sürtünme ve makaranın ağırlığı yüzünden biraz daha büyüktür."
+        },
+        {
+          "ifade": "Yükün kazandığı potansiyel enerji iki durumda da aynıdır.",
+          "dogru": true,
+          "gerekce": "*m*·*g*·*h* aynıdır."
+        }
+      ]
+    },
+    {
+      "id": "g12-enerji-verim-dy3",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g12-enerji-verim-dy3",
+        "alt:verimin-hesaplanmasi"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.12.2.6"
+      ],
+      "verified": true,
+      "story": "Verimi %90 olan bir jeneratör, verimi %40 olan bir türbine bağlıdır. Türbin aldığı enerjiyi mekanik enerjiye çevirip jeneratöre aktarıyor.",
+      "ifadeler": [
+        {
+          "ifade": "İkisinin birlikte verimi %36'dır.",
+          "dogru": true,
+          "gerekce": "0,9 · 0,4 = 0,36."
+        },
+        {
+          "ifade": "Birlikte verim, verimlerin ortalaması olan %65'tir.",
+          "dogru": false,
+          "gerekce": "Verimler ortalanmaz, çarpılır."
+        },
+        {
+          "ifade": "Türbinin verimi artırılırsa toplam verim de artar.",
+          "dogru": true,
+          "gerekce": "Çarpanlardan biri büyür."
+        }
+      ]
+    }
+  ]
+}

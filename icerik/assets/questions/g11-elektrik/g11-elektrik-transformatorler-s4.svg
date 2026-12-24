@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="300" fill="#FFFFFF"/>
+<line x1="404" y1="70" x2="404" y2="210" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<line x1="416" y1="70" x2="416" y2="210" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<path d="M348,80 A12,12 0 0 0 348,104 A12,12 0 0 0 348,128 A12,12 0 0 0 348,152 A12,12 0 0 0 348,176 A12,12 0 0 0 348,200" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M472,128 A12,12 0 0 1 472,152" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="200" cy="140" r="34" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<path d="M181.3,140 C190.5,115.5 195.9,115.5 200,140 S209.5,164.5 218.7,140" fill="none" stroke="#151B26" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="156" y="153" font-size="38" text-anchor="end" fill="#151B26"><tspan>60 V</tspan></text>
+<path d="M200,106 L200,34 L348,34 L348,80" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M200,174 L200,246 L348,246 L348,200" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M472,128 L472,34 L690,34 L690,106" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="690" cy="140" r="34" fill="#FFFFFF" stroke="#151B26" stroke-width="4"/>
+<line x1="665.962" y1="115.962" x2="714.038" y2="164.038" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<line x1="665.962" y1="164.038" x2="714.038" y2="115.962" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<path d="M690,174 L690,246 L472,246 L472,152" fill="none" stroke="#151B26" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="740" y="136" font-size="36" text-anchor="start" fill="#151B26"><tspan>12 V</tspan></text>
+<text x="740" y="178" font-size="36" text-anchor="start" fill="#151B26"><tspan>24 W</tspan></text>
+<text x="396" y="290" font-size="36" text-anchor="end" fill="#151B26"><tspan>N₁ = 500</tspan></text>
+<text x="424" y="290" font-size="36" text-anchor="start" fill="#151B26"><tspan>N₂ = 100</tspan></text>
+</svg>

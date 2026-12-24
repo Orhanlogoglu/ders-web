@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="500" fill="#FFFFFF"/>
+<rect x="0" y="0" width="900" height="265" fill="#D3E6F7"/>
+<rect x="0" y="265" width="900" height="235" fill="#FFFFFF"/>
+<line x1="0" y1="265" x2="900" y2="265" stroke="#4F7FAF" stroke-width="3"/>
+<line x1="450.0" y1="50" x2="450.0" y2="480" stroke="#4A5464" stroke-width="2.5" stroke-dasharray="10 8"/>
+<line x1="350.0" y1="91.8" x2="450.0" y2="265.0" stroke="#CC1F3A" stroke-width="4" stroke-linecap="round"/><polygon points="412.0,199.2 389.3,179.9 406.7,169.9" fill="#CC1F3A"/>
+<path d="M450.0,180 A85,85 0 0 0 407.5,191.4" fill="none" stroke="#4A5464" stroke-width="2.5"/>
+<text x="363.7" y="196.5" font-size="34" text-anchor="end" fill="#151B26" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round" paint-order="stroke">30°</text>
+<text x="20.0" y="235.0" font-size="34" text-anchor="start" fill="#151B26" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round" paint-order="stroke">ortam (n = 2)</text>
+<text x="20.0" y="320.0" font-size="34" text-anchor="start" fill="#151B26" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round" paint-order="stroke">hava (n = 1)</text>
+</svg>
