@@ -482,6 +482,20 @@
     },
     {
       "type": "steps",
+      "title": "Oyun: jeneratörü ayarla",
+      "lead": "Önce hesaplayın ya da tahmin edin, sonra sürükleyip deneyin.",
+      "steps": [
+        "**Konum:** Çerçeveyi, istenen anlık gerilimi verecek açıya getirin.",
+        "**Dönme hızı:** Tepe gerilimi istenen değerde olsun; grafikler üst üste gelsin."
+      ],
+      "webSim": {
+        "simulation": "generatorGame",
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
       "title": "Dönen çerçeve ve alternatif akım",
       "steps": [
         "**Düzenek:** Düzgün manyetik alanda bir tel çerçeve, alana dik bir eksen etrafında sabit hızla döndürülür.",
@@ -541,20 +555,6 @@
         "**Akı sıfırken:** *θ* = 90°; akı en hızlı değişir, gerilim en büyüktür.",
         "**En büyük gerilim:** *ε*ₑₙ = *N*·*B*·*A*·*ω*. Hızlı dönüş hem tepe değerini hem frekansı artırır."
       ],
-      "beyondProgram": true
-    },
-    {
-      "type": "steps",
-      "title": "Oyun: jeneratörü ayarla",
-      "lead": "Önce hesaplayın ya da tahmin edin, sonra sürükleyip deneyin.",
-      "steps": [
-        "**Konum:** Çerçeveyi, istenen anlık gerilimi verecek açıya getirin.",
-        "**Dönme hızı:** Tepe gerilimi istenen değerde olsun; grafikler üst üste gelsin."
-      ],
-      "webSim": {
-        "simulation": "generatorGame",
-        "start": {}
-      },
       "beyondProgram": true
     },
     {

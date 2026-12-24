@@ -1,0 +1,15 @@
+// `groundSplit` (10. sınıf Topraklamanın Önemi: kaçak akımın toprak hattı ve insan arasında paylaşımı; web'e özel, 2026-12-24).
+import { TC, saydam, evre, kalem, ok, disk, sinirla, alfaRenk } from "../anim/teknikCizim.js";
+import { arka, yazi } from "./_manyetikKuvvet.js";
+import { kutucuk, dolu, cember, insan } from "./_enerjiMavi.js";
+import { grafik, ond } from "./_yol.js";
+import { DR, hat, direnc, olcer, yukler } from "./_devre.js";
+import { m, satir, toprak, makine, yildirim } from "./_guvenlik.js";
+export const fazlar = [{ name: "iyi", duration: 9 }, { name: "kotu", duration: 8 }, { name: "grafik", duration: 8 }];
+export function ciz(ctx, w, h, kare, b, ortam) {
+  const f = kare.faz, p = kare.oynayanIlerleme, e = (x, y) => evre(p, x, y); arka(ctx, w, h, kare, ortam);
+  if (f === "grafik") { const F = (R) => { const P = R * 1100 / (R + 1100); return 220 / (99 + P) * P / 1100 * 1000; }, R = 100 * e(0.08, 0.7), A = grafik(ctx, { x: 74, y: 76, w: 262, h: 236 }, { x: [0, 100], y: [0, 120], xs: [20, 40, 60, 80, 100], ys: [30, 60, 90], yAd: "insandan geçen (mA)", xAd: "*R* (Ω)", renk: DR.akim }); kalem(ctx, [[74, A.Y(50)], [336, A.Y(50)]], TC.kuvvet, 2, { kesik: [8, 6] }); yazi(ctx, "50 mA", 330, A.Y(50) + 16, { hiza: "right", boyut: 16, ag: 700, renk: TC.kuvvet }); A.egri(F, 0, Math.max(R, 0.5), DR.akim, 3.4); A.nokta(R, F(R), TC.konum, 6); if (R >= 50) A.nokta(50, F(50), TC.kuvvet, 5); satir(ctx, e, [["Toprak hattının", DR.direnc, 0], ["direnci büyüdükçe", DR.direnc, 0], ["insandan geçen", DR.akim, 1], ["akım da büyür.", DR.akim, 1], ["1 Ω: 2 mA", TC.konum, 3], ["50 Ω: 65 mA", TC.kuvvet, 4], ["Hat hiç yoksa 180 mA", TC.kuvvet, 5]], 368); return; }
+  const Q = f === "kotu"; toprak(ctx, 20, 356, 320); makine(ctx, 104, 176, 94, 118, TC.cizgi); hat(ctx, [26, 90], [26, 188], [], DR.volt); hat(ctx, [26, 188], [104, 188], [[39, 22]], DR.volt); direnc(ctx, 65, 188, { b: 22, renk: TC.kuvvet, ad: "99 Ω" }); yazi(ctx, "faz 220 V", 26, 70, { renk: DR.volt, ag: 700 }); hat(ctx, [126, 294], [126, 352], [[29, 15]], TC.konum, 5); direnc(ctx, 126, 323, { dik: true, b: 15, renk: TC.konum, ad: Q ? "50 Ω" : "1 Ω", adYer: [-16, -14] }); kalem(ctx, [[108, 352], [144, 352]], TC.konum, 5); insan(ctx, 296, 318, { s: 2.1, yon: -1, el: [200, 214], renk: Q ? TC.kuvvet : TC.cizgi }); yazi(ctx, "1100 Ω", 296, 180, { hiza: "center", renk: DR.direnc, ag: 700, boyut: 16 });
+  yukler(ctx, [[26, 95], [26, 188], [104, 188], [126, 200], [126, 350]], (Q ? 1.6 : 2.4) * p, Q ? 14 : 20, TC.ivme, 4); yukler(ctx, [[198, 214], [250, 212], [296, 210], [296, 266], [310, 290], [322, 318]], (Q ? 1 : 0.15) * p, Q ? 6 : 1, TC.kuvvet, 3.8);
+  satir(ctx, e, Q ? [["Hat paslı, 50 Ω:", DR.direnc, 0], ["paralel kısım ≈ 48 Ω", DR.direnc, 1], ["220 / 147 ≈ 1,5 A", DR.akim, 2], ["Gövde ≈ 72 V", DR.volt, 3], ["İnsan: 72 / 1100", DR.akim, 4], ["≈ 65 mA: tehlikeli!", TC.kuvvet, 4]] : [["Hat ve insan paralel:", 0, 0], ["1 Ω ile 1100 Ω ≈ 1 Ω", DR.direnc, 1], ["220 / 100 = 2,2 A", DR.akim, 2], ["Gövde: 2,2 · 1 = 2,2 V", DR.volt, 3], ["İnsan: 2,2 / 1100", DR.akim, 4], ["= 2 mA", DR.akim, 4], ["Kaçağı röle de keser.", TC.konum, 5]], 368);
+}

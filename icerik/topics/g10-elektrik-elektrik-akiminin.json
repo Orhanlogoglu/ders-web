@@ -11,19 +11,6 @@
     },
     {
       "type": "steps",
-      "title": "Tartışalım",
-      "steps": [
-        "Elektrik kullanırken hangi tehlikelerle karşılaşabiliriz?",
-        "Elektrik çarpmasında tehlikenin boyutunu potansiyel fark mı, akım mı belirler?",
-        "İnsan vücudunun direnci kuru, ıslak ya da terliyken kaç ohmdur?",
-        "Tesisattaki kablolar tutuşabilir mi? Buna karşı ne yapılır?",
-        "Banyo gibi ıslak yerlerde elektrik kullanmanın tehlikesi farklı mıdır?"
-      ],
-      "lead": "Evde, okulda, sokakta her gün elektrik kullanıyoruz. Grubunuzla tartışın:",
-      "leadKind": "prompt"
-    },
-    {
-      "type": "steps",
       "title": "Hatırlayalım: Ohm Yasası ve paralel bağlama",
       "recallFrom": [
         "g10-elektrik-ohm-yasasi",
@@ -37,23 +24,30 @@
     },
     {
       "type": "steps",
-      "title": "Bilgi toplama planı",
-      "steps": [
-        "**Kaynak seç:** Genel ağ, kütüphane, dergiler, uzmanlar (elektrik mühendisi, elektrikçi).",
-        "**Bilgi bul:** Her soru için en az iki kaynaktan bilgi bulun.",
-        "**Doğrula:** Kaynakları karşılaştırın; resmî kurumları ve bilimsel yayınları tercih edin.",
-        "**Kaydet:** Bilgiyi, kaynağını ve tarihini not edin; sunumda kullanın."
-      ]
-    },
-    {
-      "type": "steps",
       "title": "Tehlikeyi vücuttan geçen akım belirler",
       "steps": [
-        "**Yaklaşık 1 mA:** Hafif bir karıncalanma hissedilir.",
-        "**Yaklaşık 6–30 mA:** Acı verir; kaslar kasılır, kişi tuttuğu teli bırakamayabilir.",
-        "**Yaklaşık 50–150 mA:** Şiddetli acı ve kas kasılması; solunum durabilir, ölüm olabilir.",
-        "**Not:** Değerler kişiye, akımın vücuttaki yoluna ve temas süresine göre değişir (kaynak: NIOSH)."
-      ]
+        "Kuru derinin direnci büyüktür: 220 V'ta yaklaşık 2,2 mA geçer.",
+        "Islak ya da terli deride direnç 100 kat küçülür, akım 100 kat büyür.",
+        "Yaklaşık 50 mA ve üstü ölümcül olabilir (sınırlar: NIOSH)."
+      ],
+      "webScene": {
+        "scene": "bodyCurrent",
+        "beats": [
+          {
+            "phase": "kuru",
+            "caption": "Kuru derinin direnci büyüktür: 220 V'ta yaklaşık 2,2 mA geçer."
+          },
+          {
+            "phase": "islak",
+            "caption": "Islak ya da terli deride direnç 100 kat küçülür, akım 100 kat büyür."
+          },
+          {
+            "phase": "etki",
+            "caption": "Yaklaşık 50 mA ve üstü ölümcül olabilir (sınırlar: NIOSH)."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "formula",
@@ -68,69 +62,85 @@
     },
     {
       "type": "steps",
-      "title": "Vücudun direnci",
-      "lead": "Vücuttan geçen akım: *I* = *V* / *R*. Deri ıslanınca *R* ne olur?",
+      "title": "Teldeki kuş neden çarpılmaz?",
       "steps": [
-        "Kuru deri yaklaşık 100 000 Ω; ıslak deri yaklaşık 1000 Ω, yani 100 kat küçük.",
-        "Ter tuzlu sudur: terli derinin direnci ıslak deriye yaklaşır.",
-        "220 V'ta kuru elle 220 V / 100 000 Ω = 2,2 mA; ıslak elle 220 V / 1000 Ω = 220 mA.",
-        "Islak elle prize dokunmak ölümcül olabilir; banyoda cihazları sudan uzak tutmak bu yüzden önemlidir."
-      ]
-    },
-    {
-      "type": "animation",
-      "title": "Islak deri, kuru deri ve 30 mA sınırı",
-      "scene": "wetDrySkinSafety",
-      "beats": [
-        {
-          "phase": "setup",
-          "caption": "Kuru deri (~100 kΩ) yüksek, ıslak deri (~1 kΩ) 100 kat küçük dirençlidir."
-        },
-        {
-          "phase": "toTrip",
-          "caption": "Islak deride yalnızca 30 V bile 30 mA'e ulaşır: kaçak akım rölesi devreyi keser!"
-        },
-        {
-          "phase": "toMains",
-          "caption": "220 V şebekede kuru deriden 2,2 mA geçerken ıslak deride 220 mA'e fırlar."
-        }
+        "Kuşun iki ayağı aynı teldedir: arada gerilim yok, akım da yok.",
+        "Yerdeki kişi tele değerse vücudu tel ile toprak arasında köprü olur.",
+        "Kopup yere düşen telin çevresinde iki ayak arasında gerilim oluşur: adım gerilimi."
       ],
-      "start": {}
-    },
-    {
-      "type": "quickCheck",
-      "title": "Düşündüren soru: aynı gerilim, farklı tehlike",
-      "question": "Aynı 36 V kaynağa kuru elle dokunan kişi neredeyse hiçbir şey hissetmezken ıslak elle dokunan kişi neden ciddi tehlike yaşar?",
-      "options": [
-        "Su kaynağın gerilimini 220 V'a yükseltir.",
-        "Islak deride akım yönü tersine döner.",
-        "Kuru deri elektriği tamamen yalıtır, hiç akım geçirmez.",
-        "Islak derinin direnci çok düştüğü için *I* = *V* / *R* gereği vücuttan geçen akım tehlike sınırını aşar."
-      ],
-      "answerIndex": 3,
-      "explanation": "Çarpılma şiddetini vücuttan geçen akım belirler. Islak deride direnç ~100 kat düştüğünden 36 V bile ~36 mA tehlikeli akım doğurur."
+      "webScene": {
+        "scene": "birdOnWire",
+        "beats": [
+          {
+            "phase": "kus",
+            "caption": "Kuşun iki ayağı aynı teldedir: arada gerilim yok, akım da yok."
+          },
+          {
+            "phase": "yer",
+            "caption": "Yerdeki kişi tele değerse vücudu tel ile toprak arasında köprü olur."
+          },
+          {
+            "phase": "adim",
+            "caption": "Kopup yere düşen telin çevresinde iki ayak arasında gerilim oluşur: adım gerilimi."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
     },
     {
       "type": "steps",
-      "title": "Kablolar neden tutuşur?",
+      "title": "Çoklu prizde aşırı yük",
       "steps": [
-        "Akım geçen tel ısınır; akım büyüdükçe ısınma hızla artar.",
-        "Aynı prize çok sayıda cihaz bağlamak (aşırı yük) kablodan geçen akımı büyütür.",
-        "Yalıtımı bozulmuş kablolarda kısa devre olabilir: çok büyük akım, kıvılcım, yangın.",
-        "Önlem: sigorta, belirli bir akımın üzerinde devreyi keser; kabloların aşırı ısınmasını önler."
-      ]
+        "Prizin kablosundan yalnız ısıtıcının akımı geçer: 9 A.",
+        "Ütü de takılınca akımlar toplanır: 18 A, prizin sınırı 16 A aşılır.",
+        "Sigorta devreyi açar; kablonun aşırı ısınmasını önler."
+      ],
+      "webScene": {
+        "scene": "plugOverload",
+        "beats": [
+          {
+            "phase": "tek",
+            "caption": "Prizin kablosundan yalnız ısıtıcının akımı geçer: 9 A."
+          },
+          {
+            "phase": "iki",
+            "caption": "Ütü de takılınca akımlar toplanır: 18 A, prizin sınırı 16 A aşılır."
+          },
+          {
+            "phase": "sigorta",
+            "caption": "Sigorta devreyi açar; kablonun aşırı ısınmasını önler."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
-      "title": "Örnek: çoklu priz",
-      "lead": "16 A'lik bir çoklu prize 9 A çeken su ısıtıcısı ve 9 A çeken ütü aynı anda takılıyor.",
+      "title": "Sigorta kabloyu, röle insanı korur",
       "steps": [
-        "Cihazlar paralel bağlıdır; çoklu prizin kablosundan geçen akım kollardaki akımların toplamıdır.",
-        "*I* = 9 A + 9 A = 18 A",
-        "18 A > 16 A: kablo aşırı ısınır, yangın tehlikesi var.",
-        "Çözüm: cihazları farklı prizlere dağıtmak ya da aynı anda çalıştırmamak."
+        "Giden ve dönen akım eşitse kaçak yoktur.",
+        "Akımın 50 mA'i insandan toprağa kaçınca röle keser; sigorta bunu sezmez.",
+        "Kısa devrede ise çok büyüyen akımı sigorta keser."
       ],
-      "leadKind": "note"
+      "webScene": {
+        "scene": "fuseAndRcd",
+        "beats": [
+          {
+            "phase": "normal",
+            "caption": "Giden ve dönen akım eşitse kaçak yoktur."
+          },
+          {
+            "phase": "kacak",
+            "caption": "Akımın 50 mA'i insandan toprağa kaçınca röle keser; sigorta bunu sezmez."
+          },
+          {
+            "phase": "kisa",
+            "caption": "Kısa devrede ise çok büyüyen akımı sigorta keser."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "imageText",
@@ -138,51 +148,6 @@
       "image": "g10-elektrik-kacak-akim-rolesi.jpg",
       "body": "Fotoğraftaki cihaz hem 16 A'lik sigorta (B16) hem kaçak akım rölesidir. Üzerinde *I*Δn = 0,03 A yazar.\n\nGiden ve dönen akımlar arasındaki fark 30 mA'e ulaşırsa (akımın bir kısmı örneğin bir insanın üzerinden toprağa kaçıyorsa) devreyi çok kısa sürede keser.\n\nSigorta kabloları, kaçak akım rölesi insanı korur.",
       "style": "spotlight"
-    },
-    {
-      "type": "comparison",
-      "title": "Sigorta ve kaçak akım rölesi",
-      "columns": [
-        "Özellik",
-        "Sigorta",
-        "Kaçak akım rölesi"
-      ],
-      "rows": [
-        [
-          "Neyi izler?",
-          "Devreden geçen toplam akımı",
-          "Giden ve dönen akım arasındaki farkı"
-        ],
-        [
-          "Öncelikle neyi korur?",
-          "Kabloları ve tesisatı (yangına karşı)",
-          "İnsan hayatını (çarpmaya karşı)"
-        ],
-        [
-          "Tipik sınır",
-          "16 A (ev priz hattı)",
-          "30 mA (0,03 A)"
-        ],
-        [
-          "Ne zaman keser?",
-          "Aşırı yük ya da kısa devrede",
-          "Akımın bir kısmı toprağa kaçtığında"
-        ]
-      ],
-      "note": "İkisi birbirinin yerine geçmez; güvenli tesisatta birlikte bulunur."
-    },
-    {
-      "type": "quickCheck",
-      "title": "Düşündüren soru: çoklu prize iki güçlü cihaz",
-      "question": "220 V şebekedeki tek bir uzatma prizine paralel olarak 2200 W'lık ısıtıcı ve 1100 W'lık ütü aynı anda bağlanıyor. Uzatma kablosundan geçen toplam akım kaç A olur?",
-      "options": [
-        "5 A",
-        "10 A",
-        "15 A",
-        "20 A"
-      ],
-      "answerIndex": 2,
-      "explanation": "Isıtıcı 2200 / 220 = 10 A, ütü 1100 / 220 = 5 A çeker. Paralel bağlı oldukları için ana kablodan 10 + 5 = 15 A geçer; ince kablo aşırı ısınabilir."
     },
     {
       "type": "steps",
@@ -197,42 +162,19 @@
       ]
     },
     {
-      "type": "claimCheck",
-      "title": "Bilgiyi doğrulayalım",
-      "prompt": "Günlük hayatta sık duyulan bu ifadeler doğru mu, yanlış mı?",
-      "items": [
-        {
-          "statement": "Lastik terlik giyen kişiyi elektrik çarpmaz.",
-          "verdict": "false",
-          "explanation": "Yalıtım tehlikeyi azaltır ama ıslak zemin ya da iki noktaya temas gibi durumlarda tam koruma sağlamaz."
-        },
-        {
-          "statement": "Elektrik çarpmasında tehlikenin boyutunu vücuttan geçen akım belirler.",
-          "verdict": "true",
-          "explanation": "Akımı potansiyel fark ve vücudun direnci belirler; ıslak deride direnç yaklaşık 100 kat düşer."
-        },
-        {
-          "statement": "Kuş yüksek gerilim teline konabildiğine göre tel güvenlidir.",
-          "verdict": "false",
-          "explanation": "Kuşun iki ayağı aynı teldedir, aralarında potansiyel fark yoktur; yere ya da başka tele değen kişi çarpılır."
-        },
-        {
-          "statement": "Sık atan sigortanın yerine kalın tel bağlanabilir.",
-          "verdict": "false",
-          "explanation": "Koruma ortadan kalkar; aşırı akım kabloları ısıtarak yangına yol açar."
-        }
-      ]
-    },
-    {
       "type": "steps",
-      "title": "Sunum görevi",
+      "title": "Oyun: güvende kal",
+      "lead": "Hesapla, seç, dene.",
       "steps": [
-        "**Grup konuları:** Islak ortamlar, tesisat yangınları, çarpılan kişiyi kurtarma, yüksek gerilim hatları.",
-        "**Kaynaklar:** En az iki güvenilir kaynak; kaynak listesi sunumun son sayfasında.",
-        "**Doğrulama:** Yalnızca sınıfta tartışılıp doğruluğu teyit edilen bilgiler sunuma girer.",
-        "**Ürün:** Tehlikeyi ve alınacak önlemi birlikte anlatan kısa bir sunum.",
-        "**Değerlendirme:** Bilginin doğruluğu, kaynaklar, önlemlerin uygulanabilirliği, anlatımın açıklığı."
-      ]
+        "**Vücut akımı:** vücuttan kaç mA geçer?",
+        "**Çoklu priz:** sınırı aşmayan en güçlü cihazı seçin.",
+        "**Sigorta seç:** cihazlar çalışsın, kablo korunsun.",
+        "**Kaçak akım:** farkı bulun, rölenin tepkisini görün."
+      ],
+      "webSim": {
+        "simulation": "safetyGame",
+        "start": {}
+      }
     },
     {
       "type": "summary",
@@ -242,7 +184,7 @@
         "Islak deri kuru deriden yaklaşık 100 kat küçük dirençlidir.",
         "Aşırı yük ve kısa devre kabloları ısıtır; sigorta devreyi keser.",
         "Kaçak akım rölesi, toprağa kaçan küçük akımları algılayıp devreyi keser.",
-        "Bilgiyi güvenilir kaynaklardan toplayın ve doğrulayın."
+        "Çarpılan kişiye dokunmadan önce elektrik kesilir, sonra 112 aranır."
       ]
     }
   ],

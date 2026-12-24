@@ -740,39 +740,39 @@
       "alt": "vucut-ve-akim",
       "ad": "Vücuttan geçen akım ve tehlike",
       "ilkSlayt": 0,
-      "sonSlayt": 8
+      "sonSlayt": 4
     },
     {
       "alt": "kablo-ve-sigorta",
       "ad": "Kablo ısınması, sigorta ve röle",
-      "ilkSlayt": 9,
-      "sonSlayt": 16
+      "ilkSlayt": 5,
+      "sonSlayt": 8
     },
     {
       "alt": "ozet-ve-yazili",
-      "ad": "Özet ve yazılı sorular",
-      "ilkSlayt": 17,
-      "sonSlayt": 17
+      "ad": "Oyun ve özet",
+      "ilkSlayt": 9,
+      "sonSlayt": 10
     }
   ],
   "g10-elektrik-topraklamanin-onemi": [
     {
       "alt": "topraklama-nedir",
-      "ad": "Topraklama ve kaçak akım yolu",
+      "ad": "Topraklama ve kaçak akım",
       "ilkSlayt": 0,
-      "sonSlayt": 10
+      "sonSlayt": 7
     },
     {
       "alt": "direnc-ve-turler",
-      "ad": "Topraklama hattı, paratoner ve türler",
-      "ilkSlayt": 11,
-      "sonSlayt": 21
+      "ad": "Paratoner, türler ve topraklayıcılar",
+      "ilkSlayt": 8,
+      "sonSlayt": 11
     },
     {
       "alt": "ozet-ve-yazili",
-      "ad": "Özet ve yazılı sorular",
-      "ilkSlayt": 22,
-      "sonSlayt": 28
+      "ad": "Oyun ve özet",
+      "ilkSlayt": 12,
+      "sonSlayt": 13
     }
   ],
   "g10-dalgalar-periyodik-hareketler": [
