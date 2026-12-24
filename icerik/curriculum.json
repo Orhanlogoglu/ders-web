@@ -1647,6 +1647,547 @@
       ]
     },
     {
+      "id": "g12-maarif",
+      "title": "12. Sınıf",
+      "program": "maarif",
+      "sourceFile": "maarif-2026/fizik-9-12-maarif-2026.pdf",
+      "units": [
+        {
+          "id": "g12-kuvvet-ve-hareket",
+          "title": "Kuvvet ve Hareket",
+          "field": "hareket-kuvvet",
+          "keyConcepts": [
+            "tork",
+            "denge",
+            "kütle merkezi",
+            "ağırlık merkezi",
+            "itme",
+            "momentum",
+            "eylemsizlik momenti",
+            "açısal momentum"
+          ],
+          "outcomes": [
+            {
+              "code": "FİZ.12.1.1",
+              "sourceText": "Torkun matematiksel modeline yönelik tümevarımsal akıl yürütebilme",
+              "details": [
+                "a) Torkun kuvvet, dönme noktasına uzaklık ve kuvvetin uygulama açısı ile ilişkisini matematiksel olarak modeller.",
+                "b) Torkun matematiksel modelini geneller."
+              ]
+            },
+            {
+              "code": "FİZ.12.1.2",
+              "sourceText": "Denge, kütle merkezi ve ağırlık merkezi ile ilgili kanıt kullanabilme",
+              "details": [
+                "a) Denge, kütle merkezi ve ağırlık merkezi ile ilgili verileri toplayarak kaydeder.",
+                "b) Denge, kütle merkezi ve ağırlık merkezi ile ilgili veri setleri oluşturur.",
+                "c) Denge, kütle merkezi ve ağırlık merkezi kavramlarını veriye dayalı olarak açıklar."
+              ]
+            },
+            {
+              "code": "FİZ.12.1.3",
+              "sourceText": "İtme (İmpuls) ve momentum değişimi arasındaki ilişkiye yönelik bilimsel çıkarım yapabilme",
+              "details": [
+                "a) İtme ve momentum değişimi arasındaki ilişkiye yönelik bileşenleri tanımlar.",
+                "b) İtme ve momentum değişimi arasındaki ilişkiye yönelik verileri toplayarak kaydeder.",
+                "c) İtme ve momentum değişimi arasındaki ilişkiye yönelik verileri yorumlar."
+              ]
+            },
+            {
+              "code": "FİZ.12.1.4",
+              "sourceText": "Momentumun korunumunu veriye dayalı tahmin edebilme",
+              "details": [
+                "a) Momentumun korunumuna ilişkin verileri toplar.",
+                "b) Veriler üzerinden momentumun korunumuna ilişkin hesaplamalar yapar.",
+                "c) Momentumun farklı uygulamalardaki korunumuna ilişkin yargıda bulunur."
+              ]
+            },
+            {
+              "code": "FİZ.12.1.5",
+              "sourceText": "Eylemsizlik momentine yönelik tümevarımsal akıl yürütebilme",
+              "details": [
+                "a) Eylemsizlik momentinin etkilerini birden fazla durumda gözlemler.",
+                "b) Eylemsizlik momentinin bağlı olduğu değişkenler ile ilişkisini bulur.",
+                "c) Eylemsizlik momentinin bağlı olduğu değişkenler ile ilişkisini geneller."
+              ]
+            },
+            {
+              "code": "FİZ.12.1.6",
+              "sourceText": "Açısal momentumun korunumuna yönelik tümevarımsal akıl yürütebilme",
+              "details": [
+                "a) Açısal momentumun bağlı olduğu değişkenleri gözlemler.",
+                "b) Açısal momentum ile bağlı olduğu değişkenler arasındaki ilişkiyi bulur.",
+                "c) Açısal momentumun korunumunu bağlı olduğu değişkenler üzerinden geneller."
+              ]
+            }
+          ],
+          "enrichments": [
+            {
+              "sourceText": "Öğrenciler balistik sarkacın kullanım alanlarını ve fizik bilimi bağlamında hangi niceliklere ait matematiksel hesaplamaların yapıldığını araştırabilir. Astronotların uzay boşluğundaki hareketleri itme-momentum ve momentumun korunumu ile ilişkilendirilebilir. Öğrenciler lunaparklarda çalışan eğlence araçlarını fotoğraflayarak kullanım amacı ile birlikte her bir araç için fotoğraflar üzerinde fiziksel yasa, kavram ve olguları açıklayan dijital bir içerik oluşturabilir. Öğrencilere açısal ve çizgisel momentum kullanılarak uçan cisim tasarımı yaptırılabilir.",
+              "requiredForScienceHS": false
+            },
+            {
+              "sourceText": "Öğrencilere su roketi tasarımı yaptırılabilir.",
+              "requiredForScienceHS": true
+            },
+            {
+              "sourceText": "Astronot kıyafetlerinin geçmişten günümüze teknolojik gelişimi incelenebilir. Bu inceleme sonucunda elde edilen bilgilerin ve itme ile momentum kavramlarının dikkate alındığı bir astronot kıyafeti tasarım önerisi hazırlanabilir. Hazırlanan bu tasarım, öneri olarak astronotlara sunulabilir.",
+              "requiredForScienceHS": true
+            }
+          ],
+          "topics": [
+            {
+              "id": "g12-kuvvet-ve-hareket-tork",
+              "title": "Tork",
+              "status": "draft"
+            },
+            {
+              "id": "g12-kuvvet-ve-hareket-denge",
+              "title": "Denge",
+              "status": "draft"
+            },
+            {
+              "id": "g12-kuvvet-ve-hareket-itme-impuls-ve-momentum",
+              "title": "İtme (İmpuls) ve Momentum",
+              "status": "draft"
+            },
+            {
+              "id": "g12-kuvvet-ve-hareket-momentumun-korunumu",
+              "title": "Momentumun Korunumu",
+              "status": "draft"
+            },
+            {
+              "id": "g12-kuvvet-ve-hareket-eylemsizlik-momenti",
+              "title": "Eylemsizlik Momenti",
+              "status": "pending",
+              "sharedTopicId": "g12-cembersel-hareket-donerek-oteleme-hareketi",
+              "sharedSlide": 0
+            },
+            {
+              "id": "g12-kuvvet-ve-hareket-acisal-momentum",
+              "title": "Açısal Momentum",
+              "status": "pending",
+              "sharedTopicId": "g12-cembersel-hareket-acisal-momentum",
+              "sharedSlide": 0
+            }
+          ]
+        },
+        {
+          "id": "g12-enerji",
+          "title": "Enerji",
+          "field": "enerji",
+          "keyConcepts": [
+            "yay sabiti",
+            "uzanım",
+            "yayın esneklik potansiyel enerjisi",
+            "sürtünme kuvvetinin yaptığı iş",
+            "enerjinin korunumu",
+            "verim"
+          ],
+          "outcomes": [
+            {
+              "code": "FİZ.12.2.1",
+              "sourceText": "Yay sabitini tanımlamak için deney yapabilme",
+              "details": [
+                "a) Farklı yaylardaki kuvvet ve uzanım değişkenlerine göre yay sabitini bulabileceği bir deney tasarlar.",
+                "b) Farklı yaylar için kuvvet ve uzanım grafiklerini oluşturarak analiz eder."
+              ]
+            },
+            {
+              "code": "FİZ.12.2.2",
+              "sourceText": "Yay sabitinin matematiksel modeline ilişkin tümevarımsal akıl yürütebilme",
+              "details": [
+                "a) Yay sabitine ilişkin kuvvet ile uzanım değişkenleri arasındaki örüntüyü matematiksel olarak modeller.",
+                "b) Yay sabitine ilişkin oluşturulan matematiksel model üzerinden genelleme yapar."
+              ]
+            },
+            {
+              "code": "FİZ.12.2.3",
+              "sourceText": "Yayın esneklik potansiyel enerjisinin matematiksel modeline ilişkin tümevarımsal akıl yürütebilme",
+              "details": [
+                "a) Kuvvet-uzanım grafiğinden yararlanarak yayın esneklik potansiyel enerjisinin matematiksel modeline ulaşır.",
+                "b) Farklı veri setleri ile hesaplamalar yaparak yayın esneklik potansiyel enerjisinin matematiksel modelini geneller."
+              ]
+            },
+            {
+              "code": "FİZ.12.2.4",
+              "sourceText": "Sürtünme kuvvetinin yaptığı işe yönelik tümevarımsal akıl yürütebilme",
+              "details": [
+                "a) Sürtünme kuvvetinin yaptığı iş ile ilgili gözlem yapar.",
+                "b) Sürtünme kuvvetinin yaptığı işi matematiksel olarak modeller.",
+                "c) Sürtünme kuvvetinin yaptığı işi matematiksel modelden yararlanarak geneller."
+              ]
+            },
+            {
+              "code": "FİZ.12.2.5",
+              "sourceText": "Enerjinin dönüşümü ve korunumuna ilişkin bilimsel çıkarım yapabilme",
+              "details": [
+                "a) Enerjinin dönüşümü ve korunumuna ilişkin özellikleri tanımlar.",
+                "b) Enerjinin dönüşümü ve korunumuna ilişkin veri toplayarak kaydeder.",
+                "c) Enerjinin korunumunu matematiksel modelleri kullanarak yorumlar ve değerlendirir."
+              ]
+            },
+            {
+              "code": "FİZ.12.2.6",
+              "sourceText": "Mekanik sistemlerin verimi ile ilgili tümevarımsal akıl yürütebilme",
+              "details": [
+                "a) Mekanik sistemlerin verimi ile ilgili değişkenleri sistemden alınan enerji, sisteme verilen enerji olarak belirler.",
+                "b) Mekanik sistemlerin verimi ile ilgili değişkenlerin arasındaki ilişkiyi belirler.",
+                "c) Mekanik sistemlerin verimi ile ilgili hesaplamalar yaparak değişkenler arasındaki ilişkiyi geneller."
+              ]
+            }
+          ],
+          "enrichments": [
+            {
+              "sourceText": "Öğrencilerin yay sabitini incelediği deneyler yayların seri, paralel ve karışık bağlanması ile genişletilebilir. Birden fazla yaydan oluşan sistemde esneklik potansiyel enerjisi hesaplanabilir. Günümüzde sürtünme kuvveti ile ilgili çalışan Türk bilim insanları ve bunların çalışmaları araştırılarak rapor hazırlanabilir. Öğrencilerden enerji verimliliği ve eko-verimlilik ile ilgili ulusal ve uluslararası alanda yapılan çalışmalara yönelik araştırma raporu hazırlamaları istenebilir. Devridaim makineleri ile ilgili bir panel düzenlenebilir.",
+              "requiredForScienceHS": false
+            },
+            {
+              "sourceText": "Elektrikli araçlar ile benzinli araçların enerji verimliliğinin karşılaştırıldığı bir görsel tasarım ürünü hazırlanarak sergilenebilir.",
+              "requiredForScienceHS": true
+            },
+            {
+              "sourceText": "Öğrenciler enerji dönüşüm sistemleri ile ilgili dijital ortamda animasyon ya da simülasyon tasarlayıp arkadaşlarına sunabilirler.",
+              "requiredForScienceHS": true
+            }
+          ],
+          "topics": [
+            {
+              "id": "g12-enerji-yay-sabiti",
+              "title": "Yay Sabiti",
+              "status": "pending"
+            },
+            {
+              "id": "g12-enerji-yayin-esneklik-potansiyel",
+              "title": "Yayın Esneklik Potansiyel Enerjisi",
+              "status": "pending"
+            },
+            {
+              "id": "g12-enerji-surtunme-kuvvetinin-yaptigi-is",
+              "title": "Sürtünme Kuvvetinin Yaptığı İş",
+              "status": "pending"
+            },
+            {
+              "id": "g12-enerji-enerjinin-korunumu",
+              "title": "Enerjinin Korunumu",
+              "status": "pending"
+            },
+            {
+              "id": "g12-enerji-verim",
+              "title": "Verim",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "g12-dalgalar",
+          "title": "Dalgalar",
+          "field": "dalgalar",
+          "keyConcepts": [
+            "kırınım",
+            "girişim",
+            "yarıklar arası uzaklık",
+            "yarık genişliği",
+            "girişim deseni",
+            "elektromanyetik dalga spektrumu",
+            "elektromanyetik dalga enerjisi"
+          ],
+          "outcomes": [
+            {
+              "code": "FİZ.12.3.1",
+              "sourceText": "Doğrusal su dalgalarında kırınım olayına ilişkin tümevarımsal akıl yürütebilme",
+              "details": [
+                "a) Doğrusal su dalgalarında kırınım olayını gözlemler.",
+                "b) Doğrusal su dalgalarında kırınım olayını frekans, dalga boyu ve yarık genişliği değişkenleri ile ilişkilendirir.",
+                "c) Doğrusal su dalgalarında gerçekleşen kırınım olayına ilişkin genelleme yapar."
+              ]
+            },
+            {
+              "code": "FİZ.12.3.2",
+              "sourceText": "Dairesel su dalgalarında girişim olayına ilişkin tümevarımsal akıl yürütebilme",
+              "details": [
+                "a) Dairesel su dalgalarında girişim olayını gözlemler.",
+                "b) Dairesel su dalgalarında girişim olayını frekans, dalga boyu ve kaynaklar arası mesafe değişkenleri ile ilişkilendirir.",
+                "c) Dairesel su dalgalarında gerçekleşen girişim olayına ilişkin genelleme yapar."
+              ]
+            },
+            {
+              "code": "FİZ.12.3.3",
+              "sourceText": "Işıkta girişim ile ilgili deney yapabilme",
+              "details": [
+                "a) Işığın girişimi ile ilgili deney tasarlar.",
+                "b) Işığın girişimi ile ilgili deney düzeneğinden veri toplayarak analiz eder."
+              ]
+            },
+            {
+              "code": "FİZ.12.3.4",
+              "sourceText": "Işıkta kırınım ile ilgili deney yapabilme",
+              "details": [
+                "a) Işığın kırınımı ile ilgili deney tasarlar.",
+                "b) Işığın kırınımını deney düzeneğinden veri toplayarak analiz eder."
+              ]
+            },
+            {
+              "code": "FİZ.12.3.5",
+              "sourceText": "Elektromanyetik dalgaları sınıflandırabilme",
+              "details": [
+                "a) Elektromanyetik dalgaların niteliklerini belirler.",
+                "b) Elektromanyetik dalgaları niteliklerine göre ayrıştırır.",
+                "c) Elektromanyetik dalgaları niteliklerine göre gruplandırır.",
+                "ç) Elektromanyetik dalgaları adlandırır."
+              ]
+            },
+            {
+              "code": "FİZ.12.3.6",
+              "sourceText": "Işık renklerinin dalga boyları hakkında tümevarımsal akıl yürütebilme",
+              "details": [
+                "a) Işık renkleri ve dalga boyları arasındaki ilişkiyi bulur.",
+                "b) Tüm ışık renklerinin ana ışık renkleri ile ilişkisine yönelik genelleme yapar."
+              ]
+            },
+            {
+              "code": "FİZ.12.3.7",
+              "sourceText": "Mekanik veya elektromanyetik dalgaların kullanıldığı cihazlardaki dalga türlerini sorgulayabilme",
+              "details": [
+                "a) Mekanik veya elektromanyetik dalgaların kullanıldığı cihazlardan merak ettiği cihazı belirler.",
+                "b) Mekanik veya elektromanyetik dalgaların kullanıldığı cihazlardan merak ettiği cihaz hakkında sorular sorar.",
+                "c) Mekanik veya elektromanyetik dalgaların kullanıldığı cihazlardan merak ettiği cihaz ile ilgili bilgi toplar.",
+                "ç) Mekanik veya elektromanyetik dalgaların kullanıldığı cihazlardan merak ettiği cihaz ile ilgili topladığı bilgilerin doğru olup olmadığını değerlendirir.",
+                "d) Mekanik veya elektromanyetik dalgaların kullanıldığı cihazlardan merak ettiği cihaz ile ilgili topladığı bilgiler üzerinden çıkarım yapar."
+              ]
+            }
+          ],
+          "enrichments": [
+            {
+              "sourceText": "Elektromanyetik spektrumda frekans sınırlarının net olmadığı, bazı dalgaların iki bölgede birden yer aldığı örnekleri araştırmaları istenebilir.",
+              "requiredForScienceHS": false
+            },
+            {
+              "sourceText": "Mekanik veya elektromanyetik dalgaların uygulamalarına ilişkin araştırmaya cihazın çalışma prensipleri eklenebilir.",
+              "requiredForScienceHS": true
+            },
+            {
+              "sourceText": "Elektromanyetik dalgaların polarizasyonu ve tıbbi görüntüleme cihazlarının çalışmalarında elektromanyetik ve mekanik dalgaların birbirine transdüserler ile dönüşümü hakkında araştırma yapılabilir.",
+              "requiredForScienceHS": true
+            }
+          ],
+          "topics": [
+            {
+              "id": "g12-dalgalar-su-dalgalarinda-kirinim",
+              "title": "Su Dalgalarında Kırınım",
+              "status": "pending",
+              "sharedTopicId": "g12-dalga-mekanigi-dalgalarda-kirinim-girisim",
+              "sharedSlide": 1
+            },
+            {
+              "id": "g12-dalgalar-isikta-kirinim",
+              "title": "Işıkta Kırınım",
+              "status": "pending",
+              "sharedTopicId": "g12-dalga-mekanigi-dalgalarda-kirinim-girisim",
+              "sharedSlide": 12
+            },
+            {
+              "id": "g12-dalgalar-su-dalgalarinda-girisim",
+              "title": "Su Dalgalarında Girişim",
+              "status": "pending",
+              "sharedTopicId": "g12-dalga-mekanigi-dalgalarda-kirinim-girisim",
+              "sharedSlide": 7
+            },
+            {
+              "id": "g12-dalgalar-isikta-girisim",
+              "title": "Işıkta Girişim",
+              "status": "pending",
+              "sharedTopicId": "g12-dalga-mekanigi-dalgalarda-kirinim-girisim",
+              "sharedSlide": 10
+            },
+            {
+              "id": "g12-dalgalar-elektromanyetik-dalgalar",
+              "title": "Elektromanyetik Dalgalar",
+              "status": "pending",
+              "sharedTopicId": "g12-dalga-mekanigi-elektromanyetik-dalgalar",
+              "sharedSlide": 0
+            },
+            {
+              "id": "g12-dalgalar-isik-renkleri",
+              "title": "Işık Renkleri",
+              "status": "pending"
+            },
+            {
+              "id": "g12-dalgalar-mekanik-veya-elektromanyetik",
+              "title": "Mekanik veya Elektromanyetik Dalgaların Kullanıldığı Cihazlar",
+              "status": "pending"
+            }
+          ]
+        },
+        {
+          "id": "g12-madde-ve-dogasi",
+          "title": "Madde ve Doğası",
+          "field": "modern-fizik",
+          "keyConcepts": [
+            "fotoelektrik etki",
+            "foton",
+            "eşik enerjisi",
+            "yarı iletken",
+            "süper iletken",
+            "kuark",
+            "anti madde",
+            "büyük patlama",
+            "temel kuvvetler",
+            "atom",
+            "nükleon",
+            "fisyon",
+            "füzyon",
+            "iyonize radyasyon",
+            "iyonize olmayan radyasyon"
+          ],
+          "outcomes": [
+            {
+              "code": "FİZ.12.4.1",
+              "sourceText": "Planck sabitinin modern fiziğin doğuşundaki etkisini çözümleyebilme",
+              "details": [
+                "a) Planck sabitinin modern fiziğin ortaya çıkışındaki etkisini siyah cisim ışıması olgusu üzerinden belirler.",
+                "b) Planck sabiti ile fotoelektrik etkinin ilişkisini belirler."
+              ]
+            },
+            {
+              "code": "FİZ.12.4.2",
+              "sourceText": "Fotoelektrik etkinin bağlı olduğu koşullar ve foton kavramına ilişkin tümevarımsal akıl yürütebilme",
+              "details": [
+                "a) Fotoelektrik etkinin bağlı olduğu değişkenleri gözlemler.",
+                "b) Fotoelektrik etkinin matematiksel modeline ulaşır.",
+                "c) Fotoelektrik etki ve foton kavramı arasındaki ilişkiyi geneller."
+              ]
+            },
+            {
+              "code": "FİZ.12.4.3",
+              "sourceText": "Fotoelektrik etkinin uygulamaları ile ilgili sorgulama yapabilme",
+              "details": [
+                "a) Fotoelektrik etkiyi tanımlar.",
+                "b) Fotoelektrik etki hakkında sorular sorar.",
+                "c) Fotoelektrik etkinin uygulamaları hakkında bilgi toplar.",
+                "ç) Fotoelektrik etkinin uygulamaları ile ilgili toplanan bilgilerin doğru olup olmadığını değerlendirir.",
+                "d) Fotoelektrik etkinin uygulamaları ile ilgili toplanan bilgiler üzerinde çıkarım yapar."
+              ]
+            },
+            {
+              "code": "FİZ.12.4.4",
+              "sourceText": "Yarı iletkenlerin kullanım alanlarını ve önemini sorgulayabilme",
+              "details": [
+                "a) Yarı iletkenleri tanımlar.",
+                "b) Yarı iletkenler hakkında sorular sorar.",
+                "c) Yarı iletkenler hakkında bilgi toplar.",
+                "ç) Yarı iletkenlerle ilgili toplanan bilgilerin doğru olup olmadığını değerlendirir.",
+                "d) Yarı iletkenlerle ilgili toplanan bilgiler üzerinden yarı iletkenlerin kullanım alanları ve önemine yönelik çıkarım yapar."
+              ]
+            },
+            {
+              "code": "FİZ.12.4.5",
+              "sourceText": "Süper iletkenlerin kullanım alanlarını ve önemini sorgulayabilme",
+              "details": [
+                "a) Süper iletkenleri tanımlar.",
+                "b) Süper iletkenler hakkında sorular sorar.",
+                "c) Süper iletkenler hakkında bilgi toplar.",
+                "ç) Süper iletkenlerle ilgili toplanan bilgilerin doğru olup olmadığını değerlendirir.",
+                "d) Süper iletkenlerle ilgili toplanan bilgiler üzerinden süper iletkenlerin kullanım alanları ve önemine yönelik çıkarım yapar."
+              ]
+            },
+            {
+              "code": "FİZ.12.4.6",
+              "sourceText": "Standart modelin bileşenlerini çözümleyebilme",
+              "details": [
+                "a) Standart modelde yer alan temel parçacıkları belirler.",
+                "b) Temel parçacıklar ve temel kuvvetler arasındaki ilişkileri belirler."
+              ]
+            },
+            {
+              "code": "FİZ.12.4.7",
+              "sourceText": "Modern Atom Teorisi ile ilgili bilgileri yapılandırabilme",
+              "details": [
+                "a) Atomun yapısındaki temel parçacıkları inceleyerek aralarındaki ilişkileri ortaya koyar.",
+                "b) Temel parçacıklarla ilgili bilgilerini kullanarak atomun yapısını ortaya koyar."
+              ]
+            },
+            {
+              "code": "FİZ.12.4.8",
+              "sourceText": "Nükleer enerjiyi sorgulayabilme",
+              "details": [
+                "a) Nükleer enerjiye ilişkin merak ettiği konuyu tanımlar.",
+                "b) Nükleer enerjiye ilişkin sorular sorar.",
+                "c) Nükleer enerji hakkında bilgi toplar.",
+                "ç) Nükleer enerjiye ilişkin bilgilerin doğruluğunu değerlendirir.",
+                "d) Nükleer enerjiye ilişkin toplanan bilgiler üzerinden çıkarımlar yapar."
+              ]
+            }
+          ],
+          "enrichments": [
+            {
+              "sourceText": "Öğrenciler, yarı iletken malzemelerin hangileri olduğunu ve bu malzemelerin türlerini araştırabilir. P ve N tipi yarı iletkenler, bunların oluşturduğu PN ve NP eklemleri ile bu eklemlerin birleşmesiyle meydana gelen PNP ve NPN yapıları hakkında araştırma yapılabilir. Eklemlemelerle oluşan devre elemanlarının devredeki kullanımı ve rolü hakkında poster hazırlanabilir. Yarı iletken malzemelerin mikroelektronik teknolojilerin gelişimine etkisi farklı açılardan araştırılabilir. CERN’de kullanılan parçacık hızlandırıcılarda kullanılan süper iletken teknolojisi ile ilgili araştırma yapılabilir. Ham maddelerden yarı iletken malzemelerin oluşturulma sürecini araştırmaları ve paylaşmaları istenebilir. Öğrencilerden Higgs bozonu hakkında araştırma yapmaları istenebilir.",
+              "requiredForScienceHS": false
+            },
+            {
+              "sourceText": "STEM eğitim yaklaşımı temelinde devre geliştirme kartları kullanılarak günlük hayat problemlerinin çözümüne yönelik ürün geliştirilebilir. Öğrencilerden atom teorilerinin tarihî gelişim sürecini değerlendirerek bunun Modern Atom Teorisi ile benzerlik ve farklılıklarını belirleyerek bir poster veya maket oluşturmaları istenebilir.",
+              "requiredForScienceHS": true
+            },
+            {
+              "sourceText": "Fotoelektrik etki ile çalışan bir düzenek tasarlamaları istenebilir. STEM basamakları uygulanarak süper iletken aracılığı ile manyetik kaldırmaya dayalı bir düzenek kurulabilir.",
+              "requiredForScienceHS": true
+            }
+          ],
+          "topics": [
+            {
+              "id": "g12-madde-ve-dogasi-siyah-cisim-isimasi",
+              "title": "Siyah Cisim Işıması",
+              "status": "pending",
+              "sharedTopicId": "g12-modern-fizik-kuantum-fizigine-giris",
+              "sharedSlide": 0
+            },
+            {
+              "id": "g12-madde-ve-dogasi-fotoelektrik-etki",
+              "title": "Fotoelektrik Etki",
+              "status": "pending",
+              "sharedTopicId": "g12-modern-fizik-fotoelektrik-olayi",
+              "sharedSlide": 0
+            },
+            {
+              "id": "g12-madde-ve-dogasi-yari-iletkenlik",
+              "title": "Yarı İletkenlik",
+              "status": "pending",
+              "sharedTopicId": "g12-modern-fizigin-yari-iletken-teknolojisi",
+              "sharedSlide": 0
+            },
+            {
+              "id": "g12-madde-ve-dogasi-super-iletkenlik",
+              "title": "Süper İletkenlik",
+              "status": "pending",
+              "sharedTopicId": "g12-modern-fizigin-super-iletkenler",
+              "sharedSlide": 0
+            },
+            {
+              "id": "g12-madde-ve-dogasi-standart-model",
+              "title": "Standart Model",
+              "status": "pending",
+              "sharedTopicId": "g12-atom-fizigine-giris-buyuk-patlama-ve-evrenin-olusumu",
+              "sharedSlide": 0
+            },
+            {
+              "id": "g12-madde-ve-dogasi-modern-atom-teorisi",
+              "title": "Modern Atom Teorisi",
+              "status": "pending",
+              "sharedTopicId": "g12-atom-fizigine-giris-atom-kavraminin-tarihsel",
+              "sharedSlide": 0
+            },
+            {
+              "id": "g12-madde-ve-dogasi-nukleer-enerji",
+              "title": "Nükleer Enerji",
+              "status": "pending",
+              "sharedTopicId": "g12-atom-fizigine-giris-radyoaktivite",
+              "sharedSlide": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "g12",
       "title": "12. Sınıf",
       "program": "onceki",

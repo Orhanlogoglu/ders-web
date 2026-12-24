@@ -1,6 +1,6 @@
 // Soru bankası (iPad: QuestionBankView / QuestionModeView): ünite seç → konu ve zorluk süz → soru sunumu.
 // Ekranda yalnızca doğrulanmış, zenginleştirme ve program dışı olmayan sorular görünür (content.js gorunur).
-import { soruDosyasi, gorunur, gorsel, altEtiketi, ekSorular } from "./content.js";
+import { soruDosyasi, bankaKlasoru, gorunur, gorsel, altEtiketi, ekSorular } from "./content.js";
 import { satirIci, kac, paragraflar } from "./richtext.js";
 import { grafikHtml } from "./graph.js";
 import { soruSonucu, soruSonucuYaz } from "./state.js";
@@ -25,7 +25,9 @@ export async function sorulariSec(bankaUnitesi, dosyalar, secim) {
   const gelen = await Promise.all(dosyalar.map(async (ad) => ({ ad, d: await soruDosyasi(bankaUnitesi, ad), ek: await ekSorular(ad) })));
   const tum = [], sayilar = {}, altSayilar = {};
   for (const { ad, d, ek } of gelen) {
-    for (const q of [...d.questions, ...ek]) {
+    const klasor = bankaKlasoru(bankaUnitesi, ad);
+    for (const q0 of [...d.questions, ...ek]) {
+      const q = klasor === bankaUnitesi ? q0 : { ...q0, klasor };
       if (!(secim.disi ? q.verified && !q.enrichment : gorunur(q))) continue;
       if (secim.zorluk.size && !secim.zorluk.has(q.difficulty)) continue;
       if (secim.bicim?.size && !secim.bicim.has(bicim(q))) continue;
@@ -103,7 +105,7 @@ export function listeHtml({ altlar = [], unite, konular, secim, sorular, etkinli
 const kitapSoru = (s, no, bankaUnitesi, cevaplar, secilen, hikayeGoster = true) => {
   const q = s.q;
   const oncul = q.statements?.length ? `<ul class="onculler">${q.statements.map((t, i) => `<li><b>${ROMEN[i] ?? i + 1}.</b><span>${satirIci(t)}</span></li>`).join("")}</ul>` : "";
-  const sekil = q.figure ? `<figure class="soru-sekil"><img src="${gorsel(`questions/${bankaUnitesi}/${q.figure.file}`)}" alt="${kac(q.figure.alt ?? "")}" loading="lazy"></figure>` : "";
+  const sekil = q.figure ? `<figure class="soru-sekil"><img src="${gorsel(`questions/${q.klasor ?? bankaUnitesi}/${q.figure.file}`)}" alt="${kac(q.figure.alt ?? "")}" loading="lazy"></figure>` : "";
   let grafik = ""; if (q.graph) { try { grafik = `<div class="sk grafik-kart">${grafikHtml(q.graph)}</div>`; } catch { grafik = ""; } }
   const sec = secilen[q.id];
   if (bicim(q) !== "coktan") return `<article class="kitap-soru kitap-ek" data-id="${kac(q.id)}"><a class="kitap-no" href="#/soru/${s.unite}/${no}" title="Tek soru">${no + 1}.</a>
@@ -170,7 +172,7 @@ export function ekBaglan(kok, sorular, secilen, { dyKendi = false } = {}) {
 const _ekDurum = {}; // tek soru ekranında doğru-yanlış/açık uçlu durumu (sayfa gezinince korunur)
 export function soruHtml(q, bankaUnitesi) {
   if (bicim(q) !== "coktan") {
-    const sekil = q.figure ? `<figure class="soru-sekil"><img src="${gorsel(`questions/${bankaUnitesi}/${q.figure.file}`)}" alt="${kac(q.figure.alt ?? "")}" loading="lazy"></figure>` : "";
+    const sekil = q.figure ? `<figure class="soru-sekil"><img src="${gorsel(`questions/${q.klasor ?? bankaUnitesi}/${q.figure.file}`)}" alt="${kac(q.figure.alt ?? "")}" loading="lazy"></figure>` : "";
     let grafik = ""; if (q.graph) { try { grafik = `<div class="sk grafik-kart">${grafikHtml(q.graph)}</div>`; } catch { grafik = ""; } }
     const gorseller = sekil || grafik ? `<div class="soru-gorseller ${sekil && grafik ? "cift" : ""}">${sekil}${grafik}</div>` : "";
     return `<div class="soru-ikili"><section class="soru-kart-buyuk"><div class="soru-ust">${rozet(q)}<span class="soru-tur">${BICIM[bicim(q)]}</span></div>
@@ -182,7 +184,7 @@ export function soruHtml(q, bankaUnitesi) {
     ? `<ul class="onculler">${q.statements.map((t, i) => `<li><b>${ROMEN[i] ?? i + 1}.</b><span>${satirIci(t)}</span></li>`).join("")}</ul>` : "";
   // Şekil solda (soruyla birlikte), grafik sağda (seçeneklerin üstünde); ikisi de varsa ikisi de gösterilir.
   let gorsel_ = "", grafik_ = "";
-  if (q.figure) gorsel_ = `<figure class="soru-sekil"><img src="${gorsel(`questions/${bankaUnitesi}/${q.figure.file}`)}" alt="${kac(q.figure.alt ?? "")}" loading="lazy"></figure>`;
+  if (q.figure) gorsel_ = `<figure class="soru-sekil"><img src="${gorsel(`questions/${q.klasor ?? bankaUnitesi}/${q.figure.file}`)}" alt="${kac(q.figure.alt ?? "")}" loading="lazy"></figure>`;
   if (q.graph) { try { grafik_ = `<div class="sk grafik-kart">${grafikHtml(q.graph)}</div>`; } catch { grafik_ = ""; } }
   // İki sütun: solda büyük soru kartı (öykü, öncüller, kök, şekil ve grafik), sağda seçenekler, geri bildirim ve çözüm;
   // dar ekranda alt alta. Bütün görseller soru kartında: seçenekler sağda tam yükseklikte kullanılır.

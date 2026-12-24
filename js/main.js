@@ -1,4 +1,4 @@
-import { DERSLER, ders, dersOfSinif, siniflar, dizin, konu, mufredat, konuKonumu, kaynakSatiri, gorsel, bankaUnitesi, altkonular, slaytAlti, altListesi, altEtiketi, soruDosyasi, gorunur } from "./content.js";
+import { anaUniteler, sonUniteYaz, DERSLER, ders, dersOfSinif, siniflar, dizin, konu, mufredat, konuKonumu, kaynakSatiri, gorsel, bankaUnitesi, altkonular, slaytAlti, altListesi, altEtiketi, soruDosyasi, gorunur } from "./content.js";
 import { belgeHtml } from "./belgeler.js";
 import { sorulariSec, listeHtml, soruHtml, soruBaglan, kitapHtml, ekBaglan, dogruMu } from "./sorular.js";
 import { soruSonucuYaz, soruSonuclariniSil } from "./state.js";
@@ -44,7 +44,7 @@ function ciz(html, renk, sinif = "") {
 
 const uniteSimgesi = (unite) => UNITE_SIMGELERI[unite.id] ?? alanSimgesi(unite.field);
 const sinifNo = (baslik) => baslik.match(/\d+/)?.[0] ?? null;
-const konuSayisi = (sinif) => sinif.units.reduce((n, u) => n + (u.topics?.length ?? 0), 0);
+const konuSayisi = (sinif) => anaUniteler(sinif).reduce((n, u) => n + (u.topics?.length ?? 0), 0);
 const gerekirse = (cond, s) => (cond ? s : "");
 
 /** Yuvarlak simge düğmesi (CircleIconButton, 60 pt). */
@@ -64,7 +64,7 @@ async function anaSayfa() {
     const liste = m.grades.filter((g) => g.id[0] === d.onek && (!g.schoolType || g.schoolType === "anadolu-lisesi"));
     const no = liste.map((g) => +sinifNo(g.title)).filter(Boolean);
     const aralik = no.length ? (Math.min(...no) === Math.max(...no) ? `${no[0]}. sınıf` : `${Math.min(...no)}–${Math.max(...no)}. sınıf`) : "";
-    const uniteler = liste.reduce((n, g) => n + g.units.length, 0), konular = liste.reduce((n, g) => n + konuSayisi(g), 0);
+    const uniteler = liste.reduce((n, g) => n + anaUniteler(g).length, 0), konular = liste.reduce((n, g) => n + konuSayisi(g), 0);
     return `<a class="kart ders-karti" href="#/ders/${d.id}" style="--r:${d.renk}">
       <span class="son ${son === d.id ? "" : "gizli-rozet"}">Son çalışılan</span>
       ${dersLogosu(d, "buyuk")}
@@ -79,18 +79,18 @@ async function anaSayfa() {
 // ── Sınıf seçimi ────────────────────────────────────────────────
 function sinifKartlari(d, liste) {
   const kartlar = liste.map((g) => {
-    const no = sinifNo(g.title);
-    const dizi = g.units.length <= 4 ? 2 : 3;
+    const no = sinifNo(g.title), uniteler = anaUniteler(g);
+    const dizi = uniteler.length <= 4 ? 2 : 3;
     const satirlar = [];
-    for (let i = 0; i < g.units.length; i += dizi) satirlar.push(g.units.slice(i, i + dizi));
+    for (let i = 0; i < uniteler.length; i += dizi) satirlar.push(uniteler.slice(i, i + dizi));
     const mozaik = satirlar.map((s) => `<div class="mozaik-satir">${s.map((u) => {
       const renk = alanRengi(u.field), dosya = kapakDosyasi(u.id);
       return `<span class="mozaik-kare" style="--alan:${renk}">${dosya ? `<img src="${gorsel(dosya)}" alt="" loading="lazy">` : ""}<i></i></span>`;
     }).join("")}</div>`).join("");
-    return `<a class="kart sinif-karti" href="#/ders/${d.id}/${g.id}" aria-label="${kac(g.title)}, ${g.units.length} ünite, ${konuSayisi(g)} konu">
+    return `<a class="kart sinif-karti" href="#/ders/${d.id}/${g.id}" aria-label="${kac(g.title)}, ${uniteler.length} ünite, ${konuSayisi(g)} konu">
       <span class="sinif-no"><b>${no ?? kac(g.title)}</b><span>Sınıf</span></span>
       <span class="mozaik" aria-hidden="true">${mozaik}</span>
-      <span class="sayi"><span>${g.units.length} ünite</span><span>${konuSayisi(g)} konu</span></span></a>`;
+      <span class="sayi"><span>${uniteler.length} ünite</span><span>${konuSayisi(g)} konu</span></span></a>`;
   }).join("");
   return `<main class="ekran sinif-secimi">
     <header class="ust">${daireDugme("chevron.left", "Derslere dön", 'href="#/"')}${dersLogosu(d)}
@@ -110,9 +110,12 @@ function bankaKarti(unite) {
 function sinifSayfasi(d, sinif, uniteId) {
   const var_ = _dizin.konular;
   const secili = sinif.units.find((u) => u.id === uniteId) ?? sinif.units[0];
+  sonUniteYaz(secili.id);
   const programlar = { onceki: `Önceki Ortaöğretim ${d.ad} Dersi Öğretim Programı`, maarif: "Türkiye Yüzyılı Maarif Modeli" };
-  const satirlar = sinif.units.map((u, i) => `<a class="unite-satiri ${u.id === secili.id ? "secili" : ""}" href="#/ders/${d.id}/${sinif.id}/${u.id}" style="--alan:${alanRengi(u.field)}" ${u.id === secili.id ? 'aria-current="true"' : ""}>
-      <i class="serit"></i><span class="unite-ic"><span class="unite-no">${simge(uniteSimgesi(u))}<span>${i + 1}. Ünite</span></span>
+  const ana = anaUniteler(sinif).length;
+  const eskiBaslik = `<p class="program" style="margin:calc(10 * var(--u)) 0 0;padding:calc(10 * var(--u)) calc(8 * var(--u)) 0;border-top:1px solid rgba(127,127,127,.35);font-weight:700">2018 programı</p>`;
+  const satirlar = sinif.units.map((u, i) => `${u.eski && i === ana ? eskiBaslik : ""}<a class="unite-satiri ${u.id === secili.id ? "secili" : ""}" href="#/ders/${d.id}/${sinif.id}/${u.id}" style="--alan:${alanRengi(u.field)}" ${u.id === secili.id ? 'aria-current="true"' : ""}>
+      <i class="serit"></i><span class="unite-ic"><span class="unite-no">${simge(uniteSimgesi(u))}<span>${u.eski ? i + 1 - ana : i + 1}. Ünite</span></span>
       <b class="unite-ad">${satirIci(u.title)}</b><span class="sayi">${u.topics.length} konu</span></span></a>`).join("");
   const konular = secili.topics.map((t, i) => {
     const varlik = var_[t.id];
@@ -120,12 +123,12 @@ function sinifSayfasi(d, sinif, uniteId) {
       return `<div class="kart konu-satiri hazirlaniyor"><span class="rakam-rozeti">${i + 1}</span><b class="konu-ad">${satirIci(t.title)}</b><span class="durum-rozeti">Hazırlanıyor</span></div>`;
     }
     const n = varlik.slayt, ilerleme = Math.min(konuIlerleme(t.id) + 1, n);
-    return `<a class="kart konu-satiri" href="#/konu/${t.id}"><span class="rakam-rozeti dolu">${i + 1}</span><b class="konu-ad">${satirIci(t.title)}</b>
+    return `<a class="kart konu-satiri" href="#/konu/${t.id}${t.sharedSlide ? `/${t.sharedSlide}` : ""}"><span class="rakam-rozeti dolu">${i + 1}</span><b class="konu-ad">${satirIci(t.title)}</b>
       <small class="sayi">${konuIlerleme(t.id) ? `${ilerleme}/${n} slayt` : `${n} slayt`}</small></a>`;
   }).join("");
   return `<main class="ekran sinif-ekrani">
     <header class="ust">${daireDugme("chevron.left", "Sınıflar", `href="#/ders/${d.id}"`)}
-      <div class="ust-metin"><h1 class="orta">${kac(sinif.title)}</h1><p class="program">${kac(programlar[sinif.program] ?? "")}</p></div></header>
+      <div class="ust-metin"><h1 class="orta">${kac(sinif.title)}</h1><p class="program">${kac(programlar[secili.eski ? "onceki" : sinif.program] ?? "")}</p></div></header>
     <div class="sinif-govde">
       <nav class="unite-listesi" aria-label="Üniteler">${satirlar}</nav>
       <section class="unite-ayrinti" style="--alan:${alanRengi(secili.field)}">
@@ -182,7 +185,7 @@ const rozet = (s) => [
   gerekirse(s.enrichment, `<span class="etiket">${simge("sparkles")}<span>Zenginleştirme</span></span>`),
 ].join("");
 
-const SONRA_BANKA = ["g12-cembersel-hareket-", "g9-enerji-", "g9-akiskanlar-", "g9-kuvvet-ve-hareket-", "g9-fizik-bilimi-", "g10-dalgalar-", "g10-kuvvet-ve-hareket-", "g10-enerji-", "g10-elektrik-", "g11-kuvvet-ve-hareket-", "g11-elektrik-", "g11-optik-"];
+const SONRA_BANKA = ["g12-kuvvet-ve-hareket-", "g12-cembersel-hareket-", "g9-enerji-", "g9-akiskanlar-", "g9-kuvvet-ve-hareket-", "g9-fizik-bilimi-", "g10-dalgalar-", "g10-kuvvet-ve-hareket-", "g10-enerji-", "g10-elektrik-", "g11-kuvvet-ve-hareket-", "g11-elektrik-", "g11-optik-"];
 async function konuSayfasi(konuId, indeks) {
   const [k, konum] = await Promise.all([konu(konuId), konuKonumu(konuId)]);
   const sinif = konum?.sinif;
@@ -196,14 +199,15 @@ async function konuSayfasi(konuId, indeks) {
   // Öğretmen isteği (2026-12-23; 11. sınıf Kuvvet ve Hareket, Elektrik): konu anlatımı bitince "ileri" konunun soru bankasına geçer.
   const sonraBanka = bk && i === n - 1 && SONRA_BANKA.some((u) => konuId.startsWith(u)) ? `#/sorular/${konum.unite.id}/${bk.ad}` : "";
   konuIlerlemeYaz(konuId, i);
-  const s = k.slides[i];
+  const ortak = konum?.giris.sharedTopicId && !konum.giris.sharedSlide ? konum.giris.title : null; // ortak konu, açıldığı programdaki adıyla
+  const s = ortak && i === 0 && k.slides[0].type === "title" ? { ...k.slides[0], title: ortak } : k.slides[i];
   simgeSec(konuId?.startsWith("g12-cembersel-hareket-") ? "μ" : "k");
   const { html, baglan } = slaytCiz(s, { alan: alanRengi(alan), konuId });
   const geri = `#/ders/${d.id}/${sinif?.id ?? ""}${konum ? "/" + konum.unite.id : ""}`;
   const simgeAdi = konum ? uniteSimgesi(konum.unite) : alanSimgesi(alan);
   ciz(`<div class="sunum-zemin"><div class="sunum" style="--alan:${alanRengi(alan)}">
     <header class="sunum-ust">${daireDugme("xmark", "Kapat", `href="${geri}"`)}
-      <span class="sunum-simge">${simge(simgeAdi)}</span><span class="sunum-baslik">${satirIci(k.title)}</span>
+      <span class="sunum-simge">${simge(simgeAdi)}</span><span class="sunum-baslik">${satirIci(ortak ?? k.title)}</span>
       <span class="sunum-ek">${rozet(s)}${bk ? `<a class="kapsul" data-islem="soru-bankasi" href="${bankaYolu}">${simge("questionmark.circle.fill")}<span>Soru bankası</span></a>` : ""}<button class="kapsul" data-islem="kalem" aria-pressed="false">${simge("scribble.variable")}<span>Tahtaya çiz</span></button><button class="kapsul" data-islem="geri-bildirim">${simge("pencil")}<span>Geri bildirim</span></button></span></header>
     <div class="sahne"><article class="slayt tur-${s.type}">${ekBilgiEkle(s, html)}</article></div>
     <footer class="sunum-alt">
@@ -290,7 +294,7 @@ async function bankaHazirla(uniteId, konuAd, altId) {
     const konular = konum.unite.topics.map((t) => {
       const ad = konum.unite.id !== b && t.id.startsWith(konum.unite.id) ? b + t.id.slice(konum.unite.id.length) : t.id;
       return { ad, id: t.id, baslik: t.title };
-    }).filter((k) => var_[k.ad]);
+    }).filter((k, i, L) => var_[k.ad] && L.findIndex((x) => x.ad === k.ad) === i);
     const karma = var_.karma ? [{ ad: "karma", baslik: "Ünite karması" }] : [];
     banka = { unite: uniteId, b, konum, konular: [...konular, ...karma], secim: { dosyalar: new Set(), zorluk: new Set(), tur: new Set(), kalip: new Set(), kaynak: new Set(), durum: new Set(), alt: new Set(), bicim: new Set(), ara: "", disi: false }, sorular: [], gorunum: "kart", sayfa: 0, yakin: 1, adet: 6, cevaplar: false, secilen: {} };
     // Sunumdaki "Soru bankası" düğmesi: yalnız o konunun soruları, sayfa görünümünde, sayfada 16 soru.

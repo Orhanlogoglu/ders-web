@@ -336,6 +336,22 @@
 "slayt": 22,
 "soru": 6
 },
+"g12-kuvvet-ve-hareket-denge": {
+"slayt": 18,
+"soru": 0
+},
+"g12-kuvvet-ve-hareket-itme-impuls-ve-momentum": {
+"slayt": 14,
+"soru": 0
+},
+"g12-kuvvet-ve-hareket-momentumun-korunumu": {
+"slayt": 16,
+"soru": 0
+},
+"g12-kuvvet-ve-hareket-tork": {
+"slayt": 13,
+"soru": 0
+},
 "g12-modern-fizigin-goruntuleme-teknolojileri": {
 "slayt": 19,
 "soru": 5
@@ -814,6 +830,12 @@
 "g12-dalga-mekanigi-dalgalarda-kirinim-girisim": 67,
 "g12-dalga-mekanigi-elektromanyetik-dalgalar": 55,
 "karma": 10
+},
+"g12-kuvvet-ve-hareket": {
+"g12-kuvvet-ve-hareket-denge": 14,
+"g12-kuvvet-ve-hareket-itme-impuls-ve-momentum": 13,
+"g12-kuvvet-ve-hareket-momentumun-korunumu": 14,
+"g12-kuvvet-ve-hareket-tork": 13
 },
 "g12-modern-fizigin": {
 "g12-modern-fizigin-goruntuleme-teknolojileri": 56,

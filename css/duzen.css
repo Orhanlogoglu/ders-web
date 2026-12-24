@@ -90,3 +90,7 @@
   .oyun-tam .sunum-alt .ok-dugme { background: none; color: #eef4ff; border: 2px solid rgba(238, 244, 255, .6); }
   .oyun-tam .sunum-alt .ok-dugme.birincil { background: #ffd966; color: #12305c; border-color: transparent; }
 }
+/* 12. sınıf listesinde Maarif ve 2018 üniteleri birlikte durur: satırlar sıkışmaz, liste kendi içinde kayar. */
+.unite-listesi > * { flex-shrink: 0; }
+/* İ, Ö, Ü noktaları kırpılmasın (başlık iki satıra kırpılan bir kutu) */
+.sunum-baslik { padding-top: 0.18em; }

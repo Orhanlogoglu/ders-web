@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 470" width="860" height="470" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="860" height="470" fill="#FFFFFF"/>
+<rect x="40" y="30" width="30" height="410" fill="#C9CED6" stroke="#151B26" stroke-width="4"/>
+<rect x="70" y="340" width="620" height="22" fill="#E9EDF2" stroke="#151B26" stroke-width="4"/>
+<circle cx="74" cy="351" r="14" fill="#F3D9A4" stroke="#151B26" stroke-width="4"/>
+<text x="110" y="410" font-size="40" text-anchor="middle" fill="#151B26" font-weight="600">O</text>
+<line x1="690" y1="344" x2="70" y2="56" stroke="#151B26" stroke-width="4" stroke-linecap="round"/>
+<path d="M 560 340 A 130 130 0 0 1 572 290" fill="none" stroke="#151B26" stroke-width="3"/>
+<text x="508" y="322" font-size="40" text-anchor="middle" fill="#151B26" font-weight="600">30°</text>
+<text x="400" y="180" font-size="40" text-anchor="middle" fill="#C8362B" font-weight="600"><tspan font-style="italic">T</tspan></text>
+<line x1="380" y1="362" x2="380.0" y2="416.0" stroke="#C8362B" stroke-width="6" stroke-linecap="round"/><polygon points="380,440 368.0,416.0 392.0,416.0" fill="#C8362B"/>
+<text x="400" y="432" font-size="40" text-anchor="start" fill="#C8362B" font-weight="600">40 N</text>
+</svg>

@@ -1610,5 +1610,85 @@
       "ilkSlayt": 13,
       "sonSlayt": 17
     }
+  ],
+  "g12-kuvvet-ve-hareket-tork": [
+    {
+      "alt": "tork-kavrami",
+      "ad": "Tork nelere bağlıdır?",
+      "ilkSlayt": 0,
+      "sonSlayt": 6
+    },
+    {
+      "alt": "torkun-yonu-ve-toplami",
+      "ad": "Torkun yönü ve net tork",
+      "ilkSlayt": 7,
+      "sonSlayt": 8
+    },
+    {
+      "alt": "torkun-kullanimi",
+      "ad": "Torkun kullanımı, oyun ve özet",
+      "ilkSlayt": 9,
+      "sonSlayt": 12
+    }
+  ],
+  "g12-kuvvet-ve-hareket-denge": [
+    {
+      "alt": "denge-kosullari",
+      "ad": "Denge koşulları",
+      "ilkSlayt": 0,
+      "sonSlayt": 7
+    },
+    {
+      "alt": "kutle-ve-agirlik-merkezi",
+      "ad": "Kütle ve ağırlık merkezi",
+      "ilkSlayt": 8,
+      "sonSlayt": 13
+    },
+    {
+      "alt": "devrilme-ve-ozet",
+      "ad": "Devrilme, oyun ve özet",
+      "ilkSlayt": 14,
+      "sonSlayt": 17
+    }
+  ],
+  "g12-kuvvet-ve-hareket-itme-impuls-ve-momentum": [
+    {
+      "alt": "momentum",
+      "ad": "Momentum",
+      "ilkSlayt": 0,
+      "sonSlayt": 3
+    },
+    {
+      "alt": "itme-ve-momentum-degisimi",
+      "ad": "İtme ve momentum değişimi",
+      "ilkSlayt": 4,
+      "sonSlayt": 7
+    },
+    {
+      "alt": "itmenin-kullanimi",
+      "ad": "Durma süresi, oyun ve özet",
+      "ilkSlayt": 8,
+      "sonSlayt": 13
+    }
+  ],
+  "g12-kuvvet-ve-hareket-momentumun-korunumu": [
+    {
+      "alt": "korunum-yasasi",
+      "ad": "Momentumun korunumu",
+      "ilkSlayt": 0,
+      "sonSlayt": 3
+    },
+    {
+      "alt": "tek-boyutta-carpisma",
+      "ad": "Tek boyutta çarpışma ve ayrılma",
+      "ilkSlayt": 4,
+      "sonSlayt": 8
+    },
+    {
+      "alt": "iki-boyut-ve-uygulamalar",
+      "ad": "İki boyut, uygulamalar ve özet",
+      "ilkSlayt": 9,
+      "sonSlayt": 15
+    }
   ]
 }

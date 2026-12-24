@@ -30,7 +30,20 @@ export const DERSLER = [
 export const ders = (id) => DERSLER.find((d) => d.id === id);
 export const dersOfSinif = (sinifId) => DERSLER.find((d) => d.onek === sinifId[0]);
 
-export const mufredat = () => getir("curriculum.json");
+// 12. sınıf: önce Maarif üniteleri (g12-maarif), altında 2018 üniteleri (`eski`). İki programda da olan konu (sharedTopicId)
+// yeniden yazılmaz; 2018 konusunun dosyası, ilerlemesi ve soruları kullanılır.
+let _mufredat = null;
+export const mufredat = () => (_mufredat ??= getir("curriculum.json").then((m) => {
+  const yeni = m.grades.find((g) => g.id === "g12-maarif"), eski = m.grades.find((g) => g.id === "g12");
+  if (!yeni || !eski) return m;
+  const units = [
+    ...yeni.units.map((u) => ({ ...u, topics: u.topics.map((t) => (t.sharedTopicId ? { ...t, id: t.sharedTopicId } : t)) })),
+    ...eski.units.map((u) => ({ ...u, eski: true })),
+  ];
+  return { ...m, grades: m.grades.filter((g) => g !== yeni).map((g) => (g === eski ? { ...eski, program: "maarif", units } : g)) };
+}));
+/** Sınıf kartında sayılan üniteler (2018 programının üniteleri hariç). */
+export const anaUniteler = (sinif) => sinif.units.filter((u) => !u.eski);
 // Alt başlıklar (yalnız web): web/altkonular.json, konu → [{ alt, ad, ilkSlayt, sonSlayt }]; sorularda `alt:<kimlik>` etiketi.
 let _alt = null;
 export const altkonular = () => (_alt ??= fetch(new URL("../altkonular.json", import.meta.url)).then((r) => (r.ok ? r.json() : {})).catch(() => ({})));
@@ -39,7 +52,20 @@ export const slaytAlti = (altlar, indeks) => (altlar ?? []).find((x) => indeks >
 /** Konunun alt başlıkları, sırayla, tekrarsız: [{alt, ad}]. */
 export const altListesi = (altlar) => { const g = new Set(); return (altlar ?? []).filter((x) => !g.has(x.alt) && g.add(x.alt)).map(({ alt, ad }) => ({ alt, ad })); };
 export const altEtiketi = (q) => (q.tags ?? []).find((t) => t.startsWith("alt:"))?.slice(4);
-export const dizin = () => fetch(new URL("../dizin.json", import.meta.url)).then((r) => r.json());
+// Ortak konuların soru dosyası 2018 ünitesinin klasöründedir: banka adı → klasör.
+const ORTAK_KLASOR = new Map();
+export const bankaKlasoru = (bankaUnitesi, ad) => ORTAK_KLASOR.get(`${bankaUnitesi}/${ad}`) ?? bankaUnitesi;
+export const dizin = async () => {
+  const [d, m] = await Promise.all([fetch(new URL("../dizin.json", import.meta.url)).then((r) => r.json()), mufredat()]);
+  for (const g of m.grades) for (const u of g.units) for (const t of u.topics ?? []) {
+    if (!t.sharedTopicId) continue;
+    const klasor = Object.keys(d.banka).find((k) => k !== u.id && !ORTAK_KLASOR.has(`${k}/${t.id}`) && d.banka[k][t.id]);
+    if (!klasor) continue;
+    ORTAK_KLASOR.set(`${u.id}/${t.id}`, klasor);
+    (d.banka[u.id] ??= {})[t.id] = d.banka[klasor][t.id];
+  }
+  return d;
+};
 // Yalnızca web'de olan ek slaytlar (iPad henüz bilmeyen sahneler): web/ek/<konuKimliği>.json, { ek: [{ sonra: "slayt başlığı", slayt }] }.
 // iPad bu sahneyi alınca slayt ortak içeriğe taşınır ve ek dosyası silinir.
 const konuOnbellek = new Map();
@@ -80,7 +106,7 @@ export function ekSorular(ad) {
   }
   return _ek.get(ad);
 }
-export const soruDosyasi = (bankaUnitesi, ad) => getir(`questions/${bankaUnitesi}/${ad}.json`);
+export const soruDosyasi = (bankaUnitesi, ad) => getir(`questions/${bankaKlasoru(bankaUnitesi, ad)}/${ad}.json`);
 /** Ekranda görünen banka soruları: doğrulanmış, zenginleştirme ve program dışı olmayanlar (QuestionBankBrowse.isVisible). */
 export const gorunur = (q) => q.verified && !q.enrichment && !q.beyondProgram;
 /** Müfredat ünitesinin banka klasörü; 12. sınıf fen lisesi üniteleri Anadolu bankasını kullanır (bankUnitId). */
@@ -99,8 +125,15 @@ export async function siniflar(dersId) {
 }
 
 /** Konunun sınıfı, ünitesi ve müfredattaki kaydı (alan rengi ve simgesi ünitedendir). */
+let _sonUnite = null;
+export const sonUniteYaz = (id) => { _sonUnite = id; };
 export async function konuKonumu(konuId) {
   const m = await mufredat();
+  // Ortak konu iki ünitede birden bulunur: son açılan ünite önceliklidir (geri düğmesi oraya döner).
+  for (const sinif of m.grades) for (const unite of sinif.units) {
+    const giris = unite.id === _sonUnite && (unite.topics ?? []).find((t) => t.id === konuId);
+    if (giris) return { sinif, unite, giris };
+  }
   for (const sinif of m.grades) for (const unite of sinif.units) {
     const giris = (unite.topics ?? []).find((t) => t.id === konuId);
     if (giris) return { sinif, unite, giris };
