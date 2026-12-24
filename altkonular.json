@@ -1012,7 +1012,7 @@
       "alt": "ozet-ve-yazili",
       "ad": "Faraday kafesi, osiloskop, özet ve yazılı sorular",
       "ilkSlayt": 21,
-      "sonSlayt": 25
+      "sonSlayt": 24
     }
   ],
   "g11-elektrik-manyetik-alan-ve-manyetik-kuvvet": [
@@ -1032,7 +1032,7 @@
       "alt": "ozet-ve-yazili",
       "ad": "Basit motor deneyi, araştırma, özet ve yazılı sorular",
       "ilkSlayt": 33,
-      "sonSlayt": 35
+      "sonSlayt": 33
     }
   ],
   "g11-elektrik-induksiyon-akimi": [
@@ -1066,13 +1066,13 @@
       "alt": "nitelikler-ve-kullanim",
       "ad": "Nitelikler ve kullanım alanları",
       "ilkSlayt": 5,
-      "sonSlayt": 9
+      "sonSlayt": 8
     },
     {
       "alt": "ozet-ve-yazili",
       "ad": "STEM, özet ve yazılı sorular",
-      "ilkSlayt": 10,
-      "sonSlayt": 12
+      "ilkSlayt": 9,
+      "sonSlayt": 9
     }
   ],
   "g11-optik-isik-siddeti-isik-akisi": [
@@ -1080,19 +1080,19 @@
       "alt": "nicelikler",
       "ad": "Işık şiddeti, akı ve aydınlanma kavramları",
       "ilkSlayt": 0,
-      "sonSlayt": 5
+      "sonSlayt": 4
     },
     {
       "alt": "aydinlanma-ve-uzaklik",
       "ad": "Aydınlanma ve uzaklık ilişkisi",
-      "ilkSlayt": 6,
-      "sonSlayt": 11
+      "ilkSlayt": 5,
+      "sonSlayt": 9
     },
     {
       "alt": "ozet-ve-yazili",
-      "ad": "Eğik gelme, örnekler, özet ve yazılı sorular",
-      "ilkSlayt": 12,
-      "sonSlayt": 15
+      "ad": "Özet",
+      "ilkSlayt": 10,
+      "sonSlayt": 10
     }
   ],
   "g11-optik-duzlem-aynalar": [
@@ -1100,19 +1100,19 @@
       "alt": "yansima-yasalari",
       "ad": "Yansıma ve yansıma yasaları",
       "ilkSlayt": 0,
-      "sonSlayt": 7
+      "sonSlayt": 4
     },
     {
       "alt": "duzlem-aynada-goruntu",
-      "ad": "Düzlem aynada görüntü",
-      "ilkSlayt": 8,
-      "sonSlayt": 11
+      "ad": "Düzlem aynada görüntü, açılı aynalar",
+      "ilkSlayt": 5,
+      "sonSlayt": 10
     },
     {
       "alt": "ozet-ve-yazili",
-      "ad": "Açılı aynalar, örnekler, özet ve yazılı sorular",
-      "ilkSlayt": 12,
-      "sonSlayt": 16
+      "ad": "Özet",
+      "ilkSlayt": 11,
+      "sonSlayt": 11
     }
   ],
   "g11-optik-kuresel-aynalar": [

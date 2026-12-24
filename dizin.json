@@ -141,7 +141,7 @@
 "soru": 13
 },
 "g11-elektrik-elektriksel-kuvvet": {
-"slayt": 26,
+"slayt": 25,
 "soru": 5
 },
 "g11-elektrik-induksiyon-akimi": {
@@ -149,11 +149,11 @@
 "soru": 5
 },
 "g11-elektrik-manyetik-alan-ve-manyetik-kuvvet": {
-"slayt": 36,
+"slayt": 34,
 "soru": 5
 },
 "g11-elektrik-transformatorler": {
-"slayt": 13,
+"slayt": 10,
 "soru": 5
 },
 "g11-kuvvet-ve-hareket-duzgun-cembersel-hareket": {
@@ -181,7 +181,7 @@
 "soru": 5
 },
 "g11-optik-duzlem-aynalar": {
-"slayt": 17,
+"slayt": 12,
 "soru": 5
 },
 "g11-optik-fiber-optik": {
@@ -193,7 +193,7 @@
 "soru": 5
 },
 "g11-optik-isik-siddeti-isik-akisi": {
-"slayt": 16,
+"slayt": 11,
 "soru": 5
 },
 "g11-optik-kirilma": {

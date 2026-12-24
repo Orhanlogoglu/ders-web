@@ -13,30 +13,39 @@
       "type": "imageText",
       "title": "Sınıfın aydınlatılması",
       "image": "g11-optik-derslik-aydinlatma.jpg",
-      "body": "Akşam etüdünde arka sıralar kitabı okumakta zorlanıyor. Daha çok lamba mı takılmalı, lambalar sıralara mı yaklaştırılmalı, yoksa daha çok lümen veren lambalar mı alınmalı?\n\nHer seçenek aydınlanmayı farklı bir yoldan artırır. Hangisinin neyi değiştirdiğini bu konuda birlikte bulacağız."
+      "body": "Arka sıralar kitabı okumakta zorlanıyorsa üç yol vardır: daha çok lamba takmak, lambaları sıralara yaklaştırmak ya da daha çok lümen veren lambalar kullanmak.\n\nHer yol aydınlanmayı farklı bir nicelikle artırır."
     },
     {
       "type": "steps",
-      "title": "Üç nicelik",
-      "lead": "Üçü de ölçülebilen niceliklerdir.",
+      "title": "Işık akısı, ışık şiddeti ve aydınlanma",
       "steps": [
-        "**Işık şiddeti:** Kaynağın belli bir yönde ne kadar güçlü ışık verdiği. Simgesi *I*, birimi kandela (cd).",
-        "**Işık akısı:** Kaynaktan birim zamanda çıkan toplam görünür ışık. Simgesi *Φ*, birimi lümen (lm).",
-        "**Aydınlanma:** Bir yüzeyin birim alanına düşen ışık akısı. Simgesi *E*, birimi lüks (lx).",
-        "**Işık ölçer:** Bir yüzeydeki aydınlanmayı lüks cinsinden ölçen aygıt (lüksmetre)."
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Işık şiddeti ile ışık akısı",
-      "lead": "Işık akısı kaynağın toplam ışığını, ışık şiddeti ise tek bir yöne giden ışığı anlatır.",
-      "steps": [
-        "**Akı:** Kaynaktan her yöne çıkan ışığın toplamıdır; kaynağın ne kadar ışık verdiğini anlatır.",
-        "**Şiddet:** Bu ışığın belli bir yöne ne kadar yoğun gönderildiğini anlatır.",
-        "**Orantı:** Işığı yönlere aynı biçimde dağıtan iki kaynaktan akısı 2 kat olanın her yöndeki şiddeti de 2 kattır.",
-        "**Yansıtıcı:** El feneri ışığı dar bir demete toplar; akı neredeyse aynı kalır, demet yönündeki şiddet artar.",
-        "**Aydınlanma:** Şiddet büyüdükçe o yöndeki yüzeylere daha çok akı düşer; yüzeyler daha çok aydınlanır."
-      ]
+        "**Işık akısı** (*Φ*): kaynaktan birim zamanda her yöne çıkan toplam görünür ışık. Birimi lümen (lm).",
+        "**Işık şiddeti** (*I*): kaynağın belli bir yönde ne kadar yoğun ışık verdiği. Birimi kandela (cd).",
+        "Yansıtıcı, ışığı dar bir demete toplar: akı neredeyse aynı kalır, demet yönündeki şiddet artar.",
+        "**Aydınlanma** (*E*): bir yüzeyin birim alanına düşen akı. Birimi lüks (lx); lüksmetreyle ölçülür. Alan yarıya inince aydınlanma 2 katına çıkar."
+      ],
+      "webScene": {
+        "scene": "lightQuantities",
+        "beats": [
+          {
+            "phase": "aki",
+            "caption": "**Işık akısı** (*Φ*): kaynaktan birim zamanda her yöne çıkan toplam görünür ışık. Birimi lümen (lm)."
+          },
+          {
+            "phase": "siddet",
+            "caption": "**Işık şiddeti** (*I*): kaynağın belli bir yönde ne kadar yoğun ışık verdiği. Birimi kandela (cd)."
+          },
+          {
+            "phase": "yansitici",
+            "caption": "Yansıtıcı, ışığı dar bir demete toplar: akı neredeyse aynı kalır, demet yönündeki şiddet artar."
+          },
+          {
+            "phase": "aydinlanma",
+            "caption": "**Aydınlanma** (*E*): bir yüzeyin birim alanına düşen akı. Birimi lüks (lx); lüksmetreyle ölçülür. Alan yarıya inince aydınlanma 2 katına çıkar."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "imageText",
@@ -46,7 +55,7 @@
     },
     {
       "type": "steps",
-      "title": "Güç, enerji ve ışık (hatırlatma)",
+      "title": "Hatırlayalım: güç, enerji ve ışık",
       "lead": "Elektrik konusundan: güç, birim zamanda aktarılan enerjidir; 1 W = 1 J/s.",
       "steps": [
         "8,5 W'lık bir ampul her saniye 8,5 J elektrik enerjisi harcar.",
@@ -70,123 +79,34 @@
     },
     {
       "type": "steps",
-      "title": "Örnek: tahtanın aydınlanması",
-      "lead": "Bir yansıtıcı lamba, 1800 lm'lik ışık akısını 3 m × 1,2 m boyutlu tahtaya eşit dağıtıyor. Tahtanın aydınlanması kaç lükstür?",
+      "title": "Uzaklaştıkça aydınlanma nasıl azalır?",
       "steps": [
-        "Tahtanın alanı: *A* = 3 m · 1,2 m = 3,6 m²",
-        "*E* = *Φ* / *A* = 1800 lm / 3,6 m² = 500 lx",
-        "Aynı akı iki katı büyüklükte bir yüzeye yayılsaydı aydınlanma yarıya, 250 lx'e inerdi."
-      ]
-    },
-    {
-      "type": "imageText",
-      "title": "Kaynaktan uzaklaştıkça",
-      "image": "g11-optik-ters-kare.png",
-      "body": ""
-    },
-    {
-      "type": "steps",
-      "title": "Benzetme etkinliği: püskürtme boya",
-      "lead": "Boya damlacıkları, kaynaktan çıkan ışığın modeli olsun.",
-      "steps": [
-        "**Düzenek:** Duvara beyaz kâğıtlar asılır; sprey boya kâğıda dik tutularak 10, 20 ve 30 cm uzaktan birer saniye sıkılır.",
-        "**Değişkenler:** Bağımsız: uzaklık. Bağımlı: lekenin alanı ve koyuluğu. Sabit: sıkma süresi, sprey.",
-        "**Beklenen sonuç:** Uzaklık arttıkça aynı boya daha geniş alana yayılır; leke büyür ve açılır.",
-        "**Benzetme:** Boya miktarı ışık akısına, lekenin koyuluğu aydınlanmaya karşılık gelir.",
-        "**Güvenlik:** Açık havada ya da iyi havalanan yerde, maske ve eldivenle çalışın."
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Deney: ışık ölçerle veri toplayalım",
-      "lead": "Karanlık bir odada küçük bir lamba ve ışık ölçer (ya da telefonun ışık algılayıcısı) kullanılır.",
-      "steps": [
-        "**Düzenek:** Lamba sabit; ışık ölçer lambaya bakacak biçimde bir cetvel boyunca kaydırılır.",
-        "**Değişkenler:** Bağımsız: uzaklık *d*. Bağımlı: aydınlanma *E*. Sabit: lamba, ölçerin açısı.",
-        "**Ölçüm:** *d* = 0,5 m'den 2 m'ye kadar her 0,25 m'de *E* okunup tabloya yazılır.",
-        "**Beklenen sonuç:** Uzaklık iki katına çıkınca aydınlanma yaklaşık dörtte birine iner.",
-        "**İkinci deney:** Uzaklık sabitken lamba sayısı 1, 2, 3 yapılır; aydınlanma lamba sayısıyla artar."
-      ]
-    },
-    {
-      "type": "graph",
-      "title": "Örnek veri seti: aydınlanma–uzaklık",
-      "graph": {
-        "kind": "line",
-        "xLabel": "Uzaklık (m)",
-        "yLabel": "Aydınlanma (lx)",
-        "series": [
+        "Kaynaktan 1 m uzakta 36 ışının hepsi tek kareye düşer: *E* = 100 lx.",
+        "2 m uzakta aynı ışınlar 4 kareye yayılır: aydınlanma 4'te 1'ine iner, 25 lx.",
+        "3 m uzakta 9 kareye yayılır: aydınlanma 9'da 1'ine iner, yaklaşık 11 lx.",
+        "Işıkölçer uzaklaştıkça aydınlanma önce hızla, sonra yavaş azalır: *E*, uzaklığın karesiyle ters orantılıdır."
+      ],
+      "webScene": {
+        "scene": "inverseSquareLight",
+        "beats": [
           {
-            "name": "*I* = 100 cd",
-            "points": [
-              [
-                0.5,
-                400
-              ],
-              [
-                0.75,
-                177.78
-              ],
-              [
-                1,
-                100
-              ],
-              [
-                1.25,
-                64
-              ],
-              [
-                1.5,
-                44.44
-              ],
-              [
-                1.75,
-                32.65
-              ],
-              [
-                2,
-                25
-              ]
-            ]
+            "phase": "bir",
+            "caption": "Kaynaktan 1 m uzakta 36 ışının hepsi tek kareye düşer: *E* = 100 lx."
           },
           {
-            "name": "*I* = 50 cd",
-            "points": [
-              [
-                0.5,
-                200
-              ],
-              [
-                0.75,
-                88.89
-              ],
-              [
-                1,
-                50
-              ],
-              [
-                1.25,
-                32
-              ],
-              [
-                1.5,
-                22.22
-              ],
-              [
-                1.75,
-                16.33
-              ],
-              [
-                2,
-                12.5
-              ]
-            ]
+            "phase": "iki",
+            "caption": "2 m uzakta aynı ışınlar 4 kareye yayılır: aydınlanma 4'te 1'ine iner, 25 lx."
+          },
+          {
+            "phase": "uc",
+            "caption": "3 m uzakta 9 kareye yayılır: aydınlanma 9'da 1'ine iner, yaklaşık 11 lx."
+          },
+          {
+            "phase": "grafik",
+            "caption": "Işıkölçer uzaklaştıkça aydınlanma önce hızla, sonra yavaş azalır: *E*, uzaklığın karesiyle ters orantılıdır."
           }
         ],
-        "shadeArea": false,
-        "note": "Örnek veri (gerçek ölçüm değildir). Uzaklık 1 m'den 2 m'ye çıkınca aydınlanma 100 lx'ten 25 lx'e iner: dörtte biri. Işık şiddeti yarıya inince her uzaklıkta aydınlanma da yarıya iner.",
-        "xStep": 0.25,
-        "yStep": 50
+        "start": {}
       }
     },
     {
@@ -203,20 +123,44 @@
     },
     {
       "type": "steps",
-      "title": "Örnek: masa lambası",
-      "lead": "Işık şiddeti 180 cd olan bir masa lambası, kitabın 0,6 m tam üstünde duruyor. Kitabın aydınlanması kaç lükstür? Lamba kitaba 1,2 m uzaklığa çıkarılırsa aydınlanma ne olur?",
+      "title": "Işık yüzeye eğik gelirse",
       "steps": [
-        "*E* = *I* / *d*² = 180 / 0,6² = 180 / 0,36 = 500 lx",
-        "Uzaklık 1,2 m olursa: *E* = 180 / 1,2² = 180 / 1,44 = 125 lx",
-        "Uzaklık 2 katına çıktı, aydınlanma 4'te 1'ine indi: 500 / 4 = 125 lx.",
-        "Okuma için genellikle birkaç yüz lüks önerilir; lambayı kitaba yakın tutmak daha iyidir."
-      ]
+        "Işık yüzeye dik gelince demet en dar alana düşer: aydınlanma en büyüktür.",
+        "Yüzey eğildikçe aynı akı daha geniş alana yayılır. 60° eğimde alan 2 katına çıkar, aydınlanma yarıya iner.",
+        "Kışın Güneş ışınları yere daha eğik gelir: aynı demet geniş alana yayılır, yer daha az ışık alır."
+      ],
+      "webScene": {
+        "scene": "obliqueLight",
+        "beats": [
+          {
+            "phase": "dik",
+            "caption": "Işık yüzeye dik gelince demet en dar alana düşer: aydınlanma en büyüktür."
+          },
+          {
+            "phase": "egik",
+            "caption": "Yüzey eğildikçe aynı akı daha geniş alana yayılır. 60° eğimde alan 2 katına çıkar, aydınlanma yarıya iner."
+          },
+          {
+            "phase": "mevsim",
+            "caption": "Kışın Güneş ışınları yere daha eğik gelir: aynı demet geniş alana yayılır, yer daha az ışık alır."
+          }
+        ],
+        "start": {}
+      }
     },
     {
-      "type": "imageText",
-      "title": "Işık yüzeye eğik gelirse",
-      "image": "g11-optik-egik-gelis.png",
-      "body": "Aynı ışık demeti eğik gelince daha geniş bir alana yayılır. Akı aynı, alan büyük: aydınlanma azalır.\n\nKışın Güneş ışınları yere daha eğik geldiği için yer birim alan başına daha az ışık alır."
+      "type": "steps",
+      "title": "Oyun: aydınlanmayı ayarla",
+      "lead": "Önce hesaplayın, sonra ışığı açın.",
+      "steps": [
+        "**Alan:** panoda istenen aydınlanma için genişliği bulun.",
+        "**Uzaklık:** lambayı kitabın üstünde doğru yüksekliğe yerleştirin.",
+        "**İki lamba:** kartın iki yüzü eşit aydınlansın."
+      ],
+      "webSim": {
+        "simulation": "lightGame",
+        "start": {}
+      }
     },
     {
       "type": "summary",

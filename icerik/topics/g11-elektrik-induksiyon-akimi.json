@@ -273,7 +273,7 @@
     },
     {
       "type": "steps",
-      "title": "Deney: LED ile alternatif akım",
+      "title": "LED ile alternatif akım",
       "steps": [
         "Mıknatıs bobine yaklaşırken akı artar; bobinin sol ucu N olur (Lenz), akım LED-A'dan geçer: LED-A yanar.",
         "Mıknatıs uzaklaşırken akı azalır; akım yön değiştirir, ters bağlı LED-B yanar.",

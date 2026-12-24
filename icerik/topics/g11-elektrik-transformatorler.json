@@ -190,41 +190,6 @@
       }
     },
     {
-      "type": "steps",
-      "title": "Araştırma: kullanım alanları ve bilgi görseli",
-      "steps": [
-        "**Görev:** Gruplar evde, okulda ve şehirde transformatör kullanılan yerleri araştırır.",
-        "**Kayıt:** Her örnekte transformatörün yükseltici mi alçaltıcı mı olduğu ve neden kullanıldığı yazılır.",
-        "**Değerlendirme:** Transformatör olmasaydı bu cihazlar ve elektrik iletimi nasıl etkilenirdi, tartışılır.",
-        "**Bilgi görseli:** Transformatörün yapısını ve kullanım alanlarını gösteren bir afiş ya da dijital görsel hazırlanır."
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "STEM: yükseltici ve alçaltıcı düzenek (1)",
-      "enrichment": true,
-      "steps": [
-        "**Problem:** 6 V'luk alternatif gerilimle hem 3 V'luk hem 12 V'luk bir lambayı yakacak düzenek tasarlayın.",
-        "**Araştırma:** Transformatörün yapısı, çekirdek malzemesi ve sarım sayısının etkisi araştırılır.",
-        "**Tasarım:** Bobinlerin sarım sayıları ölçüm tablosundan yararlanılarak planlanır, çizimle gösterilir.",
-        "**Prototip:** Demir çekirdeğin üzerine yalıtkan kaplı bakır tel sarılarak bobinler yapılır.",
-        "**Test:** İkincil gerilim voltmetreyle ölçülür, lambanın parlaklığı gözlenir.",
-        "**Güvenlik:** Yalnızca düşük gerilimli alternatif akım kaynağı kullanılır; şebekeye bağlanmaz."
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "STEM: yükseltici ve alçaltıcı düzenek (2)",
-      "enrichment": true,
-      "steps": [
-        "**Karşılaştırma:** Ölçülen gerilimler beklenen değerlerle karşılaştırılır; farkların nedenleri tartışılır.",
-        "**Kayıplar:** Tellerin ve çekirdeğin ısınması ikincil gerilimi biraz düşürür.",
-        "**İyileştirme:** Çekirdek kapalı çerçeve biçiminde yapılır, bobinler sıkı sarılır; ölçüm tekrarlanır.",
-        "**Ayar:** Bobinin farklı sarımlarından ara uçlar çıkarılarak tek düzenekten farklı gerilimler alınır.",
-        "**Sunum:** Tasarım süreci, ölçümler ve iyileştirmeler sınıfa sunulur."
-      ]
-    },
-    {
       "type": "summary",
       "title": "Özet",
       "bullets": [

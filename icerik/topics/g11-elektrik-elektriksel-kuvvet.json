@@ -479,17 +479,6 @@
       ]
     },
     {
-      "type": "steps",
-      "title": "Araştırma: Faraday kafesi",
-      "steps": [
-        "**Kaynak seçimi:** Gruplar kullanacakları kaynakları belirler: genel ağ, kütüphane, dergi.",
-        "**Bilgi toplama:** Faraday kafesinin yapısı ve kullanım alanları hakkında bilgi derlenir.",
-        "**Doğrulama:** Bilgiler sınıfta paylaşılır, tartışılır; birden çok güvenilir kaynakta geçenler kabul edilir.",
-        "**Küçük deney:** Bir telefon kapağı sıkı kapanan metal bir kutuya konup aranır; çoğu zaman bağlantı kurulamaz.",
-        "**Sunum:** Doğruluğu teyit edilen bilgilerle grup sunumu hazırlanır."
-      ]
-    },
-    {
       "type": "summary",
       "title": "Özet",
       "bullets": [

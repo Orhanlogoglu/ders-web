@@ -722,30 +722,6 @@
       "beyondProgram": true
     },
     {
-      "type": "steps",
-      "title": "Deney: basit bir elektrik motoru",
-      "steps": [
-        "**Malzeme:** Pil, iki çengelli iğne, yalıtkan kaplı bakır tel ve küçük bir mıknatıs.",
-        "**Çerçeve:** Tel bir kalemin çevresine birkaç tur sarılır; iki ucu çerçevenin iki yanından dışarı uzatılır.",
-        "**Püf noktası:** Bir uçta kaplama tamamen, öteki uçta yalnızca bir yüzü kazınır; akım her turun yarısında geçer.",
-        "**Çalıştırma:** İğneler pilin kutuplarına tutturulur, çerçeve iğnelere oturtulur; mıknatıs altına konur.",
-        "**Güvenlik:** Devre kısa devreye yakındır; tel ve pil ısınır. Deneyi kısa tutun.",
-        "**Değerlendirme:** Mıknatıs ya da pil ters çevrilince ne olur? Deneyin; motorunuzu gerçek motorlarla karşılaştırın."
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Araştırma: manyetik alan ve sağlık",
-      "enrichment": true,
-      "steps": [
-        "**Kaynaklar:** Yüksek gerilim hatları, transformatörler ve ev aletleri çevrelerinde manyetik alan oluşturur.",
-        "**Uzaklık:** Ev aletlerinin alanı birkaç on santimetrede küçülür; yüksek gerilim hatlarınınki daha uzağa uzanır.",
-        "**Bilinenler:** Uluslararası kuruluşlar sınır değerler belirlemiştir; evlerdeki değerler genellikle bunların çok altındadır.",
-        "**Tartışılanlar:** Uzun süre düşük düzeyde maruz kalmanın etkileri araştırılıyor; kesin bir sonuca varılmadı.",
-        "**Görev:** Dünya Sağlık Örgütü gibi güvenilir kaynaklardan bilgi toplayın; kaynağı belirsiz iddiaları ayıklayın."
-      ]
-    },
-    {
       "type": "summary",
       "title": "Özet",
       "bullets": [
