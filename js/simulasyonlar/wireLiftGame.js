@@ -11,8 +11,10 @@ export const moment = (tm, aci) => tm * Math.cos(aci * Math.PI / 180);          
 export const gerekenAci = (s) => Math.round(Math.acos(s.t / s.tm) * 180 / Math.PI);
 
 const AK = 24, CX = 300, CY = 226, L = 118;
+// Döndürme etkisi (öğretmen notu 2026-12-24): alana paralel kare ya da çember çerçeve, τ = B·I·A·N (π = 3).
+const yuzey = (s) => (s.r ? 3 * s.r * s.r : s.a * s.a), birTork = (s) => s.B * yuzey(s) * s.N, torkAkimi = (s) => s.t / birTork(s);
 export const { ayarlar, formuller, aciklama, isaretci, okumalar, ciz } = oyunYap({
-  ad: "Teli kaldır", formuller: ["*F* = *B*·*I*·ℓ", "Denge: *B*·*I*·ℓ = *m*·*g*"],
+  ad: "Teli kaldır", formuller: ["*F* = *B*·*I*·ℓ", "Denge: *B*·*I*·ℓ = *m*·*g*", "*τ* = *B*·*I*·*A*·*N*"],
   bolumler: [
     { ad: "Teli kaldır", sayilar: [{ m: 20, l: 0.5, B: -0.1 }, { m: 30, l: 0.5, B: 0.2 }, { m: 10, l: 0.5, B: -0.1 }, { m: 40, l: 0.4, B: 0.2 }, { m: 60, l: 0.5, B: -0.2 }],
       gorev: "Tel havada dursun: akım okunu ucundan çek.", dugme: "BIRAK", basari: "Tel havada duruyor!", kart: [94, 72, 330],
@@ -46,5 +48,19 @@ export const { ayarlar, formuller, aciklama, isaretci, okumalar, ciz } = oyunYap
         return [CX, CY];
       },
       okuma: (y, b) => [{ ad: "En büyük moment", deger: say(y.s.tm), birim: "N·m" }, { ad: "Açı *θ*", deger: say(y.q), birim: "°" }, { ad: "Moment *τ*", deger: b ? say(moment(y.s.tm, y.q)) : "?", birim: "N·m" }] },
+    { ad: "Döndür", sayilar: [{ a: 0.2, B: 0.5, N: 50, t: 2 }, { r: 0.1, B: 0.4, N: 50, t: 1.8 }, { a: 0.1, B: 0.5, N: 100, t: 2 }, { r: 0.2, B: 0.5, N: 50, t: 4.5 }, { a: 0.3, B: 0.2, N: 50, t: 2.25 }],
+      gorev: (s) => `${s.r ? "Çember" : "Kare"} çerçeveye ${nb(s.t, "N·m")} tork etkisin: akımı ayarla.`, dugme: "AKIM VER", basari: "Tork tam istenen kadar!", kart: [380, 196, 248],
+      ipucu: (s) => [s.r ? `*A* = 3·${say(s.r)}² = ${nb(yuzey(s), "m²")}` : `*A* = ${say(s.a)}² = ${nb(yuzey(s), "m²")}`, "*τ* = *B*·*I*·*A*·*N*", `1 A için ${nb(birTork(s), "N·m")}`], cozum: (s) => `*I* = ${say(s.t)} / (${say(s.B)}·${say(yuzey(s))}·${s.N}) = ${nb(torkAkimi(s), "A")}`,
+      ilk: () => 1, surukle: (y, px) => adimla((px - 60) / 50, 0.1, 0.2, 5), sure: () => 1.8, iyi: (y) => Math.abs(y.q - torkAkimi(y.s)) <= 0.06, fark: (y) => `Tork ${nb(birTork(y.s) * y.q, "N·m")} oldu`,
+      sahne(ctx, w, y, u, o) {
+        // önden: alan sağa, eksen düşey; akım saat yönünün tersine: sol kenarda kuvvet ⊙, sağ kenarda ⊗
+        const s = y.s, X = 210, Y = 190, R = 74, dn = o.hazir ? 1 : Math.cos(1.1 * Math.min(u / 1.8, 1)), P = s.r ? Array.from({ length: 49 }, (_, i) => [X + R * dn * Math.cos(i * Math.PI / 24), Y + R * Math.sin(i * Math.PI / 24)]) : [[X - R * dn, Y - R], [X + R * dn, Y - R], [X + R * dn, Y + R], [X - R * dn, Y + R], [X - R * dn, Y - R]];
+        for (let i = 0; i < 5; i++) ok(ctx, 70, 100 + 45 * i, 356, 100 + 45 * i, alfaRenk(ALAN, 0.4), 1.8); etiket(ctx, "*B*", 368, 82, ALAN, "leading"); kalem(ctx, [[X, 84], [X, 296]], TC.soluk, 1.6, { kesik: [9, 6] }); for (const k of [6, 0]) kalem(ctx, P.map(([a, b]) => [a + k, b - k]), k ? alfaRenk(TC.cisim, 0.5) : TC.cisim, k ? 2.4 : 5); ok(ctx, X - R * dn, Y - 50, X - R * dn, Y - 24, AKIM, 4); ok(ctx, X + R * dn, Y + 50, X + R * dn, Y + 24, AKIM, 4);
+        if (!o.hazir) { sayfaya(ctx, X - R * dn, Y, 1, 14, TC.kuvvet); sayfaya(ctx, X + R * dn, Y, -1, 14, TC.kuvvet); }
+        [[`istenen *τ* = ${nb(s.t, "N·m")}`, TC.kuvvet], [`*B* = ${nb(s.B, "T")},  *N* = ${s.N}`, TC.cizgi], [s.r ? `yarıçap ${nb(s.r, "m")} (π = 3)` : `kenar ${nb(s.a, "m")}`, TC.cizgi], ...(o.bitti ? [[`*τ* = ${nb(birTork(s) * y.q, "N·m")}`, TC.kuvvet]] : [])].forEach(([m, c], i) => etiket(ctx, m, 622, 86 + 30 * i, c, "trailing"));
+        const x = 60 + 50 * y.q; kalem(ctx, [[60, 356], [310, 356]], TC.soluk, 1.8); kalem(ctx, [[60, 356], [x, 356]], AKIM, 4); etiket(ctx, `*I* = ${nb(y.q, "A", 1)}`, 60, 326, AKIM, "leading"); if (o.hazir) tutamak(ctx, x, 356, o.nefes, AKIM);
+        return [X, Y];
+      },
+      okuma: (y, b) => [{ ad: "Alan *A*", deger: b ? say(yuzey(y.s)) : "?", birim: "m²" }, { ad: "Akım *I*", deger: say(y.q, 1), birim: "A" }, { ad: "Tork *τ*", deger: b ? say(birTork(y.s) * y.q) : "?", birim: "N·m" }] },
   ],
 });

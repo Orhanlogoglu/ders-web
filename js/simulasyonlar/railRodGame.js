@@ -13,6 +13,8 @@ export const donenEmk = (B, w, l) => 0.5 * B * w * l * l;
 export const gerekenBoy = (s) => Math.sqrt(2 * s.e / (s.B * s.w));
 
 const yonAd = (I) => (I > 0 ? "aşağı" : "yukarı"), OX = 300, OY = 226;
+// Limit hız (öğretmen notu 2026-12-24): düşey raylarda serbest bırakılan çubuk; m·g = B²·ℓ²·v/R, m gram.
+const limitHiz = (s) => s.m / 100 * s.R / (s.B * s.B * s.l * s.l);
 export const { ayarlar, formuller, aciklama, isaretci, okumalar, ciz } = oyunYap({
   ad: "Çubuğu kaydır", formuller: ["*ε* = *B*·ℓ·*v*", "*I* = *ε* / *R*", "Dönen çubuk: *ε* = ½·*B*·*ω*·ℓ²"],
   bolumler: [
@@ -44,5 +46,16 @@ export const { ayarlar, formuller, aciklama, isaretci, okumalar, ciz } = oyunYap
         return [OX, OY];
       },
       okuma: (y, b) => [{ ad: "Boy ℓ", deger: say(y.q), birim: "m" }, { ad: "Ucun hızı *ω*·ℓ", deger: say(y.s.w * y.q), birim: "m/s" }, { ad: "Gerilim *ε*", deger: b ? say(donenEmk(y.s.B, y.s.w, y.q), 3) : "?", birim: "V" }] },
+    { ad: "Ek: limit hız", sayilar: [{ m: 20, B: 1, l: 0.5, R: 5 }, { m: 10, B: 1, l: 0.5, R: 5 }, { m: 50, B: 1, l: 0.5, R: 3 }, { m: 20, B: 0.5, l: 1, R: 10 }, { m: 50, B: 1, l: 1, R: 10 }],
+      gorev: "Bırakılan çubuk sonunda hangi sabit hızla iner?", dugme: "BIRAK", basari: "Limit hızı buldun!", kart: [372, 214, 256],
+      ipucu: (s) => [`*m*·*g* = ${nb(s.m / 100, "N")}`, "Dengede *B*·*I*·ℓ = *m*·*g*", "*v* = *m*·*g*·*R* / (*B*²·ℓ²)"], cozum: (s) => `*v* = ${say(s.m / 100)}·${s.R} / (${say(s.B)}²·${say(s.l)}²) = ${nb(limitHiz(s), "m/s")}`,
+      ilk: () => 1, surukle: (y, px) => adimla((px - 60) / 26, 0.5, 0.5, 10), sure: () => 2.6, iyi: (y) => Math.abs(y.q - limitHiz(y.s)) <= 0.26, fark: (y) => (y.q < limitHiz(y.s) ? "Çubuk daha hızlı indi" : "Çubuk daha yavaş indi"),
+      sahne(ctx, w, y, u, o) {
+        const s = y.s, k = o.hazir ? 0 : 1 - Math.exp(-2.4 * u), v = limitHiz(s) * k, Y = 138 + (o.hazir ? 0 : Math.min(u, 2.6) * 52 * (k * 0.9)), X0 = 120, X1 = 300; alanDokusu(ctx, 74, 76, 346, 318, 1, 48, 0.42); kalem(ctx, [[X0, 312], [X0, 92], [182, 92]], TC.cizgi, 3.4); kalem(ctx, [[238, 92], [X1, 92], [X1, 312]], TC.cizgi, 3.4); kutu(ctx, 182, 80, 56, 24); etiket(ctx, "*R*", 210, 118, TC.cizgi); kalem(ctx, [[X0 - 14, Y], [X1 + 14, Y]], TC.cisim, 9); ok(ctx, 236, Y, 236, Y + 48, TC.konum, 4); etiket(ctx, "*m*·*g*", 246, Y + 40, TC.konum, "leading"); if (k > 0.1) { ok(ctx, 180, Y, 180, Y - 48 * k, TC.kuvvet, 4); etiket(ctx, "*F*", 168, Y - 28, TC.kuvvet, "trailing"); }
+        [[`*m* = ${nb(s.m, "g")},  *R* = ${nb(s.R, "Ω")}`, TC.cizgi], [`*B* = ${nb(s.B, "T")} ⊙,  ℓ = ${nb(s.l, "m")}`, TC.cizgi], [o.hazir ? "sürtünme yok" : `hız ${nb(v, "m/s", 1)}`, TC.hiz]].forEach(([m, c], i) => etiket(ctx, m, 622, 92 + 32 * i, c, "trailing"));
+        const x = 60 + 26 * y.q; kalem(ctx, [[60, 366], [320, 366]], TC.soluk, 1.8); kalem(ctx, [[60, 366], [x, 366]], TC.hiz, 4); etiket(ctx, `tahmin: ${nb(y.q, "m/s", 1)}`, 60, 338, TC.hiz, "leading"); if (o.hazir) tutamak(ctx, x, 366, o.nefes, TC.hiz);
+        return [210, Y];
+      },
+      okuma: (y, b) => [{ ad: "Ağırlık", deger: b ? say(y.s.m / 100) : "?", birim: "N" }, { ad: "Tahminin", deger: say(y.q, 1), birim: "m/s" }, { ad: "Limit hız", deger: b ? say(limitHiz(y.s)) : "?", birim: "m/s" }] },
   ],
 });

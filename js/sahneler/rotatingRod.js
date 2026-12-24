@@ -1,0 +1,14 @@
+// `rotatingRod` (11. sınıf Elektrik ve Manyetizma; web'e özel, öğretmen notu 2026-12-24): dönen çubukta emk: ε = ½·B·ω·ℓ²; B = 0,5 T, ω = 10 rad/s, ℓ = 0,4 m.
+import { TC, saydam, evre, kalem, ok, disk, sinirla, olcuYatay, olcuDusey, yukIsareti, alfaRenk } from "../anim/teknikCizim.js";
+import { arka, yazi, sayfaSimge, kutup, ucOk, ALAN, AKIM, KUVVET } from "./_manyetikKuvvet.js";
+import { kutucuk, cember } from "./_enerjiMavi.js";
+import { grafik, ond } from "./_yol.js";
+import { DR, hat, direnc } from "./_devre.js";
+import { m, satir, bolge, akimlar, cemberNk, kapali } from "./_manyetikEk.js";
+export const fazlar = [{ name: "uc", duration: 7 }, { name: "neden", duration: 7 }, { name: "orta", duration: 7 }];
+export function ciz(ctx, w, h, kare, b, ortam) {
+  const f = kare.faz, p = kare.oynayanIlerleme, e = (x, y) => evre(p, x, y); arka(ctx, w, h, kare, ortam);
+  const orta = f === "orta", O = orta ? [180, 200] : [180, 296], L = orta ? 100 : 200, a = f === "neden" ? 0 : -0.75 + 1.5 * e(0.02, 0.95), d = (s) => [O[0] + s * Math.sin(a), O[1] - s * Math.cos(a)], n = [Math.cos(a), Math.sin(a)]; bolge(ctx, 24, 66, 338, 344, -1, { adim: 46, a: 0.42 }); if (orta) kalem(ctx, cemberNk(...O, L), alfaRenk(TC.cizgi, 0.3), 1.4, { kesik: [6, 6] }); else kalem(ctx, Array.from({ length: 25 }, (_, i) => { const t = -0.8 + 1.6 * i / 24; return [O[0] + L * Math.sin(t), O[1] - L * Math.cos(t)]; }), alfaRenk(TC.cizgi, 0.35), 1.4, { kesik: [6, 6] }); kalem(ctx, [d(orta ? -L : 0), d(L)], TC.cisim, 9); disk(ctx, ...O, 7, TC.cizgi);
+  if (f === "neden") { for (let i = 1; i <= 5; i++) { const q = d(L * i / 5); saydam(ctx, e(0.05 * i, 0.05 * i + 0.1), () => ok(ctx, ...q, q[0] + 18 * i, q[1], TC.hiz, 3.4)); } m(ctx, e(0.4, 0.5), "*ω*·ℓ", d(L)[0] + 98, 96, TC.hiz); m(ctx, e(0.1, 0.2), "hız 0", O[0] + 16, O[1], TC.hiz); } else { const U = d(L); ok(ctx, ...U, U[0] + 48 * n[0], U[1] + 48 * n[1], TC.hiz, 4); yukIsareti(ctx, ...U, 1, 12, 1); if (orta) { const V = d(-L); ok(ctx, ...V, V[0] - 48 * n[0], V[1] - 48 * n[1], TC.hiz, 4); yukIsareti(ctx, ...V, 1, 12, 1); } yukIsareti(ctx, ...O, -1, 12, 1); yazi(ctx, "K", U[0] - 26 * n[0], U[1] - 26 * n[1], { hiza: "center", ag: 800 }); yazi(ctx, orta ? "O" : "L", O[0] - 26, O[1] + (orta ? 0 : 6), { hiza: "center", ag: 800 }); }
+  satir(ctx, p, f === "uc" ? [["Tel L ucundan dönüyor.", 0, 0], ["Yükler tel boyunca", 0, 1], ["ayrılır: K +, L −", KUVVET, 1], ["*ε* = ½·*B*·*ω*·ℓ²", AKIM, 3], ["½ · 0,5 · 10 · 0,4²", 0, 4], ["= 0,4 V", AKIM, 4]] : f === "neden" ? [["L durur, K en hızlı.", TC.hiz, 0], ["Ortalama hız", 0, 2], ["½·*ω*·ℓ = 2 m/s", TC.hiz, 2], ["*ε* = *B*·*v*ₒᵣₜ·ℓ", AKIM, 4], ["0,5 · 2 · 0,4", 0, 5], ["= 0,4 V", AKIM, 5]] : [["Ortasından dönerse", 0, 0], ["iki uç da + olur:", KUVVET, 1], ["uç ile orta arası", 0, 2], ["½ · 0,5 · 10 · 0,2²", 0, 3], ["= 0,1 V", AKIM, 3], ["iki uç arası 0 V", AKIM, 5]], 358);
+}

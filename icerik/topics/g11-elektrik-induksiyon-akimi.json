@@ -29,24 +29,262 @@
     },
     {
       "type": "steps",
+      "title": "Hareket eden telin uçları nasıl kutuplanır?",
+      "beyondProgram": true,
+      "steps": [
+        "Tel durağan: serbest elektronlar düzgün dağılmıştır; uçlar arasında potansiyel farkı yoktur.",
+        "Tel *v* ile gidince elektronlara *F* = *q*·*v*·*B* etkir: elektronlar alt uçta toplanır, üst uç (+) olur.",
+        "Ayrılan yükler *E* alanı kurar; denge: *q*·*E* = *q*·*v*·*B*, yani *E* = *v*·*B*.",
+        "Uçlar arası potansiyel farkı *ε* = *E*·ℓ = *B*·ℓ·*v*: hareket eden tel bir pil gibidir."
+      ],
+      "webScene": {
+        "scene": "rodPolarization",
+        "beats": [
+          {
+            "phase": "rest",
+            "caption": "Tel durağan: serbest elektronlar düzgün dağılmıştır; uçlar arasında potansiyel farkı yoktur."
+          },
+          {
+            "phase": "move",
+            "caption": "Tel *v* ile gidince elektronlara *F* = *q*·*v*·*B* etkir: elektronlar alt uçta toplanır, üst uç (+) olur."
+          },
+          {
+            "phase": "balance",
+            "caption": "Ayrılan yükler *E* alanı kurar; denge: *q*·*E* = *q*·*v*·*B*, yani *E* = *v*·*B*."
+          },
+          {
+            "phase": "result",
+            "caption": "Uçlar arası potansiyel farkı *ε* = *E*·ℓ = *B*·ℓ·*v*: hareket eden tel bir pil gibidir."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Tel, hız ve alan arasındaki açı",
+      "steps": [
+        "Tel, hız ve alan birbirine dikken emk en büyüktür.",
+        "Tel kendi doğrultusunda giderse emk oluşmaz.",
+        "Hız eğikse yalnızca tele dik bileşeni emk oluşturur.",
+        "Tel alana paralel giderse emk oluşmaz."
+      ],
+      "webScene": {
+        "scene": "rodEmfAngle",
+        "beats": [
+          {
+            "phase": "dik",
+            "caption": "Tel, hız ve alan birbirine dikken emk en büyüktür."
+          },
+          {
+            "phase": "boyuna",
+            "caption": "Tel kendi doğrultusunda giderse emk oluşmaz."
+          },
+          {
+            "phase": "egik",
+            "caption": "Hız eğikse yalnızca tele dik bileşeni emk oluşturur."
+          },
+          {
+            "phase": "alana",
+            "caption": "Tel alana paralel giderse emk oluşmaz."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "formula",
+      "title": "İletken telde oluşan emk",
+      "formula": "*ε* = *B*·*v*·ℓ",
+      "notes": [
+        "*ε*: telin uçları arasındaki indüksiyon emk'sı (V)",
+        "*B*: manyetik alan (T)",
+        "*v*: telin hızı (m/s)",
+        "ℓ: telin boyu (m)",
+        "Tel, hız ve alan birbirine dikken geçerlidir.",
+        "Hız telle *α* açısı yaparsa *ε* = *B*·*v*·ℓ·sin *α*."
+      ],
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Raylar üzerinde çekilen çubuk",
+      "steps": [
+        "Alan ⊗, hız sağa: çubukta akım yukarı, manyetik kuvvet sola.",
+        "Alan ⊙ olunca akım ters döner; kuvvet yine harekete zıttır.",
+        "Hız sabitse emk ve akım sabittir; çeken kuvvet manyetik kuvvete eşittir.",
+        "İvme sabitse emk ve akım düzgün artar; çeken kuvvet de artmalıdır.",
+        "Çeken kuvvet sabitse çubuk giderek daha az hızlanır, sonunda hızı sabitlenir."
+      ],
+      "webScene": {
+        "scene": "slidingRodRails",
+        "beats": [
+          {
+            "phase": "iceri",
+            "caption": "Alan ⊗, hız sağa: çubukta akım yukarı, manyetik kuvvet sola."
+          },
+          {
+            "phase": "disari",
+            "caption": "Alan ⊙ olunca akım ters döner; kuvvet yine harekete zıttır."
+          },
+          {
+            "phase": "hiz",
+            "caption": "Hız sabitse emk ve akım sabittir; çeken kuvvet manyetik kuvvete eşittir."
+          },
+          {
+            "phase": "ivme",
+            "caption": "İvme sabitse emk ve akım düzgün artar; çeken kuvvet de artmalıdır."
+          },
+          {
+            "phase": "kuvvet",
+            "caption": "Çeken kuvvet sabitse çubuk giderek daha az hızlanır, sonunda hızı sabitlenir."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Düşey raylarda bırakılan çubuk",
+      "steps": [
+        "İlk anda hız sıfır: akım yok, çubuk *g* ivmesiyle düşmeye başlar.",
+        "Hızlandıkça akım ve yukarı yönlü manyetik kuvvet büyür, ivme azalır.",
+        "Manyetik kuvvet ağırlığa eşit olunca çubuk sabit hızla iner."
+      ],
+      "webScene": {
+        "scene": "fallingRodRails",
+        "beats": [
+          {
+            "phase": "birak",
+            "caption": "İlk anda hız sıfır: akım yok, çubuk *g* ivmesiyle düşmeye başlar."
+          },
+          {
+            "phase": "akim",
+            "caption": "Hızlandıkça akım ve yukarı yönlü manyetik kuvvet büyür, ivme azalır."
+          },
+          {
+            "phase": "limit",
+            "caption": "Manyetik kuvvet ağırlığa eşit olunca çubuk sabit hızla iner."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Eğik raylarda bırakılan çubuk",
+      "steps": [
+        "Ağırlığın eğim boyunca bileşeni çubuğu hızlandırır.",
+        "Hızın yalnızca alana dik bileşeni emk oluşturur; manyetik kuvvet yataydır.",
+        "Eğim boyunca kuvvetler dengelenince hız sabit kalır."
+      ],
+      "webScene": {
+        "scene": "inclinedRodRails",
+        "beats": [
+          {
+            "phase": "birak",
+            "caption": "Ağırlığın eğim boyunca bileşeni çubuğu hızlandırır."
+          },
+          {
+            "phase": "akim",
+            "caption": "Hızın yalnızca alana dik bileşeni emk oluşturur; manyetik kuvvet yataydır."
+          },
+          {
+            "phase": "limit",
+            "caption": "Eğim boyunca kuvvetler dengelenince hız sabit kalır."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Dönen telde oluşan emk",
+      "steps": [
+        "Bir ucundan dönen telin uçları arasında *ε* = ½·*B*·*ω*·ℓ² oluşur.",
+        "½ çarpanı, telin noktalarının ortalama hızından gelir.",
+        "Ortasından dönen telde iki uç aynı işaretlidir: aralarında gerilim yoktur."
+      ],
+      "webScene": {
+        "scene": "rotatingRod",
+        "beats": [
+          {
+            "phase": "uc",
+            "caption": "Bir ucundan dönen telin uçları arasında *ε* = ½·*B*·*ω*·ℓ² oluşur."
+          },
+          {
+            "phase": "neden",
+            "caption": "½ çarpanı, telin noktalarının ortalama hızından gelir."
+          },
+          {
+            "phase": "orta",
+            "caption": "Ortasından dönen telde iki uç aynı işaretlidir: aralarında gerilim yoktur."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: çubuğu kaydır",
+      "lead": "Önce hesaplayın ya da tahmin edin, sonra sürükleyip deneyin.",
+      "steps": [
+        "**Raylar:** Dirençten istenen akım geçsin; çubuğun hızını ve yönünü bulun.",
+        "**Ek, dönen çubuk:** Uçlar arasında istenen gerilim oluşsun; çubuğun boyunu bulun.",
+        "**Ek, limit hız:** Düşey raylarda bırakılan çubuğun son hızını bulun."
+      ],
+      "webSim": {
+        "simulation": "railRodGame",
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
       "title": "Manyetik akı",
       "steps": [
-        "**Manyetik akı** (*Φ*): Bir yüzeyden geçen manyetik alan çizgilerinin miktarıdır; birimi weber (Wb).",
-        "**Alan büyürse:** Yüzeyden daha çok çizgi geçer; akı artar.",
-        "**Yüzey büyürse:** Aynı alanda daha geniş yüzeyden daha çok çizgi geçer; akı artar.",
-        "**Yüzey eğilirse:** Alana dik yüzeyden en çok çizgi geçer; eğildikçe akı azalır, paralel olunca sıfırdır."
-      ]
+        "Akı, yüzeyden geçen alan çizgilerinin ölçüsüdür; alana dik çerçevede en büyüktür.",
+        "Çerçeve eğildikçe içinden daha az çizgi geçer.",
+        "Çerçeve alana paralelken akı sıfırdır.",
+        "*N* sarımlı bobinde toplam akı *N* katıdır."
+      ],
+      "webScene": {
+        "scene": "fluxFrame",
+        "beats": [
+          {
+            "phase": "dik",
+            "caption": "Akı, yüzeyden geçen alan çizgilerinin ölçüsüdür; alana dik çerçevede en büyüktür."
+          },
+          {
+            "phase": "egik",
+            "caption": "Çerçeve eğildikçe içinden daha az çizgi geçer."
+          },
+          {
+            "phase": "paralel",
+            "caption": "Çerçeve alana paralelken akı sıfırdır."
+          },
+          {
+            "phase": "sarim",
+            "caption": "*N* sarımlı bobinde toplam akı *N* katıdır."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "formula",
       "title": "Manyetik akı bağıntısı",
-      "formula": "*Φ* = *B*·*A*·cos *θ*",
+      "formula": "*Φ* = *B*·*A*·*N*·cos *θ*",
       "notes": [
-        "*Φ*: manyetik akı (Wb, weber); 1 Wb = 1 T·m²",
+        "*Φ*: manyetik akı (Wb, weber); 1 Wb = 1 T·m²",
         "*B*: manyetik alan (T)",
         "*A*: yüzey alanı (m²)",
+        "*N*: sarım sayısı (tek çerçevede 1)",
         "*θ*: yüzeyin normali (yüzeye dik doğru) ile alan arasındaki açı",
-        "Yüzey alana dikken *θ* = 0°: akı en büyüktür, *Φ* = *B*·*A*.",
+        "Yüzey alana dikken *θ* = 0°: akı en büyüktür, *Φ* = *B*·*A*·*N*.",
         "Yüzey alana paralelken *θ* = 90°: akı sıfırdır."
       ]
     },
@@ -96,51 +334,43 @@
     {
       "type": "formula",
       "title": "İndüksiyon gerilimi",
-      "formula": "*ε* = *N*·Δ*Φ* / Δ*t*",
+      "formula": "*ε* = −Δ*Φ* / Δ*t*",
       "notes": [
-        "*ε*: indüksiyon gerilimi (V)",
-        "*N*: bobinin sarım sayısı",
-        "Δ*Φ*: bir sarımdan geçen akının değişimi (Wb)",
+        "*ε*: indüksiyon gerilimi, emk (V)",
+        "Δ*Φ*: bobinin toplam akısındaki değişim (Wb)",
         "Δ*t*: değişimin süresi (s)",
-        "Akı değişmiyorsa gerilim oluşmaz; akı ne kadar hızlı değişirse gerilim o kadar büyüktür.",
-        "Kapalı devrede indüksiyon akımı Ohm yasasıyla bulunur: *I* = *ε* / *R*"
+        "Eksi işareti Lenz yasasıdır: indüksiyon akımı akının değişmesine karşı koyar.",
+        "Bir sarımın akısı verilirse büyüklük *N* ile çarpılır: *ε* = *N*·Δ*Φ* / Δ*t*.",
+        "Kapalı devrede indüksiyon akımı Ohm Yasası ile bulunur: *I* = *ε* / *R*"
       ]
     },
     {
-      "type": "graph",
-      "title": "Akı–zaman grafiğinden gerilim",
-      "graph": {
-        "kind": "line",
-        "xLabel": "Zaman (s)",
-        "yLabel": "Bir sarımdan geçen akı (Wb)",
-        "series": [
+      "type": "steps",
+      "title": "Dönen halkada akımın yönü",
+      "steps": [
+        "Halka dönerken ⊗ akı azalır: akım saat yönündedir.",
+        "Çeyrek turdan sonra akı yeniden artar: akım bize göre ters yöndedir.",
+        "Yönü, alanın yönü ile akının artması ya da azalması belirler."
+      ],
+      "webScene": {
+        "scene": "rotatingRing",
+        "beats": [
           {
-            "name": "*Φ*",
-            "points": [
-              [
-                0,
-                0
-              ],
-              [
-                1,
-                0.02
-              ],
-              [
-                3,
-                0.02
-              ],
-              [
-                7,
-                0
-              ]
-            ]
+            "phase": "ceyrek",
+            "caption": "Halka dönerken ⊗ akı azalır: akım saat yönündedir."
+          },
+          {
+            "phase": "ikinci",
+            "caption": "Çeyrek turdan sonra akı yeniden artar: akım bize göre ters yöndedir."
+          },
+          {
+            "phase": "nelere",
+            "caption": "Yönü, alanın yönü ile akının artması ya da azalması belirler."
           }
         ],
-        "shadeArea": false,
-        "xStep": 1,
-        "yStep": 0.005,
-        "note": "100 sarımlı bobin. 0–1 s: *ε* = 100 · 0,02 Wb / 1 s = 2 V. 1–3 s: akı değişmiyor, gerilim yok. 3–7 s: *ε* = 100 · 0,02 Wb / 4 s = 0,5 V, akım ters yönde."
-      }
+        "start": {}
+      },
+      "beyondProgram": true
     },
     {
       "type": "steps",
@@ -182,46 +412,26 @@
     },
     {
       "type": "steps",
-      "title": "Oyun: akıyı değiştir",
-      "lead": "Önce hesaplayın ya da tahmin edin, sonra sürükleyip deneyin.",
+      "title": "Akı–zaman ve emk–zaman grafikleri",
       "steps": [
-        "**Akı:** Yüzeyi, istenen akıyı verecek açıya getirin.",
-        "**Akım yönü:** Mıknatıs yaklaşınca, uzaklaşınca ya da durunca akım hangi yönde? Lenz yasasıyla bulun.",
-        "**Gerilim:** Akının değişme süresini ayarlayıp istenen gerilimi elde edin."
-      ],
-      "webSim": {
-        "simulation": "fluxGame",
-        "start": {}
-      }
-    },
-    {
-      "type": "steps",
-      "title": "Hareket eden telin uçları nasıl kutuplanır?",
-      "beyondProgram": true,
-      "steps": [
-        "Tel durağan: serbest elektronlar düzgün dağılmıştır; uçlar arasında potansiyel farkı yoktur.",
-        "Tel *v* ile gidince elektronlara *F* = *q*·*v*·*B* etkir: elektronlar alt uçta toplanır, üst uç (+) olur.",
-        "Ayrılan yükler *E* alanı kurar; denge: *q*·*E* = *q*·*v*·*B*, yani *E* = *v*·*B*.",
-        "Uçlar arası potansiyel farkı *ε* = *E*·ℓ = *B*·ℓ·*v*: hareket eden tel bir pil gibidir."
+        "Çerçeve alana girerken akı düzgün artar: emk sabit ve eksi.",
+        "Tamamen alandayken akı değişmez: emk sıfır.",
+        "Çıkarken akı düzgün azalır: emk sabit ve artı."
       ],
       "webScene": {
-        "scene": "rodPolarization",
+        "scene": "frameGraphs",
         "beats": [
           {
-            "phase": "rest",
-            "caption": "Tel durağan: serbest elektronlar düzgün dağılmıştır; uçlar arasında potansiyel farkı yoktur."
+            "phase": "giris",
+            "caption": "Çerçeve alana girerken akı düzgün artar: emk sabit ve eksi."
           },
           {
-            "phase": "move",
-            "caption": "Tel *v* ile gidince elektronlara *F* = *q*·*v*·*B* etkir: elektronlar alt uçta toplanır, üst uç (+) olur."
+            "phase": "icinde",
+            "caption": "Tamamen alandayken akı değişmez: emk sıfır."
           },
           {
-            "phase": "balance",
-            "caption": "Ayrılan yükler *E* alanı kurar; denge: *q*·*E* = *q*·*v*·*B*, yani *E* = *v*·*B*."
-          },
-          {
-            "phase": "result",
-            "caption": "Uçlar arası potansiyel farkı *ε* = *E*·ℓ = *B*·ℓ·*v*: hareket eden tel bir pil gibidir."
+            "phase": "cikis",
+            "caption": "Çıkarken akı düzgün azalır: emk sabit ve artı."
           }
         ],
         "start": {}
@@ -229,35 +439,44 @@
     },
     {
       "type": "steps",
-      "title": "Raylar üzerinde kayan çubuk",
+      "title": "Üçgen, çember ve hızlanan çerçeve",
       "steps": [
-        "**Düzenek:** Düzgün alanda iki iletken ray, bir direnç ve rayların üstünde sabit hızla kayan iletken çubuk; çubuk, raylar ve direnç kapalı çerçevedir.",
-        "**Akı değişimi:** Çerçevenin alanı değişir: Δ*Φ* = *B*·ℓ·Δ*x*; böylece *ε* = Δ*Φ*/Δ*t* = *B*·ℓ·*v*.",
-        "**Akım ve yön:** *I* = *ε*/*R*; yönü Lenz yasası verir. Alan ya da hareket yönü ters olunca akım da ters olur.",
-        "**Kuvvet:** Çubuğa harekete zıt *F* = *B*·*I*·ℓ = *B*²·ℓ²·*v*/*R* etkir; sabit hız için dış kuvvet buna eşittir."
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Dönen çubuğun uçları arasındaki gerilim",
-      "steps": [
-        "**Bir ucundan dönerse:** Eksen ile serbest uç arasında *ε* = ½·*B*·*ω*·ℓ² oluşur.",
-        "**Neden ½?** Eksendeki nokta durur, uç *ω*·ℓ hızıyla gider; ortalama hız ½·*ω*·ℓ olur: *ε* = *B*·ℓ·*v*ₒᵣₜ.",
-        "**Ortasından dönerse:** Merkez ile her uç arasında ½·*B*·*ω*·(ℓ/2)² oluşur; iki uç aynı işaretli olduğundan aralarında potansiyel farkı yoktur.",
-        "**Yön ters olursa:** Dönme ya da alan yönü değişince kutuplar yer değiştirir."
+        "Üçgen alana girerken sınırdaki kesit düzgün büyür: akım düzgün artar.",
+        "Çemberde kesit önce büyür, sonra küçülür: akım da öyle.",
+        "Hızlanarak çıkan dikdörtgende kesit sabit, hız artar: akım düzgün artar."
       ],
+      "webScene": {
+        "scene": "shapesEntering",
+        "beats": [
+          {
+            "phase": "ucgen",
+            "caption": "Üçgen alana girerken sınırdaki kesit düzgün büyür: akım düzgün artar."
+          },
+          {
+            "phase": "cember",
+            "caption": "Çemberde kesit önce büyür, sonra küçülür: akım da öyle."
+          },
+          {
+            "phase": "ivme",
+            "caption": "Hızlanarak çıkan dikdörtgende kesit sabit, hız artar: akım düzgün artar."
+          }
+        ],
+        "start": {}
+      },
       "beyondProgram": true
     },
     {
       "type": "steps",
-      "title": "Oyun: çubuğu kaydır",
+      "title": "Oyun: akıyı değiştir",
       "lead": "Önce hesaplayın ya da tahmin edin, sonra sürükleyip deneyin.",
       "steps": [
-        "**Raylar:** Dirençten istenen akım geçsin; çubuğun hızını ve yönünü bulun.",
-        "**Ek, dönen çubuk:** Uçlar arasında istenen gerilim oluşsun; çubuğun boyunu bulun."
+        "**Akı:** Yüzeyi, istenen akıyı verecek açıya getirin.",
+        "**Akım yönü:** Mıknatıs yaklaşınca, uzaklaşınca ya da durunca akım hangi yönde? Lenz yasasıyla bulun.",
+        "**Gerilim:** Akının değişme süresini ayarlayıp istenen gerilimi elde edin.",
+        "**Ek, grafik:** Alana giren çerçevede akımın nasıl değiştiğini seçin."
       ],
       "webSim": {
-        "simulation": "railRodGame",
+        "simulation": "fluxGame",
         "start": {}
       }
     },

@@ -282,13 +282,41 @@
     },
     {
       "type": "steps",
+      "title": "Üçgen ve dikdörtgen oluşturan teller",
+      "steps": [
+        "Aynı düzlemde kesişen (değmeyen) üç tel: ortada üç alan da ⊙ yönündedir, toplanır.",
+        "Bir telin akımı ters çevrilirse onun alanı da ters döner ve çıkarılır.",
+        "Dört telde de aynı yol izlenir: her telin alanı ve yönü bulunur, sonra toplanır."
+      ],
+      "webScene": {
+        "scene": "wireTriangle",
+        "beats": [
+          {
+            "phase": "ucgen",
+            "caption": "Aynı düzlemde kesişen (değmeyen) üç tel: ortada üç alan da ⊙ yönündedir, toplanır."
+          },
+          {
+            "phase": "ters",
+            "caption": "Bir telin akımı ters çevrilirse onun alanı da ters döner ve çıkarılır."
+          },
+          {
+            "phase": "dikdortgen",
+            "caption": "Dört telde de aynı yol izlenir: her telin alanı ve yönü bulunur, sonra toplanır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
       "title": "Oyun: tellerin alanı",
       "lead": "Önce hesaplayın, sonra sürükleyip deneyin.",
       "steps": [
         "**Tek tel:** Alan ölçer istenen değeri göstersin.",
         "**Sıfır alan:** İki telin alanlarının birbirini götürdüğü yeri bulun.",
         "**Dik alanlar:** Bileşke istenen değerde olsun.",
-        "**Üç tel:** Üçüncü teli öyle bir yere koyun ki P'de alan sıfır olsun."
+        "**Üç tel:** Üçüncü teli öyle bir yere koyun ki P'de alan sıfır olsun.",
+        "**Çevrili nokta:** Üçgenin ya da dikdörtgenin ortasındaki alanı ayarlayın."
       ],
       "webSim": {
         "simulation": "wireFieldGame",
@@ -565,6 +593,34 @@
     },
     {
       "type": "steps",
+      "title": "Akım geçen iki telin birbirine kuvveti",
+      "steps": [
+        "Aynı yönlü akım geçen paralel teller birbirini çeker.",
+        "Akımlar zıt yönlüyse teller birbirini iter.",
+        "Kuvvet akımlarla ve boyla doğru, uzaklıkla ters orantılıdır."
+      ],
+      "webScene": {
+        "scene": "parallelWires",
+        "beats": [
+          {
+            "phase": "ayni",
+            "caption": "Aynı yönlü akım geçen paralel teller birbirini çeker."
+          },
+          {
+            "phase": "zit",
+            "caption": "Akımlar zıt yönlüyse teller birbirini iter."
+          },
+          {
+            "phase": "hesap",
+            "caption": "Kuvvet akımlarla ve boyla doğru, uzaklıkla ters orantılıdır."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
       "title": "Manyetik alanda akım geçen halka",
       "steps": [
         "Halka düzgün alana dik (⊗), akım saat yönünün tersine: her parçada kuvvet halkanın içine doğrudur.",
@@ -596,29 +652,116 @@
       }
     },
     {
-      "type": "imageText",
-      "title": "Elektrik motoru",
-      "image": "g11-elektrik-elektrik-motoru.png",
-      "body": "Çerçevenin karşılıklı kenarlarından zıt yönde akım geçer; bu kenarlara zıt yönde kuvvet etki eder ve çerçeve döner.\n\nKomütatör (yarık halka) ve fırçalar her yarım turda akımın yönünü çevirir; çerçeve hep aynı yönde döner.\n\nMotor elektrik enerjisini hareket enerjisine dönüştürür (vantilatör, elektrikli araçlar); Türkiye de elektrikli araç üretiyor."
+      "type": "steps",
+      "title": "Alan halkaya paralel olursa: manyetik tork",
+      "steps": [
+        "Alan halkanın düzlemine paralelken iki yandaki kuvvetler zıt yönlüdür.",
+        "Bu kuvvet çifti halkayı ekseni çevresinde döndürür.",
+        "Halka alana dik olunca tork sıfırdır."
+      ],
+      "webScene": {
+        "scene": "loopTorque",
+        "beats": [
+          {
+            "phase": "kuvvet",
+            "caption": "Alan halkanın düzlemine paralelken iki yandaki kuvvetler zıt yönlüdür."
+          },
+          {
+            "phase": "donme",
+            "caption": "Bu kuvvet çifti halkayı ekseni çevresinde döndürür."
+          },
+          {
+            "phase": "denge",
+            "caption": "Halka alana dik olunca tork sıfırdır."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
     },
     {
       "type": "steps",
-      "title": "Çerçeveye etki eden döndürme momenti",
+      "title": "Tork nelere bağlı?",
       "steps": [
-        "**Kuvvetler:** Çerçevenin karşılıklı kenarlarına eşit büyüklükte, zıt yönde kuvvet etki eder; çerçeve döner.",
-        "**En büyük moment:** Çerçeve düzlemi alana paralelken kuvvet kolu en uzundur: *τ* = *N*·*B*·*I*·*A*.",
-        "**Sıfır moment:** Çerçeve düzlemi alana dikken kuvvetler dönme ekseninden geçer; moment sıfırdır.",
-        "**Arada:** Düzlem alanla *θ* açısı yapıyorsa *τ* = *N*·*B*·*I*·*A*·cos *θ*."
+        "Eksene paralel iki kenara eşit ve zıt kuvvet etkir.",
+        "Kuvvet ile kuvvet kolunun çarpımı toplanınca *τ* = *B*·*I*·*A* çıkar.",
+        "Her sarım aynı torku verir: *N* sarımda *N* katı.",
+        "Çerçeve döndükçe tork cos *θ* ile azalır."
+      ],
+      "webScene": {
+        "scene": "frameTorque",
+        "beats": [
+          {
+            "phase": "kuvvet",
+            "caption": "Eksene paralel iki kenara eşit ve zıt kuvvet etkir."
+          },
+          {
+            "phase": "kol",
+            "caption": "Kuvvet ile kuvvet kolunun çarpımı toplanınca *τ* = *B*·*I*·*A* çıkar."
+          },
+          {
+            "phase": "sarim",
+            "caption": "Her sarım aynı torku verir: *N* sarımda *N* katı."
+          },
+          {
+            "phase": "aci",
+            "caption": "Çerçeve döndükçe tork cos *θ* ile azalır."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "formula",
+      "title": "Manyetik tork",
+      "formula": "*τ* = *B*·*I*·*A*·*N*",
+      "notes": [
+        "*τ*: tork, döndürme momenti (N·m)",
+        "*B*: manyetik alan (T)",
+        "*I*: çerçeveden geçen akım (A)",
+        "*A*: çerçevenin alanı (m²); kare, dikdörtgen ya da çember olabilir",
+        "*N*: sarım sayısı",
+        "Çerçeve düzlemi alana paralelken geçerlidir; bu, en büyük torktur.",
+        "Düzlem alanla *θ* açısı yaparsa *τ* = *B*·*I*·*A*·*N*·cos *θ*."
       ],
       "beyondProgram": true
     },
     {
       "type": "steps",
-      "title": "Oyun: teli kaldır",
+      "title": "Elektrik motoru nasıl döner?",
+      "steps": [
+        "Karşılıklı kenarlardan zıt yönde akım geçer: zıt kuvvetler çerçeveyi döndürür.",
+        "Akımın yönü hiç değişmeseydi çerçeve dik konumda sallanıp dururdu.",
+        "Komütatör her yarım turda akımı çevirir: vantilatördeki, elektrikli araçtaki motor hep aynı yönde döner."
+      ],
+      "webScene": {
+        "scene": "motorTurn",
+        "beats": [
+          {
+            "phase": "kuvvet",
+            "caption": "Karşılıklı kenarlardan zıt yönde akım geçer: zıt kuvvetler çerçeveyi döndürür."
+          },
+          {
+            "phase": "yok",
+            "caption": "Akımın yönü hiç değişmeseydi çerçeve dik konumda sallanıp dururdu."
+          },
+          {
+            "phase": "komutator",
+            "caption": "Komütatör her yarım turda akımı çevirir: vantilatördeki, elektrikli araçtaki motor hep aynı yönde döner."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: teli kaldır, çerçeveyi döndür",
       "lead": "Önce hesaplayın, sonra sürükleyip deneyin.",
       "steps": [
         "**Teli kaldır:** Manyetik kuvvet ağırlığa eşit ve yukarı doğru olsun; akımın yönüne de dikkat edin.",
-        "**Ek, çerçeve:** Çerçeveyi, istenen momenti verecek açıya getirin."
+        "**Ek, çerçeve:** Çerçeveyi, istenen momenti verecek açıya getirin.",
+        "**Döndür:** Kare ya da çember çerçeveye istenen torku verin."
       ],
       "webSim": {
         "simulation": "wireLiftGame",

@@ -24,6 +24,9 @@ const kacin = (v, teller) => { const t = teller.find((a) => Math.abs(v - a[0]) <
 const yonu = (b) => (b > 0 ? "yukarı" : "aşağı");
 const KY = 116, KX = 340, KP = 36; // 3. bölüm: P noktası ve ölçek
 
+// 5. bölüm (öğretmen notu 2026-12-24): aynı düzlemde kesişen tellerin ortası. Akım + çevreyi saat yönünün tersine dolaşır: merkezde ⊙.
+const cevreAlan = (s, q) => [...s.I, q].reduce((t, I, i) => t + 20 * I / s.d[i], 0), cevreAkim = (s) => (s.B - cevreAlan(s, 0)) * s.d[s.d.length - 1] / 20;
+const isaretli = (b) => (Math.abs(b) < 0.05 ? uT(0) : `${uT(Math.abs(b))} ${b > 0 ? "⊙" : "⊗"}`);
 export const { ayarlar, formuller, aciklama, isaretci, okumalar, ciz } = oyunYap({
   ad: "Tellerin alanı", formuller: ["*B* = 2*k*·*I* / *d*", "*d* cm ise *B* = 20·*I* / *d* (μT)"],
   bolumler: [
@@ -90,5 +93,17 @@ export const { ayarlar, formuller, aciklama, isaretci, okumalar, ciz } = oyunYap
         return [X(6), YE];
       },
       okuma: (y, b) => [{ ad: "P noktası", deger: "6", birim: "cm" }, { ad: "Üçüncü telin P'ye uzaklığı", deger: say(y.q - 6, 1), birim: "cm" }, { ad: "P'de bileşke", deger: b ? say(Math.abs(bileske(6, [...y.s.t, [y.q, y.s.I3]])), 1) : "?", birim: "μT" }] },
+    { ad: "Çevrili nokta", sayilar: [{ n: [30, 150, -90], d: [2, 2, 2], I: [2, 1], B: 0 }, { n: [90, 180, 0, -90], d: [2, 4, 4, 2], I: [3, -2, 4], B: 0 }, { n: [30, 150, -90], d: [2, 2, 2], I: [3, -1], B: 60 }, { n: [90, 180, 0, -90], d: [2, 4, 4, 2], I: [-3, 4, 2], B: 30 }, { n: [30, 150, -90], d: [2, 2, 2], I: [-2, -2], B: 20 }],
+      gorev: (s) => `Ortada alan ${isaretli(s.B)} olsun: alttaki telin akımını çek.`, dugme: "ÖLÇ", basari: "Ortadaki alan tam istenen!", kart: [404, 200, 224],
+      ipucu: (s) => ["Her tel: 20·*I* / *d*", "⊙ ve ⊗ zıt işaretlidir", `Ötekiler: ${isaretli(cevreAlan(s, 0))}`], cozum: (s) => `Alttaki tel: ${isaretli(s.B - cevreAlan(s, 0))},  *I* = ${nb(Math.abs(cevreAkim(s)), "A")} ${cevreAkim(s) > 0 ? "sağa" : "sola"}`,
+      ilk: () => 1, surukle: (y, px) => adimla((px - 210) / 24, 1, -7, 7), sure: () => 1.6, iyi: (y) => Math.abs(y.q - cevreAkim(y.s)) < 0.1, fark: (y) => `Alan ${isaretli(cevreAlan(y.s, y.q))} oldu`,
+      sahne(ctx, w, y, u, o) {
+        const s = y.s, P = [210, s.n.length === 3 ? 226 : 212], K = s.n.length === 3 ? 36 : 34, p = o.hazir ? 0 : Math.min(u / 1.2, 1);
+        s.n.forEach((n, i) => { const a = n * Math.PI / 180, N = [Math.cos(a), -Math.sin(a)], t = [-Math.sin(a), -Math.cos(a)], C = [P[0] + K * s.d[i] * N[0], P[1] + K * s.d[i] * N[1]], son = i === s.n.length - 1, I = son ? y.q : s.I[i], L = s.n.length === 3 ? 140 : n % 180 ? 175 : 112, q = (v) => [C[0] + t[0] * v, C[1] + t[1] * v]; ctx.strokeStyle = TC.alt; ctx.lineWidth = 12; ctx.beginPath(); ctx.moveTo(...q(-L)); ctx.lineTo(...q(L)); ctx.stroke(); kalem(ctx, [q(-L), q(L)], TC.cizgi, 3.4); const k = son ? 24 * I : 26 * Math.sign(I); if (I) ok(ctx, ...q(son ? 0 : -k), ...q(k), AKIM, 5); etiket(ctx, nb(Math.abs(I), "A"), C[0] + N[0] * 30, C[1] + N[1] * 27, AKIM); if (son && o.hazir) tutamak(ctx, ...q(k), o.nefes, AKIM); if (p > 0 && I) sayfaya(ctx, P[0] + N[0] * K * s.d[i] * 0.6, P[1] + N[1] * K * s.d[i] * 0.6, I, 9, alfaRenk(ALAN, p)); });
+        const b = cevreAlan(s, y.q); if (o.bitti && Math.abs(b) > 0.05) sayfaya(ctx, ...P, b, 16, TC.kuvvet); else nokta(ctx, ...P);
+        etiket(ctx, `istenen ${isaretli(s.B)}`, 622, 92, TC.kuvvet, "trailing"); etiket(ctx, `${s.n.length === 3 ? "uzaklıklar" : "üst ve alt"}: ${nb(s.d[0], "cm")}`, 622, 122, TC.cizgi, "trailing"); if (s.n.length === 4) etiket(ctx, `yanlar: ${nb(s.d[1], "cm")}`, 622, 152, TC.cizgi, "trailing"); if (o.bitti) etiket(ctx, `*B* = ${isaretli(b)}`, 622, 182, ALAN, "trailing");
+        return P;
+      },
+      okuma: (y, b) => [{ ad: "Öteki teller", deger: b ? isaretli(cevreAlan(y.s, 0)) : "?", birim: "" }, { ad: "Alttaki tel", deger: `${Math.abs(y.q)}`, birim: "A" }, { ad: "Ortadaki alan", deger: b ? isaretli(cevreAlan(y.s, y.q)) : "?", birim: "" }] },
   ],
 });

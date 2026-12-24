@@ -1020,19 +1020,19 @@
       "alt": "miknatis-ve-akimin-manyetik-alani",
       "ad": "Maddelerin manyetik özellikleri, mıknatıslar ve akımın oluşturduğu manyetik alan",
       "ilkSlayt": 0,
-      "sonSlayt": 22
+      "sonSlayt": 23
     },
     {
       "alt": "manyetik-kuvvet-ve-motor",
       "ad": "Akımlı tele ve yüklü parçacığa etki eden kuvvet, elektrik motoru",
-      "ilkSlayt": 23,
-      "sonSlayt": 32
+      "ilkSlayt": 24,
+      "sonSlayt": 36
     },
     {
       "alt": "ozet-ve-yazili",
       "ad": "Basit motor deneyi, araştırma, özet ve yazılı sorular",
-      "ilkSlayt": 33,
-      "sonSlayt": 33
+      "ilkSlayt": 37,
+      "sonSlayt": 37
     }
   ],
   "g11-elektrik-induksiyon-akimi": [
@@ -1040,19 +1040,19 @@
       "alt": "manyetik-aki-ve-induksiyon",
       "ad": "Manyetik akı, indüksiyon akımı ve gerilimi, hareket eden iletkenler",
       "ilkSlayt": 0,
-      "sonSlayt": 13
+      "sonSlayt": 19
     },
     {
       "alt": "alternatif-akim-ve-jenerator",
       "ad": "Dönen çerçeve, alternatif akım ve jeneratör",
-      "ilkSlayt": 14,
-      "sonSlayt": 19
+      "ilkSlayt": 20,
+      "sonSlayt": 25
     },
     {
       "alt": "ozet-ve-yazili",
       "ad": "Komütatör, karşılıklı ve öz indüksiyon, uygulamalar, özet ve yazılı sorular",
-      "ilkSlayt": 20,
-      "sonSlayt": 25
+      "ilkSlayt": 26,
+      "sonSlayt": 31
     }
   ],
   "g11-elektrik-transformatorler": [

@@ -1,0 +1,15 @@
+// `loopTorque` (11. sınıf Elektrik ve Manyetizma; web'e özel, öğretmen notu 2026-12-24): alan halka düzlemine paralelken kuvvet çifti ve dönme.
+import { TC, saydam, evre, kalem, ok, disk, sinirla, olcuYatay, olcuDusey, yukIsareti, alfaRenk } from "../anim/teknikCizim.js";
+import { arka, yazi, sayfaSimge, kutup, ucOk, ALAN, AKIM, KUVVET } from "./_manyetikKuvvet.js";
+import { kutucuk, cember } from "./_enerjiMavi.js";
+import { grafik, ond } from "./_yol.js";
+import { DR, hat, direnc } from "./_devre.js";
+import { m, satir, bolge, akimlar, cemberNk, kapali } from "./_manyetikEk.js";
+export const fazlar = [{ name: "kuvvet", duration: 8 }, { name: "donme", duration: 8 }, { name: "denge", duration: 6 }];
+export function ciz(ctx, w, h, kare, b, ortam) {
+  const f = kare.faz, p = kare.oynayanIlerleme, e = (x, y) => evre(p, x, y); arka(ctx, w, h, kare, ortam);
+  if (f === "kuvvet") { for (let i = 0; i < 5; i++) ok(ctx, 24, 90 + 55 * i, 330, 90 + 55 * i, alfaRenk(ALAN, 0.45), 1.8); yazi(ctx, "*B*", 338, 70, { renk: ALAN, ag: 700 }); kalem(ctx, [[176, 66], [176, 336]], TC.soluk, 1.6, { kesik: [9, 6] }); const P = cemberNk(176, 200, 84); kalem(ctx, kapali(P), TC.cizgi, 5); akimlar(ctx, P, 1, 4); const s = e(0.2, 0.35); saydam(ctx, s, () => { sayfaSimge(ctx, 92, 200, 1, { r: 16, renk: KUVVET, dolgu: true }); yazi(ctx, "*F*", 62, 200, { renk: KUVVET, ag: 700 }); }); saydam(ctx, e(0.35, 0.5), () => { sayfaSimge(ctx, 260, 200, -1, { r: 16, renk: KUVVET, dolgu: true }); yazi(ctx, "*F*", 284, 200, { renk: KUVVET, ag: 700 }); }); satir(ctx, p, [["Alan yatay, halkanın", 0, 0], ["düzlemine paralel.", 0, 0], ["Sol yan: *F* bize doğru", KUVVET, 1], ["Sağ yan: *F* içeri", KUVVET, 2], ["Üstte ve altta akım", 0, 4], ["alana paralel: *F* = 0", 0, 4], ["Halka eksende döner!", TC.konum, 5]]); m(ctx, 1, "önden görünüş", 176, 368, TC.soluk, "center", 16); return; }
+  const a = f === "donme" ? 65 * e(0.08, 0.85) : 65 + 25 * e(0.05, 0.5), r = a * Math.PI / 180, C = [176, 200], R = 92, v = [R * Math.cos(r), -R * Math.sin(r)]; for (let i = 0; i < 6; i++) ok(ctx, 24, 75 + 50 * i, 330, 75 + 50 * i, alfaRenk(ALAN, 0.4), 1.8); yazi(ctx, "*B*", 338, 60, { renk: ALAN, ag: 700 }); kalem(ctx, cemberNk(...C, R), alfaRenk(TC.cizgi, 0.35), 1.4, { kesik: [6, 6] }); kalem(ctx, [[C[0] - v[0], C[1] - v[1]], [C[0] + v[0], C[1] + v[1]]], TC.cizgi, 6); disk(ctx, ...C, 5, TC.soluk);
+  ok(ctx, C[0] - v[0], C[1] - v[1], C[0] - v[0], C[1] - v[1] + 52, KUVVET, 4); ok(ctx, C[0] + v[0], C[1] + v[1], C[0] + v[0], C[1] + v[1] - 52, KUVVET, 4); if (a < 86) olcuYatay(ctx, C[1] + 118, C[0] - v[0], C[0] + v[0], TC.konum);
+  satir(ctx, p, f === "donme" ? [["Üstten bakış:", 0, 0], ["iki kuvvet eşit ve zıt,", KUVVET, 0], ["doğruları ayrı:", KUVVET, 0], ["kuvvet çifti döndürür.", 0, 2], ["Döndükçe kuvvetlerin", TC.konum, 4], ["arası daralır:", TC.konum, 4], ["tork azalır.", TC.konum, 4]] : [["Halka alana dik:", 0, 0], ["iki kuvvet aynı", KUVVET, 1], ["doğru üzerinde.", KUVVET, 1], ["Halka döndürülmez,", 0, 4], ["yalnızca gerilir.", 0, 4]].concat([["*τ* = 0", TC.konum, 5]])); m(ctx, 1, "üstten görünüş", 176, 368, TC.soluk, "center", 16);
+}
