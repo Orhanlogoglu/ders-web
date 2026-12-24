@@ -55,7 +55,8 @@ const titre = (x, y) => 0.38 * Math.sin(x * 0.21 + y * 0.13) + 0.24 * Math.sin(x
 export const yaz = (ctx, metin, x, y, sec = {}) => duzYaz(ctx, metin, x, y, { ...sec, renk: tebesir(ctx, sec.renk ?? TC.cizgi, "yazi") });
 
 /** Oyunun üst satırdaki sonuç yazısı. Tam ekran oyunda oraya bölüm şeridi geldiği için yazı sağ kenarda gösterilir (duzen.js okur). */
-export const ustYaz = (ctx, metin, x, y, sec = {}) => { if (ctx.canvas?.dataset?.zeminsiz) ctx.canvas.ustYazi = { metin, renk: sec.renk ?? TC.cizgi }; else yaz(ctx, metin, x, y, sec); };
+/** sec.kart = { iyi, cozum, yildiz, dugme, bas }: tam ekranda yazı yerine sonuç kartı açılır (bas: karttaki düğmenin işi). */
+export const ustYaz = (ctx, metin, x, y, sec = {}) => { if (ctx.canvas?.dataset?.zeminsiz && sec.kart) ctx.canvas.sonucKarti = { baslik: metin, ...sec.kart }; else if (ctx.canvas?.dataset?.zeminsiz) ctx.canvas.ustYazi = { metin, renk: sec.renk ?? TC.cizgi }; else yaz(ctx, metin, x, y, sec); };
 
 /** Hızlanıp yavaşlayan yumuşak geçiş (beşinci derece; uçlarda hız ve ivme sıfır). */
 export const akici = (t) => { t = sinirla(t); return t * t * t * (t * (6 * t - 15) + 10); };

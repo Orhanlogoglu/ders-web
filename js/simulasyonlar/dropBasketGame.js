@@ -157,7 +157,7 @@ function sureCiz(ctx, w, durum, y, simdi, az) {
   yaz(ctx, `istenen ${nb(y.hedef, "s")}`, cx, cy + R + 26, { ag: 700, renk: TC.konum, capa: "center" });
   if (y.s.c) etiket(ctx, `${CISIM[y.s.c].ad}: *g* = ${nb(y.s.g, "m/s²")}`, cx, 88, TC.ivme);
   yildizlar(ctx, y.oyun, 32, 33, 13);
-  if (bitti) ustYaz(ctx, iyi ? "Tam zamanında!" : `${nb(Math.abs(T - y.hedef), "s")} ${T > y.hedef ? "geç" : "erken"} vardı`, 130, 33, { ag: 700, boyut: 24, renk: iyi ? TC.konum : TC.ivme });
+  if (bitti) ustYaz(ctx, iyi ? "Tam zamanında!" : `${nb(Math.abs(T - y.hedef), "s")} ${T > y.hedef ? "geç" : "erken"} vardı`, 130, 33, { ag: 700, boyut: 24, renk: iyi ? TC.konum : TC.ivme, kart: { iyi, cozum: y.mesaj, yildiz: y.oyun.yildiz, dugme: !iyi ? "Tekrar dene" : y.bolum < SON ? "Devam et" : "Yeni sayılar", bas: () => bas(durum, y) } });
   dugme(ctx, DUGME, !bitti ? "BIRAK" : !y.oyun.bitti ? "TEKRAR" : "SONRAKİ", { dolu: true, renk: y.oyun.bitti ? TC.konum : TC.ivme, soluk: y.asama === "ucus" });
   if (hazir) oyunKartlari(ctx, y.oyun, { ipucu: y.tur.ipucu(y.s) }, durum, 286, 66, 340);
 }
@@ -191,7 +191,7 @@ function oyunCiz(ctx, w, durum, y, simdi, az) {
   // Üst satır
   yildizlar(ctx, y.oyun, 32, 33, 13);
   if (y.asama === "ucus") ustYaz(ctx, t < tv ? "Araba geliyor" : `*t* = ${nb(dusen, "s", 1)}`, 130, 33, { ag: 700, renk: TC.cizgi });
-  if (bitti) ustYaz(ctx, iyi ? "Tam sepete!" : `Araba ${nb(Math.abs(y.bayrak - uzaklik(s)), "m")} ${y.bayrak > uzaklik(s) ? "geride" : "ileride"} kaldı`, 130, 33, { ag: 700, boyut: 24, renk: iyi ? TC.konum : TC.ivme });
+  if (bitti) ustYaz(ctx, iyi ? "Tam sepete!" : `Araba ${nb(Math.abs(y.bayrak - uzaklik(s)), "m")} ${y.bayrak > uzaklik(s) ? "geride" : "ileride"} kaldı`, 130, 33, { ag: 700, boyut: 24, renk: iyi ? TC.konum : TC.ivme, kart: { iyi, cozum: y.mesaj, yildiz: y.oyun.yildiz, dugme: !iyi ? "Tekrar dene" : y.bolum < SON ? "Devam et" : "Yeni sayılar", bas: () => bas(durum, y) } });
   dugme(ctx, DUGME, hazir || y.asama === "ucus" ? "BAŞLAT" : !y.oyun.bitti ? "TEKRAR" : y.bolum < SON ? "SONRAKİ" : "YENİ", { dolu: true, renk: y.oyun.bitti ? TC.konum : TC.ivme, soluk: y.asama === "ucus" });
   if (hazir) oyunKartlari(ctx, y.oyun, { ipucu: y.tur.ipucu(s) }, durum, 24, s.c ? 98 : 66, 330);
 }
@@ -226,5 +226,5 @@ export function ciz(ctx, w, h, durum) {
   const y = hazirla(durum), simdi = performance.now(), az = durum.azHareket;
   zemin(ctx, w, h, az ? 1 : akici((simdi - y.dogdu) / 900));
   if (y.bolum === SERBEST) serbestCiz(ctx, w, durum, y, simdi); else if (y.tur.tur) sureCiz(ctx, w, durum, y, simdi, az); else oyunCiz(ctx, w, durum, y, simdi, az);
-  if (y.mesaj) yaz(ctx, y.mesaj, w / 2, 400, { ag: 700, renk: y.renk, capa: "center" });
+  if (y.mesaj && !ctx.canvas?.dataset?.kartAcik) yaz(ctx, y.mesaj, w / 2, 400, { ag: 700, renk: y.renk, capa: "center" });
 }

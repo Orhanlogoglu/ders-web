@@ -35,6 +35,19 @@ export function dengeliDuzen(kok, konuId) {
       function yerlestir() { const g = tuval.offsetWidth; Object.assign(serit.style, { left: `${tuval.offsetLeft + g * 0.165}px`, top: `${tuval.offsetTop + g * 0.018}px`, width: `${g * 0.62}px`, height: `${g * 0.074}px` }); }
       serit.addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) asil()[+b.dataset.i]?.click(); });
       const asil = () => kap.querySelectorAll('.sim-denetimler [data-id="bolum"] button');
+      // Sonuç kartı: deneme bitince çizimin üstünde açılır; "Çizime bak" ile kapanır, çizimdeki düğme yine çalışır.
+      const kart = document.createElement("div"); kart.className = "oyun-kart"; kart.hidden = true; kart.setAttribute("role", "dialog"); kart.setAttribute("aria-label", "Sonuç"); sahne.append(kart);
+      let sonuclu = 0, kapali = false, veri = null;
+      const kapat = () => { kart.hidden = true; kapali = true; };
+      kart.addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; const v = veri; kapat(); if (b.dataset.is === "bas") v?.bas(); });
+      const kartIzle = (v) => {
+        if (!v) { if (!kart.hidden) kart.hidden = true; sonuclu = 0; kapali = false; return; }
+        veri = v; if (!sonuclu) sonuclu = performance.now();
+        if (kapali || !kart.hidden || performance.now() - sonuclu < 800) return;
+        kart.classList.toggle("iyi", v.iyi);
+        kart.innerHTML = `${v.yildiz ? `<div class="oyun-kart-yildiz" aria-label="${v.yildiz} yıldız">${"★".repeat(v.yildiz)}<i>${"★".repeat(3 - v.yildiz)}</i></div>` : ""}<strong>${satirIci(v.baslik)}</strong><p>${satirIci(v.cozum ?? "")}</p><div class="oyun-kart-dugmeler"><button type="button" data-is="kapat">Çizime bak</button><button type="button" class="ana" data-is="bas">${v.dugme}</button></div>`;
+        kart.hidden = false; kart.querySelector(".ana").focus({ preventScroll: true });
+      };
       let secili = -1, yazi = "";
       const izle = () => {
         if (!kap.isConnected) return;
@@ -42,7 +55,9 @@ export function dengeliDuzen(kok, konuId) {
         if (L.length && serit.children.length !== L.length) { serit.innerHTML = L.map((b, i) => `<button type="button" data-i="${i}">${b.innerHTML}</button>`).join(""); secili = -1; yerlestir(); }
         const s = L.findIndex((b) => b.classList.contains("secili"));
         if (s >= 0 && s !== secili) { secili = s; [...serit.children].forEach((b, i) => { b.classList.toggle("secili", i === s); b.setAttribute("aria-pressed", String(i === s)); }); const b = serit.children[s]; serit.scrollTo({ left: b.offsetLeft - (serit.clientWidth - b.offsetWidth) / 2, behavior: "smooth" }); }
-        const u = tuval.ustYazi, m = u ? u.metin : ""; tuval.ustYazi = null;
+        const v = tuval.sonucKarti; tuval.sonucKarti = null; kartIzle(v);
+        const u = tuval.ustYazi ?? (v && kapali ? { metin: v.baslik, renk: v.iyi ? "#FFE27A" : "#FFB067" } : null), m = u ? u.metin : ""; tuval.ustYazi = null;
+        if (!kart.hidden) tuval.dataset.kartAcik = "1"; else delete tuval.dataset.kartAcik;
         if (m !== yazi) { yazi = m; sonuc.innerHTML = satirIci(m); sonuc.style.color = u?.renk ?? ""; }
         requestAnimationFrame(izle);
       };

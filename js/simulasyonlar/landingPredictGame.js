@@ -165,11 +165,11 @@ export function ciz(ctx, w, h, durum) {
   // Üst satır
   yildizlar(ctx, y.oyun, 32, 33, 13);
   if (ucuyor) ustYaz(ctx, `*t* = ${nb(t, "s", 1)}`, 130, 33, { ag: 700, renk: TC.cizgi });
-  if (bitti) ustYaz(ctx, iyi ? "Doğru hesap!" : s.d ? "Başka yerde buluştular" : `${nb(Math.abs(y.son.x - tx), "m")} ${y.son.x > tx ? "ileriye" : "geriye"} düştü`, 130, 33, { ag: 700, boyut: 24, renk: iyi ? TC.konum : TC.ivme });
+  if (bitti) ustYaz(ctx, iyi ? "Doğru hesap!" : s.d ? "Başka yerde buluştular" : `${nb(Math.abs(y.son.x - tx), "m")} ${y.son.x > tx ? "ileriye" : "geriye"} düştü`, 130, 33, { ag: 700, boyut: 24, renk: iyi ? TC.konum : TC.ivme, kart: { iyi, cozum: y.mesaj, yildiz: y.oyun.yildiz, dugme: !iyi ? "Tekrar dene" : y.bolum < 5 ? "Devam et" : "Yeni sayılar", bas: () => bas(durum, y) } });
   saydam(ctx, ucuyor ? 0.4 : 1, () => {
     ctx.beginPath(); ctx.roundRect(DUGME.x, DUGME.y, DUGME.w, DUGME.h, 8); ctx.fillStyle = y.oyun.bitti ? TC.konum : TC.ivme; ctx.fill();
     yaz(ctx, !bitti ? "GÖNDER" : !y.oyun.bitti ? "TEKRAR" : y.bolum < 5 ? "SONRAKİ" : "YENİ", DUGME.x + DUGME.w / 2, DUGME.y + DUGME.h / 2 + 1, { ag: 700, renk: TC.alt, capa: "center" });
   });
   if (y.asama === "hazir") oyunKartlari(ctx, y.oyun, { ipucu: y.tur.ipucu(s) }, durum, s.d ? 150 : 296, s.d ? 190 : 66, 330);
-  if (y.mesaj) yaz(ctx, y.mesaj, w / 2, 395, { ag: 700, renk: y.renk, capa: "center" });
+  if (y.mesaj && !ctx.canvas?.dataset?.kartAcik) yaz(ctx, y.mesaj, w / 2, 395, { ag: 700, renk: y.renk, capa: "center" });
 }

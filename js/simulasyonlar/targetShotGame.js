@@ -65,6 +65,7 @@ export const aciklama = (d) => `Topu hedefe ulaştır oyunu, ${BOLUMLER[d.bolum]
 // ---------- Durum ----------
 const V_MIN = 3, V_MAX = 25, X0 = 58, Y0 = 342, PX = 13.2, VPX = 5.2;
 export const ex = (x) => X0 + PX * x, ey = (y) => Y0 - PX * y;
+const sonraki = (durum) => { if (durum.deger.bolum === 4) durum.ata("yeni", (durum.deger.yeni ?? 0) + 1); else if (durum.deger.bolum < 4) durum.ata("bolum", durum.deger.bolum + 1); };
 const DUGME = { x: 520, y: 14, w: 106, h: 42 };
 
 function hazirla(durum) {
@@ -104,7 +105,7 @@ export function isaretci(tur, px, py, durum) {
   const y = hazirla(durum), b = y.b;
   if (tur === "bas") {
     if (px > DUGME.x - 8 && py < DUGME.y + DUGME.h + 8) {
-      if (y.bitti) { if (durum.deger.bolum === 4) durum.ata("yeni", (durum.deger.yeni ?? 0) + 1); else if (durum.deger.bolum < 4) durum.ata("bolum", durum.deger.bolum + 1); }
+      if (y.bitti) sonraki(durum);
       else gonder(durum, y);
       return;
     }
@@ -193,11 +194,12 @@ export function ciz(ctx, w, h, durum) {
   }
   // Üst satır: yıldızlar ve düğme
   for (let i = 0; i < 3; i++) yildiz(ctx, 32 + i * 32, 33, 13, i < y.yildiz);
-  if (y.bitti) ustYaz(ctx, "Hedefe ulaştı!", 130, 33, { ag: 700, boyut: 24, renk: TC.konum });
+  if (y.bitti) ustYaz(ctx, "Hedefe ulaştı!", 130, 33, { ag: 700, boyut: 24, renk: TC.konum, kart: { iyi: true, cozum: y.mesaj, yildiz: y.yildiz, dugme: durum.deger.bolum < 4 ? "Devam et" : "Yeni hedef", bas: () => sonraki(durum) } });
+  else if (ctx.canvas?.dataset?.zeminsiz && y.sayi && !y.atis && y.mesaj) ustYaz(ctx, y.renk === TC.konum ? "Güzel, bir açı daha!" : "Bu kez olmadı", 130, 33, { kart: { iyi: y.renk === TC.konum, cozum: y.mesaj, yildiz: 0, dugme: "Tekrar dene", bas: () => { y.mesaj = ""; } } });
   const metin = y.bitti ? (durum.deger.bolum === 4 ? "YENİ" : "SONRAKİ") : "GÖNDER";
   saydam(ctx, y.atis ? 0.4 : 1, () => {
     ctx.beginPath(); ctx.roundRect(DUGME.x, DUGME.y, DUGME.w, DUGME.h, 8); ctx.fillStyle = y.bitti ? TC.konum : TC.ivme; ctx.fill();
     yaz(ctx, metin, DUGME.x + DUGME.w / 2, DUGME.y + DUGME.h / 2 + 1, { ag: 700, renk: TC.alt, capa: "center" });
   });
-  if (y.mesaj) yaz(ctx, y.mesaj, w / 2, 395, { ag: 700, renk: y.renk, capa: "center" });
+  if (y.mesaj && !ctx.canvas?.dataset?.kartAcik) yaz(ctx, y.mesaj, w / 2, 395, { ag: 700, renk: y.renk, capa: "center" });
 }
