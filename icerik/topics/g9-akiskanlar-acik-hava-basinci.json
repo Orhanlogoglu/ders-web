@@ -11,18 +11,6 @@
     },
     {
       "type": "steps",
-      "title": "Beyin fırtınası",
-      "lead": "Sıvıların ağırlığından doğan basıncı hatırlayın. Hava da bir akışkandır.",
-      "steps": [
-        "Pipetle meyve suyunu ağzınıza çeken nedir?",
-        "Sıvının ağırlığı basınç oluşturuyorsa havanın ağırlığı da basınç oluşturur mu?",
-        "Üstümüzde kilometrelerce hava varsa neden ezilmiyoruz?",
-        "Dağa çıktıkça hava basıncı sizce nasıl değişir?",
-        "Hipotezinizi tek cümleyle yazın: “Hava … olduğu için …”"
-      ]
-    },
-    {
-      "type": "steps",
       "title": "Hatırlayalım: sıvı basıncı",
       "recallFrom": [
         "g9-akiskanlar-sivilarda-basinc"
@@ -46,6 +34,33 @@
     },
     {
       "type": "steps",
+      "title": "Hava okyanusu",
+      "steps": [
+        "Hava aşağıda sıkışık, yukarıda seyrektir.",
+        "Deniz seviyesinde üstümüzdeki hava sütunu uzundur: basınç büyük.",
+        "Dağın tepesinde sütun kısa ve seyrektir: basınç küçük."
+      ],
+      "webScene": {
+        "scene": "airOcean",
+        "beats": [
+          {
+            "phase": "sutun",
+            "caption": "Hava aşağıda sıkışık, yukarıda seyrektir."
+          },
+          {
+            "phase": "deniz",
+            "caption": "Deniz seviyesinde üstümüzdeki hava sütunu uzundur: basınç büyük."
+          },
+          {
+            "phase": "dag",
+            "caption": "Dağın tepesinde sütun kısa ve seyrektir: basınç küçük."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
       "title": "Sıvı basıncı ve hava basıncı",
       "lead": "Sıvılar homojendir; havanın yoğunluğu ise yerden yere değişir.",
       "steps": [
@@ -57,56 +72,31 @@
       ]
     },
     {
-      "type": "animation",
-      "title": "Yükseldikçe neden azalır?",
-      "scene": "airColumn",
-      "beats": [
-        {
-          "phase": "particles",
-          "caption": "Hava parçacıkları yere yakın sıkışık, yükseldikçe seyrek: yoğunluk yükseklikle azalır."
-        },
-        {
-          "phase": "sea",
-          "caption": "Deniz seviyesinde sütun uzun ve yoğun: ağırlığı büyük, açık hava basıncı büyüktür."
-        },
-        {
-          "phase": "peak",
-          "caption": "Yamaçta sütun kısalır, tepede kısa ve seyrek: ağırlık ve basınç küçülür."
-        },
-        {
-          "phase": "layers",
-          "caption": "Eşit kalınlıkta katmanların ağırlığı alttan yukarı azalır: azalma düzgün değildir."
-        }
+      "type": "steps",
+      "title": "Torricelli deneyi",
+      "steps": [
+        "Açık hava basıncı 76 cm cıva sütununu dengeler.",
+        "Boru eğilse de düşey yükseklik değişmez.",
+        "Yüksek yerde sütun kısalır."
       ],
-      "start": {}
-    },
-    {
-      "type": "animation",
-      "title": "Torricelli deneyi: cıva sütunu",
-      "scene": "torricelliExperiment",
-      "beats": [
-        {
-          "phase": "fill",
-          "caption": "Bir ucu kapalı, yaklaşık 1 m'lik cam boru cıvayla dolu; açık ucu parmakla kapalı."
-        },
-        {
-          "phase": "invert",
-          "caption": "Boru ters çevrilip kaba daldırılır: cıva iner, 76 cm'de durur. Üstte hava yok, boşluk kalır."
-        },
-        {
-          "phase": "balance",
-          "caption": "Kaptaki cıva yüzeyine açık hava basıncı etki eder; sütunun ağırlığı bu kuvvetle dengelenir."
-        },
-        {
-          "phase": "tilt",
-          "caption": "Boru eğilince cıva boyu uzar, düşey yükseklik 76 cm kalır; daha geniş boruda da değişmez."
-        },
-        {
-          "phase": "mountain",
-          "caption": "Daha yüksek yerde sütun kısalır (ör. 60 cm): üstteki hava azaldıkça basınç küçülür."
-        }
-      ],
-      "start": {}
+      "webScene": {
+        "scene": "mercuryTube",
+        "beats": [
+          {
+            "phase": "denge",
+            "caption": "Açık hava basıncı 76 cm cıva sütununu dengeler."
+          },
+          {
+            "phase": "egik",
+            "caption": "Boru eğilse de düşey yükseklik değişmez."
+          },
+          {
+            "phase": "dag",
+            "caption": "Yüksek yerde sütun kısalır."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "formula",
@@ -122,162 +112,220 @@
       ]
     },
     {
-      "type": "animation",
-      "title": "Cıva mı, su mu? Aynı basınç, farklı sütun",
-      "scene": "airPressureColumns",
-      "beats": [
-        {
-          "phase": "mercury",
-          "caption": "Cıva sütunu 76 cm yükselir: 0,76 · 13 600 · 9,8 ≈ 101 300 Pa. Açık hava basıncı bunu dengeler."
-        },
-        {
-          "phase": "water",
-          "caption": "Aynı basınç, daha az yoğun sıvı: su sütunu yaklaşık 10,3 m yükselir. Boru kısaltılarak çizildi."
-        },
-        {
-          "phase": "graph",
-          "caption": "Yoğunluk azaldıkça sütun uzar: h ile d ters orantılı, h·d sabit. Hepsi aynı P₀."
-        },
-        {
-          "phase": "units",
-          "caption": "1 atm = 76 cmHg = 760 mmHg = 101 300 Pa: aynı basıncın dört yazılışı."
-        }
+      "type": "steps",
+      "title": "Cıva yerine su kullanılsaydı",
+      "steps": [
+        "76 cm cıvanın basıncı yaklaşık 101 300 Pa eder.",
+        "Su cıvadan 13,6 kat az yoğundur: sütun yaklaşık 10,3 m olurdu."
       ],
-      "start": {}
+      "webScene": {
+        "scene": "mercuryWater",
+        "beats": [
+          {
+            "phase": "civa",
+            "caption": "76 cm cıvanın basıncı yaklaşık 101 300 Pa eder."
+          },
+          {
+            "phase": "su",
+            "caption": "Su cıvadan 13,6 kat az yoğundur: sütun yaklaşık 10,3 m olurdu."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
-      "title": "Örnek: 1 atm kaç pascal?",
-      "lead": "Deniz seviyesinde cıva sütunu 76 cm'dir. 1 atm'yi temel birimler cinsinden hesaplayalım. (*g* = 9,8 m/s²)",
+      "title": "Magdeburg yarım küreleri",
       "steps": [
-        "*P*₀ = *h*·*d*·*g* = 0,76 m · 13 600 kg/m³ · 9,8 m/s²",
-        "Birimler: m · kg/m³ · m/s² = kg/(m·s²) = N/m² = Pa",
-        "*P*₀ ≈ 101 300 Pa",
-        "*g* = 10 N/kg ile 103 360 Pa çıkar; hesaplarda çoğu zaman 1 atm ≈ 100 000 Pa alınır."
-      ]
+        "İçinde hava varken yarım küreler kolayca ayrılır.",
+        "Havası boşaltılınca açık hava basıncı onları birbirine bastırır."
+      ],
+      "webScene": {
+        "scene": "magdeburgSpheres",
+        "beats": [
+          {
+            "phase": "hava",
+            "caption": "İçinde hava varken yarım küreler kolayca ayrılır."
+          },
+          {
+            "phase": "bosalt",
+            "caption": "Havası boşaltılınca açık hava basıncı onları birbirine bastırır."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
     },
     {
-      "type": "animation",
-      "title": "Basınç, yükseklik ve rüzgâr",
-      "scene": "pressureAltitudeWind",
-      "beats": [
-        {
-          "phase": "climb",
-          "caption": "Balon yükselirken grafik çizilir: 0'dan 5 km'ye basınç 101,3'ten 54,0 kPa'ya düşer."
-        },
-        {
-          "phase": "curve",
-          "caption": "5–10 km: eğri düzleşir. İlk km'de 11,4, son km'de 4,2 kPa azalır: azalma giderek küçülür."
-        },
-        {
-          "phase": "fronts",
-          "caption": "Aynı yükseklikte bile basınç değişir: yüksek basınç (Y) alanında hava yoğun, alçak basınçta (A) seyrek."
-        },
-        {
-          "phase": "wind",
-          "caption": "Hava yüksek basınçtan alçak basınca akar: bu hava hareketine rüzgâr denir."
-        },
-        {
-          "phase": "heat",
-          "caption": "Isınan hava genleşip yükselir: alçak basınç. Soğuyan havanın yoğunluğu artar, alçalır: yüksek basınç."
-        }
+      "type": "steps",
+      "title": "Kapalı kaptaki gazın basıncı",
+      "steps": [
+        "Cıva düzeyleri eşitse gaz basıncı açık hava basıncına eşittir.",
+        "Gaz cıvayı ittiyse düzey farkı eklenir: 96 cmHg.",
+        "Hava cıvayı ittiyse düzey farkı çıkarılır: 56 cmHg."
       ],
-      "start": {}
+      "webScene": {
+        "scene": "gasManometer",
+        "beats": [
+          {
+            "phase": "esit",
+            "caption": "Cıva düzeyleri eşitse gaz basıncı açık hava basıncına eşittir."
+          },
+          {
+            "phase": "buyuk",
+            "caption": "Gaz cıvayı ittiyse düzey farkı eklenir: 96 cmHg."
+          },
+          {
+            "phase": "kucuk",
+            "caption": "Hava cıvayı ittiyse düzey farkı çıkarılır: 56 cmHg."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Yükseklik arttıkça basınç",
+      "steps": [
+        "Yükseldikçe açık hava basıncı azalır.",
+        "Azalma başta hızlı, yukarıda yavaştır."
+      ],
+      "webScene": {
+        "scene": "altitudeCurve",
+        "beats": [
+          {
+            "phase": "cik",
+            "caption": "Yükseldikçe açık hava basıncı azalır."
+          },
+          {
+            "phase": "azal",
+            "caption": "Azalma başta hızlı, yukarıda yavaştır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Rüzgâr nasıl oluşur?",
+      "steps": [
+        "Hava yüksek basınçtan alçak basınca akar.",
+        "Kara çabuk ısınır, üstündeki hava yükselir; denizden karaya rüzgâr eser."
+      ],
+      "webScene": {
+        "scene": "windMaker",
+        "beats": [
+          {
+            "phase": "fark",
+            "caption": "Hava yüksek basınçtan alçak basınca akar."
+          },
+          {
+            "phase": "deniz",
+            "caption": "Kara çabuk ısınır, üstündeki hava yükselir; denizden karaya rüzgâr eser."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "imageText",
       "title": "Rüzgârdan enerji",
       "image": "g10-enerji-ruzgar.jpg",
-      "body": "Basınç farkları rüzgârı oluşturur; rüzgâr türbinleri bu hareketin enerjisini elektriğe dönüştürür.\n\nRüzgâr yenilenebilir bir enerji kaynağıdır: basınç farklarını Güneş'in yeryüzünü farklı ısıtması sürekli yeniler.\n\nTartışın: “Rüzgâr santralleri her yere kurulabilir.” önermesine katılıyor musunuz? Gerekçelendirin."
+      "body": "Basınç farkları rüzgârı oluşturur; rüzgâr türbinleri bu hareketin enerjisini elektriğe dönüştürür.\n\nRüzgâr yenilenebilir bir enerji kaynağıdır: basınç farklarını Güneş'in yeryüzünü farklı ısıtması sürekli yeniler."
     },
     {
       "type": "steps",
-      "title": "Günlük hayatta açık hava basıncı",
+      "title": "Açık hava basıncı iş başında",
       "steps": [
-        "**Pipet:** İçteki havayı çekince basınç düşer; açık hava basıncı içeceği pipete iter.",
-        "**Vantuz:** Altındaki hava dışarı itilir; dıştaki açık hava basıncı vantuzu yüzeye bastırır.",
-        "**Şırınga:** Piston çekilince içteki basınç düşer; ilaç açık hava basıncıyla içeri dolar.",
-        "**Kulak tıkanması:** Uçakta ya da dağ yolunda dış basınç hızla değişir; kulak zarı içe ya da dışa itilir.",
-        "**Dağdan inen şişe:** Tepede kapatılan boş pet şişe aşağıda büzülür; dış basınç artmıştır.",
-        "**Eleştirel bakış:** “Pipet sıvıyı emer.” cümlesi neden eksiktir?"
-      ]
-    },
-    {
-      "type": "animation",
-      "title": "Günlük hayatta açık hava basıncı: dört durum",
-      "scene": "airPressureDaily",
-      "beats": [
-        {
-          "phase": "straw",
-          "caption": "Pipet: içteki hava çekilince iç basınç düşer; dıştaki *P*₀ sıvıyı pipete iter."
-        },
-        {
-          "phase": "suction",
-          "caption": "Vantuz: altındaki hava çıkınca iç ok kısalır; dıştaki *P*₀ vantuzu duvara bastırır."
-        },
-        {
-          "phase": "syringe",
-          "caption": "Şırınga: piston çekilince içteki basınç düşer; ilacı dıştaki *P*₀ içeri doldurur."
-        },
-        {
-          "phase": "bottle",
-          "caption": "Şişe tepede kapatıldı. İndikçe dış basınç artar, içteki aynı kalır; şişe büzülür."
-        }
+        "İçeceği yukarı iten, dıştaki havadır.",
+        "Vantuzu duvara dıştaki hava bastırır.",
+        "Piston çekilince ilacı içeri dıştaki hava iter.",
+        "Tepede kapatılan şişe aşağıda büzülür."
       ],
-      "start": {}
+      "webScene": {
+        "scene": "strawSuction",
+        "beats": [
+          {
+            "phase": "pipet",
+            "caption": "İçeceği yukarı iten, dıştaki havadır."
+          },
+          {
+            "phase": "vantuz",
+            "caption": "Vantuzu duvara dıştaki hava bastırır."
+          },
+          {
+            "phase": "siringa",
+            "caption": "Piston çekilince ilacı içeri dıştaki hava iter."
+          },
+          {
+            "phase": "sise",
+            "caption": "Tepede kapatılan şişe aşağıda büzülür."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
-      "title": "Örnek: vantuzlu askı",
-      "lead": "Ayla'nın vantuzlu askısının yüzeye değen alanı 20 cm²'dir; altındaki hava tamamen boşaltılmış sayılıyor. Açık hava basıncı deniz kıyısında 100 000 Pa, dağ evinde 70 000 Pa ise vantuzu yüzeye bastıran kuvvet ne olur?",
+      "title": "Dağda su neden erken kaynar?",
       "steps": [
-        "Alan: 20 cm² = 0,002 m²",
-        "Deniz kıyısında: *F* = *P*₀·*A* = 100 000 Pa · 0,002 m² = 200 N",
-        "Dağ evinde: *F* = 70 000 Pa · 0,002 m² = 140 N",
-        "Açık hava basıncı azaldığı için vantuzu bastıran kuvvet de azalır."
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Kimyada açık hava basıncı: kaynama ve ambalaj",
-      "enrichment": true,
-      "steps": [
-        "**Kaynama:** Sıvının kaynaması için buharının basıncı dış basınca ulaşmalıdır. Deniz düzeyinde su 100 °C'de kaynar.",
-        "**Dağda:** Yükseldikçe açık hava basıncı azalır; su 100 °C'den düşük sıcaklıkta kaynar (yaklaşık 3000 m'de 90 °C) ve yemek geç pişer.",
-        "**Düdüklü tencere:** Kapalı kapta buhar basıncı artar; su 100 °C'nin üstünde kaynar ve yemek çabuk pişer.",
-        "**Vakumlu paket:** Havası çekilen paketi dışarıdan açık hava basıncı sıkıştırır; içeride az oksijen kalır, gıda geç bozulur.",
-        "**Düşün:** Aynı tencereyi Everest'te kaynatsak su kaç derecede kaynardı? Neden?"
-      ]
-    },
-    {
-      "type": "title",
-      "title": "Torricelli deneyini yeniden düşünmek",
-      "subtitle": "Zenginleştirme etkinlikleri",
+        "Dış basınç azaldıkça suyun kaynama sıcaklığı düşer.",
+        "Düdüklü tencerede basınç artar, su daha yüksek sıcaklıkta kaynar."
+      ],
+      "webScene": {
+        "scene": "boilingAltitude",
+        "beats": [
+          {
+            "phase": "dag",
+            "caption": "Dış basınç azaldıkça suyun kaynama sıcaklığı düşer."
+          },
+          {
+            "phase": "duduklu",
+            "caption": "Düdüklü tencerede basınç artar, su daha yüksek sıcaklıkta kaynar."
+          }
+        ],
+        "start": {}
+      },
       "enrichment": true
     },
     {
       "type": "steps",
-      "title": "Cıva yerine su kullanılsaydı?",
-      "enrichment": true,
-      "lead": "Deniz seviyesinde Torricelli deneyi suyla yapılsaydı su sütunu kaç metre olurdu?",
+      "title": "Suyu en çok kaç metre emebiliriz?",
       "steps": [
-        "Su sütununun basıncı cıva sütununun basıncına eşit olmalı: *h*·*d*·*g* aynı kalır.",
-        "Cıva sudan 13,6 kat yoğundur; su sütunu 13,6 kat uzun olur.",
-        "*h* = 76 cm · 13,6 = 1033,6 cm ≈ 10,3 m",
-        "Tasarlayın: Torricelli düzeneğine benzeyen, cıva kullanmayan güvenli bir barometre önerin."
-      ]
+        "Açık hava basıncı en çok yaklaşık 10 m suyu taşır.",
+        "Daha derin kuyuda pompa dibe konur, suyu yukarı iter."
+      ],
+      "webScene": {
+        "scene": "wellPump",
+        "beats": [
+          {
+            "phase": "em",
+            "caption": "Açık hava basıncı en çok yaklaşık 10 m suyu taşır."
+          },
+          {
+            "phase": "it",
+            "caption": "Daha derin kuyuda pompa dibe konur, suyu yukarı iter."
+          }
+        ],
+        "start": {}
+      },
+      "enrichment": true
     },
     {
       "type": "steps",
-      "title": "Pompalar ve yüksek binalar",
-      "enrichment": true,
+      "title": "Oyun: hava iş başında",
+      "lead": "Havanın gücünü hesaba kat.",
       "steps": [
-        "**Emme pompası:** Borudaki havayı boşaltır; suyu yukarı iten açık hava basıncıdır.",
-        "**Sınır:** Açık hava basıncı en çok yaklaşık 10 m'lik su sütununu dengeler; daha derinden emilemez.",
-        "**Yüksek binalar:** Üst katlara su, suyu aşağıdan basınçla iten pompalar ve depolarla ulaştırılır.",
-        "**Araştırın:** Derin kuyulardan su çıkaran dalgıç pompalar neden kuyunun dibine yerleştirilir?",
-        "**Paylaşın:** Bulgularınızı bir şemayla sınıfa sunun."
-      ]
+        "**Ne olur?** Doğru yanıtı seçin.",
+        "**Barometre:** cıvanın duracağı yeri bulun.",
+        "**Vantuza yük as:** en büyük yükü bulun.",
+        "**Manometre** (ek bilgi): gazın basıncını ölçün."
+      ],
+      "webSim": {
+        "simulation": "airPressureGame",
+        "start": {}
+      }
     },
     {
       "type": "summary",

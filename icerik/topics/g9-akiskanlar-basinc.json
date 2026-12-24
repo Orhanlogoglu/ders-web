@@ -13,12 +13,28 @@
       "type": "steps",
       "title": "Neden batar, neden batmaz?",
       "steps": [
-        "**Karda yürüyüş:** Botla yürüyen kişi kara gömülür; kar raketi takan aynı kişi kar üstünde kalır.",
-        "**Ekmek bıçağı:** Kör bıçak ekmeği ezer; bilenmiş bıçak aynı kuvvetle kolayca keser.",
-        "**Raptiye:** Sivri ucu tahtaya batar; geniş başı, bastıran parmağı acıtmaz.",
-        "**Paletli araç:** Paletli araç derin karda ilerler; tekerlekli araç aynı yerde saplanabilir.",
-        "**Soru:** Bu durumlarda değişen kuvvet mi, kuvvetin dağıldığı yüzey mi?"
-      ]
+        "Botla yürüyen kişi kara gömülür.",
+        "Kar raketi takınca aynı kişi kar üstünde kalır: alan büyüdü.",
+        "Bilenmiş bıçak aynı kuvvetle kolayca keser: alan küçüldü."
+      ],
+      "webScene": {
+        "scene": "snowWalk",
+        "beats": [
+          {
+            "phase": "bot",
+            "caption": "Botla yürüyen kişi kara gömülür."
+          },
+          {
+            "phase": "raket",
+            "caption": "Kar raketi takınca aynı kişi kar üstünde kalır: alan büyüdü."
+          },
+          {
+            "phase": "bicak",
+            "caption": "Bilenmiş bıçak aynı kuvvetle kolayca keser: alan küçüldü."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
@@ -45,32 +61,31 @@
       ]
     },
     {
-      "type": "animation",
-      "title": "Deney: Basınç neye bağlı?",
-      "scene": "pressureExperiment",
-      "beats": [
-        {
-          "phase": "setup",
-          "caption": "Üç özdeş sünger; çökme derinliğini cetvelle okuyacağız."
-        },
-        {
-          "phase": "force",
-          "caption": "Alan sabit (50 cm²): kuvvet 2 katına çıkınca çökme de 2 katına çıkıyor (4, 8, 12 mm)."
-        },
-        {
-          "phase": "area",
-          "caption": "Kuvvet sabit (10 N): alan yarıya inince çökme 2 katına çıkıyor (8, 16 mm); alan 2 katına çıkınca 4 mm."
-        },
-        {
-          "phase": "graph",
-          "caption": "Çökme–*F*/*A* noktaları tek doğru üstünde toplanıyor. (5 N, 50 cm²) ile (10 N, 100 cm²) aynı noktada."
-        },
-        {
-          "phase": "model",
-          "caption": "*F*/*A* aynıysa çökme aynı. Kuvvetin alana oranına basınç denir."
-        }
+      "type": "steps",
+      "title": "Basınç neye bağlı?",
+      "steps": [
+        "Alan sabitken kuvvet artarsa sünger daha çok çöker.",
+        "Kuvvet sabitken alan küçülürse sünger daha çok çöker.",
+        "Kuvvetin alana oranı aynıysa çökme de aynıdır."
       ],
-      "start": {}
+      "webScene": {
+        "scene": "spongePress",
+        "beats": [
+          {
+            "phase": "kuvvet",
+            "caption": "Alan sabitken kuvvet artarsa sünger daha çok çöker."
+          },
+          {
+            "phase": "alan",
+            "caption": "Kuvvet sabitken alan küçülürse sünger daha çok çöker."
+          },
+          {
+            "phase": "oran",
+            "caption": "Kuvvetin alana oranı aynıysa çökme de aynıdır."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "formula",
@@ -85,68 +100,118 @@
       ]
     },
     {
-      "type": "animation",
-      "title": "Basınç, kuvvet ve yüzey alanı",
-      "scene": "pressureForceArea",
-      "beats": [
-        {
-          "phase": "forceRise",
-          "caption": "Alan sabit (0,5 m²): kuvvet 2 katına çıkınca basınç da 2 katına çıkıyor; grafik bir doğru."
-        },
-        {
-          "phase": "smallerArea",
-          "caption": "Alan 0,25 m²'ye inince aynı kuvvet daha büyük basınç yapıyor: doğru dikleşiyor."
-        },
-        {
-          "phase": "areaCurve",
-          "caption": "Kuvvet sabit (120 N): alan büyüdükçe basınç azalıyor; grafik bir eğri."
-        },
-        {
-          "phase": "half",
-          "caption": "Alan 0,5 m²'den 1,0 m²'ye, 2 katına çıkınca basınç 240 Pa'dan 120 Pa'ya, yarıya iniyor."
-        }
+      "type": "steps",
+      "title": "Basınç grafikleri",
+      "steps": [
+        "Alan sabitken basınç kuvvetle doğru orantılıdır.",
+        "Kuvvet sabitken basınç alanla ters orantılıdır."
       ],
-      "start": {}
+      "webScene": {
+        "scene": "pressureCurves",
+        "beats": [
+          {
+            "phase": "kuvvet",
+            "caption": "Alan sabitken basınç kuvvetle doğru orantılıdır."
+          },
+          {
+            "phase": "alan",
+            "caption": "Kuvvet sabitken basınç alanla ters orantılıdır."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
-      "title": "Konforlu, kolay, işe yarar",
-      "lead": "Basıncı artırmak ya da azaltmak için hangi büyüklük değişiyor?",
+      "title": "Bloğu çevir, üst üste koy",
       "steps": [
-        "**Sırt çantası:** Geniş askı yükü yayar; basınç azalır.",
-        "**Alışveriş poşeti:** Kalın tutamak alanı büyütür; avuç acımaz.",
-        "**Bıçak ve çivi:** Sivri uç alanı küçültür; basınç artar.",
-        "**Kar raketi ve palet:** Taban büyür; basınç azalır, gömülmez.",
-        "**Sizin fikriniz:** Kumda ince topuklu ayakkabıyla yürümeyi kolaylaştıracak bir çözüm tasarlayın."
-      ]
+        "20 N ağırlık 0,02 m² tabana binerse basınç 1000 Pa olur.",
+        "Dik çevirince taban yarıya iner, basınç 2 katına çıkar.",
+        "Üst üste koyunca ağırlık 2 katına çıkar, basınç da 2 katına çıkar."
+      ],
+      "webScene": {
+        "scene": "blockStack",
+        "beats": [
+          {
+            "phase": "yatik",
+            "caption": "20 N ağırlık 0,02 m² tabana binerse basınç 1000 Pa olur."
+          },
+          {
+            "phase": "dik",
+            "caption": "Dik çevirince taban yarıya iner, basınç 2 katına çıkar."
+          },
+          {
+            "phase": "ust",
+            "caption": "Üst üste koyunca ağırlık 2 katına çıkar, basınç da 2 katına çıkar."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Basıncı artırmak, azaltmak",
+      "steps": [
+        "Raptiye, çivi, bıçak: küçük alan, büyük basınç.",
+        "Geniş askı, palet, bina temeli: büyük alan, küçük basınç."
+      ],
+      "webScene": {
+        "scene": "pressDesign",
+        "beats": [
+          {
+            "phase": "artir",
+            "caption": "Raptiye, çivi, bıçak: küçük alan, büyük basınç."
+          },
+          {
+            "phase": "azalt",
+            "caption": "Geniş askı, palet, bina temeli: büyük alan, küçük basınç."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "imageText",
       "title": "Palet mi, tekerlek mi?",
       "image": "g9-akiskanlar-palet.jpg",
-      "body": "Fotoğraftaki paletli araç 1957'de Antarktika'da, Güney Kutbu'ndaki bir araştırma üssünde karda duruyor. Paletler aracın ağırlığını geniş bir yüzeye yayar; araç yumuşak karda batmadan ilerler.\n\nBina temelleri ve demiryolu traversleri de aynı fikirle çalışır: yük geniş bir alana dağıtılır, zemine yapılan basınç azalır.\n\nTartışın: Ambulans neden paletli değil de tekerleklidir? Hız, rahatlık ve kullanışlılık açısından karşılaştırın."
+      "body": "Fotoğraftaki paletli araç 1957'de Antarktika'da, Güney Kutbu'ndaki bir araştırma üssünde karda duruyor. Paletler aracın ağırlığını geniş bir yüzeye yayar; araç yumuşak karda batmadan ilerler.\n\nBina temelleri ve demiryolu traversleri de aynı fikirle çalışır: yük geniş bir alana dağıtılır, zemine yapılan basınç azalır."
     },
     {
       "type": "steps",
-      "title": "Örnek: kitaplığın ayakları",
-      "lead": "80 kg'lık kitaplık, taban alanı 4 cm² olan dört ayak üzerinde duruyor. Ayaklara 25 cm²'lik keçe yapıştırılınca basınç nasıl değişir?",
+      "title": "Çivili yatak neden batmaz?",
       "steps": [
-        "*G* = *m*·*g* = 80 kg · 10 N/kg = 800 N",
-        "Ayaklarla alan: 4 · 4 cm² = 16 cm² = 0,0016 m² → *P* = 800 / 0,0016 = 500 000 Pa",
-        "Keçelerle alan: 4 · 25 cm² = 0,01 m² → *P* = 800 / 0,01 = 80 000 Pa",
-        "Alan 6,25 katına çıktı, basınç 6,25'te birine indi: parke daha az ezilir."
-      ]
+        "Tek çivide alan çok küçük: basınç balonu patlatır.",
+        "Ağırlık 1000 çiviye dağılınca her birine 0,6 N düşer."
+      ],
+      "webScene": {
+        "scene": "nailBed",
+        "beats": [
+          {
+            "phase": "tek",
+            "caption": "Tek çivide alan çok küçük: basınç balonu patlatır."
+          },
+          {
+            "phase": "cok",
+            "caption": "Ağırlık 1000 çiviye dağılınca her birine 0,6 N düşer."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
     },
     {
       "type": "steps",
-      "title": "Örnek: raptiye",
-      "lead": "Begüm bir raptiyeyi 10 N kuvvetle panoya bastırıyor. Raptiyenin başının alanı 1 cm², ucunun alanı 0,1 mm²'dir. Parmağa ve panoya yapılan basınçları karşılaştıralım.",
+      "title": "Oyun: basıncı ayarla",
+      "lead": "Kuvveti ve alanı doğru seç.",
       "steps": [
-        "Baş: *A* = 1 cm² = 0,0001 m² → *P* = 10 N / 0,0001 m² = 100 000 Pa",
-        "1 cm² = 100 mm² olduğundan ucun alanı başınkinin 1000'de biridir.",
-        "Kuvvet ikisinde de 10 N → uçtaki basınç 1000 kat büyük: 100 000 000 Pa",
-        "Sivri uç panoya kolayca batar; geniş baş parmağı acıtmaz."
-      ]
+        "**Artar mı, azalır mı?** Doğru yanıtı seçin.",
+        "**İnce buz:** buzu çatlatmayan en küçük tahtayı bulun.",
+        "**Süngeri bastır:** istenen basınca ulaşın."
+      ],
+      "webSim": {
+        "simulation": "pressureGame",
+        "start": {}
+      }
     },
     {
       "type": "summary",

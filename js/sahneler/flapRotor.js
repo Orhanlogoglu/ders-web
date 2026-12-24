@@ -1,0 +1,15 @@
+// `flapRotor` (9. sınıf Bernoulli İlkesi: kanatçık ve pervane; web'e özel, 2026-12-24).
+import { TC, saydam, evre, kalem, ok, disk, sinirla, alfaRenk, olcuYatay, olcuDusey } from "../anim/teknikCizim.js";
+import { arka, yazi } from "./_manyetikKuvvet.js";
+import { kutucuk, dolu, cember, insan } from "./_enerjiMavi.js";
+import { grafik, ond, araba, kosucu, tren, yol, bayrak } from "./_yol.js";
+import { m, satir, toprak } from "./_guvenlik.js";
+import { PI2, egri, sinus, can, tavan, sarkac, yay, halkalar, kutle } from "./_dalga.js";
+import { resim } from "./_bilim.js";
+import { kafes, vek } from "./_vektor.js";
+import { SU, YAG, TUZ, kap, dinamo, tanecik, akis, bas } from "./_sivi.js";
+export const fazlar = [{ name: "kanatcik", duration: 8 }, { name: "pervane", duration: 8 }];
+export function ciz(ctx, w, h, kare, b, ortam) {
+  const f = kare.faz, p = kare.oynayanIlerleme, e = (x, y) => evre(p, x, y); arka(ctx, w, h, kare, ortam);
+  if (f === "kanatcik") { const q = e(0.25, 0.6), Y = 190, F = 0.75 * q; const ust = [[80, Y], [92, Y - 22], [150, Y - 34], [240, Y - 20]]; dolu(ctx, [...ust, [240, Y + 8], [100, Y + 10]], TC.soluk, 0.6); kalem(ctx, [...ust, [240, Y + 8], [100, Y + 10], [80, Y]], TC.cizgi, 3); const h1 = [246, Y - 6], u = [Math.cos(F), Math.sin(F)]; const K = [[h1[0] - u[1] * 12, h1[1] - u[0] * 12 + 0], [h1[0] + 66 * u[0], h1[1] + 66 * u[1]], [h1[0] + u[1] * 10, h1[1] + u[0] * 10]]; dolu(ctx, K, TC.konum, 0.7); kalem(ctx, [...K, K[0]], TC.konum, 3); for (const d of [0, 1]) { akis(ctx, (x) => Y - 48 - 15 * d + (x > 200 ? q * 0.0016 * (x - 200) ** 2 * 1.6 : 0), 24, 352, 5 * p, { hiz: 120 }); akis(ctx, (x) => Y + 30 + 18 * d + (x > 210 ? q * 0.0032 * (x - 210) ** 2 : 0), 24, 352, 5 * p, { hiz: 90, renk: TC.ivme }); } ok(ctx, 150, 112, 150, 112 - 18 - 30 * q, TUZ, 8); } else { const y = 210 - 60 * e(0.35, 0.9), a = Math.cos(30 * p); dolu(ctx, Array.from({ length: 25 }, (_, i) => { const t = i * PI2 / 24; return [170 + 56 * Math.cos(t), y + 34 * Math.sin(t)]; }), TC.konum, 0.5); kalem(ctx, Array.from({ length: 25 }, (_, i) => { const t = i * PI2 / 24; return [170 + 56 * Math.cos(t), y + 34 * Math.sin(t)]; }), TC.konum, 3); kalem(ctx, [[222, y - 6], [310, y - 16], [322, y - 38]], TC.konum, 5); kalem(ctx, [[170, y - 34], [170, y - 54]], TC.cizgi, 5); kalem(ctx, [[170 - 125 * a, y - 54], [170 + 125 * a, y - 54]], TC.cizgi, 5); kalem(ctx, [[128, y + 48], [216, y + 48]], TC.cizgi, 4); for (const x of [90, 130, 210, 250]) { const s = (5 * p + x / 90) % 1; kalem(ctx, [[x, y - 40 + 90 * s], [x, y - 22 + 90 * s]], SU, 3); } ok(ctx, 170, y - 62, 170, y - 112, TUZ, 8); kalem(ctx, [[24, 330], [350, 330]], TC.ivme, 3); } satir(ctx, e, f === "kanatcik" ? [["Kanatçık eğilince", TC.konum, 0], ["hava daha çok aşağı", 0, 0], ["sapar, taşıma büyür.", TUZ, 2], ["Kalkış, iniş ve", 0, 4.4], ["dönüşte kullanılır.", 0, 4.4]] : [["Pervane, dönen", 0, 0], ["kanatlardır.", 0, 0], ["Üstte basınç küçük,", TC.hiz, 2], ["altta büyük; hava", TC.kuvvet, 2], ["aşağı itilir.", SU, 2], ["Helikopter yükselir.", TUZ, 5]], 368, 110);
+}

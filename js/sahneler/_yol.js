@@ -6,7 +6,7 @@ export const ond = (v, b = 0) => { const s = Math.abs(v).toFixed(b); return (v <
 export function grafik(ctx, k, o) {
   const X = (v) => k.x + (v - o.x[0]) / (o.x[1] - o.x[0]) * k.w, Y = (v) => k.y + k.h - (v - o.y[0]) / (o.y[1] - o.y[0]) * k.h, y0 = Y(Math.max(0, o.y[0])), B = o.boyut ?? 16;
   for (const v of o.ys ?? []) { if (v) kalem(ctx, [[k.x, Y(v)], [k.x + k.w, Y(v)]], alfaRenk(TC.cizgi, 0.25), 1, { kesik: [4, 5] }); yazi(ctx, ond(v, v % 1 ? 1 : 0), k.x - 8, Y(v), { hiza: "right", boyut: B, renk: TC.soluk }); }
-  for (const v of o.xs ?? []) { kalem(ctx, [[X(v), y0 - 3], [X(v), y0 + 3]], TC.cizgi, 1.4); yazi(ctx, ond(v), X(v), k.y + k.h + 15, { hiza: "center", boyut: B, renk: TC.soluk }); }
+  for (const v of o.xs ?? []) { kalem(ctx, [[X(v), y0 - 3], [X(v), y0 + 3]], TC.cizgi, 1.4); yazi(ctx, ond(v, Math.min((String(+v.toFixed(2)).split(".")[1] ?? "").length, 2)), X(v), k.y + k.h + 15, { hiza: "center", boyut: B, renk: TC.soluk }); }
   ok(ctx, k.x, y0, k.x + k.w + 13, y0, TC.cizgi, 1.8); ok(ctx, k.x, k.y + k.h, k.x, k.y - 13, TC.cizgi, 1.8); yazi(ctx, o.yAd, k.x + 8, k.y - 17, { renk: o.renk ?? TC.cizgi, ag: 700, boyut: B + 2 }); yazi(ctx, o.xAd ?? "*t* (s)", k.x + k.w + 12, y0 - 16, { hiza: "right", boyut: B, renk: TC.cizgi });
   return { X, Y,
     cizgi: (nk, renk, kal = 3, sec) => kalem(ctx, nk.map(([a, b]) => [X(a), Y(b)]), renk, kal, sec),

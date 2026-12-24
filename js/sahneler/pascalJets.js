@@ -1,0 +1,15 @@
+// `pascalJets` (9. sınıf Sıvılarda Basınç: basıncı iletme; web'e özel, 2026-12-24).
+import { TC, saydam, evre, kalem, ok, disk, sinirla, alfaRenk, olcuYatay, olcuDusey } from "../anim/teknikCizim.js";
+import { arka, yazi } from "./_manyetikKuvvet.js";
+import { kutucuk, dolu, cember, insan } from "./_enerjiMavi.js";
+import { grafik, ond, araba, kosucu, tren, yol, bayrak } from "./_yol.js";
+import { m, satir, toprak } from "./_guvenlik.js";
+import { PI2, egri, sinus, can, tavan, sarkac, yay, halkalar, kutle } from "./_dalga.js";
+import { resim } from "./_bilim.js";
+import { kafes, vek } from "./_vektor.js";
+import { SU, YAG, TUZ, kap, dinamo, tanecik, akis, bas } from "./_sivi.js";
+export const fazlar = [{ name: "kapali", duration: 6 }, { name: "it", duration: 8 }, { name: "piston", duration: 9 }];
+export function ciz(ctx, w, h, kare, b, ortam) {
+  const f = kare.faz, p = kare.oynayanIlerleme, e = (x, y) => evre(p, x, y); arka(ctx, w, h, kare, ortam);
+  if (f === "piston") { const Y = 300, d = 40 * e(0.2, 0.6), u = d / 4; const P = [[60, 190 + d], [100, 190 + d], [100, Y - 40], [170, Y - 40], [170, 190 - u], [330, 190 - u], [330, Y], [60, Y]]; dolu(ctx, P, SU, 0.35); kalem(ctx, [[60, 130], [60, Y], [330, Y], [330, 130]], TC.cizgi, 3); kalem(ctx, [[100, 130], [100, Y - 40], [170, Y - 40], [170, 130]], TC.cizgi, 3); kutucuk(ctx, 61, 180 + d, 38, 10, TC.konum, 0.8); kutucuk(ctx, 171, 180 - u, 158, 10, TC.konum, 0.8); ok(ctx, 80, 134 + d, 80, 176 + d, TC.kuvvet, 5); for (const x of [190, 230, 270, 310]) ok(ctx, x, 176 - u, x, 134 - u, TC.kuvvet, 5); m(ctx, 1, "10 N", 80, 112, TC.kuvvet, "center"); m(ctx, e(0.3, 0.4), "40 N", 250, 100, TC.kuvvet, "center"); m(ctx, 1, "5 cm²", 80, 322, TC.konum, "center", 15); m(ctx, 1, "20 cm²", 250, 322, TC.konum, "center", 15); } else { const I = f === "it", d = I ? 26 * sinirla(p) : 0, C = [185, 240], R = 78; cember(ctx, ...C, R, TC.cizgi, 3); disk(ctx, ...C, R - 3, alfaRenk(SU, 0.35)); dolu(ctx, [[165, 104 + d], [205, 104 + d], [205, 166], [165, 166]], SU, 0.4); kalem(ctx, [[165, 76], [165, 164]], TC.cizgi, 3); kalem(ctx, [[205, 76], [205, 164]], TC.cizgi, 3); kutucuk(ctx, 166, 92 + d, 38, 12, TC.konum, 0.8); ok(ctx, 185, 56 + d - (I ? 10 : 0), 185, 88 + d, TC.kuvvet, I ? 6 : 3); for (const a of [-0.35, 0.3, 0.95, 1.57, 2.19, 2.84, 3.49]) { const c = Math.cos(a), s = Math.sin(a), g = I ? 52 * e(0.05, 0.25) : 0; if (g > 2) kalem(ctx, [[C[0] + R * c, C[1] + R * s], [C[0] + (R + g) * c, C[1] + (R + g) * s]], SU, 4); else disk(ctx, C[0] + R * c, C[1] + R * s, 6, TC.ivme); } } satir(ctx, e, { kapali: [["Kapalı kapta su,", 0, 0], ["üstte bir piston,", 0, 0], ["çevrede tıpalı", 0, 0], ["küçük delikler.", 0, 0]], it: [["Pistonu it: su her", 0, 0], ["delikten fışkırır.", 0, 0], ["Sıvı, basıncı her", TC.konum, 3], ["yöne aynen iletir.", TC.konum, 3], ["(Pascal ilkesi)", TC.soluk, 5]], piston: [["Basınç iki pistonda", 0, 0], ["aynı: 20 000 Pa", TC.konum, 0], ["Alan 4 kat büyük:", 0, 3], ["kuvvet de 4 kat.", TC.kuvvet, 3]] }[f], 366, 120);
+}

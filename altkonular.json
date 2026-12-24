@@ -282,13 +282,13 @@
       "alt": "iliski",
       "ad": "Basınç, kuvvet ve yüzey alanı",
       "ilkSlayt": 6,
-      "sonSlayt": 8
+      "sonSlayt": 7
     },
     {
       "alt": "ornekler",
-      "ad": "Basınç örnekleri",
-      "ilkSlayt": 9,
-      "sonSlayt": 11
+      "ad": "Uygulamalar ve oyun",
+      "ilkSlayt": 8,
+      "sonSlayt": 12
     }
   ],
   "g9-akiskanlar-sivilarda-basinc": [
@@ -296,39 +296,39 @@
       "alt": "sivi",
       "ad": "Durgun sıvı basıncı",
       "ilkSlayt": 0,
-      "sonSlayt": 10
+      "sonSlayt": 11
     },
     {
       "alt": "iletim",
       "ad": "Sıvılar basıncı iletir",
-      "ilkSlayt": 11,
-      "sonSlayt": 13
+      "ilkSlayt": 12,
+      "sonSlayt": 12
     },
     {
       "alt": "hidrolik",
       "ad": "Hidrolik sistemler ve uygulamalar",
-      "ilkSlayt": 14,
-      "sonSlayt": 20
+      "ilkSlayt": 13,
+      "sonSlayt": 17
     }
   ],
   "g9-akiskanlar-acik-hava-basinci": [
     {
       "alt": "hava",
-      "ad": "Hava basıncı ve yükseklik",
+      "ad": "Hava basıncı",
       "ilkSlayt": 0,
-      "sonSlayt": 5
+      "sonSlayt": 4
     },
     {
       "alt": "torricelli",
       "ad": "Torricelli deneyi ve 1 atm",
-      "ilkSlayt": 6,
+      "ilkSlayt": 5,
       "sonSlayt": 9
     },
     {
       "alt": "uygulama",
-      "ad": "Günlük hayat ve uygulamalar",
+      "ad": "Yükseklik, rüzgâr ve günlük hayat",
       "ilkSlayt": 10,
-      "sonSlayt": 19
+      "sonSlayt": 17
     }
   ],
   "g9-akiskanlar-kaldirma-kuvveti": [
@@ -336,19 +336,19 @@
       "alt": "kavram",
       "ad": "Kaldırma kuvveti ve batan hacim",
       "ilkSlayt": 0,
-      "sonSlayt": 9
+      "sonSlayt": 8
     },
     {
       "alt": "yuzme",
       "ad": "Yüzme, askıda kalma, batma",
-      "ilkSlayt": 10,
-      "sonSlayt": 14
+      "ilkSlayt": 9,
+      "sonSlayt": 13
     },
     {
       "alt": "uygulama",
-      "ad": "Gemiler, balıklar ve tasarım",
-      "ilkSlayt": 15,
-      "sonSlayt": 22
+      "ad": "Gemiler, balıklar ve oyun",
+      "ilkSlayt": 14,
+      "sonSlayt": 19
     }
   ],
   "g9-akiskanlar-bernoulli-ilkesi": [
@@ -356,19 +356,19 @@
       "alt": "gozlem",
       "ad": "Gözlem ve Bernoulli ilkesi",
       "ilkSlayt": 0,
-      "sonSlayt": 6
+      "sonSlayt": 5
     },
     {
       "alt": "gunluk",
       "ad": "Günlük hayattan örnekler",
-      "ilkSlayt": 7,
-      "sonSlayt": 13
+      "ilkSlayt": 6,
+      "sonSlayt": 10
     },
     {
       "alt": "uygulama",
-      "ad": "Tasarım, uçak ve sanayi",
-      "ilkSlayt": 14,
-      "sonSlayt": 18
+      "ad": "Uçak, falsolu top ve oyun",
+      "ilkSlayt": 11,
+      "sonSlayt": 15
     }
   ],
   "g9-enerji-ic-enerji-isi-ve-sicaklik": [

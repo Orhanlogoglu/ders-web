@@ -1,0 +1,15 @@
+// `wingFlow` (9. sınıf Bernoulli İlkesi: uçak kanadı; web'e özel, 2026-12-24).
+import { TC, saydam, evre, kalem, ok, disk, sinirla, alfaRenk, olcuYatay, olcuDusey } from "../anim/teknikCizim.js";
+import { arka, yazi } from "./_manyetikKuvvet.js";
+import { kutucuk, dolu, cember, insan } from "./_enerjiMavi.js";
+import { grafik, ond, araba, kosucu, tren, yol, bayrak } from "./_yol.js";
+import { m, satir, toprak } from "./_guvenlik.js";
+import { PI2, egri, sinus, can, tavan, sarkac, yay, halkalar, kutle } from "./_dalga.js";
+import { resim } from "./_bilim.js";
+import { kafes, vek } from "./_vektor.js";
+import { SU, YAG, TUZ, kap, dinamo, tanecik, akis, bas } from "./_sivi.js";
+export const fazlar = [{ name: "akis", duration: 8 }, { name: "basinc", duration: 8 }, { name: "sapma", duration: 8 }];
+export function ciz(ctx, w, h, kare, b, ortam) {
+  const f = kare.faz, p = kare.oynayanIlerleme, e = (x, y) => evre(p, x, y); arka(ctx, w, h, kare, ortam);
+  const sm = (q) => q * q * (3 - 2 * q), U = (x) => { const u = sinirla((x - 90) / 210); return u <= 0 || u >= 1 ? 0 : 1; }, T = (x) => { const u = sinirla((x - 90) / 210); return 5 * 34 * (0.2969 * Math.sqrt(u) - 0.126 * u - 0.3516 * u * u + 0.2843 * u ** 3 - 0.1036 * u ** 4) * 1.9; }, eg = (x) => 0.13 * (x - 195), C = 200, up = (x) => C + eg(x) - T(x) * 1.25, dn = (x) => C + eg(x) + T(x) * 0.45, X = Array.from({ length: 36 }, (_, i) => 90 + 6 * i); dolu(ctx, [...X.map((x) => [x, up(x)]), ...X.slice().reverse().map((x) => [x, dn(x)])], TC.soluk, 0.6); kalem(ctx, [...X.map((x) => [x, up(x)]), ...X.slice().reverse().map((x) => [x, dn(x)])], TC.cizgi, 3); const g = (x) => 1 / (1 + Math.exp(-(x - 195) / 38)), so = (x) => (x > 300 ? 0.22 * (x - 300) : 0); for (const d of [0, 1, 2]) { akis(ctx, (x) => (x < 90 ? C - 14 - 13 * d + 10 * Math.exp((x - 90) / 40) * 0 : 0) || C + eg(Math.min(Math.max(x, 90), 300)) * sm(sinirla((x - 24) / 70)) - T(x) * 1.25 * (1 - 0.16 * d) - 13 - 13 * d + so(x), 24, 352, 6 * p, { hiz: 130 }); akis(ctx, (x) => C + eg(Math.min(Math.max(x, 90), 300)) * sm(sinirla((x - 24) / 70)) + T(x) * 0.45 + 16 + 20 * d + so(x), 24, 352, 6 * p, { hiz: 78, renk: TC.konum }); } if (f === "basinc") { const q = e(0.1, 0.35); for (const x of [130, 180, 230]) { bas(ctx, x, dn(x) + 4, 0, -1, 56 * q, TC.kuvvet, 5); bas(ctx, x, up(x) - 4, 0, 1, 24 * q, TC.hiz, 4); } ok(ctx, 195, 120, 195, 120 - 50 * e(0.5, 0.7), TUZ, 9); m(ctx, e(0.6, 0.7), "taşıma", 210, 90, TUZ); } if (f === "sapma") { const q = e(0.2, 0.45); ok(ctx, 316, 246, 316 + 30 * q, 246 + 50 * q, TC.konum, 7); ok(ctx, 195, 120, 195, 120 - 50 * q, TUZ, 9); } satir(ctx, e, { akis: [["Kanadın üstünden hava", SU, 0], ["daha hızlı akar,", SU, 0], ["altından daha yavaş.", TC.konum, 2.4]], basinc: [["Üstte basınç küçük,", TC.hiz, 0], ["altta büyük.", TC.kuvvet, 0], ["Fark yukarı doğru:", TUZ, 3], ["taşıma kuvveti.", TUZ, 3], ["Yatay uçuşta ağırlığı", 0, 5], ["dengeler.", 0, 5]], sapma: [["Yalnız Bernoulli değil:", 0, 0], ["eğik kanat havayı", TC.konum, 1.6], ["aşağı iter, hava da", TC.konum, 1.6], ["kanadı yukarı iter.", TUZ, 3.4], ["(etki–tepki)", TC.soluk, 5]] }[f], 366, 110);
+}
