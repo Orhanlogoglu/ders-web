@@ -11,18 +11,6 @@
     },
     {
       "type": "steps",
-      "title": "Tahmin edelim",
-      "lead": "Grubunuzla tartışın:",
-      "steps": [
-        "Ses havada mı, suda mı, demirde mi daha hızlı yayılır?",
-        "Su dalgası derin suda mı, sığ suda mı daha hızlı ilerler?",
-        "Kaynağın frekansını artırırsak dalga hızlanır mı?",
-        "Işık boşlukta mı, camda mı daha hızlıdır?"
-      ],
-      "leadKind": "prompt"
-    },
-    {
-      "type": "steps",
       "title": "Hatırlayalım: dalga türleri ve sürat",
       "recallFrom": [
         "g10-dalgalar-dalgalarin-siniflandirilmasi",
@@ -35,19 +23,6 @@
       ]
     },
     {
-      "type": "steps",
-      "title": "Tahmininizi nasıl sınarsınız?",
-      "lead": "Grubunuzla su ve ses dalgalarının süratini karşılaştırabileceğiniz bir düzenek planlayın.",
-      "steps": [
-        "**Ses ve ortam:** Masanın ucuna hafifçe vurun; sesi bir kez havadan, bir kez kulağınızı masaya dayayarak dinleyin.",
-        "**Su ve derinlik:** Leğende cam levhayla sığ bir bölge oluşturun; aynı dalganın iki bölgede ilerleyişini izleyin.",
-        "**Değişkenler:** Ortam ya da su derinliği değişir; kaynak ve uzaklık aynı kalır.",
-        "**Ölçüm:** Dalganın belli bir yolu ne kadar sürede aldığını kronometreyle ölçün ya da videoya çekin.",
-        "**Beklenen:** Ses katıda havadakinden hızlı; su dalgası sığ bölgede derindekinden yavaş ilerler."
-      ],
-      "leadKind": "activity"
-    },
-    {
       "type": "imageText",
       "title": "Ses titreşimle oluşur",
       "image": "g10-dalgalar-diyapozonlar.jpg",
@@ -58,11 +33,23 @@
       "type": "steps",
       "title": "Ses yayılmak için ortam ister",
       "steps": [
-        "**Zil deneyi:** Fanusun havası boşaltıldıkça içinde çalan zilin sesi azalır ve sonunda duyulmaz.",
-        "**Gözlem:** Zilin çekici titreşmeyi sürdürür; titreşim görülür ama ses duyulmaz.",
-        "**Neden?** Ses ortamın taneciklerinin titreşimiyle yayılır. Boşlukta titreşecek tanecik yoktur.",
-        "**Uzay:** Uzaydaki bir patlamanın sesi duyulmaz; astronotlar telsizle (radyo dalgasıyla) konuşur."
-      ]
+        "Zil havayı titreştirir, ses kulağımıza ulaşır.",
+        "Hava boşaltıldıkça ses azalır ve sonunda duyulmaz."
+      ],
+      "webScene": {
+        "scene": "bellJar",
+        "beats": [
+          {
+            "phase": "hava",
+            "caption": "Zil havayı titreştirir, ses kulağımıza ulaşır."
+          },
+          {
+            "phase": "bosalt",
+            "caption": "Hava boşaltıldıkça ses azalır ve sonunda duyulmaz."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
@@ -73,10 +60,31 @@
       ]
     },
     {
-      "type": "imageText",
-      "title": "Ses katılarda en hızlıdır",
-      "image": "g10-dalgalar-ses-surati.png",
-      "body": ""
+      "type": "steps",
+      "title": "Ses hangi ortamda daha hızlı?",
+      "steps": [
+        "Tanecikler sıkı bağlıysa titreşim çabuk aktarılır.",
+        "Aynı sürede ses çelikte en uzağa gider.",
+        "Hava ısındıkça ses hızlanır."
+      ],
+      "webScene": {
+        "scene": "soundInMedia",
+        "beats": [
+          {
+            "phase": "tanecik",
+            "caption": "Tanecikler sıkı bağlıysa titreşim çabuk aktarılır."
+          },
+          {
+            "phase": "yaris",
+            "caption": "Aynı sürede ses çelikte en uzağa gider."
+          },
+          {
+            "phase": "sicaklik",
+            "caption": "Hava ısındıkça ses hızlanır."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
@@ -89,8 +97,30 @@
       ]
     },
     {
-      "type": "formula",
+      "type": "steps",
       "title": "Önce şimşek, sonra gök gürültüsü",
+      "steps": [
+        "Işık hemen, ses birkaç saniye sonra gelir.",
+        "Aradaki süre, şimşeğin uzaklığını verir."
+      ],
+      "webScene": {
+        "scene": "thunderDistance",
+        "beats": [
+          {
+            "phase": "simsek",
+            "caption": "Işık hemen, ses birkaç saniye sonra gelir."
+          },
+          {
+            "phase": "hesap",
+            "caption": "Aradaki süre, şimşeğin uzaklığını verir."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "formula",
+      "title": "Şimşeğin uzaklığı",
       "formula": "*x* = *v*·*t*",
       "notes": [
         "*x*: şimşeğin çaktığı yerin uzaklığı (m)",
@@ -101,91 +131,80 @@
     },
     {
       "type": "steps",
-      "title": "Örnek: gök gürültüsü",
-      "lead": "Şimşek çaktıktan 3 s sonra gök gürültüsü duyuluyor. Şimşek kaç metre uzakta çaktı? (*v* = 340 m/s)",
+      "title": "Su dalgası derinde hızlı, sığda yavaş",
       "steps": [
-        "*x* = *v*·*t* = 340 m/s · 3 s",
-        "*x* = 1020 m ≈ 1 km",
-        "Kısa yol: her 3 saniye yaklaşık 1 km uzaklık demektir."
-      ]
-    },
-    {
-      "type": "quickCheck",
-      "title": "Düşündüren soru: demir raydan ve havadan gelen ses",
-      "question": "680 m uzunluğundaki bir tren rayının bir ucuna çekiçle vuruluyor. Diğer uçtaki gözlemci sesi önce raydan, sonra havadan duyuyor. Havada sesin sürati 340 m/s olduğuna göre hava yoluyla gelen ses kaç saniyede ulaşır?",
-      "options": [
-        "0,5 s",
-        "1 s",
-        "2 s",
-        "4 s"
+        "Sığ bölgede dalga yavaşlar, tepeler yaklaşır.",
+        "Frekans aynı kalır; sürat yarıya inerse dalga boyu da yarıya iner."
       ],
-      "answerIndex": 2,
-      "explanation": "Havada *t* = 680 m / 340 m/s = 2 s sürer. Demirde ses ~5000 m/s ile çok daha hızlı yayıldığı için raydaki ses yaklaşık 0,14 s'de, yani çok daha önce duyulur."
-    },
-    {
-      "type": "steps",
-      "title": "Su dalgaları ve derinlik",
-      "steps": [
-        "**Deney:** Dalga leğeninin bir bölümüne cam levha konur; levhanın üstünde su sığ olur.",
-        "**Gözlem:** Dalgalar sığ bölgeye geçince yavaşlar; tepeler birbirine yaklaşır.",
-        "**Sonuç:** Su dalgalarının sürati derinliğe bağlıdır: derin suda hızlı, sığ suda yavaş.",
-        "**Frekans:** Kaynak aynı kaldıkça frekans değişmez; sığ bölgede dalga boyu küçülür."
-      ]
-    },
-    {
-      "type": "simulation",
-      "title": "Derin ve sığ: dalga leğeni",
-      "simulation": "rippleTank",
-      "start": {
-        "mode": 1,
-        "angle": 0,
-        "frequency": 4,
-        "shallowSpeed": 10
+      "webScene": {
+        "scene": "rippleDepth",
+        "beats": [
+          {
+            "phase": "gecis",
+            "caption": "Sığ bölgede dalga yavaşlar, tepeler yaklaşır."
+          },
+          {
+            "phase": "hesap",
+            "caption": "Frekans aynı kalır; sürat yarıya inerse dalga boyu da yarıya iner."
+          }
+        ],
+        "start": {}
       }
     },
     {
-      "type": "animation",
-      "title": "Okyanusta tsunami: derinlik azaldıkça ne olur?",
-      "scene": "tsunamiDepthSpeed",
-      "beats": [
-        {
-          "phase": "setup",
-          "caption": "Açık okyanusta 4000 m derinlikte oluşan tsunami dalgası kıyıya doğru yola çıkıyor."
-        },
-        {
-          "phase": "deepOcean",
-          "caption": "Derin suda sürat ~713 km/h (bir uçak kadar hızlı) ama dalga alçak ve yayvandır."
-        },
-        {
-          "phase": "shoaling",
-          "caption": "Kıyıya yaklaşıp derinlik 10 m'ye inince sürat 36 km/h'ye düşer, dalga yükselir!"
-        }
+      "type": "steps",
+      "title": "Tsunami kıyıya yaklaşırken",
+      "steps": [
+        "Açık okyanusta tsunami çok hızlı ama alçaktır.",
+        "Kıyıda derinlik azalınca dalga yavaşlar ve yükselir.",
+        "Dalga boyu derinliğe göre çok büyükse *v* = √(*g*·*h*)."
       ],
-      "start": {}
-    },
-    {
-      "type": "quickCheck",
-      "title": "Düşündüren soru: kıyıya yaklaşan tsunami",
-      "question": "Derin okyanustan sığ kıyıya doğru ilerleyen bir tsunami dalgasında sürat, dalga boyu ve frekans nasıl değişir?",
-      "options": [
-        "Sürat ve dalga boyu azalır, frekans değişmez.",
-        "Üçü de azalır.",
-        "Sürat azalır, dalga boyu büyür, frekans değişmez.",
-        "Sürat değişmez, yalnız dalga yüksekliği artar."
-      ],
-      "answerIndex": 0,
-      "explanation": "Derinlik azaldıkça su dalgası yavaşlar; kaynak değişmediği için frekans sabit kalır ve *v* = *λ*·*f* gereği dalga boyu kısalırken dalga yükselir."
+      "webScene": {
+        "scene": "tsunamiShoaling",
+        "beats": [
+          {
+            "phase": "acik",
+            "caption": "Açık okyanusta tsunami çok hızlı ama alçaktır."
+          },
+          {
+            "phase": "kiyi",
+            "caption": "Kıyıda derinlik azalınca dalga yavaşlar ve yükselir."
+          },
+          {
+            "phase": "hesap",
+            "caption": "Dalga boyu derinliğe göre çok büyükse *v* = √(*g*·*h*)."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
     },
     {
       "type": "steps",
-      "title": "Elektromanyetik dalgalar: tahmin",
-      "lead": "Işık, Güneş'ten Dünya'ya boşlukta gelir. Gruplarınızla tahmin edin:",
+      "title": "Işık ne kadar hızlı?",
       "steps": [
-        "Işık boşlukta mı, havada mı, suda mı daha hızlıdır?",
-        "Radyo dalgaları ile ışık aynı süratle mi yayılır?",
-        "Tahmininizi hangi gözlemle sınayabilirsiniz?"
+        "Bütün elektromanyetik dalgalar boşlukta aynı süratle yayılır.",
+        "Işık suda ve camda yavaşlar.",
+        "Güneş ışığı Dünya'ya yaklaşık 8 dakikada gelir."
       ],
-      "leadKind": "prompt"
+      "webScene": {
+        "scene": "lightSpeeds",
+        "beats": [
+          {
+            "phase": "esit",
+            "caption": "Bütün elektromanyetik dalgalar boşlukta aynı süratle yayılır."
+          },
+          {
+            "phase": "madde",
+            "caption": "Işık suda ve camda yavaşlar."
+          },
+          {
+            "phase": "gunes",
+            "caption": "Güneş ışığı Dünya'ya yaklaşık 8 dakikada gelir."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
@@ -229,31 +248,19 @@
       "note": "Aynı ortamda frekans değişimi dalganın yayılma süratini değiştirmez."
     },
     {
-      "type": "claimCheck",
-      "title": "Başta ne demiştik: hangisi daha hızlı?",
-      "prompt": "Konunun başındaki dört tahmini şimdi sınayalım.",
-      "items": [
-        {
-          "statement": "Ses havada, demirdeki süratinden daha hızlı yayılır.",
-          "verdict": "false",
-          "explanation": "Ses genellikle katılarda en hızlı, gazlarda en yavaş yayılır."
-        },
-        {
-          "statement": "Aynı ortamda kaynağın frekansı artarsa dalga daha hızlı ilerler.",
-          "verdict": "false",
-          "explanation": "Sürati ortam belirler; frekans artınca dalga boyu küçülür ama sürat aynı kalır."
-        },
-        {
-          "statement": "Su dalgası derin suda sığ sudakinden daha hızlı ilerler.",
-          "verdict": "true",
-          "explanation": "Dalga leğeni ve tsunami örneğinde gördüğümüz gibi derinlik arttıkça sürat artar."
-        },
-        {
-          "statement": "Işık boşlukta, suda ve camdakinden daha hızlı yayılır.",
-          "verdict": "true",
-          "explanation": "Işık boşlukta yaklaşık 300 000 km/s, suda yaklaşık 225 000 km/s ile yayılır."
-        }
-      ]
+      "type": "steps",
+      "title": "Oyun: dalgaya yetiş",
+      "lead": "Hesapla, ayarla, dalgayı izle.",
+      "steps": [
+        "**Gök gürültüsü:** bulutu doğru uzaklığa çekin.",
+        "**Hangi ortam?** Süratten ortamı bulun.",
+        "**Sığ su:** yeni dalga boyunu hesaplayın.",
+        "**Tsunami** (ek bilgi): derinlikten sürati bulun."
+      ],
+      "webSim": {
+        "simulation": "waveSpeedGame",
+        "start": {}
+      }
     },
     {
       "type": "summary",
@@ -265,156 +272,6 @@
         "Aynı ortamda frekans sürati değiştirmez; yalnızca dalga boyunu değiştirir.",
         "Elektromanyetik dalgalar boşlukta yaklaşık 300 000 km/s ile, maddede daha yavaş yayılır."
       ]
-    },
-    {
-      "type": "title",
-      "title": "Yazılı Soruları",
-      "subtitle": "Açık uçlu pekiştirme ve değerlendirme soruları"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 1",
-      "difficulty": "standard",
-      "question": "Sesin katı, sıvı ve gaz ortamlardaki yayılma süratlerini şekildeki verilere göre değerlendirin.\na) Ses neden genellikle katılarda en hızlı, gazlarda en yavaş yayılır? Tanecik yapısı üzerinden açıklayın.\nb) 1020 m uzaktaki bir trenin raylara vurduğu ses çelik raydan (5100 m/s) ve havadan (340 m/s) kaçar saniyede ulaşır?",
-      "image": "g10-dalgalar-ses-surati.png",
-      "solution": [
-        "a) Katılarda tanecikler birbirine çok yakın ve sıkı bağlı olduğundan mekanik titreşim bir tanecikten diğerine çok hızlı aktarılır; gazlarda tanecikler arası boşluk büyük olduğundan iletim yavaştır.",
-        "b) Çelik raydan ulaşma süresi: *t*(ray) = 1020 / 5100 = 0,2 s.",
-        "Havadan ulaşma süresi: *t*(hava) = 1020 / 340 = 3,0 s.",
-        "Kulağını raya dayayan gözlemci sesi havadan 2,8 s daha erken duyar."
-      ],
-      "answer": "a) Katılarda tanecikler sıkı ve yakındır  ·  b) Raydan 0,2 s, havadan 3,0 s"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 2",
-      "difficulty": "standard",
-      "question": "Sesin havadaki yayılma süratinin hava sıcaklığına bağlı grafiği verilmiştir.\na) Hava sıcaklığı 0 °C'tan 40 °C'a çıktığında ses sürati kaç m/s artar? Her 1 °C artışta sürat kaç m/s artmaktadır?\nb) Sıcaklık arttıkça sesin havada daha hızlı yayılmasının mikroskobik nedeni nedir?",
-      "graph": {
-        "kind": "line",
-        "xLabel": "Sıcaklık (°C)",
-        "yLabel": "Ses sürati (m/s)",
-        "xStep": 10,
-        "yStep": 6,
-        "series": [
-          {
-            "name": "Havadaki ses",
-            "points": [
-              [
-                0,
-                331
-              ],
-              [
-                10,
-                337
-              ],
-              [
-                20,
-                343
-              ],
-              [
-                30,
-                349
-              ],
-              [
-                40,
-                355
-              ]
-            ]
-          }
-        ]
-      },
-      "solution": [
-        "a) Grafikten 0 °C'ta 331 m/s, 40 °C'ta 355 m/s: toplam artış = 355 − 331 = 24 m/s.",
-        "Her 1 °C artış için sürat artışı: 24 / 40 = 0,6 m/s.",
-        "b) Sıcaklık arttıkça hava moleküllerinin ortalama kinetik enerjisi ve hareket sürati büyür.",
-        "Moleküller daha sık ve hızlı çarpıştığı için sesin basınç titreşimi ortamda daha çabuk iletilir."
-      ],
-      "answer": "a) 24 m/s artar (0,6 m/s her °C için)  ·  b) Moleküller daha hızlı hareket edip titreşimi çabuk iletir"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 3",
-      "difficulty": "medium",
-      "question": "Eşit uzunlukta biri ince (hafif), diğeri kalın (ağır) iki gitar teli eşit kuvvetle gerilmiştir.\na) İki telde oluşturulan atmalardan hangisi daha büyük süratle yayılır? Neden?\nb) Kalın teldeki dalga süratini ince teldekine yaklaştırmak için kalın telin gerginliği artırılmalı mı, azaltılmalı mıdır?",
-      "solution": [
-        "a) İnce (hafif) telde birim uzunluğun kütlesi daha küçük olduğu için eylemsizliği azdır ve dalga daha hızlı yayılır.",
-        "b) Gergin teldeki dalga sürati germe kuvveti arttıkça artar.",
-        "Bu yüzden kalın teldeki dalga süratini büyütmek için telin gerginliği (akort burgusu sıkılarak) artırılmalıdır."
-      ],
-      "answer": "a) İnce telde daha hızlıdır  ·  b) Gerginliği artırılmalıdır"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 4",
-      "difficulty": "medium",
-      "question": "Sığ su dalgalarının yayılma süratinin su derinliğine bağlı grafiği verilmiştir.\na) Su derinliği 1,6 m'den 6,4 m'ye (4 katına) çıktığında dalga sürati kaç katına çıkar? Grafik üzerinden gösterin.\nb) Açık okyanusta (derin suda) çok hızlı ilerleyen bir tsunami dalgası sığ kıyıya yaklaştığında sürati, dalga boyu ve yüksekliği (genliği) nasıl değişir?",
-      "graph": {
-        "kind": "line",
-        "xLabel": "Su derinliği (m)",
-        "yLabel": "Dalga sürati (m/s)",
-        "xStep": 2,
-        "yStep": 2,
-        "series": [
-          {
-            "name": "Su dalgası",
-            "points": [
-              [
-                0.4,
-                2
-              ],
-              [
-                1.6,
-                4
-              ],
-              [
-                3.6,
-                6
-              ],
-              [
-                6.4,
-                8
-              ],
-              [
-                10,
-                10
-              ]
-            ]
-          }
-        ]
-      },
-      "solution": [
-        "a) Grafikten *h* = 1,6 m iken *v* = 4 m/s; *h* = 6,4 m iken *v* = 8 m/s'dir.",
-        "Derinlik 4 katına çıktığında dalga sürati 2 katına çıkar (sürat derinliğin kareköküyle orantılıdır).",
-        "b) Tsunami sığ kıyıya ulaştığında su derinliği azaldığı için yayılma sürati ve dalga boyu küçülür.",
-        "Öndeki dalga yavaşlarken arkadan gelen su kütlesi yığıldığından dalganın yüksekliği (genliği) katlanarak büyür ve yıkıcı hâle gelir."
-      ],
-      "answer": "a) 4 m/s'den 8 m/s'ye (2 katına) çıkar  ·  b) Sürat ve dalga boyu azalır, yükseklik/genlik çok büyür"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 5",
-      "difficulty": "medium",
-      "question": "Fırtınalı bir gecede bir gözlemci şimşeğin ışığını gördükten tam 4,5 s sonra gök gürültüsünü duymaktadır (ses sürati 340 m/s, ışık sürati 3 · 10⁸ m/s).\na) Şimşek gözlemciden yaklaşık kaç metre uzakta çakmıştır?\nb) Hesapta ışığın gözlemciye ulaşma süresini neden pratikte sıfır kabul edebiliyoruz?",
-      "solution": [
-        "a) Sesin 4,5 s'de aldığı yol şimşeğin uzaklığını verir: *d* = *v* · *t* = 340 · 4,5 = 1530 m (1,53 km).",
-        "b) Işığın 1530 m'yi alma süresi: 1530 / (3 · 10⁸) ≈ 0,000 005 s (5 mikrosaniye).",
-        "Bu süre 4,5 s yanında ihmal edilebilecek kadar küçük olduğundan ışığı anında görmüş sayarız."
-      ],
-      "answer": "a) 1530 m  ·  b) Işık ~5 mikrosaniyede ulaştığı için ihmal edilir"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 6",
-      "difficulty": "hard",
-      "question": "Bir öğrenci dalga leğeninde su derinliğini değiştirmeden kaynağın frekansını 2 Hz'den 6 Hz'e çıkarıyor ve \"Frekansı 3 katına çıkardım, o hâlde su dalgalarının sürati de 3 katına çıkar\" diyor.\na) Öğrencinin yargısı doğru mudur? Su derinliği sabitken sürat ve dalga boyu nasıl değişir?\nb) Başlangıçta 2 Hz frekansta dalga boyu 18 cm ise 6 Hz frekansta yayılma sürati ve yeni dalga boyu kaç olur?",
-      "solution": [
-        "a) Öğrencinin yargısı YANLIŞTIR. Dalganın yayılma sürati kaynağın frekansına değil, yalnızca ortama (su derinliğine) bağlıdır.",
-        "Derinlik değişmediğinden sürat sabit kalır; *v* = *λ* · *f* gereği frekans 3 katına çıkınca dalga boyu 1/3'üne iner.",
-        "b) Yayılma sürati: *v* = *λ*₁ · *f*₁ = 18 · 2 = 36 cm/s (sabit kalır).",
-        "Yeni dalga boyu: *λ*₂ = *v* / *f*₂ = 36 / 6 = 6 cm."
-      ],
-      "answer": "a) Yanlış; sürat sabit kalır, dalga boyu 1/3'üne iner  ·  b) *v* = 36 cm/s, *λ*₂ = 6 cm"
     }
   ],
   "questions": [

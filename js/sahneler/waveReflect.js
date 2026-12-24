@@ -1,0 +1,13 @@
+// `waveReflect` (10. sınıf Su Dalgalarında Yansıma ve Kırılma: yansıma yasaları; web'e özel, 2026-12-24).
+import { TC, saydam, evre, kalem, ok, disk, sinirla, alfaRenk, olcuYatay, olcuDusey } from "../anim/teknikCizim.js";
+import { arka, yazi } from "./_manyetikKuvvet.js";
+import { kutucuk, dolu, cember, insan } from "./_enerjiMavi.js";
+import { grafik, ond } from "./_yol.js";
+import { m, satir, toprak } from "./_guvenlik.js";
+import { PI2, egri, sinus, can, tavan, sarkac, yay, halkalar, kutle, cepheYansi, cepheKir } from "./_dalga.js";
+export const fazlar = [{ name: "kavram", duration: 9 }, { name: "yasa", duration: 9 }, { name: "dik", duration: 7 }];
+export function ciz(ctx, w, h, kare, b, ortam) {
+  const f = kare.faz, p = kare.oynayanIlerleme, e = (x, y) => evre(p, x, y); arka(ctx, w, h, kare, ortam);
+  const K = f === "kavram", D = f === "dik", a = D ? 0 : 0.7, H = [200, 270], d = [Math.sin(a), Math.cos(a)], L = 30, B = 40, s0 = K ? 0 : 220 * p; kalem(ctx, [[30, 270], [370, 270]], TC.cizgi, 5); for (let x = 36; x < 370; x += 14) kalem(ctx, [[x, 274], [x - 8, 284]], alfaRenk(TC.cizgi, 0.5), 1.5); kalem(ctx, [[200, 270], [200, 70]], TC.soluk, 1.8, { kesik: [7, 7] }); yazi(ctx, "N", 200, 56, { hiza: "center", ag: 700, renk: TC.soluk }); for (let i = -12; i < 8; i++) { const s = L * i + (K ? 120 * p % L : s0 % L); if (s < -225 || s > (K ? -44 : Math.min(-225 + 2.2 * s0 + 60, 210))) continue; kalem(ctx, cepheYansi(H, d, B, s), s > 20 ? TC.konum : TC.hiz, 2.8); } const Q = (s, y = 1) => [200 + d[0] * s, 270 + (s > 0 ? -1 : 1) * d[1] * s]; if (!D) { ok(ctx, ...Q(-220), ...Q(-6), TC.ivme, 3); const g = K ? 0 : e(0.3, 0.42); if (g) saydam(ctx, g, () => ok(ctx, 200, 270, ...Q(210), TC.kuvvet, 3)); const yay1 = (y, r) => kalem(ctx, Array.from({ length: 11 }, (_, i) => [200 + y * 62 * Math.sin(a * i / 10), 270 - 62 * Math.cos(a * i / 10)]), r, 2.6); saydam(ctx, K ? e(0.6, 0.7) : 1, () => yay1(-1, TC.ivme)); m(ctx, K ? e(0.6, 0.7) : 1, "40°", 172, 192, TC.ivme, "center"); if (g) { saydam(ctx, g, () => yay1(1, TC.kuvvet)); m(ctx, g, "40°", 228, 192, TC.kuvvet, "center"); } }
+  satir(ctx, e, K ? [["Mavi çizgiler: tepeler", TC.hiz, 0], ["Ok: gelen ışın,", TC.ivme, 2], ["tepelere dik", TC.ivme, 2], ["*N*: normal, engele dik", TC.soluk, 4], ["Gelme açısı: ışınla", TC.ivme, 6], ["normal arasında", TC.ivme, 6]] : D ? [["Dalga engele dik", 0, 0], ["gelirse açı 0°:", 0, 0], ["geldiği yoldan", TC.konum, 3], ["geri döner.", TC.konum, 3]] : [["Yansıma açısı,", TC.kuvvet, 3], ["gelme açısına eşittir:", TC.kuvvet, 3], ["40° = 40°", TC.konum, 4.5], ["Derinlik aynı:", 0, 6.5], ["*v*, *λ* ve *f* değişmez.", 0, 6.5]], 376);
+}

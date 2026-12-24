@@ -1,0 +1,13 @@
+// `bellJar` (10. sınıf Dalgaların Yayılma Süratini Etkileyen Etmenler: ses ortam ister; web'e özel, 2026-12-24).
+import { TC, saydam, evre, kalem, ok, disk, sinirla, alfaRenk, olcuYatay, olcuDusey } from "../anim/teknikCizim.js";
+import { arka, yazi } from "./_manyetikKuvvet.js";
+import { kutucuk, dolu, cember, insan } from "./_enerjiMavi.js";
+import { grafik, ond } from "./_yol.js";
+import { m, satir, toprak } from "./_guvenlik.js";
+import { PI2, egri, sinus, can, tavan, sarkac, yay, halkalar, kutle } from "./_dalga.js";
+export const fazlar = [{ name: "hava", duration: 7 }, { name: "bosalt", duration: 9 }];
+export function ciz(ctx, w, h, kare, b, ortam) {
+  const f = kare.faz, p = kare.oynayanIlerleme, e = (x, y) => evre(p, x, y); arka(ctx, w, h, kare, ortam);
+  const B = f === "bosalt", hv = B ? 1 - e(0.05, 0.7) : 1, t = 6 * p, cx = 180, a = 0.35 * Math.sin(PI2 * 2 * t); kalem(ctx, [[60, 296], [300, 296]], TC.cizgi, 4); kalem(ctx, [[84, 296], [84, 160], ...Array.from({ length: 21 }, (_, i) => [cx - 96 * Math.cos(i * Math.PI / 20), 160 - 96 * Math.sin(i * Math.PI / 20)]), [276, 160], [276, 296]], TC.hiz, 3); for (let i = 0; i < 90; i++) { if (i / 90 > hv - 0.02) break; const x = 98 + (i * 61.8) % 164, y = 100 + (i * 37.7) % 184; if (Math.hypot(x - cx, Math.min(y - 160, 0)) < 86) disk(ctx, x + 2 * Math.sin(9 * t + i), y, 2.4, alfaRenk(TC.cizgi, 0.7)); } kalem(ctx, [[cx, 296], [cx, 236]], TC.soluk, 4); kalem(ctx, Array.from({ length: 13 }, (_, i) => [cx - 34 * Math.cos(i * Math.PI / 12), 236 - 40 * Math.sin(i * Math.PI / 12)]).concat([[cx - 34, 236]]), TC.konum, 4); kalem(ctx, [[cx + 74, 236], [cx + 40 + 12 * a, 212]], TC.ivme, 4); disk(ctx, cx + 40 + 12 * a, 212, 6, TC.ivme); for (let i = 0; i < 3; i++) { const r = 60 + ((i * 28 + 60 * t) % 84); saydam(ctx, hv * (1 - (r - 60) / 90), () => kalem(ctx, Array.from({ length: 13 }, (_, j) => { const q = -2.5 + 0.16 * j; return [cx + r * Math.cos(q), 216 + r * Math.sin(q)]; }), TC.konum, 2.6)); } if (B) { ok(ctx, 300, 282, 336, 282, TC.soluk, 3); m(ctx, 1, "pompa", 338, 306, TC.soluk, "right", 15); } m(ctx, 1, B ? `ses: ${hv > 0.6 ? "azalıyor" : hv > 0.06 ? "çok az" : "duyulmuyor"}` : "ses: duyuluyor", cx, 334, hv > 0.06 ? TC.konum : TC.kuvvet, "center");
+  satir(ctx, e, B ? [["Hava boşaltılıyor.", 0, 0], ["Çekiç hâlâ vuruyor,", 0, 2.5], ["ama ses azalıyor.", TC.konum, 2.5], ["Titreşecek tanecik", TC.kuvvet, 6.4], ["kalmayınca ses", TC.kuvvet, 6.4], ["duyulmaz.", TC.kuvvet, 6.4]] : [["Fanusta çalan bir zil", 0, 0], ["Zil titreşir, havayı", 0, 1.5], ["titreştirir.", 0, 1.5], ["Titreşim tanecikten", TC.konum, 3.5], ["taneciğe geçer.", TC.konum, 3.5]]);
+}

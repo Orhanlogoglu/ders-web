@@ -1,0 +1,14 @@
+// `soundInMedia` (10. sınıf Dalgaların Yayılma Süratini Etkileyen Etmenler: ses hangi ortamda hızlı; web'e özel, 2026-12-24).
+import { TC, saydam, evre, kalem, ok, disk, sinirla, alfaRenk, olcuYatay, olcuDusey } from "../anim/teknikCizim.js";
+import { arka, yazi } from "./_manyetikKuvvet.js";
+import { kutucuk, dolu, cember, insan } from "./_enerjiMavi.js";
+import { grafik, ond } from "./_yol.js";
+import { m, satir, toprak } from "./_guvenlik.js";
+import { PI2, egri, sinus, can, tavan, sarkac, yay, halkalar, kutle } from "./_dalga.js";
+export const fazlar = [{ name: "tanecik", duration: 7 }, { name: "yaris", duration: 8 }, { name: "sicaklik", duration: 8 }];
+export function ciz(ctx, w, h, kare, b, ortam) {
+  const f = kare.faz, p = kare.oynayanIlerleme, e = (x, y) => evre(p, x, y); arka(ctx, w, h, kare, ortam);
+  if (f === "tanecik") { [["gaz (hava)", 34, 34, 20, TC.cizgi], ["sıvı (su)", 18, 18, 6, TC.hiz], ["katı (çelik)", 13.5, 13.5, 0, TC.konum]].forEach(([ad, dx, dy, dg, r], k) => { const x0 = 34 + 180 * k; kutucuk(ctx, x0, 90, 158, 120, r, 0.08); const o = (3 * p + 1) % 1; for (let x = 10, i = 0; x < 150; x += dx, i++) for (let y = 10, j = 0; y < 114; y += dy, j++) disk(ctx, x0 + x + dg * 0.4 * Math.sin(7 * i + 3 * j) + 3 * Math.sin(PI2 * (x / 60 - 4 * p)), 90 + y + dg * 0.3 * Math.cos(5 * i + 2 * j), 4, r); m(ctx, 1, ad, x0 + 79, 236, r, "center"); }); m(ctx, e(0.2, 0.32), "Tanecikler sıkı bağlıysa titreşim çabuk aktarılır", 292, 290, TC.cizgi, "center"); m(ctx, e(0.5, 0.62), "Ses genellikle katıda en hızlı, gazda en yavaştır", 292, 326, TC.konum, "center"); return; }
+  if (f === "yaris") { const t = sinirla(p / 0.7); m(ctx, 1, `aynı anda yola çıkan üç ses,  *t* = ${ond(t, 2)} s`, 40, 62, TC.cizgi); [["hava", 340, TC.cizgi], ["su", 1500, TC.hiz], ["çelik", 5000, TC.konum]].forEach(([ad, v, r], i) => { const y = 120 + 62 * i, X = 90 + 0.084 * v * t; kalem(ctx, [[90, y], [510, y]], alfaRenk(r, 0.3), 9); kalem(ctx, [[90, y], [Math.max(X, 91), y]], r, 9); disk(ctx, X, y, 9, r); yazi(ctx, ad, 80, y, { hiza: "right", ag: 700, renk: r }); m(ctx, e(0.72, 0.82), `${v} m`, i === 2 ? 510 : X + 16, i === 2 ? y - 24 : y - 1, r, i === 2 ? "right" : "left"); }); m(ctx, e(0.84, 0.94), "1 saniyede: havada 340 m, suda 1500 m, çelikte 5000 m", 292, 322, TC.cizgi, "center"); return; }
+  const T1 = 40 * sinirla(p / 0.6), F = (T) => 331 + 0.6 * T, G = grafik(ctx, { x: 80, y: 70, w: 440, h: 180 }, { x: [0, 44], y: [325, 358], xs: [10, 20, 30, 40], ys: [331, 343, 355], yAd: "ses sürati (m/s)", xAd: "sıcaklık (°C)", renk: TC.konum }); G.egri(F, 0, Math.max(T1, 0.1), TC.konum, 3.4); G.nokta(T1, F(T1), TC.ivme, 6); m(ctx, e(0.3, 0.42), "Hava ısındıkça tanecikler hızlanır, ses de hızlanır", 292, 304, TC.cizgi, "center"); m(ctx, e(0.66, 0.78), "Her 1 °C için yaklaşık 0,6 m/s", 292, 338, TC.konum, "center");
+}

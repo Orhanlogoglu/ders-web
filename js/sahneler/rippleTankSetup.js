@@ -1,0 +1,14 @@
+// `rippleTankSetup` (10. sınıf Su Dalgalarında Yansıma ve Kırılma: dalga leğeni; web'e özel, 2026-12-24).
+import { TC, saydam, evre, kalem, ok, disk, sinirla, alfaRenk, olcuYatay, olcuDusey } from "../anim/teknikCizim.js";
+import { arka, yazi } from "./_manyetikKuvvet.js";
+import { kutucuk, dolu, cember, insan } from "./_enerjiMavi.js";
+import { grafik, ond } from "./_yol.js";
+import { m, satir, toprak } from "./_guvenlik.js";
+import { PI2, egri, sinus, can, tavan, sarkac, yay, halkalar, kutle, cepheYansi, cepheKir } from "./_dalga.js";
+export const fazlar = [{ name: "duzenek", duration: 7 }, { name: "dogrusal", duration: 7 }, { name: "dairesel", duration: 7 }];
+export function ciz(ctx, w, h, kare, b, ortam) {
+  const f = kare.faz, p = kare.oynayanIlerleme, e = (x, y) => evre(p, x, y); arka(ctx, w, h, kare, ortam);
+  const t = 3 * p; if (f === "duzenek") { cember(ctx, 190, 58, 14, TC.konum, 3); disk(ctx, 190, 58, 8, TC.konum); [100, 190, 280].forEach((x) => kalem(ctx, [[190, 74], [x, 300]], alfaRenk(TC.konum, 0.35), 1.4, { kesik: [6, 6] })); kalem(ctx, [[50, 150], [50, 196], [330, 196], [330, 150]], TC.cizgi, 3); kalem(ctx, egri((x) => 168 - 5 * Math.sin(PI2 * (x / 40 - t)), 52, 328, 120), TC.hiz, 3); kutucuk(ctx, 60, 128 + 4 * Math.sin(PI2 * t), 12, 40, TC.ivme, 0.6); kalem(ctx, [[60, 196], [60, 306]], TC.soluk, 3); kalem(ctx, [[320, 196], [320, 306]], TC.soluk, 3); kalem(ctx, [[40, 306], [340, 306]], TC.cizgi, 4); for (let i = 0; i < 6; i++) { const x = 76 + ((40 * i + 40 * t) % 236); kalem(ctx, [[x, 300], [x + 14, 300]], TC.konum, 5); } satir(ctx, e, [["Lamba üstten ışık", TC.konum, 0], ["verir.", TC.konum, 0], ["Cam tabanlı sığ leğen", TC.hiz, 1.5], ["Titreşen çubuk dalga", TC.ivme, 3], ["üretir.", TC.ivme, 3], ["Tepeler kâğıtta", 0, 4.5], ["parlak çizgi olur.", 0, 4.5]]); return; }
+  const D = f === "dogrusal"; kutucuk(ctx, 40, 60, 300, 270, TC.hiz, 0.12); if (D) { kutucuk(ctx, 48, 76, 12, 238, TC.ivme, 0.6); for (let i = 0; i < 9; i++) { const x = 66 + ((32 * i + 64 * t) % 288); if (x < 334) kalem(ctx, [[x, 78], [x, 312]], alfaRenk(TC.cizgi, 0.9), 3); } saydam(ctx, e(0.3, 0.45), () => ok(ctx, 150, 195, 250, 195, TC.konum, 3.6)); } else { disk(ctx, 190, 195, 7, TC.ivme); for (let i = 0; i < 5; i++) { const r = 8 + ((26 * i + 52 * t) % 130); cember(ctx, 190, 195, r, alfaRenk(TC.cizgi, 1 - r / 180), 3); } saydam(ctx, e(0.3, 0.45), () => { for (const a of [0, 1.57, 3.14, 4.71]) ok(ctx, 190 + 30 * Math.cos(a), 195 + 30 * Math.sin(a), 190 + 96 * Math.cos(a), 195 + 96 * Math.sin(a), TC.konum, 3); }); }
+  satir(ctx, e, D ? [["Üstten görünüş", TC.soluk, 0], ["Düz çubuk doğrusal", 0, 1], ["dalga üretir.", 0, 1], ["Çizgiler: tepeler", 0, 2.5], ["Ok: ışın, ilerleme", TC.konum, 3], ["yönü, tepelere dik.", TC.konum, 3]] : [["Üstten görünüş", TC.soluk, 0], ["Sivri uç dairesel", 0, 1], ["dalga üretir.", 0, 1], ["Işınlar her yöne", TC.konum, 3], ["yarıçap boyunca gider.", TC.konum, 3]]);
+}

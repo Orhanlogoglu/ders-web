@@ -1,0 +1,13 @@
+// `echoTravel` (10. sınıf Su Dalgalarında Yansıma ve Kırılma: yankı ve sonar; web'e özel, 2026-12-24).
+import { TC, saydam, evre, kalem, ok, disk, sinirla, alfaRenk, olcuYatay, olcuDusey } from "../anim/teknikCizim.js";
+import { arka, yazi } from "./_manyetikKuvvet.js";
+import { kutucuk, dolu, cember, insan } from "./_enerjiMavi.js";
+import { grafik, ond } from "./_yol.js";
+import { m, satir, toprak } from "./_guvenlik.js";
+import { PI2, egri, sinus, can, tavan, sarkac, yay, halkalar, kutle, cepheYansi, cepheKir } from "./_dalga.js";
+export const fazlar = [{ name: "yanki", duration: 9 }, { name: "sonar", duration: 9 }];
+export function ciz(ctx, w, h, kare, b, ortam) {
+  const f = kare.faz, p = kare.oynayanIlerleme, e = (x, y) => evre(p, x, y); arka(ctx, w, h, kare, ortam);
+  const U = f === "sonar", q = sinirla(p / 0.6), g = q < 0.5 ? 2 * q : 2 - 2 * q; const cephe = (x, y, a, r) => { for (let i = 0; i < 3; i++) kalem(ctx, Array.from({ length: 11 }, (_, j) => { const u = a - 0.4 + 0.08 * j, R = 44 + 9 * i; return [x + R * Math.cos(u), y + R * Math.sin(u)]; }), alfaRenk(r, 0.9 - 0.25 * i), 3); }; if (!U) { const Y = 230; toprak(ctx, 20, 565, Y); insan(ctx, 70, Y, { renk: TC.hiz, yon: 1 }); const K = [[470, Y], [482, 150], [500, 110], [516, 66], [565, 60], [565, Y]]; dolu(ctx, K, TC.soluk, 0.35); kalem(ctx, K, TC.cizgi, 3); if (q < 1) { const x = 90 + 370 * g; if (q < 0.5) cephe(Math.max(x - 50, 50), 190, 0, TC.konum); else cephe(x + 50, 190, Math.PI, TC.kuvvet); } m(ctx, 1, `*t* = ${ond(2 * q, 1)} s`, 270, 70, TC.konum, "center", 22); olcuYatay(ctx, 256, 70, 470, TC.hiz); m(ctx, 1, "*x*", 270, 274, TC.hiz, "center"); ["Ses gider, engelden yansır, geri gelir: yol 2*x*", "2*x* = *v*·*t* = 340 · 2 = 680 m", "*x* = 340 m"].forEach((s, i) => m(ctx, e(0.3 + 0.2 * i, 0.4 + 0.2 * i), s, 292, 300 + 28 * i, [TC.cizgi, TC.hiz, TC.konum][i], "center")); return; }
+  const Y0 = 90, Y1 = 326; dolu(ctx, [[20, Y0], [350, Y0], [350, Y1], [20, Y1]], TC.hiz, 0.16); kalem(ctx, egri((x) => Y0 - 3 * Math.sin(x / 9 + 9 * p), 20, 350), TC.hiz, 2.6); const G = [[120, 76], [260, 76], [240, 104], [140, 104], [120, 76]]; dolu(ctx, G, TC.konum, 0.5); kalem(ctx, G, TC.konum, 3); kutucuk(ctx, 172, 54, 40, 22, TC.konum, 0.4); kalem(ctx, egri((x) => Y1 - 8 * Math.sin(x / 34), 20, 350), TC.ivme, 4); if (q < 1) { const y = 112 + 206 * g; if (q < 0.5) cephe(190, Math.max(y - 50, 96), Math.PI / 2, TC.konum); else cephe(190, y + 50, -Math.PI / 2, TC.kuvvet); } satir(ctx, e, [["Sonar: ses dibe iner,", 0, 0], ["yansıyıp döner.", 0, 0], [`Süre: ${ond(0.4 * q, 1)} s`, TC.konum, 0], ["2*x* = 1500 · 0,4", TC.hiz, 5.6], ["= 600 m", TC.hiz, 5.6], ["Derinlik: 300 m", TC.konum, 7]], 368);
+}

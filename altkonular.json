@@ -818,61 +818,61 @@
   "g10-dalgalar-dalgalarin-siniflandirilmasi": [
     {
       "alt": "titresim-dogrultusu",
-      "ad": "Titreşim doğrultusuna göre dalgalar",
+      "ad": "Titreşim doğrultusuna göre",
       "ilkSlayt": 0,
-      "sonSlayt": 9
+      "sonSlayt": 5
     },
     {
       "alt": "tasidigi-enerji",
-      "ad": "Taşıdığı enerjiye göre dalgalar",
-      "ilkSlayt": 10,
-      "sonSlayt": 17
+      "ad": "Taşıdığı enerjiye göre",
+      "ilkSlayt": 6,
+      "sonSlayt": 11
     },
     {
       "alt": "ozet-ve-yazili",
-      "ad": "Özet ve yazılı sorular",
-      "ilkSlayt": 18,
-      "sonSlayt": 25
+      "ad": "Oyun ve özet",
+      "ilkSlayt": 12,
+      "sonSlayt": 13
     }
   ],
   "g10-dalgalar-dalgalarin-yayilma-suratini": [
     {
       "alt": "ses-dalgalari",
-      "ad": "Ses dalgalarının sürati",
+      "ad": "Sesin yayılma sürati",
       "ilkSlayt": 0,
-      "sonSlayt": 11
+      "sonSlayt": 8
     },
     {
       "alt": "su-ve-elektromanyetik",
-      "ad": "Su derinliği ve elektromanyetik dalgalar",
-      "ilkSlayt": 12,
-      "sonSlayt": 19
+      "ad": "Su dalgaları ve elektromanyetik dalgalar",
+      "ilkSlayt": 9,
+      "sonSlayt": 13
     },
     {
       "alt": "ozet-ve-yazili",
-      "ad": "Özet ve yazılı sorular",
-      "ilkSlayt": 20,
-      "sonSlayt": 27
+      "ad": "Oyun ve özet",
+      "ilkSlayt": 14,
+      "sonSlayt": 15
     }
   ],
   "g10-dalgalar-su-dalgalarinda-yansima": [
     {
       "alt": "yansima",
-      "ad": "Yansıma",
+      "ad": "Su dalgalarında yansıma",
       "ilkSlayt": 0,
-      "sonSlayt": 8
+      "sonSlayt": 6
     },
     {
       "alt": "kirilma-ve-yanki",
-      "ad": "Kırılma ve yankı",
-      "ilkSlayt": 9,
-      "sonSlayt": 20
+      "ad": "Kırılma, yankı ve ayrılma",
+      "ilkSlayt": 7,
+      "sonSlayt": 16
     },
     {
       "alt": "ozet-ve-yazili",
-      "ad": "Ayrılma, özet ve yazılı sorular",
-      "ilkSlayt": 21,
-      "sonSlayt": 32
+      "ad": "Oyun ve özet",
+      "ilkSlayt": 17,
+      "sonSlayt": 18
     }
   ],
   "g10-dalgalar-rezonans-ve-deprem": [
@@ -880,19 +880,19 @@
       "alt": "rezonans",
       "ad": "Rezonans",
       "ilkSlayt": 0,
-      "sonSlayt": 11
+      "sonSlayt": 9
     },
     {
       "alt": "deprem-ve-yapi",
-      "ad": "Deprem, sismograf ve yapı",
-      "ilkSlayt": 12,
-      "sonSlayt": 32
+      "ad": "Deprem, sismograf ve dayanıklı yapı",
+      "ilkSlayt": 10,
+      "sonSlayt": 26
     },
     {
       "alt": "ozet-ve-yazili",
-      "ad": "Özet ve yazılı sorular",
-      "ilkSlayt": 33,
-      "sonSlayt": 40
+      "ad": "Oyun ve özet",
+      "ilkSlayt": 27,
+      "sonSlayt": 28
     }
   ],
   "g11-kuvvet-ve-hareket-serbest-dusme": [

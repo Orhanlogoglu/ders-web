@@ -15,3 +15,7 @@ export function yay(ctx, x, y0, y1, { n = 8, g = 13, renk = TC.surtunme, kal = 2
 /** Yatay sarmal yay: halka yerleri X. */
 export const halkalar = (ctx, X, y, h = 26, renk = TC.cizgi) => { X.forEach((x) => { ctx.beginPath(); ctx.ellipse(x, y, 6, h, 0, 0, 7); ctx.strokeStyle = renk; ctx.lineWidth = 2.2; ctx.stroke(); }); };
 export const kutle = (ctx, x, y, b, renk = TC.konum) => { const P = [[x - b, y], [x + b, y], [x + b, y + 2 * b], [x - b, y + 2 * b]]; dolu(ctx, P, renk, 0.4); kalem(ctx, [...P, P[0]], renk, 2.6); };
+/** Düz dalga tepesi, ışın demeti boyunca: H çarpma noktası, d birim yön, b yarı genişlik, s merkez ışının H'ye göre yolu. Yatay engel y = H[1] (dalga üstten gelir). */
+export const cepheYansi = (H, d, b, s) => Array.from({ length: 21 }, (_, i) => { const q = b * (i / 10 - 1), x = H[0] - d[1] * q + d[0] * s, y = H[1] + d[0] * q + d[1] * s; return [x, y > H[1] ? 2 * H[1] - y : y]; });
+/** Düşey sınırda (x = H[0]) kırılma: k = v2 / v1, dalga soldan gelir. */
+export const cepheKir = (H, d, b, s, k) => { const n = k * d[1], e = [Math.sqrt(1 - n * n), n]; return Array.from({ length: 21 }, (_, i) => { const q = b * (i / 10 - 1), sh = d[1] * q / d[0]; if (s <= sh) return [H[0] - d[1] * q + d[0] * s, H[1] + d[0] * q + d[1] * s]; const u = [H[0], H[1] + d[0] * q + d[1] * sh], r = (s - sh) * k; return [u[0] + e[0] * r, u[1] + e[1] * r]; }); };
