@@ -1,0 +1,14 @@
+// `touchForces` (9. sınıf Doğadaki Temel Kuvvetler: temaslı ve temassız; web'e özel, 2026-12-24).
+import { TC, saydam, evre, kalem, ok, disk, sinirla, alfaRenk, olcuYatay, olcuDusey } from "../anim/teknikCizim.js";
+import { arka, yazi } from "./_manyetikKuvvet.js";
+import { kutucuk, dolu, cember, insan } from "./_enerjiMavi.js";
+import { grafik, ond, araba, kosucu, tren, yol, bayrak } from "./_yol.js";
+import { m, satir, toprak } from "./_guvenlik.js";
+import { PI2, egri, sinus, can, tavan, sarkac, yay, halkalar, kutle } from "./_dalga.js";
+import { resim } from "./_bilim.js";
+import { kafes, vek } from "./_vektor.js";
+export const fazlar = [{ name: "temas", duration: 7 }, { name: "elma", duration: 7 }, { name: "balon", duration: 7 }, { name: "miknatis", duration: 7 }];
+export function ciz(ctx, w, h, kare, b, ortam) {
+  const f = kare.faz, p = kare.oynayanIlerleme, e = (x, y) => evre(p, x, y); arka(ctx, w, h, kare, ortam);
+  if (f === "temas") { const x = 110 + 90 * sinirla(p / 0.8); kalem(ctx, [[24, 280], [350, 280]], TC.cizgi, 3); kutucuk(ctx, x, 220, 80, 60, TC.konum, 0.35, 3); insan(ctx, x - 26, 280, { renk: TC.hiz, el: [x - 2, 246] }); ok(ctx, x + 82, 250, x + 128, 250, TC.kuvvet, 5); } else if (f === "elma") { kalem(ctx, [[24, 310], [350, 310]], TC.ivme, 4); kalem(ctx, [[80, 90], [210, 100]], TC.ivme, 6); const y = Math.min(124 + 760 * Math.max(p - 0.2, 0) ** 2, 296); disk(ctx, 185, y, 14, TC.kuvvet); if (y < 250) ok(ctx, 185, y + 18, 185, y + 58, TC.konum, 4); } else if (f === "balon") { const L = Array.from({ length: 33 }, (_, i) => { const a = i * PI2 / 32; return [185 + 58 * Math.cos(a), 130 + 66 * Math.sin(a)]; }); dolu(ctx, L, TC.hiz, 0.35); kalem(ctx, L, TC.hiz, 3); for (const x of [150, 185, 220]) m(ctx, 1, "−", x, 150, TC.cizgi, "center", 24); kalem(ctx, [[40, 312], [330, 312]], TC.cizgi, 3); for (let i = 0; i < 5; i++) { const q = e(0.15 + 0.1 * i, 0.35 + 0.1 * i), x = 135 + 25 * i, hd = 130 + 66 * Math.sqrt(1 - ((x - 185) / 60) ** 2); kutucuk(ctx, x - 6, 304 + (hd - 304) * q, 12, 7, TC.konum, 0.8, 1); } } else { const x = 250 - 40 * e(0.2, 0.5); kutucuk(ctx, 60, 170, 80, 44, TC.kuvvet, 0.6, 3); m(ctx, 1, "N", 80, 193, TC.cizgi, "center"); m(ctx, 1, "S", 120, 193, TC.cizgi, "center"); kutucuk(ctx, 156, 130, 8, 124, TC.ivme, 0.7); m(ctx, 1, "karton", 160, 276, TC.ivme, "center", 16); const X = Math.max(x - 60 * e(0.3, 0.55), 172); kalem(ctx, [[X + 40, 184], [X + 6, 184], [X + 6, 202], [X + 46, 202], [X + 46, 178], [X, 178]], TC.cizgi, 3); m(ctx, 1, "ataş", 260, 230, TC.soluk, "center", 16); } satir(ctx, e, { temas: [["İtme, çekme,", 0, 0], ["sürtünme:", 0, 0], ["dokunarak etki eder", TC.konum, 2.4]], elma: [["Dünya elmayı", 0, 0], ["dokunmadan çeker.", TC.konum, 2.4]], balon: [["Saça sürtülen balon", 0, 0], ["kâğıt parçalarını", 0, 0], ["dokunmadan çeker.", TC.konum, 2.4]], miknatis: [["Mıknatıs, ataşı", 0, 0], ["kartonun arkasından", 0, 0], ["bile çeker.", TC.konum, 2.4]] }[f], 366, 130);
+}

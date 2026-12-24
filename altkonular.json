@@ -146,19 +146,19 @@
       "alt": "temel",
       "ad": "Temel ve türetilmiş nicelik",
       "ilkSlayt": 6,
-      "sonSlayt": 7
+      "sonSlayt": 9
     },
     {
       "alt": "onek",
       "ad": "SI ön ekleri",
-      "ilkSlayt": 8,
-      "sonSlayt": 8
+      "ilkSlayt": 10,
+      "sonSlayt": 11
     },
     {
       "alt": "turetme",
-      "ad": "Türetilmiş nicelik kurmak",
-      "ilkSlayt": 9,
-      "sonSlayt": 15
+      "ad": "Birimleri kullanmak",
+      "ilkSlayt": 12,
+      "sonSlayt": 14
     }
   ],
   "g9-kuvvet-ve-hareket-skaler-ve-vektorel-nicelikler": [
@@ -166,19 +166,19 @@
       "alt": "skaler-vektorel",
       "ad": "Skaler ve vektörel nicelik",
       "ilkSlayt": 0,
-      "sonSlayt": 6
+      "sonSlayt": 4
     },
     {
       "alt": "gosterim",
       "ad": "Vektörün gösterimi ve karşılaştırma",
-      "ilkSlayt": 7,
-      "sonSlayt": 10
+      "ilkSlayt": 5,
+      "sonSlayt": 8
     },
     {
       "alt": "hiz-surat",
-      "ad": "Sürat–hız ve uygulamalar",
-      "ilkSlayt": 11,
-      "sonSlayt": 16
+      "ad": "Akım, sürat–hız ve oyun",
+      "ilkSlayt": 9,
+      "sonSlayt": 12
     }
   ],
   "g9-kuvvet-ve-hareket-vektorler": [
@@ -186,31 +186,25 @@
       "alt": "esitlik",
       "ad": "Eşit, zıt ve çarpılmış vektörler",
       "ilkSlayt": 0,
-      "sonSlayt": 7
+      "sonSlayt": 5
     },
     {
       "alt": "toplama",
       "ad": "Aynı doğrultuda toplama ve uç uca ekleme",
-      "ilkSlayt": 8,
-      "sonSlayt": 9
+      "ilkSlayt": 6,
+      "sonSlayt": 7
     },
     {
       "alt": "paralelkenar",
       "ad": "Paralelkenar yöntemi",
-      "ilkSlayt": 10,
-      "sonSlayt": 11
+      "ilkSlayt": 8,
+      "sonSlayt": 9
     },
     {
       "alt": "bilesen",
-      "ad": "Bileşenler ve bileşke",
-      "ilkSlayt": 12,
-      "sonSlayt": 18
-    },
-    {
-      "alt": "esitlik",
-      "ad": "Eşit, zıt ve çarpılmış vektörler",
-      "ilkSlayt": 19,
-      "sonSlayt": 21
+      "ad": "Bileşenler, bileşke ve oyun",
+      "ilkSlayt": 10,
+      "sonSlayt": 16
     }
   ],
   "g9-kuvvet-ve-hareket-dogadaki-temel-kuvvetler": [
@@ -224,25 +218,25 @@
       "alt": "kutle-em",
       "ad": "Kütle çekim ve elektromanyetik kuvvet",
       "ilkSlayt": 4,
-      "sonSlayt": 5
+      "sonSlayt": 7
     },
     {
       "alt": "nukleer",
       "ad": "Güçlü ve zayıf nükleer kuvvet",
-      "ilkSlayt": 6,
-      "sonSlayt": 7
+      "ilkSlayt": 8,
+      "sonSlayt": 9
     },
     {
       "alt": "baskin",
       "ad": "Baskın kuvvet ve ölçek",
-      "ilkSlayt": 8,
+      "ilkSlayt": 10,
       "sonSlayt": 11
     },
     {
       "alt": "siralama",
-      "ad": "Şiddet sıralaması ve örnekler",
+      "ad": "Şiddet sıralaması, örnekler ve oyun",
       "ilkSlayt": 12,
-      "sonSlayt": 17
+      "sonSlayt": 18
     }
   ],
   "g9-kuvvet-ve-hareket-hareket-ve-hareket-turleri": [
@@ -250,31 +244,31 @@
       "alt": "referans",
       "ad": "Hareket, referans ve konum",
       "ilkSlayt": 0,
-      "sonSlayt": 5
+      "sonSlayt": 4
     },
     {
       "alt": "yol",
-      "ad": "Konum, yol ve yer değiştirme",
-      "ilkSlayt": 6,
-      "sonSlayt": 7
+      "ad": "Alınan yol ve yer değiştirme",
+      "ilkSlayt": 5,
+      "sonSlayt": 5
     },
     {
       "alt": "hiz-ivme",
       "ad": "Sürat, hız ve ivme",
-      "ilkSlayt": 8,
-      "sonSlayt": 11
+      "ilkSlayt": 6,
+      "sonSlayt": 12
     },
     {
       "alt": "uygulama",
-      "ad": "Trafik ve ortalama hız uygulamaları",
-      "ilkSlayt": 12,
-      "sonSlayt": 17
+      "ad": "Trafikte sürat",
+      "ilkSlayt": 13,
+      "sonSlayt": 15
     },
     {
       "alt": "turler",
-      "ad": "Hareket türleri",
-      "ilkSlayt": 18,
-      "sonSlayt": 22
+      "ad": "Hareket türleri ve oyun",
+      "ilkSlayt": 16,
+      "sonSlayt": 19
     }
   ],
   "g9-akiskanlar-basinc": [

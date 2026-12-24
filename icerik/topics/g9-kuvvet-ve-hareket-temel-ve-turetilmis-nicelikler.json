@@ -15,20 +15,61 @@
     {
       "type": "steps",
       "title": "Bir günde neleri ölçeriz?",
-      "lead": "Sabahtan akşama kadar karşılaştığımız ölçümleri düşünelim.",
       "steps": [
-        "Marketten 2 kg elma alırız; terazi kütleyi ölçer.",
-        "Okul 1,5 km uzaktadır; yürüyerek 20 dakikada varırız.",
-        "Hava 14 °C, rüzgâr 20 km/h süratle eser.",
-        "Evin aylık su tüketimi 12 m³ olarak faturaya yazılır.",
-        "Ateşimizi termometreyle ölçeriz: 36,5 °C.",
-        "Bu ölçümlerde ortak olan ne? Hangileri başka ölçümlerden hesaplanır?"
-      ]
+        "Terazi elmanın kütlesini ölçer: 2 kg.",
+        "Okula yürüyüş 20 dk sürer: zaman.",
+        "Termometre havanın sıcaklığını gösterir: 14 °C.",
+        "Su sayacı hacmi yazar: 12 m³. Bu birim metreden kurulur."
+      ],
+      "webScene": {
+        "scene": "measureDay",
+        "beats": [
+          {
+            "phase": "kutle",
+            "caption": "Terazi elmanın kütlesini ölçer: 2 kg."
+          },
+          {
+            "phase": "zaman",
+            "caption": "Okula yürüyüş 20 dk sürer: zaman."
+          },
+          {
+            "phase": "sicaklik",
+            "caption": "Termometre havanın sıcaklığını gösterir: 14 °C."
+          },
+          {
+            "phase": "hacim",
+            "caption": "Su sayacı hacmi yazar: 12 m³. Bu birim metreden kurulur."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "imageText",
       "title": "Ölçmek ne demek?",
       "body": "Ölçmek, bir niceliği aynı türden seçilmiş bir birimle karşılaştırmaktır. Her ölçüm sonucu bir sayı ve bir birimden oluşur: 1,5 m.\n\nEskiden karış, arşın, okka gibi yerel birimler kullanılırdı; aynı ad farklı yerlerde farklı büyüklük anlatabiliyordu.\n\nBugün ortak dil 1960'ta kabul edilen Uluslararası Birim Sistemi'dir (SI). Kilogram 2019'a kadar kapaktaki gibi bir metal silindirle tanımlanıyordu; 2019'dan beri bütün temel birimler, değerleri kesin olarak belirlenmiş yedi sabitle (ışık hızı, Planck sabiti gibi) tanımlanır."
+    },
+    {
+      "type": "steps",
+      "title": "Neden ortak birim?",
+      "steps": [
+        "Ali 7 karış, Lina 8 karış ölçtü: masa aynı, karışlar farklı.",
+        "Metre herkes için aynıdır: masa 1,4 m."
+      ],
+      "webScene": {
+        "scene": "unitCompare",
+        "beats": [
+          {
+            "phase": "karis",
+            "caption": "Ali 7 karış, Lina 8 karış ölçtü: masa aynı, karışlar farklı."
+          },
+          {
+            "phase": "metre",
+            "caption": "Metre herkes için aynıdır: masa 1,4 m."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
@@ -41,23 +82,26 @@
       ]
     },
     {
-      "type": "imageText",
-      "title": "SI'nin yedi temel niceliği",
-      "image": "g9-kuvvet-ve-hareket-si-temel-nicelikler.png",
-      "body": ""
-    },
-    {
       "type": "steps",
-      "title": "Etkinlik: Bildiğimiz nicelikleri listeleyelim",
-      "lead": "Düşün–eşleş–paylaş: her öğrenci önce tek başına çalışır, sonra eşiyle ve sınıfla paylaşır.",
+      "title": "SI'nin yedi temel niceliği",
       "steps": [
-        "**Hazırlık:** Kâğıdı iki sütuna ayırın: “Nicelik” ve “Birimi”.",
-        "**Düşün:** Fen bilimleri, fizik, kimya ve biyolojide gördüğünüz en az sekiz niceliği birimiyle yazın.",
-        "**Eşleş:** Sıra arkadaşınızla listeleri birleştirin; farklı birim yazdığınız nicelikleri tartışın.",
-        "**Grupla:** Birimi tek bir temel birim olanlarla birkaç birimden kurulanları ayırın.",
-        "**Paylaş:** Grupları tahtada toplayıp SI'nin yedi temel niceliğiyle karşılaştırın; gruplara ad verin.",
-        "**Beklenen sonuç:** Temel: uzunluk, kütle, zaman, sıcaklık…; türetilmiş: sürat, hacim, özkütle, kuvvet…"
-      ]
+        "Uzunluk, kütle, zaman ve sıcaklık günlük hayatta en çok ölçtüklerimizdir.",
+        "Elektrik akımı, madde miktarı ve ışık şiddetiyle yedi olur."
+      ],
+      "webScene": {
+        "scene": "siSeven",
+        "beats": [
+          {
+            "phase": "dort",
+            "caption": "Uzunluk, kütle, zaman ve sıcaklık günlük hayatta en çok ölçtüklerimizdir."
+          },
+          {
+            "phase": "uc",
+            "caption": "Elektrik akımı, madde miktarı ve ışık şiddetiyle yedi olur."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
@@ -72,27 +116,35 @@
     },
     {
       "type": "steps",
-      "title": "Türetilmiş niceliklere örnekler",
+      "title": "Türetilmiş nicelik kuralım",
       "steps": [
-        "**Alan:** uzunluk · uzunluk → m²",
-        "**Hacim:** uzunluk · uzunluk · uzunluk → m³",
-        "**Özkütle:** kütle / hacim → kg/m³",
-        "**Sürat:** alınan yol / zaman → m/s",
-        "**Kuvvet:** kütle · ivme → kg·m/s² = N (ivme, Hareket konusunda)",
-        "**İş:** kuvvet · kuvvet yönünde alınan yol → N·m = J (enerjinin birimi de joule)"
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "SI ön ekleri",
-      "steps": [
-        "**kilo (k):** bin kat; 1 km = 1000 m, 1 kg = 1000 g",
-        "**santi (c):** yüzde bir; 1 cm = 0,01 m",
-        "**mili (m):** binde bir; 1 mm = 0,001 m, 1 mA = 0,001 A",
-        "**mikro (µ):** milyonda bir; bakteriler birkaç mikrometre (µm) boyundadır",
-        "**mega (M):** milyon kat; bir rüzgâr türbininin gücü birkaç megavat (MW) olabilir",
-        "**Kural:** Ön ek birimin büyüklüğünü değiştirir; niceliğin türünü değiştirmez."
-      ]
+        "Alan = uzunluk · uzunluk. Birimi m².",
+        "Hacim = taban alanı · yükseklik. Birimi m³.",
+        "Sürat = yol / zaman. Birimi m/s.",
+        "Özkütle = kütle / hacim. Birimi g/cm³ ya da kg/m³."
+      ],
+      "webScene": {
+        "scene": "derivedBuild",
+        "beats": [
+          {
+            "phase": "alan",
+            "caption": "Alan = uzunluk · uzunluk. Birimi m²."
+          },
+          {
+            "phase": "hacim",
+            "caption": "Hacim = taban alanı · yükseklik. Birimi m³."
+          },
+          {
+            "phase": "surat",
+            "caption": "Sürat = yol / zaman. Birimi m/s."
+          },
+          {
+            "phase": "ozkutle",
+            "caption": "Özkütle = kütle / hacim. Birimi g/cm³ ya da kg/m³."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "formula",
@@ -107,55 +159,114 @@
       ]
     },
     {
-      "type": "imageText",
-      "title": "Etkinlik: yapılandırılmış grid",
-      "image": "g9-kuvvet-ve-hareket-grid-temel-turetilmis.png",
-      "body": ""
+      "type": "steps",
+      "title": "Newton, joule, watt",
+      "steps": [
+        "1 N, 1 kg kütleye 1 m/s² ivme kazandıran kuvvettir.",
+        "1 J, 1 N kuvvetle 1 m boyunca yapılan iştir.",
+        "1 W, saniyede 1 J enerji aktarmaktır."
+      ],
+      "webScene": {
+        "scene": "unitChain",
+        "beats": [
+          {
+            "phase": "newton",
+            "caption": "1 N, 1 kg kütleye 1 m/s² ivme kazandıran kuvvettir."
+          },
+          {
+            "phase": "joule",
+            "caption": "1 J, 1 N kuvvetle 1 m boyunca yapılan iştir."
+          },
+          {
+            "phase": "watt",
+            "caption": "1 W, saniyede 1 J enerji aktarmaktır."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
-      "title": "Gridin çözümü",
+      "title": "SI ön ekleri",
       "steps": [
-        "**Temel (1, 3, 5, 7):** uzunluk (m), elektrik akımı (A), zaman (s), sıcaklık (K)",
-        "**Türetilmiş (2, 4, 6, 8, 9):** enerji (J), basınç (Pa), güç (W), kuvvet (N), hacim (m³)",
-        "**Gerekçe:** 1 Pa = 1 N/m², 1 W = 1 J/s, 1 J = 1 N·m; hepsi temel birimlerden kurulur.",
-        "**Tartışma:** Tek harfli birim temel olmak zorunda değildir: N, J ve W türetilmiş birimlerdir."
-      ]
+        "kilo bin kat, mega milyon kat büyütür.",
+        "santi yüzde bir, mili binde bir, mikro milyonda birdir."
+      ],
+      "webScene": {
+        "scene": "prefixLadder",
+        "beats": [
+          {
+            "phase": "buyuk",
+            "caption": "kilo bin kat, mega milyon kat büyütür."
+          },
+          {
+            "phase": "kucuk",
+            "caption": "santi yüzde bir, mili binde bir, mikro milyonda birdir."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
-      "title": "Örnek: kek tarifindeki nicelikler",
-      "lead": "Tarif: “250 g un, 200 mL süt; 180 °C fırında 40 dakika pişirin.” Hangi nicelikler var?",
+      "title": "1 m² kaç cm²?",
       "steps": [
-        "Un: kütle → temel nicelik; 250 g = 0,25 kg.",
-        "Süt: hacim → türetilmiş nicelik; birimi uzunluk biriminden kurulur (m³).",
-        "Fırın: sıcaklık → temel nicelik; SI birimi kelvindir (K).",
-        "Pişirme: süre, yani zaman → temel nicelik; 40 dk = 2400 s.",
-        "Sonuç: tarifte 3 temel, 1 türetilmiş nicelik var."
-      ]
+        "İki kenar da 100 cm: 1 m² = 10 000 cm².",
+        "Üç kenar da 100 cm: 1 m³ = 1 000 000 cm³."
+      ],
+      "webScene": {
+        "scene": "squareUnits",
+        "beats": [
+          {
+            "phase": "alan",
+            "caption": "İki kenar da 100 cm: 1 m² = 10 000 cm²."
+          },
+          {
+            "phase": "hacim",
+            "caption": "Üç kenar da 100 cm: 1 m³ = 1 000 000 cm³."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
     },
     {
       "type": "steps",
-      "title": "Örnek: sınıfın alanı ve hacmi",
-      "lead": "Bir sınıfın tabanının boyu 8 m, eni 6 m, yüksekliği 3 m. Alan ve hacim hangi nicelikten türetilir?",
+      "title": "Birimle denklemi sına",
       "steps": [
-        "Taban alanı = boy · en = 8 m · 6 m = 48 m²",
-        "Hacim = taban alanı · yükseklik = 48 m² · 3 m = 144 m³",
-        "Birimler de çarpılır: m · m = m², m² · m = m³.",
-        "Alan ve hacim yalnızca uzunluktan türetilir; ikisi de türetilmiş niceliktir."
-      ]
+        "İki yanın birimi aynıysa denklem doğru olabilir.",
+        "Birimler tutmuyorsa denklem kesinlikle yanlıştır."
+      ],
+      "webScene": {
+        "scene": "unitCheck",
+        "beats": [
+          {
+            "phase": "dogru",
+            "caption": "İki yanın birimi aynıysa denklem doğru olabilir."
+          },
+          {
+            "phase": "yanlis",
+            "caption": "Birimler tutmuyorsa denklem kesinlikle yanlıştır."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
     },
     {
       "type": "steps",
-      "title": "Doğru mu, yanlış mı?",
-      "lead": "Önce tek başınıza karar verin, sonra gerekçenizi sıra arkadaşınızla karşılaştırın.",
+      "title": "Oyun: ölçü ustası",
+      "lead": "Seç, tart, ölç.",
       "steps": [
-        "“Ağırlık temel bir niceliktir.” → **Yanlış:** ağırlık bir kuvvettir; birimi N türetilmiştir.",
-        "“Santigrat derece (°C) sıcaklığın SI temel birimidir.” → **Yanlış:** temel birim kelvindir (K).",
-        "“Sürati göstergeden doğrudan okuduğumuz için sürat temeldir.” → **Yanlış:** sürat yol / zamandır.",
-        "“Hacim türetilmiş bir niceliktir.” → **Doğru:** birimi m³ uzunluk biriminden kurulur.",
-        "“SI, bütün ülkelerde aynı tanımları kullanan ortak birim sistemidir.” → **Doğru:** temel birimlerin tanımı her yerde aynıdır."
-      ]
+        "**Hangi grup?** Doğru niceliği seçin.",
+        "**Birimi kur:** niceliğin birimini bulun.",
+        "**Ön eki çevir:** teraziyi dengeleyin.",
+        "**Depoyu tasarla:** yüksekliği hacimden bulun."
+      ],
+      "webSim": {
+        "simulation": "quantityGame",
+        "start": {}
+      }
     },
     {
       "type": "summary",

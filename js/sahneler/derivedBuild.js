@@ -1,0 +1,14 @@
+// `derivedBuild` (9. sınıf Temel ve Türetilmiş Nicelikler: türetilmiş nicelik kurmak; web'e özel, 2026-12-24).
+import { TC, saydam, evre, kalem, ok, disk, sinirla, alfaRenk, olcuYatay, olcuDusey } from "../anim/teknikCizim.js";
+import { arka, yazi } from "./_manyetikKuvvet.js";
+import { kutucuk, dolu, cember, insan } from "./_enerjiMavi.js";
+import { grafik, ond, araba, kosucu, tren, yol, bayrak } from "./_yol.js";
+import { m, satir, toprak } from "./_guvenlik.js";
+import { PI2, egri, sinus, can, tavan, sarkac, yay, halkalar, kutle } from "./_dalga.js";
+import { resim } from "./_bilim.js";
+import { kafes, vek } from "./_vektor.js";
+export const fazlar = [{ name: "alan", duration: 7 }, { name: "hacim", duration: 7 }, { name: "surat", duration: 7 }, { name: "ozkutle", duration: 7 }];
+export function ciz(ctx, w, h, kare, b, ortam) {
+  const f = kare.faz, p = kare.oynayanIlerleme, e = (x, y) => evre(p, x, y); arka(ctx, w, h, kare, ortam);
+  if (f === "alan" || f === "hacim") { const H = f === "hacim", b1 = 26, X = 60, Y = 306, n = H ? 48 : Math.floor(48 * sinirla(p / 0.6)), kat = H ? 1 + 2 * sinirla(p / 0.5) : 0; const Q = (a, c, z) => [X + b1 * a + 12 * c, Y - 14 * c - b1 * z]; for (let i = 0; i < n; i++) { const a = i % 8, c = Math.floor(i / 8); dolu(ctx, [Q(a, c, 0), Q(a + 1, c, 0), Q(a + 1, c + 1, 0), Q(a, c + 1, 0)], TC.hiz, 0.3); } for (let a = 0; a <= 8; a++) kalem(ctx, [Q(a, 0, 0), Q(a, 6, 0)], TC.soluk, 1.4); for (let c = 0; c <= 6; c++) kalem(ctx, [Q(0, c, 0), Q(8, c, 0)], TC.soluk, 1.4); if (H) { for (const [a, c] of [[0, 0], [8, 0], [8, 6], [0, 6]]) kalem(ctx, [Q(a, c, 0), Q(a, c, kat)], TC.konum, 2.6); kalem(ctx, [Q(0, 0, kat), Q(8, 0, kat), Q(8, 6, kat), Q(0, 6, kat), Q(0, 0, kat)], TC.konum, 3); m(ctx, e(0.5, 0.6), "3 m", Q(0, 0, 1.5)[0] - 8, Q(0, 0, 1.5)[1], TC.konum, "right", 16); } m(ctx, 1, "8 m", Q(4, 0, 0)[0], Y + 20, TC.cizgi, "center", 16); m(ctx, 1, "6 m", Q(8, 3, 0)[0] + 12, Q(8, 3, 0)[1] + 8, TC.cizgi, "left", 16); } else if (f === "surat") { const q = sinirla(p / 0.7); kalem(ctx, [[30, 240], [340, 240]], TC.cizgi, 3); araba(ctx, 60 + 240 * q, 240, { renk: TC.hiz }); olcuYatay(ctx, 268, 60, 300, TC.konum); m(ctx, 1, "100 m", 180, 292, TC.konum, "center"); resim(ctx, "saat", 185, 120, 20 * q, 0.8); m(ctx, 1, `${ond(20 * q, 0)} s`, 240, 120, TC.kuvvet, "left"); } else { resim(ctx, "kup", 185, 196, 0, 2); m(ctx, 1, "540 g", 165, 218, TC.konum, "center", 22); m(ctx, 1, "200 cm³", 165, 300, TC.hiz, "center"); } satir(ctx, e, { alan: [["Alan", TC.konum, 0], ["uzunluk · uzunluk", 0, 1.4], ["8 m · 6 m = 48 m²", TC.hiz, 3.4]], hacim: [["Hacim", TC.konum, 0], ["alan · uzunluk", 0, 1.4], ["48 m² · 3 m", TC.hiz, 3.4], ["= 144 m³", TC.hiz, 3.4]], surat: [["Sürat", TC.konum, 0], ["yol / zaman", 0, 1.4], ["100 m / 20 s", TC.hiz, 4.6], ["= 5 m/s", TC.hiz, 4.6]], ozkutle: [["Özkütle", TC.konum, 0], ["kütle / hacim", 0, 1.4], ["540 g / 200 cm³", TC.hiz, 3.4], ["= 2,7 g/cm³", TC.hiz, 3.4]] }[f], 372, 110);
+}
