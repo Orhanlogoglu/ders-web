@@ -1,5 +1,5 @@
 // "Bu hangi dalga?" oyunu, 10. sınıf Dalgaların Sınıflandırılması (web'e özel, 2026-12-24).
-import { TC, kalem, ok, etiket, disk, alfaRenk, olcuYatay, olcuDusey } from "../anim/teknikCizim.js";
+import { TC, kalem, ok, etiket, disk, alfaRenk, olcuYatay, olcuDusey, ipucuYeri } from "../anim/teknikCizim.js";
 import { oyunYap, say, nb, adimla, tutamak } from "./oyunCati.js";
 import { g, enYakin, kaydir } from "./_devreOyun.js";
 import { kutucuk, insan } from "../sahneler/_enerjiMavi.js";
@@ -7,7 +7,7 @@ import { grafik } from "../sahneler/_yol.js";
 import { PI2, egri, sinus, can, tavan, sarkac, yay, halkalar, kutle } from "../sahneler/_dalga.js";
 const TUR = ["enine, mekanik", "boyuna, mekanik", "enine, elektromanyetik", "hem enine hem boyuna"];
 const KUTU = [0, 1, 2, 3].map((i) => [170 + 300 * (i % 2), 292 + 52 * Math.floor(i / 2)]);
-const secim = (ctx, o, y, L, dogru) => L.forEach((ad, i) => { const [X, Y] = KUTU[i], sec = y.q === i, r = o.bitti && i === dogru ? TC.konum : sec ? TC.ivme : TC.soluk; kutucuk(ctx, X - 142, Y - 21, 284, 42, r, sec || (o.bitti && i === dogru) ? 0.4 : 0.1); etiket(ctx, ad, X, Y + 1, sec || (o.bitti && i === dogru) ? TC.cizgi : TC.soluk); });
+const secim = (ctx, o, y, L, dogru) => { if (o.hazir) ipucuYeri(ctx, KUTU[1][0] - 110, 318, "Birine dokun"); L.forEach((ad, i) => { const [X, Y] = KUTU[i], sec = y.q === i, r = o.bitti && i === dogru ? TC.konum : sec ? TC.ivme : TC.soluk; kutucuk(ctx, X - 142, Y - 21, 284, 42, r, sec || (o.bitti && i === dogru) ? 0.4 : 0.1); etiket(ctx, ad, X, Y + 1, sec || (o.bitti && i === dogru) ? TC.cizgi : TC.soluk); }); };
 const sec = (y, px, py) => { let e = y.q, d = 1e9; KUTU.forEach(([X, Y], i) => { const u = Math.hypot((px - X) / 2, py - Y); if (u < d) { d = u; e = i; } }); return d < 90 ? e : y.q; };
 const cizim = (ctx, tip, t) => { const Y = 170, k = PI2 / 150; if (tip === "ip" || tip === "em") { const F = (x) => Y - 44 * Math.sin(k * x * (tip === "em" ? 2 : 1) - PI2 * t); kalem(ctx, egri(F, 90, 550, 170), tip === "em" ? TC.konum : TC.cizgi, 3.6); if (tip === "ip") disk(ctx, 320, F(320), 9, TC.kuvvet); } else if (tip === "yay") { const X = Array.from({ length: 40 }, (_, i) => { const x = 90 + 11.8 * i; return x + 12 * Math.sin(k * x - PI2 * t); }); halkalar(ctx, X, Y, 32); halkalar(ctx, [X[19]], Y, 38, TC.kuvvet); } else { const K = (x, a) => [x - a * Math.sin(k * x - PI2 * t), Y - a * Math.cos(k * x - PI2 * t)]; kalem(ctx, Array.from({ length: 47 }, (_, i) => K(90 + 10 * i, 18)), TC.hiz, 3.6); disk(ctx, ...K(320, 18), 9, TC.kuvvet); } };
 const lam = (s) => s.D / (s.n - 1);

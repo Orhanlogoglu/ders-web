@@ -58,6 +58,9 @@ export const yaz = (ctx, metin, x, y, sec = {}) => duzYaz(ctx, metin, x, y, { ..
 /** sec.kart = { iyi, cozum, yildiz, dugme, bas }: tam ekranda yazı yerine sonuç kartı açılır (bas: karttaki düğmenin işi). */
 export const ustYaz = (ctx, metin, x, y, sec = {}) => { if (ctx.canvas?.dataset?.zeminsiz && sec.kart) ctx.canvas.sonucKarti = { baslik: metin, ...sec.kart }; else if (ctx.canvas?.dataset?.zeminsiz) ctx.canvas.ustYazi = { metin, renk: sec.renk ?? TC.cizgi }; else yaz(ctx, metin, x, y, sec); };
 
+/** Tam ekran oyunda kısa "Burayı sürükle" balonunun göstereceği yer (duzen.js okur; bir karede ilk çağrı geçerli). */
+export function ipucuYeri(ctx, x, y, metin = "Burayı sürükle") { const c = ctx.canvas; if (!c?.dataset?.zeminsiz || c.ipucuYeri) return; const m = ctx.getTransform(); c.ipucuYeri = { x: (m.a * x + m.c * y + m.e) / c.width, y: (m.b * x + m.d * y + m.f) / c.height, metin }; }
+
 /** Hızlanıp yavaşlayan yumuşak geçiş (beşinci derece; uçlarda hız ve ivme sıfır). */
 export const akici = (t) => { t = sinirla(t); return t * t * t * (t * (6 * t - 15) + 10); };
 /** a–b aralığının akıcı ilerlemesi. */

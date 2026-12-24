@@ -1,6 +1,6 @@
 // "Etki ve tepki" oyunu (11. sınıf, Newton'ın Hareket Yasaları; web'e özel, 2026-12-23): çifti bulma, tepki kuvvetini çizme, yayla itilen arabalar.
 // Yay iki arabaya da eşit büyüklükte, zıt yönde F uygular; a = F/m. Yayın kuvveti verilidir ya da öteki arabadan bulunur.
-import { TC, kalem, ok, etiket, yaz, alfaRenk, kutu, tebesirCiz, disk } from "../anim/teknikCizim.js";
+import { TC, kalem, ok, etiket, yaz, alfaRenk, kutu, tebesirCiz, disk, ipucuYeri } from "../anim/teknikCizim.js";
 import { oyunYap, tutamak, say, nb, adimla } from "./oyunCati.js";
 import { otur } from "./coulombGame.js";
 
@@ -20,7 +20,7 @@ export const { ayarlar, formuller, aciklama, isaretci, okumalar, ciz } = oyunYap
       surukle(y, px, py) { const i = [0, 1, 2].find((q) => { const r = KART(q); return px >= r.x && px <= r.x + r.w && py >= r.y - 4 && py <= r.y + r.h + 4; }); return i ?? y.q; }, sure: () => 1, iyi: (y) => y.q === y.s.d, fark: (y) => (y.q < 0 ? "Önce bir kart seç" : "Tepki bu değil"),
       sahne(ctx, w, y, u, o) {
         const s = y.s, p = o.hazir ? 0 : Math.min(u / 0.8, 1); for (const [x, ad, r] of [[170, s.e[0], TC.kuvvet], [470, s.e[1], TC.konum]]) { kutu(ctx, x - 62, 62, 124, 54, { renk: r, dolgu: alfaRenk(r, 0.22), r: 10 }); yaz(ctx, ad, x, 89, { ag: 700, capa: "center" }); } ok(ctx, 238, 78, 402, 78, TC.kuvvet, 4.4); if (p > 0.03) ok(ctx, 402, 102, 402 - 164 * p, 102, TC.konum, 4.4);
-        etiket(ctx, s.m, 320, 144, TC.kuvvet); s.k.forEach((m, i) => { const r = KART(i), sec = y.q === i, dg = o.bitti && i === s.d, c = dg ? TC.konum : sec ? (o.bitti ? TC.ivme : TC.hiz) : TC.cizgi; kutu(ctx, r.x, r.y, r.w, r.h, { renk: c, dolgu: alfaRenk(c, sec || dg ? 0.38 : 0.1), kal: sec || dg ? 3 : 1.6, r: 8 }); yaz(ctx, m, r.x + r.w / 2, r.y + 20, { ag: 700, capa: "center" }); }); return [320, KART(s.d).y + 22];
+        etiket(ctx, s.m, 320, 144, TC.kuvvet); if (o.hazir) ipucuYeri(ctx, KART(1).x + 340, KART(1).y + 20, "Birine dokun"); s.k.forEach((m, i) => { const r = KART(i), sec = y.q === i, dg = o.bitti && i === s.d, c = dg ? TC.konum : sec ? (o.bitti ? TC.ivme : TC.hiz) : TC.cizgi; kutu(ctx, r.x, r.y, r.w, r.h, { renk: c, dolgu: alfaRenk(c, sec || dg ? 0.38 : 0.1), kal: sec || dg ? 3 : 1.6, r: 8 }); yaz(ctx, m, r.x + r.w / 2, r.y + 20, { ag: 700, capa: "center" }); }); return [320, KART(s.d).y + 22];
       },
       okuma: (y, b) => [{ ad: "Etki", deger: `${y.s.e[0]} → ${y.s.e[1]}`, birim: "" }, { ad: "Tepki", deger: b ? `${y.s.e[1]} → ${y.s.e[0]}` : "?", birim: "" }] },
     { ad: "Tepkiyi çiz", sayilar: [{ mA: 60, aA: 2, mB: 30 }, { mA: 40, aA: 3, mB: 80 }, { mA: 20, aA: 4, mB: 40 }, { mA: 50, aA: 2, mB: 50 }, { mA: 80, aA: 2, mB: 20 }].map((s) => ({ ...s, F: s.mA * s.aA })), gorev: (s) => `Yay A'yı ${nb(s.aA, "m/s²")} ile hızlandırıyor. B'ye etki eden kuvveti çiz.`, dugme: "BIRAK", basari: "Eşit büyüklükte, zıt yönde!", kart: [14, 60, 330],

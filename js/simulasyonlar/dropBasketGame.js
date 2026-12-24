@@ -2,7 +2,7 @@
 // yüksekliği (1) ya da ilk hızı (2) hesaplayıp sürükler. Bölüm 3–5 "sepete düşür": sepetli araba sabit hızla balkonun altına gelir.
 // Öğrenci düşme süresini hesaplar ve bayrağı sürükler: araba bayrağa gelince top bırakılır (ya da atılır). Tutmazsa yeni sayılar gelir.
 // "Serbest" bölümü eski freeFall simülasyonunun ayarlarını taşır: yükseklik, ilk hız, kütle, gök cismi; hız–zaman grafiği eş zamanlı.
-import { TC, tebesirCiz, tebesir, zemin, kalem, ok, top, etiket, yaz, ustYaz, saydam, alfaRenk, sinirla, akici, olcuDusey } from "../anim/teknikCizim.js";
+import { TC, tebesirCiz, tebesir, zemin, kalem, ok, top, etiket, yaz, ustYaz, saydam, alfaRenk, sinirla, akici, olcuDusey, ipucuYeri } from "../anim/teknikCizim.js";
 import { taraliBlok } from "./targetShotGame.js";
 import { oyunKur, dene, yildizlar, oyunKartlari, dugme, icinde } from "./oyunOrtak.js";
 
@@ -142,6 +142,7 @@ function sureCiz(ctx, w, durum, y, simdi, az) {
   taraliBlok(ctx, 14, by + 9, 90, Y0 - by - 9); ctx.beginPath(); ctx.rect(104, by + 9, XS - 14 - 104, 7); ctx.fillStyle = TC.kart; ctx.fill(); tebesirCiz(ctx, TC.cizgi, 2);
   olcuDusey(ctx, 165, by + 17, Y0, TC.konum); etiket(ctx, nb(k.h, "m"), 165, (by + Y0) / 2 + 12, TC.konum);
   topCiz(ctx, k, t, XS, PX, taban, y.asama === "ucus", 0.5);
+  if (hazir) ipucuYeri(ctx, XS + (hTuru ? 14 : 0), by + (hTuru ? 0 : k.v0 * VPX));
   if (hazir && hTuru) for (const q of [-1, 1]) ok(ctx, XS + 24, by + q * (6 + nefes), XS + 24, by + q * (28 + nefes), TC.konum, 2.4);
   if (hazir && !hTuru) {
     const uy = by + k.v0 * VPX; if (k.v0) ok(ctx, XS, by, XS, uy, TC.hiz, 4);
@@ -178,6 +179,7 @@ function oyunCiz(ctx, w, durum, y, simdi, az) {
   // Bayrak ve araba
   const bx = ex(y.bayrak), nefes = az || !hazir ? 0 : 1.5 * Math.sin(simdi / 350);
   bayrak(ctx, bx, y.tutuyor || (t > 0 && t >= tv));
+  if (hazir) ipucuYeri(ctx, bx + 24, YER - 54);
   if (hazir) for (const k of [-1, 1]) ok(ctx, bx + (k < 0 ? -34 : 8), YER - 88 - nefes, bx + (k < 0 ? -54 : 28), YER - 88 - nefes, alfaRenk(TC.konum, 0.75), 2);
   etiket(ctx, nb(y.bayrak, "m"), bx, YER + 20, TC.konum);
   if (bitti && !iyi) { const X = ex(uzaklik(s)); kalem(ctx, [[X, YER], [X, YER - 60]], TC.ivme, 2.4, { kesik: [5, 4] }); if (Math.abs(uzaklik(s) - y.bayrak) > 4.5) etiket(ctx, nb(uzaklik(s), "m"), X, YER + 20, TC.ivme); }

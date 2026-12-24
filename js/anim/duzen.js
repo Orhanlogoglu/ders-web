@@ -48,6 +48,21 @@ export function dengeliDuzen(kok, konuId) {
         kart.innerHTML = `${v.yildiz ? `<div class="oyun-kart-yildiz" aria-label="${v.yildiz} yıldız">${"★".repeat(v.yildiz)}<i>${"★".repeat(3 - v.yildiz)}</i></div>` : ""}<strong>${satirIci(v.baslik)}</strong><p>${satirIci(v.cozum ?? "")}</p><div class="oyun-kart-dugmeler"><button type="button" data-is="kapat">Çizime bak</button><button type="button" class="ana" data-is="bas">${v.dugme}</button></div>`;
         kart.hidden = false; kart.querySelector(".ana").focus({ preventScroll: true });
       };
+      // Kısa yardım: her bölümün başında tutamağın yanında 5 saniye "Burayı sürükle"; çizime dokununca hemen kapanır.
+      const balon = document.createElement("div"); balon.className = "oyun-balon"; balon.hidden = true; balon.setAttribute("role", "status"); sahne.append(balon);
+      let balonBolum = -1, balonBas = 0, balonBitti = false;
+      tuval.addEventListener("pointerdown", () => { balonBitti = true; balon.hidden = true; });
+      const balonIzle = (bolum) => {
+        const yer = tuval.ipucuYeri; tuval.ipucuYeri = null;
+        if (bolum !== balonBolum) { balonBolum = bolum; balonBas = 0; balonBitti = false; }
+        if (balonBitti || !yer) { balon.hidden = true; return; }
+        if (!balonBas) balonBas = performance.now();
+        if (performance.now() - balonBas > 5000) { balonBitti = true; balon.hidden = true; return; }
+        if (balon.textContent !== yer.metin) balon.textContent = yer.metin;
+        balon.hidden = false;
+        const g = tuval.offsetWidth, sol = yer.x > 0.6, pay = g * 0.036; balon.classList.toggle("sol", sol);
+        balon.style.left = `${tuval.offsetLeft + g * yer.x + (sol ? -pay - balon.offsetWidth : pay)}px`; balon.style.top = `${tuval.offsetTop + tuval.offsetHeight * yer.y}px`;
+      };
       let secili = -1, yazi = "";
       const izle = () => {
         if (!kap.isConnected) return;
@@ -55,7 +70,7 @@ export function dengeliDuzen(kok, konuId) {
         if (L.length && serit.children.length !== L.length) { serit.innerHTML = L.map((b, i) => `<button type="button" data-i="${i}">${b.innerHTML}</button>`).join(""); secili = -1; yerlestir(); }
         const s = L.findIndex((b) => b.classList.contains("secili"));
         if (s >= 0 && s !== secili) { secili = s; [...serit.children].forEach((b, i) => { b.classList.toggle("secili", i === s); b.setAttribute("aria-pressed", String(i === s)); }); const b = serit.children[s]; serit.scrollTo({ left: b.offsetLeft - (serit.clientWidth - b.offsetWidth) / 2, behavior: "smooth" }); }
-        const v = tuval.sonucKarti; tuval.sonucKarti = null; kartIzle(v);
+        const v = tuval.sonucKarti; tuval.sonucKarti = null; kartIzle(v); balonIzle(s);
         const u = tuval.ustYazi ?? (v && kapali ? { metin: v.baslik, renk: v.iyi ? "#FFE27A" : "#FFB067" } : null), m = u ? u.metin : ""; tuval.ustYazi = null;
         if (!kart.hidden) tuval.dataset.kartAcik = "1"; else delete tuval.dataset.kartAcik;
         if (m !== yazi) { yazi = m; sonuc.innerHTML = satirIci(m); sonuc.style.color = u?.renk ?? ""; }

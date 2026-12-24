@@ -3,7 +3,7 @@
 // bölüm = { ad, sayilar: [s…], gorev, ipucu(s), cozum(s), ilk(s), surukle(y,px,py) → tahmin, sure(y) → oynatma süresi (sn), iyi(y), fark(y), basari,
 //           sahne(ctx, w, y, u, o), okuma(y, bitti), dugme, kart: [x, y, w] }   u: geçen oynatma süresi; o: {hazir, ucus, bitti, iyi, az, nefes}
 // serbest = { ad, ayarlar, sahne(ctx, w, deger, saniye, az), okuma(deger) } (isteğe bağlı son bölüm)
-import { TC, tebesirCiz, zemin, yaz, ustYaz, alfaRenk, sinirla, akici } from "../anim/teknikCizim.js";
+import { TC, tebesirCiz, zemin, yaz, ustYaz, ipucuYeri, alfaRenk, sinirla, akici } from "../anim/teknikCizim.js";
 import { oyunKur, dene, yildizlar, oyunKartlari, dugme, icinde } from "./oyunOrtak.js";
 
 export const NS = "\u202f";
@@ -72,4 +72,4 @@ export function oyunYap({ ad, bolumler, formuller, serbest }) {
 }
 
 /** Sürüklenecek ok ucu / nokta. */
-export function tutamak(ctx, x, y, nefes, renk) { ctx.beginPath(); ctx.arc(x, y, 13 + nefes, 0, 7); ctx.fillStyle = alfaRenk(renk, 0.22); ctx.fill(); tebesirCiz(ctx, renk, 1.6); }
+export function tutamak(ctx, x, y, nefes, renk) { ipucuYeri(ctx, x, y); ctx.beginPath(); ctx.arc(x, y, 13 + nefes, 0, 7); ctx.fillStyle = alfaRenk(renk, 0.22); ctx.fill(); tebesirCiz(ctx, renk, 1.6); }

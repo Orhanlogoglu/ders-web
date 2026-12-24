@@ -1,6 +1,6 @@
 // "Topu hedefe ulaştır" oyunu (11. sınıf, İki Boyutta Sabit İvmeli Hareket; web'e özel, 2026-12-23).
 // Hız okunun ucu sürüklenir, önce hesap yapılır, sonra GÖNDER'e basılır; iz kalır, hedef kaçarsa sapma söylenir. Teknik çizim stili.
-import { TC, tebesirCiz, zemin, kalem, ok, top, etiket, yaz, ustYaz, saydam, alfaRenk, olc, sinirla, akici } from "../anim/teknikCizim.js";
+import { TC, tebesirCiz, zemin, kalem, ok, top, etiket, yaz, ustYaz, saydam, alfaRenk, olc, sinirla, akici, ipucuYeri } from "../anim/teknikCizim.js";
 
 export const G = 10, NS = "\u202f";
 const HAZIR = { 0: [0, 1], 30: [0.5, Math.sqrt(3) / 2], 37: [0.6, 0.8], 45: [Math.SQRT1_2, Math.SQRT1_2], 53: [0.8, 0.6], 60: [Math.sqrt(3) / 2, 0.5], 90: [1, 0] };
@@ -174,7 +174,7 @@ export function ciz(ctx, w, h, durum) {
       ctx.beginPath(); ctx.arc(ox, oy, 30, Math.min(0, -y.aci * Math.PI / 180), Math.max(0, -y.aci * Math.PI / 180)); tebesirCiz(ctx, TC.cizgi, 1.5);
     }
     ok(ctx, ox, oy, ux, uy, TC.hiz, 4);
-    if (!y.bitti) { ctx.beginPath(); ctx.arc(ux, uy, 12 + (y.tutuyor ? 3 : nefes), 0, 7); ctx.fillStyle = alfaRenk(TC.hiz, 0.22); ctx.fill(); tebesirCiz(ctx, TC.hiz, 1.6); }
+    if (!y.bitti) { ipucuYeri(ctx, ux, uy); ctx.beginPath(); ctx.arc(ux, uy, 12 + (y.tutuyor ? 3 : nefes), 0, 7); ctx.fillStyle = alfaRenk(TC.hiz, 0.22); ctx.fill(); tebesirCiz(ctx, TC.hiz, 1.6); }
     etiket(ctx, b.kilit === "aci" ? nb(y.v, "m/s") : `${nb(y.v, "m/s")}, ${say(y.aci, 0)}°`, ux + 20, uy - 16, TC.hiz, "leading");
     top(ctx, ox, oy, 8.5, 1);
   } else {

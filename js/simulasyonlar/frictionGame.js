@@ -1,6 +1,6 @@
 // "Sürtünmeyi hesapla" oyunu (11. sınıf, Sürtünme Kuvveti; web'e özel, 2026-12-23): kayan sandığın hızı ve durma yeri, en büyük
 // statik sürtünme, sabit hızla çekme, kamyonette kaymayan koli. g = 10 m/s², hava direnci yok.
-import { TC, tebesirCiz, tebesir, kalem, ok, etiket, kutu, saydam, alfaRenk } from "../anim/teknikCizim.js";
+import { TC, tebesirCiz, tebesir, kalem, ok, etiket, kutu, saydam, alfaRenk, ipucuYeri } from "../anim/teknikCizim.js";
 import { oyunYap, tutamak, say, nb, adimla } from "./oyunCati.js";
 
 const G = 10, Y0 = 316, PX = 16, X0 = 74;
@@ -56,7 +56,7 @@ export const { ayarlar, formuller, aciklama, isaretci, okumalar, ciz } = oyunYap
       fark: (y) => { const f = durma(y.s.v, y.s.mu) - y.q; return `Bayrağın ${nb(Math.abs(f), "m", 1)} ${f > 0 ? "ilerisinde" : "gerisinde"}`; },
       sahne(ctx, w, y, u, o) {
         yer(ctx, w); kosul(ctx, mu(y.s)); bayrak(ctx, ex(y.q), nb(y.q, "m")); kayma(ctx, y.s.v, y.s.mu, u);
-        if (o.hazir) { const x = ex(0) + 4 + y.s.v * 9; ok(ctx, ex(0) + 4, Y0 - 18, x, Y0 - 18, TC.hiz, 4); etiket(ctx, nb(y.s.v, "m/s"), X0 - 30, Y0 - 56, TC.hiz, "leading"); for (const k of [-1, 1]) ok(ctx, ex(y.q) + k * 34, Y0 - 104, ex(y.q) + k * (54 + o.nefes), Y0 - 104, alfaRenk(TC.konum, 0.75), 2); }
+        if (o.hazir) { ipucuYeri(ctx, ex(y.q) + 26, Y0 - 50); const x = ex(0) + 4 + y.s.v * 9; ok(ctx, ex(0) + 4, Y0 - 18, x, Y0 - 18, TC.hiz, 4); etiket(ctx, nb(y.s.v, "m/s"), X0 - 30, Y0 - 56, TC.hiz, "leading"); for (const k of [-1, 1]) ok(ctx, ex(y.q) + k * 34, Y0 - 104, ex(y.q) + k * (54 + o.nefes), Y0 - 104, alfaRenk(TC.konum, 0.75), 2); }
         return [ex(y.q), Y0 - 18];
       },
       okuma: (y, b) => [{ ad: "İlk hız *v*", deger: say(y.s.v), birim: "m/s" }, { ad: "*k*ₖ", deger: say(y.s.mu), birim: "" }, { ad: "Durma yolu", deger: b ? say(durma(y.s.v, y.s.mu), 1) : "?", birim: "m" }] },

@@ -1,7 +1,7 @@
 // "Nereye düşecek?" oyunu (11. sınıf, İki Boyutta Sabit İvmeli Hareket; web'e özel, 2026-12-23).
 // targetShotGame'in tersi: atış bellidir; öğrenci hesaplayıp sepeti düşme noktasına (iki topta halkayı buluşma noktasına) sürükler.
 // Tutmazsa yol ve doğru nokta görünür, sonraki deneme yeni sayılarla kurulur. Teknik çizim stili.
-import { TC, tebesirCiz, zemin, kalem, ok, top, etiket, yaz, ustYaz, saydam, alfaRenk, sinirla, akici } from "../anim/teknikCizim.js";
+import { TC, tebesirCiz, zemin, kalem, ok, top, etiket, yaz, ustYaz, saydam, alfaRenk, sinirla, akici, ipucuYeri } from "../anim/teknikCizim.js";
 import { G, NS, sc, konum, ucus, ex, ey, taraliBlok } from "./targetShotGame.js";
 import { oyunKur, dene, yildizlar, oyunKartlari } from "./oyunOrtak.js";
 
@@ -145,7 +145,7 @@ export function ciz(ctx, w, h, durum) {
     if (!bitti) { kalem(ctx, [[X, Y], [X, Y0]], alfaRenk(TC.konum, 0.5), 1.2, { kesik: [5, 5] }); etiket(ctx, `${nb(tx, "m")}; ${nb(y.tahmin.y, "m")}`, X, Y - 28, TC.konum); }
     ctx.beginPath(); ctx.arc(X, Y, ex(PAY) - ex(0) + nefes, 0, 7); ctx.fillStyle = alfaRenk(TC.konum, 0.16); ctx.fill(); tebesirCiz(ctx, TC.konum, 2.4);
   } else { sepet(ctx, tx, y.tutuyor || iyi); if (!bitti || iyi || Math.abs(tx - y.son.x) > 5) etiket(ctx, nb(tx, "m"), ex(tx), Y0 + 21, TC.konum); }
-  if (y.asama === "hazir") { const X = ex(tx), Y = s.d ? ey(y.tahmin.y) : Y0 - 42 - nefes; for (const k of [-1, 1]) ok(ctx, X + k * 18, Y, X + k * 40, Y, alfaRenk(TC.konum, 0.75), 2); }
+  if (y.asama === "hazir") { const X = ex(tx), Y = s.d ? ey(y.tahmin.y) : Y0 - 42 - nefes; ipucuYeri(ctx, X + 24, s.d ? Y : Y0 - 14); for (const k of [-1, 1]) ok(ctx, X + k * 18, Y, X + k * 40, Y, alfaRenk(TC.konum, 0.75), 2); }
   if (bitti && !iyi) { arti(ctx, ex(y.son.x), ey(y.son.y), TC.ivme); if (!s.d) etiket(ctx, nb(y.son.x, "m"), ex(y.son.x), Y0 + 21, TC.ivme); }
   // Toplar ve hız okları
   for (const iki of s.d ? [false, true] : [false]) {
