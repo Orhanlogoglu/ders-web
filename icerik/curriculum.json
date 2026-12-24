@@ -1855,27 +1855,27 @@
             {
               "id": "g12-enerji-yay-sabiti",
               "title": "Yay Sabiti",
-              "status": "pending"
+              "status": "draft"
             },
             {
               "id": "g12-enerji-yayin-esneklik-potansiyel",
               "title": "Yayın Esneklik Potansiyel Enerjisi",
-              "status": "pending"
+              "status": "draft"
             },
             {
               "id": "g12-enerji-surtunme-kuvvetinin-yaptigi-is",
               "title": "Sürtünme Kuvvetinin Yaptığı İş",
-              "status": "pending"
+              "status": "draft"
             },
             {
               "id": "g12-enerji-enerjinin-korunumu",
               "title": "Enerjinin Korunumu",
-              "status": "pending"
+              "status": "draft"
             },
             {
               "id": "g12-enerji-verim",
               "title": "Verim",
-              "status": "pending"
+              "status": "draft"
             }
           ]
         },

@@ -1,0 +1,195 @@
+{
+  "konu": "g12-enerji-yayin-esneklik-potansiyel",
+  "sorular": [
+    {
+      "id": "g12-enerji-yayin-esneklik-potansiyel-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:yayda-depolanan-enerji"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.12.2.3"
+      ],
+      "verified": true,
+      "stem": "Yay sabiti 250 N/m olan bir yay 0,2 m geriliyor. (a) Yayı bu konumda tutan kuvveti bulun. (b) Depolanan enerjiyi bulun. (c) Enerjiyi *F*·*x* ile hesaplayan bir öğrencinin yanlışını açıklayın.",
+      "ornekYanit": "(a) *F* = 250 · 0,2 = 50 N. (b) *E* = ½ · 250 · 0,2² = 5 J. (c) Kuvvet germe boyunca sabit değildir, 0'dan 50 N'a artar; ortalama kuvvet 25 N'dur. Bu yüzden iş *F*·*x* değil ½·*F*·*x*'tir.",
+      "puanlama": [
+        {
+          "olcut": "Kuvveti 50 N bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Enerjiyi 5 J bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Kuvvetin değiştiğini, ortalamasının alınacağını açıklar.",
+          "puan": 2
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "0.5*250*0.2**2",
+        "expected": 5
+      }
+    },
+    {
+      "id": "g12-enerji-yayin-esneklik-potansiyel-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:enerjinin-aktarilmasi"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.12.2.3"
+      ],
+      "verified": true,
+      "stem": "Sürtünmesiz yatay düzlemde yay sabiti 900 N/m olan yay 0,2 m sıkıştırılıp 1 kg'lık bloğu itiyor; blok sonra sürtünmesiz bir rampaya çıkıyor. (*g* = 10 m/s²) (a) Yaydaki enerjiyi, (b) bloğun yaydan ayrılma hızını, (c) rampada çıkacağı en büyük yüksekliği bulun.",
+      "ornekYanit": "(a) ½ · 900 · 0,04 = 18 J. (b) 18 = ½ · 1 · *v*², *v* = 6 m/s. (c) 18 = 1 · 10 · *h*, *h* = 1,8 m.",
+      "puanlama": [
+        {
+          "olcut": "Enerjiyi 18 J bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Hızı 6 m/s bulur.",
+          "puan": 2
+        },
+        {
+          "olcut": "Yüksekliği 1,8 m bulur.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "0.5*900*0.2**2/10",
+        "expected": 1.8
+      }
+    },
+    {
+      "id": "g12-enerji-yayin-esneklik-potansiyel-au3",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:enerjinin-aktarilmasi"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.12.2.3"
+      ],
+      "verified": true,
+      "stem": "Trambolinde zıplayan bir çocuğun en üst noktadan en alt noktaya kadar enerji dönüşümlerini sırasıyla yazın. Çocuğun her sıçrayışta aynı yüksekliğe çıkabilmesi için neden bacaklarıyla itmesi gerektiğini açıklayın.",
+      "ornekYanit": "En üstte enerji çekim potansiyelidir; düşerken kinetiğe, trambolin gerilirken esneklik potansiyel enerjisine dönüşür. En altta kinetik enerji sıfırdır. Her sıçrayışta enerjinin bir kısmı ısıya ve sese dönüşür; çocuk kaslarıyla iş yaparak bu eksilmeyi tamamlar.",
+      "puanlama": [
+        {
+          "olcut": "Çekim, kinetik ve esneklik sırasını yazar.",
+          "puan": 2
+        },
+        {
+          "olcut": "Isıya ve sese dönüşümü belirtir.",
+          "puan": 1
+        },
+        {
+          "olcut": "Çocuğun iş yaparak enerji eklediğini yazar.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g12-enerji-yayin-esneklik-potansiyel-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g12-enerji-yayin-esneklik-potansiyel-dy1",
+        "alt:yayda-depolanan-enerji"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.12.2.3"
+      ],
+      "verified": true,
+      "story": "Bir yay doğal boyundan yavaşça geriliyor. Germe sırasında uygulanan kuvvet ve uzanım ölçülüyor; esneklik sınırı aşılmıyor.",
+      "ifadeler": [
+        {
+          "ifade": "Yayı germek için yapılan iş yayda enerji olarak depolanır.",
+          "dogru": true,
+          "gerekce": "Yavaş germede yapılan iş esneklik potansiyel enerjisine dönüşür."
+        },
+        {
+          "ifade": "Uzanım yarıya indirilirse depolanan enerji yarıya iner.",
+          "dogru": false,
+          "gerekce": "Enerji uzanımın karesiyle orantılıdır; dörtte birine iner."
+        },
+        {
+          "ifade": "Kuvvet–uzanım grafiğinin altındaki alan depolanan enerjiyi verir.",
+          "dogru": true,
+          "gerekce": "Alan, değişen kuvvetin yaptığı iştir."
+        }
+      ]
+    },
+    {
+      "id": "g12-enerji-yayin-esneklik-potansiyel-dy2",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g12-enerji-yayin-esneklik-potansiyel-dy2",
+        "alt:enerjinin-aktarilmasi"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.12.2.3"
+      ],
+      "verified": true,
+      "story": "Sürtünmesiz yatay düzlemde sıkıştırılmış bir yay, önündeki bloğu itiyor. Blok, yay doğal boyuna gelince yaydan ayrılıyor.",
+      "ifadeler": [
+        {
+          "ifade": "Bloğun hızı yay doğal boyuna geldiğinde en büyüktür.",
+          "dogru": true,
+          "gerekce": "Bu anda yaydaki enerjinin tamamı aktarılmıştır."
+        },
+        {
+          "ifade": "Sıkışma 2 katına çıkarılırsa bloğun hızı 4 katına çıkar.",
+          "dogru": false,
+          "gerekce": "Enerji 4, hız 2 katına çıkar."
+        },
+        {
+          "ifade": "Daha büyük kütleli blok aynı sıkışmayla daha yavaş ayrılır.",
+          "dogru": true,
+          "gerekce": "Enerji aynıdır; kütle büyükse hız küçüktür."
+        }
+      ]
+    },
+    {
+      "id": "g12-enerji-yayin-esneklik-potansiyel-dy3",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g12-enerji-yayin-esneklik-potansiyel-dy3",
+        "alt:yayda-depolanan-enerji"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.12.2.3"
+      ],
+      "verified": true,
+      "story": "K ve L yayları eşit miktarda sıkıştırılıyor. K yayının yay sabiti L'ninkinin 3 katıdır. Yayların önünde birer cisim duruyor.",
+      "ifadeler": [
+        {
+          "ifade": "K yayında depolanan enerji L'dekinin 3 katıdır.",
+          "dogru": true,
+          "gerekce": "Uzanım eşitken enerji *k* ile doğru orantılıdır."
+        },
+        {
+          "ifade": "K yayını bu konumda tutan kuvvet daha küçüktür.",
+          "dogru": false,
+          "gerekce": "*F* = *k*·*x*; K için kuvvet 3 kattır."
+        },
+        {
+          "ifade": "İki yay da gevşerken önlerindeki cisme iş yapar.",
+          "dogru": true,
+          "gerekce": "Depolanan enerji cisme aktarılır."
+        }
+      ]
+    }
+  ]
+}

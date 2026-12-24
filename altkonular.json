@@ -1690,5 +1690,93 @@
       "ilkSlayt": 9,
       "sonSlayt": 15
     }
+  ],
+  "g12-enerji-yay-sabiti": [
+    {
+      "alt": "hooke-yasasi",
+      "ad": "Hooke yasası ve yay sabiti",
+      "ilkSlayt": 0,
+      "sonSlayt": 4
+    },
+    {
+      "alt": "yayin-kuvveti",
+      "ad": "Yayın kuvveti ve kullanımı",
+      "ilkSlayt": 5,
+      "sonSlayt": 7
+    },
+    {
+      "alt": "yaylarin-baglanmasi",
+      "ad": "Yayların bağlanması, oyun ve özet",
+      "ilkSlayt": 8,
+      "sonSlayt": 12
+    }
+  ],
+  "g12-enerji-yayin-esneklik-potansiyel": [
+    {
+      "alt": "yayda-depolanan-enerji",
+      "ad": "Yayda depolanan enerji",
+      "ilkSlayt": 0,
+      "sonSlayt": 4
+    },
+    {
+      "alt": "enerjinin-aktarilmasi",
+      "ad": "Yay enerjisinin dönüşümü, oyun ve özet",
+      "ilkSlayt": 5,
+      "sonSlayt": 10
+    }
+  ],
+  "g12-enerji-surtunme-kuvvetinin-yaptigi-is": [
+    {
+      "alt": "surtunmenin-isi",
+      "ad": "Sürtünmenin yaptığı iş",
+      "ilkSlayt": 0,
+      "sonSlayt": 5
+    },
+    {
+      "alt": "gunluk-hayatta-surtunme",
+      "ad": "Eğik düzlem, yol ve lastikler",
+      "ilkSlayt": 6,
+      "sonSlayt": 10
+    },
+    {
+      "alt": "surtunme-oyun-ozet",
+      "ad": "Oyun ve özet",
+      "ilkSlayt": 11,
+      "sonSlayt": 12
+    }
+  ],
+  "g12-enerji-enerjinin-korunumu": [
+    {
+      "alt": "mekanik-enerjinin-korunumu",
+      "ad": "Rampada ve rayda enerji",
+      "ilkSlayt": 0,
+      "sonSlayt": 5
+    },
+    {
+      "alt": "enerji-donusumleri",
+      "ad": "Enerji dönüşümleri, oyun ve özet",
+      "ilkSlayt": 6,
+      "sonSlayt": 10
+    }
+  ],
+  "g12-enerji-verim": [
+    {
+      "alt": "verim-kavrami",
+      "ad": "Verim nedir?",
+      "ilkSlayt": 0,
+      "sonSlayt": 5
+    },
+    {
+      "alt": "verimin-hesaplanmasi",
+      "ad": "Makineler ve araçlar",
+      "ilkSlayt": 6,
+      "sonSlayt": 9
+    },
+    {
+      "alt": "verim-oyun-ozet",
+      "ad": "Oyun ve özet",
+      "ilkSlayt": 10,
+      "sonSlayt": 11
+    }
   ]
 }

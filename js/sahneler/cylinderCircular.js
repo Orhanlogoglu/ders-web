@@ -2,11 +2,11 @@
 // (çamaşır makinesi kazanı, ölüm kuyusu). Yalnızca web (Swift karşılığı yok).
 // Yön ve ifade kuralları (elle doğrulandı; üstten görünüşte çember SYT, x sağ, y aşağı):
 //  * Cisim duvara yaslı ve duvarla birlikte döner: merkezcil kuvveti duvarın normal kuvveti N sağlar (merkeze doğru): N = m·v²/r = m·ω²·r.
-//  * Düşey: ağırlık m·g aşağı; duvar boyunca statik sürtünme f yukarı; cisim düşmez ⇒ f = m·g.  f ≤ μ·N.
-//  * Düşmemek için: m·g ≤ μ·N = μ·m·ω²·r  ⇒  ω² ≥ g / (μ·r)  ⇒  ω ≥ √(g / (μ·r));  kütle m sadeleşir (m'den bağımsız).
+//  * Düşey: ağırlık m·g aşağı; duvar boyunca statik sürtünme f yukarı; cisim düşmez ⇒ f = m·g.  f ≤ k·N.
+//  * Düşmemek için: m·g ≤ k·N = k·m·ω²·r  ⇒  ω² ≥ g / (k·r)  ⇒  ω ≥ √(g / (k·r));  kütle m sadeleşir (m'den bağımsız).
 //  * Yandan görünüş: izleyici güneyde. Doğu duvarındaki cisim kuzeye gider (üstten görünüşte yukarı) = sayfanın İÇİNE (⊗).
 //    Ön (güney) yay doğuya gider; bu yüzden eğik çember okunun alt (ön) yayı sağa bakar.
-//  * ω yetersizse μ·N < m·g: statik sürtünme sınırı aşılır, cisim aşağı kayar (kinetik sürtünme ≈ μ·N < m·g, hâlâ yukarı).
+//  * ω yetersizse k·N < m·g: statik sürtünme sınırı aşılır, cisim aşağı kayar (kinetik sürtünme ≈ k·N < m·g, hâlâ yukarı).
 import { RENK, yazi, alfaRenk, pencere, yumusat, kesikli, yuvarlakDikdortgen } from "../anim/cizim.js";
 import { RENKLER, konum as konumDaire, hizYonu, merkezYonu, etk, satir, okE, okEtiketi, kure, sayfaSimgesi } from "./horizontalCircle.js";
 
@@ -22,16 +22,16 @@ export const fazlar = [
 // ---------- Model (saf işlevler) ----------
 /** Normal kuvvet (merkezcil kuvvet): N = m·ω²·r. */
 export const normal = (m, omega, r) => m * omega * omega * r;
-/** Düşmemek için asgari açısal hız: ω ≥ √(g / (μ·r)). */
+/** Düşmemek için asgari açısal hız: ω ≥ √(g / (k·r)). */
 export const asgariOmega = (g, mu, r) => Math.sqrt(g / (mu * r));
-/** Cisim duvarda kalır mı: μ·N ≥ m·g. */
+/** Cisim duvarda kalır mı: k·N ≥ m·g. */
 export const kalirMi = (m, omega, r, mu, g = 9.8) => mu * normal(m, omega, r) >= m * g;
 const OMEGA = 1.2, D = Math.PI / 180;
 
 // ---------- Çizim ----------
 const AX = 292, DUV_IC = 110;                           // yandan görünüş: eksen ve iç duvarın eksenden uzaklığı
 const DUV_SAG = AX + DUV_IC, DUV_SOL = AX - DUV_IC, UST = 88, ALT = 345;
-const MG = 60, KAPPA = 0.85;                            // m·g oku (px); μ·N çubuk çarpanı (μ·N = KAPPA·N_uzunluk)
+const MG = 60, KAPPA = 0.85;                            // m·g oku (px); k·N çubuk çarpanı (k·N = KAPPA·N_uzunluk)
 
 function silindirYan(ctx, alfa = 1) {
   ctx.save(); ctx.globalAlpha = alfa;
@@ -99,7 +99,7 @@ function bars(ctx, mu, alfa, kaybet) {
   ctx.beginPath(); ctx.moveTo(20, taban); ctx.lineTo(136, taban); ctx.strokeStyle = RENKLER.ink; ctx.lineWidth = 2; ctx.stroke();
   ctx.restore();
   etk(ctx, "m·g", 48, taban + 22, { renk: RENKLER.agirlik, italik: true, alfa });
-  etk(ctx, "μ·N", 106, taban + 22, { renk: RENKLER.surtunme, italik: true, alfa });
+  etk(ctx, "k·N", 106, taban + 22, { renk: RENKLER.surtunme, italik: true, alfa });
 }
 
 function hizliBolum(ctx, kare) {
@@ -112,8 +112,8 @@ function hizliBolum(ctx, kare) {
   okE(ctx, x - 14, y, { x: -1, y: 0 }, Nu, RENKLER.normal, 5, 1); etk(ctx, "N", x - 14 - Nu - 22, y - 4, { renk: RENKLER.normal, italik: true });
   bars(ctx, KAPPA * Nu, f(0, 0.1) + (p > 0.1 ? 0 : 0), false);
   satir(ctx, "*ω* artar: *N* = *m*·*ω*²·*r* artar", 20, 30, { alfa: f(0.1, 0.3) });
-  satir(ctx, "*μ*·*N* ≥ *m*·*g* ⇒ düşmez", 20, 62, { alfa: f(0.55, 0.8), renk: RENKLER.surtunme });
-  satir(ctx, "*ω* ≥ √(*g* / (*μ*·*r*))", 20, 94, { alfa: f(0.8, 1), renk: RENKLER.merkezci });
+  satir(ctx, "*k*·*N* ≥ *m*·*g* ⇒ düşmez", 20, 62, { alfa: f(0.55, 0.8), renk: RENKLER.surtunme });
+  satir(ctx, "*ω* ≥ √(*g* / (*k*·*r*))", 20, 94, { alfa: f(0.8, 1), renk: RENKLER.merkezci });
 }
 
 function kaymaBolum(ctx, kare) {
@@ -128,7 +128,7 @@ function kaymaBolum(ctx, kare) {
   if (ok2 > 0) { ctx.save(); ctx.globalAlpha = ok2; okE(ctx, x + 40, 160, { x: 0, y: 1 }, 40 * f(0.3, 1), RENKLER.hiz, 4, 1); ctx.restore(); etk(ctx, "kayma", x + 90, 180, { renk: RENKLER.hiz, alfa: ok2 }); }
   bars(ctx, KAPPA * Nu, 1, true);
   satir(ctx, "*ω* küçük: *N* küçük", 20, 30, { alfa: f(0, 0.2) });
-  satir(ctx, "*μ*·*N* < *m*·*g*: duvarda kayar", 20, 62, { alfa: f(0.25, 0.5), renk: RENKLER.surtunme });
+  satir(ctx, "*k*·*N* < *m*·*g*: duvarda kayar", 20, 62, { alfa: f(0.25, 0.5), renk: RENKLER.surtunme });
 }
 
 function kutleBolum(ctx, kare) {
@@ -144,8 +144,8 @@ function kutleBolum(ctx, kare) {
     okE(ctx, x - 14, d.y, { x: -1, y: 0 }, 90 * d.k, RENKLER.normal, 4, a);
     etk(ctx, d.ad, x - 14 - 90 * d.k - 34, d.y + (i ? 24 : -22), { alfa: a, kalin: false, renk: RENKLER.ikincil });
   }
-  satir(ctx, "*μ*·*m*·*ω*²·*r* ≥ *m*·*g*: *m* sadeleşir", 20, 30, { alfa: f(0.5, 0.75) });
-  satir(ctx, "*ω* ≥ √(*g* / (*μ*·*r*)): kütleden bağımsız", 20, 62, { alfa: f(0.75, 1), renk: RENKLER.merkezci });
+  satir(ctx, "*k*·*m*·*ω*²·*r* ≥ *m*·*g*: *m* sadeleşir", 20, 30, { alfa: f(0.5, 0.75) });
+  satir(ctx, "*ω* ≥ √(*g* / (*k*·*r*)): kütleden bağımsız", 20, 62, { alfa: f(0.75, 1), renk: RENKLER.merkezci });
 }
 
 function olumBolum(ctx, kare) {

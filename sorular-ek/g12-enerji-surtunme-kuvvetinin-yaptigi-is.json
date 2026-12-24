@@ -1,0 +1,197 @@
+{
+  "konu": "g12-enerji-surtunme-kuvvetinin-yaptigi-is",
+  "sorular": [
+    {
+      "id": "g12-enerji-surtunme-kuvvetinin-yaptigi-is-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:surtunmenin-isi"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.12.2.4"
+      ],
+      "verified": true,
+      "stem": "5 kg kütleli bir valiz yatay zeminde 4 m/s hızla kaymaya başlıyor, 4 m sonra duruyor. (*g* = 10 m/s²) (a) İlk kinetik enerjiyi bulun. (b) Sürtünme kuvvetini bulun. (c) Kinetik sürtünme katsayısını bulun.",
+      "ornekYanit": "(a) ½ · 5 · 16 = 40 J. (b) *f* = 40 / 4 = 10 N. (c) *k* = 10 / 50 = 0,2.",
+      "puanlama": [
+        {
+          "olcut": "Kinetik enerjiyi 40 J bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Sürtünme kuvvetini 10 N bulur.",
+          "puan": 2
+        },
+        {
+          "olcut": "Katsayıyı 0,2 bulur.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "0.5*5*16/4/50",
+        "expected": 0.2
+      }
+    },
+    {
+      "id": "g12-enerji-surtunme-kuvvetinin-yaptigi-is-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:gunluk-hayatta-surtunme"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.12.2.4"
+      ],
+      "verified": true,
+      "stem": "Kuru yolda *k* = 0,8, ıslak yolda *k* = 0,4 olan bir otomobil 20 m/s hızla giderken tekerlekleri kilitleniyor. (*g* = 10 m/s²) (a) Kuru yoldaki durma yolunu bulun. (b) Islak yoldaki durma yolunu bulun. (c) Islak yolda kuru yoldaki kadar kısa mesafede durabilmek için hız en çok kaç m/s olmalıdır?",
+      "ornekYanit": "(a) *d* = 400 / (2 · 8) = 25 m. (b) *d* = 400 / (2 · 4) = 50 m. (c) *v*² = 2 · 4 · 25 = 200; *v* ≈ 14 m/s.",
+      "puanlama": [
+        {
+          "olcut": "Kuru yolda 25 m bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Islak yolda 50 m bulur.",
+          "puan": 1
+        },
+        {
+          "olcut": "Hızı yaklaşık 14 m/s bulur.",
+          "puan": 2
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "(2*4*25)**0.5",
+        "expected": 14.142
+      }
+    },
+    {
+      "id": "g12-enerji-surtunme-kuvvetinin-yaptigi-is-au3",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:surtunmenin-isi"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.12.2.4"
+      ],
+      "verified": true,
+      "stem": "Yatay bir zeminde kutuyu A noktasından B noktasına itmek için iki yol var: 6 m'lik kestirme yol ve 10 m'lik dolambaçlı yol. Sürtünme kuvveti iki yolda da 15 N'dur. Isıya dönüşen enerjileri karşılaştırın; aynı karşılaştırma yer çekiminin işi için yapılsaydı sonuç ne olurdu, açıklayın.",
+      "ornekYanit": "Kestirmede 15 · 6 = 90 J, dolambaçlıda 15 · 10 = 150 J ısıya dönüşür; sürtünmenin işi yola bağlıdır. Yer çekiminin işi yalnızca yükseklik farkına bağlıdır; zemin yatay olduğundan iki yolda da sıfırdır.",
+      "puanlama": [
+        {
+          "olcut": "90 J ve 150 J bulur.",
+          "puan": 2
+        },
+        {
+          "olcut": "Sürtünmenin işinin yola bağlı olduğunu yazar.",
+          "puan": 1
+        },
+        {
+          "olcut": "Yer çekiminin işinin iki yolda da sıfır olduğunu yazar.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "15*10-15*6",
+        "expected": 60
+      }
+    },
+    {
+      "id": "g12-enerji-surtunme-kuvvetinin-yaptigi-is-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g12-enerji-surtunme-kuvvetinin-yaptigi-is-dy1",
+        "alt:surtunmenin-isi"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.12.2.4"
+      ],
+      "verified": true,
+      "story": "Yatay zeminde kayan bir bavul giderek yavaşlayıp duruyor. Hava direnci önemsizdir.",
+      "ifadeler": [
+        {
+          "ifade": "Sürtünme kuvveti bavula negatif iş yapar.",
+          "dogru": true,
+          "gerekce": "Kuvvet hareketin tersi yönündedir."
+        },
+        {
+          "ifade": "Bavulun kaybettiği kinetik enerji, sürtünme kuvveti ile alınan yolun çarpımına eşittir.",
+          "dogru": true,
+          "gerekce": "½·*m*·*v*² = *f*·*d*."
+        },
+        {
+          "ifade": "Bavul durunca bavul, zemin ve havanın toplam enerjisi azalmıştır.",
+          "dogru": false,
+          "gerekce": "Enerji ısıya dönüşmüştür, toplam değişmez."
+        }
+      ]
+    },
+    {
+      "id": "g12-enerji-surtunme-kuvvetinin-yaptigi-is-dy2",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g12-enerji-surtunme-kuvvetinin-yaptigi-is-dy2",
+        "alt:gunluk-hayatta-surtunme"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.12.2.4"
+      ],
+      "verified": true,
+      "story": "Aynı otomobil önce kuru, sonra ıslak yolda aynı hızdan tekerlekleri kilitlenerek duruyor. Islak yolda sürtünme katsayısı daha küçüktür.",
+      "ifadeler": [
+        {
+          "ifade": "Islak yolda durma yolu daha uzundur.",
+          "dogru": true,
+          "gerekce": "Küçük sürtünme aynı enerjiyi ancak uzun yolda ısıya dönüştürür."
+        },
+        {
+          "ifade": "Islak yolda daha az enerji ısıya dönüşür.",
+          "dogru": false,
+          "gerekce": "İlk kinetik enerji aynıdır; tamamı iki durumda da ısıya dönüşür."
+        },
+        {
+          "ifade": "İki yolda da hız yarıya indirilirse durma yolu dörtte birine iner.",
+          "dogru": true,
+          "gerekce": "Durma yolu hızın karesiyle orantılıdır."
+        }
+      ]
+    },
+    {
+      "id": "g12-enerji-surtunme-kuvvetinin-yaptigi-is-dy3",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:g12-enerji-surtunme-kuvvetinin-yaptigi-is-dy3",
+        "alt:gunluk-hayatta-surtunme"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.12.2.4"
+      ],
+      "verified": true,
+      "story": "Aynı sandık önce yatay zeminde, sonra eğik düzlemde kayıyor. İki yüzeyin sürtünme katsayısı eşittir.",
+      "ifadeler": [
+        {
+          "ifade": "Eğik düzlemde sürtünme kuvveti daha küçüktür.",
+          "dogru": true,
+          "gerekce": "Tepki kuvveti *m*·*g*·cos *θ* olur, ağırlıktan küçüktür."
+        },
+        {
+          "ifade": "Eğik düzlemde aşağı kayarken sürtünme kuvveti pozitif iş yapar.",
+          "dogru": false,
+          "gerekce": "Kinetik sürtünme yine harekete terstir, işi negatiftir."
+        },
+        {
+          "ifade": "Eğim açısı arttıkça sürtünme kuvveti azalır.",
+          "dogru": true,
+          "gerekce": "cos *θ* azaldığından tepki kuvveti ve sürtünme azalır."
+        }
+      ]
+    }
+  ]
+}

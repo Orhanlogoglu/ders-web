@@ -266,8 +266,8 @@
       "steps": [
         "Üstten görünüş: duvar cismi merkeze iter. Normal kuvvet merkezcil kuvvettir: *N* = *F*ₘ = *m*·*v*² / *r*.",
         "Yandan: *m*·*g* aşağı, duvar boyunca statik sürtünme yukarı (*f* = *m*·*g*); *N* yatay, merkeze.",
-        "*ω* artınca *N* = *m*·*ω*²·*r* artar; *μ*·*N* ≥ *m*·*g* olduğunda cisim düşmez: *ω* ≥ √(*g* / (*μ*·*r*)).",
-        "*ω* küçükse *μ*·*N* < *m*·*g*: sürtünme ağırlığı dengeleyemez, cisim duvarda aşağı kayar.",
+        "*ω* artınca *N* = *m*·*ω*²·*r* artar; *k*·*N* ≥ *m*·*g* olduğunda cisim düşmez: *ω* ≥ √(*g* / (*k*·*r*)).",
+        "*ω* küçükse *k*·*N* < *m*·*g*: sürtünme ağırlığı dengeleyemez, cisim duvarda aşağı kayar.",
         "Kütle sadeleşir: aynı *ω* sınırında hafif ve ağır cisim duvarda kalır.",
         "Ölüm kuyusunda motosiklet duvarda kalır: lastik–duvar sürtünmesi ağırlığı dengeler, *N* merkezcildir."
       ],
@@ -284,11 +284,11 @@
           },
           {
             "phase": "faster",
-            "caption": "*ω* artınca *N* = *m*·*ω*²·*r* artar; *μ*·*N* ≥ *m*·*g* olduğunda cisim düşmez: *ω* ≥ √(*g* / (*μ*·*r*))."
+            "caption": "*ω* artınca *N* = *m*·*ω*²·*r* artar; *k*·*N* ≥ *m*·*g* olduğunda cisim düşmez: *ω* ≥ √(*g* / (*k*·*r*))."
           },
           {
             "phase": "slip",
-            "caption": "*ω* küçükse *μ*·*N* < *m*·*g*: sürtünme ağırlığı dengeleyemez, cisim duvarda aşağı kayar."
+            "caption": "*ω* küçükse *k*·*N* < *m*·*g*: sürtünme ağırlığı dengeleyemez, cisim duvarda aşağı kayar."
           },
           {
             "phase": "mass",
@@ -490,7 +490,7 @@
       ],
       "steps": [
         "Statik sürtünme cisim kaymazken etkir; kayma eğilimine zıt yöndedir.",
-        "Statik sürtünme 0 ile *μ*ₛ·*N* arasında değişir; bu sınır aşılınca cisim kaymaya başlar.",
+        "Statik sürtünme 0 ile *k*ₛ·*N* arasında değişir; bu sınır aşılınca cisim kaymaya başlar.",
         "Yatay zeminde, başka düşey kuvvet yoksa *N* = *m*·*g* olur."
       ]
     },
@@ -500,9 +500,9 @@
       "steps": [
         "Üstten görünüş: tabla yavaş döner, cisim tablayla birlikte; hız teğet, ivme merkeze: *a*ₘ = *ω*²·*r*.",
         "Yandan: *N* = *m*·*g*; kayma eğilimi dışa, statik sürtünme merkeze: *f* = *F*ₘ.",
-        "*ω* artınca gereken *f* = *m*·*ω*²·*r* büyür; en çok *μ*ₛ·*m*·*g* olabilir.",
+        "*ω* artınca gereken *f* = *m*·*ω*²·*r* büyür; en çok *k*ₛ·*m*·*g* olabilir.",
         "Sınır aşılınca sürtünme yetmez: cisim teğet doğrultuda gider, tablaya göre dışa kayar.",
-        "Aynı *ω*'da merkezden uzak cisim önce kayar; *ω*ₘₐₓ = √(*μ*ₛ·*g* / *r*).",
+        "Aynı *ω*'da merkezden uzak cisim önce kayar; *ω*ₘₐₓ = √(*k*ₛ·*g* / *r*).",
         "Kütle sadeleşir: *m* ile 2*m* aynı *ω*'da kayar; *ω*ₘₐₓ kütleye bağlı değildir."
       ],
       "webScene": {
@@ -518,7 +518,7 @@
           },
           {
             "phase": "faster",
-            "caption": "*ω* artınca gereken *f* = *m*·*ω*²·*r* büyür; en çok *μ*ₛ·*m*·*g* olabilir."
+            "caption": "*ω* artınca gereken *f* = *m*·*ω*²·*r* büyür; en çok *k*ₛ·*m*·*g* olabilir."
           },
           {
             "phase": "slip",
@@ -526,7 +526,7 @@
           },
           {
             "phase": "radius",
-            "caption": "Aynı *ω*'da merkezden uzak cisim önce kayar; *ω*ₘₐₓ = √(*μ*ₛ·*g* / *r*)."
+            "caption": "Aynı *ω*'da merkezden uzak cisim önce kayar; *ω*ₘₐₓ = √(*k*ₛ·*g* / *r*)."
           },
           {
             "phase": "mass",
@@ -542,9 +542,9 @@
       "steps": [
         "Üstten görünüş: hız teğet, ivme merkeze. Araç sabit süratle döner ama hızı sürekli yön değiştirir.",
         "Arkadan görünüş: *N* = *m*·*g*; lastiklere etkiyen statik sürtünme merkeze doğrudur: *f* = *F*ₘ.",
-        "Sürat artınca gereken *F*ₘ ∝ *v*² büyür; *μ*ₛ·*m*·*g* sınırı aşılınca araç kayar, dışa savrulur.",
-        "Islak yolda *μ*ₛ küçülür: aynı süratte kuru yolda dönen araç ıslakta kayar; *v*ₘₐₓ düşer.",
-        "*v*ₘₐₓ = √(*μ*ₛ·*g*·*r*): kütle sadeleşir, kamyon ve otomobil için sınır aynıdır."
+        "Sürat artınca gereken *F*ₘ ∝ *v*² büyür; *k*ₛ·*m*·*g* sınırı aşılınca araç kayar, dışa savrulur.",
+        "Islak yolda *k*ₛ küçülür: aynı süratte kuru yolda dönen araç ıslakta kayar; *v*ₘₐₓ düşer.",
+        "*v*ₘₐₓ = √(*k*ₛ·*g*·*r*): kütle sadeleşir, kamyon ve otomobil için sınır aynıdır."
       ],
       "webScene": {
         "scene": "flatCurveTeknik",
@@ -559,15 +559,15 @@
           },
           {
             "phase": "speed",
-            "caption": "Sürat artınca gereken *F*ₘ ∝ *v*² büyür; *μ*ₛ·*m*·*g* sınırı aşılınca araç kayar, dışa savrulur."
+            "caption": "Sürat artınca gereken *F*ₘ ∝ *v*² büyür; *k*ₛ·*m*·*g* sınırı aşılınca araç kayar, dışa savrulur."
           },
           {
             "phase": "wet",
-            "caption": "Islak yolda *μ*ₛ küçülür: aynı süratte kuru yolda dönen araç ıslakta kayar; *v*ₘₐₓ düşer."
+            "caption": "Islak yolda *k*ₛ küçülür: aynı süratte kuru yolda dönen araç ıslakta kayar; *v*ₘₐₓ düşer."
           },
           {
             "phase": "vmax",
-            "caption": "*v*ₘₐₓ = √(*μ*ₛ·*g*·*r*): kütle sadeleşir, kamyon ve otomobil için sınır aynıdır."
+            "caption": "*v*ₘₐₓ = √(*k*ₛ·*g*·*r*): kütle sadeleşir, kamyon ve otomobil için sınır aynıdır."
           }
         ],
         "start": {}
@@ -661,10 +661,10 @@
     {
       "type": "formula",
       "title": "Virajda emniyetli dönüş",
-      "formula": "*v*ₘₐₓ = √(*μ*ₛ·*g*·*r*)",
+      "formula": "*v*ₘₐₓ = √(*k*ₛ·*g*·*r*)",
       "notes": [
-        "*μ*ₛ: lastik ile yol arasındaki statik sürtünme katsayısı",
-        "Düz virajda merkezcil kuvveti statik sürtünme sağlar: *μ*ₛ·*m*·*g* ≥ *m*·*v*² / *r*",
+        "*k*ₛ: lastik ile yol arasındaki statik sürtünme katsayısı",
+        "Düz virajda merkezcil kuvveti statik sürtünme sağlar: *k*ₛ·*m*·*g* ≥ *m*·*v*² / *r*",
         "Eğimli, sürtünmesiz virajda: tan *θ* = *v*² / (*r*·*g*); *θ*: yolun eğim açısı",
         "Tümsek tepesinde aracın yoldan kesilmemesi için: *v* ≤ √(*g*·*r*)",
         "Hepsinde kütle sadeleşir: sınır sürat ağır ve hafif araç için aynıdır."
@@ -674,7 +674,7 @@
       "type": "imageText",
       "title": "Virajda hız sınırı neden önemli?",
       "image": "g12-cembersel-hareket-egimli-viraj.jpg",
-      "body": "Sürat 2 katına çıkınca virajı dönmek için gereken kuvvet 4 katına çıkar; lastiklerin sağlayabileceği sürtünme ise artmaz.\n\nIslak, buzlu ya da kumlu yolda *μ*ₛ küçülür, sınır sürat düşer. Bu yüzden hız sınırına uymak ve kötü havada daha da yavaşlamak gerekir.\n\nFotoğraftaki test pistinde viraj dışa doğru yükseltilmiştir: normal kuvvetin yatay bileşeni de merkezcil kuvvete katkı verir."
+      "body": "Sürat 2 katına çıkınca virajı dönmek için gereken kuvvet 4 katına çıkar; lastiklerin sağlayabileceği sürtünme ise artmaz.\n\nIslak, buzlu ya da kumlu yolda *k*ₛ küçülür, sınır sürat düşer. Bu yüzden hız sınırına uymak ve kötü havada daha da yavaşlamak gerekir.\n\nFotoğraftaki test pistinde viraj dışa doğru yükseltilmiştir: normal kuvvetin yatay bileşeni de merkezcil kuvvete katkı verir."
     },
     {
       "type": "steps",
@@ -699,7 +699,7 @@
         "İki noktadaki hızların farkı Δ**v** merkeze doğrudur: *a*ₘ = *v*² / *r* = *ω*²·*r*.",
         "*F*ₘ = *m*·*v*² / *r*; bu kuvveti ip, sürtünme, normal kuvvet ya da kütle çekimi sağlar.",
         "Düşey çemberde ipteki gerilme *F*ᵢₚ için en üstte *F*ᵢₚ + *m*·*g*, en altta *F*ᵢₚ − *m*·*g* merkezcil kuvvete eşittir.",
-        "Düz virajda *v*ₘₐₓ = √(*μ*ₛ·*g*·*r*); hız sınırı bu değerin altında seçilir."
+        "Düz virajda *v*ₘₐₓ = √(*k*ₛ·*g*·*r*); hız sınırı bu değerin altında seçilir."
       ]
     }
   ],

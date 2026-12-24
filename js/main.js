@@ -8,7 +8,6 @@ import { satirIci, kac } from "./richtext.js";
 import { ac as geriBildirimAc } from "./geribildirim.js";
 import { kalemKur } from "./kalem.js";
 import { dengeliDuzen } from "./anim/duzen.js";
-import { simgeSec } from "./richtext.js";
 import { sigdir } from "./sigdir.js";
 import { sonDers, sonDersYaz, konuIlerleme, konuIlerlemeYaz } from "./state.js";
 import { alanRengi, alanSimgesi, DERS_SIMGELERI } from "./giris/tema.js";
@@ -185,7 +184,7 @@ const rozet = (s) => [
   gerekirse(s.enrichment, `<span class="etiket">${simge("sparkles")}<span>Zenginleştirme</span></span>`),
 ].join("");
 
-const SONRA_BANKA = ["g12-kuvvet-ve-hareket-", "g12-cembersel-hareket-", "g9-enerji-", "g9-akiskanlar-", "g9-kuvvet-ve-hareket-", "g9-fizik-bilimi-", "g10-dalgalar-", "g10-kuvvet-ve-hareket-", "g10-enerji-", "g10-elektrik-", "g11-kuvvet-ve-hareket-", "g11-elektrik-", "g11-optik-"];
+const SONRA_BANKA = ["g12-kuvvet-ve-hareket-", "g12-enerji-", "g12-cembersel-hareket-", "g9-enerji-", "g9-akiskanlar-", "g9-kuvvet-ve-hareket-", "g9-fizik-bilimi-", "g10-dalgalar-", "g10-kuvvet-ve-hareket-", "g10-enerji-", "g10-elektrik-", "g11-kuvvet-ve-hareket-", "g11-elektrik-", "g11-optik-"];
 async function konuSayfasi(konuId, indeks) {
   const [k, konum] = await Promise.all([konu(konuId), konuKonumu(konuId)]);
   const sinif = konum?.sinif;
@@ -201,7 +200,6 @@ async function konuSayfasi(konuId, indeks) {
   konuIlerlemeYaz(konuId, i);
   const ortak = konum?.giris.sharedTopicId && !konum.giris.sharedSlide ? konum.giris.title : null; // ortak konu, açıldığı programdaki adıyla
   const s = ortak && i === 0 && k.slides[0].type === "title" ? { ...k.slides[0], title: ortak } : k.slides[i];
-  simgeSec(konuId?.startsWith("g12-cembersel-hareket-") ? "μ" : "k");
   const { html, baglan } = slaytCiz(s, { alan: alanRengi(alan), konuId });
   const geri = `#/ders/${d.id}/${sinif?.id ?? ""}${konum ? "/" + konum.unite.id : ""}`;
   const simgeAdi = konum ? uniteSimgesi(konum.unite) : alanSimgesi(alan);

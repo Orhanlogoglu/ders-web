@@ -1,12 +1,12 @@
 // `flatTurntable` sahnesi (12. sınıf, Düzgün Çembersel Hareket): yatay dönen tabla üzerinde cisim (madeni para / blok).
 // Yalnızca web (Swift yok). Evreler: üstten görünüş (cisim tablayla döner), yandan serbest cisim diyagramı (sürtünme = merkezcil
-// kuvvet), ω artınca sürtünme ∝ ω² ve sınır μₛ·m·g, sınır aşılınca cisim kayar, merkezden uzaktaki önce kayar, kütle sadeleşir.
+// kuvvet), ω artınca sürtünme ∝ ω² ve sınır kₛ·m·g, sınır aşılınca cisim kayar, merkezden uzaktaki önce kayar, kütle sadeleşir.
 // Yön kuralları (elle doğrulandı; üstten görünüşte çember SYT, x sağ, y aşağı):
 //  * konum = (cx + r cosψ, cy − r sinψ); hız yönü (−sinψ, −cosψ) teğet; merkeze yön (−cosψ, +sinψ).
 //  * Cisim tablaya göre kayma eğiliminde DIŞA (merkezden uzağa) hareket etmek ister → statik sürtünme tabladan cisme, MERKEZE doğru.
-//    Merkezcil kuvvetin tek kaynağı statik sürtünmedir: f = Fₘ = m·ω²·r ≤ μₛ·m·g.
+//    Merkezcil kuvvetin tek kaynağı statik sürtünmedir: f = Fₘ = m·ω²·r ≤ kₛ·m·g.
 //  * Yandan görünüş: izleyici güneyde; doğudaki cisim kuzeye gider = sayfanın İÇİNE (⊗); merkez (eksen) solda → f SOLA.
-//  * Sınır: m·ω²·r = μₛ·m·g  ⇒  ωₘₐₓ = √(μₛ·g / r); m sadeleşir, r büyüdükçe ωₘₐₓ küçülür (r ×2 → ωₘₐₓ ÷ √2).
+//  * Sınır: m·ω²·r = kₛ·m·g  ⇒  ωₘₐₓ = √(kₛ·g / r); m sadeleşir, r büyüdükçe ωₘₐₓ küçülür (r ×2 → ωₘₐₓ ÷ √2).
 //  * Sınır aşılınca f artık yetmez: cisim teğet doğrultuda (dünyaya göre düz gider), tablaya göre dışa kayar.
 import { RENK, alfaRenk, pencere, yumusat, yuvarlakDikdortgen, kesikli } from "../anim/cizim.js";
 import { RENKLER, etk, satir, okE, okEtiketi, sayfaSimgesi, konum as daireKonum, hizYonu, merkezYonu } from "./horizontalCircle.js";
@@ -24,11 +24,11 @@ const SURE = Object.fromEntries(fazlar.map((f) => [f.name, f.duration]));
 // ---------- Model (saf işlevler) ----------
 /** Gereken statik sürtünme (= merkezcil kuvvet): m·ω²·r. */
 export const gerekenSurtunme = (m, omega, r) => m * omega * omega * r;
-/** Sürtünme sınırı: μₛ·m·g. */
+/** Sürtünme sınırı: kₛ·m·g. */
 export const surtunmeSiniri = (mu, m, g) => mu * m * g;
-/** Sınır açısal hız: ωₘₐₓ = √(μₛ·g / r). */
+/** Sınır açısal hız: ωₘₐₓ = √(kₛ·g / r). */
 export const omegaSinir = (mu, g, r) => Math.sqrt((mu * g) / r);
-/** Cisim tablayla birlikte döner mi: m·ω²·r ≤ μₛ·m·g. */
+/** Cisim tablayla birlikte döner mi: m·ω²·r ≤ kₛ·m·g. */
 export const kalirMi = (m, omega, r, mu, g = 10) => gerekenSurtunme(m, omega, r) <= surtunmeSiniri(mu, m, g) + 1e-12;
 /**
  * Cismin dünyaya göre konumu (merkeze göre dx, dy). faz(t): tabla açısı (rad), omega(t): açısal hız (rad/s).
@@ -101,11 +101,11 @@ function hizliBolum(ctx, kare) {
   const nn = okE(ctx, BX, BY, { x: 0, y: -1 }, 56, RENKLER.normal, 5); okEtiketi(ctx, "N", nn, RENKLER.normal);
   const f = okE(ctx, BX - 20, BY, { x: -1, y: 0 }, fu - 20 + 20, RENKLER.surtunme, 6);
   etk(ctx, "f", BX - 20 - (fu - 20) / 2 - 20, BY - 22, { renk: RENKLER.surtunme, italik: true });
-  const lx = BX - flim;                                   // sınır işareti: μₛ·m·g
+  const lx = BX - flim;                                   // sınır işareti: kₛ·m·g
   kesikli(ctx, [6, 5], () => { ctx.beginPath(); ctx.moveTo(lx, BY - 50); ctx.lineTo(lx, BY + 12); ctx.strokeStyle = RENKLER.surtunme; ctx.lineWidth = 3.5; ctx.stroke(); });
-  etk(ctx, "μₛ·m·g", lx + 6, BY - 62, { hiza: "left", renk: RENKLER.surtunme });
+  etk(ctx, "kₛ·m·g", lx + 6, BY - 62, { hiza: "left", renk: RENKLER.surtunme });
   satir(ctx, "*ω* artar: *f* = *m*·*ω*²·*r* büyür", 20, 30, { alfa: yumusat(pencere(p, 0.05, 0.25)), renk: RENKLER.surtunme });
-  satir(ctx, "en çok *μ*ₛ·*m*·*g* olabilir", 20, 62, { alfa: yumusat(pencere(p, 0.6, 0.85)), renk: RENKLER.surtunme });
+  satir(ctx, "en çok *k*ₛ·*m*·*g* olabilir", 20, 62, { alfa: yumusat(pencere(p, 0.6, 0.85)), renk: RENKLER.surtunme });
 }
 
 // ---------- Üstten görünüş evreleri ----------
@@ -138,7 +138,7 @@ function kaymaBolum(ctx, kare) {
   const k = d.kopuk ? yumusat(pencere(t, KAYMA.ts, KAYMA.ts + 0.5)) : 0;
   satir(ctx, "*f* sınırı aştı: sürtünme yetmez", 20, 30, { alfa: k, renk: RENKLER.gerilme });
   satir(ctx, "cisim tablaya göre dışa kayar", 20, 62, { alfa: yumusat(pencere(t, KAYMA.ts + 0.8, KAYMA.ts + 1.4)), renk: RENKLER.hiz });
-  satir(ctx, "*f* ≤ *μ*ₛ·*m*·*g*: kayma yok", 20, 30, { alfa: 1 - Math.min(1, k * 3), renk: RENKLER.surtunme });
+  satir(ctx, "*f* ≤ *k*ₛ·*m*·*g*: kayma yok", 20, 30, { alfa: 1 - Math.min(1, k * 3), renk: RENKLER.surtunme });
 }
 const RAD = { r: [45, 90], a0: -3.05, ...artan(0.5, 0.75 / SURE.radius), wSinir: [Math.SQRT2, 1] };
 function yaricapBolum(ctx, kare) {
@@ -163,7 +163,7 @@ function yaricapBolum(ctx, kare) {
   }
   satir(ctx, "aynı *ω*: *f* = *m*·*ω*²·*r*, *r* büyük → *f* büyük", 20, 30, { alfa: yumusat(pencere(p, 0.05, 0.25)), renk: RENKLER.surtunme });
   satir(ctx, "uzaktaki cisim önce kayar", 20, 62, { alfa: yumusat(pencere(p, 0.72, 0.9)), renk: RENKLER.gerilme });
-  satir(ctx, "*ω*ₘₐₓ = √(*μ*ₛ·*g* / *r*)", 292, 358, { hiza: "center", alfa: yumusat(pencere(p, 0.85, 1)), renk: RENKLER.ink });
+  satir(ctx, "*ω*ₘₐₓ = √(*k*ₛ·*g* / *r*)", 292, 358, { hiza: "center", alfa: yumusat(pencere(p, 0.85, 1)), renk: RENKLER.ink });
 }
 function kutleBolum(ctx, kare) {
   const p = kare.ilerleme("mass"), t = p * SURE.mass, art = artan(0.6, 0.7 / SURE.mass), ts = kaymaAni(0.6, 0.7 / SURE.mass, 1.0);

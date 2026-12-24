@@ -1,0 +1,185 @@
+{
+  "id": "g12-enerji-yayin-esneklik-potansiyel",
+  "title": "Yayın Esneklik Potansiyel Enerjisi",
+  "reviewed": false,
+  "questions": [],
+  "slides": [
+    {
+      "type": "title",
+      "title": "Yayın Esneklik Potansiyel Enerjisi",
+      "subtitle": "Gerilen yayda depolanan enerji",
+      "image": "g10-dalgalar-yay.jpg"
+    },
+    {
+      "type": "steps",
+      "title": "Hatırlayalım: iş ve enerji",
+      "steps": [
+        "Sabit kuvvetin yaptığı iş: *W* = *F*·*d*; birimi joule (J).",
+        "Kuvvet–yol grafiğinin altındaki alan yapılan işi verir.",
+        "Kinetik enerji: ½·*m*·*v*². Çekim potansiyel enerjisi: *m*·*g*·*h*.",
+        "Yayda kuvvet uzanımla artar: *F* = *k*·*x*."
+      ],
+      "recallFrom": [
+        "g10-enerji-is-enerji-ve-guc",
+        "g10-enerji-mekanik-enerji",
+        "g12-enerji-yay-sabiti"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Yayı germek için yapılan iş",
+      "steps": [
+        "Kuvvet sıfırdan başlayıp artar; yapılan iş grafiğin altındaki alandır.",
+        "Üçgenin alanı ½·*k*·*x*² olur. Bu iş yayda enerji olarak depolanır."
+      ],
+      "webScene": {
+        "scene": "springWorkGraph",
+        "beats": [
+          {
+            "phase": "ger",
+            "caption": "Kuvvet sıfırdan başlayıp artar; yapılan iş grafiğin altındaki alandır."
+          },
+          {
+            "phase": "alan",
+            "caption": "Üçgenin alanı ½·*k*·*x*² olur. Bu iş yayda enerji olarak depolanır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "formula",
+      "title": "Esneklik potansiyel enerjisi",
+      "formula": "*E* = ½·*k*·*x*²",
+      "notes": [
+        "*E*: yayda depolanan enerji (J)",
+        "*k*: yay sabiti (N/m)",
+        "*x*: uzama ya da sıkışma miktarı (m)",
+        "Karesi alındığından yay gerilse de sıkışsa da enerji pozitiftir.",
+        "*F* = *k*·*x* yazılırsa *E* = ½·*F*·*x* olur."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Uzanım artarsa enerji nasıl artar?",
+      "steps": [
+        "Uzanım 2 katına çıkınca enerji 4, 3 katına çıkınca 9 katına çıkar."
+      ],
+      "webScene": {
+        "scene": "springEnergyCurve",
+        "beats": [
+          {
+            "phase": "kare",
+            "caption": "Uzanım 2 katına çıkınca enerji 4, 3 katına çıkınca 9 katına çıkar."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Yaydaki enerji harekete dönüşür",
+      "steps": [
+        "0,2 m sıkışan yayda 4 J depolanır.",
+        "Yay bırakılınca bu enerji bloğun kinetik enerjisi olur: 4 m/s."
+      ],
+      "webScene": {
+        "scene": "springLaunch",
+        "beats": [
+          {
+            "phase": "sikis",
+            "caption": "0,2 m sıkışan yayda 4 J depolanır."
+          },
+          {
+            "phase": "birak",
+            "caption": "Yay bırakılınca bu enerji bloğun kinetik enerjisi olur: 4 m/s."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Yayla yukarı gönderilen top",
+      "steps": [
+        "4 J önce kinetik, sonra çekim potansiyel enerjisine dönüşür: top 2 m yükselir."
+      ],
+      "webScene": {
+        "scene": "springToss",
+        "beats": [
+          {
+            "phase": "firla",
+            "caption": "4 J önce kinetik, sonra çekim potansiyel enerjisine dönüşür: top 2 m yükselir."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Cismi yayla durdurmak",
+      "steps": [
+        "9 J'lük kinetik enerji yayda depolanır; yay en çok 0,3 m sıkışır."
+      ],
+      "webScene": {
+        "scene": "springStop",
+        "beats": [
+          {
+            "phase": "carp",
+            "caption": "9 J'lük kinetik enerji yayda depolanır; yay en çok 0,3 m sıkışır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Birden çok yayda enerji",
+      "steps": [
+        "Seri yaylarda enerjiler toplanır; eşdeğer yayla hesap aynı sonucu verir.",
+        "Paralel yaylarda da toplam enerji, eşdeğer yayın enerjisidir."
+      ],
+      "webScene": {
+        "scene": "springPairEnergy",
+        "beats": [
+          {
+            "phase": "seri",
+            "caption": "Seri yaylarda enerjiler toplanır; eşdeğer yayla hesap aynı sonucu verir."
+          },
+          {
+            "phase": "paralel",
+            "caption": "Paralel yaylarda da toplam enerji, eşdeğer yayın enerjisidir."
+          }
+        ],
+        "start": {}
+      },
+      "enrichment": true
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: yay enerjisi",
+      "lead": "Hesapla, sıkıştır, bırak.",
+      "steps": [
+        "**Hangisi?** Enerjinin nasıl değiştiğini seçin.",
+        "**Enerjiyi depola:** yayı gereken kadar sıkıştırın.",
+        "**Hıza dönüştür:** bloğun hızını bulun.",
+        "**Yukarı gönder:** topun çıkacağı yeri işaretleyin."
+      ],
+      "webSim": {
+        "simulation": "springEnergyGame",
+        "start": {}
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "Yayı germek ya da sıkıştırmak için yapılan iş yayda depolanır.",
+        "*E* = ½·*k*·*x*²; kuvvet–uzanım grafiğinin altındaki alandır.",
+        "Uzanım 2 katına çıkarsa enerji 4 katına çıkar.",
+        "Sürtünme yoksa ½·*k*·*x*² tümüyle ½·*m*·*v*² ya da *m*·*g*·*h* olur.",
+        "Yay gerilse de sıkışsa da enerjisi pozitiftir."
+      ]
+    }
+  ]
+}

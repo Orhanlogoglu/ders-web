@@ -80,17 +80,17 @@
         {
           "ifade": "Bir otomobil bu virajı kaymadan en çok 10 m/s süratle dönebilir.",
           "dogru": true,
-          "gerekce": "*v*ₘₐₓ = √(*μ*ₛ·*g*·*r*) = √(0,5 · 10 · 20) = 10 m/s."
+          "gerekce": "*v*ₘₐₓ = √(*k*ₛ·*g*·*r*) = √(0,5 · 10 · 20) = 10 m/s."
         },
         {
           "ifade": "Kütlesi otomobilin 2 katı olan bir kamyon için bu sınır daha küçüktür.",
           "dogru": false,
-          "gerekce": "Kütle *μ*ₛ·*m*·*g* = *m*·*v*² / *r* eşitliğinde sadeleşir; sınır kütleye bağlı değildir."
+          "gerekce": "Kütle *k*ₛ·*m*·*g* = *m*·*v*² / *r* eşitliğinde sadeleşir; sınır kütleye bağlı değildir."
         },
         {
           "ifade": "Yol ıslanıp statik sürtünme katsayısı küçülürse bu sınır küçülür.",
           "dogru": true,
-          "gerekce": "*v*ₘₐₓ = √(*μ*ₛ·*g*·*r*) ifadesinde *μ*ₛ azalınca *v*ₘₐₓ azalır."
+          "gerekce": "*v*ₘₐₓ = √(*k*ₛ·*g*·*r*) ifadesinde *k*ₛ azalınca *v*ₘₐₓ azalır."
         }
       ]
     },
@@ -107,7 +107,7 @@
       "verified": true,
       "ifade": "Aynı açısal hızla dönen yatay bir tablada, merkezden aynı uzaklıktaki cisimlerden kütlesi büyük olan, kütlesi küçük olandan önce kayar.",
       "dogru": false,
-      "gerekce": "Sınırda *μ*ₛ·*m*·*g* = *m*·*ω*²·*r* eşitliğinde kütle sadeleşir; *ω*ₘₐₓ = √(*μ*ₛ·*g* / *r*) kütleye bağlı değildir, iki cisim birlikte kayar."
+      "gerekce": "Sınırda *k*ₛ·*m*·*g* = *m*·*ω*²·*r* eşitliğinde kütle sadeleşir; *ω*ₘₐₓ = √(*k*ₛ·*g* / *r*) kütleye bağlı değildir, iki cisim birlikte kayar."
     },
     {
       "id": "g12-cembersel-hareket-duzgun-cembersel-hareket-au1",
@@ -192,7 +192,7 @@
       ],
       "verified": true,
       "stem": "Yarıçapı 100 m olan yatay ve düz bir virajda lastik–yol statik sürtünme katsayısı kuru yolda 0,9, ıslak yolda 0,4'tür; *g* = 10 m/s² alınıyor. (a) Bir otomobilin kuru yolda virajı kaymadan dönebileceği en büyük sürati bulun. (b) Aynı otomobil için ıslak yoldaki en büyük sürati bulun. (c) Kütlesi otomobilin 3 katı olan bir kamyon için kuru yoldaki en büyük sürat kaç m/s'dir; nedenini bir cümleyle yazın.",
-      "ornekYanit": "(a) *v*ₘₐₓ = √(*μ*ₛ·*g*·*r*) = √(0,9 · 10 · 100) = 30 m/s. (b) *v*ₘₐₓ = √(0,4 · 10 · 100) = 20 m/s. (c) Kamyon için de 30 m/s'dir; kütle *μ*ₛ·*m*·*g* = *m*·*v*² / *r* eşitliğinde sadeleştiği için sınır kütleye bağlı değildir.",
+      "ornekYanit": "(a) *v*ₘₐₓ = √(*k*ₛ·*g*·*r*) = √(0,9 · 10 · 100) = 30 m/s. (b) *v*ₘₐₓ = √(0,4 · 10 · 100) = 20 m/s. (c) Kamyon için de 30 m/s'dir; kütle *k*ₛ·*m*·*g* = *m*·*v*² / *r* eşitliğinde sadeleştiği için sınır kütleye bağlı değildir.",
       "puanlama": [
         {
           "olcut": "Kuru yolda en büyük süratı 30 m/s olarak bulur.",

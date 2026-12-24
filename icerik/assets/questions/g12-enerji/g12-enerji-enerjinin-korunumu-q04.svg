@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="900" height="470" fill="#FFFFFF"/>
+<line x1="60" y1="410" x2="840" y2="410" stroke="#151B26" stroke-width="5" stroke-linecap="round"/>
+<path d="M 90 110 C 260 110 250 370 400 370 C 540 370 540 166 680 166 C 760 166 780 200 820 230" fill="none" stroke="#151B26" stroke-width="6"/>
+<circle cx="100" cy="110" r="12" fill="#1F5FBF" stroke="#151B26" stroke-width="4"/>
+<text x="100" y="82" font-size="40" text-anchor="middle" fill="#151B26" font-weight="600">K</text>
+<text x="680" y="140" font-size="40" text-anchor="middle" fill="#151B26" font-weight="600">L</text>
+<line x1="100" y1="122" x2="100" y2="404" stroke="#676B71" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 8"/>
+<line x1="680" y1="172" x2="680" y2="404" stroke="#676B71" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 8"/>
+<text x="160" y="300" font-size="40" text-anchor="middle" fill="#151B26" font-weight="600">25 m</text>
+<text x="745" y="320" font-size="40" text-anchor="middle" fill="#151B26" font-weight="600">20 m</text>
+</svg>

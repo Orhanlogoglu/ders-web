@@ -1,14 +1,14 @@
 // `flatCurve` sahnesi (12. sınıf, Düzgün Çembersel Hareket): düz, yatay yolda sürtünmeli viraj. Yalnızca web (Swift yok).
 // Evreler: üstten görünüş (hız teğet, ivme merkeze), arkadan görünüş + serbest cisim diyagramı (statik sürtünme = merkezcil
-// kuvvet), hız artınca gereken kuvvet ∝ v² ve sınır μₛ·m·g, kuru/ıslak yol karşılaştırması, vₘₐₓ ve kütleden bağımsızlık.
+// kuvvet), hız artınca gereken kuvvet ∝ v² ve sınır kₛ·m·g, kuru/ıslak yol karşılaştırması, vₘₐₓ ve kütleden bağımsızlık.
 // Yön kuralları (elle doğrulandı; üstten görünüşte çember SYT, x sağ, y aşağı):
 //  * konum = (cx + R cosθ, cy − R sinθ); hız yönü (−sinθ, −cosθ) teğet; merkeze yön (−cosθ, +sinθ).
 //  * Arkadan görünüş: araç en altta (θ = −90°) doğuya gider, merkez (kuzey) aracın SOLUNDA; izleyici aracın batısında
 //    (arkasında) doğuya bakar → merkez ekranda SOLDA; hız izleyiciden uzaklaşır = sayfanın İÇİNE (⊗). Sürtünme SOLA.
-//  * Düşey: N = m·g. Yatay: statik sürtünme f = Fₘ = m·v²/r ≤ μₛ·m·g  ⇒  v ≤ √(μₛ·g·r) (kütle sadeleşir).
+//  * Düşey: N = m·g. Yatay: statik sürtünme f = Fₘ = m·v²/r ≤ kₛ·m·g  ⇒  v ≤ √(kₛ·g·r) (kütle sadeleşir).
 //  * Gereken kuvvet v² ile artar: sınıra göre s = v/vₘₐₓ ise gereken/sınır = s². Sınır aşılınca f artık yetmez, araç
-//    teğet doğrultuda (virajın dışına) savrulur. μₛ yarıya inerse vₘₐₓ ÷ √2 (≈ 0,71 kat).
-//  * Örnek değerler (konudaki): r = 125 m, μₛ = 0,5, g = 10 m/s² → vₘₐₓ = 25 m/s.
+//    teğet doğrultuda (virajın dışına) savrulur. kₛ yarıya inerse vₘₐₓ ÷ √2 (≈ 0,71 kat).
+//  * Örnek değerler (konudaki): r = 125 m, kₛ = 0,5, g = 10 m/s² → vₘₐₓ = 25 m/s.
 import { RENK, alfaRenk, pencere, yumusat, yuvarlakDikdortgen, kesikli } from "../anim/cizim.js";
 import { RENKLER, etk, satir, okE, okEtiketi, okYanEtiketi, sayfaSimgesi, konum as daireKonum, hizYonu, merkezYonu } from "./horizontalCircle.js";
 
@@ -22,13 +22,13 @@ export const fazlar = [
 const SURE = Object.fromEntries(fazlar.map((f) => [f.name, f.duration]));
 
 // ---------- Model (saf işlevler) ----------
-/** Sınır sürat: vₘₐₓ = √(μₛ·g·r). */
+/** Sınır sürat: vₘₐₓ = √(kₛ·g·r). */
 export const vSinir = (mu, g, r) => Math.sqrt(mu * g * r);
-/** Gerekli sürtünme katsayısı: μ = v² / (g·r). */
+/** Gerekli sürtünme katsayısı: k = v² / (g·r). */
 export const gerekenMu = (v, g, r) => (v * v) / (g * r);
 /** Gereken merkezcil kuvvetin sınıra oranı; s = v / vₘₐₓ. */
 export const gerekenOran = (s) => s * s;
-/** μₛ'nin oranı muOran olunca sınır sürat oranı: √muOran. */
+/** kₛ'nin oranı muOran olunca sınır sürat oranı: √muOran. */
 export const sinirOrani = (muOran) => Math.sqrt(muOran);
 /**
  * Sürat artarken (s: s0 → s1, doğrusal; u 0…1) çemberde giden aracın durumu. K = ω₀·T (rad); th0 başlangıç açısı.
@@ -147,14 +147,14 @@ function hizBolum(ctx, kare) {
   otoUst(ctx, b.x, b.y, d.yon, { renk: d.kopuk ? "#A04A4A" : "#4F6D8F" });
   const vv = okE(ctx, b.x, b.y, d.yon, 30 + 38 * s, RENKLER.hiz, 5); okEtiketi(ctx, "v", vv, RENKLER.hiz);
   if (!d.kopuk) { const my = merkezYonu(d.theta); okE(ctx, b.x, b.y, my, 22 + 40 * s * s, RENKLER.merkezci, 5); }
-  // sağda çubuk: gereken Fₘ (∝ v²) ve sınır μₛ·m·g
+  // sağda çubuk: gereken Fₘ (∝ v²) ve sınır kₛ·m·g
   const x0 = 350, x1 = 565, yb = 330, U = 118, yl = yb - U, gerek = s * s * U;
   ctx.fillStyle = "#DDE1E6"; ctx.fillRect(x0, yb, x1 - x0, 3);
   const bx = 420, bw = 56;
   ctx.fillStyle = RENKLER.merkezci; ctx.fillRect(bx, yb - Math.min(gerek, U), bw, Math.min(gerek, U));
   if (gerek > U) { ctx.fillStyle = RENKLER.gerilme; ctx.fillRect(bx, yb - gerek, bw, gerek - U); }
   kesikli(ctx, [8, 6], () => { ctx.beginPath(); ctx.moveTo(x0, yl); ctx.lineTo(x1, yl); ctx.strokeStyle = RENKLER.surtunme; ctx.lineWidth = 3.5; ctx.stroke(); });
-  etk(ctx, "μₛ·m·g", x0 + 4, yl - 17, { hiza: "left", renk: RENKLER.surtunme });
+  etk(ctx, "kₛ·m·g", x0 + 4, yl - 17, { hiza: "left", renk: RENKLER.surtunme });
   etk(ctx, "gereken Fₘ", bx + bw / 2, yb + 24, { renk: RENKLER.merkezci });
   satir(ctx, "gereken *F*ₘ ∝ *v*² (×4 olur)", 20, 30, { alfa: yumusat(pencere(p, 0.05, 0.2)), renk: RENKLER.merkezci });
   satir(ctx, "sınır aşıldı: kayar, dışa savrulur", 20, 62, { alfa: d.kopuk ? yumusat(pencere(p, 0.5, 0.62)) : 0, renk: RENKLER.gerilme });
@@ -165,8 +165,8 @@ function islakBolum(ctx, kare) {
   zemin(ctx, 12, 66, 561, 317);
   const ortak = { s0: 0.4, s1: 0.95, th0: -2.2, K: 6, R: 52, T, duz: 1.0 };
   const paneller = [
-    { cx: 146, ad: "kuru yol: μₛ büyük", lim: 1, sinir: 1, gx: 31, kopar: false },
-    { cx: 439, ad: "ıslak yol: μₛ küçük", lim: Math.SQRT1_2, sinir: Math.SQRT1_2, gx: 324, kopar: true },
+    { cx: 146, ad: "kuru yol: kₛ büyük", lim: 1, sinir: 1, gx: 31, kopar: false },
+    { cx: 439, ad: "ıslak yol: kₛ küçük", lim: Math.SQRT1_2, sinir: Math.SQRT1_2, gx: 324, kopar: true },
   ];
   const GW = 230;
   for (const q of paneller) {
@@ -187,7 +187,7 @@ function islakBolum(ctx, kare) {
     etk(ctx, "v", q.gx + 8, gy + 34, { renk: RENKLER.hiz, italik: true, hiza: "left" });
   }
   satir(ctx, "aynı sürat: kuruda döner, ıslakta kayar", 20, 30, { alfa: yumusat(pencere(p, 0.1, 0.3)), renk: RENKLER.ink });
-  satir(ctx, "*μ*ₛ yarıya inerse *v*ₘₐₓ ≈ 0,7 kat", 292, 358, { hiza: "center", alfa: yumusat(pencere(p, 0.65, 0.9)), renk: RENKLER.surtunme });
+  satir(ctx, "*k*ₛ yarıya inerse *v*ₘₐₓ ≈ 0,7 kat", 292, 358, { hiza: "center", alfa: yumusat(pencere(p, 0.65, 0.9)), renk: RENKLER.surtunme });
 }
 
 function vmaxBolum(ctx, kare) {
@@ -206,8 +206,8 @@ function vmaxBolum(ctx, kare) {
     void cg;
   }
   satir(ctx, "*f* ve *F*ₘ kütleyle artar; sınır aynı kalır", 20, 30, { alfa: yumusat(pencere(p, 0.2, 0.45)), renk: RENKLER.surtunme });
-  satir(ctx, "*v*ₘₐₓ = √(*μ*ₛ·*g*·*r*)   (*m* yok)", 292, 322, { hiza: "center", alfa: yumusat(pencere(p, 0.5, 0.75)), renk: RENKLER.ink });
-  satir(ctx, "*r* = 125 m, *μ*ₛ = 0,5: 25 m/s (kamyon da)", 292, 358, { hiza: "center", alfa: yumusat(pencere(p, 0.75, 1)), renk: RENKLER.ikincil });
+  satir(ctx, "*v*ₘₐₓ = √(*k*ₛ·*g*·*r*)   (*m* yok)", 292, 322, { hiza: "center", alfa: yumusat(pencere(p, 0.5, 0.75)), renk: RENKLER.ink });
+  satir(ctx, "*r* = 125 m, *k*ₛ = 0,5: 25 m/s (kamyon da)", 292, 358, { hiza: "center", alfa: yumusat(pencere(p, 0.75, 1)), renk: RENKLER.ikincil });
 }
 
 export function ciz(ctx, w, h, kare) {

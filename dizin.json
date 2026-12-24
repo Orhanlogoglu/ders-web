@@ -256,6 +256,26 @@
 "slayt": 20,
 "soru": 5
 },
+"g12-enerji-enerjinin-korunumu": {
+"slayt": 11,
+"soru": 0
+},
+"g12-enerji-surtunme-kuvvetinin-yaptigi-is": {
+"slayt": 13,
+"soru": 0
+},
+"g12-enerji-verim": {
+"slayt": 12,
+"soru": 0
+},
+"g12-enerji-yay-sabiti": {
+"slayt": 13,
+"soru": 0
+},
+"g12-enerji-yayin-esneklik-potansiyel": {
+"slayt": 11,
+"soru": 0
+},
 "g12-fen-atom-fizigine-giris-atom-kavraminin-tarihsel": {
 "slayt": 23,
 "soru": 6
@@ -829,6 +849,14 @@
 "g12-dalga-mekanigi": {
 "g12-dalga-mekanigi-dalgalarda-kirinim-girisim": 67,
 "g12-dalga-mekanigi-elektromanyetik-dalgalar": 55,
+"karma": 10
+},
+"g12-enerji": {
+"g12-enerji-enerjinin-korunumu": 14,
+"g12-enerji-surtunme-kuvvetinin-yaptigi-is": 13,
+"g12-enerji-verim": 14,
+"g12-enerji-yay-sabiti": 13,
+"g12-enerji-yayin-esneklik-potansiyel": 13,
 "karma": 10
 },
 "g12-kuvvet-ve-hareket": {
