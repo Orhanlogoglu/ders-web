@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/ders-web/santiye-360/sw.js', { scope: '/ders-web/santiye-360/' })})}
