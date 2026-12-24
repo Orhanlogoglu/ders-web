@@ -1,0 +1,14 @@
+// `angularVector` (12. sınıf Çembersel Hareket: açısal momentumun yönü ve büyüklüğü; web'e özel, 2026-12-24).
+import { TC, saydam, evre, kalem, ok, disk, sinirla, alfaRenk, olcuYatay, olcuDusey } from "../anim/teknikCizim.js";
+import { arka, yazi } from "./_manyetikKuvvet.js";
+import { kutucuk, dolu, insan } from "./_enerjiMavi.js";
+import { grafik, ond, yol, bayrak } from "./_yol.js";
+import { m, satir, toprak } from "./_guvenlik.js";
+import { PI2, YER, GUNES, YESIL, MOR, elips, daire, kure, teker, kivrik, ayrik, yorungede, yorungeCiz, atis, gunes } from "./_gok.js";
+export const fazlar = [{ name: "yukari", duration: 7 }, { name: "asagi", duration: 7 }, { name: "buyukluk", duration: 9 }];
+const SURE = Object.fromEntries(fazlar.map((x) => [x.name, x.duration]));
+export function ciz(ctx, w, h, kare, b, ortam) {
+  const f = kare.faz, p = kare.oynayanIlerleme, t = p * SURE[f], e = (x, y) => evre(p, x, y); arka(ctx, w, h, kare, ortam);
+  if (f !== "buyukluk") { const s = f === "yukari" ? 1 : -1, C = [180, 225], R = 125, B = 40, a = s * (0.7 + 1.3 * t), P = [C[0] + R * Math.cos(a), C[1] - B * Math.sin(a)], q = e(0.15, 0.45), c = f === "yukari" ? YESIL : TC.kuvvet; kalem(ctx, elips(...C, R, B), TC.soluk, 2.2); kalem(ctx, [[C[0], 90], [C[0], 345]], alfaRenk(TC.cizgi, 0.5), 1.6, { kesik: [7, 6] }); kalem(ctx, [C, P], TC.cizgi, 2.4); kure(ctx, ...P, 12, TC.konum, 0.8); ok(ctx, ...P, P[0] - s * 62 * Math.sin(a), P[1] - s * 62 * 0.32 * Math.cos(a), TC.hiz, 4); if (q > 0.05) { ok(ctx, ...C, C[0], C[1] - s * 112 * q, c, 6); m(ctx, q, "*L*", C[0] + 22, C[1] - s * 96, c, "center", 22); } m(ctx, 1, "*v*", P[0] - s * 80 * Math.sin(a), P[1] - s * 26 * Math.cos(a) - 4, TC.hiz, "center", 18); satir(ctx, e, s > 0 ? [["Sağ elin dört parmağı", 0, 0], ["dönme yönünde kıvrılır;", 0, 0], ["başparmak *L*'nin", YESIL, 2], ["yönünü gösterir.", YESIL, 2], ["Üstten saat yönünün", 0, 4.5], ["tersine: *L* yukarı.", YESIL, 4.5]] : [["Dönme yönü ters:", 0, 0], ["*L* aşağı.", TC.kuvvet, 2], ["*L*, hem yarıçapa", 0, 4], ["hem hıza diktir.", 0, 4]], 352, 115); return; }
+  const C = [175, 205]; for (const [R, w1, c, ad] of [[52, 1.6, TC.konum, "*L*"], [112, 1.6 * 52 / 112, TC.ivme, "2*L*"]]) { daire(ctx, ...C, R, TC.soluk, 2); const a = w1 * t + (R > 60 ? 2 : 0), P = [C[0] + R * Math.cos(a), C[1] - R * Math.sin(a)]; kalem(ctx, [C, P], TC.cizgi, 2); ok(ctx, ...P, P[0] - 52 * Math.sin(a), P[1] - 52 * Math.cos(a), TC.hiz, 3.6); kure(ctx, ...P, 11, c, 0.8); m(ctx, 1, ad, P[0] + 26 * Math.cos(a), P[1] - 26 * Math.sin(a), c, "center", 18); } disk(ctx, ...C, 5, TC.cizgi); satir(ctx, e, [["*L* = *m*·*v*·*r* = *p*·*r*", TC.konum, 0], ["Aynı kütle, aynı sürat,", 0, 2], ["2 kat yarıçap:", TC.ivme, 2], ["*L* 2 katına çıkar.", TC.ivme, 3], ["*v* = *ω*·*r* ise", 0, 5], ["*L* = *m*·*r*²·*ω* = *I*·*ω*", YESIL, 5]], 352, 115);
+}

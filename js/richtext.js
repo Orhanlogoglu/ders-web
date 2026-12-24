@@ -11,8 +11,12 @@ function birimleriBirlestir(metin) {
   return metin.replace(/(?<!<)\/(?=\p{L})/gu, "/⁠"); // "</u>" kapanışına dokunma
 }
 
+let surtunmeSimgesi = "k";
+/** 11. sınıfta sürtünme katsayısı *k*; 12. sınıf Çembersel Hareket'te aynı sahne ve oyunlar *μ* yazar (main.js seçer). */
+export const simgeSec = (s) => { surtunmeSimgesi = s; };
+export const simge = (t) => (surtunmeSimgesi === "k" || typeof t !== "string" ? t : t.replaceAll("*k*", `*${surtunmeSimgesi}*`));
 export function satirIci(metin) {
-  let s = kac(birimleriBirlestir(metin));
+  let s = kac(birimleriBirlestir(simge(metin)));
   s = s.replace(/&lt;u&gt;(.*?)&lt;\/u&gt;/g, "<u>$1</u>");
   s = s.replace(/_\{(.*?)\}/g, "<sub>$1</sub>");
   s = s.replace(/ᵧ/g, "<sub>y</sub>");

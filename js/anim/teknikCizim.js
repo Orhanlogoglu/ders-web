@@ -1,6 +1,7 @@
 // "Teknik çizim" (blueprint) görsel stili: mavi zemin, ince ızgara, beyaz çizgi, ölçü okları, kendini çizen çizgiler.
 // Pilot: sahneler/fallGraphs.js (2026-12-23). Yalnızca çizim yardımcıları; fizik içermez.
 import { yaz as duzYaz, olc, satirYuksekligi } from "../sahneler/_dusme.js";
+import { simge } from "../richtext.js";
 import { sinirla, alfaRenk, yuvarlakDikdortgen } from "./cizim.js";
 export { olc, satirYuksekligi, sinirla, alfaRenk };
 
@@ -52,7 +53,7 @@ export function tebesirCiz(ctx, renk, kal) {
 /** El titremesi: yalnızca konuma bağlı, zamanla değişmeyen en çok ~0,6 px sapma. */
 const titre = (x, y) => 0.38 * Math.sin(x * 0.21 + y * 0.13) + 0.24 * Math.sin(x * 0.083 - y * 0.31 + 1.7);
 /** Tebeşir yazısı (_dusme.js `yaz` ile aynı seçenekler). */
-export const yaz = (ctx, metin, x, y, sec = {}) => duzYaz(ctx, metin, x, y, { ...sec, renk: tebesir(ctx, sec.renk ?? TC.cizgi, "yazi") });
+export const yaz = (ctx, metin, x, y, sec = {}) => duzYaz(ctx, simge(metin), x, y, { ...sec, renk: tebesir(ctx, sec.renk ?? TC.cizgi, "yazi") });
 
 /** Oyunun üst satırdaki sonuç yazısı. Tam ekran oyunda oraya bölüm şeridi geldiği için yazı sağ kenarda gösterilir (duzen.js okur). */
 /** sec.kart = { iyi, cozum, dugme, bas }: tam ekranda yazı yerine sonuç kartı açılır (bas: karttaki düğmenin işi). */

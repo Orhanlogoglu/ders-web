@@ -1216,19 +1216,19 @@
       "alt": "nicelikler-ve-merkezcil-kuvvet",
       "ad": "Çembersel hareket nicelikleri, merkezcil ivme ve kuvvet",
       "ilkSlayt": 0,
-      "sonSlayt": 12
+      "sonSlayt": 10
     },
     {
       "alt": "yatay-ve-dusey-duzlem",
       "ad": "Yatay ve düşey düzlemde çembersel hareket",
-      "ilkSlayt": 13,
-      "sonSlayt": 19
+      "ilkSlayt": 11,
+      "sonSlayt": 18
     },
     {
       "alt": "ozet-ve-yazili",
       "ad": "Virajlar, örnekler, özet ve yazılı sorular",
-      "ilkSlayt": 20,
-      "sonSlayt": 28
+      "ilkSlayt": 19,
+      "sonSlayt": 27
     }
   ],
   "g12-cembersel-hareket-donerek-oteleme-hareketi": [
@@ -1236,19 +1236,19 @@
       "alt": "oteleme-donme-iliskisi",
       "ad": "Öteleme, dönme ve dönerek öteleme",
       "ilkSlayt": 0,
-      "sonSlayt": 6
+      "sonSlayt": 5
     },
     {
       "alt": "eylemsizlik-momenti",
       "ad": "Eylemsizlik momenti",
-      "ilkSlayt": 7,
+      "ilkSlayt": 6,
       "sonSlayt": 10
     },
     {
       "alt": "ozet-ve-yazili",
       "ad": "Kinetik enerji, örnekler, özet ve yazılı sorular",
       "ilkSlayt": 11,
-      "sonSlayt": 16
+      "sonSlayt": 18
     }
   ],
   "g12-cembersel-hareket-acisal-momentum": [
@@ -1256,18 +1256,18 @@
       "alt": "acisal-momentum-kavrami",
       "ad": "Açısal momentum kavramı",
       "ilkSlayt": 0,
-      "sonSlayt": 5
+      "sonSlayt": 6
     },
     {
       "alt": "tork-ve-acisal-momentum",
       "ad": "Tork ve açısal momentum",
-      "ilkSlayt": 6,
-      "sonSlayt": 11
+      "ilkSlayt": 7,
+      "sonSlayt": 9
     },
     {
       "alt": "ozet-ve-yazili",
       "ad": "Korunum, örnekler, özet ve yazılı sorular",
-      "ilkSlayt": 12,
+      "ilkSlayt": 10,
       "sonSlayt": 16
     }
   ],
@@ -1282,12 +1282,12 @@
       "alt": "cekim-alani-ve-uydular",
       "ad": "Çekim alanı ve yapay uydular",
       "ilkSlayt": 8,
-      "sonSlayt": 13
+      "sonSlayt": 12
     },
     {
       "alt": "ozet-ve-yazili",
       "ad": "Potansiyel enerji, özet ve yazılı sorular",
-      "ilkSlayt": 14,
+      "ilkSlayt": 13,
       "sonSlayt": 17
     }
   ],
@@ -1308,7 +1308,7 @@
       "alt": "ozet-ve-yazili",
       "ad": "Tarihsel katkılar, örnek, özet ve yazılı sorular",
       "ilkSlayt": 10,
-      "sonSlayt": 14
+      "sonSlayt": 15
     }
   ],
   "g12-basit-harmonik-basit-harmonik-hareket": [

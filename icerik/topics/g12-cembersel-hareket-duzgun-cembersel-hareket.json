@@ -40,21 +40,31 @@
       ]
     },
     {
-      "type": "imageText",
-      "title": "Hız vektörünü iki noktada çizelim",
-      "image": "g12-cembersel-hareket-hiz-degisimi.png",
-      "body": "Cisim K'den L'ye giderken sürati değişmez; hız vektörü yarıçapa dik kalarak döner.\n\nİki hız vektörü aynı noktadan başlatılınca aradaki fark Δ**v** bulunur. Δ**v**, K ile L'nin ortasından merkeze doğrudur.\n\nİvme Δ**v** ile aynı yöndedir: merkezcil ivme."
-    },
-    {
       "type": "steps",
-      "title": "Merkezcil ivmenin büyüklüğü",
+      "title": "Merkezcil ivme nereden gelir?",
       "steps": [
-        "K ve L'deki hızların büyüklüğü *v*'dir; her biri kendi yarıçapına diktir.",
-        "Hızlar arasındaki açı yarıçaplar arasındaki açıya eşittir: iki ikizkenar üçgen benzerdir.",
-        "Benzerlikten Δ*v* / *v* = Δ*s* / *r*; Δ*s*, K ile L arasındaki doğru parçasının boyudur.",
-        "İki yan Δ*t*'ye bölünür; L, K'ye çok yakınken Δ*s* / Δ*t* = *v* olur.",
-        "Sonuç: *a*ₘ = Δ*v* / Δ*t* = *v*² / *r*; yönü merkeze doğrudur."
-      ]
+        "Cisim K'den L'ye giderken sürati aynı kalır, hızının yönü değişir.",
+        "İki hızın farkı Δ*v* merkeze doğrudur; ivme de öyle.",
+        "Üçgenlerin benzerliğinden *a*ₘ = *v*² / *r* bulunur."
+      ],
+      "webScene": {
+        "scene": "deltaVelocity",
+        "beats": [
+          {
+            "phase": "ciz",
+            "caption": "Cisim K'den L'ye giderken sürati aynı kalır, hızının yönü değişir."
+          },
+          {
+            "phase": "fark",
+            "caption": "İki hızın farkı Δ*v* merkeze doğrudur; ivme de öyle."
+          },
+          {
+            "phase": "buyukluk",
+            "caption": "Üçgenlerin benzerliğinden *a*ₘ = *v*² / *r* bulunur."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "formula",
@@ -72,23 +82,46 @@
       "type": "steps",
       "title": "Çember üzerinde konum",
       "steps": [
-        "**Açısal konum (*θ*):** başlangıçtaki yarıçap ile şimdiki yarıçap arasındaki açı (rad).",
-        "**Taranan açı:** *θ* = *ω*·*t*; bir turda *θ* = 2π rad.",
-        "**Alınan yol (yay):** *s* = *v*·*t* = *θ*·*r*.",
-        "**Tur sayısı:** *t* / *T*; tam tur sonra cisim başladığı noktaya döner.",
-        "**Konum vektörü:** merkezden cisme çizilen yarıçap; boyu sabittir, yönü *θ* kadar döner."
-      ]
+        "Açısal konum *θ* = *ω*·*t*, alınan yol *s* = *θ*·*r*.",
+        "Yarıçapı 10 m olan dönme dolap 30 s'de yarım tur atar, 30 m yol alır."
+      ],
+      "webScene": {
+        "scene": "arcPosition",
+        "beats": [
+          {
+            "phase": "aci",
+            "caption": "Açısal konum *θ* = *ω*·*t*, alınan yol *s* = *θ*·*r*."
+          },
+          {
+            "phase": "dolap",
+            "caption": "Yarıçapı 10 m olan dönme dolap 30 s'de yarım tur atar, 30 m yol alır."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
-      "title": "Örnek: dönme dolapta konum",
-      "lead": "Yarıçapı 10 m olan dönme dolap bir turu 60 s'de düzgün tamamlıyor. En alttaki kabine binen Zafer'in 15 s ve 30 s sonraki konumunu, taradığı açıyı ve aldığı yolu bulun (π = 3).",
+      "title": "Kayış ve ortak mil",
       "steps": [
-        "*ω* = 2π / *T* = 2 · 3 / 60 s = 0,1 rad/s; *v* = *ω*·*r* = 0,1 rad/s · 10 m = 1 m/s",
-        "15 s'de: *θ* = *ω*·*t* = 1,5 rad = çeyrek tur; *s* = *v*·*t* = 15 m. Kabin merkez yüksekliğindedir.",
-        "30 s'de: *θ* = 3 rad = yarım tur; *s* = 30 m. Kabin en üsttedir.",
-        "En üstte hız en alttakinin tersi yöndedir; sürat yine 1 m/s'dir."
-      ]
+        "Kayışla bağlı tekerlerin çevre süratleri eşittir; küçük teker daha hızlı döner.",
+        "Aynı mile bağlı tekerlerin açısal hızları eşittir; büyük tekerin çevresi daha süratlidir."
+      ],
+      "webScene": {
+        "scene": "beltGears",
+        "beats": [
+          {
+            "phase": "kayis",
+            "caption": "Kayışla bağlı tekerlerin çevre süratleri eşittir; küçük teker daha hızlı döner."
+          },
+          {
+            "phase": "mil",
+            "caption": "Aynı mile bağlı tekerlerin açısal hızları eşittir; büyük tekerin çevresi daha süratlidir."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
     },
     {
       "type": "formula",
@@ -104,190 +137,53 @@
     },
     {
       "type": "steps",
-      "title": "Deney: merkezcil kuvvet neye bağlı?",
+      "title": "Merkezcil kuvvet sürate ve yarıçapa nasıl bağlı?",
       "steps": [
-        "**Düzenek:** cam borudan geçen ipin üst ucunda lastik tıpa, alt ucunda asılı kütleler; tıpa yatay çemberde döndürülür.",
-        "**Kuvvet ve yarıçap:** asılı ağırlık merkezcil kuvveti verir; ipe takılan ataş yarıçapı sabit tutar, *r* cetvelle ölçülür.",
-        "**Sürat:** 10 turun süresi ölçülüp 10'a bölünerek *T* bulunur; sürat *v* = 2π·*r* / *T* ile hesaplanır.",
-        "**1. bölüm:** *r* ve tıpa sabit, asılı ağırlık 2 katına çıkarılır. Beklenen: *v*² de 2 katına çıkar.",
-        "**2. bölüm:** asılı ağırlık sabit, *r* 2 katına çıkarılır. Beklenen: *v*² de 2 katına çıkar.",
-        "**Sonuç:** iki bölüm *F*ₘ = *m*·*v*² / *r* ile uyumludur; sabit süratte *r* etkisi sonraki iki slaytta."
-      ]
-    },
-    {
-      "type": "simulation",
-      "title": "Simülasyon: merkezcil kuvvet",
-      "simulation": "uniformCircularMotion",
-      "start": {
-        "radius": 0.5,
-        "period": 1,
-        "mass": 0.5
+        "0,5 kg'lık disk 0,5 m'lik ipin ucunda 2 m/s ile dönüyor. Gereken merkezcil kuvvet 4 N.",
+        "Sürat iki katına, 4 m/s'ye çıkınca gereken kuvvet dört katına, 16 N'a çıkar.",
+        "Sürat yavaşça artarken noktalar bir eğri çizer: kuvvet süratin karesiyle artar.",
+        "İp iki kat uzun olsaydı aynı süratte kuvvetin yarısı yeterdi: 4 m/s'de 8 N.",
+        "İki disk birlikte dönüp turu aynı sürede tamamlarsa dıştakinin sürati de kuvveti de iki kattır."
+      ],
+      "webScene": {
+        "scene": "circleForceGraph",
+        "beats": [
+          {
+            "phase": "yavas",
+            "caption": "0,5 kg'lık disk 0,5 m'lik ipin ucunda 2 m/s ile dönüyor. Gereken merkezcil kuvvet 4 N."
+          },
+          {
+            "phase": "hizli",
+            "caption": "Sürat iki katına, 4 m/s'ye çıkınca gereken kuvvet dört katına, 16 N'a çıkar."
+          },
+          {
+            "phase": "egri",
+            "caption": "Sürat yavaşça artarken noktalar bir eğri çizer: kuvvet süratin karesiyle artar."
+          },
+          {
+            "phase": "yaricap",
+            "caption": "İp iki kat uzun olsaydı aynı süratte kuvvetin yarısı yeterdi: 4 m/s'de 8 N."
+          },
+          {
+            "phase": "acisal",
+            "caption": "İki disk birlikte dönüp turu aynı sürede tamamlarsa dıştakinin sürati de kuvveti de iki kattır."
+          }
+        ],
+        "start": {}
       }
     },
     {
-      "type": "graph",
-      "title": "Yarıçap artınca kuvvet artar mı?",
-      "graph": {
-        "kind": "line",
-        "xLabel": "Yarıçap (m)",
-        "yLabel": "Merkezcil kuvvet (N)",
-        "series": [
-          {
-            "name": "Sabit sürat (*v* = 2 m/s)",
-            "points": [
-              [
-                0.2,
-                10.0
-              ],
-              [
-                0.25,
-                8.0
-              ],
-              [
-                0.3,
-                6.6667
-              ],
-              [
-                0.35,
-                5.7143
-              ],
-              [
-                0.4,
-                5.0
-              ],
-              [
-                0.45,
-                4.4444
-              ],
-              [
-                0.5,
-                4.0
-              ],
-              [
-                0.55,
-                3.6364
-              ],
-              [
-                0.6,
-                3.3333
-              ],
-              [
-                0.65,
-                3.0769
-              ],
-              [
-                0.7,
-                2.8571
-              ],
-              [
-                0.75,
-                2.6667
-              ],
-              [
-                0.8,
-                2.5
-              ],
-              [
-                0.85,
-                2.3529
-              ],
-              [
-                0.9,
-                2.2222
-              ],
-              [
-                0.95,
-                2.1053
-              ],
-              [
-                1.0,
-                2.0
-              ]
-            ]
-          },
-          {
-            "name": "Sabit periyot (*T* = 1 s)",
-            "points": [
-              [
-                0.2,
-                3.9478
-              ],
-              [
-                0.25,
-                4.9348
-              ],
-              [
-                0.3,
-                5.9218
-              ],
-              [
-                0.35,
-                6.9087
-              ],
-              [
-                0.4,
-                7.8957
-              ],
-              [
-                0.45,
-                8.8826
-              ],
-              [
-                0.5,
-                9.8696
-              ],
-              [
-                0.55,
-                10.8566
-              ],
-              [
-                0.6,
-                11.8435
-              ],
-              [
-                0.65,
-                12.8305
-              ],
-              [
-                0.7,
-                13.8174
-              ],
-              [
-                0.75,
-                14.8044
-              ],
-              [
-                0.8,
-                15.7914
-              ],
-              [
-                0.85,
-                16.7783
-              ],
-              [
-                0.9,
-                17.7653
-              ],
-              [
-                0.95,
-                18.7522
-              ],
-              [
-                1.0,
-                19.7392
-              ]
-            ]
-          }
-        ],
-        "shadeArea": false,
-        "xStep": 0.2,
-        "yStep": 5,
-        "note": "Kütle 0,5 kg. Sürat sabitken *F*ₘ = *m*·*v*² / *r*: yarıçap 2 katına çıkınca kuvvet yarıya iner. Periyot sabitken *F*ₘ = *m*·*ω*²·*r*: kuvvet yarıçapla doğru orantılı artar."
+      "type": "simulation",
+      "title": "Oyun: diski çemberde tut",
+      "simulation": "uniformCircularMotion",
+      "webSim": {
+        "simulation": "circleGame",
+        "start": {}
       }
     },
     {
       "type": "steps",
-      "title": "Yatay düzlemde düzgün çembersel hareket",
+      "title": "Yatay düzlemde ipe bağlı cisim",
       "steps": [
         "Üstten görünüş: hız teğet, ip merkeze çeker. İpteki gerilme merkezcil kuvvettir: *F*ᵢₚ = *F*ₘ.",
         "Yandan görünüş: *N* ile *m*·*g* dengelenir; yatay tek kuvvet gerilmedir: *F*ᵢₚ = *m*·*v*² / *r*.",
@@ -296,7 +192,7 @@
         "*ω* sabitken *v* = *ω*·*r*, *v* ⟂ *r*; *T* = 2π / *ω* ve *F*ₘ = *m*·*ω*²·*r*."
       ],
       "webScene": {
-        "scene": "horizontalCircle",
+        "scene": "horizontalCircleTeknik",
         "beats": [
           {
             "phase": "topview",
@@ -324,18 +220,7 @@
     },
     {
       "type": "steps",
-      "title": "Diyagramdan denkleme",
-      "steps": [
-        "Yatay masada ipe bağlı cisim: *N* ile *m*·*g* dengelenir; ipteki gerilme *F*ᵢₚ merkezcil kuvveti sağlar: *F*ᵢₚ = *m*·*v*² / *r*.",
-        "Düşey çemberin en üstünde gerilme ve ağırlık ikisi de merkeze doğrudur: *F*ᵢₚ + *m*·*g* = *m*·*v*² / *r*.",
-        "En altında gerilme merkeze, ağırlık dışa doğrudur: *F*ᵢₚ − *m*·*g* = *m*·*v*² / *r*.",
-        "Aynı süratte ip en altta en çok, en üstte en az gerilir.",
-        "En üstte ipin gevşememesi için *F*ᵢₚ ≥ 0 olmalıdır: *v* ≥ √(*g*·*r*)."
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Düşey düzlemde çembersel hareket",
+      "title": "Düşey düzlemde ipe bağlı cisim",
       "steps": [
         "En üstte gerilme ve ağırlık ikisi de merkeze (aşağı) doğrudur: *F*ᵢₚ + *m*·*g* = *m*·*v*² / *r*.",
         "En altta gerilme merkeze (yukarı), ağırlık dışa doğrudur: *F*ᵢₚ − *m*·*g* = *m*·*v*² / *r*.",
@@ -345,7 +230,7 @@
         "*v* küçükse ip gevşer, cisim düşer; *v* yeterliyse ip gergin kalır, cisim çembersel yolda döner."
       ],
       "webScene": {
-        "scene": "verticalCircle",
+        "scene": "verticalCircleTeknik",
         "beats": [
           {
             "phase": "top",
@@ -387,7 +272,7 @@
         "Ölüm kuyusunda motosiklet duvarda kalır: lastik–duvar sürtünmesi ağırlığı dengeler, *N* merkezcildir."
       ],
       "webScene": {
-        "scene": "cylinderCircular",
+        "scene": "cylinderCircularTeknik",
         "beats": [
           {
             "phase": "topview",
@@ -429,7 +314,7 @@
         "Masada ipli cisimde gerilme yatay, *F*ᵢₚ = *F*ₘ; konik sarkaçta gerilme eğik, yalnız yatay bileşeni *F*ₘ."
       ],
       "webScene": {
-        "scene": "conicalPendulum",
+        "scene": "conicalPendulumTeknik",
         "beats": [
           {
             "phase": "views",
@@ -461,15 +346,82 @@
     },
     {
       "type": "steps",
-      "title": "Örnek: çamaşır makinesinin kazanı",
-      "lead": "Sıkma programında 0,25 m yarıçaplı kazan dakikada 600 tur atıyor. Kazanın çeperindeki bir çorabın frekansını, açısal hızını, süratini ve merkezcil ivmesini bulun (π = 3).",
+      "title": "Dönme dolapta en üst ve en alt nokta",
       "steps": [
-        "*f* = 600 tur / 60 s = 10 Hz; *T* = 1 / *f* = 0,1 s",
-        "*ω* = 2π·*f* = 2 · 3 · 10 Hz = 60 rad/s",
-        "*v* = *ω*·*r* = 60 rad/s · 0,25 m = 15 m/s",
-        "*a*ₘ = *ω*²·*r* = (60 rad/s)² · 0,25 m = 900 m/s²: *g*'nin 90 katı",
-        "Delikler çamaşırı tutar ama suyu tutamaz: merkezcil kuvvet alamayan su, teğet doğrultuda kazandan ayrılır."
-      ]
+        "Dolap sabit süratle dönerken yolcunun hızı çembere teğettir, ivmesi her an merkeze doğrudur.",
+        "En üstte merkez aşağıdadır: *m*·*g* − *N* = *m*·*v*² / *r*. Koltuk ağırlıktan daha az iter, yolcu hafif hisseder.",
+        "En altta merkez yukarıdadır: *N* − *m*·*g* = *m*·*v*² / *r*. Koltuk ağırlıktan daha çok iter, yolcu ağır hisseder.",
+        "Koltuğun yukarı doğru uyguladığı kuvvet bir tur boyunca 625 N ile 375 N arasında değişir; ağırlık hep 500 N'dur.",
+        "Sürat 10 m/s olursa en üstte *N* = 0 olur: yolcu bir an ağırlıksız hisseder. En altta *N* = 1000 N.",
+        "Büyük dönme dolaplar çok yavaş döner; merkezcil kuvvet küçücüktür, bu farkı hissetmeyiz."
+      ],
+      "webScene": {
+        "scene": "ferrisWheel",
+        "beats": [
+          {
+            "phase": "don",
+            "caption": "Dolap sabit süratle dönerken yolcunun hızı çembere teğettir, ivmesi her an merkeze doğrudur."
+          },
+          {
+            "phase": "ust",
+            "caption": "En üstte merkez aşağıdadır: *m*·*g* − *N* = *m*·*v*² / *r*. Koltuk ağırlıktan daha az iter, yolcu hafif hisseder."
+          },
+          {
+            "phase": "alt",
+            "caption": "En altta merkez yukarıdadır: *N* − *m*·*g* = *m*·*v*² / *r*. Koltuk ağırlıktan daha çok iter, yolcu ağır hisseder."
+          },
+          {
+            "phase": "grafik",
+            "caption": "Koltuğun yukarı doğru uyguladığı kuvvet bir tur boyunca 625 N ile 375 N arasında değişir; ağırlık hep 500 N'dur."
+          },
+          {
+            "phase": "hizli",
+            "caption": "Sürat 10 m/s olursa en üstte *N* = 0 olur: yolcu bir an ağırlıksız hisseder. En altta *N* = 1000 N."
+          },
+          {
+            "phase": "yavas",
+            "caption": "Büyük dönme dolaplar çok yavaş döner; merkezcil kuvvet küçücüktür, bu farkı hissetmeyiz."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Çukurun dibi ve tepenin üstü",
+      "steps": [
+        "Düz yolda düşeyde ivme yoktur: normal kuvvet ağırlığa eşittir.",
+        "Çukurun dibinde merkez yukarıdadır: *N* − *m*·*g* = *m*·*v*² / *r*. Yol aracı ağırlığından daha büyük kuvvetle iter.",
+        "Tepenin üstünde merkez aşağıdadır: *m*·*g* − *N* = *m*·*v*² / *r*. Normal kuvvet ağırlıktan küçüktür.",
+        "Tepede *v*² = *g*·*r* olunca *N* sıfırlanır; araç bu süratte ya da daha hızlıysa yoldan ayrılır.",
+        "Aynı araç, aynı sürat: normal kuvvet çukurda en büyük, tepede en küçüktür."
+      ],
+      "webScene": {
+        "scene": "valleyHill",
+        "beats": [
+          {
+            "phase": "duz",
+            "caption": "Düz yolda düşeyde ivme yoktur: normal kuvvet ağırlığa eşittir."
+          },
+          {
+            "phase": "cukur",
+            "caption": "Çukurun dibinde merkez yukarıdadır: *N* − *m*·*g* = *m*·*v*² / *r*. Yol aracı ağırlığından daha büyük kuvvetle iter."
+          },
+          {
+            "phase": "tepe",
+            "caption": "Tepenin üstünde merkez aşağıdadır: *m*·*g* − *N* = *m*·*v*² / *r*. Normal kuvvet ağırlıktan küçüktür."
+          },
+          {
+            "phase": "sinir",
+            "caption": "Tepede *v*² = *g*·*r* olunca *N* sıfırlanır; araç bu süratte ya da daha hızlıysa yoldan ayrılır."
+          },
+          {
+            "phase": "ozet",
+            "caption": "Aynı araç, aynı sürat: normal kuvvet çukurda en büyük, tepede en küçüktür."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
@@ -483,7 +435,7 @@
         "Sürat değiştiği için teğetsel ivme de var: net kuvvet yalnızca alt ve üst noktada merkeze doğrudur."
       ],
       "webScene": {
-        "scene": "loopCoaster",
+        "scene": "loopCoasterTeknik",
         "beats": [
           {
             "phase": "ramp",
@@ -516,6 +468,22 @@
     },
     {
       "type": "steps",
+      "title": "Oyun: düşey çemberde",
+      "lead": "Önce hesaplayın, sonra deneyin. Sürtünme yok, *g* = 10 m/s².",
+      "steps": [
+        "**Çukur:** dipte istenen normal kuvvet için sürati ayarlayın.",
+        "**Tepe:** normal kuvvetin sıfırlandığı sınır sürati bulun.",
+        "**Sarkaç:** en altta istenen gerilme için topu ne kadar kaldırmalı?",
+        "**Halka:** cisim halkayı düşmeden dönsün; en az hangi yükseklikten bırakılmalı?"
+      ],
+      "webSim": {
+        "simulation": "verticalCircleGame",
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
       "title": "Hatırlayalım: statik sürtünme",
       "recallFrom": [
         "g11-kuvvet-ve-hareket-surtunme-kuvveti"
@@ -538,7 +506,7 @@
         "Kütle sadeleşir: *m* ile 2*m* aynı *ω*'da kayar; *ω*ₘₐₓ kütleye bağlı değildir."
       ],
       "webScene": {
-        "scene": "flatTurntable",
+        "scene": "flatTurntableTeknik",
         "beats": [
           {
             "phase": "spin",
@@ -579,7 +547,7 @@
         "*v*ₘₐₓ = √(*μ*ₛ·*g*·*r*): kütle sadeleşir, kamyon ve otomobil için sınır aynıdır."
       ],
       "webScene": {
-        "scene": "flatCurve",
+        "scene": "flatCurveTeknik",
         "beats": [
           {
             "phase": "topview",
@@ -617,7 +585,7 @@
         "Özet: tan *θ* = *v*² / (*g*·*r*); *N*'nin yatay bileşeni merkezcil kuvvettir; sürtünme yardım eder."
       ],
       "webScene": {
-        "scene": "bankedCurve",
+        "scene": "bankedCurveTeknik",
         "beats": [
           {
             "phase": "rear",
@@ -659,7 +627,7 @@
         "Eğimli virajla aynı mantık: yatay bileşen merkezcil kuvvettir, sürtünme sınırı genişletir."
       ],
       "webScene": {
-        "scene": "tiltedTurntable",
+        "scene": "tiltedTurntableTeknik",
         "beats": [
           {
             "phase": "section",
@@ -703,22 +671,24 @@
       ]
     },
     {
-      "type": "steps",
-      "title": "Örnek: hız sınırı levhası",
-      "lead": "Yarıçapı 125 m olan düz ve yatay bir virajda ıslak yolda *μ*ₛ = 0,5'tir (*g* = 10 m/s²). Araçlar bu virajı kaymadan en çok hangi süratle dönebilir? 30 m/s ile giren araca ne olur?",
-      "steps": [
-        "Merkezcil kuvveti statik sürtünme sağlar; en büyük değeri *μ*ₛ·*m*·*g*'dir.",
-        "*μ*ₛ·*m*·*g* = *m*·*v*² / *r* → *v*² = *μ*ₛ·*g*·*r* = 0,5 · 10 · 125 = 625",
-        "*v*ₘₐₓ = 25 m/s = 90 km/h; kütle sadeleştiği için kamyon için de aynıdır.",
-        "30 m/s için gereken *μ*ₛ = *v*² / (*g*·*r*) = 900 / 1250 = 0,72 > 0,5: araç kayar, virajın dışına savrulur.",
-        "Levhadaki sınır, güvenlik payı bırakılarak bu değerin altında seçilir."
-      ]
-    },
-    {
       "type": "imageText",
       "title": "Virajda hız sınırı neden önemli?",
       "image": "g12-cembersel-hareket-egimli-viraj.jpg",
       "body": "Sürat 2 katına çıkınca virajı dönmek için gereken kuvvet 4 katına çıkar; lastiklerin sağlayabileceği sürtünme ise artmaz.\n\nIslak, buzlu ya da kumlu yolda *μ*ₛ küçülür, sınır sürat düşer. Bu yüzden hız sınırına uymak ve kötü havada daha da yavaşlamak gerekir.\n\nFotoğraftaki test pistinde viraj dışa doğru yükseltilmiştir: normal kuvvetin yatay bileşeni de merkezcil kuvvete katkı verir."
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: virajı güvenle dön",
+      "lead": "Önce hesaplayın, sonra deneyin. *g* = 10 m/s².",
+      "steps": [
+        "**En büyük sürat:** düz virajda kaymadan dönülebilen en büyük sürati bulun.",
+        "**Lastik:** verilen sürat için gereken sürtünme katsayısını bulun.",
+        "**Buzlu eğim:** sürtünmesiz yolda ideal eğim açısını bulun."
+      ],
+      "webSim": {
+        "simulation": "curveGame",
+        "start": {}
+      }
     },
     {
       "type": "summary",

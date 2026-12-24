@@ -27,16 +27,31 @@
       ]
     },
     {
-      "type": "imageText",
-      "title": "Birinci kanun: yörüngeler",
-      "image": "g12-cembersel-hareket-elips-yorunge.png",
-      "body": "Gezegenler Güneş'in çevresinde elips biçimli yörüngelerde dolanır; Güneş elipsin odaklarından birindedir.\n\nŞekildeki elips abartılı basık çizildi. Dünya'nınki gibi çoğu gezegenin yörüngesi çembere çok yakındır."
-    },
-    {
-      "type": "imageText",
-      "title": "İkinci kanun: alanlar",
-      "image": "g12-cembersel-hareket-esit-alanlar.png",
-      "body": "Güneş ile gezegeni birleştiren doğru, eşit sürelerde eşit alanlar tarar.\n\nGezegen Güneş'e yakınken eşit alanı taramak için daha uzun bir yay alır: günberide en hızlı, günötede en yavaştır."
+      "type": "steps",
+      "title": "Birinci kanun: elips yörünge",
+      "steps": [
+        "Elipste iki odağa uzaklıkların toplamı hep aynıdır.",
+        "Güneş, elipsin odaklarından birindedir.",
+        "Odaklar yaklaştıkça elips çembere benzer."
+      ],
+      "webScene": {
+        "scene": "ellipseString",
+        "beats": [
+          {
+            "phase": "ip",
+            "caption": "Elipste iki odağa uzaklıkların toplamı hep aynıdır."
+          },
+          {
+            "phase": "odak",
+            "caption": "Güneş, elipsin odaklarından birindedir."
+          },
+          {
+            "phase": "basik",
+            "caption": "Odaklar yaklaştıkça elips çembere benzer."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
@@ -52,14 +67,47 @@
     },
     {
       "type": "steps",
-      "title": "Alanlar kanunu ve açısal momentum",
+      "title": "İkinci kanun: eşit alanlar",
       "steps": [
-        "Güneş'in gezegene uyguladığı çekim kuvveti hep Güneş'e doğrudur.",
-        "Kuvvetin doğrultusu Güneş'ten geçtiği için Güneş'e göre torku sıfırdır.",
-        "Tork sıfır olduğundan gezegenin Güneş'e göre açısal momentumu korunur.",
-        "Günberi ve günötede *L* = *m*·*v*·*r* aynıdır: *r* küçükken *v* büyük olur.",
-        "Korunan açısal momentum, eşit sürelerde eşit alan taranması demektir."
-      ]
+        "Güneş–gezegen doğrusu eşit sürelerde eşit alanlar tarar.",
+        "Gezegen günberide en hızlı, günötede en yavaştır.",
+        "Çekimin Güneş'e göre torku sıfırdır; açısal momentum korunur."
+      ],
+      "webScene": {
+        "scene": "equalAreas",
+        "beats": [
+          {
+            "phase": "alan",
+            "caption": "Güneş–gezegen doğrusu eşit sürelerde eşit alanlar tarar."
+          },
+          {
+            "phase": "surat",
+            "caption": "Gezegen günberide en hızlı, günötede en yavaştır."
+          },
+          {
+            "phase": "tork",
+            "caption": "Çekimin Güneş'e göre torku sıfırdır; açısal momentum korunur."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Halley kuyruklu yıldızı",
+      "steps": [
+        "Periyodu yaklaşık 76 yıl; Güneş'in yakınından hızla geçer, uzakta yavaşlar."
+      ],
+      "webScene": {
+        "scene": "halleyOrbit",
+        "beats": [
+          {
+            "phase": "yorunge",
+            "caption": "Periyodu yaklaşık 76 yıl; Güneş'in yakınından hızla geçer, uzakta yavaşlar."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "formula",
@@ -74,51 +122,49 @@
       ]
     },
     {
-      "type": "graph",
-      "title": "Periyodun karesi ve uzaklığın küpü",
-      "graph": {
-        "kind": "line",
-        "xLabel": "Yarı büyük eksenin küpü (AB³)",
-        "yLabel": "Periyodun karesi (yıl²)",
-        "series": [
+      "type": "steps",
+      "title": "Uzaktaki gezegenin yılı uzundur",
+      "steps": [
+        "4 AB uzaktaki gezegen bir turu 8 yılda tamamlar.",
+        "*T*² ile *r*³ grafiğinde bütün gezegenler aynı doğru üzerindedir."
+      ],
+      "webScene": {
+        "scene": "periodGraph",
+        "beats": [
           {
-            "name": "Gezegenler",
-            "points": [
-              [
-                0.058,
-                0.058
-              ],
-              [
-                0.3784,
-                0.3785
-              ],
-              [
-                1.0,
-                1.0
-              ],
-              [
-                3.5375,
-                3.5378
-              ]
-            ]
+            "phase": "dolan",
+            "caption": "4 AB uzaktaki gezegen bir turu 8 yılda tamamlar."
+          },
+          {
+            "phase": "grafik",
+            "caption": "*T*² ile *r*³ grafiğinde bütün gezegenler aynı doğru üzerindedir."
           }
         ],
-        "shadeArea": false,
-        "xStep": 0.5,
-        "yStep": 0.5,
-        "note": "Merkür, Venüs, Dünya ve Mars. AB (astronomik birim): Dünya ile Güneş arasındaki ortalama uzaklık. Noktalar aynı doğru üzerindedir: *T*² / *r*³ dört gezegende de aynıdır."
+        "start": {}
       }
     },
     {
       "type": "steps",
-      "title": "Etkinlik: iple elips çizin",
+      "title": "Yörüngedeki uydunun enerjisi",
       "steps": [
-        "**Malzeme:** mantar pano, iki raptiye, uçları bağlanmış bir ip halkası, kalem.",
-        "**Yöntem:** raptiyeleri batırın; ipi raptiyelerin çevresine geçirip kalemle gergin tutarak bir tur çizin.",
-        "**Değişken:** raptiyeler arasındaki uzaklık; ip aynı kalır.",
-        "**Gözlem:** raptiyeler yaklaştıkça elips çembere benzer, uzaklaştıkça basıklaşır.",
-        "**Sonuç:** raptiyeler odaklardır; Güneş bir raptiyenin yerindedir, öbür odak boştur."
-      ]
+        "Toplam enerji negatiftir: uydu çekim alanına bağlıdır.",
+        "Üçüncü kanun, kütle çekim yasasından çıkar."
+      ],
+      "webScene": {
+        "scene": "orbitEnergy",
+        "beats": [
+          {
+            "phase": "cubuk",
+            "caption": "Toplam enerji negatiftir: uydu çekim alanına bağlıdır."
+          },
+          {
+            "phase": "periyot",
+            "caption": "Üçüncü kanun, kütle çekim yasasından çıkar."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
     },
     {
       "type": "imageText",
@@ -139,6 +185,28 @@
       ]
     },
     {
+      "type": "steps",
+      "title": "Galileo ne gördü?",
+      "steps": [
+        "Dört ışık noktası Jüpiter'in çevresinde dolanıyordu.",
+        "Venüs'ün evreleri, Güneş'in çevresinde dolandığını destekledi."
+      ],
+      "webScene": {
+        "scene": "jupiterMoons",
+        "beats": [
+          {
+            "phase": "geceler",
+            "caption": "Dört ışık noktası Jüpiter'in çevresinde dolanıyordu."
+          },
+          {
+            "phase": "venus",
+            "caption": "Venüs'ün evreleri, Güneş'in çevresinde dolandığını destekledi."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
       "type": "imageText",
       "title": "Galileo'nun Jüpiter gözlemleri",
       "image": "g12-cembersel-hareket-sidereus-nuncius.jpg",
@@ -146,14 +214,18 @@
     },
     {
       "type": "steps",
-      "title": "Örnek: Halley kuyruklu yıldızı",
-      "lead": "Halley kuyruklu yıldızı Güneş'in çevresinde çok basık bir elips yörüngede yaklaşık 76 yılda bir dolanır. Neden Güneş'in yakınından hızla geçip yörüngesinin büyük bölümünü uzakta geçirir? Yörüngesinin büyüklüğü Dünya'nınkiyle nasıl karşılaştırılır?",
+      "title": "Oyun: yörünge ustası",
+      "lead": "Kepler'in üç kanununu kullan.",
       "steps": [
-        "Güneş elipsin bir odağındadır; günberide kuyruklu yıldız Güneş'e çok yakın, günötede çok uzaktır.",
-        "Eşit sürelerde eşit alan taranır: Güneş'e yakınken kısa sürede uzun bir yay alır, yani hızlıdır.",
-        "Uzakta aynı alanı taramak için kısa bir yay yeter: yavaş gider, bu bölgede uzun süre kalır.",
-        "İkisi de Güneş'in çevresinde dolanır; periyodu 76 yıl, Dünya'nınki 1 yıl olduğundan yarı büyük ekseni çok daha büyüktür."
-      ]
+        "**Hangi kanun?** Doğru yanıtı seçin.",
+        "**Eşit alanlar:** süreyi bulun.",
+        "**Günberide sürat:** sürati bulun.",
+        "**Yerleştir:** periyoda uygun uzaklığı bulun."
+      ],
+      "webSim": {
+        "simulation": "keplerGame",
+        "start": {}
+      }
     },
     {
       "type": "summary",

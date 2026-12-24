@@ -1,0 +1,14 @@
+// `jupiterMoons` (12. sınıf Çembersel Hareket: Galileo'nun gözlemleri; web'e özel, 2026-12-24).
+import { TC, saydam, evre, kalem, ok, disk, sinirla, alfaRenk, olcuYatay, olcuDusey } from "../anim/teknikCizim.js";
+import { arka, yazi } from "./_manyetikKuvvet.js";
+import { kutucuk, dolu, insan } from "./_enerjiMavi.js";
+import { grafik, ond, yol, bayrak } from "./_yol.js";
+import { m, satir, toprak } from "./_guvenlik.js";
+import { PI2, YER, GUNES, YESIL, MOR, elips, daire, kure, teker, kivrik, ayrik, yorungede, yorungeCiz, atis, gunes } from "./_gok.js";
+export const fazlar = [{ name: "geceler", duration: 10 }, { name: "venus", duration: 10 }];
+const SURE = Object.fromEntries(fazlar.map((x) => [x.name, x.duration]));
+export function ciz(ctx, w, h, kare, b, ortam) {
+  const f = kare.faz, p = kare.oynayanIlerleme, t = p * SURE[f], e = (x, y) => evre(p, x, y); arka(ctx, w, h, kare, ortam);
+  if (f === "geceler") { const n = Math.min(5, 1 + Math.floor(p * 6)); for (let g = 0; g < n; g++) { const y = 92 + 52 * g; m(ctx, 1, `${g + 1}. gece`, 24, y, TC.soluk, "left", 16); kure(ctx, 210, y, 13, TC.ivme, 0.5); [[24, 3.55, 0.4], [38, 1.77, 2.2], [60, 0.88, 4], [105, 0.376, 1.1]].forEach(([R, w1, a], i) => { const u = a + w1 * g, x = R * Math.cos(u); if (Math.abs(x) > 14 || Math.sin(u) > 0) disk(ctx, 210 + x, y, 4, [TC.konum, TC.hiz, YESIL, TC.cizgi][i]); }); } satir(ctx, e, [["Jüpiter'in yanındaki", TC.ivme, 0], ["dört nokta her gece yer", 0, 0], ["değiştiriyor.", 0, 0], ["Demek ki Jüpiter'in", TC.konum, 4], ["çevresinde dolanıyorlar.", TC.konum, 4]], 346, 130); return; }
+  const C = [130, 200], D = [130, 344], a = -Math.PI / 2 + 0.35 + (PI2 - 0.7) * e(0.02, 0.95), V = [C[0] + 78 * Math.cos(a), C[1] - 78 * Math.sin(a)]; daire(ctx, ...C, 78, TC.soluk, 1.8, { kesik: [6, 5] }); gunes(ctx, ...C, 13); kure(ctx, ...D, 10, YER, 0.8); m(ctx, 1, "Dünya", D[0] + 18, D[1], YER, "left", 16); kure(ctx, ...V, 8, TC.konum, 0.9); const L = Math.hypot(V[0] - D[0], V[1] - D[1]), s = [C[0] - V[0], C[1] - V[1]], g = [D[0] - V[0], D[1] - V[1]], c = (s[0] * g[0] + s[1] * g[1]) / 78 / L, yan = -Math.sign(s[0] * g[1] - s[1] * g[0]) || 1, r = Math.min(3400 / L, 50), O = [282, 200]; daire(ctx, ...O, r, TC.soluk, 1.8); const Y = []; for (let i = 0; i <= 24; i++) { const u = -Math.PI / 2 + Math.PI * i / 24; Y.push([O[0] - yan * r * Math.cos(u), O[1] + r * Math.sin(u)]); } for (let i = 24; i >= 0; i--) { const u = -Math.PI / 2 + Math.PI * i / 24; Y.push([O[0] + yan * c * r * Math.cos(u), O[1] + r * Math.sin(u)]); } dolu(ctx, Y, TC.konum, 0.85); m(ctx, 1, "teleskopta", 282, 284, TC.soluk, "center", 16); satir(ctx, e, [["Venüs, Ay gibi evreler", TC.konum, 0], ["gösterir.", TC.konum, 0], ["Yakınken büyük bir hilal,", 0, 3], ["uzakken küçük, dolun.", 0, 3], ["Venüs Güneş'i dolanıyor.", YESIL, 5]], 350, 130);
+}

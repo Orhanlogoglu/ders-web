@@ -27,21 +27,31 @@
       ]
     },
     {
-      "type": "imageText",
-      "title": "Üç hareket türü",
-      "image": "g12-cembersel-hareket-uc-hareket.png",
-      "body": ""
-    },
-    {
       "type": "steps",
       "title": "Öteleme, dönme, dönerek öteleme",
       "steps": [
-        "**Öteleme:** cismin bütün noktaları aynı anda aynı hızla, aynı yönde hareket eder.",
-        "**Dönme:** cisim bir eksen çevresinde döner; bütün noktaları aynı açısal hızla çember çizer.",
-        "**Dönerek öteleme:** cisim hem ilerler hem kendi ekseni çevresinde döner (yuvarlanan top).",
-        "**Kaymadan yuvarlanma:** bir turda merkez 2π·*r* kadar ilerler; merkezin sürati *v* = *ω*·*r*.",
-        "**Dönme ekseni:** dönme sırasında yeri değişmeyen doğru (vantilatörün mili)."
-      ]
+        "Ötelemede bütün noktalar aynı hızla gider.",
+        "Dönmede bütün noktaların açısal hızı aynıdır.",
+        "Dönerek ötelemede cisim hem ilerler hem döner."
+      ],
+      "webScene": {
+        "scene": "threeMotions",
+        "beats": [
+          {
+            "phase": "oteleme",
+            "caption": "Ötelemede bütün noktalar aynı hızla gider."
+          },
+          {
+            "phase": "donme",
+            "caption": "Dönmede bütün noktaların açısal hızı aynıdır."
+          },
+          {
+            "phase": "yuvarlan",
+            "caption": "Dönerek ötelemede cisim hem ilerler hem döner."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
@@ -55,10 +65,31 @@
       ]
     },
     {
-      "type": "imageText",
-      "title": "Yuvarlanan tekerleğin noktaları",
-      "image": "g12-cembersel-hareket-yuvarlanan-teker.png",
-      "body": "Kaymadan yuvarlanan tekerleğin her noktasının hızı, merkezin öteleme hızı ile dönmeden gelen hızın vektörel toplamıdır.\n\nEn üst nokta 2·*v* ile, merkez *v* ile gider; yere değen nokta o an durgundur.\n\nYani tekerleğin üst kısmı, yere yakın kısmından daha hızlı ilerler."
+      "type": "steps",
+      "title": "Kaymadan yuvarlanan teker",
+      "steps": [
+        "Bir turda merkez, tekerin çevresi kadar ilerler.",
+        "Her noktanın hızı, öteleme ve dönme hızlarının toplamıdır.",
+        "En üst nokta 2*v*, merkez *v* ile gider; yere değen nokta o an durgundur."
+      ],
+      "webScene": {
+        "scene": "wheelPoints",
+        "beats": [
+          {
+            "phase": "tur",
+            "caption": "Bir turda merkez, tekerin çevresi kadar ilerler."
+          },
+          {
+            "phase": "topla",
+            "caption": "Her noktanın hızı, öteleme ve dönme hızlarının toplamıdır."
+          },
+          {
+            "phase": "hizlar",
+            "caption": "En üst nokta 2*v*, merkez *v* ile gider; yere değen nokta o an durgundur."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
@@ -73,75 +104,101 @@
       ]
     },
     {
-      "type": "imageText",
-      "title": "Kütleler eksenden uzaklaşınca",
-      "image": "g12-cembersel-hareket-eylemsizlik-cubuk.png",
-      "body": "İki düzenekte çubuk ve kütleler aynıdır; yalnızca kütlelerin eksene uzaklığı farklıdır.\n\nKütleleri uçta olan çubuğu döndürmeye başlatmak da durdurmak da daha zordur: eylemsizlik momenti daha büyüktür."
+      "type": "steps",
+      "title": "Kütle eksenden uzaklaşınca",
+      "steps": [
+        "Aynı tork, kütlesi eksene yakın çubuğu daha çabuk hızlandırır.",
+        "Aynı çubuğu ucundan döndürmek, ortasından döndürmekten zordur."
+      ],
+      "webScene": {
+        "scene": "inertiaRod",
+        "beats": [
+          {
+            "phase": "yaris",
+            "caption": "Aynı tork, kütlesi eksene yakın çubuğu daha çabuk hızlandırır."
+          },
+          {
+            "phase": "eksen",
+            "caption": "Aynı çubuğu ucundan döndürmek, ortasından döndürmekten zordur."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
-      "title": "Deney: hangi silindir önce iner?",
+      "title": "Cisimlerin eylemsizlik momenti",
       "steps": [
-        "**Düzenek:** eğimi ayarlanabilen tahta, kütleleri ve yarıçapları eşit içi dolu ve içi boş iki silindir, kronometre.",
-        "**Bağımsız değişken:** kütlenin dağılımı (içi dolu ya da içi boş).",
-        "**Bağımlı değişken:** düzlemin sonuna varış süresi.",
-        "**Sabit tutulanlar:** yükseklik, eğim, kütle ve yarıçap; silindirler kaymadan yuvarlanmalıdır.",
-        "**Beklenen sonuç:** içi dolu silindir önce iner; içi boş olanın eylemsizlik momenti daha büyüktür.",
-        "**Neden:** içi boş silindirde enerjinin daha büyük kısmı dönmeye gider, öteleme sürati küçük kalır."
+        "Kütlesi eksenden uzakta toplanan cismin eylemsizlik momenti büyüktür.",
+        "Noktasal kütlelerde *I*, *m*·*r*² değerlerinin toplamıdır."
+      ],
+      "webScene": {
+        "scene": "shapesInertia",
+        "beats": [
+          {
+            "phase": "tablo",
+            "caption": "Kütlesi eksenden uzakta toplanan cismin eylemsizlik momenti büyüktür."
+          },
+          {
+            "phase": "hesap",
+            "caption": "Noktasal kütlelerde *I*, *m*·*r*² değerlerinin toplamıdır."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Cambaz ve koşucu",
+      "steps": [
+        "Uzun sopa cambazın eylemsizlik momentini büyütür.",
+        "Bükülen bacağın eylemsizlik momenti küçülür."
+      ],
+      "webScene": {
+        "scene": "tightrope",
+        "beats": [
+          {
+            "phase": "cambaz",
+            "caption": "Uzun sopa cambazın eylemsizlik momentini büyütür."
+          },
+          {
+            "phase": "bacak",
+            "caption": "Bükülen bacağın eylemsizlik momenti küçülür."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Günlük hayatta eylemsizlik momenti",
+      "steps": [
+        "**Volan:** kütlesi çevresinde toplanmış ağır tekerlek; dönme hızındaki dalgalanmaları azaltır.",
+        "**Bisiklet jantı:** hafif jant, tekerleğin daha kolay hızlanmasını sağlar.",
+        "**Sopa tutuşu:** beyzbol sopasını kısa tutan oyuncu sopayı daha hızlı savurur."
       ]
     },
     {
-      "type": "graph",
-      "title": "Eğik düzlemde sürat–zaman",
-      "graph": {
-        "kind": "line",
-        "xLabel": "Zaman (s)",
-        "yLabel": "Öteleme sürati (m/s)",
-        "series": [
+      "type": "steps",
+      "title": "Rampada kim önce iner?",
+      "steps": [
+        "Kayan küp önce iner, sonra disk, en son halka.",
+        "Eylemsizlik momenti büyük olan daha yavaş hızlanır."
+      ],
+      "webScene": {
+        "scene": "inclineRace",
+        "beats": [
           {
-            "name": "Kayan buz küpü (sürtünmesiz)",
-            "points": [
-              [
-                0,
-                0
-              ],
-              [
-                4,
-                12
-              ]
-            ]
+            "phase": "yaris",
+            "caption": "Kayan küp önce iner, sonra disk, en son halka."
           },
           {
-            "name": "Yuvarlanan dolu silindir",
-            "points": [
-              [
-                0,
-                0
-              ],
-              [
-                4,
-                8
-              ]
-            ]
-          },
-          {
-            "name": "Yuvarlanan halka",
-            "points": [
-              [
-                0,
-                0
-              ],
-              [
-                4,
-                6
-              ]
-            ]
+            "phase": "grafik",
+            "caption": "Eylemsizlik momenti büyük olan daha yavaş hızlanır."
           }
         ],
-        "shadeArea": false,
-        "xStep": 1,
-        "yStep": 2,
-        "note": "Hesaplanmış örnek (ölçüm değildir). Üç cisim aynı eğik düzlemden durgun hâlden bırakılıyor. Eylemsizlik momenti göreli olarak büyük olan cisim daha yavaş hızlanır; kayan cisim dönmediği için en hızlısıdır."
+        "start": {}
       }
     },
     {
@@ -170,37 +227,72 @@
     },
     {
       "type": "steps",
+      "title": "Enerji nasıl paylaşılır?",
+      "steps": [
+        "Potansiyel enerji öteleme ve dönme enerjisine paylaşılır.",
+        "Aynı süratle yuvarlanan halkanın enerjisi diskinkinden büyüktür."
+      ],
+      "webScene": {
+        "scene": "rollEnergy",
+        "beats": [
+          {
+            "phase": "pay",
+            "caption": "Potansiyel enerji öteleme ve dönme enerjisine paylaşılır."
+          },
+          {
+            "phase": "esit",
+            "caption": "Aynı süratle yuvarlanan halkanın enerjisi diskinkinden büyüktür."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
       "title": "Yuvarlanan cisimde enerji",
       "steps": [
         "Kaymadan yuvarlanan cisimde potansiyel enerji öteleme ve dönme kinetik enerjisi arasında paylaşılır.",
-        "Kütle ve yarıçap aynıyken kütlesi eksenden uzakta toplanan cisimde dönmeye giden pay büyük, öteleme sürati küçük olur.",
-        "Dolu kürede kütle eksene diskten de yakın toplanmıştır: önce küre, sonra disk, en son halka iner.",
         "Yere değen nokta o an durgun olduğu için sürtünme ısı üretmez; mekanik enerji korunur.",
         "Sürtünmesiz düzlemde başlangıçta dönmeyen cisim kayar, dönmez: enerjinin tamamı ötelemeye gider."
       ]
     },
     {
       "type": "steps",
-      "title": "Örnek: halka mı disk mi?",
-      "lead": "Kütleleri ve yarıçapları eşit bir halka ile dolu bir disk, yatay yolda aynı öteleme süratiyle kaymadan yuvarlanıyor. Hangisinin kinetik enerjisi büyüktür? Hangisini durdurmak daha çok iş gerektirir?",
+      "title": "Yuvarlanan diskin sürati",
       "steps": [
-        "Kütleler ve süratler eşit: öteleme kinetik enerjileri eşittir.",
-        "Kaymadan yuvarlanmada *v* = *ω*·*r*; yarıçaplar eşit olduğundan açısal hızlar da eşittir.",
-        "Halkanın kütlesi eksenden uzakta toplanmıştır: eylemsizlik momenti diskinkinden büyüktür.",
-        "Dönme kinetik enerjisi ½·*I*·*ω*²: aynı *ω*'da halkanınki büyüktür.",
-        "Toplam kinetik enerji halkada büyüktür; halkayı durdurmak için daha çok iş gerekir."
-      ]
+        "Disk 1,2 m yükseklikten kaymadan yuvarlanır.",
+        "Enerjinin üçte biri dönmeye gider; sürat 4 m/s olur."
+      ],
+      "webScene": {
+        "scene": "rollSpeed",
+        "beats": [
+          {
+            "phase": "iner",
+            "caption": "Disk 1,2 m yükseklikten kaymadan yuvarlanır."
+          },
+          {
+            "phase": "hesap",
+            "caption": "Enerjinin üçte biri dönmeye gider; sürat 4 m/s olur."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
     },
     {
       "type": "steps",
-      "title": "Günlük hayatta eylemsizlik momenti",
+      "title": "Oyun: yuvarla",
+      "lead": "Teker, halka ve disklerle oyna.",
       "steps": [
-        "**Denge sopası:** ip cambazının uzun sopası *I*'yı büyütür; cambaz daha yavaş devrilir, dengesini düzeltmeye zaman bulur.",
-        "**Koşucunun bacağı:** koşucu bacağını büker; *I* küçülür, bacağını daha kolay öne getirir.",
-        "**Volan:** kütlesi çevresinde toplanmış ağır tekerlek; dönme hızındaki dalgalanmaları azaltır.",
-        "**Bisiklet jantı:** hafif jant, tekerleğin daha kolay hızlanmasını sağlar.",
-        "**Sopa tutuşu:** beyzbol sopasını kısa tutan oyuncu sopayı daha hızlı savurur."
-      ]
+        "**Hangisi?** Doğru yanıtı seçin.",
+        "**Bayrağa yuvarla:** tekerin duracağı yere bayrağı koyun.",
+        "**Kütleleri yerleştir** (ek bilgi): istenen *I* için uzaklığı bulun.",
+        "**Rampa yüksekliği** (ek bilgi): istenen sürat için yüksekliği ayarlayın."
+      ],
+      "webSim": {
+        "simulation": "rollGame",
+        "start": {}
+      }
     },
     {
       "type": "summary",

@@ -10,9 +10,31 @@
       "image": "g12-cembersel-hareket-dunya-ay.jpg"
     },
     {
-      "type": "imageText",
+      "type": "steps",
       "title": "Ay neden düşmüyor?",
-      "body": "Ağaçtan kopan elma Dünya'ya düşer. Ay da Dünya tarafından çekilir; ama yanal sürati sayesinde yere ulaşmaz, Dünya'nın çevresinde dolanır.\n\nNewton, 1687'de yayımlanan Principia adlı eserinde cisimleri yere düşüren kuvvet ile Ay'ı ve gezegenleri yörüngede tutan kuvvetin aynı olduğunu gösterdi."
+      "steps": [
+        "Dünya elmayı çeker, elma düşer.",
+        "Dünya Ay'ı da çeker; Ay yanal sürati sayesinde dolanır.",
+        "Newton 1687'de bu iki kuvvetin aynı olduğunu gösterdi."
+      ],
+      "webScene": {
+        "scene": "appleMoon",
+        "beats": [
+          {
+            "phase": "elma",
+            "caption": "Dünya elmayı çeker, elma düşer."
+          },
+          {
+            "phase": "ay",
+            "caption": "Dünya Ay'ı da çeker; Ay yanal sürati sayesinde dolanır."
+          },
+          {
+            "phase": "ayni",
+            "caption": "Newton 1687'de bu iki kuvvetin aynı olduğunu gösterdi."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
@@ -27,12 +49,6 @@
       ]
     },
     {
-      "type": "imageText",
-      "title": "İki kütle birbirini çeker",
-      "image": "g12-cembersel-hareket-iki-kutle.png",
-      "body": "Kuvvet, iki cismin merkezlerini birleştiren doğru boyuncadır ve her cismi ötekine doğru çeker.\n\nKütleler farklı olsa da iki cisme etki eden kuvvetlerin büyüklüğü eşittir; küçük kütleli cismin ivmesi daha büyüktür."
-    },
-    {
       "type": "formula",
       "title": "Newton'ın evrensel çekim yasası",
       "formula": "*F* = *G*·*m*₁·*m*₂ / *d*²",
@@ -43,6 +59,33 @@
         "*G* ≈ 6,67·10⁻¹¹ N·m²/kg²: evrensel çekim sabiti",
         "Kütlelerden biri 2 katına çıkarsa *F* 2 katına çıkar; uzaklık 2 katına çıkarsa *F* dörtte birine iner."
       ]
+    },
+    {
+      "type": "steps",
+      "title": "Kütle ve uzaklık değişince",
+      "steps": [
+        "İki cisim birbirini eşit büyüklükte kuvvetlerle çeker.",
+        "Kütlelerden biri 2 katına çıkarsa kuvvet 2 katına çıkar.",
+        "Uzaklık 2 katına çıkarsa kuvvet dörtte birine iner."
+      ],
+      "webScene": {
+        "scene": "twoMasses",
+        "beats": [
+          {
+            "phase": "esit",
+            "caption": "İki cisim birbirini eşit büyüklükte kuvvetlerle çeker."
+          },
+          {
+            "phase": "kutle",
+            "caption": "Kütlelerden biri 2 katına çıkarsa kuvvet 2 katına çıkar."
+          },
+          {
+            "phase": "uzaklik",
+            "caption": "Uzaklık 2 katına çıkarsa kuvvet dörtte birine iner."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
@@ -69,119 +112,46 @@
     },
     {
       "type": "steps",
-      "title": "Örnek: başka bir gezegende *g*",
-      "lead": "Bir gezegenin kütlesi Dünya'nınkinin 1/10'u, yarıçapı Dünya'nınkinin yarısıdır. Dünya'da *g* = 10 m/s² ise bu gezegenin yüzeyinde *g* kaçtır? Kütlesi 80 kg olan bir robotun orada ağırlığı ne olur?",
+      "title": "Yükseklikte ve başka gezegende *g*",
       "steps": [
-        "*g* = *G*·*M* / *R*²: *g* kütleyle doğru, yarıçapın karesiyle ters orantılıdır.",
-        "Kütle 1/10 katı: *g* 1/10 katına iner; yarıçap 1/2 katı: *g* 4 katına çıkar.",
-        "*g*′ = 10 m/s² · (1/10) · 4 = 4 m/s²",
-        "Robotun kütlesi değişmez, 80 kg'dır; ağırlığı 80 kg · 4 m/s² = 320 N olur.",
-        "Bu değerler Mars'a yakındır: Mars yüzeyinde *g* yaklaşık 3,7 m/s²'dir."
-      ]
-    },
-    {
-      "type": "imageText",
-      "title": "Kürenin çekim alanı",
-      "image": "g12-cembersel-hareket-alan-cizgileri.png",
-      "body": "Homojen bir kürenin dışında alan çizgileri merkeze doğrudur; uzaklaştıkça seyrelir, alan zayıflar.\n\nKürenin içinde de çizgiler merkeze doğrudur ama merkeze yaklaştıkça azalır: dış katmanların çekimleri birbirini götürür.\n\nAlan en güçlü yüzeyde, merkezde sıfırdır."
+        "Dünya yarıçapı kadar yükseklikte *g* dörtte birine iner.",
+        "Kütlesi 1/10, yarıçapı yarısı olan gezegende *g* = 4 m/s² olur."
+      ],
+      "webScene": {
+        "scene": "planetG",
+        "beats": [
+          {
+            "phase": "yukseklik",
+            "caption": "Dünya yarıçapı kadar yükseklikte *g* dörtte birine iner."
+          },
+          {
+            "phase": "gezegen",
+            "caption": "Kütlesi 1/10, yarıçapı yarısı olan gezegende *g* = 4 m/s² olur."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
-      "title": "Etkinlik: kürenin çekim alanını çizin",
+      "title": "Kürenin çekim alanı",
       "steps": [
-        "**Malzeme:** kâğıt, pergel, cetvel; kürenin kesiti olarak bir çember çizilir.",
-        "**Dışarıda:** çemberin dışından merkeze doğru, eşit açılarla 12 ok çizin; oklar uzakta seyrek kalır.",
-        "**İçeride:** okları farklı derinliklerde bitirin; merkeze yaklaştıkça daha az ok kalsın.",
-        "**Değişken:** merkeze uzaklık; çizgilerin sıklığı alanın şiddetini gösterir.",
-        "**Beklenen sonuç:** alan yüzeyde en güçlüdür; dışarıda 1/*r*² ile, içeride *r* ile orantılıdır."
-      ]
-    },
-    {
-      "type": "graph",
-      "title": "Merkeze uzaklık ve kütle çekim ivmesi",
-      "graph": {
-        "kind": "line",
-        "xLabel": "Merkeze uzaklık (km)",
-        "yLabel": "Kütle çekim ivmesi (m/s²)",
-        "series": [
+        "Alan yüzeyde en güçlü, merkezde sıfırdır.",
+        "*g* içeride *r* ile doğru, dışarıda *r*² ile ters orantılıdır."
+      ],
+      "webScene": {
+        "scene": "gField",
+        "beats": [
           {
-            "name": "*g*",
-            "points": [
-              [
-                0,
-                0.0
-              ],
-              [
-                1600,
-                2.5
-              ],
-              [
-                3200,
-                5.0
-              ],
-              [
-                4800,
-                7.5
-              ],
-              [
-                6400,
-                10.0
-              ],
-              [
-                8000,
-                6.4
-              ],
-              [
-                9600,
-                4.4444
-              ],
-              [
-                11200,
-                3.2653
-              ],
-              [
-                12800,
-                2.5
-              ],
-              [
-                14400,
-                1.9753
-              ],
-              [
-                16000,
-                1.6
-              ],
-              [
-                17600,
-                1.3223
-              ],
-              [
-                19200,
-                1.1111
-              ],
-              [
-                20800,
-                0.9467
-              ],
-              [
-                22400,
-                0.8163
-              ],
-              [
-                24000,
-                0.7111
-              ],
-              [
-                25600,
-                0.625
-              ]
-            ]
+            "phase": "cizgi",
+            "caption": "Alan yüzeyde en güçlü, merkezde sıfırdır."
+          },
+          {
+            "phase": "grafik",
+            "caption": "*g* içeride *r* ile doğru, dışarıda *r*² ile ters orantılıdır."
           }
         ],
-        "shadeArea": false,
-        "xStep": 6400,
-        "yStep": 2,
-        "note": "Dünya homojen bir küre gibi düşünüldü: *R* = 6400 km, yüzeyde *g* = 10 m/s². İçeride *g* uzaklıkla doğru orantılı artar, dışarıda uzaklığın karesiyle ters orantılı azalır. (Gerçek Dünya'nın yoğunluğu merkeze doğru arttığı için iç kısımdaki eğri farklıdır.)"
+        "start": {}
       }
     },
     {
@@ -204,14 +174,53 @@
     },
     {
       "type": "steps",
-      "title": "Uydu, Ay ve gezegenler",
+      "title": "Uydular nasıl dolanır?",
       "steps": [
-        "Yörüngedeki cisim için gereken merkezcil kuvveti kütle çekim kuvveti sağlar.",
-        "Uydu sürekli Dünya'ya doğru düşer; yanal sürati yeterince büyük olduğundan yüzeye ulaşmaz.",
-        "Yakın yörüngedeki uydu daha hızlı dolanır ve periyodu daha kısadır; uzaktaki daha yavaştır.",
-        "Yer eş zamanlı uydu ekvatorun yaklaşık 36 000 km üstünde 24 saatte bir dolanır; yerden hep aynı yerde görünür.",
-        "Ay Dünya'nın çevresinde yaklaşık 27 günde dolanır; gezegenler de Güneş'in çevresinde aynı nedenle dolanır."
-      ]
+        "Yeterince hızlı atılan cisim düşerken Dünya'nın çevresini dolanır.",
+        "Yakın uydu hızlı, uzak uydu yavaş dolanır.",
+        "Yer eş zamanlı uydu 24 saatte bir dolanır, hep aynı yerde görünür."
+      ],
+      "webScene": {
+        "scene": "satelliteOrbit",
+        "beats": [
+          {
+            "phase": "dus",
+            "caption": "Yeterince hızlı atılan cisim düşerken Dünya'nın çevresini dolanır."
+          },
+          {
+            "phase": "hiz",
+            "caption": "Yakın uydu hızlı, uzak uydu yavaş dolanır."
+          },
+          {
+            "phase": "geo",
+            "caption": "Yer eş zamanlı uydu 24 saatte bir dolanır, hep aynı yerde görünür."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Yörünge sürati ve periyodu",
+      "steps": [
+        "Yörünge sürati uydunun kütlesine bağlı değildir.",
+        "*r* = 4*R* olan uydu 4000 m/s ile dolanır."
+      ],
+      "webScene": {
+        "scene": "orbitSpeed",
+        "beats": [
+          {
+            "phase": "turet",
+            "caption": "Yörünge sürati uydunun kütlesine bağlı değildir."
+          },
+          {
+            "phase": "ornek",
+            "caption": "*r* = 4*R* olan uydu 4000 m/s ile dolanır."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
     },
     {
       "type": "formula",
@@ -226,91 +235,25 @@
       ]
     },
     {
-      "type": "graph",
-      "title": "Potansiyel enerji–uzaklık",
-      "graph": {
-        "kind": "line",
-        "xLabel": "Merkeze uzaklık (km)",
-        "yLabel": "Potansiyel enerji (GJ)",
-        "series": [
+      "type": "steps",
+      "title": "Çekimden kurtulmak",
+      "steps": [
+        "Potansiyel enerji uzaklaştıkça artar, sıfıra yaklaşır.",
+        "Kinetik enerjisi yeten cisim bir daha dönmez."
+      ],
+      "webScene": {
+        "scene": "potentialWell",
+        "beats": [
           {
-            "name": "*E*ₚ",
-            "points": [
-              [
-                6400,
-                -64.0
-              ],
-              [
-                8000,
-                -51.2
-              ],
-              [
-                9600,
-                -42.6667
-              ],
-              [
-                11200,
-                -36.5714
-              ],
-              [
-                12800,
-                -32.0
-              ],
-              [
-                14400,
-                -28.4444
-              ],
-              [
-                16000,
-                -25.6
-              ],
-              [
-                17600,
-                -23.2727
-              ],
-              [
-                19200,
-                -21.3333
-              ],
-              [
-                20800,
-                -19.6923
-              ],
-              [
-                22400,
-                -18.2857
-              ],
-              [
-                24000,
-                -17.0667
-              ],
-              [
-                25600,
-                -16.0
-              ],
-              [
-                27200,
-                -15.0588
-              ],
-              [
-                28800,
-                -14.2222
-              ],
-              [
-                30400,
-                -13.4737
-              ],
-              [
-                32000,
-                -12.8
-              ]
-            ]
+            "phase": "egri",
+            "caption": "Potansiyel enerji uzaklaştıkça artar, sıfıra yaklaşır."
+          },
+          {
+            "phase": "kurtul",
+            "caption": "Kinetik enerjisi yeten cisim bir daha dönmez."
           }
         ],
-        "shadeArea": false,
-        "xStep": 6400,
-        "yStep": 8,
-        "note": "1000 kg'lık sonda; Dünya için *R* = 6400 km ve *g* = 10 m/s² alındı. Yüzeyde *E*ₚ = −64 GJ. Sonda uzaklaştıkça *E*ₚ artar ve sıfıra yaklaşır."
+        "start": {}
       }
     },
     {
@@ -323,6 +266,21 @@
         "**Kurtulma hızı:** kurtulma enerjisine karşılık gelen fırlatma sürati; cismin kütlesine bağlı değildir.",
         "**Dünya ve Ay:** kurtulma hızı Dünya'da yaklaşık 11,2 km/s, Ay'da yaklaşık 2,4 km/s'dir."
       ]
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: çekim ustası",
+      "lead": "Kuvveti, *g*'yi ve yörüngeyi bul.",
+      "steps": [
+        "**Hangisi?** Doğru yanıtı seçin.",
+        "**Kuvveti bul:** değişen kütle ve uzaklıkla kuvveti bulun.",
+        "**Gezegende *g*:** çekim ivmesini bulun.",
+        "**Yörüngeye oturt** (ek bilgi): çember yörünge için sürati ayarlayın."
+      ],
+      "webSim": {
+        "simulation": "gravityGame",
+        "start": {}
+      }
     },
     {
       "type": "summary",

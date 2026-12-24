@@ -1,0 +1,15 @@
+// `satelliteOrbit` (12. sınıf Çembersel Hareket: uydular nasıl dolanır?; web'e özel, 2026-12-24).
+import { TC, saydam, evre, kalem, ok, disk, sinirla, alfaRenk, olcuYatay, olcuDusey } from "../anim/teknikCizim.js";
+import { arka, yazi } from "./_manyetikKuvvet.js";
+import { kutucuk, dolu, insan } from "./_enerjiMavi.js";
+import { grafik, ond, yol, bayrak } from "./_yol.js";
+import { m, satir, toprak } from "./_guvenlik.js";
+import { PI2, YER, GUNES, YESIL, MOR, elips, daire, kure, teker, kivrik, ayrik, yorungede, yorungeCiz, atis, gunes } from "./_gok.js";
+export const fazlar = [{ name: "dus", duration: 9 }, { name: "hiz", duration: 8 }, { name: "geo", duration: 9 }];
+const SURE = Object.fromEntries(fazlar.map((x) => [x.name, x.duration]));
+export function ciz(ctx, w, h, kare, b, ortam) {
+  const f = kare.faz, p = kare.oynayanIlerleme, t = p * SURE[f], e = (x, y) => evre(p, x, y); arka(ctx, w, h, kare, ortam);
+  const C = [180, 205]; if (f === "dus") { const R = 62; kure(ctx, ...C, R, YER, 0.35); [[0.62, TC.kuvvet], [0.78, TC.ivme], [0.913, YESIL]].forEach(([v, c], i) => { const L = atis(1.2, v, i === 2 ? 8.27 : 9), q = e(0.02 + 0.22 * i, 0.3 + 0.32 * i), n = Math.max(2, Math.floor(L.length * q)); if (q < 0.01) return; const Z = L.slice(0, n).filter((_, j) => j % 6 === 0 || j === n - 1).map(([x, y]) => [C[0] + R * x, C[1] - R * y]); if (Z.length > 1) kalem(ctx, Z, c, 3.4); disk(ctx, ...Z[Z.length - 1], 6, c); }); kalem(ctx, [[C[0], C[1] - R], [C[0], C[1] - 1.2 * R]], TC.cizgi, 4); satir(ctx, e, [["Yavaş: yere düşer.", TC.kuvvet, 0], ["Daha hızlı: uzağa düşer.", TC.ivme, 2], ["Yeterince hızlı: düşerken", YESIL, 4], ["Dünya'nın çevresini", YESIL, 4], ["dolanır.", YESIL, 4]], 352, 130); return; }
+  if (f === "hiz") { kure(ctx, ...C, 34, YER, 0.4); [[60, 1.7, TC.konum], [135, 1.7 * (60 / 135) ** 1.5, TC.ivme]].forEach(([R, w1, c]) => { const a = w1 * t + 0.5, P = [C[0] + R * Math.cos(a), C[1] - R * Math.sin(a)], L = 70 * Math.sqrt(60 / R); daire(ctx, ...C, R, TC.soluk, 1.8, { kesik: [7, 5] }); ok(ctx, ...P, P[0] - L * Math.sin(a), P[1] - L * Math.cos(a), TC.hiz, 4); kure(ctx, ...P, 8, c, 0.9); }); satir(ctx, e, [["Yakın uydu hızlıdır,", TC.konum, 0], ["periyodu kısadır.", TC.konum, 0], ["Uzak uydu yavaştır,", TC.ivme, 3], ["yolu da uzundur.", TC.ivme, 3], ["Çekim, merkezcil", 0, 5], ["kuvveti sağlar.", 0, 5]], 366, 115); return; }
+  const a = 0.55 * t, R = 130; kure(ctx, ...C, 40, YER, 0.35); const u = [Math.cos(a), -Math.sin(a)]; kalem(ctx, [C, [C[0] + 40 * u[0], C[1] + 40 * u[1]]], TC.kuvvet, 3.4); disk(ctx, C[0] + 40 * u[0], C[1] + 40 * u[1], 6, TC.kuvvet); kalem(ctx, [[C[0] + 46 * u[0], C[1] + 46 * u[1]], [C[0] + (R - 12) * u[0], C[1] + (R - 12) * u[1]]], TC.konum, 2.4, { kesik: [7, 6] }); daire(ctx, ...C, R, TC.soluk, 1.8, { kesik: [7, 5] }); kure(ctx, C[0] + R * u[0], C[1] + R * u[1], 9, TC.konum, 0.9); satir(ctx, e, [["Yer eş zamanlı uydu:", TC.konum, 0], ["periyodu 24 saat.", TC.konum, 0], ["Dünya ile birlikte döner,", 0, 2.5], ["hep aynı yerde görünür.", 0, 2.5], ["Yükseklik ≈ 36 000 km", TC.soluk, 5]], 352, 125);
+}
