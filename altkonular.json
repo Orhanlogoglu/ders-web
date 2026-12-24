@@ -520,19 +520,19 @@
       "alt": "kavramlar-ve-model",
       "ad": "Kavramlar, yol ve ortalama hız",
       "ilkSlayt": 0,
-      "sonSlayt": 11
+      "sonSlayt": 9
     },
     {
       "alt": "yetisme-ve-karsilasma",
       "ad": "Yetişme, karşılaşma ve boylu cisimler",
-      "ilkSlayt": 12,
-      "sonSlayt": 18
+      "ilkSlayt": 10,
+      "sonSlayt": 13
     },
     {
       "alt": "grafikler-ve-yazili",
-      "ad": "Özet, grafik yorumu ve yazılı sorular",
-      "ilkSlayt": 19,
-      "sonSlayt": 36
+      "ad": "Grafik okuma, oyun ve özet",
+      "ilkSlayt": 14,
+      "sonSlayt": 16
     }
   ],
   "g10-kuvvet-ve-hareket-bir-boyutta-sabit-ivmeli-hareket": [
@@ -540,19 +540,19 @@
       "alt": "ivme-kavrami",
       "ad": "İvme ve hız–ivme yönü",
       "ilkSlayt": 0,
-      "sonSlayt": 8
+      "sonSlayt": 3
     },
     {
       "alt": "grafik-ve-model",
       "ad": "Grafikler ve matematiksel model",
-      "ilkSlayt": 9,
-      "sonSlayt": 17
+      "ilkSlayt": 4,
+      "sonSlayt": 11
     },
     {
       "alt": "ozet-ve-yazili",
-      "ad": "Özet, grafik yorumu ve yazılı sorular",
-      "ilkSlayt": 18,
-      "sonSlayt": 31
+      "ad": "Yetişme, oyun ve özet",
+      "ilkSlayt": 12,
+      "sonSlayt": 16
     }
   ],
   "g10-enerji-is-enerji-ve-guc": [
