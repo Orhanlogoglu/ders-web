@@ -34,7 +34,7 @@ export function dengeliDuzen(kok, konuId) {
       sonuc.className = "oyun-sonuc"; sonuc.setAttribute("role", "status"); baslik.after(sonuc);
       function yerlestir() { const g = tuval.offsetWidth; Object.assign(serit.style, { left: `${tuval.offsetLeft + g * 0.012}px`, top: `${tuval.offsetTop + g * 0.006}px`, width: `${g * 0.776}px`, height: `${g * 0.066}px` }); }
       serit.addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) asil()[+b.dataset.i]?.click(); });
-      const asil = () => kap.querySelectorAll('.sim-denetimler [data-id="bolum"] button');
+      const asil = () => kap.querySelectorAll('.sim-denetimler [data-id^="bolum"]:not([hidden]) button');
       // Sonuç kartı: deneme bitince çizimin üstünde açılır; "Çizime bak" ile kapanır, çizimdeki düğme yine çalışır.
       const kart = document.createElement("div"); kart.className = "oyun-kart"; kart.hidden = true; kart.setAttribute("role", "dialog"); kart.setAttribute("aria-label", "Sonuç"); sahne.append(kart);
       let sonuclu = 0, kapali = false, veri = null;

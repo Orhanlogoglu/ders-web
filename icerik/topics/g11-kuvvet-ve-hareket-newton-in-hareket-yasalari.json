@@ -186,13 +186,12 @@
     },
     {
       "type": "steps",
-      "title": "Sıra sizde: araba ve kanca",
-      "lead": "Ağırlık disklerini kancaya, kütle bloklarını arabaya sürükleyin. İvmeyi önce hesaplayın, sonra bırakın.",
+      "title": "Oyun: araba ve kanca",
+      "lead": "Ağırlık disklerini kancaya, kütle bloklarını arabaya sürükleyin. Önce hesaplayın, sonra bırakın.",
       "steps": [
         "**Sistem:** araba, üstündeki yükler ve kancadaki diskler birlikte, aynı büyüklükte ivmeyle hızlanır.",
         "**İvme:** *a* = *m*ₖ·*g* / (*M* + *m*ₖ); *m*ₖ kancadaki kütle, *M* arabanın yüklü kütlesidir.",
-        "**a–F:** diski arabadan kancaya aktarın: toplam kütle değişmez, ivme kuvvetle doğru orantılı artar.",
-        "**a–1/M:** kancayı değiştirmeden arabaya blok koyun: ivme toplam kütleyle ters orantılıdır."
+        "**Görevler:** istenen ivmeyi, toplam kütleyi ya da süreyi tutturun."
       ],
       "webSim": {
         "simulation": "cartPulleyLab",
@@ -248,8 +247,8 @@
     },
     {
       "type": "steps",
-      "title": "Sıra sizde: iple bağlı iki kutu",
-      "lead": "Kutuları ve kuvvet okunu sürükleyin. Kutular hareket eder mi? Önce tahmin edin, sonra bırakın.",
+      "title": "Oyun: iple bağlı iki kutu",
+      "lead": "Kutuları ve kuvvet okunu sürükleyin. Önce hesaplayın, sonra bırakın.",
       "steps": [
         "İki kutu ip gergin kaldıkça aynı ivmeyle hareket eder; ivme toplam kütleyle bulunur.",
         "Arkadaki kutu için: *T* − sürtünme = *m*₁·*a*.",
@@ -264,8 +263,8 @@
     },
     {
       "type": "steps",
-      "title": "Sıra sizde: eğik düzlem, makara ve duvar",
-      "lead": "Düzeneği seçin, cisimleri sürükleyin. Hareketin yönünü tahmin edin, sonra bırakın.",
+      "title": "Oyun: eğik düzlem, makara ve duvar",
+      "lead": "Cisimleri, açıyı ve kuvveti sürükleyin. Önce hesaplayın, sonra bırakın.",
       "steps": [
         "**Eğik düzlem:** sarkan cismin ağırlığı ile *m*·*g*·sin *θ* karşılaştırılır; sürtünme harekete karşıdır.",
         "**Sabit makara:** ağır olan taraf iner; *a* = (*m*₂ − *m*₁)·*g* / (*m*₁ + *m*₂).",

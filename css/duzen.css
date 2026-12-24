@@ -47,7 +47,7 @@
 .oyun-tam .sim-formul { padding: 0; margin: 0; line-height: 1.3; background: none; color: #ffd966; }
 .oyun-tam .sim-denetimler { display: grid; gap: 6px; }
 .oyun-tam .denetim { margin: 0; }
-.oyun-tam .sim-denetimler [data-id="bolum"] { display: none; }
+.oyun-tam .sim-denetimler [data-id^="bolum"] { display: none; }
 .oyun-tam .sim-sahne { position: relative; }
 .oyun-serit { position: absolute; z-index: 2; display: flex; align-items: center; gap: 8px; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x proximity; scrollbar-width: none; -webkit-mask-image: linear-gradient(90deg, transparent, #000 14px, #000 calc(100% - 14px), transparent); mask-image: linear-gradient(90deg, transparent, #000 14px, #000 calc(100% - 14px), transparent); padding: 0 14px; box-sizing: border-box; }
 .oyun-serit::-webkit-scrollbar { display: none; }
