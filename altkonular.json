@@ -980,19 +980,19 @@
       "alt": "kavramlar",
       "ad": "Çembersel hareketin kavramları ve nicelikleri",
       "ilkSlayt": 0,
-      "sonSlayt": 10
+      "sonSlayt": 9
     },
     {
       "alt": "merkezcil-kuvvet",
       "ad": "Merkezcil kuvvet ve uygulamaları",
-      "ilkSlayt": 11,
-      "sonSlayt": 27
+      "ilkSlayt": 10,
+      "sonSlayt": 23
     },
     {
       "alt": "ozet-ve-yazili",
       "ad": "Örnekler, viraj tasarımı, özet ve yazılı sorular",
-      "ilkSlayt": 28,
-      "sonSlayt": 28
+      "ilkSlayt": 24,
+      "sonSlayt": 24
     }
   ],
   "g11-elektrik-elektriksel-kuvvet": [

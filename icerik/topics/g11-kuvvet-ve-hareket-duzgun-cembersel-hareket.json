@@ -88,18 +88,6 @@
       "start": {}
     },
     {
-      "type": "steps",
-      "title": "Etkinlik: dönen sıra (canlandırma)",
-      "steps": [
-        "**Kurulum:** öğrenciler kol kola, merkezdeki öğrenciden dışa doğru düz bir sıra oluşturur.",
-        "**Hareket:** sıra, merkezdeki öğrencinin çevresinde düz kalarak döner.",
-        "**Gözlem 1:** herkes bir turu aynı sürede tamamlar: periyot ve açısal hız aynıdır.",
-        "**Gözlem 2:** dıştaki öğrenci daha büyük çember çizer, daha hızlı yürür: çizgisel sürati büyüktür.",
-        "**Gözlem 3:** uçtaki öğrenci kolunu bırakırsa çembere teğet doğrultuda ilerlemeye devam eder.",
-        "**Değişkenler:** bağımsız: merkeze uzaklık; bağımlı: çizgisel sürat; sabit: periyot."
-      ]
-    },
-    {
       "type": "formula",
       "title": "Çizgisel sürat ve açısal hız",
       "formula": "*v* = 2π·*r* / *T*",
@@ -125,173 +113,49 @@
       ]
     },
     {
+      "type": "steps",
+      "title": "Merkezcil kuvvet sürate ve yarıçapa nasıl bağlı?",
+      "steps": [
+        "0,5 kg'lık disk 0,5 m'lik ipin ucunda 2 m/s ile dönüyor. Gereken merkezcil kuvvet 4 N.",
+        "Sürat iki katına, 4 m/s'ye çıkınca gereken kuvvet dört katına, 16 N'a çıkar.",
+        "Sürat yavaşça artarken noktalar bir eğri çizer: kuvvet süratin karesiyle artar.",
+        "İp iki kat uzun olsaydı aynı süratte kuvvetin yarısı yeterdi: 4 m/s'de 8 N.",
+        "İki disk birlikte dönüp turu aynı sürede tamamlarsa dıştakinin sürati de kuvveti de iki kattır."
+      ],
+      "webScene": {
+        "scene": "circleForceGraph",
+        "beats": [
+          {
+            "phase": "yavas",
+            "caption": "0,5 kg'lık disk 0,5 m'lik ipin ucunda 2 m/s ile dönüyor. Gereken merkezcil kuvvet 4 N."
+          },
+          {
+            "phase": "hizli",
+            "caption": "Sürat iki katına, 4 m/s'ye çıkınca gereken kuvvet dört katına, 16 N'a çıkar."
+          },
+          {
+            "phase": "egri",
+            "caption": "Sürat yavaşça artarken noktalar bir eğri çizer: kuvvet süratin karesiyle artar."
+          },
+          {
+            "phase": "yaricap",
+            "caption": "İp iki kat uzun olsaydı aynı süratte kuvvetin yarısı yeterdi: 4 m/s'de 8 N."
+          },
+          {
+            "phase": "acisal",
+            "caption": "İki disk birlikte dönüp turu aynı sürede tamamlarsa dıştakinin sürati de kuvveti de iki kattır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
       "type": "simulation",
       "title": "Oyun: diski çemberde tut",
       "simulation": "uniformCircularMotion",
       "webSim": {
         "simulation": "circleGame",
         "start": {}
-      }
-    },
-    {
-      "type": "graph",
-      "title": "Merkezcil kuvvet–çizgisel sürat",
-      "graph": {
-        "kind": "line",
-        "xLabel": "Çizgisel sürat (m/s)",
-        "yLabel": "Merkezcil kuvvet (N)",
-        "series": [
-          {
-            "name": "*r* = 0,5 m",
-            "points": [
-              [
-                0,
-                0
-              ],
-              [
-                0.25,
-                0.062
-              ],
-              [
-                0.5,
-                0.25
-              ],
-              [
-                0.75,
-                0.562
-              ],
-              [
-                1,
-                1
-              ],
-              [
-                1.25,
-                1.562
-              ],
-              [
-                1.5,
-                2.25
-              ],
-              [
-                1.75,
-                3.062
-              ],
-              [
-                2,
-                4
-              ],
-              [
-                2.25,
-                5.062
-              ],
-              [
-                2.5,
-                6.25
-              ],
-              [
-                2.75,
-                7.562
-              ],
-              [
-                3,
-                9
-              ],
-              [
-                3.25,
-                10.562
-              ],
-              [
-                3.5,
-                12.25
-              ],
-              [
-                3.75,
-                14.062
-              ],
-              [
-                4,
-                16
-              ]
-            ]
-          },
-          {
-            "name": "*r* = 1 m",
-            "points": [
-              [
-                0,
-                0
-              ],
-              [
-                0.25,
-                0.031
-              ],
-              [
-                0.5,
-                0.125
-              ],
-              [
-                0.75,
-                0.281
-              ],
-              [
-                1,
-                0.5
-              ],
-              [
-                1.25,
-                0.781
-              ],
-              [
-                1.5,
-                1.125
-              ],
-              [
-                1.75,
-                1.531
-              ],
-              [
-                2,
-                2
-              ],
-              [
-                2.25,
-                2.531
-              ],
-              [
-                2.5,
-                3.125
-              ],
-              [
-                2.75,
-                3.781
-              ],
-              [
-                3,
-                4.5
-              ],
-              [
-                3.25,
-                5.281
-              ],
-              [
-                3.5,
-                6.125
-              ],
-              [
-                3.75,
-                7.031
-              ],
-              [
-                4,
-                8
-              ]
-            ]
-          }
-        ],
-        "shadeArea": false,
-        "note": "Kütle 0,5 kg. Sürat 2 katına çıkınca gereken kuvvet 4 katına çıkar; yarıçap 2 katına çıkınca kuvvet yarıya iner.",
-        "xStep": 1,
-        "yStep": 2
       }
     },
     {
@@ -401,30 +265,6 @@
     },
     {
       "type": "steps",
-      "title": "Araştırma: viraj güvenliği",
-      "steps": [
-        "**Soru:** Türkiye'de ve dünyada trafik kazalarının ne kadarı virajlarda oluyor; en sık nedenler neler?",
-        "**Kaynaklar:** TÜİK, Emniyet Genel Müdürlüğü ve Karayolları Genel Müdürlüğü istatistikleri; Dünya Sağlık Örgütü raporları.",
-        "**Fizikle bağlantı:** aşırı sürat (*v*²), ıslak ya da buzlu yol (*k*ₛ), aşınmış lastik, viraj eğimi.",
-        "**Ürün:** bulguları grafiklerle özetleyen kısa bir rapor ve sürücüler için güvenli viraj önerileri.",
-        "**Dikkat:** verinin yılını ve kaynağını yazın; farklı kaynakların tanımlarını karşılaştırın."
-      ],
-      "enrichment": true
-    },
-    {
-      "type": "steps",
-      "title": "Tasarım: güvenli viraj için lastik",
-      "steps": [
-        "**Görev:** Newton yasaları, sürtünme ve çembersel hareketi kullanarak güvenli viraj için bir lastik önerin.",
-        "**Sürtünme:** lastik hamuru ve diş yapısı *k*ₛ'yi belirler; büyük *k*ₛ, daha büyük sınır sürat demektir.",
-        "**Islak yol:** dişler suyu dışarı atamazsa lastik su üstünde kayar, sürtünme çok azalır.",
-        "**Ödünleşim:** yumuşak hamur iyi tutar ama çabuk aşınır; sert hamur uzun ömürlüdür ama daha az tutar.",
-        "**Sunum:** tasarımınızı çizin; dayandığı fizik ilkelerini ve sınırlılıklarını açıklayın."
-      ],
-      "enrichment": true
-    },
-    {
-      "type": "steps",
       "title": "Yatay düzlemde düzgün çembersel hareket",
       "steps": [
         "Üstten görünüş: hız teğet, ip merkeze çeker. İpteki gerilme merkezcil kuvvettir: *F*ᵢₚ = *F*ₘ.",
@@ -503,10 +343,46 @@
       }
     },
     {
-      "type": "imageText",
+      "type": "steps",
       "title": "Dönme dolapta en üst ve en alt nokta",
-      "image": "g11-kuvvet-ve-hareket-donme-dolap-kuvvetler.png",
-      "body": "Dolap düzgün dönerken kabindeki yolcunun ivmesi her an merkeze doğrudur.\n\nEn üstte: *m*·*g* − *N* = *m*·*v*² / *r*, yani *N* < *m*·*g*. En altta: *N* − *m*·*g* = *m*·*v*² / *r*, yani *N* > *m*·*g*.\n\nBüyük ve yavaş dönen dolaplarda fark ağırlığın yüzde birinden azdır; hızlı dönen oyuncaklarda hafiflik ve ağırlık hissi belirginleşir."
+      "steps": [
+        "Dolap sabit süratle dönerken yolcunun hızı çembere teğettir, ivmesi her an merkeze doğrudur.",
+        "En üstte merkez aşağıdadır: *m*·*g* − *N* = *m*·*v*² / *r*. Koltuk ağırlıktan daha az iter, yolcu hafif hisseder.",
+        "En altta merkez yukarıdadır: *N* − *m*·*g* = *m*·*v*² / *r*. Koltuk ağırlıktan daha çok iter, yolcu ağır hisseder.",
+        "Koltuğun yukarı doğru uyguladığı kuvvet bir tur boyunca 625 N ile 375 N arasında değişir; ağırlık hep 500 N'dur.",
+        "Sürat 10 m/s olursa en üstte *N* = 0 olur: yolcu bir an ağırlıksız hisseder. En altta *N* = 1000 N.",
+        "Büyük dönme dolaplar çok yavaş döner; merkezcil kuvvet küçücüktür, bu farkı hissetmeyiz."
+      ],
+      "webScene": {
+        "scene": "ferrisWheel",
+        "beats": [
+          {
+            "phase": "don",
+            "caption": "Dolap sabit süratle dönerken yolcunun hızı çembere teğettir, ivmesi her an merkeze doğrudur."
+          },
+          {
+            "phase": "ust",
+            "caption": "En üstte merkez aşağıdadır: *m*·*g* − *N* = *m*·*v*² / *r*. Koltuk ağırlıktan daha az iter, yolcu hafif hisseder."
+          },
+          {
+            "phase": "alt",
+            "caption": "En altta merkez yukarıdadır: *N* − *m*·*g* = *m*·*v*² / *r*. Koltuk ağırlıktan daha çok iter, yolcu ağır hisseder."
+          },
+          {
+            "phase": "grafik",
+            "caption": "Koltuğun yukarı doğru uyguladığı kuvvet bir tur boyunca 625 N ile 375 N arasında değişir; ağırlık hep 500 N'dur."
+          },
+          {
+            "phase": "hizli",
+            "caption": "Sürat 10 m/s olursa en üstte *N* = 0 olur: yolcu bir an ağırlıksız hisseder. En altta *N* = 1000 N."
+          },
+          {
+            "phase": "yavas",
+            "caption": "Büyük dönme dolaplar çok yavaş döner; merkezcil kuvvet küçücüktür, bu farkı hissetmeyiz."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
@@ -689,21 +565,6 @@
         ],
         "start": {}
       }
-    },
-    {
-      "type": "steps",
-      "title": "Tasarım: yarış otomobili",
-      "steps": [
-        "**Görev:** Newton yasaları, Bernoulli ilkesi, sürtünme ve çembersel hareketi birleştiren bir yarış otomobili tasarlayın.",
-        "**Virajda tutunma:** merkezcil kuvveti lastik sürtünmesi sağlar; sürat arttıkça gereken kuvvet *v*² ile artar.",
-        "**Ters kanat:** kanadın altında hava daha hızlı akar, basınç düşer; basınç farkı aracı yola bastırır.",
-        "**Daha büyük normal kuvvet:** yola bastırma *N*'yi, dolayısıyla en büyük statik sürtünmeyi artırır.",
-        "**Ödünleşim:** bastırma kuvveti hava direncini de artırır; düzlükte sürat düşer."
-      ],
-      "enrichment": true,
-      "recallFrom": [
-        "g9-akiskanlar-bernoulli-ilkesi"
-      ]
     },
     {
       "type": "steps",

@@ -15,3 +15,10 @@
 }
 /* İki sütunlu maddelerde tek kalan son madde ortalanır. */
 @media (min-width: 900px) { .adimlar.iki.ortali > :last-child:nth-child(odd) { grid-column: 1 / -1; justify-self: center; width: calc((100% - var(--s)) / 2); } }
+/* Üst çubukta "Zenginleştirme" / "Ek bilgi" etiketi varken düğmeler sığsın. */
+@media (min-width: 900px) and (max-width: 1500px) {
+  .sunum-ek:has(.etiket) { gap: 8px; }
+  .sunum-ust:has(.etiket) .sunum-baslik { visibility: hidden; }
+  .sunum-ek:has(.etiket) :is(.kapsul, .etiket) { padding-inline: 11px; }
+  .sunum-ek:has(.etiket) .etiket svg { display: none; }
+}
