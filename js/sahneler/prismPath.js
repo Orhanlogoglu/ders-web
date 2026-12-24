@@ -1,0 +1,18 @@
+// `prismPath` (11. sınıf Optik; web'e özel, 2026-12-24): 60°'lik prizmada ışının yolu, sapma, sapma–gelme açısı grafiği (n = √2), sıvı içinde prizma (n = 1,5).
+import { TC, saydam, evre, kalem, karistir, ok, disk } from "../anim/teknikCizim.js";
+import { arka, yazi, etik } from "./_manyetikKuvvet.js";
+import { isin, normal, DER } from "./_optik.js";
+import { ortamAlani } from "./_kirilma.js";
+import { cam, eskenar, eskenarYol, prizma } from "./_prizma.js";
+export const fazlar = [{ name: "yol", duration: 7 }, { name: "sapma", duration: 6 }, { name: "grafik", duration: 10 }, { name: "sivi", duration: 9 }];
+const E = eskenar([170, 88], 210), K2 = Math.SQRT2;
+export function ciz(ctx, w, h, kare, b, ortam) {
+  const f = kare.faz, p = kare.oynayanIlerleme, e = (x, y) => evre(p, x, y); arka(ctx, w, h, kare, ortam); const sivi = f === "sivi", no = sivi ? karistir(1, 1.8, e(0.05, 0.75)) : 1, n = sivi ? 1.5 : K2, i1 = f === "grafik" ? karistir(25, 85, e(0.05, 0.75)) : 45, Y = eskenarYol(E, n, i1, no, 100, 110);
+  if (sivi) ortamAlani(ctx, 14, 60, 325, 285, TC.konum, 0.18 * (no - 1) / 0.8); cam(ctx, E.nk); etik(ctx, f === "yol" || f === "sapma" ? "*A* = 60°" : "*A*", 170, 128); const g = f === "yol" ? e(0, 0.7) : 1;
+  if (!sivi) { normal(ctx, ...Y.P, 150 * DER, 52, 40); normal(ctx, ...Y.Q, 30 * DER, 52, 40); } isin(ctx, [Y.A, Y.P, Y.Q, ...(Y.C ? [Y.C] : [])], g);
+  const sag = (q, m, y, renk = TC.cizgi) => saydam(ctx, q, () => yazi(ctx, m, 350, y, { renk, ag: 700 }));
+  if (f === "yol") { sag(e(0.15, 0.3), "1. yüzey: *i*₁ = 45°", 90, TC.konum); sag(e(0.15, 0.3), "yaklaşır: *r*₁ = 30°", 118); sag(e(0.4, 0.55), "*i*₂ = 60° − 30° = 30°", 168, TC.hiz); sag(e(0.65, 0.8), "2. yüzey: uzaklaşır,", 218); sag(e(0.65, 0.8), "*e* = 45° ile çıkar", 246, TC.konum); }
+  if (f === "sapma") { const D = (Y.P[0] + Y.Q[0]) / 2, U = [D, Y.P[1] + Math.tan(-15 * DER) * (D - Y.P[0])]; kalem(ctx, [Y.P, [Y.P[0] + 200 * Y.d1[0], Y.P[1] + 200 * Y.d1[1]]], TC.soluk, 1.8, { kesik: [7, 6], oran: e(0, 0.3) }); kalem(ctx, [Y.Q, U], TC.soluk, 1.8, { kesik: [7, 6], oran: e(0.2, 0.4) }); saydam(ctx, e(0.4, 0.55), () => { kalem(ctx, Array.from({ length: 21 }, (_, k) => { const t = (-15 + 30 * k / 20) * DER; return [U[0] + 118 * Math.cos(t), U[1] + 118 * Math.sin(t)]; }), TC.ivme, 2.6); etik(ctx, "*δ*", U[0] + 136, U[1], { renk: TC.ivme }); }); sag(e(0.4, 0.55), "*δ* = *i*₁ + *e* − *A*", 90, TC.ivme); sag(e(0.5, 0.65), "45° + 45° − 60° = 30°", 124); sag(e(0.7, 0.85), "Tabana doğru sapar", 174); }
+  if (f === "grafik") { const x0 = 372, y0 = 318, X = (i) => x0 + 2.05 * i, V = (d) => y0 - 3.6 * (d - 20); ok(ctx, x0, y0, x0 + 192, y0, TC.cizgi, 2); ok(ctx, x0, y0, x0, y0 - 130, TC.cizgi, 2); yazi(ctx, "*δ*", x0 - 18, y0 - 116, { renk: TC.ivme }); yazi(ctx, "*i*₁", x0 + 178, y0 + 24, { renk: TC.konum }); kalem(ctx, Array.from({ length: 41 }, (_, k) => { const q = 25 + (i1 - 25) * k / 40; return [X(q), V(prizma(60, K2, q).d)]; }), TC.ivme, 3); disk(ctx, X(i1), V(Y.d), 6, TC.ivme); sag(1, `*i*₁ = ${Math.round(i1)}°`, 80, TC.konum); sag(1, `*δ* = ${Math.round(Y.d)}°`, 110, TC.ivme); saydam(ctx, e(0.45, 0.55), () => { kalem(ctx, [[X(45), V(30)], [X(45), y0]], TC.soluk, 1.4, { kesik: [5, 5] }); yazi(ctx, "45°", X(45), y0 + 24, { hiza: "center" }); }); sag(e(0.76, 0.88), "En küçük sapma 30°:", 144); sag(e(0.76, 0.88), "*i*₁ = *e* iken", 170); }
+  if (sivi) { sag(1, "Cam prizma: *n* = 1,5", 90, TC.hiz); sag(1, `Çevresi: *n* = ${no.toFixed(1).replace(".", ",")}`, 124, TC.konum); sag(1, no < 1.46 ? "Işık tabana sapıyor" : no < 1.54 ? "İndisler eşit: sapma yok" : "Işık tepeye sapıyor", 180, TC.ivme); }
+}

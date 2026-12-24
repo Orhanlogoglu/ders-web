@@ -13,7 +13,7 @@
       "type": "imageText",
       "title": "Kırık kalem, çöldeki “su”",
       "image": "g11-optik-serap-yol.jpg",
-      "body": "Su dolu bardaktaki kalem kırık görünür. Sıcak bir günde çölde uzaktaki zemin suyla kaplıymış gibi görünür; aynı şey yazın asfalt yolda da olur.\n\nBu olaylar hakkında aklınıza gelen soruları yazın: Işık neden yön değiştiriyor? Hangi koşulda daha çok kırılıyor?"
+      "body": "Su dolu bardaktaki kalem kırık görünür. Sıcak bir günde asfalt yolun ya da çölün uzak kısmı suyla kaplıymış gibi parlar.\n\nİkisinin de nedeni aynıdır: ışık, bir ortamdan ötekine geçerken yön değiştirir."
     },
     {
       "type": "steps",
@@ -54,151 +54,40 @@
       ]
     },
     {
-      "type": "imageText",
-      "title": "Kırılan ışın nereye gider?",
-      "image": "g11-optik-kirilma-isinlari.png",
-      "body": "Havadan suya geçen ışık yavaşlar ve normale yaklaşarak kırılır. Sudan havaya geçen ışık hızlanır ve normalden uzaklaşır.\n\nDalga leğeninde de dalga derin bölgeden sığ bölgeye geçince yavaşlar ve normale yaklaşarak kırılır; ışığın havadan suya geçerken yavaşlaması gibi."
-    },
-    {
-      "type": "simulation",
-      "title": "Dalga leğeninde kırılma (benzetme)",
-      "simulation": "rippleTank",
-      "start": {
-        "mode": 1,
-        "angle": 40,
-        "frequency": 3,
-        "shallowSpeed": 12
-      }
-    },
-    {
       "type": "steps",
-      "title": "Deney: kırılma açısı neye bağlı?",
-      "lead": "Gruplar kırılma yasalarına ilişkin kendi deneylerini tasarlar; örnek bir düzenek:",
+      "title": "Işık nasıl kırılır?",
       "steps": [
-        "**Düzenek:** Açıölçer kâğıdı üzerinde yarım daire biçimli cam ya da akrilik blok ve tek renkli lazer.",
-        "**Araştırma problemi:** Kırılma açısı, gelme açısına ve saydam ortamın cinsine nasıl bağlıdır?",
-        "**Değişkenler:** Bağımsız: gelme açısı, ortam. Bağımlı: kırılma açısı. Sabit: ışığın rengi.",
-        "**Ölçüm:** Işın düz yüzeyin merkezine gönderilir; gelme açısı 10'ar derece artırılıp kırılma açısı okunur.",
-        "**Beklenen sonuç:** Gelme açısı büyüdükçe kırılma açısı da büyür; ama ikisi orantılı değildir.",
-        "**Güvenlik:** Lazeri göze tutmayın; yansıyan ışınlara dikkat edin."
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Ölçüm tablosu: havadan cama",
-      "lead": "Örnek veri (gerçek ölçüm değildir).",
-      "steps": [
-        "*i* = 20° → *r* = 13° → sin *i* / sin *r* ≈ 1,5",
-        "*i* = 30° → *r* = 19,5° → sin *i* / sin *r* ≈ 1,5",
-        "*i* = 45° → *r* = 28° → sin *i* / sin *r* ≈ 1,5",
-        "*i* = 60° → *r* = 35° → sin *i* / sin *r* ≈ 1,5",
-        "*i* = 80° → *r* = 41° → sin *i* / sin *r* ≈ 1,5",
-        "*i* / *r* oranı 1,5'ten yaklaşık 2'ye çıkıyor; sinüslerin oranı ise hep aynı."
-      ]
-    },
-    {
-      "type": "graph",
-      "title": "Kırılma açısı–gelme açısı",
-      "graph": {
-        "kind": "line",
-        "xLabel": "Gelme açısı (°)",
-        "yLabel": "Kırılma açısı (°)",
-        "series": [
+        "**Havadan suya:** ışık yavaşlar, normale yaklaşır.",
+        "**Nedeni:** dalga cephesinin suya önce giren ucu önce yavaşlar; demet döner.",
+        "**Sudan havaya:** ışık hızlanır, normalden uzaklaşır; aynı yolu ters yönde izler.",
+        "**Dik gelen ışın** yavaşlar ama doğrultusu değişmez.",
+        "Gelme açısı büyüdükçe kırılma açısı da büyür. Açıların oranı değişir, **sinüslerin oranı** hep aynı kalır."
+      ],
+      "webScene": {
+        "scene": "refractionLaw",
+        "beats": [
           {
-            "name": "su (*n* = 1,33)",
-            "points": [
-              [
-                0,
-                0
-              ],
-              [
-                10,
-                7.5
-              ],
-              [
-                20,
-                14.9
-              ],
-              [
-                30,
-                22.08
-              ],
-              [
-                40,
-                28.9
-              ],
-              [
-                50,
-                35.17
-              ],
-              [
-                60,
-                40.63
-              ],
-              [
-                70,
-                44.95
-              ],
-              [
-                80,
-                47.77
-              ],
-              [
-                89,
-                48.74
-              ]
-            ]
+            "phase": "havasu",
+            "caption": "**Havadan suya:** ışık yavaşlar, normale yaklaşır."
           },
           {
-            "name": "cam (*n* = 1,5)",
-            "points": [
-              [
-                0,
-                0
-              ],
-              [
-                10,
-                6.65
-              ],
-              [
-                20,
-                13.18
-              ],
-              [
-                30,
-                19.47
-              ],
-              [
-                40,
-                25.37
-              ],
-              [
-                50,
-                30.71
-              ],
-              [
-                60,
-                35.26
-              ],
-              [
-                70,
-                38.79
-              ],
-              [
-                80,
-                41.04
-              ],
-              [
-                89,
-                41.8
-              ]
-            ]
+            "phase": "neden",
+            "caption": "**Nedeni:** dalga cephesinin suya önce giren ucu önce yavaşlar; demet döner."
+          },
+          {
+            "phase": "suhava",
+            "caption": "**Sudan havaya:** ışık hızlanır, normalden uzaklaşır; aynı yolu ters yönde izler."
+          },
+          {
+            "phase": "dik",
+            "caption": "**Dik gelen ışın** yavaşlar ama doğrultusu değişmez."
+          },
+          {
+            "phase": "acilar",
+            "caption": "Gelme açısı büyüdükçe kırılma açısı da büyür. Açıların oranı değişir, **sinüslerin oranı** hep aynı kalır."
           }
         ],
-        "shadeArea": false,
-        "note": "Işık havadan geliyor; değerler Snell yasasıyla hesaplandı. Aynı gelme açısında camdaki kırılma açısı daha küçüktür: cam ışığı daha çok kırar. Çizgiler düz değil, eğridir: kırılma açısı gelme açısıyla doğru orantılı değildir.",
-        "xStep": 10,
-        "yStep": 10
+        "start": {}
       }
     },
     {
@@ -215,20 +104,30 @@
     },
     {
       "type": "steps",
-      "title": "Örnek: havadan suya",
-      "lead": "Bir ışın havadan suya 53°'lik gelme açısıyla giriyor (suyun kırma indisi 1,33; sin 53° ≈ 0,8). Kırılma açısı kaç derecedir?",
-      "steps": [
-        "Snell yasası: 1 · sin 53° = 1,33 · sin *r*",
-        "sin *r* = 0,8 / 1,33 ≈ 0,6",
-        "*r* ≈ 37° (sin 37° ≈ 0,6)",
-        "Işık suya girerken normale yaklaştı: 53°'den 37°'ye."
-      ]
-    },
-    {
-      "type": "imageText",
       "title": "Sınır açısı ve tam yansıma",
-      "image": "g11-optik-sinir-acisi.png",
-      "body": ""
+      "steps": [
+        "Çok kırıcı ortamdan az kırıcıya geçen ışık normalden uzaklaşır; bir kısmı da yansır.",
+        "Gelme açısı büyüdükçe çıkan ışın yüzeye yaklaşır. Çıkış açısı 90° olduğunda gelme açısı **sınır açısıdır**.",
+        "Gelme açısı sınır açısını geçince ışık çıkamaz: **tam yansıma**."
+      ],
+      "webScene": {
+        "scene": "criticalAngle",
+        "beats": [
+          {
+            "phase": "kucuk",
+            "caption": "Çok kırıcı ortamdan az kırıcıya geçen ışık normalden uzaklaşır; bir kısmı da yansır."
+          },
+          {
+            "phase": "sinir",
+            "caption": "Gelme açısı büyüdükçe çıkan ışın yüzeye yaklaşır. Çıkış açısı 90° olduğunda gelme açısı **sınır açısıdır**."
+          },
+          {
+            "phase": "tam",
+            "caption": "Gelme açısı sınır açısını geçince ışık çıkamaz: **tam yansıma**."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "formula",
@@ -245,39 +144,72 @@
     },
     {
       "type": "steps",
-      "title": "Örnek: camdan havaya",
-      "lead": "Kırma indisi 1,5 olan bir cam bloğun içindeki ışın, cam–hava yüzeyine geliyor. Gelme açısı 40° ve 45° olduğunda ışık ne yapar?",
-      "steps": [
-        "Sınır açısı: sin *c* = 1 / 1,5 ≈ 0,67 → *c* ≈ 42°",
-        "Gelme açısı 40° ise (40° < 42°): sin *r* = 1,5 · sin 40° ≈ 0,96 → *r* ≈ 75°; ışık yüzeye yakın çıkar.",
-        "Gelme açısı 45° ise (45° > 42°): 1,5 · sin 45° ≈ 1,06 > 1; ışık çıkamaz, tam yansır.",
-        "Sınır açısına yaklaştıkça çıkan ışın yüzeye yaklaşır; sınır açısında yüzeyi yalar."
-      ]
-    },
-    {
-      "type": "imageText",
       "title": "Serap nasıl oluşur?",
-      "image": "g11-optik-serap.png",
-      "body": "Yere yakın hava çok sıcaktır; sıcak havanın kırma indisi biraz daha küçüktür. Aşağı inen ışın her katmanda normalden biraz daha uzaklaşır, sonunda tam yansıyıp yere değmeden yukarı döner.\n\nGöz ışığı geldiği doğrultuda geri uzatır; gökyüzünün ya da ağacın görüntüsünü yerde, su birikintisi gibi görür."
+      "steps": [
+        "Yere yakın hava çok sıcaktır; sıcak havanın kırma indisi biraz daha küçüktür.",
+        "Aşağı inen ışın her katmanda normalden uzaklaşır, sonunda tam yansıyıp yukarı döner.",
+        "Göz ışını düz geri uzatır; gökyüzünün ya da ağacın görüntüsünü yerde, su varmış gibi görür."
+      ],
+      "webScene": {
+        "scene": "mirageRay",
+        "beats": [
+          {
+            "phase": "katman",
+            "caption": "Yere yakın hava çok sıcaktır; sıcak havanın kırma indisi biraz daha küçüktür."
+          },
+          {
+            "phase": "isin",
+            "caption": "Aşağı inen ışın her katmanda normalden uzaklaşır, sonunda tam yansıyıp yukarı döner."
+          },
+          {
+            "phase": "goruntu",
+            "caption": "Göz ışını düz geri uzatır; gökyüzünün ya da ağacın görüntüsünü yerde, su varmış gibi görür."
+          }
+        ],
+        "start": {}
+      }
     },
     {
-      "type": "imageText",
+      "type": "steps",
       "title": "Paralel yüzlü ortamda kayma",
-      "image": "g11-optik-kayma.png",
-      "body": "",
+      "steps": [
+        "Levhadan çıkan ışın gelen ışına paraleldir, ama yana kaymıştır.",
+        "Levha kalınlaştıkça kayma artar. Levhanın kırma indisi büyüdükçe de kayma artar.",
+        "Gelme açısı küçüldükçe kayma azalır; dik gelen ışın hiç kaymaz."
+      ],
+      "webScene": {
+        "scene": "parallelSlab",
+        "beats": [
+          {
+            "phase": "gecis",
+            "caption": "Levhadan çıkan ışın gelen ışına paraleldir, ama yana kaymıştır."
+          },
+          {
+            "phase": "kalinlik",
+            "caption": "Levha kalınlaştıkça kayma artar. Levhanın kırma indisi büyüdükçe de kayma artar."
+          },
+          {
+            "phase": "aci",
+            "caption": "Gelme açısı küçüldükçe kayma azalır; dik gelen ışın hiç kaymaz."
+          }
+        ],
+        "start": {}
+      },
       "enrichment": true
     },
     {
       "type": "steps",
-      "title": "Kaymayı belirleyen değişkenler",
-      "lead": "Paralel yüzlü saydam bir levhadan çıkan ışın gelen ışına paraleldir ama yana kaymıştır.",
+      "title": "Oyun: ışığı kır",
+      "lead": "Önce hesaplayın, sonra deneyin.",
       "steps": [
-        "**Kalınlık:** Levha kalınlaştıkça kayma artar.",
-        "**Gelme açısı:** Dik gelen ışın kaymaz; gelme açısı büyüdükçe kayma artar.",
-        "**Kırma indisi:** Levhanın kırma indisi çevresininkinden ne kadar büyükse kayma o kadar artar.",
-        "**Etkinlik:** Kalın bir cam bloğu yazının üstüne koyup eğik bakın; satırlar kaymış görünür."
+        "**Gelme açısı:** ışın alttaki lambaya ulaşsın.",
+        "**Sınır açısı:** ışığı içeride tutan en küçük açıyı bulun.",
+        "**Dalgıç:** ışık suya doğru noktadan girsin."
       ],
-      "enrichment": true
+      "webSim": {
+        "simulation": "refractionGame",
+        "start": {}
+      }
     },
     {
       "type": "steps",
@@ -285,8 +217,7 @@
       "steps": [
         "**Ne ölçer:** Bir sıvının kırma indisini; çoğu modelde sınır açısından yararlanılır.",
         "**İlke:** Sıvıda çözünen madde arttıkça kırma indisi değişir; ölçekteki aydınlık–karanlık sınırı kayar.",
-        "**Kullanım alanları:** Meyve sularında şeker oranı, balda su oranı, antifriz ve deniz suyu tuzluluğu.",
-        "**Araştırma:** Refraktometrenin hangi meslek alanlarında kullanıldığını araştırıp sınıfa sunun."
+        "**Kullanım alanları:** Meyve sularında şeker oranı, balda su oranı, antifriz ve deniz suyu tuzluluğu."
       ],
       "enrichment": true
     },

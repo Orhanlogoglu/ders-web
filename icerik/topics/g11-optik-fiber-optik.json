@@ -16,8 +16,7 @@
       "steps": [
         "Kıtalar arası veri, deniz tabanına döşenmiş fiber optik kablolarla taşınır.",
         "Şehirler arası hatlarda ve mahalle altyapısında da fiber kablolar kullanılır.",
-        "Veri, çok hızlı yanıp sönen ışık atımları olarak lif boyunca ilerler.",
-        "Soru: Işık, kıvrılan bir kablonun içinde dışarı kaçmadan nasıl ilerleyebilir?"
+        "Veri, çok hızlı yanıp sönen ışık atımları olarak lif boyunca ilerler."
       ]
     },
     {
@@ -35,20 +34,35 @@
     },
     {
       "type": "steps",
-      "title": "Fiber optik kablonun yapısı",
-      "steps": [
-        "**Çekirdek:** Işığın ilerlediği, saç telinden ince cam (bazen plastik) lif.",
-        "**Kılıf:** Çekirdeği saran, kırma indisi çekirdeğinkinden biraz küçük cam katman.",
-        "**Koruyucu kaplama:** Lifi çizilme ve nemden koruyan plastik katman.",
-        "**Dış kılıf:** Kabloyu ezilmeye ve çekmeye karşı koruyan dış katman.",
-        "**Boyut:** Haberleşme liflerinde çekirdek ile kılıf birlikte yaklaşık 125 µm kalınlığındadır."
-      ]
-    },
-    {
-      "type": "imageText",
       "title": "Işık lif içinde nasıl ilerler?",
-      "image": "g11-optik-fiber-yapi.png",
-      "body": "Lifin ucundan giren ışık kırılarak çekirdeğe geçer ve çekirdek–kılıf sınırına sınır açısından büyük açıyla gelir. Bu yüzden kılıfa geçemez, tam yansır.\n\nIşık sınırdan sınıra tam yansıyarak, zikzak çizerek lifin öbür ucuna ulaşır."
+      "steps": [
+        "**Çekirdek**, saç telinden ince cam liftir. **Kılıf**, indisi biraz daha küçük camdır. Kaplama nemden, dış kılıf ezilmeden korur.",
+        "Uçtan giren ışık çekirdek–kılıf sınırında tam yansır, zikzak çizerek ilerler.",
+        "Sınıra 80° ile gelen ışın içeride kalır; 70° ile gelenin bir kısmı her çarpmada kılıfa kaçar.",
+        "Yumuşak kıvrımda ışık içeride kalır; çok keskin kıvrımda kaçar. Çizim ölçekli değildir."
+      ],
+      "webScene": {
+        "scene": "fiberPath",
+        "beats": [
+          {
+            "phase": "yapi",
+            "caption": "**Çekirdek**, saç telinden ince cam liftir. **Kılıf**, indisi biraz daha küçük camdır. Kaplama nemden, dış kılıf ezilmeden korur."
+          },
+          {
+            "phase": "zikzak",
+            "caption": "Uçtan giren ışık çekirdek–kılıf sınırında tam yansır, zikzak çizerek ilerler."
+          },
+          {
+            "phase": "kosul",
+            "caption": "Sınıra 80° ile gelen ışın içeride kalır; 70° ile gelenin bir kısmı her çarpmada kılıfa kaçar."
+          },
+          {
+            "phase": "bukulme",
+            "caption": "Yumuşak kıvrımda ışık içeride kalır; çok keskin kıvrımda kaçar. Çizim ölçekli değildir."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "formula",
@@ -59,43 +73,31 @@
         "*n*₂: kılıfın kırma indisi",
         "*i*: ışığın çekirdek–kılıf sınırına gelme açısı",
         "*c*: çekirdek–kılıf sınır açısı; sin *c* = *n*₂ / *n*₁",
-        "Lif çok keskin bükülürse gelme açısı sınır açısının altına düşer; ışık kılıfa kaçar."
+        "Lif çok keskin bükülürse gelme açısı sınır açısının altına düşer; ışık kılıfa kaçar.",
+        "Ek bilgi: ışığın lifin ucundan girebileceği en büyük açı için sin² *θ* = *n*₁² − *n*₂²."
       ]
     },
     {
       "type": "steps",
-      "title": "Çalışma ilkesi",
+      "title": "Su akıntısında ışık",
       "steps": [
-        "Işık lifin ucundan, eksene yakın bir doğrultuda gönderilir.",
-        "Çekirdek–kılıf sınırına sınır açısından büyük açıyla gelen ışık tam yansır.",
-        "Tam yansımada ışığın neredeyse tamamı çekirdekte kalır; ışık zikzak çizerek ilerler.",
-        "Lif yumuşakça kıvrılsa da ışık yansımalarla kıvrımı izler.",
-        "Çok saf cam kullanıldığı için ışık kilometrelerce yol alabilir; yine de yavaş yavaş zayıflar."
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Araştırma planı",
-      "lead": "Gruplar fiber optik malzemelerin yapısını, çalışma ilkesini ve kullanım alanlarını araştırır.",
-      "steps": [
-        "**Soru:** Grubunuzun yanıtlayacağı soruyu yazın; ör. fiber kablo bakır kablodan neden daha çok veri taşır?",
-        "**Kaynak:** Kütüphane, güvenilir genel ağ siteleri, bir haberleşme uzmanı ya da bir üniversite.",
-        "**Kayıt:** Bilgiyi, kaynağın adı ve tarihiyle birlikte not edin.",
-        "**Doğrulama:** Bir bilgiyi en az iki bağımsız kaynakta arayın; grupların bulgularını karşılaştırın.",
-        "**Sunum:** Poster ya da slayt hazırlayın; tam yansımanın rolünü mutlaka açıklayın."
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Gösteri: su akıntısında ışık",
-      "lead": "Fiber optiğin ilkesini sınıfta görmek için 19. yüzyıldaki benzer gösterilerden esinlenen bir düzenek:",
-      "steps": [
-        "**Düzenek:** Yanına küçük delik açılmış şeffaf bir pet şişe suyla doldurulur; delik bantla kapatılır.",
-        "**Işık:** Lazer kalem, şişenin karşı yanından deliğe doğru tutulur.",
-        "**Gözlem:** Bant çekilince su eğri bir yay çizerek akar; ışık suyun içinde kalır, düştüğü yerde parlar.",
-        "**Açıklama:** Işık su–hava sınırına sınır açısından büyük açılarla gelip tam yansır.",
-        "**Güvenlik:** Lazeri göze tutmayın; akan suyu bir kovada toplayın."
-      ]
+        "Yanına delik açılmış şişeden su, eğri bir yay çizerek akar.",
+        "Deliğe doğru tutulan ışık suyun içinde tam yansır, suyla birlikte kıvrılır. Fiber kablonun ilkesi budur."
+      ],
+      "webScene": {
+        "scene": "waterJetLight",
+        "beats": [
+          {
+            "phase": "akis",
+            "caption": "Yanına delik açılmış şişeden su, eğri bir yay çizerek akar."
+          },
+          {
+            "phase": "isik",
+            "caption": "Deliğe doğru tutulan ışık suyun içinde tam yansır, suyla birlikte kıvrılır. Fiber kablonun ilkesi budur."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
@@ -111,7 +113,7 @@
     {
       "type": "steps",
       "title": "Bakır kablo ile fiber kablo",
-      "lead": "Sınıflandırma tablosu hazırlayın.",
+      "lead": "İkisi de veri taşır, ama farklı yollarla.",
       "steps": [
         "**Taşıyıcı:** Bakırda elektrik sinyali, fiberde ışık atımları ilerler.",
         "**Kapasite:** Fiber aynı anda çok daha fazla veri taşıyabilir.",
@@ -121,69 +123,40 @@
       ]
     },
     {
-      "type": "graph",
+      "type": "steps",
       "title": "Işık lif boyunca zayıflar",
-      "graph": {
-        "kind": "line",
-        "xLabel": "Uzaklık (km)",
-        "yLabel": "Kalan ışık gücü (%)",
-        "series": [
+      "steps": [
+        "Çok saf camda bile ışık yavaş yavaş zayıflar. Bu örnek lifte güç her 15 km'de yarıya iner.",
+        "Uzun hatlarda araya yükselteç konur; ışık gücü yeniden %100 olur."
+      ],
+      "webScene": {
+        "scene": "fiberAttenuation",
+        "beats": [
           {
-            "name": "Örnek lif",
-            "points": [
-              [
-                0,
-                100
-              ],
-              [
-                15,
-                50
-              ],
-              [
-                30,
-                25
-              ],
-              [
-                45,
-                12.5
-              ],
-              [
-                60,
-                6.25
-              ],
-              [
-                75,
-                3.13
-              ]
-            ]
+            "phase": "zayiflama",
+            "caption": "Çok saf camda bile ışık yavaş yavaş zayıflar. Bu örnek lifte güç her 15 km'de yarıya iner."
+          },
+          {
+            "phase": "yukseltec",
+            "caption": "Uzun hatlarda araya yükselteç konur; ışık gücü yeniden %100 olur."
           }
         ],
-        "shadeArea": false,
-        "note": "Örnek değerler: bu lifte ışık gücü her 15 km'de yarıya iniyor. Gerçek liflerde zayıflama, lifin türüne ve kullanılan ışığa göre değişir.",
-        "xStep": 15,
-        "yStep": 20
+        "start": {}
       }
     },
     {
       "type": "steps",
-      "title": "Örnek: lifte sınır açısı",
-      "lead": "Bir lifte çekirdeğin kırma indisi 1,50, kılıfınki 1,44. Çekirdek–kılıf sınır açısı kaç derecedir? Sınıra 80° ve 70° ile gelen ışınlar ne yapar?",
+      "title": "Oyun: ışığı lifte tut",
+      "lead": "Önce hesaplayın, sonra deneyin.",
       "steps": [
-        "sin *c* = *n*₂ / *n*₁ = 1,44 / 1,50 = 0,96",
-        "*c* ≈ 74°",
-        "Sınıra 80° ile gelen ışın: 80° > 74°; tam yansır, çekirdekte kalır.",
-        "Sınıra 70° ile gelen ışın: 70° < 74°; her çarpmada ışığın bir kısmı kılıfa kaçar, ışık kısa sürede zayıflar."
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Örnek: yükselteç aralığı",
-      "lead": "Grafikteki lifte ışık gücü, hattın hiçbir yerinde %10'un altına düşmemeli; her yükselteç gücü yeniden %100'e çıkarıyor. Yükselteçler 45 km arayla mı, 60 km arayla mı konmalıdır?",
-      "steps": [
-        "15 km'de %50, 30 km'de %25, 45 km'de %12,5, 60 km'de %6,25 kalır.",
-        "45 km'de kalan %12,5, %10'dan fazla; 60 km'de kalan %6,25 ise azdır.",
-        "Yükselteçler 45 km arayla konursa güç hiçbir yerde %10'un altına düşmez; 60 km aralık fazla uzundur."
-      ]
+        "**Sınır açısı:** ışığı lifte tutan en küçük açıyı bulun.",
+        "**Giriş açısı (ek bilgi):** ışığın girebileceği en büyük açıyı bulun.",
+        "**Yükselteç:** ışık fazla zayıflamadan güçlendirin."
+      ],
+      "webSim": {
+        "simulation": "fiberGame",
+        "start": {}
+      }
     },
     {
       "type": "steps",
@@ -194,17 +167,6 @@
         "**Kirli bağlantı ucu:** Toz ve yağ ışığı saçar; uçlar takılmadan önce özel temizleyiciyle silinir.",
         "**Kötü ek:** Lif eksenleri çakışmazsa ışık kaybolur; ekler lifler eritilerek (füzyonla) yapılır.",
         "**Nem:** Su ve nem uzun sürede lifi zayıflatabilir; kablolar su geçirmez kılıfla korunur."
-      ],
-      "enrichment": true
-    },
-    {
-      "type": "steps",
-      "title": "Etkinlik: çözüm önerisi geliştirin",
-      "steps": [
-        "Okulunuzda ya da mahallenizde yaşanan bir internet kesintisinin nedenini araştırın.",
-        "Nedeni (kopma, bükülme, ek, kirli uç, nem) belirlemeye çalışın.",
-        "Her neden için bir önlem ve bir onarım yöntemi önerin.",
-        "Önerilerin maliyetini ve uygulanabilirliğini tartışın; en uygununu seçin."
       ],
       "enrichment": true
     },

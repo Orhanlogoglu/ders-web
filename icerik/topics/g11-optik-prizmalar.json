@@ -11,14 +11,13 @@
     },
     {
       "type": "steps",
-      "title": "Prizmayı inceleyelim",
-      "lead": "Gruplara dağıtılan prizmaları şekil, büyüklük ve malzemeye göre inceleyin.",
+      "title": "Prizma nedir?",
+      "lead": "Işığın yolunu değiştiren saydam cisim.",
       "steps": [
         "**Şekil:** Kesiti üçgen olan saydam cisim; ışığın girip çıktığı iki yüzey arasındaki açı tepe açısıdır.",
         "**Tepe açısı:** Eşkenar prizmada 60°; ikizkenar dik prizmada 90° ve iki tane 45°'lik açı vardır.",
         "**Malzeme:** Cam, akrilik ya da içi su dolu ince cam levhalar.",
-        "**Taban:** Tepe açısının karşısındaki yüzey.",
-        "**Çizim:** Prizmanızın kesitini cetvelle çizip açılarını açıölçerle ölçün."
+        "**Taban:** Tepe açısının karşısındaki yüzey."
       ]
     },
     {
@@ -35,33 +34,35 @@
     },
     {
       "type": "steps",
-      "title": "Hipotez: ışık prizmada nasıl yol alır?",
-      "lead": "Hipotezlerinizi çalışma yaprağına çizerek ya da yazarak gösterin.",
-      "steps": [
-        "Işık her yüzeyde Snell yasasına göre mi kırılır?",
-        "Havadaki bir cam prizmada ışık tabana doğru mu, tepeye doğru mu sapar?",
-        "Yüzeye dik gelen ışık o yüzeyde kırılır mı?",
-        "İkinci yüzeye sınır açısından büyük açıyla gelen ışık ne yapar?",
-        "Prizma kırma indisi daha büyük bir sıvıya konursa sapma yönü değişir mi?"
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Deney: hipotezi test edelim",
-      "steps": [
-        "**Düzenek:** Beyaz kâğıt üzerinde prizma, tek renkli ışık kaynağı (lazer) ve açıölçer.",
-        "**Yöntem:** Prizmanın kenarları kâğıda çizilir; giren ve çıkan ışınlar noktalarla işaretlenip birleştirilir.",
-        "**Değişkenler:** Bağımsız: gelme açısı. Bağımlı: sapma açısı. Sabit: ışığın rengi, prizma.",
-        "**Beklenen sonuç:** Havadaki cam prizmada ışık tabana doğru sapar; sapma gelme açısıyla değişir.",
-        "**Neden tek renk:** Beyaz ışık prizmada renklerine ayrılır; tek renkli ışığın yolu tek bir çizgidir.",
-        "**Güvenlik:** Lazeri göze tutmayın."
-      ]
-    },
-    {
-      "type": "imageText",
       "title": "Işığın prizmadaki yolu",
-      "image": "g11-optik-prizma-isin-yolu.png",
-      "body": ""
+      "steps": [
+        "Işın birinci yüzeyde normale yaklaşır, ikinci yüzeyde normalden uzaklaşır (*n* = √2).",
+        "Gelen ve çıkan ışının doğrultuları arasındaki açı **sapma açısıdır** (*δ*).",
+        "Gelme açısı büyürken sapma önce azalır, sonra artar. En küçük sapmada ışın prizmadan simetrik geçer.",
+        "Çevrenin indisi prizmanınkine eşitse sapma olmaz; daha büyükse ışık tepeye sapar."
+      ],
+      "webScene": {
+        "scene": "prismPath",
+        "beats": [
+          {
+            "phase": "yol",
+            "caption": "Işın birinci yüzeyde normale yaklaşır, ikinci yüzeyde normalden uzaklaşır (*n* = √2)."
+          },
+          {
+            "phase": "sapma",
+            "caption": "Gelen ve çıkan ışının doğrultuları arasındaki açı **sapma açısıdır** (*δ*)."
+          },
+          {
+            "phase": "grafik",
+            "caption": "Gelme açısı büyürken sapma önce azalır, sonra artar. En küçük sapmada ışın prizmadan simetrik geçer."
+          },
+          {
+            "phase": "sivi",
+            "caption": "Çevrenin indisi prizmanınkine eşitse sapma olmaz; daha büyükse ışık tepeye sapar."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "formula",
@@ -79,17 +80,6 @@
     },
     {
       "type": "steps",
-      "title": "Örnek: eşkenar prizmada sapma",
-      "lead": "Kırma indisi √2 olan eşkenar (*A* = 60°) bir prizmaya ışın 45°'lik gelme açısıyla giriyor (sin 45° = √2/2, sin 30° = 1/2). Işık kaç derece sapar?",
-      "steps": [
-        "Birinci yüzey: sin 45° = √2 · sin *r*₁ → sin *r*₁ = (√2/2) / √2 = 1/2 → *r*₁ = 30°",
-        "*i*₂ = *A* − *r*₁ = 60° − 30° = 30°",
-        "İkinci yüzey: √2 · sin 30° = sin *e* → sin *e* = √2/2 → *e* = 45°",
-        "*δ* = *i*₁ + *e* − *A* = 45° + 45° − 60° = 30°; ışık tabana doğru sapar."
-      ]
-    },
-    {
-      "type": "steps",
       "title": "Özel durumlar",
       "steps": [
         "**Dik giriş:** Birinci yüzeye dik gelen ışın kırılmaz; ikinci yüzeye tepe açısı kadar gelme açısıyla ulaşır.",
@@ -99,104 +89,50 @@
       ]
     },
     {
-      "type": "graph",
-      "title": "Sapma açısı gelme açısına bağlı",
-      "graph": {
-        "kind": "line",
-        "xLabel": "Gelme açısı (°)",
-        "yLabel": "Sapma açısı (°)",
-        "series": [
+      "type": "steps",
+      "title": "Tam yansımalı prizmalar ve prizma sistemleri",
+      "steps": [
+        "45°, camın sınır açısından (42°) büyüktür: eğik yüzey ışığı tam yansıtır, ışık 90° döner.",
+        "Işık uzun yüzden girerse iki kez tam yansır ve 180° döner.",
+        "Sistemde bir prizmadan çıkan ışın, sonrakinin gelen ışınıdır. Periskopta iki prizma ışığı iki kez 90° döndürür.",
+        "Ters duran özdeş ikinci prizma sapmayı geri alır; ışın yana kayıp paralel çıkar."
+      ],
+      "webScene": {
+        "scene": "reflectingPrisms",
+        "beats": [
           {
-            "name": "*n* = √2, *A* = 60°",
-            "points": [
-              [
-                25,
-                38.23
-              ],
-              [
-                30,
-                33.59
-              ],
-              [
-                35,
-                31.38
-              ],
-              [
-                40,
-                30.31
-              ],
-              [
-                45,
-                30
-              ],
-              [
-                50,
-                30.28
-              ],
-              [
-                55,
-                31.07
-              ],
-              [
-                60,
-                32.36
-              ],
-              [
-                70,
-                36.45
-              ],
-              [
-                80,
-                42.74
-              ],
-              [
-                90,
-                51.47
-              ]
-            ]
+            "phase": "doksan",
+            "caption": "45°, camın sınır açısından (42°) büyüktür: eğik yüzey ışığı tam yansıtır, ışık 90° döner."
+          },
+          {
+            "phase": "yuzseksen",
+            "caption": "Işık uzun yüzden girerse iki kez tam yansır ve 180° döner."
+          },
+          {
+            "phase": "periskop",
+            "caption": "Sistemde bir prizmadan çıkan ışın, sonrakinin gelen ışınıdır. Periskopta iki prizma ışığı iki kez 90° döndürür."
+          },
+          {
+            "phase": "ters",
+            "caption": "Ters duran özdeş ikinci prizma sapmayı geri alır; ışın yana kayıp paralel çıkar."
           }
         ],
-        "shadeArea": false,
-        "note": "Hesaplanmış değerler. Yaklaşık 21,5°'den küçük gelme açılarında ışık ikinci yüzeyde tam yansır. Sapma, gelme açısı 45° iken en küçüktür (30°, örnekteki durum); bu durumda ışık prizmanın içinde tabana paralel ilerler.",
-        "xStep": 10,
-        "yStep": 5
+        "start": {}
       }
     },
     {
-      "type": "imageText",
-      "title": "Tam yansımalı prizmalar",
-      "image": "g11-optik-tam-yansimali-prizmalar.png",
-      "body": ""
-    },
-    {
       "type": "steps",
-      "title": "Prizmalarla kurulan sistemler",
-      "lead": "Geçerli hipotezlerden yola çıkarak birden çok prizmalı sistemlerde ışığın yolunu bulalım.",
+      "title": "Oyun: prizmayla yönlendir",
+      "lead": "Önce hesaplayın, sonra deneyin.",
       "steps": [
-        "Her prizmada ışığın yolu ayrı çizilir; bir prizmadan çıkan ışın, sonrakinin gelen ışınıdır.",
-        "Prizmalı periskop: iki dik prizma ışığı iki kez 90° saptırır; çıkan ışın gelen ışına paraleldir.",
-        "Ters yerleştirilmiş iki özdeş prizma: ikinci prizma sapmayı geri alır; ışın yana kayarak paralel çıkar.",
-        "Prizmalı dürbün: tam yansımalı prizmalar ışığın yolunu katlar ve görüntüyü düzeltir.",
-        "Aynaya göre üstünlüğü: tam yansımada ışığın neredeyse tamamı yansır; kaplama kararmaz."
-      ]
-    },
-    {
-      "type": "imageText",
-      "title": "Birleşik sistem örnekleri",
-      "image": "g11-optik-birlesik-prizma.png",
-      "body": ""
-    },
-    {
-      "type": "steps",
-      "title": "Örnek: dik giriş ve tam yansıma",
-      "lead": "Kırma indisi 1,5 olan eşkenar cam prizmanın bir yüzeyine ışın dik olarak giriyor. Işık ikinci yüzeyden çıkabilir mi, toplam kaç derece sapar?",
-      "steps": [
-        "Birinci yüzeye dik geliş: kırılma yok, *r*₁ = 0°.",
-        "*i*₂ = *A* − *r*₁ = 60° − 0° = 60°",
-        "Camın sınır açısı: sin *c* = 1 / 1,5 ≈ 0,67 → *c* ≈ 42°",
-        "60° > 42°: ışık ikinci yüzeyde tam yansır.",
-        "Yansıyan ışın tabana dik gelir, tabandan kırılmadan çıkar; ışın toplam 60° sapmıştır."
-      ]
+        "**Dik çıkış:** ışın ikinci yüzeyden dik çıksın.",
+        "**Sapma:** lambayı çıkan ışının yoluna yerleştirin.",
+        "**Tam yansıma:** yeten en küçük kırma indisini bulun."
+      ],
+      "webSim": {
+        "simulation": "prismGame",
+        "start": {}
+      }
     },
     {
       "type": "imageText",
@@ -213,8 +149,7 @@
         "El-Fârisî, Tebriz'de İbnülheysem'in Optik Kitabı üzerine yazdığı yorumda çalışmalarını anlattı.",
         "Theodoric (Dietrich) Avrupa'da benzer sonuçlara ulaştı.",
         "İkisi de yağmur damlası yerine büyük, su dolu cam kürelerle deney yaptı.",
-        "Sonuç: birincil gökkuşağında ışık damlaya girerken kırılır, içeride bir kez yansır, çıkarken yine kırılır.",
-        "Araştırma: Gökkuşağındaki ışık yolunu bir prizmadaki yolla karşılaştırın."
+        "Sonuç: birincil gökkuşağında ışık damlaya girerken kırılır, içeride bir kez yansır, çıkarken yine kırılır."
       ],
       "enrichment": true
     },

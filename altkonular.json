@@ -1144,15 +1144,15 @@
     },
     {
       "alt": "snell-yasasi",
-      "ad": "Deney ve Snell yasası",
+      "ad": "Snell yasası ve tam yansıma",
       "ilkSlayt": 6,
-      "sonSlayt": 11
+      "sonSlayt": 8
     },
     {
       "alt": "ozet-ve-yazili",
-      "ad": "Sınır açısı, serap, özet ve yazılı sorular",
-      "ilkSlayt": 12,
-      "sonSlayt": 19
+      "ad": "Serap, kayma, oyun ve özet",
+      "ilkSlayt": 9,
+      "sonSlayt": 13
     }
   ],
   "g11-optik-gorunur-derinlik": [
@@ -1160,39 +1160,39 @@
       "alt": "kavramlar",
       "ad": "Görünür derinlik kavramı",
       "ilkSlayt": 0,
-      "sonSlayt": 4
+      "sonSlayt": 2
     },
     {
       "alt": "baginti-ve-gozlem",
-      "ad": "Görünür derinlik bağıntısı ve gözlemler",
-      "ilkSlayt": 5,
-      "sonSlayt": 8
+      "ad": "Görünür derinlik animasyonları",
+      "ilkSlayt": 3,
+      "sonSlayt": 7
     },
     {
       "alt": "ozet-ve-yazili",
-      "ad": "Günlük hayat, örnekler, özet ve yazılı sorular",
-      "ilkSlayt": 9,
-      "sonSlayt": 13
+      "ad": "Hesap, oyun ve özet",
+      "ilkSlayt": 8,
+      "sonSlayt": 10
     }
   ],
   "g11-optik-fiber-optik": [
     {
       "alt": "yapi-ve-calisma",
-      "ad": "Fiber kablonun yapısı ve çalışma ilkesi",
+      "ad": "Lifin yapısı ve çalışma ilkesi",
       "ilkSlayt": 0,
-      "sonSlayt": 6
+      "sonSlayt": 5
     },
     {
       "alt": "kullanim-ve-karsilastirma",
-      "ad": "Kullanım alanları ve kablo karşılaştırması",
-      "ilkSlayt": 7,
-      "sonSlayt": 11
+      "ad": "Kullanım, karşılaştırma ve zayıflama",
+      "ilkSlayt": 6,
+      "sonSlayt": 8
     },
     {
       "alt": "ozet-ve-yazili",
-      "ad": "Örnekler, sorunlar, özet ve yazılı sorular",
-      "ilkSlayt": 12,
-      "sonSlayt": 16
+      "ad": "Oyun, sorunlar ve özet",
+      "ilkSlayt": 9,
+      "sonSlayt": 11
     }
   ],
   "g11-optik-prizmalar": [
@@ -1200,19 +1200,19 @@
       "alt": "prizmada-isik-yolu",
       "ad": "Işığın prizmadaki yolu ve bağıntılar",
       "ilkSlayt": 0,
-      "sonSlayt": 6
+      "sonSlayt": 4
     },
     {
       "alt": "ozel-durumlar-ve-tam-yansima",
-      "ad": "Özel durumlar ve tam yansımalı prizmalar",
-      "ilkSlayt": 7,
-      "sonSlayt": 10
+      "ad": "Özel durumlar ve prizma sistemleri",
+      "ilkSlayt": 5,
+      "sonSlayt": 6
     },
     {
       "alt": "ozet-ve-yazili",
-      "ad": "Prizma sistemleri, örnekler, özet ve yazılı sorular",
-      "ilkSlayt": 11,
-      "sonSlayt": 16
+      "ad": "Oyun, uygulama, tarih ve özet",
+      "ilkSlayt": 7,
+      "sonSlayt": 10
     }
   ],
   "g11-optik-mercekler": [

@@ -43,7 +43,7 @@ export function oyunYap({ ad, bolumler, formuller, serbest }) {
       if (tur === "bas") { if (icinde(DUGME, px, py, 8)) { bas(durum, y); return; } y.tutuyor = y.asama === "hazir"; }
       if (!y.tutuyor) return;
       if (tur === "birak") { y.tutuyor = false; return; }
-      y.q = y.b.surukle(y, px, py);
+      y.q = y.b.surukle(y, px, py, tur);
     },
     okumalar(d, t, durum) {
       if (serbestMi(d)) return serbest.okuma(d);

@@ -11,17 +11,6 @@
     },
     {
       "type": "steps",
-      "title": "Tahmin edelim",
-      "lead": "Tahminlerinizi not edin; konunun sonunda yeniden bakacağız.",
-      "steps": [
-        "Berrak bir dere ne kadar derin görünür? Gerçekte daha mı derin, daha mı sığ?",
-        "Aynı derinlikteki su ve sıvı yağda, dipteki para hangisinde daha yukarıda görünür?",
-        "Paraya tam yukarıdan bakmakla eğik bakmak arasında fark var mı?",
-        "Suyun içindeki balık, kıyıdaki kediyi olduğu yerde mi görür?"
-      ]
-    },
-    {
-      "type": "steps",
       "title": "Hatırlayalım: kırılma ve sanal görüntü",
       "recallFrom": [
         "g11-optik-kirilma",
@@ -46,10 +35,36 @@
       ]
     },
     {
-      "type": "imageText",
+      "type": "steps",
       "title": "Para neden yukarıda görünür?",
-      "image": "g11-optik-gorunur-derinlik.png",
-      "body": "Paradan gelen ışınlar su yüzeyinde normalden uzaklaşarak kırılır ve göze girer.\n\nGöz ışınları geldikleri doğrultuda düz geri uzatır. Uzantılar paranın üstünde kesişir; para orada, yani olduğundan yukarıda görünür."
+      "steps": [
+        "Paradan gelen ışınlar su yüzeyinde normalden uzaklaşarak kırılır.",
+        "Göz ışınları düz geri uzatır. Uzantılar paranın üstünde kesişir; para orada görünür.",
+        "Gerçek derinlik artınca görünür derinlik de artar.",
+        "Sıvının kırma indisi büyüdükçe para daha sığda görünür."
+      ],
+      "webScene": {
+        "scene": "apparentDepth",
+        "beats": [
+          {
+            "phase": "isinlar",
+            "caption": "Paradan gelen ışınlar su yüzeyinde normalden uzaklaşarak kırılır."
+          },
+          {
+            "phase": "uzanti",
+            "caption": "Göz ışınları düz geri uzatır. Uzantılar paranın üstünde kesişir; para orada görünür."
+          },
+          {
+            "phase": "derin",
+            "caption": "Gerçek derinlik artınca görünür derinlik de artar."
+          },
+          {
+            "phase": "sivi",
+            "caption": "Sıvının kırma indisi büyüdükçe para daha sığda görünür."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "formula",
@@ -59,149 +74,96 @@
         "Bu eşitsizlik göz havada, cisim sudayken geçerlidir: cisim olduğundan yukarıda (daha sığda) görünür.",
         "Gerçek derinlik artarsa görünür derinlik de artar.",
         "Cismin bulunduğu ortamın kırma indisi büyüdükçe cisim daha sığda görünür.",
-        "Göz suda, cisim havadaysa tersi olur: cisim olduğundan uzakta görünür.",
-        "Bu konuda hesap yapılmaz; ilişkiler gözlemle bulunur."
+        "Göz suda, cisim havadaysa tersi olur: cisim olduğundan uzakta görünür."
       ]
     },
     {
       "type": "steps",
-      "title": "Gözlem 1: kaybolan para",
-      "lead": "Bir kupa, bozuk para ve su yeterli.",
+      "title": "Kim kimi nerede görür?",
       "steps": [
-        "**Düzenek:** Para boş bir kupanın dibine konur; göz, paranın kupa kenarının hemen arkasında kaldığı konuma getirilir.",
-        "**Gözlem:** Göz kıpırdatılmadan kupaya yavaşça su dökülür.",
-        "**Beklenen sonuç:** Para yeniden görünür; sanki kupanın dibi yükselmiştir.",
-        "**Açıklama:** Paradan gelen ışınlar su yüzeyinde kırılıp kenarın üstünden göze ulaşır."
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Gözlem 2: farklı ortamlar, farklı derinlikler",
-      "lead": "Kırma indisleri: hava 1, su 1,33, ayçiçek yağı 1,47. Su ile yağın farkı küçük olduğu için kaplar derin olmalıdır.",
-      "steps": [
-        "**Düzenek:** Aynı derinlikte (ör. 12 cm) boş, su dolu ve ayçiçek yağı dolu üç şeffaf kap; dibinde birer para.",
-        "**Değişkenler:** Bağımsız: ortamın cinsi ve gerçek derinlik. Bağımlı: görünür derinlik.",
-        "**Kayıt:** Paranın ne kadar yukarıda göründüğü, kabın yanına dik tutulan cetvelle karşılaştırılıp forma yazılır.",
-        "**İkinci adım:** Su dolu kaba su eklenerek gerçek derinlik artırılır; görünür derinliğin değişimi izlenir.",
-        "**Beklenen sonuç:** Para boş kapta yerinde, suda yukarıda, yağda biraz daha yukarıda görünür.",
-        "**Cam blok:** Kalın bir cam blok yazının üstüne konunca yazı da yukarı kalkmış gibi görünür."
-      ]
-    },
-    {
-      "type": "graph",
-      "title": "Gözlem sonuçları",
-      "graph": {
-        "kind": "line",
-        "xLabel": "Gerçek derinlik (cm)",
-        "yLabel": "Görünür derinlik (cm)",
-        "series": [
+        "Havadaki göz, sudaki balığı olduğundan yukarıda, yüzeye daha yakın görür.",
+        "Sudaki göz, havadaki kuşu olduğundan yukarıda, daha uzakta görür."
+      ],
+      "webScene": {
+        "scene": "whoSeesWhere",
+        "beats": [
           {
-            "name": "boş kap",
-            "points": [
-              [
-                0,
-                0
-              ],
-              [
-                16,
-                16
-              ]
-            ]
+            "phase": "havadan",
+            "caption": "Havadaki göz, sudaki balığı olduğundan yukarıda, yüzeye daha yakın görür."
           },
           {
-            "name": "su",
-            "points": [
-              [
-                0,
-                0
-              ],
-              [
-                4,
-                3
-              ],
-              [
-                8,
-                6
-              ],
-              [
-                12,
-                9
-              ],
-              [
-                16,
-                12
-              ]
-            ]
-          },
-          {
-            "name": "ayçiçek yağı",
-            "points": [
-              [
-                0,
-                0
-              ],
-              [
-                4,
-                2.5
-              ],
-              [
-                8,
-                5.5
-              ],
-              [
-                12,
-                8
-              ],
-              [
-                16,
-                11
-              ]
-            ]
+            "phase": "sudan",
+            "caption": "Sudaki göz, havadaki kuşu olduğundan yukarıda, daha uzakta görür."
           }
         ],
-        "shadeArea": false,
-        "note": "Örnek gözlem verisi (gerçek ölçüm değildir); hesap yapılmaz, yalnızca eğilim okunur. Derinlik arttıkça görünür derinlik artar; yağdaki para aynı derinlikteki sudakinden biraz daha sığda görünür.",
-        "xStep": 4,
-        "yStep": 4
+        "start": {}
       }
     },
     {
-      "type": "imageText",
-      "title": "Kim kimi nerede görür?",
-      "image": "g11-optik-iki-gozlemci.png",
-      "body": "Havadaki göz sudaki balığı olduğundan yukarıda, yüzeye daha yakın görür.\n\nSudaki göz havadaki topu olduğundan yukarıda, yani daha uzakta görür. İki durumda da göz, kırılan ışınları düz geri uzatır."
+      "type": "steps",
+      "title": "Kupada kaybolan para",
+      "steps": [
+        "Kupa boşken kenar, paradan göze gelen ışığı keser.",
+        "Göz kıpırdamadan su dökülür; para yeniden görünür.",
+        "Işınlar yüzeyde kırılıp kenarın üstünden göze ulaşır. Para yükselmiş gibi görünür."
+      ],
+      "webScene": {
+        "scene": "coinCup",
+        "beats": [
+          {
+            "phase": "bos",
+            "caption": "Kupa boşken kenar, paradan göze gelen ışığı keser."
+          },
+          {
+            "phase": "dolu",
+            "caption": "Göz kıpırdamadan su dökülür; para yeniden görünür."
+          },
+          {
+            "phase": "neden",
+            "caption": "Işınlar yüzeyde kırılıp kenarın üstünden göze ulaşır. Para yükselmiş gibi görünür."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
       "title": "Günlük hayatta görünür derinlik",
       "steps": [
         "**Havuz ve dere:** Dip olduğundan sığ görünür; suya atlamadan önce derinliği kontrol edin.",
-        "**Balık avı:** Mızrakla balık avlayanlar, balığın göründüğü yerin biraz altına nişan alır.",
+        "**Balığa uzanan kepçe:** Balık göründüğünden daha derindedir; kepçe, göründüğü yerin altına uzatılır.",
         "**Kırık görünen kalem:** Suyun içindeki kısım olduğundan yukarıda göründüğü için kalem kırık görünür.",
-        "**Akvaryum:** Yandan bakınca balıklar camın olduğundan daha yakınında görünür."
+        "**Akvaryum:** Yandan bakınca balıklar camın olduğundan daha yakınında görünür.",
+        "**Havuzun uzak kısmı:** Eğik bakınca ışınlar daha çok kırılır; uzaktaki dip daha da sığ görünür."
       ]
     },
     {
-      "type": "steps",
-      "title": "Örnek: havuz güvenliği",
-      "lead": "Hazal havuzun kenarından dibe bakıyor; dip ona yaklaşık 1,2 m derinlikte görünüyor. Havuz gerçekte 1,2 m'den derin mi, sığ mı?",
-      "steps": [
-        "Göz havada, dip suda: dipten gelen ışınlar yüzeyde normalden uzaklaşarak kırılır.",
-        "Göz bu ışınları düz doğrultuda geri uzatır; dip olduğundan yukarıda görünür.",
-        "Demek ki havuz, göründüğü 1,2 m'den daha derindir.",
-        "Görünüşe güvenip sığ sanılan yere atlamak tehlikelidir; derinlik tabelasına bakılmalıdır."
-      ]
+      "type": "formula",
+      "title": "Görünür derinlik hesabı",
+      "formula": "*h*′ = *h* · *n*(göz) / *n*(cisim)",
+      "notes": [
+        "*h*: gerçek derinlik, *h*′: görünür derinlik",
+        "*n*(göz): gözün bulunduğu ortamın kırma indisi",
+        "*n*(cisim): cismin bulunduğu ortamın kırma indisi",
+        "Bağıntı, cisme dik ya da dike yakın bakarken geçerlidir.",
+        "Üst üste iki sıvı varsa her katmanın görünür kalınlığı ayrı bulunup toplanır."
+      ],
+      "beyondProgram": true
     },
     {
       "type": "steps",
-      "title": "Örnek: eğik bakınca",
-      "lead": "Tamer bardaktaki paraya önce tam yukarıdan, sonra yandan eğik bakıyor. Eğik bakınca para nerede görünür?",
+      "title": "Oyun: gerçekte nerede?",
+      "lead": "Önce hesaplayın, sonra deneyin.",
       "steps": [
-        "Tam yukarıdan bakınca para, gerçek yerinden biraz yukarıda görünür.",
-        "Eğik bakınca paradan gelen ışınlar yüzeyde daha büyük açılarla kırılır.",
-        "Bu durumda para daha da yukarıda, daha sığda görünür.",
-        "Havuz kenarından uzağa bakınca havuzun uzak kısmı bu yüzden daha sığ görünür."
-      ]
+        "**Balık:** kepçeyi balığın gerçek derinliğine indirin.",
+        "**Kuş:** sudaki dalgıcın kuşu gördüğü yeri bulun.",
+        "**İki sıvı:** paranın göründüğü derinliği bulun."
+      ],
+      "webSim": {
+        "simulation": "apparentDepthGame",
+        "start": {}
+      },
+      "beyondProgram": true
     },
     {
       "type": "summary",
