@@ -11,18 +11,6 @@
     },
     {
       "type": "steps",
-      "title": "Tahmin edelim: top yere nasıl çarpar?",
-      "lead": "Öğretmen aynı topu önce 1 m, sonra 2 m yükseklikten serbest bırakıyor.",
-      "steps": [
-        "Top hangi durumda yere daha hızlı çarpar?",
-        "Düşerken topun hangi enerjisi azalır, hangisi artar?",
-        "Topu 2 m yüksekliğe çıkarmak için 1 m'ye çıkarmaktan daha çok iş mi gerekir?",
-        "Aynı yükseklikten biri ağır, biri hafif iki top bırakılsa hangisi yere daha hızlı çarpar?"
-      ],
-      "leadKind": "prompt"
-    },
-    {
-      "type": "steps",
       "title": "Hatırlayalım: iş ve enerji biçimleri",
       "recallFrom": [
         "g10-enerji-is-enerji-ve-guc",
@@ -34,13 +22,6 @@
         "Kinetik enerji harekete, potansiyel enerji konuma ya da şekle bağlıdır.",
         "Enerji yok olmaz, biçim değiştirir; sürtünmede bir kısmı ısıya dönüşür."
       ]
-    },
-    {
-      "type": "imageText",
-      "title": "Lunapark treni",
-      "image": "g10-enerji-lunapark.jpg",
-      "body": "Fotoğraftaki gibi raylarda giden tren, en yüksek noktaya çekildikten sonra kendiliğinden iner: yükseklik azaldıkça potansiyel enerji kinetik enerjiye dönüşür, tren hızlanır.\n\nYeniden tırmanırken kinetik enerji potansiyel enerjiye dönüşür; tren yavaşlar.",
-      "style": "spotlight"
     },
     {
       "type": "comparison",
@@ -87,6 +68,33 @@
       ]
     },
     {
+      "type": "steps",
+      "title": "Kütle mi, hız mı daha etkili?",
+      "steps": [
+        "Hızlar aynı: kütle 2 katına çıkınca kinetik enerji de 2 katına çıkar.",
+        "Kütleler aynı: hız 2 katına çıkınca kinetik enerji 4 katına çıkar.",
+        "Grafik doğru değil, gittikçe dikleşen bir eğridir: hız 3 katı, enerji 9 katı."
+      ],
+      "webScene": {
+        "scene": "kineticCompare",
+        "beats": [
+          {
+            "phase": "kutle",
+            "caption": "Hızlar aynı: kütle 2 katına çıkınca kinetik enerji de 2 katına çıkar."
+          },
+          {
+            "phase": "hiz",
+            "caption": "Kütleler aynı: hız 2 katına çıkınca kinetik enerji 4 katına çıkar."
+          },
+          {
+            "phase": "grafik",
+            "caption": "Grafik doğru değil, gittikçe dikleşen bir eğridir: hız 3 katı, enerji 9 katı."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
       "type": "formula",
       "title": "Çekim potansiyel enerjisi",
       "formula": "*E*ₚ = *m*·*g*·*h*",
@@ -99,6 +107,33 @@
       ]
     },
     {
+      "type": "steps",
+      "title": "Sıfır düzeyini biz seçeriz",
+      "steps": [
+        "Yüksekliği yerden ölçersek raftaki kitabın enerjisi 40 J, masadakinin 20 J.",
+        "Masadan ölçersek değerler değişir ama aradaki fark yine 20 J kalır.",
+        "Hangi yoldan çıkarsa çıksın, aynı yükseklikteki kitabın enerjisi aynıdır."
+      ],
+      "webScene": {
+        "scene": "heightReference",
+        "beats": [
+          {
+            "phase": "yer",
+            "caption": "Yüksekliği yerden ölçersek raftaki kitabın enerjisi 40 J, masadakinin 20 J."
+          },
+          {
+            "phase": "masa",
+            "caption": "Masadan ölçersek değerler değişir ama aradaki fark yine 20 J kalır."
+          },
+          {
+            "phase": "yol",
+            "caption": "Hangi yoldan çıkarsa çıksın, aynı yükseklikteki kitabın enerjisi aynıdır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
       "type": "formula",
       "title": "Mekanik enerji",
       "formula": "Mekanik enerji = *E*ₖ + *E*ₚ",
@@ -109,158 +144,131 @@
       ]
     },
     {
-      "type": "quickCheck",
-      "title": "Düşündüren soru: kütle verilmeden enerji oranı",
-      "question": "Hava direncinin önemsenmediği ortamda 20 m yükseklikten durgun bırakılan bir cisim yerden 5 m yüksekten geçerken kinetik enerjisinin çekim potansiyel enerjisine oranı *E*ₖ / *E*ₚ kaçtır?",
-      "options": [
-        "1/4",
-        "1/3",
-        "3",
-        "4"
+      "type": "steps",
+      "title": "Çanak pistte enerji korunumu",
+      "steps": [
+        "10 m'den bırakılan kızak inerken *E*ₚ azalır, *E*ₖ artar; toplam 4000 J kalır.",
+        "Karşı kenara çıkarken kinetik enerji yeniden potansiyel enerjiye dönüşür.",
+        "Yükseklik azaldıkça iki doğru zıt yönde değişir, toplam çizgisi yataydır."
       ],
-      "answerIndex": 2,
-      "explanation": "Toplam enerji 20 m ile orantılıdır. 5 m'de *E*ₚ 5 birim kalır, kalan 15 birim *E*ₖ'ye dönüşür: *E*ₖ / *E*ₚ = 15 / 5 = 3."
+      "webScene": {
+        "scene": "trackEnergy",
+        "beats": [
+          {
+            "phase": "in",
+            "caption": "10 m'den bırakılan kızak inerken *E*ₚ azalır, *E*ₖ artar; toplam 4000 J kalır."
+          },
+          {
+            "phase": "cik",
+            "caption": "Karşı kenara çıkarken kinetik enerji yeniden potansiyel enerjiye dönüşür."
+          },
+          {
+            "phase": "grafik",
+            "caption": "Yükseklik azaldıkça iki doğru zıt yönde değişir, toplam çizgisi yataydır."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
-      "title": "Deney: simülasyonda enerji ölçümü",
+      "title": "Düşen topun hızı",
       "steps": [
-        "**Düzenek:** Çanak pistte 40 kg'lık kızak; bırakma yüksekliği kaydırıcıyla seçilir, sürtünme kapalı.",
-        "**Değişkenler:** Bağımsız: kızağın yüksekliği. Bağımlı: *E*ₖ, *E*ₚ ve hız. Sabit: kütle, bırakma yüksekliği.",
-        "**Tahmin:** Kızak aşağı inerken *E*ₖ + *E*ₚ toplamı nasıl değişir?",
-        "**Veri:** Simülasyonu birkaç yükseklikte duraklatın; *h*, *v* ve enerji çubuklarını tabloya yazın.",
-        "**Beklenen sonuç:** *E*ₚ ne kadar azalırsa *E*ₖ o kadar artar; toplam sabit kalır."
-      ]
-    },
-    {
-      "type": "simulation",
-      "title": "Çanak pistte enerji",
-      "simulation": "energyConservation"
-    },
-    {
-      "type": "animation",
-      "title": "Kızağın enerjisi ve yükseklik",
-      "scene": "sledEnergyBars",
-      "beats": [
-        {
-          "phase": "setup",
-          "caption": "40 kg'lık kızak sürtünmesiz pistte 10 m'de durgun: *E*ₚ = 4000 J, *E*ₖ = 0."
-        },
-        {
-          "phase": "toEight",
-          "caption": "8 m'de *E*ₚ = 3200 J'e iner, *E*ₖ = 800 J'e çıkar: toplam hep 4000 J."
-        },
-        {
-          "phase": "toBottom",
-          "caption": "Dipte (*h* = 0) tüm enerji kinetiğe dönüşür: *E*ₖ = 4000 J, en büyük hız."
-        },
-        {
-          "phase": "climbUp",
-          "caption": "Karşı kenara çıkarken *E*ₖ yeniden *E*ₚ'ye dönüşür; mekanik enerji korunur."
-        }
+        "5 m'den bırakılan topun 20 J potansiyel enerjisi yere varınca kinetik enerji olur: *v* = 10 m/s.",
+        "Kütle 2 katına çıkınca enerji 2 katına çıkar ama hız değişmez."
       ],
-      "start": {}
+      "webScene": {
+        "scene": "fallingEnergy",
+        "beats": [
+          {
+            "phase": "dus",
+            "caption": "5 m'den bırakılan topun 20 J potansiyel enerjisi yere varınca kinetik enerji olur: *v* = 10 m/s."
+          },
+          {
+            "phase": "kutle",
+            "caption": "Kütle 2 katına çıkınca enerji 2 katına çıkar ama hız değişmez."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
-      "title": "Grafikten çıkarımlar",
+      "title": "Rampadan inen kaykaycı",
       "steps": [
-        "*E*ₚ yükseklikle doğru orantılıdır; doğrunun eğimi kızağın ağırlığıdır (*m*·*g*).",
-        "Kızak alçaldıkça *E*ₚ azalır, *E*ₖ aynı miktarda artar.",
-        "Her yükseklikte *E*ₖ + *E*ₚ = 4000 J: toplam çizgisi yataydır.",
-        "Örnek: 8 m'de *E*ₚ = 40 kg · 10 m/s² · 8 m = 3200 J, *E*ₖ = 4000 J − 3200 J = 800 J"
-      ]
+        "Tepeden 6 m/s ile geçen kaykaycının enerjisi 2500 J'dür; dipte hızı 10 m/s olur.",
+        "Durgun başlasaydı yalnızca 1600 J enerjisi olurdu: dipte 8 m/s."
+      ],
+      "webScene": {
+        "scene": "skaterRamp",
+        "beats": [
+          {
+            "phase": "in",
+            "caption": "Tepeden 6 m/s ile geçen kaykaycının enerjisi 2500 J'dür; dipte hızı 10 m/s olur."
+          },
+          {
+            "phase": "durgun",
+            "caption": "Durgun başlasaydı yalnızca 1600 J enerjisi olurdu: dipte 8 m/s."
+          }
+        ],
+        "start": {}
+      }
     },
     {
-      "type": "quickCheck",
-      "title": "Düşündüren soru: iki farklı kütle, aynı kinetik enerji",
-      "question": "Kütlesi *m* olan K aracı 2*v*, kütlesi 4*m* olan L aracı *v* hızıyla sürtünmesiz rampalara giriyor. Durana dek çıkabilecekleri en büyük yükseklikler oranı *h*ₖ / *h*ₗ kaçtır?",
-      "options": [
-        "1",
-        "2",
-        "4",
-        "8"
+      "type": "formula",
+      "title": "Yayda depolanan enerji",
+      "formula": "*E* = ½·*k*·*x*²",
+      "notes": [
+        "*E*: esneklik potansiyel enerjisi (J)",
+        "*k*: yay sabiti (N/m)",
+        "*x*: yayın sıkışma ya da uzama miktarı (m)",
+        "Sıkışma 2 katına çıkınca depolanan enerji 4 katına çıkar.",
+        "Mekanik enerjiye yayın enerjisi de katılır: *E*ₖ + *E*ₚ + ½·*k*·*x*²"
       ],
-      "answerIndex": 2,
-      "explanation": "İkisinin de kinetik enerjisi eşittir (2·*m*·*v*²), ancak L'nin ağırlığı 4 kat büyüktür. *m*·*g*·*h* = ½·*m*·*v*² → *h* yalnızca *v*²'ye bağlıdır: (2*v*)² / *v*² = 4."
+      "beyondProgram": true
     },
     {
       "type": "steps",
-      "title": "Örnek: düşen top",
-      "lead": "Kütlesi 0,4 kg olan bir top 5 m yükseklikten serbest bırakılıyor. Hava direnci önemsenmiyor. Top yere hangi hızla çarpar?",
+      "title": "Yaydan harekete, hareketten ısıya",
       "steps": [
-        "Başta: *E*ₚ = *m*·*g*·*h* = 0,4 kg · 10 m/s² · 5 m = 20 J; *E*ₖ = 0",
-        "Mekanik enerji korunur: yere çarparken *E*ₚ = 0, *E*ₖ = 20 J",
-        "½ · 0,4 kg · *v*² = 20 J → *v*² = 100 m²/s²",
-        "*v* = 10 m/s"
-      ]
-    },
-    {
-      "type": "animation",
-      "title": "İlk hızla rampadan inen kaykaycı",
-      "scene": "skaterRampEnergy",
-      "beats": [
-        {
-          "phase": "setup",
-          "caption": "50 kg kaykaycı 3,2 m tepeden 6 m/s ile geçer: *E*ₚ = 1600 J, *E*ₖ = 900 J."
-        },
-        {
-          "phase": "descend",
-          "caption": "Rampadan inerken *E*ₚ azalır ve *E*ₖ'ye akar; toplam 2500 J sütunu hiç değişmez."
-        },
-        {
-          "phase": "bottom",
-          "caption": "Dipte *E*ₚ = 0, *E*ₖ = 2500 J olur: ½ · 50 · *v*² = 2500 → *v* = 10 m/s."
-        }
+        "800 N/m'lik yay 40 cm sıkışınca 64 J depolar: kuvvet grafiğinin alanı.",
+        "Yay açılınca 64 J, 2 kg'lık bloğun kinetik enerjisi olur: 8 m/s.",
+        "8 N'luk sürtünme bu enerjiyi 8 m yolda ısıya dönüştürür."
       ],
-      "start": {}
+      "webScene": {
+        "scene": "springEnergy",
+        "beats": [
+          {
+            "phase": "depo",
+            "caption": "800 N/m'lik yay 40 cm sıkışınca 64 J depolar: kuvvet grafiğinin alanı."
+          },
+          {
+            "phase": "firlat",
+            "caption": "Yay açılınca 64 J, 2 kg'lık bloğun kinetik enerjisi olur: 8 m/s."
+          },
+          {
+            "phase": "dur",
+            "caption": "8 N'luk sürtünme bu enerjiyi 8 m yolda ısıya dönüştürür."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
     },
     {
       "type": "steps",
-      "title": "Örnek: ilk hızı olan kaykaycı",
-      "lead": "Kütlesi 50 kg olan bir kaykaycı, 3,2 m yükseklikteki rampanın tepesinden 6 m/s hızla geçiyor. Sürtünme ve hava direnci önemsenmiyor. Rampanın dibinde (yer düzeyinde) hızı kaç m/s olur?",
+      "title": "Oyun: enerjiyi koru",
+      "lead": "Hesapla, ayarla, bırak.",
       "steps": [
-        "Tepede: *E*ₖ = ½ · 50 kg · (6 m/s)² = 900 J; *E*ₚ = 50 kg · 10 m/s² · 3,2 m = 1600 J",
-        "Mekanik enerji: 900 J + 1600 J = 2500 J; korunur.",
-        "Dipte *E*ₚ = 0: ½ · 50 kg · *v*² = 2500 J → *v*² = 100 m²/s²",
-        "*v* = 10 m/s",
-        "Kaykaycı tepeden durgun başlasaydı dipte 8 m/s olurdu: hız, ilk hıza da bağlıdır."
-      ]
-    },
-    {
-      "type": "quickCheck",
-      "title": "Hızlı yoklama: hız iki katına çıkarsa",
-      "question": "Aynı kütleli bir otomobilin hızı 2 katına çıkarılırsa kinetik enerjisi nasıl değişir?",
-      "options": [
-        "Yarıya iner",
-        "2 katına çıkar",
-        "4 katına çıkar",
-        "Değişmez"
+        "**Rampa:** dipte istenen hız için yüksekliği ayarlayın.",
+        "**Karşı yamaç:** kızağın çıkacağı yeri işaretleyin.",
+        "**Lunapark:** ikinci tepenin yüksekliğini bulun.",
+        "**Yay** ve **Sürtünme** (ek bilgi): sıkışmayı ve durma yerini bulun."
       ],
-      "answerIndex": 2,
-      "explanation": "*E*ₖ = ½·*m*·*v*² olduğundan kinetik enerji hızın karesiyle orantılıdır: 2² = 4 katına çıkar."
-    },
-    {
-      "type": "claimCheck",
-      "title": "Başta ne demiştik: düşen toplar",
-      "prompt": "Hava direncinin önemsenmediği ortamda şu tahminleri sınayalım.",
-      "items": [
-        {
-          "statement": "2 m'den bırakılan top, 1 m'den bırakılandan daha büyük hızla yere çarpar.",
-          "verdict": "true",
-          "explanation": "Başlangıçtaki potansiyel enerji 2 katı olduğu için yere çarparken kinetik enerjisi ve hızı daha büyüktür."
-        },
-        {
-          "statement": "Aynı yükseklikten durgun bırakılan ağır top, hafif toptan daha hızlı yere çarpar.",
-          "verdict": "false",
-          "explanation": "Ağır topun hem potansiyel enerjisi hem kütlesi aynı oranda büyüktür; hız kütleye bağlı değildir."
-        },
-        {
-          "statement": "Sürtünmesiz bir çanak pistte kızağın toplam mekanik enerjisi her yükseklikte aynıdır.",
-          "verdict": "true",
-          "explanation": "Potansiyel enerji azalırken kinetik enerji aynı miktarda artar; toplam değişmez."
-        }
-      ]
+      "webSim": {
+        "simulation": "energyTrackGame",
+        "start": {}
+      }
     },
     {
       "type": "summary",
@@ -273,174 +281,6 @@
         "Durgun bırakılan cismin herhangi bir noktadaki hızı kütleye bağlı değildir; yalnızca düştüğü yüksekliğe bağlıdır.",
         "Sürtünme varsa mekanik enerjinin bir kısmı ısıya dönüşür; toplam enerji yine korunur."
       ]
-    },
-    {
-      "type": "title",
-      "title": "Yazılı Soruları",
-      "subtitle": "Açık uçlu pekiştirme ve değerlendirme soruları"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 1",
-      "difficulty": "standard",
-      "question": "Sürtünmesiz lunapark rayının A noktasından (*h* = 20 m) durgun bırakılan 2 kg kütleli araba B (0 m), C (15 m) ve D (8 m) noktalarından geçiyor (*g* = 10 m/s²).\na) Arabanın toplam mekanik enerjisini ve B noktasından geçerken süratini bulun.\nb) Arabanın C noktasındaki süratini ve D noktasındaki kinetik enerjisini hesaplayın.",
-      "image": "g10-enerji-yazili-rollercoaster-ray.png",
-      "solution": [
-        "a) A noktasında hız sıfır olduğundan toplam mekanik enerji: *E*(mekanik) = *m* · *g* · *h* = 2 · 10 · 20 = 400 J.",
-        "B noktasında *h* = 0 → 400 = ½ · 2 · *v*(B)² → *v*(B)² = 400 → *v*(B) = 20 m/s.",
-        "b) C noktasında *E*ₚ = 2 · 10 · 15 = 300 J → *E*ₖ = 400 − 300 = 100 J → ½ · 2 · *v*(C)² = 100 → *v*(C) = 10 m/s.",
-        "D noktasında *E*ₚ = 2 · 10 · 8 = 160 J → *E*ₖ = 400 − 160 = 240 J."
-      ],
-      "answer": "a) *E*(mekanik) = 400 J, *v*(B) = 20 m/s  ·  b) *v*(C) = 10 m/s, *E*ₖ(D) = 240 J"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 2",
-      "difficulty": "standard",
-      "question": "Sürtünmesiz ortamda yerden düşey yukarı fırlatılan 2 kg kütleli cismin kinetik (*E*ₖ) ve yerçekimi potansiyel (*E*ₚ) enerjilerinin yüksekliğe bağlı grafiği verilmiştir (*g* = 10 m/s²).\na) Cisim yerden kaç m/s ilk süratle fırlatılmıştır?\nb) Cismin kinetik enerjisinin potansiyel enerjisinin 3 katı olduğu yükseklik kaç metredir?",
-      "graph": {
-        "kind": "line",
-        "xLabel": "Yükseklik (m)",
-        "yLabel": "Enerji (J)",
-        "xStep": 5,
-        "yStep": 100,
-        "series": [
-          {
-            "name": "Potansiyel (Eₚ)",
-            "points": [
-              [
-                0,
-                0
-              ],
-              [
-                20,
-                400
-              ]
-            ]
-          },
-          {
-            "name": "Kinetik (Eₖ)",
-            "points": [
-              [
-                0,
-                400
-              ],
-              [
-                20,
-                0
-              ]
-            ]
-          }
-        ]
-      },
-      "solution": [
-        "a) Yer seviyesinde (*h* = 0) *E*ₖ = 400 J'dür: ½ · 2 · *v*₀² = 400 → *v*₀² = 400 → *v*₀ = 20 m/s.",
-        "b) Toplam mekanik enerji her yükseklikte 400 J'dür: *E*ₖ + *E*ₚ = 400 J.",
-        "*E*ₖ = 3*E*ₚ yazılırsa 4*E*ₚ = 400 → *E*ₚ = 100 J olur.",
-        "2 · 10 · *h* = 100 → *h* = 5 m."
-      ],
-      "answer": "a) 20 m/s  ·  b) 5 m"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 3",
-      "difficulty": "medium",
-      "question": "Şekildeki sıkıştırılmış yayda 64 J esneklik potansiyel enerjisi depolanmıştır. Yayın önündeki 2 kg kütleli blok serbest bırakıldığında sürtünmesiz K–L bölümünü geçip sürtünmeli L–M bölgesine giriyor. L–M arasında bloğa etki eden sabit sürtünme kuvveti 8 N'dır.\na) Blok L noktasından kaç m/s süratle geçer?\nb) Blok L noktasından kaç metre ileride (M noktasında) durur?",
-      "image": "g10-enerji-yazili-iki-yay-blok.png",
-      "solution": [
-        "a) Sürtünmesiz K–L boyunca yayın tüm enerjisi bloğun kinetik enerjisine dönüşür: *E*ₖ = 64 J.",
-        "½ · 2 · *v*² = 64 → *v*² = 64 → *v* = 8 m/s.",
-        "b) L–M arasında tüm kinetik enerji sürtünme kuvvetinin yaptığı işle ısıya dönüşür: *f*ₛ · Δ*x* = 64 J.",
-        "8 · Δ*x* = 64 → Δ*x* = 8 m."
-      ],
-      "answer": "a) 8 m/s  ·  b) 8 m"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 4",
-      "difficulty": "medium",
-      "question": "Yerden 20 m yükseklikteki bir rampadan durgun bırakılan 2 kg kütleli bir oyuncak araba, sürtünmeli pistin en alt noktasından (*h* = 0) 15 m/s süratle geçiyor (*g* = 10 m/s²).\na) Arabanın başlangıçtaki mekanik enerjisi ile en alt noktadaki kinetik enerjisini hesaplayın.\nb) İniş boyunca ısıya dönüşen enerji kaç J'dür? Toplam enerji bu olayda korunmuş mudur?",
-      "solution": [
-        "a) Başlangıç mekanik enerjisi: *E*(ilk) = *m* · *g* · *h* = 2 · 10 · 20 = 400 J.",
-        "En alt noktadaki kinetik enerji: *E*(son) = ½ · 2 · 15² = 225 J.",
-        "b) Isıya dönüşen enerji: *E*(ısı) = 400 − 225 = 175 J.",
-        "Mekanik enerji sürtünme nedeniyle azalmıştır; ancak 225 J kinetik + 175 J ısı = 400 J olduğundan toplam enerji korunmuştur."
-      ],
-      "answer": "a) 400 J ve 225 J  ·  b) 175 J ısıya dönüşür; toplam enerji korunur"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 5",
-      "difficulty": "medium",
-      "question": "Yatay yolda hareket eden K ve L oyuncak araçlarının kinetik enerjilerinin süratlerinin karesine (*v*²) bağlı grafiği verilmiştir.\na) K ve L araçlarının kütlelerini grafiğin eğiminden yararlanarak hesaplayın.\nb) L aracının sürati 20 m/s olduğunda kinetik enerjisi kaç joule olur?",
-      "graph": {
-        "kind": "line",
-        "xLabel": "Süratin karesi (m²/s²)",
-        "yLabel": "Kinetik enerji (J)",
-        "xStep": 20,
-        "yStep": 50,
-        "series": [
-          {
-            "name": "K aracı",
-            "points": [
-              [
-                0,
-                0
-              ],
-              [
-                100,
-                150
-              ]
-            ]
-          },
-          {
-            "name": "L aracı",
-            "points": [
-              [
-                0,
-                0
-              ],
-              [
-                100,
-                50
-              ]
-            ]
-          }
-        ]
-      },
-      "solution": [
-        "a) *E*ₖ = ½ · *m* · *v*² olduğundan *E*ₖ–*v*² grafiğinin eğimi ½ · *m* değerini verir.",
-        "K aracı için eğim = 150 / 100 = 1,5 → ½ · *m*(K) = 1,5 → *m*(K) = 3 kg.",
-        "L aracı için eğim = 50 / 100 = 0,5 → ½ · *m*(L) = 0,5 → *m*(L) = 1 kg.",
-        "b) L aracı *v* = 20 m/s iken: *E*ₖ = ½ · 1 · 20² = 200 J."
-      ],
-      "answer": "a) *m*(K) = 3 kg, *m*(L) = 1 kg  ·  b) 200 J"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 6",
-      "difficulty": "hard",
-      "question": "Sürtünmesiz bir kayak pistinde 12 m yükseklikteki tepeden 10 m/s ilk süratle aşağı kaymaya başlayan 60 kg kütleli bir kayakçı, vadiyi geçip karşı yamaçta tırmanıyor (*g* = 10 m/s²).\na) Kayakçının karşı yamaçta anlık olarak durmadan önce çıkabileceği en büyük yükseklik kaç metredir?\nb) Kayakçının kütlesi 80 kg olsaydı bu en büyük yükseklik nasıl değişirdi? Denklem üzerinden açıklayın.",
-      "solution": [
-        "a) Mekanik enerji korunur: *m* · *g* · *h*₁ + ½ · *m* · *v*₁² = *m* · *g* · *h*(en büyük).",
-        "Her iki tarafı *m* ile sadeleştirirsek: *g* · *h*₁ + ½ · *v*₁² = *g* · *h*(en büyük).",
-        "10 · 12 + ½ · 10² = 10 · *h*(en büyük) → 120 + 50 = 10 · *h*(en büyük) → *h*(en büyük) = 17 m.",
-        "b) Kütle (*m*) denklemin her teriminde ortak çarpan olup sadeleştiği için 80 kg kütleli kayakçı da tam 17 m yüksekliğe çıkardı."
-      ],
-      "answer": "a) 17 m  ·  b) Değişmezdi (kütle sadeleşir)"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 7",
-      "difficulty": "hard",
-      "question": "Sürtünmesiz yatay yolda 4 kg kütleli K cismi 6 m/s, 1 kg kütleli L cismi ise 12 m/s süratle ilerlemektedir. İki cisim de sabit 12 N büyüklüğünde sürtünme kuvvetinin etki ettiği pürüzlü bir bölgeye giriyor.\na) K ve L cisimlerinin başlangıç kinetik enerjilerini hesaplayıp karşılaştırın.\nb) İki cismin sürtünmeli bölgede durana kadar aldıkları yolları bulun ve sonucu yorumlayın.",
-      "solution": [
-        "a) *E*ₖ(K) = ½ · 4 · 6² = 2 · 36 = 72 J.",
-        "*E*ₖ(L) = ½ · 1 · 12² = 0,5 · 144 = 72 J. Kütle 4 kat küçük ama sürat 2 kat büyük olduğu için enerjileri eşittir.",
-        "b) Durma yolu: *f*ₛ · Δ*x* = *E*ₖ → Δ*x* = 72 / 12 = 6 m.",
-        "Başlangıç kinetik enerjileri ve etki eden sürtünme kuvveti eşit olduğundan ikisi de aynı mesafede (6 m) durur."
-      ],
-      "answer": "a) İkisi de 72 J (eşit)  ·  b) İkisi de 6 m yol alıp durur"
     }
   ],
   "questions": [

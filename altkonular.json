@@ -598,41 +598,41 @@
   "g10-enerji-mekanik-enerji": [
     {
       "alt": "kinetik-ve-potansiyel",
-      "ad": "Kinetik ve çekim potansiyel enerjisi",
+      "ad": "Kinetik ve potansiyel enerji",
       "ilkSlayt": 0,
-      "sonSlayt": 9
+      "sonSlayt": 6
     },
     {
       "alt": "korunum-ve-ornekler",
-      "ad": "Mekanik enerjinin korunumu ve örnekler",
-      "ilkSlayt": 10,
-      "sonSlayt": 18
+      "ad": "Mekanik enerjinin korunumu",
+      "ilkSlayt": 7,
+      "sonSlayt": 12
     },
     {
       "alt": "ozet-ve-yazili",
-      "ad": "Özet ve yazılı sorular",
-      "ilkSlayt": 19,
-      "sonSlayt": 27
+      "ad": "Oyun ve özet",
+      "ilkSlayt": 13,
+      "sonSlayt": 14
     }
   ],
   "g10-enerji-enerji-kaynaklari": [
     {
       "alt": "kaynaklar",
-      "ad": "Enerji kaynakları ve karşılaştırma",
+      "ad": "Enerji kaynakları ve çevre",
       "ilkSlayt": 0,
       "sonSlayt": 11
     },
     {
       "alt": "tasarruf-ve-verim",
-      "ad": "Aydınlatma, tasarruf ve fatura",
+      "ad": "Enerji tasarrufu ve verim",
       "ilkSlayt": 12,
-      "sonSlayt": 22
+      "sonSlayt": 18
     },
     {
       "alt": "uygulama-ve-yazili",
-      "ad": "Uygulamalar, özet ve yazılı sorular",
-      "ilkSlayt": 23,
-      "sonSlayt": 34
+      "ad": "Oyun ve özet",
+      "ilkSlayt": 19,
+      "sonSlayt": 20
     }
   ],
   "g10-elektrik-basit-elektrik-devreleri": [
