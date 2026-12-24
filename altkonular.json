@@ -700,39 +700,39 @@
       "alt": "seri-ve-paralel",
       "ad": "Seri ve paralel bağlama",
       "ilkSlayt": 0,
-      "sonSlayt": 10
+      "sonSlayt": 6
     },
     {
       "alt": "birlesik-ve-kisa-devre",
-      "ad": "Birleşik bağlama ve kısa devre",
-      "ilkSlayt": 11,
-      "sonSlayt": 23
+      "ad": "Birleşik devre, kısa devre ve uygulamalar",
+      "ilkSlayt": 7,
+      "sonSlayt": 11
     },
     {
       "alt": "ozet-ve-yazili",
-      "ad": "Özet ve yazılı sorular",
-      "ilkSlayt": 24,
-      "sonSlayt": 31
+      "ad": "Oyun ve özet",
+      "ilkSlayt": 12,
+      "sonSlayt": 13
     }
   ],
   "g10-elektrik-ureteclerin-baglanmasi": [
     {
       "alt": "baglama-turleri",
-      "ad": "Üreteç bağlama türleri",
+      "ad": "Seri, ters ve paralel bağlama",
       "ilkSlayt": 0,
-      "sonSlayt": 11
+      "sonSlayt": 6
     },
     {
       "alt": "ters-pil-ve-ic-direnc",
-      "ad": "Ters pil, pil seçimi ve iç direnç",
-      "ilkSlayt": 12,
-      "sonSlayt": 21
+      "ad": "Pil çeşitleri ve iç direnç",
+      "ilkSlayt": 7,
+      "sonSlayt": 10
     },
     {
       "alt": "ozet-ve-yazili",
-      "ad": "Özet ve yazılı sorular",
-      "ilkSlayt": 22,
-      "sonSlayt": 30
+      "ad": "Oyun ve özet",
+      "ilkSlayt": 11,
+      "sonSlayt": 12
     }
   ],
   "g10-elektrik-elektrik-akiminin": [

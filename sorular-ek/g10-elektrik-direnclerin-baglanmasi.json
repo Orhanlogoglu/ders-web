@@ -254,6 +254,309 @@
       "check": {
         "method": "reasoning"
       }
+    },
+    {
+      "id": "g10-elektrik-direnclerin-baglanmasi-au5",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:seri-ve-paralel"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.3.4"
+      ],
+      "verified": true,
+      "stem": "Değerleri 6 Ω ve 12 Ω olan iki direnç 36 V'luk ideal bir üretece bağlanacaktır. (a) İki direnç birbirine seri bağlandığında eşdeğer direnci ve devreden geçen akımı hesaplayın. (b) Aynı iki direnç birbirine paralel bağlandığında eşdeğer direnci ve ana kol akımını bulun.",
+      "figure": {
+        "file": "g10-elektrik-baglama-turleri.png",
+        "alt": "Dirençlerin seri, paralel ve birleşik bağlandığı üç devre."
+      },
+      "ornekYanit": "(a) Seri bağlantıda dirençler toplanır: *R*ₑ = 6 + 12 = 18 Ω. Seri devrede akım: *I* = 36 / 18 = 2 A. (b) Paralel bağlantıda: 1 / *R*ₑ = 1 / 6 + 1 / 12 = 3 / 12 = 1 / 4 → *R*ₑ = 4 Ω. Paralel devrede ana kol akımı: *I* = 36 / 4 = 9 A (6 Ω'dan 6 A, 12 Ω'dan 3 A geçer).",
+      "puanlama": [
+        {
+          "olcut": "Seri eşdeğer direnci 18 Ω buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Seri devrenin akımını 2 A buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Paralel eşdeğer direnci 4 Ω buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Ana kol akımını 9 A buluyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "36/(6*12/(6+12))",
+        "expected": 9
+      }
+    },
+    {
+      "id": "g10-elektrik-direnclerin-baglanmasi-au6",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:birlesik-ve-kisa-devre"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.3.4"
+      ],
+      "verified": true,
+      "stem": "Şekildeki karma devrede ideal üretecin gerilimi 24 V, dirençler 4 Ω, 6 Ω ve 12 Ω'dur. (a) Devrenin eşdeğer direncini ve ana koldaki A₁ ampermetresinin gösterdiği değeri bulun. (b) 6 Ω'luk koldaki A₂ ampermetresi kaç amper gösterir? 4 Ω'luk direncin uçlarındaki potansiyel farkı kaç volttur?",
+      "figure": {
+        "file": "g10-elektrik-yazili-karma-devre-1.png",
+        "alt": "4 Ω'luk dirence seri bağlı, birbirine paralel 6 Ω ve 12 Ω'luk dirençler; üreteç 24 V, ana kolda A₁, 6 Ω'luk kolda A₂."
+      },
+      "ornekYanit": "(a) Önce paralel bağlı 6 Ω ve 12 Ω'u birleştirelim: *R*(paralel) = (6 · 12) / (6 + 12) = 72 / 18 = 4 Ω. Bu eşdeğer 4 Ω'luk dirence seri olduğundan: *R*ₑ = 4 + 4 = 8 Ω → A₁ = 24 / 8 = 3 A. (b) 4 Ω'luk direncin uçlarındaki gerilim: *V*₁ = 3 · 4 = 12 V; paralel kolların gerilimi de 24 − 12 = 12 V olur. A₂ = 12 / 6 = 2 A (12 Ω'luk koldan ise 12 / 12 = 1 A geçer; 2 + 1 = 3 A).",
+      "puanlama": [
+        {
+          "olcut": "Eşdeğer direnci 8 Ω buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "A₁ için 3 A buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "A₂ için 2 A buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "4 Ω'luk direncin gerilimini 12 V buluyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "24/(4+6*12/18)",
+        "expected": 3
+      }
+    },
+    {
+      "id": "g10-elektrik-direnclerin-baglanmasi-au7",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:seri-ve-paralel"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.4"
+      ],
+      "verified": true,
+      "stem": "Paralel bağlı K ve L dirençlerinin kollarından geçen akımların uygulanan gerilime bağlı grafiği verilmiştir. (a) K ve L dirençlerinin değerlerini ve paralel bağlıyken eşdeğer dirençlerini hesaplayın. (b) Aynı K ve L dirençleri birbirine seri bağlanıp 18 V'luk kaynağa takılsaydı akım kaç amper, K direncinin uçlarındaki gerilim kaç volt olurdu?",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Gerilim (V)",
+        "yLabel": "Kol akımı (A)",
+        "xStep": 3,
+        "yStep": 1,
+        "series": [
+          {
+            "name": "K direnci",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                12,
+                4
+              ]
+            ]
+          },
+          {
+            "name": "L direnci",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                12,
+                2
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false
+      },
+      "ornekYanit": "(a) 12 V değerinde *I*(K) = 4 A → *R*(K) = 12 / 4 = 3 Ω;  *I*(L) = 2 A → *R*(L) = 12 / 2 = 6 Ω. Paralel eşdeğer direnç: *R*ₑ = (3 · 6) / (3 + 6) = 18 / 9 = 2 Ω. (b) Seri bağlandıklarında *R*ₑ(seri) = 3 + 6 = 9 Ω → *I* = 18 / 9 = 2 A. K direncinin uçlarındaki gerilim: *V*(K) = *I* · *R*(K) = 2 · 3 = 6 V (L'de ise 12 V olur).",
+      "puanlama": [
+        {
+          "olcut": "Dirençleri 3 Ω ve 6 Ω buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Paralel eşdeğer direnci 2 Ω buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Seri devrenin akımını 2 A buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "K direncinin gerilimini 6 V buluyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "18/(12/4+12/2)*3",
+        "expected": 6
+      }
+    },
+    {
+      "id": "g10-elektrik-direnclerin-baglanmasi-au8",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:seri-ve-paralel"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.4"
+      ],
+      "verified": true,
+      "stem": "Bir öğrenci \"Bir devreye yeni bir direnç eklemek devrenin eşdeğer direncini her zaman artırır\" diyor. (a) 12 Ω'luk bir dirence paralel olarak bir tane daha 12 Ω'luk direnç eklendiğinde eşdeğer direnç nasıl değişir? Hesaplayarak gösterin. (b) Evde aynı çoklu prize ütü, su ısıtıcısı ve elektrikli soba paralel bağlandığında ana sigortanın neden attığını bu sonuçla açıklayın.",
+      "ornekYanit": "(a) İki özdeş 12 Ω direnç paralel bağlandığında *R*ₑ = 12 / 2 = 6 Ω olur; yani eşdeğer direnç artmaz, yarıya iner! Çünkü paralel kol eklemek elektrik akımına yeni bir geçiş kanalı açar (tıpkı otoyola yeni şerit eklemek gibi). (b) Çoklu prize paralel cihaz eklendikçe devrenin eşdeğer direnci küçülür. Sabit 220 V şebeke geriliminde direnç düştükçe ana koldan çekilen toplam akım hızla artar ve sigortanın sınırını aşarak devreyi kestirir.",
+      "puanlama": [
+        {
+          "olcut": "Eşdeğer direnci 6 Ω buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Direncin azaldığını yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Yeni kolun yeni yol açtığını açıklıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Ana kol akımının büyüyüp sigortayı attırdığını yazıyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "12/2",
+        "expected": 6
+      }
+    },
+    {
+      "id": "g10-elektrik-direnclerin-baglanmasi-au9",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:seri-ve-paralel"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.4"
+      ],
+      "verified": true,
+      "stem": "Değerleri 2 Ω, 3 Ω ve 6 Ω olan üç direnç birbirine paralel bağlanarak 12 V'luk ideal üretece bağlanıyor. (a) Her bir dirençten geçen akımı ayrı ayrı hesaplayın. (b) Ana kol akımını ve sistemin eşdeğer direncini iki farklı yoldan (akımların toplamı ve 1/*R*ₑ formülü) bularak doğrulayın.",
+      "ornekYanit": "(a) Paralel kolların her birinde gerilim 12 V'tur: *I*₁ = 12 / 2 = 6 A, *I*₂ = 12 / 3 = 4 A, *I*₃ = 12 / 6 = 2 A. (b) 1. yol: Ana kol akımı *I* = 6 + 4 + 2 = 12 A → *R*ₑ = *V* / *I* = 12 / 12 = 1 Ω. 2. yol: 1 / *R*ₑ = 1/2 + 1/3 + 1/6 = 3/6 + 2/6 + 1/6 = 6/6 = 1 → *R*ₑ = 1 Ω. Paralel eşdeğer direncin en küçük dirençten (2 Ω) bile küçük çıktığına dikkat edin.",
+      "puanlama": [
+        {
+          "olcut": "Kol akımlarını 6 A, 4 A ve 2 A buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Ana kol akımını 12 A buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Gerilim ve akımdan 1 Ω buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Formülle aynı sonucu doğruluyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "12/(12/2+12/3+12/6)",
+        "expected": 1
+      }
+    },
+    {
+      "id": "g10-elektrik-direnclerin-baglanmasi-au10",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:seri-ve-paralel"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.10.3.4"
+      ],
+      "verified": true,
+      "stem": "Seri bağlı 5 Ω'luk bir direnç ile bilinmeyen bir *R* direnci 36 V'luk ideal üretece bağlanmıştır. 5 Ω'luk direncin uçlarına bağlanan ideal voltmetre 15 V değerini göstermektedir. (a) Devreden geçen akımı ve *R* direncinin uçlarındaki potansiyel farkını bulun. (b) Bilinmeyen *R* direncinin değerini hesaplayın.",
+      "ornekYanit": "(a) 5 Ω'luk direncin uçlarındaki gerilim 15 V olduğuna göre akım: *I* = 15 / 5 = 3 A. Seri devrede gerilimlerin toplamı üreteç gerilimine eşittir: *V*(*R*) = 36 − 15 = 21 V. (b) İki direnç seri olduğundan *R* üzerinden de aynı 3 A akım geçer. *R* = *V*(*R*) / *I* = 21 / 3 = 7 Ω.",
+      "puanlama": [
+        {
+          "olcut": "Akımı 3 A buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "*R* direncinin gerilimini 21 V buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Seri devrede akımın aynı olduğunu kullanıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "*R* direncini 7 Ω buluyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "(36-15)/(15/5)",
+        "expected": 7
+      }
+    },
+    {
+      "id": "g10-elektrik-direnclerin-baglanmasi-au11",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.10.3.4"
+      ],
+      "verified": true,
+      "stem": "Laboratuvarda elinizde yalnızca 6 Ω değerinde çok sayıda özdeş direnç bulunmaktadır. (a) Bu dirençlerden en az kaç tane kullanarak 9 Ω eşdeğer direnç elde edersiniz? Bağlantıyı gösterin. (b) Aynı 6 Ω'luk dirençlerden en az kaç tane kullanarak 4 Ω eşdeğer direnç elde edersiniz? Hesaplayarak gösterin.",
+      "ornekYanit": "(a) 3 direnç yeterlidir: İki 6 Ω direnci paralel bağlarsak 6 || 6 = 3 Ω elde edilir. Üçüncü 6 Ω direnci bu gruba seri bağlarsak: *R*ₑ = 3 + 6 = 9 Ω. (b) Yine 3 direnç yeterlidir: İki 6 Ω direnci seri bağlarsak 6 + 6 = 12 Ω elde edilir. Üçüncü 6 Ω direnci bu 12 Ω'luk kola paralel bağlarsak: *R*ₑ = (12 · 6) / (12 + 6) = 72 / 18 = 4 Ω.",
+      "puanlama": [
+        {
+          "olcut": "9 Ω için 3 direnç gerektiğini yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "İkisi paralel, biri seri bağlantıyı gösteriyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "4 Ω için 3 direnç gerektiğini yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "İkisi seri, biri paralel bağlantıyı gösteriyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "6/2+6+12*6/18",
+        "expected": 13
+      }
     }
   ]
 }

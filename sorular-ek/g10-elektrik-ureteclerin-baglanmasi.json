@@ -280,6 +280,302 @@
       "check": {
         "method": "reasoning"
       }
+    },
+    {
+      "id": "g10-elektrik-ureteclerin-baglanmasi-au5",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:baglama-turleri"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.3.5"
+      ],
+      "verified": true,
+      "stem": "Her biri 1,5 V gerilimli, iç dirençsiz 4 özdeş pil direnci 6 Ω olan bir lambaya bağlanacaktır. (a) 4 pilin tamamı düz seri bağlanırsa toplam gerilim ve lambadan geçen akım kaç olur? (b) 4 pilin tamamı paralel bağlanırsa toplam gerilim, lamba akımı ve tek bir pilden çekilen akım ne olur?",
+      "figure": {
+        "file": "g10-elektrik-pil-baglama.png",
+        "alt": "Pillerin seri, biri ters seri ve paralel bağlandığı devreler."
+      },
+      "ornekYanit": "(a) Düz seri bağlamada gerilimler toplanır: *V* = 4 · 1,5 = 6 V. Lambadan geçen akım: *I* = 6 / 6 = 1 A (her pilden 1 A çekilir). (b) Paralel bağlamada toplam gerilim tek pilin gerilimine eşittir: *V* = 1,5 V → lamba akımı *I* = 1,5 / 6 = 0,25 A. 4 özdeş paralel pil akımı eşit paylaşır: tek pilden çekilen akım = 0,25 / 4 = 0,0625 A.",
+      "puanlama": [
+        {
+          "olcut": "Seri gerilimi 6 V buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Seri akımı 1 A buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Paralelde 1,5 V ve 0,25 A buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Pil başına 0,0625 A buluyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "1.5/6/4",
+        "expected": 0.0625
+      }
+    },
+    {
+      "id": "g10-elektrik-ureteclerin-baglanmasi-au6",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:baglama-turleri"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.3.5"
+      ],
+      "verified": true,
+      "stem": "Özdeş 1,5 V piller (iç dirençsiz) ve özdeş *R* lambalarıyla kurulan şekildeki Devre I ve Devre II'yi inceleyin. (a) Devre I ve Devre II'deki lambaların parlaklıklarını karşılaştırıp gerekçesiyle açıklayın. (b) Hangi devredeki piller daha uzun süre dayanır? Oranlayarak gösterin.",
+      "figure": {
+        "file": "g10-elektrik-yazili-piller-lamba.png",
+        "alt": "Devre I: biri ters üç seri pil ve lamba. Devre II: iki paralel pil ve lamba."
+      },
+      "ornekYanit": "(a) Devre I'de iki pil düz, bir pil ters seri bağlanmıştır: *V*₁ = 1,5 + 1,5 − 1,5 = 1,5 V. Devre II'de iki özdeş pil paralel bağlı olduğundan toplam gerilim yine *V*₂ = 1,5 V olur. Özdeş lambalara eşit gerilim uygulandığı için parlaklıkları EŞİTTİR. (b) İki lambadan da aynı *I* akımı geçer; ancak Devre I'de seri bağlı her pilden tam *I* akımı çekilir. Devre II'de iki paralel pil akımı paylaşır (her pilden *I*/2 çekilir); bu yüzden Devre II'deki piller 2 kat uzun süre dayanır.",
+      "puanlama": [
+        {
+          "olcut": "Devre I'in gerilimini 1,5 V buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Parlaklıkların eşit olduğunu yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Paralel pillerin akımı paylaştığını yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Devre II pillerinin 2 kat uzun dayandığını buluyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "1.5+1.5-1.5",
+        "expected": 1.5
+      }
+    },
+    {
+      "id": "g10-elektrik-ureteclerin-baglanmasi-au7",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:baglama-turleri"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.5"
+      ],
+      "verified": true,
+      "stem": "Tek pille 12 saat yanan bir LED fenerine özdeş piller paralel eklendikçe fenerin yanma süresinin değişimi grafikte verilmiştir. (a) Paralel pil sayısı artırıldığında fenerin parlaklığı değişmediği hâlde yanma süresi neden doğrusal olarak artar? (b) Aynı 3 pil paralel yerine düz seri bağlansaydı parlaklık ve pil ömrü tek pile kıyasla nasıl değişirdi?",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Paralel pil sayısı",
+        "yLabel": "Yanma süresi (h)",
+        "xStep": 1,
+        "yStep": 12,
+        "series": [
+          {
+            "name": "LED fener",
+            "points": [
+              [
+                1,
+                12
+              ],
+              [
+                2,
+                24
+              ],
+              [
+                3,
+                36
+              ],
+              [
+                4,
+                48
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false
+      },
+      "ornekYanit": "(a) Paralel bağlantıda gerilim sabit kaldığı için lamba akımı ve parlaklığı değişmez. Ancak lamba akımı *N* paralel pil arasında eşit bölünür (her pilden *I*/*N* akım çekilir); böylece tükenme süresi *N* katına çıkar. (b) 3 pil düz seri bağlansaydı gerilim ve akım 3 katına çıkacağından lamba çok daha parlak yanardı. Fakat her pilden tek pile göre 3 kat fazla akım çekileceğinden pil ömrü 1/3'üne, yani 12 / 3 = 4 saate düşerdi.",
+      "puanlama": [
+        {
+          "olcut": "Gerilimin ve lamba akımının değişmediğini yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Pil başına akımın azaldığını açıklıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Seri bağlamada parlaklığın arttığını yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Ömrün 4 saate düştüğünü buluyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "12/3",
+        "expected": 4
+      }
+    },
+    {
+      "id": "g10-elektrik-ureteclerin-baglanmasi-au8",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:baglama-turleri"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.5"
+      ],
+      "verified": true,
+      "stem": "Her biri 3 V gerilimli 6 özdeş pil (iç dirençsiz), üçer pillik iki seri kol oluşturacak biçimde bağlanıp bu iki kol birbirine paralel birleştirilerek 9 Ω'luk bir oyuncak motoru çalıştırıyor. (a) Batarya paketinin uç gerilimini ve motordan geçen akımı bulun. (b) Tek bir pilden çekilen akım kaç amperdir? Bu karma bağlantının pratik avantajı nedir?",
+      "ornekYanit": "(a) Her seri kolda 3 pil düz bağlıdır: *V*(kol) = 3 · 3 = 9 V. İki özdeş 9 V'luk kol paralel bağlandığında paket gerilimi yine 9 V olur; motor akımı *I* = 9 / 9 = 1 A. (b) Motorun çektiği 1 A akım iki paralel kola eşit bölünür: her pilden 0,5 A çekilir. Avantajı: Seri bağlamayla istenen yüksek gerilim (9 V), paralel bağlamayla da 2 kat uzun pil ömrü birlikte sağlanır.",
+      "puanlama": [
+        {
+          "olcut": "Kol gerilimini 9 V buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Motor akımını 1 A buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Pil başına akımı 0,5 A buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Karma bağlamanın yararını açıklıyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "3*3/9/2",
+        "expected": 0.5
+      }
+    },
+    {
+      "id": "g10-elektrik-ureteclerin-baglanmasi-au9",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ters-pil-ve-ic-direnc"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.5"
+      ],
+      "verified": true,
+      "stem": "Seri bağlı 4 adet 1,5 V pille çalışan bir uzaktan kumandada kullanıcı pillerden birini yanlışlıkla ters takıyor. (a) Kumandanın devresine uygulanan net gerilim 6 V yerine kaç volt olur? (b) Pillerden ikisi ters takılsaydı net gerilim ne olurdu? Kumanda çalışır mıydı?",
+      "ornekYanit": "(a) Üç pil düz, bir pil ters bağlanmıştır: *V*(net) = 1,5 + 1,5 + 1,5 − 1,5 = 3 V. Ters pil yalnızca kendi 1,5 V'unu değil, düz pillerden birinin 1,5 V'unu da etkisiz kılar (toplam 3 V kayıp). (b) İki pil düz, iki pil ters bağlanırsa *V*(net) = 1,5 + 1,5 − 1,5 − 1,5 = 0 V olur. Net gerilim sıfır olduğundan devreden akım geçmez ve kumanda hiç çalışmaz.",
+      "puanlama": [
+        {
+          "olcut": "Net gerilimi 3 V buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Ters pilin bir düz pili de etkisizleştirdiğini yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "İki ters pilde 0 V buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Kumandanın çalışmayacağını yazıyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "3*1.5-1.5",
+        "expected": 3
+      }
+    },
+    {
+      "id": "g10-elektrik-ureteclerin-baglanmasi-au10",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.10.3.5"
+      ],
+      "verified": true,
+      "stem": "İç direnci önemsiz özdeş piller (*V*) ve özdeş *R* dirençleriyle iki ayrı devre kuruluyor:\n• Devre X: 2 pil düz seri bağlı, yük olarak 1 adet *R* direnci.\n• Devre Y: 2 pil paralel bağlı, yük olarak 2 adet *R* direnci birbirine seri bağlı. (a) Her iki devrede tek bir pilden çekilen akımları *V* ve *R* cinsinden bulun. (b) Devre Y'deki pillerin tükenme süresi, Devre X'tekilerin kaç katıdır?",
+      "ornekYanit": "(a) Devre X: Toplam gerilim 2*V*, direnç *R* → ana kol akımı *I*(X) = 2*V* / *R*. Piller seri olduğundan her pilden 2*V* / *R* çekilir. Devre Y: Paralel 2 pilin gerilimi *V*, seri 2 direncin eşdeğeri 2*R* → ana kol akımı *I*(Y) = *V* / (2*R*). Devre Y'deki 2 paralel pil bu akımı eşit paylaşır: tek pilden çekilen akım = (*V* / 2*R*) / 2 = *V* / (4*R*). (b) Tükenme süresi pilden çekilen akımla ters orantılıdır: *t*(Y) / *t*(X) = (2*V* / *R*) / (*V* / 4*R*) = 8 kat!",
+      "puanlama": [
+        {
+          "olcut": "Devre X için pil akımını 2*V*/*R* buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Devre Y için ana kol akımını *V*/(2*R*) buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Devre Y için pil akımını *V*/(4*R*) buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Oranı 8 buluyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "2/(1/4)",
+        "expected": 8
+      }
+    },
+    {
+      "id": "g10-elektrik-ureteclerin-baglanmasi-au11",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.10.3.5"
+      ],
+      "verified": true,
+      "stem": "Bir öğrenci laboratuvarda gerilimleri farklı olan 9 V ve 1,5 V değerindeki iki pili birbirine paralel bağlamak istiyor; öğretmeni hemen durduruyor. (a) Gerilimleri farklı iki pil paralel bağlandığında kapalı halka içinde fiziksel olarak ne gerçekleşir? (b) Bu bağlantının neden tehlikeli olduğunu iki somut sonuçla açıklayın.",
+      "ornekYanit": "(a) İki pil arasında 9 − 1,5 = 7,5 V potansiyel farkı oluşur ve direnci çok küçük bağlantı kablolarından büyük bir dolaşım akımı 9 V pilden 1,5 V pile doğru akar. (b) (1) Küçük gerilimli pil (1,5 V) ters yönde yüksek akıma maruz kalır; hızla ısınır, şişebilir, kimyasal sıvı sızdırabilir veya patlayabilir. (2) Büyük gerilimli pil (9 V) devreye bir lamba bağlı olmasa bile çok kısa sürede enerjisini ısıya çevirerek tükenir.",
+      "puanlama": [
+        {
+          "olcut": "Potansiyel farkının 7,5 V olduğunu yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Akımın 9 V pilden 1,5 V pile geçtiğini yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Isınma ve sızıntı tehlikesini yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Büyük pilin hızla tükendiğini yazıyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
     }
   ]
 }

@@ -11,18 +11,6 @@
     },
     {
       "type": "steps",
-      "title": "Bir lamba sönünce ötekiler ne olur?",
-      "lead": "Evde bir lamba bozulunca ötekiler yanar. Eski tip bazı süs ışıklarında tek ampul bozulunca bütün dizi söner.",
-      "steps": [
-        "İki durumda lambalar nasıl bağlanmış olabilir?",
-        "Evdeki her prize neden aynı 220 V ulaşır?",
-        "Çok cihaz aynı anda çalışınca sigorta neden atabilir?",
-        "İki özdeş lamba seri mi yoksa paralel mi bağlanırsa daha parlak yanar?"
-      ],
-      "leadKind": "prompt"
-    },
-    {
-      "type": "steps",
       "title": "Hatırlayalım: Ohm Yasası",
       "recallFrom": [
         "g10-elektrik-ohm-yasasi"
@@ -36,45 +24,30 @@
     },
     {
       "type": "steps",
-      "title": "Üç direnç kaç farklı şekilde bağlanır?",
-      "lead": "Üç direnç, bir üreteç ve kablolar var. Bağlamanın farklı yollarını defterinize çizin.",
+      "title": "Seri bağlama",
       "steps": [
-        "**Seri:** Hepsi tek yol üzerinde, arka arkaya.",
-        "**Paralel:** Her biri ayrı kolda; uçları aynı iki noktada.",
-        "**Birleşik:** Seri ve paralel bir arada.",
-        "**Tahmin:** Seride eşdeğer direnç artar mı, azalır mı? Paralelde?"
+        "Dirençler tek yol üzerinde art ardadır: hepsinden aynı akım geçer.",
+        "Pilin gerilimi dirençler arasında paylaşılır; büyük dirence büyük pay düşer.",
+        "İki direncin yerine 6 Ω konursa akım değişmez: eşdeğer direnç 6 Ω."
       ],
-      "leadKind": "activity"
-    },
-    {
-      "type": "imageText",
-      "title": "Üç bağlama türü",
-      "image": "g10-elektrik-baglama-turleri.png",
-      "body": ""
-    },
-    {
-      "type": "simulation",
-      "title": "Bağlama türünü değiştirin, ölçümleri izleyin",
-      "simulation": "resistorNetwork",
-      "start": {
-        "connection": 0,
-        "voltage": 24,
-        "r1": 2,
-        "r2": 4,
-        "r3": 6
+      "webScene": {
+        "scene": "seriesCircuit",
+        "beats": [
+          {
+            "phase": "akim",
+            "caption": "Dirençler tek yol üzerinde art ardadır: hepsinden aynı akım geçer."
+          },
+          {
+            "phase": "gerilim",
+            "caption": "Pilin gerilimi dirençler arasında paylaşılır; büyük dirence büyük pay düşer."
+          },
+          {
+            "phase": "esdeger",
+            "caption": "İki direncin yerine 6 Ω konursa akım değişmez: eşdeğer direnç 6 Ω."
+          }
+        ],
+        "start": {}
       }
-    },
-    {
-      "type": "steps",
-      "title": "Seri bağlamada ölçümler",
-      "lead": "2 Ω, 4 Ω ve 6 Ω'luk dirençler seri bağlı; üreteç 24 V.",
-      "steps": [
-        "Ampermetre devrenin her yerinde aynı akımı gösterir: *I* = 2 A.",
-        "Voltmetreler: *V*₁ = 4 V, *V*₂ = 8 V, *V*₃ = 12 V. Toplamları 24 V: üretecin potansiyel farkı.",
-        "Ohmmetre üç direncin uçları arasında 12 Ω ölçer: 2 + 4 + 6.",
-        "Büyük dirençte büyük potansiyel fark ölçülür (*V* = *I*·*R*)."
-      ],
-      "leadKind": "data"
     },
     {
       "type": "formula",
@@ -89,15 +62,30 @@
     },
     {
       "type": "steps",
-      "title": "Paralel bağlamada ölçümler",
-      "lead": "3 Ω ve 6 Ω'luk dirençler paralel bağlı; üreteç 12 V.",
+      "title": "Paralel bağlama",
       "steps": [
-        "Voltmetre iki direncin uçlarında da 12 V gösterir.",
-        "*I*₁ = 12 V / 3 Ω = 4 A; *I*₂ = 12 V / 6 Ω = 2 A",
-        "Ana koldaki ampermetre kollardaki akımların toplamını gösterir: *I*ₐₙₐ = 4 A + 2 A = 6 A.",
-        "*R*ₑₛ = 12 V / 6 A = 2 Ω: eşdeğer direnç en küçük dirençten de küçüktür."
+        "Her kolun uçları pilin uçlarına bağlıdır: hepsinde 12 V.",
+        "Ana kol akımı kollara ayrılır; küçük dirençten büyük akım geçer.",
+        "Yeni kol akıma yeni yol açar: eşdeğer direnç en küçük dirençten de küçüktür."
       ],
-      "leadKind": "data"
+      "webScene": {
+        "scene": "parallelCircuit",
+        "beats": [
+          {
+            "phase": "gerilim",
+            "caption": "Her kolun uçları pilin uçlarına bağlıdır: hepsinde 12 V."
+          },
+          {
+            "phase": "akim",
+            "caption": "Ana kol akımı kollara ayrılır; küçük dirençten büyük akım geçer."
+          },
+          {
+            "phase": "esdeger",
+            "caption": "Yeni kol akıma yeni yol açar: eşdeğer direnç en küçük dirençten de küçüktür."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "formula",
@@ -144,131 +132,151 @@
       "note": "Küçük dirençli paralel koldan her zaman daha büyük akım geçer."
     },
     {
-      "type": "quickCheck",
-      "title": "Düşündüren soru: birleşik devrede ana kol akımı",
-      "question": "Paralel bağlı 6 Ω ve 3 Ω dirençlerin oluşturduğu gruba 4 Ω'luk bir direnç seri bağlanıyor. Devre 12 V'luk üretece bağlandığında ana kol akımı kaç A olur?",
-      "options": [
-        "1 A",
-        "2 A",
-        "3 A",
-        "6 A"
-      ],
-      "answerIndex": 1,
-      "explanation": "Paralel kolda eşdeğer direnç 2 Ω'dur (1/6 + 1/3 = 3/6). Seri 4 Ω eklenince toplam eşdeğer direnç 6 Ω olur; ana kol akımı *I* = 12 V / 6 Ω = 2 A."
-    },
-    {
       "type": "steps",
-      "title": "Örnek: birleşik bağlama",
-      "lead": "4 Ω'luk direnç, birbirine paralel 3 Ω ve 6 Ω'luk dirençlerle seri bağlı; üreteç 18 V.",
+      "title": "Birleşik devre adım adım",
       "steps": [
-        "Paralel kısım: 3 · 6 / (3 + 6) = 2 Ω",
-        "*R*ₑₛ = 4 Ω + 2 Ω = 6 Ω; *I*ₐₙₐ = 18 V / 6 Ω = 3 A",
-        "4 Ω'luk direnç: *V* = 3 A · 4 Ω = 12 V. Paralel kısım: 3 A · 2 Ω = 6 V",
-        "Kollar: 6 V / 3 Ω = 2 A ve 6 V / 6 Ω = 1 A (toplam 3 A)"
+        "Seri ve paralel bağlama bir arada: önce en içteki gruba bakılır.",
+        "3 Ω ile 6 Ω paralel: yerlerine 2 Ω.",
+        "2 Ω, 4 Ω ile seri: eşdeğer direnç 6 Ω, ana kol akımı 3 A.",
+        "Geri dönülür: önce gerilimler, sonra kol akımları bulunur."
       ],
-      "leadKind": "note"
-    },
-    {
-      "type": "simulation",
-      "title": "Birleşik devreyi deneyin",
-      "simulation": "resistorNetwork",
-      "start": {
-        "connection": 2,
-        "voltage": 18,
-        "r1": 4,
-        "r2": 3,
-        "r3": 6
+      "webScene": {
+        "scene": "mixedCircuit",
+        "beats": [
+          {
+            "phase": "devre",
+            "caption": "Seri ve paralel bağlama bir arada: önce en içteki gruba bakılır."
+          },
+          {
+            "phase": "paralel",
+            "caption": "3 Ω ile 6 Ω paralel: yerlerine 2 Ω."
+          },
+          {
+            "phase": "seri",
+            "caption": "2 Ω, 4 Ω ile seri: eşdeğer direnç 6 Ω, ana kol akımı 3 A."
+          },
+          {
+            "phase": "geri",
+            "caption": "Geri dönülür: önce gerilimler, sonra kol akımları bulunur."
+          }
+        ],
+        "start": {}
       }
     },
     {
       "type": "steps",
       "title": "Kısa devre",
       "steps": [
-        "**Kısa devre:** Bir elemanın uçları dirençsiz bir telle birleşirse uçları arasında potansiyel fark kalmaz.",
-        "**Sonuç:** O elemandan akım geçmez, akımın tamamı telden geçer; eşdeğer direnç azalır, *I*ₐₙₐ artar.",
-        "**Ampermetre:** Direnci çok küçüktür; paralel bağlanırsa bağlandığı elemanı kısa devre eder.",
-        "**Voltmetre:** Direnci çok büyüktür; seri bağlanırsa devreden neredeyse akım geçmez.",
-        "**Tehlike:** Üretecin uçları doğrudan birleşirse çok büyük akım geçer; teller ısınır, yangın çıkabilir."
-      ]
-    },
-    {
-      "type": "quickCheck",
-      "title": "Düşündüren soru: lambalardan biri kısa devre olursa",
-      "question": "Bir üretece seri bağlı özdeş K ve L lambalarından yalnız L'nin iki ucu kalın bir iletken telle birleştiriliyor. K ve L'nin parlaklığı nasıl değişir?",
-      "options": [
-        "L söner, K daha parlak yanar.",
-        "L söner, K'nin parlaklığı değişmez.",
-        "İkisi de söner.",
-        "K söner, L daha parlak yanar."
+        "İki özdeş lamba seri bağlı: ikisi de aynı parlaklıkta.",
+        "L'nin uçları dirençsiz telle birleşti: akım telden geçer, L söner, K daha parlak yanar.",
+        "Pilin uçları doğrudan birleşirse akım çok büyür: teller ısınır, yangın çıkabilir."
       ],
-      "answerIndex": 0,
-      "explanation": "Akım L yerine direnci neredeyse sıfır olan kısa devre telinden geçer (L söner). Devrenin eşdeğer direnci yarıya indiği için akım 2 katına çıkar ve K daha parlak yanar."
+      "webScene": {
+        "scene": "shortCircuit",
+        "beats": [
+          {
+            "phase": "once",
+            "caption": "İki özdeş lamba seri bağlı: ikisi de aynı parlaklıkta."
+          },
+          {
+            "phase": "tel",
+            "caption": "L'nin uçları dirençsiz telle birleşti: akım telden geçer, L söner, K daha parlak yanar."
+          },
+          {
+            "phase": "uretec",
+            "caption": "Pilin uçları doğrudan birleşirse akım çok büyür: teller ısınır, yangın çıkabilir."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
       "title": "Evlerde neden paralel bağlama?",
       "steps": [
-        "Evdeki prizler ve lambalar paralel bağlıdır: hepsine aynı 220 V ulaşır.",
-        "Bir lamba söndürülünce ya da bozulunca ötekiler etkilenmez.",
-        "Çok cihaz çalıştıkça ana koldaki akım büyür; akım sınırı aşarsa sigorta devreyi keser.",
-        "Seri bağlı süs ışıklarında bir ampul bozulunca devre açılır, hepsi söner."
-      ]
+        "Seri devrede bir lamba bozulunca devre açılır, hepsi söner.",
+        "Paralel devrede öteki kollar etkilenmez; her cihaz 220 V alır."
+      ],
+      "webScene": {
+        "scene": "homeWiring",
+        "beats": [
+          {
+            "phase": "seri",
+            "caption": "Seri devrede bir lamba bozulunca devre açılır, hepsi söner."
+          },
+          {
+            "phase": "paralel",
+            "caption": "Paralel devrede öteki kollar etkilenmez; her cihaz 220 V alır."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
-      "title": "Grup görevi: bilgi görseli",
+      "title": "Direnç renk kodları",
       "steps": [
-        "**Görev:** Grubunuz seri, paralel ve birleşik bağlama için bir bilgi görseli hazırlar ve sınıfa sunar.",
-        "**Şema:** Her bağlama için devre şeması; ampermetre seri, voltmetre paralel çizilir.",
-        "**Ölçüm tablosu:** *I*ₐₙₐ, her direncin uçlarındaki potansiyel fark ve ohmmetreyle ölçülen *R*ₑₛ.",
-        "**Test:** Ölçtüğünüz eşdeğer direnci formülle hesapladığınızla karşılaştırın.",
-        "**İş bölümü:** Ölçüm, çizim, hesap ve sunum görevleri paylaşılır; herkes birbirine yardım eder."
-      ]
-    },
-    {
-      "type": "quickCheck",
-      "title": "Hızlı yoklama: paralel bir kol daha eklenirse",
-      "question": "Sabit potansiyel farklı bir üretece bağlı bir dirence paralel olarak bir direnç daha bağlanıyor. Eşdeğer direnç ve ana kol akımı nasıl değişir?",
-      "options": [
-        "Eşdeğer direnç artar, ana kol akımı azalır.",
-        "Eşdeğer direnç azalır, ana kol akımı artar.",
-        "İkisi de değişmez.",
-        "Eşdeğer direnç azalır, ana kol akımı azalır."
+        "Dirençlerin değeri üzerlerindeki renkli bantlardan okunur.",
+        "Kahverengi, siyah, kırmızı: 10 ve iki sıfır, 1000 Ω.",
+        "Sarı, mor, kahverengi: 47 ve bir sıfır, 470 Ω."
       ],
-      "answerIndex": 1,
-      "explanation": "Paralel kol eklendikçe akıma yeni bir yol açılır: eşdeğer direnç küçülür, üreteçten çekilen ana kol akımı büyür."
-    },
-    {
-      "type": "title",
-      "title": "Renk kodları ve Wheatstone köprüsü",
-      "subtitle": "Zenginleştirme etkinlikleri",
+      "webScene": {
+        "scene": "colorBands",
+        "beats": [
+          {
+            "phase": "tablo",
+            "caption": "Dirençlerin değeri üzerlerindeki renkli bantlardan okunur."
+          },
+          {
+            "phase": "oku",
+            "caption": "Kahverengi, siyah, kırmızı: 10 ve iki sıfır, 1000 Ω."
+          },
+          {
+            "phase": "ikinci",
+            "caption": "Sarı, mor, kahverengi: 47 ve bir sıfır, 470 Ω."
+          }
+        ],
+        "start": {}
+      },
       "enrichment": true
     },
     {
-      "type": "imageText",
-      "title": "Direnç renk kodları",
-      "image": "g10-elektrik-renk-kodlari.png",
-      "enrichment": true,
-      "body": ""
-    },
-    {
-      "type": "imageText",
+      "type": "steps",
       "title": "Wheatstone köprüsü",
-      "image": "g10-elektrik-wheatstone.png",
-      "enrichment": true,
-      "body": "Dört direnç ve ortada bir galvanometre (G, çok küçük akımları ölçer).\n\n*R*₁·*R*₄ = *R*₂·*R*₃ olduğunda B ile D arasında potansiyel fark kalmaz; galvanometreden akım geçmez. Köprü dengededir: üç direnç biliniyorsa dördüncüsü bulunur."
+      "steps": [
+        "Dört direnç ve ortada galvanometre: denge yoksa ibre sapar.",
+        "*R*₁·*R*₄ = *R*₂·*R*₃ olunca galvanometreden akım geçmez; bilinmeyen direnç böyle bulunur."
+      ],
+      "webScene": {
+        "scene": "bridgeBalance",
+        "beats": [
+          {
+            "phase": "dengesiz",
+            "caption": "Dört direnç ve ortada galvanometre: denge yoksa ibre sapar."
+          },
+          {
+            "phase": "denge",
+            "caption": "*R*₁·*R*₄ = *R*₂·*R*₃ olunca galvanometreden akım geçmez; bilinmeyen direnç böyle bulunur."
+          }
+        ],
+        "start": {}
+      },
+      "enrichment": true
     },
     {
       "type": "steps",
-      "title": "Örnek: köprüde bilinmeyen direnç",
-      "enrichment": true,
-      "lead": "Dengedeki köprüde *R*₁ = 4 Ω, *R*₂ = 6 Ω, *R*₃ = 8 Ω. *R*₄ kaç ohmdur?",
+      "title": "Oyun: direnç ustası",
+      "lead": "Hesapla, ayarla, devreyi kapat.",
       "steps": [
-        "Denge şartı: *R*₁·*R*₄ = *R*₂·*R*₃",
-        "4 · *R*₄ = 6 · 8 = 48",
-        "*R*₄ = 12 Ω",
-        "Kontrol: 4 / 6 = 8 / 12; iki koldaki oranlar eşit."
-      ]
+        "**Seri:** ikinci direnci seçip akımı tutturun.",
+        "**Paralel:** ana kol akımını tutturun.",
+        "**Birleşik:** ampermetrenin göstereceği değeri bulun.",
+        "**Bağla:** üç dirençle istenen eşdeğer direnci kurun."
+      ],
+      "webSim": {
+        "simulation": "resistorGame",
+        "start": {}
+      }
     },
     {
       "type": "summary",
@@ -280,139 +288,6 @@
         "Kısa devre edilen elemandan akım geçmez; ampermetre seri, voltmetre paralel bağlanır.",
         "Evlerde cihazlar paralel bağlıdır."
       ]
-    },
-    {
-      "type": "title",
-      "title": "Yazılı Soruları",
-      "subtitle": "Açık uçlu pekiştirme ve değerlendirme soruları"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 1",
-      "difficulty": "standard",
-      "question": "Değerleri 6 Ω ve 12 Ω olan iki direnç 36 V'luk ideal bir üretece bağlanacaktır.\na) İki direnç birbirine seri bağlandığında eşdeğer direnci ve devreden geçen akımı hesaplayın.\nb) Aynı iki direnç birbirine paralel bağlandığında eşdeğer direnci ve ana kol akımını bulun.",
-      "image": "g10-elektrik-baglama-turleri.png",
-      "solution": [
-        "a) Seri bağlantıda dirençler toplanır: *R*ₑ = 6 + 12 = 18 Ω.",
-        "Seri devrede akım: *I* = 36 / 18 = 2 A.",
-        "b) Paralel bağlantıda: 1 / *R*ₑ = 1 / 6 + 1 / 12 = 3 / 12 = 1 / 4 → *R*ₑ = 4 Ω.",
-        "Paralel devrede ana kol akımı: *I* = 36 / 4 = 9 A (6 Ω'dan 6 A, 12 Ω'dan 3 A geçer)."
-      ],
-      "answer": "a) *R*ₑ = 18 Ω, *I* = 2 A  ·  b) *R*ₑ = 4 Ω, *I* = 9 A"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 2",
-      "difficulty": "standard",
-      "question": "Şekildeki karma devrede ideal üretecin gerilimi 24 V, dirençler 4 Ω, 6 Ω ve 12 Ω'dur.\na) Devrenin eşdeğer direncini ve ana koldaki A₁ ampermetresinin gösterdiği değeri bulun.\nb) 6 Ω'luk koldaki A₂ ampermetresi kaç amper gösterir? 4 Ω'luk direncin uçlarındaki potansiyel farkı kaç volttur?",
-      "image": "g10-elektrik-yazili-karma-devre-1.png",
-      "solution": [
-        "a) Önce paralel bağlı 6 Ω ve 12 Ω'u birleştirelim: *R*(paralel) = (6 · 12) / (6 + 12) = 72 / 18 = 4 Ω.",
-        "Bu eşdeğer 4 Ω'luk dirence seri olduğundan: *R*ₑ = 4 + 4 = 8 Ω → A₁ = 24 / 8 = 3 A.",
-        "b) 4 Ω'luk direncin uçlarındaki gerilim: *V*₁ = 3 · 4 = 12 V; paralel kolların gerilimi de 24 − 12 = 12 V olur.",
-        "A₂ = 12 / 6 = 2 A (12 Ω'luk koldan ise 12 / 12 = 1 A geçer; 2 + 1 = 3 A)."
-      ],
-      "answer": "a) *R*ₑ = 8 Ω, A₁ = 3 A  ·  b) A₂ = 2 A; 4 Ω uçları 12 V"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 3",
-      "difficulty": "medium",
-      "question": "Paralel bağlı K ve L dirençlerinin kollarından geçen akımların uygulanan gerilime bağlı grafiği verilmiştir.\na) K ve L dirençlerinin değerlerini ve paralel bağlıyken eşdeğer dirençlerini hesaplayın.\nb) Aynı K ve L dirençleri birbirine seri bağlanıp 18 V'luk kaynağa takılsaydı akım kaç amper, K direncinin uçlarındaki gerilim kaç volt olurdu?",
-      "graph": {
-        "kind": "line",
-        "xLabel": "Gerilim (V)",
-        "yLabel": "Kol akımı (A)",
-        "xStep": 3,
-        "yStep": 1,
-        "series": [
-          {
-            "name": "K direnci",
-            "points": [
-              [
-                0,
-                0
-              ],
-              [
-                12,
-                4
-              ]
-            ]
-          },
-          {
-            "name": "L direnci",
-            "points": [
-              [
-                0,
-                0
-              ],
-              [
-                12,
-                2
-              ]
-            ]
-          }
-        ]
-      },
-      "solution": [
-        "a) 12 V değerinde *I*(K) = 4 A → *R*(K) = 12 / 4 = 3 Ω;  *I*(L) = 2 A → *R*(L) = 12 / 2 = 6 Ω.",
-        "Paralel eşdeğer direnç: *R*ₑ = (3 · 6) / (3 + 6) = 18 / 9 = 2 Ω.",
-        "b) Seri bağlandıklarında *R*ₑ(seri) = 3 + 6 = 9 Ω → *I* = 18 / 9 = 2 A.",
-        "K direncinin uçlarındaki gerilim: *V*(K) = *I* · *R*(K) = 2 · 3 = 6 V (L'de ise 12 V olur)."
-      ],
-      "answer": "a) 3 Ω, 6 Ω ve paralel *R*ₑ = 2 Ω  ·  b) *I* = 2 A, *V*(K) = 6 V"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 4",
-      "difficulty": "medium",
-      "question": "Bir öğrenci \"Bir devreye yeni bir direnç eklemek devrenin eşdeğer direncini her zaman artırır\" diyor.\na) 12 Ω'luk bir dirence paralel olarak bir tane daha 12 Ω'luk direnç eklendiğinde eşdeğer direnç nasıl değişir? Hesaplayarak gösterin.\nb) Evde aynı çoklu prize ütü, su ısıtıcısı ve elektrikli soba paralel bağlandığında ana sigortanın neden attığını bu sonuçla açıklayın.",
-      "solution": [
-        "a) İki özdeş 12 Ω direnç paralel bağlandığında *R*ₑ = 12 / 2 = 6 Ω olur; yani eşdeğer direnç artmaz, yarıya iner!",
-        "Çünkü paralel kol eklemek elektrik akımına yeni bir geçiş kanalı açar (tıpkı otoyola yeni şerit eklemek gibi).",
-        "b) Çoklu prize paralel cihaz eklendikçe devrenin eşdeğer direnci küçülür.",
-        "Sabit 220 V şebeke geriliminde direnç düştükçe ana koldan çekilen toplam akım hızla artar ve sigortanın sınırını aşarak devreyi kestirir."
-      ],
-      "answer": "a) 12 Ω'dan 6 Ω'a düşer  ·  b) Eşdeğer direnç düştükçe ana kol akımı sigorta sınırını aşar"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 5",
-      "difficulty": "medium",
-      "question": "Değerleri 2 Ω, 3 Ω ve 6 Ω olan üç direnç birbirine paralel bağlanarak 12 V'luk ideal üretece bağlanıyor.\na) Her bir dirençten geçen akımı ayrı ayrı hesaplayın.\nb) Ana kol akımını ve sistemin eşdeğer direncini iki farklı yoldan (akımların toplamı ve 1/*R*ₑ formülü) bularak doğrulayın.",
-      "solution": [
-        "a) Paralel kolların her birinde gerilim 12 V'tur: *I*₁ = 12 / 2 = 6 A, *I*₂ = 12 / 3 = 4 A, *I*₃ = 12 / 6 = 2 A.",
-        "b) 1. yol: Ana kol akımı *I* = 6 + 4 + 2 = 12 A → *R*ₑ = *V* / *I* = 12 / 12 = 1 Ω.",
-        "2. yol: 1 / *R*ₑ = 1/2 + 1/3 + 1/6 = 3/6 + 2/6 + 1/6 = 6/6 = 1 → *R*ₑ = 1 Ω.",
-        "Paralel eşdeğer direncin en küçük dirençten (2 Ω) bile küçük çıktığına dikkat edin."
-      ],
-      "answer": "a) 6 A, 4 A, 2 A  ·  b) Ana kol 12 A, *R*ₑ = 1 Ω"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 6",
-      "difficulty": "hard",
-      "question": "Seri bağlı 5 Ω'luk bir direnç ile bilinmeyen bir *R* direnci 36 V'luk ideal üretece bağlanmıştır. 5 Ω'luk direncin uçlarına bağlanan ideal voltmetre 15 V değerini göstermektedir.\na) Devreden geçen akımı ve *R* direncinin uçlarındaki potansiyel farkını bulun.\nb) Bilinmeyen *R* direncinin değerini hesaplayın.",
-      "solution": [
-        "a) 5 Ω'luk direncin uçlarındaki gerilim 15 V olduğuna göre akım: *I* = 15 / 5 = 3 A.",
-        "Seri devrede gerilimlerin toplamı üreteç gerilimine eşittir: *V*(*R*) = 36 − 15 = 21 V.",
-        "b) İki direnç seri olduğundan *R* üzerinden de aynı 3 A akım geçer.",
-        "*R* = *V*(*R*) / *I* = 21 / 3 = 7 Ω."
-      ],
-      "answer": "a) *I* = 3 A, *V*(*R*) = 21 V  ·  b) *R* = 7 Ω"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 7",
-      "difficulty": "hard",
-      "question": "Laboratuvarda elinizde yalnızca 6 Ω değerinde çok sayıda özdeş direnç bulunmaktadır.\na) Bu dirençlerden en az kaç tane kullanarak 9 Ω eşdeğer direnç elde edersiniz? Bağlantıyı gösterin.\nb) Aynı 6 Ω'luk dirençlerden en az kaç tane kullanarak 4 Ω eşdeğer direnç elde edersiniz? Hesaplayarak gösterin.",
-      "solution": [
-        "a) 3 direnç yeterlidir: İki 6 Ω direnci paralel bağlarsak 6 || 6 = 3 Ω elde edilir.",
-        "Üçüncü 6 Ω direnci bu gruba seri bağlarsak: *R*ₑ = 3 + 6 = 9 Ω.",
-        "b) Yine 3 direnç yeterlidir: İki 6 Ω direnci seri bağlarsak 6 + 6 = 12 Ω elde edilir.",
-        "Üçüncü 6 Ω direnci bu 12 Ω'luk kola paralel bağlarsak: *R*ₑ = (12 · 6) / (12 + 6) = 72 / 18 = 4 Ω."
-      ],
-      "answer": "a) 3 direnç: (6 || 6) + 6 = 9 Ω  ·  b) 3 direnç: (6 + 6) || 6 = 4 Ω"
     }
   ],
   "questions": [
