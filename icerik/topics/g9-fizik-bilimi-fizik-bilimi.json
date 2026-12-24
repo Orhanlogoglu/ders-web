@@ -13,39 +13,34 @@
       "type": "steps",
       "title": "Bir günde kaç fizik olayı?",
       "steps": [
-        "Sabah çaydanlıkta su kaynar; buhar kapağı titretir. Alt dal: termodinamik.",
-        "Otobüs aniden fren yapar; yolcular öne savrulur. Mekanik: eylemsizlik.",
-        "Şarj olan telefon hafifçe ısınır. Elektrik enerjisinin bir kısmı ısıya dönüşür.",
-        "Güneş arkada, yağmurdan sonra gökkuşağı görünür. Alt dal: optik.",
-        "Ay'ın evreleri günden güne değişir. Ay, Güneş ışığını yansıtır.",
-        "Beş olay yan yana: ortak nokta madde, enerji ve etkileşim."
+        "Su kaynar, buhar kapağı titretir: ısı ve sıcaklık.",
+        "Otobüs fren yapar, yolcular öne savrulur: kuvvet ve hareket.",
+        "Şarj olan telefon ısınır: elektrik enerjisinin bir kısmı ısıya dönüşür.",
+        "Yağmur damlaları Güneş ışığını renklere ayırır.",
+        "Ay, Güneş ışığını yansıtır; Dünya çevresinde dolandıkça evreleri değişir."
       ],
       "webScene": {
-        "scene": "dailyPhysics",
+        "scene": "physicsDay",
         "beats": [
           {
-            "phase": "kettle",
-            "caption": "Sabah çaydanlıkta su kaynar; buhar kapağı titretir. Alt dal: termodinamik."
+            "phase": "caydanlik",
+            "caption": "Su kaynar, buhar kapağı titretir: ısı ve sıcaklık."
           },
           {
-            "phase": "brake",
-            "caption": "Otobüs aniden fren yapar; yolcular öne savrulur. Mekanik: eylemsizlik."
+            "phase": "fren",
+            "caption": "Otobüs fren yapar, yolcular öne savrulur: kuvvet ve hareket."
           },
           {
-            "phase": "phone",
-            "caption": "Şarj olan telefon hafifçe ısınır. Elektrik enerjisinin bir kısmı ısıya dönüşür."
+            "phase": "telefon",
+            "caption": "Şarj olan telefon ısınır: elektrik enerjisinin bir kısmı ısıya dönüşür."
           },
           {
-            "phase": "rainbow",
-            "caption": "Güneş arkada, yağmurdan sonra gökkuşağı görünür. Alt dal: optik."
+            "phase": "gokkusagi",
+            "caption": "Yağmur damlaları Güneş ışığını renklere ayırır."
           },
           {
-            "phase": "moon",
-            "caption": "Ay'ın evreleri günden güne değişir. Ay, Güneş ışığını yansıtır."
-          },
-          {
-            "phase": "summary",
-            "caption": "Beş olay yan yana: ortak nokta madde, enerji ve etkileşim."
+            "phase": "ay",
+            "caption": "Ay, Güneş ışığını yansıtır; Dünya çevresinde dolandıkça evreleri değişir."
           }
         ],
         "start": {}
@@ -53,25 +48,40 @@
     },
     {
       "type": "steps",
-      "title": "Etkinlik: bilgi kartları",
+      "title": "Fizik ve öteki bilimler",
       "steps": [
-        "**Grup kurun:** Her grup bir disiplin seçer: matematik, kimya, biyoloji, müzik, astronomi ve uzay bilimleri.",
-        "**Tahmin edin:** Seçtiğiniz disiplinin fizikle ilişkisi ne olabilir? Tahmininizi bir cümleyle yazın.",
-        "**Kartları inceleyin:** Her kartta bir olay var. Olay hangi disipline ait? Fizik bu olayı nasıl açıklıyor?",
-        "**Dinleyin:** Herkes söz alır; arkadaşınızı sonuna kadar dinleyin, sonra katılın ya da itiraz edin.",
-        "**Karşılaştırın:** Tahmininizle kartlardan öğrendiklerinizi karşılaştırın ve sınıfla paylaşın.",
-        "**Beklenen sonuç:** Her disiplinin fizikle karşılıklı ilişkisini bir örnekle açıklayabilirsiniz."
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Bilgi kartları: fizik ve öteki disiplinler",
-      "steps": [
-        "**Matematik:** Fizik, ölçtüğü ilişkileri tablo, grafik ve denklemlerle anlatır. Matematik fiziğin dilidir.",
-        "**Kimya:** Pil, kimyasal tepkimeyle elektrik enerjisi üretir. Atomun yapısı iki bilimin ortak konusudur.",
-        "**Biyoloji:** Kaslar kemiklere kuvvet uygular; göz merceği ışığı kırar; kalp elektrik sinyalleriyle çalışır.",
-        "**Müzik:** Çalgılar titreşerek ses üretir; tel kısaldıkça ya da gerildikçe ses incelir."
-      ]
+        "Matematik: topun yolu bir eğriyle ve denklemle anlatılır.",
+        "Kimya: pildeki tepkime elektrik enerjisi verir.",
+        "Biyoloji: göz merceği ışığı kırar.",
+        "Müzik: titreşen tel ses üretir.",
+        "Astronomi: kütle çekimi uyduyu yörüngede tutar."
+      ],
+      "webScene": {
+        "scene": "scienceLinks",
+        "beats": [
+          {
+            "phase": "matematik",
+            "caption": "Matematik: topun yolu bir eğriyle ve denklemle anlatılır."
+          },
+          {
+            "phase": "kimya",
+            "caption": "Kimya: pildeki tepkime elektrik enerjisi verir."
+          },
+          {
+            "phase": "biyoloji",
+            "caption": "Biyoloji: göz merceği ışığı kırar."
+          },
+          {
+            "phase": "muzik",
+            "caption": "Müzik: titreşen tel ses üretir."
+          },
+          {
+            "phase": "uzay",
+            "caption": "Astronomi: kütle çekimi uyduyu yörüngede tutar."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "imageText",
@@ -81,37 +91,30 @@
     },
     {
       "type": "steps",
-      "title": "Bu bilgi hangi disipline ait?",
-      "lead": "Her kartın hangi disipline ait olduğunu söyleyin. Sonra fiziğin bu olaydaki payını bulun.",
+      "title": "Örneklerden tanıma",
       "steps": [
-        "Ney üflenirken parmakla delikler kapatılınca ses değişir.",
-        "Fırında pişen kek kabarır; kabarma fırının sıcaklığına bağlıdır.",
-        "Kuşlar kanatlarını çırparak havada kalır.",
-        "Kuyruklu yıldızın kuyruğu Güneş'in ters yönünü gösterir.",
-        "Havaya atılan topun izlediği yol bir eğriyle çizilir ve denklemle yazılır."
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Kartların yanıtları",
-      "steps": [
-        "**Müzik:** Neyin içindeki hava titreşir; delikler açılıp kapandıkça titreşen hava sütunu, dolayısıyla ses değişir.",
-        "**Kimya:** Pişerken kekteki maddeler değişir (tepkime); ısı ve sıcaklık fiziğin konusudur.",
-        "**Biyoloji:** Kanat havayı iter, hava da kanadı iter; kuşun uçuşu kuvvet ve hareketle açıklanır.",
-        "**Astronomi:** Güneş'ten gelen ışık ve parçacıklar kuyruğu Güneş'ten uzağa doğru iter.",
-        "**Matematik:** Fizik topun hareketini ölçer; matematik bu hareketi eğri ve denklemle anlatır."
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Ortak noktayı bulalım: tümevarım",
-      "steps": [
-        "Kartlardaki olaylar farklı disiplinlerden: müzik, kimya, biyoloji, astronomi, matematik.",
-        "Her olayda madde var: hava, kek, kanat, kuyruklu yıldız, top.",
-        "Her olayda enerji aktarılıyor ya da kuvvet uygulanıyor: ses, ısı, itme, ışık, hareket.",
-        "Fizik, her olayda madde ile enerji arasındaki etkileşimi açıklıyor.",
-        "Tek tek örneklerden genel bir sonuca varmaya tümevarım denir."
-      ]
+        "Beş farklı bilimden beş olay.",
+        "Her olayda madde var ve enerji aktarılıyor.",
+        "Tek tek örneklerden genel sonuca varmaya tümevarım denir."
+      ],
+      "webScene": {
+        "scene": "findDefinition",
+        "beats": [
+          {
+            "phase": "kartlar",
+            "caption": "Beş farklı bilimden beş olay."
+          },
+          {
+            "phase": "ortak",
+            "caption": "Her olayda madde var ve enerji aktarılıyor."
+          },
+          {
+            "phase": "tanim",
+            "caption": "Tek tek örneklerden genel sonuca varmaya tümevarım denir."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "formula",
@@ -127,159 +130,21 @@
     },
     {
       "type": "steps",
-      "title": "Su ısınırken: ölçümden grafiğe",
+      "title": "Ölçümden grafiğe",
       "steps": [
-        "Ocakta su dolu beher, termometre ve kronometre: başlangıçta 0 dk, 20 °C.",
-        "Her dakika termometre okunur, değer tabloya yazılır (0–5 dk): su düzenli ısınır.",
-        "Tablodaki her çift grafikte bir nokta olur: (zaman, sıcaklık).",
-        "Noktalar birleşince doğru bir çizgi çıkar: sıcaklık düzenli artar.",
-        "5–7 dk: su kaynar, sıcaklık 100 °C'de sabit kalır; çizgi yatay.",
-        "Fizik ölçer, matematik grafikle anlatır."
+        "Fizik ölçer, matematik bu düzeni grafikle anlatır.",
+        "Su kaynarken sıcaklık 100 °C'de sabit kalır (deniz düzeyinde)."
       ],
       "webScene": {
-        "scene": "measureToGraph",
+        "scene": "heatingGraph",
         "beats": [
           {
-            "phase": "setup",
-            "caption": "Ocakta su dolu beher, termometre ve kronometre: başlangıçta 0 dk, 20 °C."
+            "phase": "isinma",
+            "caption": "Fizik ölçer, matematik bu düzeni grafikle anlatır."
           },
           {
-            "phase": "measure",
-            "caption": "Her dakika termometre okunur, değer tabloya yazılır (0–5 dk): su düzenli ısınır."
-          },
-          {
-            "phase": "points",
-            "caption": "Tablodaki her çift grafikte bir nokta olur: (zaman, sıcaklık)."
-          },
-          {
-            "phase": "line",
-            "caption": "Noktalar birleşince doğru bir çizgi çıkar: sıcaklık düzenli artar."
-          },
-          {
-            "phase": "boil",
-            "caption": "5–7 dk: su kaynar, sıcaklık 100 °C'de sabit kalır; çizgi yatay."
-          },
-          {
-            "phase": "close",
-            "caption": "Fizik ölçer, matematik grafikle anlatır."
-          }
-        ],
-        "start": {}
-      }
-    },
-    {
-      "type": "graph",
-      "title": "Fizik ve matematik: ölçümden grafiğe",
-      "graph": {
-        "kind": "line",
-        "xLabel": "Zaman (dk)",
-        "yLabel": "Sıcaklık (°C)",
-        "series": [
-          {
-            "name": "Su",
-            "points": [
-              [
-                0,
-                20
-              ],
-              [
-                1,
-                36
-              ],
-              [
-                2,
-                52
-              ],
-              [
-                3,
-                68
-              ],
-              [
-                4,
-                84
-              ],
-              [
-                5,
-                100
-              ],
-              [
-                6,
-                100
-              ],
-              [
-                7,
-                100
-              ]
-            ]
-          }
-        ],
-        "shadeArea": false,
-        "xStep": 1,
-        "yStep": 20,
-        "note": "Örnek veri (gerçek ölçüm değildir). Çaydanlıktaki su ısınırken sıcaklığı düzenli artıyor, kaynarken sabit kalıyor. Fizik ölçer; matematik bu düzeni grafikle gösterir."
-      }
-    },
-    {
-      "type": "imageText",
-      "title": "Örnek bir zihin haritası",
-      "image": "g9-fizik-bilimi-zihin-haritasi.png",
-      "body": ""
-    },
-    {
-      "type": "steps",
-      "title": "Etkinlik: zihin haritanızı çizin",
-      "steps": [
-        "**Merkez:** Ortaya “Fizik” yazın ve tanımını kendi cümlelerinizle ekleyin.",
-        "**Dallar:** En az beş disiplini dallara yazın; her dala günlük hayattan bir örnek ekleyin.",
-        "**Evren:** En az bir dala evrende gerçekleşen bir olay ekleyin: gezegen, yıldız, Güneş.",
-        "**Bağlantı:** Dallardaki ortak kavramları (ses, ısı, ışık) çizgilerle birleştirin.",
-        "**Ölçütler:** Tanım doğru mu? Örnekler doğru dalda mı? Harita düzenli ve okunaklı mı?",
-        "**Paylaşım:** Haritanızı sınıfa anlatın; öbür grupları dinleyip sorular sorun."
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Örnek: yarasalar yolu nasıl bulur?",
-      "lead": "Yarasalar karanlıkta ses çıkarır; ses engellere çarpıp geri döner ve yarasa bu yankıyı duyar. Bu bilgi, fizik ile hangi disiplin arasındaki ilişkiye örnektir? Fiziğin payı nedir?",
-      "steps": [
-        "Olay bir canlının yaşamını sürdürmesiyle ilgilidir: biyoloji.",
-        "Sesin bir engele çarpıp geri dönmesi (yankı) bir fizik olayıdır.",
-        "Yankının gecikmesi engelin uzaklığı hakkında bilgi verir; yarasa yolunu buna göre bulur.",
-        "Fizik, biyolojinin incelediği bir davranışı açıklamaya yardım eder: fizik–biyoloji ilişkisi."
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Yarasa yankısı: yakın ve uzak engel",
-      "steps": [
-        "Aynı yarasa, karşısında iki engel: biri yakın, biri uzak.",
-        "Yarasa ses çıkarır; ses halkalar hâlinde engele doğru yayılır.",
-        "Ses engele çarpıp geri döner: bu yankıdır.",
-        "Yakın engelin yankısı çabuk, uzak engelin yankısı geç gelir.",
-        "Ses, engel, yankı, gecikme, uzaklık: fizik biyolojiyi açıklar."
-      ],
-      "webScene": {
-        "scene": "batEcho",
-        "beats": [
-          {
-            "phase": "setup",
-            "caption": "Aynı yarasa, karşısında iki engel: biri yakın, biri uzak."
-          },
-          {
-            "phase": "emit",
-            "caption": "Yarasa ses çıkarır; ses halkalar hâlinde engele doğru yayılır."
-          },
-          {
-            "phase": "echo",
-            "caption": "Ses engele çarpıp geri döner: bu yankıdır."
-          },
-          {
-            "phase": "hear",
-            "caption": "Yakın engelin yankısı çabuk, uzak engelin yankısı geç gelir."
-          },
-          {
-            "phase": "summary",
-            "caption": "Ses, engel, yankı, gecikme, uzaklık: fizik biyolojiyi açıklar."
+            "phase": "kaynama",
+            "caption": "Su kaynarken sıcaklık 100 °C'de sabit kalır (deniz düzeyinde)."
           }
         ],
         "start": {}
@@ -287,15 +152,62 @@
     },
     {
       "type": "steps",
-      "title": "Örnek: üç karttan bir genelleme",
-      "lead": "Üç bilgi kartı: (1) Deprem dalgaları yer kabuğunda yayılır. (2) Bitkiler Güneş ışığını kullanarak besin üretir. (3) Düdüklü tencerede yemek daha kısa sürede pişer. Bu kartlardan fizik hakkında hangi genellemeye ulaşılır?",
+      "title": "Yarasalar yolu nasıl bulur?",
       "steps": [
-        "Kart 1, yer bilimi: Yer kabuğu titreşir; dalga, enerjiyi uzaklara taşır.",
-        "Kart 2, biyoloji: Bitki, Güneş'ten gelen ışık enerjisini kullanır.",
-        "Kart 3, kimya: Basınç artınca su daha yüksek sıcaklıkta kaynar; yemekteki maddeler bu sıcaklıkta daha hızlı değişir.",
-        "Ortak nokta: Her kartta madde ile enerji etkileşiyor; fizik bu etkileşimi açıklıyor.",
-        "Genelleme: Fizik, farklı disiplinlerin incelediği olaylarda madde ve enerji etkileşimini açıklar."
-      ]
+        "Ses engelden yansıyıp yarasaya döner: fizik, biyolojiyi açıklar.",
+        "Uzak engelin yankısı daha geç gelir."
+      ],
+      "webScene": {
+        "scene": "batSonar",
+        "beats": [
+          {
+            "phase": "yanki",
+            "caption": "Ses engelden yansıyıp yarasaya döner: fizik, biyolojiyi açıklar."
+          },
+          {
+            "phase": "sonuc",
+            "caption": "Uzak engelin yankısı daha geç gelir."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Çekirdekten gök adaya",
+      "steps": [
+        "Atom, insandan yaklaşık 10 milyar kat küçüktür.",
+        "Gök adamızın çapı yaklaşık 10²¹ m'dir."
+      ],
+      "webScene": {
+        "scene": "sizeLadder",
+        "beats": [
+          {
+            "phase": "kucuk",
+            "caption": "Atom, insandan yaklaşık 10 milyar kat küçüktür."
+          },
+          {
+            "phase": "buyuk",
+            "caption": "Gök adamızın çapı yaklaşık 10²¹ m'dir."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: bilimlerin ortağı",
+      "lead": "Resme bak, düşün, seç ya da sürükle.",
+      "steps": [
+        "**Hangi bilim?** Fiziğin ortağını seçin.",
+        "**Grafiği sürdür:** suyun sıcaklığını bulun.",
+        "**Yankıyı dinle:** duvarı doğru uzaklığa çekin."
+      ],
+      "webSim": {
+        "simulation": "scienceTeamGame",
+        "start": {}
+      }
     },
     {
       "type": "summary",

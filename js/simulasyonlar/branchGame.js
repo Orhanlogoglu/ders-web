@@ -1,0 +1,20 @@
+// "Hangi alt dal?" oyunu, 9. sınıf Fizik Biliminin Alt Dalları (web'e özel, 2026-12-24).
+import { TC, kalem, ok, etiket, disk, alfaRenk, olcuYatay, olcuDusey } from "../anim/teknikCizim.js";
+import { oyunYap, say, nb, adimla, tutamak } from "./oyunCati.js";
+import { g } from "./_devreOyun.js";
+import { secBolum } from "./_secimOyun.js";
+import { kutucuk, dolu, insan } from "../sahneler/_enerjiMavi.js";
+import { grafik } from "../sahneler/_yol.js";
+import { egri } from "../sahneler/_dalga.js";
+const KM = (s) => s.t / 3;
+export const { ayarlar, formuller, aciklama, isaretci, okumalar, ciz } = oyunYap({
+  ad: "Hangi alt dal?", formuller: ["Olayı ayıran özelliğe bak", "Bir olay birden çok dala girebilir"],
+  bolumler: [
+    secBolum({ ad: "Büyük olaylar", L: ["mekanik", "elektromanyetizma", "termodinamik", "optik"], gorev: "Bu olay hangi alt dalın konusu?", basari: "Doğru alt dal!", yanlis: "Bu dalın konusu değil", sayilar: [{ r: "fren", m: "Fren balatası ısınır", d: 2, n: "Isınma var" }, { r: "pusula", m: "Pusula iğnesi döner", d: 1, n: "İğne bir mıknatıs" }, { r: "prizma", m: "Işık renklere ayrılır", d: 3, n: "Işık olayı" }, { r: "otobus", m: "Frende yolcular öne savrulur", d: 0, n: "Hareket ve kuvvet" }, { r: "buz", m: "Buz erir", d: 2, n: "Isı alıyor" }, { r: "anten", m: "Anten radyo dalgası yayar", d: 1, n: "Elektrik akımı dalga üretiyor" }] }),
+    secBolum({ ad: "Maddenin içi", L: ["katı hâl fiziği", "atom fiziği", "nükleer fizik", "yüksek enerji ve plazma"], gorev: "Bu olay hangi alt dalın konusu?", basari: "Doğru alt dal!", yanlis: "Bu dalın konusu değil", sayilar: [{ r: "cip", m: "Yarı iletkenden çip yapılır", d: 0, n: "Katıların yapısı" }, { r: "atom", m: "Elektron düzey değiştirir, ışık yayılır", d: 1, n: "Elektronlara bak" }, { r: "birlesme", m: "Güneş'te çekirdekler birleşir", d: 2, n: "Çekirdekler değişiyor" }, { r: "carpisma", m: "Protonlar çarpışır, yeni parçacıklar çıkar", d: 3, n: "Hızlandırıcı deneyi" }, { r: "alev", m: "Tuz, alevi sarıya boyar", d: 1, n: "Atomun elektronları ışık yayar" }, { r: "kristal", m: "Atomlar düzenli kristal kurar", d: 0, n: "Katıların yapısı" }] }),
+    { ad: "Yıldırım ne kadar uzak?", sayilar: [{ t: 6 }, { t: 9 }, { t: 12 }, { t: 3 }, { t: 15 }], gorev: (s) => `Ek bilgi: ses 1 km'yi yaklaşık 3 s'de alır. Gök gürültüsü ${nb(s.t, "s")} sonra geldi.`, dugme: "DİNLE", basari: "Uzaklığı buldun!", kart: [392, 50, 236], ipucu: (s) => ["Işık anında gelir", `${s.t} / 3`], cozum: (s) => `${s.t} / 3 = ${nb(KM(s), "km")}`,
+      ilk: (s) => (s.t === 6 ? 4 : 2), surukle: (y, px) => adimla((px - 70) / 80, 0.5, 0.5, 6), sure: () => 2.2, iyi: (y) => Math.abs(y.q - KM(y.s)) < 0.1, fark: (y) => (y.q < KM(y.s) ? "Yıldırım daha uzakta" : "Yıldırım daha yakında"),
+      sahne(ctx, w, y, u, o) { const s = y.s, Y = 300, k = g(u, o, 2.2), X = 70 + 80 * y.q; kalem(ctx, [[30, Y], [612, Y]], TC.cizgi, 3); insan(ctx, 70, Y, { renk: TC.konum }); for (let i = 0; i <= 6; i++) { kalem(ctx, [[70 + 80 * i, Y], [70 + 80 * i, Y + 10]], TC.soluk, 2); etiket(ctx, `${i}`, 70 + 80 * i, Y + 26, TC.soluk); } etiket(ctx, "km", 594, Y + 26, TC.soluk); dolu(ctx, [[X - 50, 150], [X - 44, 124], [X, 116], [X + 44, 126], [X + 50, 150]], TC.soluk, 0.6); kalem(ctx, [[X, 150], [X - 14, 200], [X + 8, 220], [X, Y]], TC.konum, 5); if (o.hazir) tutamak(ctx, X, 134, o.nefes, TC.hiz); etiket(ctx, nb(y.q, "km"), X + 24, 262, TC.hiz, "leading"); const D = 80 * KM(s) * k; if (k > 0 && k < 1) for (let i = 0; i < 3; i++) { const x = X - D + 12 * i; if (x > 74 && x < X) kalem(ctx, Array.from({ length: 9 }, (_, j) => { const a = -0.6 + 0.15 * j; return [x + 40 * (1 - Math.cos(a)), 262 + 40 * Math.sin(a)]; }), alfaRenk(TC.kuvvet, 0.9 - 0.25 * i), 3); } if (k > 0) etiket(ctx, `*t* = ${nb(s.t * k, "s", 1)}`, 60, 84, TC.kuvvet, "leading"); return [70 + 80 * KM(s), 240]; },
+      okuma: (y, b) => [{ ad: "Gecikme", deger: `${y.s.t}`, birim: "s" }, { ad: "Tahminin", deger: say(y.q), birim: "km" }, { ad: "Uzaklık", deger: b ? say(KM(y.s)) : "?", birim: "km" }] },
+  ],
+});

@@ -1,0 +1,13 @@
+// `darkRoom` (9. sınıf Fizik Bilimine Yön Verenler: karanlık oda; web'e özel, 2026-12-24).
+import { TC, saydam, evre, kalem, ok, disk, sinirla, alfaRenk, olcuYatay, olcuDusey } from "../anim/teknikCizim.js";
+import { arka, yazi } from "./_manyetikKuvvet.js";
+import { kutucuk, dolu, cember, insan } from "./_enerjiMavi.js";
+import { grafik, ond } from "./_yol.js";
+import { m, satir, toprak } from "./_guvenlik.js";
+import { PI2, egri, sinus, can, tavan, sarkac, yay, halkalar, kutle } from "./_dalga.js";
+import { resim, RENKLER } from "./_bilim.js";
+export const fazlar = [{ name: "isin", duration: 8 }, { name: "yukari", duration: 8 }, { name: "delik", duration: 8 }];
+export function ciz(ctx, w, h, kare, b, ortam) {
+  const f = kare.faz, p = kare.oynayanIlerleme, e = (x, y) => evre(p, x, y); arka(ctx, w, h, kare, ortam);
+  const X0 = 60, D = 220, P1 = 330, Y = 180, U = f === "yukari", K = f === "delik", h1 = U ? 60 * Math.sin(PI2 * p) : 60, or = (P1 - D) / (D - X0), a = K ? 3 + 13 * sinirla(p / 0.7) : 3; kutucuk(ctx, D, 74, P1 - D, 212, TC.alt, 0.7, 3); kalem(ctx, [[D, Y - a], [D, Y + a]], TC.konum, 5); kalem(ctx, [[P1, 78], [P1, 282]], TC.soluk, 6); if (U) { disk(ctx, X0, Y - h1, 11, TC.konum); const y = Y + h1 * or; kalem(ctx, [[X0, Y - h1], [P1, y]], TC.konum, 2.6); disk(ctx, P1, y, 7, TC.konum); m(ctx, 1, "fener", X0, Y - h1 - 28, TC.konum, "center", 16); } else { ok(ctx, X0, Y + 60, X0, Y - 60, TC.kuvvet, 5); m(ctx, 1, "cisim", X0, 270, TC.kuvvet, "center", 16); const q = K ? 1 : sinirla(p / 0.45); for (const s of [1, -1]) { for (const z of K ? [-1, 1] : [0]) { const y0 = Y - 60 * s, yd = Y + a * z, y1 = yd + (yd - y0) * or, xx = X0 + (P1 - X0) * q, yy = xx <= D ? y0 + (yd - y0) * (xx - X0) / (D - X0) : yd + (y1 - yd) * (xx - D) / (P1 - D); kalem(ctx, xx <= D ? [[X0, y0], [xx, yy]] : [[X0, y0], [D, yd], [xx, yy]], s > 0 ? TC.konum : TC.hiz, 2.2); } } if (q >= 1) { const b1 = a * (1 + or); if (K) for (const s of [-1, 1]) kalem(ctx, [[P1 - 4, Y + 60 * or * s - b1], [P1 - 4, Y + 60 * or * s + b1]], alfaRenk(TC.kuvvet, 0.5), 9); ok(ctx, P1 - 6, Y - 60 * or, P1 - 6, Y + 60 * or, alfaRenk(TC.kuvvet, K ? 0.5 : 1), 4); } } m(ctx, 1, "karanlık kutu", (D + P1) / 2, 308, TC.soluk, "center", 16); satir(ctx, e, U ? [["Fener yukarı çıkınca", 0, 0], ["perdedeki leke aşağı", TC.konum, 1.6], ["iner.", TC.konum, 1.6], ["Çünkü ışık doğrular", TC.hiz, 4], ["boyunca yayılır.", TC.hiz, 4]] : K ? [["Delik büyürse her", 0, 0], ["noktadan geniş bir", 0, 0], ["ışık demeti girer.", 0, 0], ["Görüntü parlaklaşır", TC.konum, 3.4], ["ama bulanıklaşır.", TC.konum, 3.4]] : [["Üstten gelen ışık", TC.konum, 0], ["perdenin altına,", TC.konum, 0], ["alttan gelen üstüne", TC.hiz, 2], ["düşer.", TC.hiz, 2], ["Görüntü terstir.", TC.kuvvet, 5]], 372, 100);
+}

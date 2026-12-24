@@ -40,66 +40,66 @@
   "g9-fizik-bilimi-fizik-bilimi": [
     {
       "alt": "disiplinler",
-      "ad": "Fizik ve öteki disiplinler",
+      "ad": "Fizik ve öteki bilimler",
       "ilkSlayt": 0,
-      "sonSlayt": 7
+      "sonSlayt": 3
     },
     {
       "alt": "tanim",
-      "ad": "Tanım, ölçüm ve matematik",
-      "ilkSlayt": 8,
-      "sonSlayt": 12
+      "ad": "Tanım ve ölçüm",
+      "ilkSlayt": 4,
+      "sonSlayt": 6
     },
     {
       "alt": "ornekler",
-      "ad": "Yarasa örneği ve genelleme",
-      "ilkSlayt": 13,
-      "sonSlayt": 16
+      "ad": "Yarasa, büyüklükler ve oyun",
+      "ilkSlayt": 7,
+      "sonSlayt": 10
     }
   ],
   "g9-fizik-bilimi-fizik-biliminin-alt-dallari": [
     {
       "alt": "yildirim",
-      "ad": "Yıldırım ve alt dallar",
+      "ad": "Yıldırımda neler olur?",
       "ilkSlayt": 0,
-      "sonSlayt": 3
+      "sonSlayt": 2
     },
     {
       "alt": "dallar",
-      "ad": "Alt dallar ve çalışma alanları",
-      "ilkSlayt": 4,
-      "sonSlayt": 8
+      "ad": "Sekiz alt dal",
+      "ilkSlayt": 3,
+      "sonSlayt": 5
     },
     {
       "alt": "simulasyon",
-      "ad": "Kızak simülasyonu",
-      "ilkSlayt": 9,
-      "sonSlayt": 11
+      "ad": "Bir olay, iki dal",
+      "ilkSlayt": 6,
+      "sonSlayt": 6
     },
     {
       "alt": "teknoloji",
-      "ad": "Örnekler ve teknoloji",
-      "ilkSlayt": 12,
-      "sonSlayt": 16
+      "ad": "Teknoloji ve oyun",
+      "ilkSlayt": 7,
+      "sonSlayt": 10
     }
   ],
   "g9-fizik-bilimi-fizik-bilimine-yon-verenler": [
     {
       "alt": "bilim-insani",
-      "ad": "Bilim insanı ve zaman şeridi",
+      "ad": "Zaman şeridi",
       "ilkSlayt": 0,
-      "sonSlayt": 2
+      "sonSlayt": 1
     },
     {
       "alt": "ibnulheysem",
       "ad": "İbnülheysem ve Hazini",
-      "ilkSlayt": 3,
-      "sonSlayt": 6
+      "ilkSlayt": 2,
+      "sonSlayt": 5
     },
     {
       "alt": "galileo-newton",
       "ad": "Galileo ve Newton",
-      "ilkSlayt": 7,
+      "ilkSlayt": 6,
       "sonSlayt": 10
     },
     {
@@ -110,9 +110,9 @@
     },
     {
       "alt": "cikarim",
-      "ad": "Çıkarım ve kanıt",
+      "ad": "Ortak nokta ve oyun",
       "ilkSlayt": 15,
-      "sonSlayt": 20
+      "sonSlayt": 17
     }
   ],
   "g9-fizik-bilimi-fizik-bilimi-ile-ilgili-kariyer": [
@@ -120,37 +120,19 @@
       "alt": "kurumlar",
       "ad": "Kurumlar",
       "ilkSlayt": 0,
-      "sonSlayt": 8
+      "sonSlayt": 7
     },
     {
       "alt": "meslekler",
-      "ad": "Meslekler ve yol haritası",
-      "ilkSlayt": 9,
-      "sonSlayt": 10
+      "ad": "Meslekler",
+      "ilkSlayt": 8,
+      "sonSlayt": 11
     },
     {
       "alt": "kaynak",
-      "ad": "Kaynak güvenilirliği",
-      "ilkSlayt": 11,
-      "sonSlayt": 12
-    },
-    {
-      "alt": "meslekler",
-      "ad": "Meslekler ve yol haritası",
-      "ilkSlayt": 13,
-      "sonSlayt": 13
-    },
-    {
-      "alt": "kaynak",
-      "ad": "Kaynak güvenilirliği",
-      "ilkSlayt": 14,
+      "ad": "Güvenilir kaynak ve oyun",
+      "ilkSlayt": 12,
       "sonSlayt": 14
-    },
-    {
-      "alt": "kurumlar",
-      "ad": "Kurumlar",
-      "ilkSlayt": 15,
-      "sonSlayt": 16
     }
   ],
   "g9-kuvvet-ve-hareket-temel-ve-turetilmis-nicelikler": [

@@ -27,23 +27,12 @@
     },
     {
       "type": "steps",
-      "title": "Bugün yaşasalardı nerede çalışırlardı?",
-      "lead": "Üç bilim insanı bugün yaşasaydı hangi kurumda, hangi meslekte çalışabilirdi? Önce tahmin edin.",
+      "title": "Bugün yaşasalardı",
       "steps": [
-        "**Cezeri (12.–13. yüzyıl):** Su gücüyle çalışan otomatik makineler ve saatler tasarladı; 1206'da kitabında anlattı.",
-        "**Nikola Tesla (1856–1943):** Alternatif akımla çalışan motorlar ve elektrik iletim sistemleri üzerinde çalıştı.",
-        "**Marie Curie (1867–1934):** Radyoaktifliği inceledi; eşi Pierre Curie ile polonyum ve radyumu keşfetti, iki Nobel aldı.",
-        "**Tahmininiz:** Hangi kurum? Hangi meslek? Hangi alt dal? Gerekçenizi söyleyin."
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Olası yanıtlar",
-      "steps": [
-        "**Cezeri:** Makine, mekatronik ya da robotik mühendisi olabilirdi; otomatik sistemler geliştiren bir kurumda çalışabilirdi.",
-        "**Tesla:** Elektrik-elektronik mühendisi olabilirdi; ASELSAN gibi elektronik ve haberleşme sistemleri geliştiren bir kurumda.",
-        "**Marie Curie:** Nükleer fizikçi ya da medikal fizikçi olabilirdi; TENMAK ya da CERN gibi araştırma kurumlarında.",
-        "**Ortak nokta:** Üçü de fizik bilgisini merak ettikleri bir soruna uyguladı; meslekler değişse de bu tutum değişmez."
+        "**Cezeri (12.–13. yüzyıl):** Su gücüyle çalışan otomatik makineler tasarladı. Bugün mekatronik ya da robotik mühendisi olabilirdi.",
+        "**Nikola Tesla (1856–1943):** Alternatif akımlı motorlar üzerinde çalıştı. Bugün elektrik-elektronik mühendisi olabilirdi.",
+        "**Marie Curie (1867–1934):** Radyoaktifliği inceledi, iki Nobel aldı. Bugün nükleer fizikçi ya da medikal fizikçi olabilirdi.",
+        "**Ortak nokta:** Üçü de fizik bilgisini merak ettikleri bir soruna uyguladı."
       ]
     },
     {
@@ -59,6 +48,17 @@
     },
     {
       "type": "steps",
+      "title": "HAVELSAN ve ROKETSAN",
+      "enrichment": true,
+      "steps": [
+        "**HAVELSAN:** Yazılım, simülatör ve bilişim sistemleri geliştirir.",
+        "**ROKETSAN:** Roket sistemleri geliştirir.",
+        "**Simülatör:** Uçuşu fizik yasalarıyla hesaplar; pilot adayları yerde, güvenle alıştırma yapar.",
+        "**Roket:** Yolu mekanikle, motoru termodinamikle açıklanır."
+      ]
+    },
+    {
+      "type": "steps",
       "title": "Dünyadaki kurumlar",
       "steps": [
         "**CERN** (Avrupa Nükleer Araştırma Merkezi): Hızlandırıcılarla temel parçacıkları araştıran bir bilimsel araştırma merkezi.",
@@ -69,33 +69,41 @@
     },
     {
       "type": "imageText",
-      "title": "Okuyalım: CERN'de kimler çalışır?",
+      "title": "CERN'de kimler çalışır?",
       "image": "g9-fizik-bilimi-dedektor.jpg",
-      "body": "CERN'deki hızlandırıcılarda parçacıklar ışık hızına çok yakın hızlara çıkarılıp çarpıştırılır. Amaç maddenin temel yapı taşlarını anlamaktır.\n\nParçacıkları yönlendiren güçlü mıknatıslar elektromanyetizma, bu mıknatısları çok düşük sıcaklıklara soğutan sistemler termodinamik bilgisi ister.\n\nÇarpışmaları algılayan dedektörleri fizikçiler, mühendisler, teknisyenler ve yazılımcılar birlikte tasarlar, kurar ve çalıştırır."
+      "body": "CERN'deki hızlandırıcılarda parçacıklar ışık hızına çok yakın hızlara çıkarılıp çarpıştırılır. Amaç maddenin temel yapı taşlarını anlamaktır.\n\nParçacıkları yönlendiren güçlü mıknatıslar elektromanyetizma, soğutma sistemleri termodinamik bilgisi ister.\n\nDedektörleri fizikçiler, mühendisler, teknisyenler ve yazılımcılar birlikte kurar."
     },
     {
       "type": "steps",
-      "title": "Merak ettiklerimiz: soru soralım",
-      "steps": [
-        "**İş:** Bu kurumda fizikçiler bir gün boyunca ne yapar?",
-        "**Alt dal:** Kurumun çalışmaları fiziğin hangi alt dallarından yararlanır?",
-        "**Meslek:** Bu kurumda hangi meslekten kişiler birlikte çalışır?",
-        "**Yol:** Bu mesleklere hangi lise dersleri ve üniversite bölümleri hazırlar?",
-        "**Etki:** Kurumun çalışmaları günlük hayatımıza nasıl yansıyor?",
-        "**Senin sorun:** Aklına gelen bir soruyu yaz; “neden” ve “nasıl” ile başlayan sorular daha çok şey öğretir."
-      ]
-    },
-    {
-      "type": "formula",
       "title": "Kurumdan mesleğe",
-      "formula": "Kurum → çalışma alanı → alt dal → meslek",
-      "notes": [
-        "TENMAK → nükleer teknoloji ve enerji → nükleer fizik → nükleer enerji mühendisi, fizikçi",
-        "MTA → maden ve jeotermal kaynak arama → elektromanyetizma, termodinamik → jeofizik mühendisi",
-        "ASELSAN → radar ve haberleşme → elektromanyetizma → elektrik-elektronik mühendisi",
-        "TUA, ESA, NASA → uydu ve roket → mekanik, termodinamik → uzay mühendisi",
-        "Bir meslek birçok alt daldan yararlanır; bir alt dal da birçok meslekte kullanılır."
-      ]
+      "steps": [
+        "TENMAK: nükleer teknolojiden nükleer enerji mühendisliğine.",
+        "MTA: yer altı aramalarından jeofizik mühendisliğine.",
+        "ASELSAN: radardan elektrik-elektronik mühendisliğine.",
+        "TUA, ESA, NASA: uydulardan uzay mühendisliğine."
+      ],
+      "webScene": {
+        "scene": "careerChain",
+        "beats": [
+          {
+            "phase": "tenmak",
+            "caption": "TENMAK: nükleer teknolojiden nükleer enerji mühendisliğine."
+          },
+          {
+            "phase": "mta",
+            "caption": "MTA: yer altı aramalarından jeofizik mühendisliğine."
+          },
+          {
+            "phase": "aselsan",
+            "caption": "ASELSAN: radardan elektrik-elektronik mühendisliğine."
+          },
+          {
+            "phase": "tua",
+            "caption": "TUA, ESA, NASA: uydulardan uzay mühendisliğine."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
@@ -123,6 +131,72 @@
     },
     {
       "type": "steps",
+      "title": "Hastanede fizik",
+      "steps": [
+        "MR cihazı mıknatıs ve radyo dalgasıyla görüntü alır.",
+        "Göz muayenesinde ışığın kırılması ölçülür.",
+        "Işın tedavisinde doz dikkatle hesaplanır."
+      ],
+      "webScene": {
+        "scene": "hospitalPhysics",
+        "beats": [
+          {
+            "phase": "mr",
+            "caption": "MR cihazı mıknatıs ve radyo dalgasıyla görüntü alır."
+          },
+          {
+            "phase": "goz",
+            "caption": "Göz muayenesinde ışığın kırılması ölçülür."
+          },
+          {
+            "phase": "isin",
+            "caption": "Işın tedavisinde doz dikkatle hesaplanır."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Bir uydunun ekibi",
+      "steps": [
+        "Uydu bir ekip işidir: önce tasarlanır.",
+        "Roket uyduyu yörüngeye taşır.",
+        "Yörünge, fizik ve matematikle hesaplanır.",
+        "Kamera Dünya'nın görüntüsünü alır.",
+        "Veri radyo dalgalarıyla yere iner."
+      ],
+      "webScene": {
+        "scene": "satelliteTeam",
+        "beats": [
+          {
+            "phase": "tasarim",
+            "caption": "Uydu bir ekip işidir: önce tasarlanır."
+          },
+          {
+            "phase": "firlatma",
+            "caption": "Roket uyduyu yörüngeye taşır."
+          },
+          {
+            "phase": "yorunge",
+            "caption": "Yörünge, fizik ve matematikle hesaplanır."
+          },
+          {
+            "phase": "goruntu",
+            "caption": "Kamera Dünya'nın görüntüsünü alır."
+          },
+          {
+            "phase": "haber",
+            "caption": "Veri radyo dalgalarıyla yere iner."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
       "title": "Bilgi doğru mu? Kaynağı sınayalım",
       "steps": [
         "**Yazar:** Yazarı ya da kurumu belli mi? Konuda uzman mı?",
@@ -135,81 +209,17 @@
     },
     {
       "type": "steps",
-      "title": "Etkinlik: kurum araştırması",
+      "title": "Oyun: ekibi kur",
+      "lead": "İşi oku, doğru kişiyi ya da kurumu seç.",
       "steps": [
-        "**Grup kurun:** Her grup farklı bir kurum seçer: ASELSAN, MTA, TENMAK, TUA, TÜBİTAK, CERN, ESA ya da NASA.",
-        "**Soru belirleyin:** Kurumla ilgili merak ettiğiniz üç dört soruyu yazın.",
-        "**Araştırın:** Güvenilir kaynaklardan yanıt arayın; her notun yanına kaynağını yazın.",
-        "**Sunun:** Bulgularınızı bilgi görseli, afiş ya da poster olarak sınıfa sunun.",
-        "**Öz değerlendirin:** Araştırma ve sunum sürecinizi değerlendirin; neyi geliştireceğinizi yazın.",
-        "**Beklenen sonuç:** Kurumdaki mesleklerin fizikten nasıl yararlandığına dair kendi cümlelerinizle bir çıkarım."
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Kurumdan mesleğe: kariyer yol haritası",
-      "steps": [
-        "TENMAK: nükleer teknoloji ve enerji → nükleer fizik → nükleer enerji mühendisi, fizikçi.",
-        "MTA: maden ve jeotermal arama → elektromanyetizma, termodinamik → jeofizik mühendisi.",
-        "ASELSAN: radar ve haberleşme → elektromanyetizma → elektrik-elektronik mühendisi.",
-        "TUA, ESA, NASA: uydu ve roket → mekanik, termodinamik → uzay mühendisi.",
-        "Bir meslek birçok alt daldan yararlanır; bir alt dal birçok meslekte kullanılır.",
-        "Yol: merak; lise (fizik, matematik, kulüp, proje); üniversite; deneyim (staj, yarışma); meslek."
+        "**Kimi çağıralım?** İşe uygun mesleği seçin.",
+        "**Hangi kurum?** Çalışmayı kurumuyla eşleştirin.",
+        "**Yer altını dinle** (ek bilgi): jeofizik mühendisi gibi derinliği bulun."
       ],
-      "webScene": {
-        "scene": "careerMap",
-        "beats": [
-          {
-            "phase": "tenmak",
-            "caption": "TENMAK: nükleer teknoloji ve enerji → nükleer fizik → nükleer enerji mühendisi, fizikçi."
-          },
-          {
-            "phase": "mta",
-            "caption": "MTA: maden ve jeotermal arama → elektromanyetizma, termodinamik → jeofizik mühendisi."
-          },
-          {
-            "phase": "aselsan",
-            "caption": "ASELSAN: radar ve haberleşme → elektromanyetizma → elektrik-elektronik mühendisi."
-          },
-          {
-            "phase": "space",
-            "caption": "TUA, ESA, NASA: uydu ve roket → mekanik, termodinamik → uzay mühendisi."
-          },
-          {
-            "phase": "overlap",
-            "caption": "Bir meslek birçok alt daldan yararlanır; bir alt dal birçok meslekte kullanılır."
-          },
-          {
-            "phase": "roadmap",
-            "caption": "Yol: merak; lise (fizik, matematik, kulüp, proje); üniversite; deneyim (staj, yarışma); meslek."
-          }
-        ],
+      "webSim": {
+        "simulation": "careerGame",
         "start": {}
       }
-    },
-    {
-      "type": "steps",
-      "title": "Örnek: duyduğun bilgiyi sına",
-      "lead": "Sarp bir videoda “CERN gibi araştırma merkezlerinde yalnızca fizikçiler çalışır.” sözünü duyuyor. Videoda kaynak gösterilmemiş. Sarp bu bilgiyi nasıl değerlendirmeli?",
-      "steps": [
-        "Kaynak yok, söyleyenin uzmanlığı belli değil: bilgi doğrulanmadan kabul edilmez.",
-        "Birinci el kaynağa bakılır: kurumun kendi sitesindeki araştırma ve kariyer tanıtımları.",
-        "Hızlandırıcıları ve dedektörleri mühendisler, teknisyenler ve yazılımcılar da kurar ve çalıştırır.",
-        "Sonuç: Bilgi yanlış. Fizikle ilişkili kurumlarda birçok meslek birlikte çalışır; not, kaynağıyla yazılır."
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Etkinlik: HAVELSAN ve ROKETSAN broşürü",
-      "enrichment": true,
-      "steps": [
-        "**Kurumlar:** HAVELSAN yazılım, simülatör ve bilişim sistemleri; ROKETSAN roket ve füze sistemleri geliştirir.",
-        "**Fizik bağı:** Simülatör uçuşu fizik yasalarıyla hesaplar; roketin yolu mekanik, motoru termodinamikle açıklanır.",
-        "**Broşür:** Kurumların fizikle ilişkili çalışmalarını ve bu işlerdeki meslekleri anlatan bir broşür hazırlayın.",
-        "**Paylaşım:** Broşürü öğretmeninizle birlikte ilgili kurumla paylaşabilirsiniz.",
-        "**Koşullar tablosu:** Benzer bir kurumda çalışmak için gereken eğitim, beceri ve deneyimi tabloya yazıp panoda paylaşın.",
-        "**Kaynak:** Bilgileri resmî sitelerden alın; kaynağı ve tarihi yazın, koşullar zamanla değişebilir."
-      ]
     },
     {
       "type": "summary",

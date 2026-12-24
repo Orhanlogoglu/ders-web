@@ -13,50 +13,29 @@
       "type": "steps",
       "title": "Bir yıldırımda neler oluyor?",
       "steps": [
-        "Bulutta biriken elektrik yükleri bir anda yere doğru boşalır.",
-        "Yıldırımın geçtiği kanaldaki hava çok ısınır ve hızla genişler.",
-        "Isınan hava, yüklü parçacıklardan oluşan plazma hâline geçer.",
-        "Kanaldaki atomlar ışık yayar; gökyüzü aydınlanır.",
-        "Bu olayların hepsi aynı türden mi? Her birini fiziğin hangi bilgisiyle açıklarız?"
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Yıldırımın evreleri ve alt dalları",
-      "steps": [
-        "Bulutun altı eksi (mavi), yer artı (kırmızı) yüklenir.",
-        "Yükler bulutla yer arasında boşalır: yıldırım kanalı oluşur.",
-        "Kanaldaki hava çok ısınır ve hızla genişler.",
-        "Isınan hava plazma olur: artı iyonlar ve serbest elektronlar.",
-        "Atomlar ışık yayar; gökyüzü aydınlanır. Işık anında görülür.",
-        "Ses çok daha yavaş yayılır: önce şimşek, sonra gök gürültüsü."
+        "Bulutta ve yerde zıt yükler birikir.",
+        "Yük, bulutla yer arasında bir anda boşalır.",
+        "Hava ısınıp genişler, plazma olur ve parlar.",
+        "Önce şimşek görülür, sonra gök gürültüsü duyulur."
       ],
       "webScene": {
-        "scene": "lightningStages",
+        "scene": "lightningStory",
         "beats": [
           {
-            "phase": "charge",
-            "caption": "Bulutun altı eksi (mavi), yer artı (kırmızı) yüklenir."
+            "phase": "yuk",
+            "caption": "Bulutta ve yerde zıt yükler birikir."
           },
           {
-            "phase": "strike",
-            "caption": "Yükler bulutla yer arasında boşalır: yıldırım kanalı oluşur."
+            "phase": "bosalma",
+            "caption": "Yük, bulutla yer arasında bir anda boşalır."
           },
           {
-            "phase": "heat",
-            "caption": "Kanaldaki hava çok ısınır ve hızla genişler."
+            "phase": "plazma",
+            "caption": "Hava ısınıp genişler, plazma olur ve parlar."
           },
           {
-            "phase": "plasma",
-            "caption": "Isınan hava plazma olur: artı iyonlar ve serbest elektronlar."
-          },
-          {
-            "phase": "light",
-            "caption": "Atomlar ışık yayar; gökyüzü aydınlanır. Işık anında görülür."
-          },
-          {
-            "phase": "sound",
-            "caption": "Ses çok daha yavaş yayılır: önce şimşek, sonra gök gürültüsü."
+            "phase": "ses",
+            "caption": "Önce şimşek görülür, sonra gök gürültüsü duyulur."
           }
         ],
         "start": {}
@@ -76,150 +55,154 @@
     },
     {
       "type": "steps",
-      "title": "Etkinlik: görselleri yorumlayalım",
+      "title": "Alt dallar: gözle gördüğümüz olaylar",
       "steps": [
-        "**İnceleyin:** Gruplar 1–16 numaralı görselleri inceler: Görselde hangi olgu ya da olay var?",
-        "**Ayırt edin:** Olayı ötekilerden ayıran özellik ne? Hareket mi, ısı mı, ışık mı, elektrik mi, atom mu?",
-        "**Örnek verin:** Her görsel için günlük hayattan benzer bir olay söyleyin.",
-        "**Eşleştirin:** 1–8 bir slaytta, 9–16 sonrakinde. Her görselin eşini bulun; görselleri kart olarak basıp dağıtabilirsiniz.",
-        "**Gerekçelendirin:** Gruplandırmanızı “çünkü” ile açıklayın; gruplar ayrılıp birleşerek karşılaştırsın.",
-        "**Beklenen sonuç:** Sekiz ikili grup oluşur; her grup bir alt dalın ayırt edici özelliğini gösterir."
-      ]
-    },
-    {
-      "type": "imageText",
-      "title": "Görseller 1–8 (9–16 sonraki slaytta)",
-      "image": "g9-fizik-bilimi-alt-dallar-1.png",
-      "body": ""
-    },
-    {
-      "type": "imageText",
-      "title": "Görseller 9–16 (1–8 önceki slaytta)",
-      "image": "g9-fizik-bilimi-alt-dallar-2.png",
-      "body": ""
-    },
-    {
-      "type": "steps",
-      "title": "Alt dallar ve çalışma alanları",
-      "steps": [
-        "Fizik tek bir bilim; olayları inceledikleri alana göre sekiz alt dala ayrılır.",
-        "Mekanik: kuvvet, hareket ve denge. Rampadan inen top bu alanda incelenir.",
-        "Elektromanyetizma: elektrik yükü, akım ve mıknatıs. Pilli ampul ve pusula.",
-        "Termodinamik: ısı ve sıcaklık. Kaynayan su ve eriyen buz.",
-        "Optik: ışık ve görme. Prizma beyaz ışığı renklerine ayırır.",
-        "Katı hâl fiziği: katıların yapısı ve yarı iletkenler. Kristal kafes ve çip.",
-        "Atom fiziği: elektronlar düzey değiştirirken ışık soğurur ve yayar.",
-        "Nükleer fizik: çekirdeğin yapısı ve çekirdek tepkimeleri. Çekirdek bölünmesi.",
-        "Yüksek enerji ve plazma fiziği: parçacıklar ve iyonlaşmış gaz. Yıldırım."
+        "Mekanik: kuvvet, hareket ve denge.",
+        "Elektromanyetizma: elektrik yükü, akım ve mıknatıs.",
+        "Termodinamik: ısı, sıcaklık ve enerji dönüşümü.",
+        "Optik: ışık ve görme."
       ],
       "webScene": {
-        "scene": "physicsBranches",
+        "scene": "branchesOne",
         "beats": [
           {
-            "phase": "hub",
-            "caption": "Fizik tek bir bilim; olayları inceledikleri alana göre sekiz alt dala ayrılır."
+            "phase": "mekanik",
+            "caption": "Mekanik: kuvvet, hareket ve denge."
           },
           {
-            "phase": "mechanics",
-            "caption": "Mekanik: kuvvet, hareket ve denge. Rampadan inen top bu alanda incelenir."
+            "phase": "elektro",
+            "caption": "Elektromanyetizma: elektrik yükü, akım ve mıknatıs."
           },
           {
-            "phase": "electromagnetism",
-            "caption": "Elektromanyetizma: elektrik yükü, akım ve mıknatıs. Pilli ampul ve pusula."
+            "phase": "termo",
+            "caption": "Termodinamik: ısı, sıcaklık ve enerji dönüşümü."
           },
           {
-            "phase": "thermodynamics",
-            "caption": "Termodinamik: ısı ve sıcaklık. Kaynayan su ve eriyen buz."
-          },
-          {
-            "phase": "optics",
-            "caption": "Optik: ışık ve görme. Prizma beyaz ışığı renklerine ayırır."
-          },
-          {
-            "phase": "solidState",
-            "caption": "Katı hâl fiziği: katıların yapısı ve yarı iletkenler. Kristal kafes ve çip."
-          },
-          {
-            "phase": "atomic",
-            "caption": "Atom fiziği: elektronlar düzey değiştirirken ışık soğurur ve yayar."
-          },
-          {
-            "phase": "nuclear",
-            "caption": "Nükleer fizik: çekirdeğin yapısı ve çekirdek tepkimeleri. Çekirdek bölünmesi."
-          },
-          {
-            "phase": "plasma",
-            "caption": "Yüksek enerji ve plazma fiziği: parçacıklar ve iyonlaşmış gaz. Yıldırım."
+            "phase": "optik",
+            "caption": "Optik: ışık ve görme."
           }
         ],
         "start": {}
       }
     },
     {
-      "type": "formula",
-      "title": "İlişki: bir cihaz, birçok alt dal",
-      "formula": "Bir olay ya da cihaz → birden çok alt dal",
-      "notes": [
-        "Telefonun kamerasındaki mercekler ışığı kırarak görüntü oluşturur: optik.",
-        "İşlemci çipi yarı iletken katılardan yapılır: katı hâl fiziği.",
-        "Anten, radyo dalgalarıyla haberleşir: elektromanyetizma.",
-        "Hareket algılayıcısı telefonun eğilip sallandığını ölçer: mekanik.",
-        "Sınıflandırırken olayın hangi yönüne baktığımızı söyleriz: ışık mı, katı yapı mı, elektrik mi, hareket mi?"
-      ]
-    },
-    {
       "type": "steps",
-      "title": "Simülasyonda neye bakacağız?",
+      "title": "Alt dallar: maddenin içi",
       "steps": [
-        "**Düzenek:** Çanak biçimli pistte kayan kızak. Bırakma yüksekliğini seçin; sürtünmeyi açıp kapatın.",
-        "**Yalnızca gözlem:** Ekrandaki sayılar, çubuklar ve tablo ileriki konularda işlenir; bu derste hesap yapmıyoruz.",
-        "**Gözleyin:** Kızağın hızı ve yüksekliği nasıl değişiyor? Sürtünme açılınca ne oluyor?",
-        "**Sorumuz:** Kızağın hareketi ve ısınması fiziğin hangi alt dalının konusu?"
-      ]
-    },
-    {
-      "type": "simulation",
-      "title": "Simülasyon: kızakta hangi alt dallar var?",
-      "simulation": "energyConservation",
-      "webSim": {
-        "simulation": "energyConservation",
-        "start": {
-          "subBranchLabels": true
-        }
+        "Katı hâl fiziği: katıların yapısı ve yarı iletkenler.",
+        "Atom fiziği: elektronlar düzey değiştirince ışık yayılır.",
+        "Nükleer fizik: çekirdeğin yapısı ve tepkimeleri.",
+        "Yüksek enerji ve plazma fiziği: temel parçacıklar ve iyonlaşmış gaz."
+      ],
+      "webScene": {
+        "scene": "branchesTwo",
+        "beats": [
+          {
+            "phase": "kati",
+            "caption": "Katı hâl fiziği: katıların yapısı ve yarı iletkenler."
+          },
+          {
+            "phase": "atom",
+            "caption": "Atom fiziği: elektronlar düzey değiştirince ışık yayılır."
+          },
+          {
+            "phase": "nukleer",
+            "caption": "Nükleer fizik: çekirdeğin yapısı ve tepkimeleri."
+          },
+          {
+            "phase": "yuksek",
+            "caption": "Yüksek enerji ve plazma fiziği: temel parçacıklar ve iyonlaşmış gaz."
+          }
+        ],
+        "start": {}
       }
     },
     {
       "type": "steps",
-      "title": "Simülasyonu yorumlayalım",
+      "title": "Maddenin içine yolculuk",
       "steps": [
-        "**Kızak giderken:** Hızı ve yüksekliği sürekli değişir; kuvvet ve hareket mekaniğin konusudur.",
-        "**Sürtünme açılınca:** Kızak her gidiş gelişte daha az yükselir ve sonunda durur; enerji ısıya dönüşür: termodinamik.",
-        "**Sonuç:** Aynı düzenekte iki alt dal birlikte çalışır; olayın hangi yönüne baktığımız alt dalı belirler."
-      ]
+        "Kristalde atomlar düzenli dizilir.",
+        "Atomun kütlesinin neredeyse tamamı çekirdeğindedir.",
+        "Çekirdek, atomdan on binlerce kat küçüktür.",
+        "Proton da kuarklardan oluşur."
+      ],
+      "webScene": {
+        "scene": "insideMatter",
+        "beats": [
+          {
+            "phase": "kati",
+            "caption": "Kristalde atomlar düzenli dizilir."
+          },
+          {
+            "phase": "atom",
+            "caption": "Atomun kütlesinin neredeyse tamamı çekirdeğindedir."
+          },
+          {
+            "phase": "cekirdek",
+            "caption": "Çekirdek, atomdan on binlerce kat küçüktür."
+          },
+          {
+            "phase": "kuark",
+            "caption": "Proton da kuarklardan oluşur."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
     },
     {
       "type": "steps",
-      "title": "Örnek: gece bisiklet yolculuğu",
-      "lead": "Ali gece bisiklet sürüyor: pedal çevirdikçe tekerlek dönüyor, tekerleğe bağlı dinamo lambayı yakıyor, fren yapınca balatalar ısınıyor, arkadaki reflektör arabaların farlarını geri yansıtıyor. Her olay hangi alt dala girer?",
+      "title": "Kızakta iki alt dal",
       "steps": [
-        "Pedal ve tekerleğin dönmesi kuvvet ve hareketle ilgilidir: mekanik.",
-        "Dinamoda dönen mıknatıs akım oluşturur, lamba yanar: elektromanyetizma.",
-        "Fren balatası sürtünmeyle ısınır: termodinamik.",
-        "Reflektör ışığı geldiği yöne geri yansıtır: optik.",
-        "Bir araçta birçok alt dal bir arada bulunur; her olay kendi çalışma alanına göre ayrılır."
-      ]
+        "Kızağın hareketi mekaniğin konusudur.",
+        "Sürtünmeyle ısınma termodinamiğin konusudur."
+      ],
+      "webScene": {
+        "scene": "sledBranches",
+        "beats": [
+          {
+            "phase": "hareket",
+            "caption": "Kızağın hareketi mekaniğin konusudur."
+          },
+          {
+            "phase": "surtunme",
+            "caption": "Sürtünmeyle ısınma termodinamiğin konusudur."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
-      "title": "Örnek: maddenin içine bakan alt dallar",
-      "lead": "Lina dört kartı alt dallara ayıracak: (1) Tuzlu su ocağa taşınca alev sarıya boyanır. (2) Güneş, çekirdeklerin birleşmesiyle enerji üretir. (3) Ekrandaki LED'ler yarı iletken katılardan yapılır. (4) Hızlandırıcıda çarpışan protonlardan yeni parçacıklar çıkar.",
+      "title": "Bir telefonda dört alt dal",
       "steps": [
-        "Ayırt edici özellik: maddenin hangi düzeyine bakılıyor? Elektronlar mı, çekirdek mi, katı mı, temel parçacıklar mı?",
-        "Kart 1: Sodyum atomlarındaki elektronlar enerji düzeyleri arasında geçerken sarı ışık yayar: atom fiziği.",
-        "Kart 2: Çekirdeklerin birleşmesi bir çekirdek tepkimesidir: nükleer fizik.",
-        "Kart 3: Katıların yapısı ve yarı iletkenler: katı hâl fiziği.",
-        "Kart 4: Temel parçacıkların araştırılması: yüksek enerji ve plazma fiziği."
-      ]
+        "Kamera merceği: optik.",
+        "İşlemci çipi: katı hâl fiziği.",
+        "Anten: elektromanyetizma.",
+        "Hareket algılayıcı: mekanik."
+      ],
+      "webScene": {
+        "scene": "phoneInside",
+        "beats": [
+          {
+            "phase": "kamera",
+            "caption": "Kamera merceği: optik."
+          },
+          {
+            "phase": "cip",
+            "caption": "İşlemci çipi: katı hâl fiziği."
+          },
+          {
+            "phase": "anten",
+            "caption": "Anten: elektromanyetizma."
+          },
+          {
+            "phase": "algilayici",
+            "caption": "Hareket algılayıcı: mekanik."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
@@ -234,15 +217,17 @@
     },
     {
       "type": "steps",
-      "title": "Etkinlik: dijital afiş",
-      "enrichment": true,
+      "title": "Oyun: hangi alt dal?",
+      "lead": "Olayı ayıran özelliğe bak, seç.",
       "steps": [
-        "**Konu seçin:** Yapay zekâ, nanoteknoloji ya da mikroelektronikten birini seçin.",
-        "**Fizik bağı:** Uygulama hangi alt dallardan yararlanıyor? Gerekçesiyle yazın.",
-        "**Kaynak:** Bilgileri güvenilir kaynaklardan toplayın; kaynakları afişin altına yazın.",
-        "**Tasarım:** Başlık, bir görsel ya da şema, üç dört kısa bilgi ve merak uyandıran bir soru.",
-        "**Paylaşım:** Bilgi görseli, afiş ya da poster olarak dijital ortamda paylaşın."
-      ]
+        "**Büyük olaylar:** mekanikten optiğe.",
+        "**Maddenin içi:** atomdan parçacığa.",
+        "**Yıldırım ne kadar uzak?** (ek bilgi) Gök gürültüsünün gecikmesinden bulun."
+      ],
+      "webSim": {
+        "simulation": "branchGame",
+        "start": {}
+      }
     },
     {
       "type": "summary",
