@@ -11,17 +11,6 @@
     },
     {
       "type": "steps",
-      "title": "Dokunun ve hissedin",
-      "lead": "Sınıftaki metal bir masa ayağına, tahta sıraya, cama ve kumaş bir çantaya dokunun.",
-      "steps": [
-        "Hangisi daha soğuk geliyor? Sıralayın.",
-        "Bu cisimler saatlerdir aynı odada. Sıcaklıkları farklı mı, aynı mı?",
-        "Termometreyle ölçün: hepsi oda sıcaklığındadır (ısıl denge).",
-        "Öyleyse metal neden daha soğuk geliyor? Elimizden hangisine ısı daha hızlı geçiyor?"
-      ]
-    },
-    {
-      "type": "steps",
       "title": "Hatırlayalım: iletim ve ısıl denge",
       "recallFrom": [
         "g9-enerji-isi-aktarim-yollari",
@@ -31,17 +20,39 @@
         "İletimde ısı, madde akmadan tanecikten taneciğe çarpışmalarla aktarılır; maddesel ortam gerekir.",
         "Isı kendiliğinden yüksek sıcaklıktan düşük sıcaklığa aktarılır.",
         "Isıl dengedeki cisimlerin sıcaklıkları eşittir; net ısı akışı durur.",
-        "Aktarılan ısı *Q* ile gösterilir; birimi kalori (cal)."
+        "Aktarılan ısı *Q* ile gösterilir; birimi kalori (cal).",
+        "**Not:** 1 cal = 4,2 J"
       ]
     },
     {
       "type": "steps",
-      "title": "Mutfaktan deneyimler",
+      "title": "Metal neden soğuk gelir?",
+      "steps": [
+        "Aynı odadaki metal ile tahtanın sıcaklığı eşittir.",
+        "Metal ısıyı parmaktan daha hızlı alır."
+      ],
+      "webScene": {
+        "scene": "metalWood",
+        "beats": [
+          {
+            "phase": "olc",
+            "caption": "Aynı odadaki metal ile tahtanın sıcaklığı eşittir."
+          },
+          {
+            "phase": "dokun",
+            "caption": "Metal ısıyı parmaktan daha hızlı alır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Mutfaktan örnekler",
       "steps": [
         "**Tahta ve metal kaşık:** Aynı tencerede metal kaşığın sapı çabuk ısınır, tahta kaşığınki ılık kalır.",
         "**Tencere sapı:** Saplar çoğunlukla plastik ya da tahtadır; elimizi yakmaz.",
-        "**Fırın eldiveni:** Kalın kumaş ve içindeki hava ısıyı yavaş iletir.",
-        "**Paylaşın:** Siz ısının hızlı ya da yavaş iletildiği hangi olayları yaşadınız?"
+        "**Fırın eldiveni:** Kalın kumaş ve içindeki hava ısıyı yavaş iletir."
       ]
     },
     {
@@ -51,47 +62,31 @@
         "**Isı iletim hızı:** Birim zamanda iletilen ısı. Birimi cal/s.",
         "**İletken:** Isıyı hızlı ileten madde. Metaller iyi iletkendir.",
         "**Yalıtkan:** Isıyı yavaş ileten madde. Tahta, plastik, cam yünü, strafor, durgun hava.",
-        "**Isı yalıtımı:** Isı iletim hızını azaltarak ısı kaybını ya da kazancını yavaşlatmak."
+        "**Isı yalıtımı:** Isı iletim hızını azaltarak ısı kaybını ya da kazancını yavaşlatmak.",
+        "**Not:** 1 cal = 4,2 J"
       ]
-    },
-    {
-      "type": "animation",
-      "title": "Isı iletim maşası",
-      "scene": "conductionRods",
-      "beats": [
-        {
-          "phase": "setup",
-          "caption": "Alevle ısıtılan blok; çubukların ucunda mumla raptiye."
-        },
-        {
-          "phase": "heat",
-          "caption": "Isı çubuklarda soldan sağa ilerler; bakırda en hızlı."
-        },
-        {
-          "phase": "drop",
-          "caption": "Raptiye düşünce sayaç durur: önce bakır, sonra alüminyum."
-        },
-        {
-          "phase": "iron",
-          "caption": "Demirde 40 s sürdü; camın mumu erimedi, raptiye düşmedi."
-        },
-        {
-          "phase": "result",
-          "caption": "Isı iletim katsayısı büyük olan ısıyı daha hızlı iletir."
-        }
-      ],
-      "start": {}
     },
     {
       "type": "steps",
-      "title": "Deney: hangi çubuk ısıyı hızlı iletir?",
+      "title": "Isı iletim yarışı",
       "steps": [
-        "**Düzenek:** Aynı uzunluk ve kalınlıkta bakır, alüminyum, demir ve cam çubuklar; uçlarına mumla raptiye yapıştırılır.",
-        "**Değişkenler:** Bağımsız: çubuğun maddesi. Bağımlı: raptiyenin düşme süresi. Sabit: boy, kalınlık, alev.",
-        "**Beklenen sonuç:** Önce bakırdaki, sonra alüminyumdaki, sonra demirdeki raptiye düşer; camdaki düşmeyebilir.",
-        "**Yeni değişken:** Aynı maddeden kalın ve ince ya da uzun ve kısa çubuklarla deneyi yineleyin.",
-        "**Güvenlik:** Alevi öğretmen yaksın; çubuklar uzun süre sıcak kalır."
-      ]
+        "Önce bakırdaki, sonra alüminyumdaki, sonra demirdeki top düşer.",
+        "Isı iletim katsayısı büyük olan ısıyı hızlı iletir."
+      ],
+      "webScene": {
+        "scene": "rodRace",
+        "beats": [
+          {
+            "phase": "yaris",
+            "caption": "Önce bakırdaki, sonra alüminyumdaki, sonra demirdeki top düşer."
+          },
+          {
+            "phase": "sonuc",
+            "caption": "Isı iletim katsayısı büyük olan ısıyı hızlı iletir."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
@@ -112,13 +107,59 @@
         "*t*: süre (s)",
         "Birimi: cal/s",
         "Kesit alanı, sıcaklık farkı ve ısı iletim katsayısı büyürse hız artar.",
-        "Isının gittiği yol (boy ya da kalınlık) uzarsa hız azalır."
+        "Isının gittiği yol (boy ya da kalınlık) uzarsa hız azalır.",
+        "1 cal = 4,2 J"
       ]
     },
     {
-      "type": "simulation",
-      "title": "Simülasyon: ısı iletim hızı",
-      "simulation": "conductionRate"
+      "type": "steps",
+      "title": "Boyutlar ve sıcaklık farkı",
+      "steps": [
+        "Kesit alanı 2 katına çıkınca hız 2 katına çıkar.",
+        "Uzunluk 2 katına çıkınca hız yarıya iner.",
+        "Sıcaklık farkı 2 katına çıkınca hız 2 katına çıkar."
+      ],
+      "webScene": {
+        "scene": "rateFactors",
+        "beats": [
+          {
+            "phase": "alan",
+            "caption": "Kesit alanı 2 katına çıkınca hız 2 katına çıkar."
+          },
+          {
+            "phase": "uzunluk",
+            "caption": "Uzunluk 2 katına çıkınca hız yarıya iner."
+          },
+          {
+            "phase": "fark",
+            "caption": "Sıcaklık farkı 2 katına çıkınca hız 2 katına çıkar."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Dört etken, tek bağıntı",
+      "steps": [
+        "Hız; katsayı, alan ve farkla doğru, kalınlıkla ters orantılıdır.",
+        "4 mm camın iki yüzü 10 °C farklıysa hız 600 cal/s olur."
+      ],
+      "webScene": {
+        "scene": "rateFormula",
+        "beats": [
+          {
+            "phase": "bagin",
+            "caption": "Hız; katsayı, alan ve farkla doğru, kalınlıkla ters orantılıdır."
+          },
+          {
+            "phase": "sayi",
+            "caption": "4 mm camın iki yüzü 10 °C farklıysa hız 600 cal/s olur."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
     },
     {
       "type": "steps",
@@ -129,99 +170,81 @@
         "**Demir:** 19. Demir çubuk ve tel; dökme demirin (döküm tava) katsayısı yaklaşık 12.",
         "**Cam:** 0,24. Pencere; çift camda aradaki hava da yalıtır.",
         "**Tahta:** 0,036. Kaşık, tencere sapı.",
-        "**Strafor:** 0,0083. Bina yalıtımı; taş yünü de benzer değerdedir."
+        "**Strafor:** 0,0083. Bina yalıtımı; taş yünü de benzer değerdedir.",
+        "**Not:** 1 cal = 4,2 J"
       ]
     },
     {
-      "type": "graph",
-      "title": "Yalıtım levhasının kalınlığı",
-      "graph": {
-        "kind": "line",
-        "xLabel": "Levha kalınlığı (cm)",
-        "yLabel": "Isı iletim hızı (cal/s)",
-        "series": [
+      "type": "steps",
+      "title": "Yalıtım kalınlığı",
+      "steps": [
+        "Kalınlık 2 katına çıkınca ısı iletim hızı yarıya iner.",
+        "Her ek santimetrenin kazancı azalır."
+      ],
+      "webScene": {
+        "scene": "insulThickness",
+        "beats": [
           {
-            "name": "Strafor levha",
-            "points": [
-              [
-                2,
-                8.3
-              ],
-              [
-                4,
-                4.15
-              ],
-              [
-                5,
-                3.32
-              ],
-              [
-                7,
-                2.37
-              ],
-              [
-                10,
-                1.66
-              ]
-            ]
+            "phase": "ciz",
+            "caption": "Kalınlık 2 katına çıkınca ısı iletim hızı yarıya iner."
+          },
+          {
+            "phase": "karar",
+            "caption": "Her ek santimetrenin kazancı azalır."
           }
         ],
-        "shadeArea": false,
-        "xStep": 1,
-        "yStep": 1,
-        "note": "Hesaplanan değerler: ısı iletim katsayısı 0,0083 cal/(s·m·°C) olan 1 m² levha, iki yüzü arasında 20 °C fark. Kalınlık 2 katına çıkınca ısı iletim hızı yarıya iner; her ek santimetrenin kazancı azalır."
+        "start": {}
       }
     },
     {
       "type": "steps",
-      "title": "Örnek: kış gecesi",
-      "lead": "İçerisi 20 °C, dışarısı 0 °C iken bir duvardan saatte 300 kcal ısı iletiliyor. Ölçümler, iletim hızının sıcaklık farkıyla doğru orantılı olduğunu gösteriyor. Dışarısı −10 °C olursa?",
+      "title": "Tek cam, çift cam",
       "steps": [
-        "İlk sıcaklık farkı: 20 °C − 0 °C = 20 °C",
-        "Yeni fark: 20 °C − (−10 °C) = 30 °C; fark 1,5 katına çıktı.",
-        "Isı iletim hızı da 1,5 katına çıkar: 300 kcal · 1,5 = 450 kcal (saatte)",
-        "Soğuk günlerde yalıtımın önemi bu yüzden artar."
-      ]
+        "Tek camdan ısı hızla dışarı geçer.",
+        "Aradaki durgun hava iletimi yavaşlatır."
+      ],
+      "webScene": {
+        "scene": "doubleGlass",
+        "beats": [
+          {
+            "phase": "tek",
+            "caption": "Tek camdan ısı hızla dışarı geçer."
+          },
+          {
+            "phase": "cift",
+            "caption": "Aradaki durgun hava iletimi yavaşlatır."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
-      "title": "Örnek: soğuk hava deposunun panelleri",
-      "lead": "Aynı yalıtım malzemesinden iki panel: K 2 m² alanında ve 5 cm kalınlığında, L 1 m² alanında ve 10 cm kalınlığında. Sıcaklık farkı ikisinde de aynı. Hangisinden ısı daha hızlı iletilir?",
+      "title": "Soğuk gecede duvar",
       "steps": [
-        "Alan 2 katı: K'den ısı 2 kat hızlı iletilir.",
-        "Kalınlık yarısı: K'den ısı yine 2 kat hızlı iletilir.",
-        "Birlikte: K'deki ısı iletim hızı L'dekinin 2 · 2 = 4 katı.",
-        "L gibi kalın paneller daha çok enerji tasarrufu sağlar."
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Bir mimar olsaydınız",
-      "lead": "Yazı çok sıcak geçen bir bölgede, aile bütçesine de katkı sağlayan bir ev tasarlayın. Kararlarınızı gerekçelendirin.",
-      "steps": [
-        "Duvar ve çatıda yalıtım: dışarıdan içeriye ısı iletim hızı azalır, klima daha az çalışır.",
-        "Kalın taş ya da kerpiç duvar: ısının yolu uzar; gündüzün sıcağı içeriye geç ulaşır.",
-        "Çift cam ve gölgelik: pencerelerden ısı kazancı azalır.",
-        "Açık renkli dış cephe ve çatı: güneşin ışımasını yansıtır.",
-        "Bütçe: Yalıtımın ilk masrafı, yıllar içinde enerji faturalarındaki azalmayla karşılaştırılır."
-      ]
+        "20 °C farkta duvardan saatte 300 kcal geçer.",
+        "Fark 30 °C olunca saatte 450 kcal geçer."
+      ],
+      "webScene": {
+        "scene": "wallNight",
+        "beats": [
+          {
+            "phase": "sifir",
+            "caption": "20 °C farkta duvardan saatte 300 kcal geçer."
+          },
+          {
+            "phase": "eksi",
+            "caption": "Fark 30 °C olunca saatte 450 kcal geçer."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "imageText",
       "title": "Isı kaçağını görmek",
       "image": "g9-enerji-termal-kamera.jpg",
-      "body": "Termal kamera, cisimlerin yaptığı ışımayı ölçerek yüzey sıcaklıklarını renklerle gösterir.\n\nBu kış görüntüsünde ölçek 3–9 °C: mavi soğuk, yeşil-sarı ve kırmızı daha sıcak yüzeydir. Öndeki yalıtımlı bina mavi, yalnızca pencereleri biraz sıcak; ağaçların ardındaki yalıtımsız bina yeşil-sarı, yer yer kırmızı.\n\nDış yüzeyi sıcak görünen bina, içerideki ısıyı duvarlarından dışarıya daha hızlı iletiyor."
-    },
-    {
-      "type": "steps",
-      "title": "Etkinlik: bina fotoğraflarını karşılaştırın",
-      "steps": [
-        "**Fotoğraf 1:** Kapak fotoğrafına dönün: apartman cephesine kalın yalıtım levhaları kaplanıyor; bir bölümü henüz açık.",
-        "**Fotoğraf 2:** Termal görüntüde öndeki yalıtımlı bina mavi, arkadaki yalıtımsız bina yeşil-sarı, yer yer kırmızı.",
-        "**Karşılaştırın:** Hangi bina dışarıya daha hızlı ısı iletiyor? Yalıtımlı binada neden yalnızca pencereler sıcak?",
-        "**Etmenler:** Malzemenin cinsi, levha kalınlığı, pencere alanı, iç ve dış sıcaklık farkı.",
-        "**Sonuç:** Apartmanın kaplama bitince termal görüntüsünün nasıl değişeceğini tahmin edin; gerekçesini yazın."
-      ]
+      "body": "Termal kamera, yüzey sıcaklıklarını renklerle gösterir: mavi soğuk, yeşil-sarı ve kırmızı daha sıcaktır.\n\nMavi görünen yalıtımlı binada yalnızca pencereler biraz sıcak. Sarı görünen yalıtımsız bina, ısıyı duvarlarından daha hızlı kaybediyor."
     },
     {
       "type": "steps",
@@ -230,50 +253,69 @@
         "**Enerji tasarrufu:** Yalıtımlı bina ısınmak ve serinlemek için daha az enerji harcar.",
         "**Ekonomi:** Isınmada kullanılan doğal gazın büyük bölümü yurt dışından alınır; tasarruf ülke ekonomisine katkıdır.",
         "**Çevre:** Daha az yakıt yakılınca daha az karbondioksit salınır, hava kirliliği azalır.",
-        "**Yerli kaynaklar:** Türkiye'de bulunan perlit ve pomza gibi doğal malzemeler yalıtımda kullanılabilir.",
-        "**Siz ne yaparsınız?** Farklı malzemelerle toplum yararına bir ısı yalıtımı örneği tasarlayın."
+        "**Yerli kaynaklar:** Türkiye'de bulunan perlit ve pomza gibi doğal malzemeler yalıtımda kullanılabilir."
       ]
     },
     {
       "type": "steps",
-      "title": "Proje: termos tasarlayın",
+      "title": "Güneşle ısınan ev",
       "steps": [
-        "**Amaç:** Sıcak suyu en uzun süre sıcak tutan bir kap tasarlayın.",
-        "**Malzeme:** Cam kavanoz, köpük, kumaş, alüminyum folyo, karton gibi kolay bulunan malzemeler.",
-        "**Test:** 80 °C'deki eşit miktarda suyu 1 saat bekletip sıcaklık düşüşünü ölçün.",
-        "**Gerekçe:** Hangi katman hangi ısı aktarımını yavaşlatıyor? İletim, konveksiyon, ışıma.",
-        "**Yeniden tasarım:** Neyi değiştirirdiniz? Süreci ve zorlukları yazın; öz değerlendirme formunu doldurun."
-      ]
-    },
-    {
-      "type": "title",
-      "title": "Pasif ısıtma ve ısı pompası",
-      "subtitle": "Zenginleştirme etkinlikleri",
+        "Kışın alçaktan gelen güneş içeri girer.",
+        "Yazın saçak, yüksekten gelen güneşi keser."
+      ],
+      "webScene": {
+        "scene": "passiveHouse",
+        "beats": [
+          {
+            "phase": "kis",
+            "caption": "Kışın alçaktan gelen güneş içeri girer."
+          },
+          {
+            "phase": "yaz",
+            "caption": "Yazın saçak, yüksekten gelen güneşi keser."
+          }
+        ],
+        "start": {}
+      },
       "enrichment": true
     },
     {
       "type": "steps",
-      "title": "Pasif ısıtma",
-      "enrichment": true,
+      "title": "Isı pompası",
       "steps": [
-        "**Fikir:** Binayı yakıt yakmadan, Güneş'in enerjisiyle ve tasarımla ısıtmak.",
-        "**Güneye bakan pencereler:** Kışın alçaktan gelen güneş ışığını içeri alır (Kuzey Yarım Küre'de).",
-        "**Saçak:** Yazın yüksekten gelen güneşi keser, kışın alçaktan gelen güneşin içeri girmesine izin verir.",
-        "**Isı depolayan duvar ve zemin:** Kalın taş ya da beton gündüz ısınır, gece ısıyı yavaşça içeri verir.",
-        "**Yalıtım:** Kazanılan ısı kaçmasın diye duvar, çatı ve pencereler iyi yalıtılır."
-      ]
+        "Akışkan dışarıdan aldığı ısıyı eve taşır.",
+        "Eve verilen ısı, harcanan elektrikten fazladır."
+      ],
+      "webScene": {
+        "scene": "heatPump",
+        "beats": [
+          {
+            "phase": "dongu",
+            "caption": "Akışkan dışarıdan aldığı ısıyı eve taşır."
+          },
+          {
+            "phase": "enerji",
+            "caption": "Eve verilen ısı, harcanan elektrikten fazladır."
+          }
+        ],
+        "start": {}
+      },
+      "enrichment": true
     },
     {
       "type": "steps",
-      "title": "Isı pompası",
-      "enrichment": true,
+      "title": "Oyun: ısıyı tut",
+      "lead": "Isı kaybını hesapla, evi yalıt.",
       "steps": [
-        "**İşi:** Isıyı soğuk ortamdan (dış hava, toprak) sıcak ortama (evin içi) taşır.",
-        "**Nasıl?** İçindeki akışkan dışarıda düşük sıcaklıkta buharlaşarak ısı alır, içeride yoğuşarak ısı verir.",
-        "**Enerji:** Akışkanı dolaştırmak için elektrik harcar; içeri taşıdığı ısı, harcadığı enerjinin birkaç katı olabilir.",
-        "**Buzdolabı:** Aynı ilkeyle çalışır: içerideki ısıyı alıp mutfağa verir.",
-        "**Araştırma raporu:** Pasif ısıtma ve ısı pompalarının yararlarını, maliyetlerini ve kullanım örneklerini araştırın."
-      ]
+        "**Hız nasıl değişir?** Etkenleri düşünün.",
+        "**Levha kalınlığı:** ısı kaybını azaltın.",
+        "**Soğuk gece:** yeni ısı kaybını bulun.",
+        "**Camdan kaçan** (ek bilgi): bağıntıyı kullanın."
+      ],
+      "webSim": {
+        "simulation": "insulationGame",
+        "start": {}
+      }
     },
     {
       "type": "summary",
@@ -283,7 +325,8 @@
         "Isı iletim hızı maddenin cinsine, kesit alanına, uzunluğa (kalınlığa) ve sıcaklık farkına bağlıdır.",
         "Metaller ısıyı hızlı iletir; tahta, plastik, strafor ve durgun hava yavaş iletir.",
         "Aynı sıcaklıktaki metal tahtadan soğuk gelir: elimizden ısıyı daha hızlı iletir.",
-        "Isı yalıtımı enerji tasarrufu sağlar; ülke ekonomisine ve çevreye katkıdır."
+        "Isı yalıtımı enerji tasarrufu sağlar; ülke ekonomisine ve çevreye katkıdır.",
+        "1 cal = 4,2 J"
       ]
     }
   ],

@@ -14,27 +14,6 @@
     },
     {
       "type": "steps",
-      "title": "Tartışalım (1)",
-      "lead": "Beyin fırtınası: her soru için önce kendi tahmininizi yazın.",
-      "steps": [
-        "Soba yanan bir odada tavan ile tabanın sıcaklığı neden farklıdır?",
-        "Yemeği metal kaşıkla karıştıran birinin eli neden yanar?",
-        "Soğuk havada metal bankta oturan, tahta bankta oturandan neden daha çok üşür?",
-        "Güneş ile Dünya arasındaki ısı aktarımı hangi yolla olur?"
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Tartışalım (2)",
-      "steps": [
-        "Havası boşaltılmış bir odada yanan rezistanslı elektrikli ısıtıcı odayı ısıtabilir mi?",
-        "Havası boşaltılmış bir odada kalorifer peteği odayı ısıtabilir mi?",
-        "Dışarısı soğuk, içerisi sıcakken pencere açılınca hava nasıl girip çıkar?",
-        "Bu olaylarda ısı neyle taşınıyor: tanecik çarpışmalarıyla mı, akan maddeyle mi, maddesiz mi?"
-      ]
-    },
-    {
-      "type": "steps",
       "title": "Hatırlayalım: tanecikler ve ısının yönü",
       "recallFrom": [
         "g9-enerji-ic-enerji-isi-ve-sicaklik",
@@ -66,38 +45,53 @@
       ]
     },
     {
-      "type": "animation",
+      "type": "steps",
       "title": "Bir tencerede üç yol",
-      "scene": "threeWays",
-      "beats": [
-        {
-          "phase": "setup",
-          "caption": "Ocak yanıyor: tencerede su, içinde bir kaşık var. Isı, yüksek sıcaklıktan düşüğe aktarılır."
-        },
-        {
-          "phase": "conduction",
-          "caption": "İletim: kaşığın suya batan ucu ısınır, ısı sap boyunca yürür. Madde akmaz, tanecikler aktarır."
-        },
-        {
-          "phase": "convection",
-          "caption": "Konveksiyon: dipte ısınan su yükselir, üstteki soğuk su iner. Su akarak ısıyı taşır."
-        },
-        {
-          "phase": "radiation",
-          "caption": "Işıma: yanına tutulan el, değmeden ısınır. Maddesel ortam gerekmez; boşlukta da olur."
-        },
-        {
-          "phase": "together",
-          "caption": "Üçü birlikte olur: kaşıkta iletim, suda konveksiyon, ele ışıma."
-        }
+      "steps": [
+        "Kaşıkta ısı, tanecikten taneciğe geçer.",
+        "Suda ısınan bölüm yükselir, soğuk bölüm iner.",
+        "El, tencereye değmeden ısınır."
       ],
-      "start": {}
+      "webScene": {
+        "scene": "potThreeWays",
+        "beats": [
+          {
+            "phase": "iletim",
+            "caption": "Kaşıkta ısı, tanecikten taneciğe geçer."
+          },
+          {
+            "phase": "konveksiyon",
+            "caption": "Suda ısınan bölüm yükselir, soğuk bölüm iner."
+          },
+          {
+            "phase": "isima",
+            "caption": "El, tencereye değmeden ısınır."
+          }
+        ],
+        "start": {}
+      }
     },
     {
-      "type": "imageText",
+      "type": "steps",
       "title": "Sınıflayalım",
-      "image": "g9-enerji-siniflama.png",
-      "body": "İlk soru: Aktarım için maddesel ortam gerekir mi? Gerekmiyorsa ışımadır.\n\nGerekiyorsa ikinci soru: Madde akarak ısıyı taşıyor mu? Akıyorsa konveksiyon, akmıyorsa iletimdir."
+      "steps": [
+        "Madde gerekmiyorsa ışımadır.",
+        "Madde akıyorsa konveksiyon, akmıyorsa iletimdir."
+      ],
+      "webScene": {
+        "scene": "classifyWays",
+        "beats": [
+          {
+            "phase": "soru1",
+            "caption": "Madde gerekmiyorsa ışımadır."
+          },
+          {
+            "phase": "soru2",
+            "caption": "Madde akıyorsa konveksiyon, akmıyorsa iletimdir."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
@@ -112,184 +106,227 @@
     },
     {
       "type": "steps",
-      "title": "Gösteri: kâğıt yılan",
+      "title": "Odadaki hava nasıl dolaşır?",
       "steps": [
-        "**Düzenek:** Kâğıttan kesilmiş bir spiral (yılan) ortasından iple asılır, sıcak bir kalorifer peteğinin üstüne tutulur.",
-        "**Değişken:** Petek sıcak mı, soğuk mu?",
-        "**Tahmin:** Spiral ne yapar? Neden?",
-        "**Beklenen sonuç:** Petek sıcakken spiral döner: ısınan hava yükselir ve spirali iter (konveksiyon).",
-        "**Güvenlik:** Kâğıdı açık aleve ya da kızgın tele yaklaştırmayın."
-      ]
+        "Petekte ısınan hava yükselir, soğuyan hava iner.",
+        "Soğutan klima yukarı konur.",
+        "Yükselen sıcak hava kâğıt yılanı döndürür."
+      ],
+      "webScene": {
+        "scene": "roomAir",
+        "beats": [
+          {
+            "phase": "petek",
+            "caption": "Petekte ısınan hava yükselir, soğuyan hava iner."
+          },
+          {
+            "phase": "klima",
+            "caption": "Soğutan klima yukarı konur."
+          },
+          {
+            "phase": "yilan",
+            "caption": "Yükselen sıcak hava kâğıt yılanı döndürür."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
-      "title": "Deney: yüzey rengi ve ışıma",
+      "title": "Siyah kutu, parlak kutu",
       "steps": [
-        "**Düzenek:** Özdeş iki metal kutu; biri mat siyaha boyanmış, öteki parlak. İkisinde eşit miktarda su ve birer termometre.",
-        "**Değişkenler:** Bağımsız: kutunun yüzeyi. Bağımlı: suyun sıcaklık artışı. Sabit: su miktarı, süre, ilk sıcaklık.",
-        "**Yöntem:** Kutuları aynı anda güneşe koyun; 5 dakikada bir sıcaklığı okuyun.",
-        "**Beklenen sonuç:** Siyah kutudaki su daha çok ısınır: mat siyah yüzey ışımayı çok soğurur, parlak yüzey yansıtır."
-      ]
-    },
-    {
-      "type": "simulation",
-      "title": "Simülasyon: ısı aktarım yollarını sınıflayalım",
-      "simulation": "heatTransferWays"
-    },
-    {
-      "type": "animation",
-      "title": "Güneşteki iki kutu",
-      "scene": "blackBoxes",
-      "beats": [
-        {
-          "phase": "setup",
-          "caption": "Özdeş iki kutu, eşit su, birer termometre: biri mat siyah, biri parlak. Hangisi daha çok ısınır?"
-        },
-        {
-          "phase": "sun",
-          "caption": "Güneş ışıması siyah kutuya girer, soğurulur. Parlak kutuda çoğu geri yansır."
-        },
-        {
-          "phase": "heat",
-          "caption": "Zaman hızlandırıldı (×360). Siyah kutunun eğrisi daha dik: sıcaklığı daha hızlı artıyor."
-        },
-        {
-          "phase": "result",
-          "caption": "30. dakikada 42 °C ve 29 °C: Δ*T* 22 °C ve 9 °C. Aynı güneş, farklı ısınma."
-        },
-        {
-          "phase": "why",
-          "caption": "Mat siyah yüzey ışımayı çok soğurur, parlak yüzey yansıtır; siyah kutu bu yüzden daha çok ısınır."
-        }
+        "Mat siyah yüzey ışımayı soğurur, parlak yüzey yansıtır.",
+        "Aynı sürede siyah kutudaki su daha çok ısınır."
       ],
-      "start": {}
+      "webScene": {
+        "scene": "blackShiny",
+        "beats": [
+          {
+            "phase": "kutu",
+            "caption": "Mat siyah yüzey ışımayı soğurur, parlak yüzey yansıtır."
+          },
+          {
+            "phase": "grafik",
+            "caption": "Aynı sürede siyah kutudaki su daha çok ısınır."
+          }
+        ],
+        "start": {}
+      }
     },
     {
-      "type": "animation",
+      "type": "steps",
+      "title": "Havası boşaltılmış oda",
+      "steps": [
+        "Hava varken ışıma da konveksiyon da olur.",
+        "Hava yokken yalnızca ışımayla ısı aktarılır."
+      ],
+      "webScene": {
+        "scene": "vacuumRoom",
+        "beats": [
+          {
+            "phase": "havali",
+            "caption": "Hava varken ışıma da konveksiyon da olur."
+          },
+          {
+            "phase": "havasiz",
+            "caption": "Hava yokken yalnızca ışımayla ısı aktarılır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Sıcak cisim neden kızarır?",
+      "steps": [
+        "Sıcaklık arttıkça ışıma artar, rengi değişir.",
+        "İnsan da gözle görülmeyen kızılötesi ışıma yapar."
+      ],
+      "webScene": {
+        "scene": "glowColor",
+        "beats": [
+          {
+            "phase": "demir",
+            "caption": "Sıcaklık arttıkça ışıma artar, rengi değişir."
+          },
+          {
+            "phase": "insan",
+            "caption": "İnsan da gözle görülmeyen kızılötesi ışıma yapar."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
       "title": "Sera etkisi",
-      "scene": "greenhouse",
-      "beats": [
-        {
-          "phase": "setup",
-          "caption": "Dünya'nın kenarından kesit: bulutlar ve ince atmosfer."
-        },
-        {
-          "phase": "incoming",
-          "caption": "Bulutlarda bir kısım ışın, gelme = yansıma açısıyla geri döner."
-        },
-        {
-          "phase": "surface",
-          "caption": "Yüzeyde bir kısmı yansır; kalanı soğrulur, yüzey ısınır."
-        },
-        {
-          "phase": "warm",
-          "caption": "Isınan yüzey kızılötesi ışıma yapar (kesik çizgi)."
-        },
-        {
-          "phase": "trap",
-          "caption": "Sera gazları bir kısmını yüzeye geri yansıtır."
-        },
-        {
-          "phase": "more",
-          "caption": "Sera gazı artınca geri dönen ışıma artar, yüzey daha ısınır."
-        }
-      ],
-      "start": {}
-    },
-    {
-      "type": "steps",
-      "title": "Makale okuma: sera etkisi",
       "steps": [
-        "**Okuyun:** Öğretmenin verdiği bilimsel makaleyi okuyun; ışımanın geçtiği cümlelerin altını çizin.",
-        "**Sentezleyin:** Güneş'ten gelen ve yeryüzünden yayılan ışımayı kendi cümlelerinizle karşılaştırın.",
-        "**İlişkilendirin:** Sera gazlarındaki artış ile yeryüzünün ışımayla enerji kaybı arasında nasıl bir bağ var?",
-        "**Kavram haritası:** İletim, konveksiyon, ışıma, maddesel ortam, akışkan ve sera etkisini oklarla bağlayın."
-      ]
+        "Güneş ışığı atmosferden geçer, yeryüzünü ısıtır.",
+        "Sera gazları yerin ışımasının bir bölümünü geri yollar.",
+        "Sera gazları artınca Dünya ısınır."
+      ],
+      "webScene": {
+        "scene": "greenhouseBlue",
+        "beats": [
+          {
+            "phase": "gelen",
+            "caption": "Güneş ışığı atmosferden geçer, yeryüzünü ısıtır."
+          },
+          {
+            "phase": "isima",
+            "caption": "Sera gazları yerin ışımasının bir bölümünü geri yollar."
+          },
+          {
+            "phase": "artar",
+            "caption": "Sera gazları artınca Dünya ısınır."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "imageText",
       "title": "Çatıda güneş enerjili su ısıtıcısı",
       "image": "g9-enerji-gunes-isitici.jpg",
-      "body": "Güneşe bakan cam tüplerin içinde koyu renkli bir yüzey vardır; silindir biçimli su deposu tüplerin üstündedir.\n\nGüneş'in enerjisi depodaki suya hangi yollarla ulaşır? Sıradaki örnekte bakalım."
+      "body": "Güneşe bakan cam tüplerin içinde koyu renkli bir yüzey vardır; silindir biçimli su deposu tüplerin üstündedir.\n\nGüneş'in enerjisi depodaki suya üç yolla ulaşır: ışıma, iletim ve konveksiyon."
     },
     {
       "type": "steps",
-      "title": "Örnek: güneş enerjili su ısıtıcısı",
-      "lead": "Çatıdaki güneş enerjili su ısıtıcısında Güneş'in enerjisi depodaki suya kadar hangi yollarla ulaşır?",
+      "title": "Güneş enerjili su ısıtıcısı",
       "steps": [
-        "Güneş'ten tüplerin içindeki koyu yüzeye: ışıma (aradaki uzay boşluğunu geçer).",
-        "Koyu yüzeyden iç camın duvarından geçerek tüpteki suya: iletim.",
-        "Isınan su tüpten yükselerek depoya çıkar, depodaki soğuk su tüplere iner: konveksiyon.",
-        "Tüpün iki cam katmanı arasındaki havası boşaltılmış aralık, iletim ve konveksiyonla ısı kaybını büyük ölçüde azaltır."
-      ]
-    },
-    {
-      "type": "animation",
-      "title": "Güneş enerjili su ısıtıcısında üç yol",
-      "scene": "solarWaterHeater",
-      "beats": [
-        {
-          "phase": "setup",
-          "caption": "Çatıda üç vakum tüpü, üstte yalıtımlı su deposu."
-        },
-        {
-          "phase": "radiation",
-          "caption": "Işıma: Güneş'ten tüpe, araya madde gerekmez."
-        },
-        {
-          "phase": "conduction",
-          "caption": "İletim: koyu yüzeyden cam duvardan suya ısı geçer."
-        },
-        {
-          "phase": "convection",
-          "caption": "Konveksiyon: ısınan su yükselir, soğuk su iner."
-        },
-        {
-          "phase": "vacuum",
-          "caption": "Hava yok: iletim ve konveksiyonla ısı kaybı çok az."
-        }
+        "Işıma: Güneş'ten koyu yüzeye.",
+        "İletim: koyu yüzeyden suya.",
+        "Konveksiyon: ısınan su depoya çıkar.",
+        "Camların arasındaki boşluk ısı kaybını azaltır."
       ],
-      "start": {}
+      "webScene": {
+        "scene": "solarTube",
+        "beats": [
+          {
+            "phase": "isima",
+            "caption": "Işıma: Güneş'ten koyu yüzeye."
+          },
+          {
+            "phase": "iletim",
+            "caption": "İletim: koyu yüzeyden suya."
+          },
+          {
+            "phase": "konveksiyon",
+            "caption": "Konveksiyon: ısınan su depoya çıkar."
+          },
+          {
+            "phase": "vakum",
+            "caption": "Camların arasındaki boşluk ısı kaybını azaltır."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
-      "title": "Örnek: havası boşaltılmış oda",
-      "lead": "Havası boşaltılmış bir odada (1) teli kızaran elektrikli ısıtıcı ve (2) içinden sıcak su geçen kalorifer peteği çalıştırılıyor. Odadaki eşyalar ısınır mı?",
+      "title": "Termos ısıyı nasıl tutar?",
       "steps": [
-        "Odada hava yok: hava yoluyla iletim ve konveksiyon olamaz.",
-        "Işıma maddesel ortam gerektirmez: iki ısıtıcı da eşyaları ışımayla ısıtabilir.",
-        "Kızgın tel çok sıcak olduğu için ışımayla çok daha fazla enerji yayar; petek eşyaları daha az ısıtır.",
-        "Havalı odada ise petek, odayı büyük ölçüde konveksiyonla ısıtır."
-      ]
+        "Boşluk, iletimi ve konveksiyonu keser.",
+        "Parlak yüzey ışımayı geri yansıtır.",
+        "Kapak, sıcak havanın kaçmasını önler."
+      ],
+      "webScene": {
+        "scene": "thermosLayers",
+        "beats": [
+          {
+            "phase": "bosluk",
+            "caption": "Boşluk, iletimi ve konveksiyonu keser."
+          },
+          {
+            "phase": "ayna",
+            "caption": "Parlak yüzey ışımayı geri yansıtır."
+          },
+          {
+            "phase": "kapak",
+            "caption": "Kapak, sıcak havanın kaçmasını önler."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
     },
     {
-      "type": "title",
-      "title": "STEM: ısının yayılma yolları",
-      "subtitle": "Zenginleştirme etkinlikleri",
+      "type": "steps",
+      "title": "Güneş fırını",
+      "steps": [
+        "Folyo kanatlar ışığı toplar, siyah iç yüzey soğurur.",
+        "Cam kapak ve yalıtım ısıyı içeride tutar."
+      ],
+      "webScene": {
+        "scene": "solarOven",
+        "beats": [
+          {
+            "phase": "topla",
+            "caption": "Folyo kanatlar ışığı toplar, siyah iç yüzey soğurur."
+          },
+          {
+            "phase": "sakla",
+            "caption": "Cam kapak ve yalıtım ısıyı içeride tutar."
+          }
+        ],
+        "start": {}
+      },
       "enrichment": true
     },
     {
       "type": "steps",
-      "title": "STEM projesi: güneş fırını",
-      "enrichment": true,
+      "title": "Oyun: ısının yolu",
+      "lead": "Isı hangi yolla geçiyor?",
       "steps": [
-        "**Sorun:** Elektrik ya da yakıt kullanmadan, güneşle yiyecek ısıtmak.",
-        "**Tasarım:** İçi mat siyah kutu, alüminyum folyo yansıtıcılar, şeffaf kapak, yalıtılmış duvarlar.",
-        "**Fizik:** Hangi parça hangi aktarım yolunu kullanıyor ya da engelliyor? Işıma, iletim, konveksiyon.",
-        "**Test:** İçeriye termometre koyun; 30 dakikadaki sıcaklık artışını ölçün, tasarımı değiştirip yeniden ölçün.",
-        "**Değerlendirme:** Tasarımları maliyet, güvenlik ve ulaşılan sıcaklık açısından karşılaştırın."
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Başka ürün ve model fikirleri",
-      "enrichment": true,
-      "steps": [
-        "**Ev için:** Isı kaybını azaltan katmanlı perde ya da kapı altı rüzgârlığı.",
-        "**Okul için:** Konveksiyon akımlarını gösteren boyalı su modeli.",
-        "**Yaz için:** Açık ve koyu renkli çatılı iki model ev; güneşte iç sıcaklıklarını karşılaştırın.",
-        "**Paylaşım:** Ürününüzü, tasarım sürecini anlatan bir posterle sınıfa tanıtın."
-      ]
+        "**Hangi yolla?** Aktarım yolunu seçin.",
+        "**Hangisi uygun?** Doğru yanıtı seçin.",
+        "**Güneşi yansıt:** levhayı eğip ışığı tencereye gönderin."
+      ],
+      "webSim": {
+        "simulation": "heatWayGame",
+        "start": {}
+      }
     },
     {
       "type": "summary",

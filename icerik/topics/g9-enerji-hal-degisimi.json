@@ -11,18 +11,6 @@
     },
     {
       "type": "steps",
-      "title": "Tartışalım: buzullar eriyor",
-      "lead": "Küresel ısınmayla ilgili bir belgesel ya da haberden sonra:",
-      "steps": [
-        "Buzulların erimesi çevreyi nasıl etkiler? Deniz seviyesi, canlılar, içme suyu…",
-        "Bu soruna hangi çözümler önerilebilir? Farklı bakış açılarını dikkatle dinleyin.",
-        "Altı şapkalı düşünme: beyaz şapka verileri, siyah şapka riskleri, yeşil şapka yeni çözümleri dile getirir.",
-        "Beyin fırtınası: Bir buz kütlesinin erime süresi hangi değişkenlere bağlı olabilir?",
-        "Tahmin: Buz kütlesi 2 katına çıkarsa erime süresi nasıl değişir?"
-      ]
-    },
-    {
-      "type": "steps",
       "title": "Hatırlayalım: iç enerji ve ısı",
       "recallFrom": [
         "g9-enerji-ic-enerji-isi-ve-sicaklik",
@@ -32,24 +20,58 @@
         "Sıcaklık, taneciklerin ortalama kinetik enerjisinin göstergesidir.",
         "İç enerji, taneciklerin kinetik ve potansiyel enerjilerinin toplamıdır.",
         "Isı alan maddenin iç enerjisi artar: sıcaklığı yükselir ya da hâli değişir.",
-        "Sıcaklığı değişen madde için *Q* = *m*·*c*·Δ*T*; suyun öz ısısı 1 cal/(g·°C)."
+        "Sıcaklığı değişen madde için *Q* = *m*·*c*·Δ*T*; suyun öz ısısı 1 cal/(g·°C).",
+        "**Not:** 1 cal = 4,2 J"
       ]
     },
     {
       "type": "steps",
       "title": "Maddenin hâlleri",
       "steps": [
-        "**Katı:** Tanecikler sıkı dizilir, yerlerinde titreşir. Belirli bir biçimi ve hacmi vardır.",
-        "**Sıvı:** Tanecikler birbirine yakındır ama kayabilir. Hacmi belirlidir, biçimi kabına uyar.",
-        "**Gaz:** Tanecikler birbirinden uzaktır, serbestçe hareket eder. Bulunduğu kabı doldurur.",
-        "**Hâl değişimi:** Isı alınınca ya da verilince tanecikler arası düzen değişir; madde başka bir hâle geçer."
-      ]
+        "Katıda tanecikler sıkı dizilidir, yerinde titreşir.",
+        "Sıvıda tanecikler yakındır ama kayar.",
+        "Gazda tanecikler uzaktır, serbestçe uçar."
+      ],
+      "webScene": {
+        "scene": "stateParticles",
+        "beats": [
+          {
+            "phase": "kati",
+            "caption": "Katıda tanecikler sıkı dizilidir, yerinde titreşir."
+          },
+          {
+            "phase": "sivi",
+            "caption": "Sıvıda tanecikler yakındır ama kayar."
+          },
+          {
+            "phase": "gaz",
+            "caption": "Gazda tanecikler uzaktır, serbestçe uçar."
+          }
+        ],
+        "start": {}
+      }
     },
     {
-      "type": "imageText",
+      "type": "steps",
       "title": "Hâl değişimleri",
-      "image": "g9-enerji-hal-degisimleri.png",
-      "body": "Kırmızı oklar: madde ısı alır (erime, buharlaşma, süblimleşme).\n\nMavi oklar: madde ısı verir (donma, yoğuşma, kırağılaşma).\n\nHer dönüşümün tersi de vardır; ters dönüşümde aynı miktar ısı verilir ya da alınır."
+      "steps": [
+        "Erime, buharlaşma ve süblimleşmede madde ısı alır.",
+        "Donma, yoğuşma ve kırağılaşmada madde ısı verir."
+      ],
+      "webScene": {
+        "scene": "stateMap",
+        "beats": [
+          {
+            "phase": "al",
+            "caption": "Erime, buharlaşma ve süblimleşmede madde ısı alır."
+          },
+          {
+            "phase": "ver",
+            "caption": "Donma, yoğuşma ve kırağılaşmada madde ısı verir."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
@@ -65,68 +87,107 @@
     },
     {
       "type": "steps",
-      "title": "Kaynama ve buharlaşma",
+      "title": "Buharlaşma ve kaynama",
       "steps": [
-        "**Buharlaşma:** Her sıcaklıkta olur, yalnızca sıvının yüzeyinde.",
-        "**Kaynama:** Belirli bir sıcaklıkta, sıvının her yerinde kabarcıklarla olur.",
-        "**Kaynama sıcaklığı:** Deniz seviyesinde saf su 100 °C'de kaynar; kaynama boyunca sıcaklık değişmez.",
-        "**Erime ve donma sıcaklığı:** Aynıdır. Saf su 0 °C'de erir, 0 °C'de donar."
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Sıcaklık neden sabit kalır?",
-      "steps": [
-        "Erime sıcaklığına gelen buz ısı almaya devam eder.",
-        "Bu ısı tanecikleri hızlandırmaz; tanecikler arasındaki bağları zayıflatır.",
-        "Taneciklerin ortalama kinetik enerjisi değişmez: sıcaklık sabit kalır.",
-        "Taneciklerin potansiyel enerjisi artar: iç enerji artar.",
-        "Donmada tersi olur: madde ısı verir, sıcaklığı yine sabittir."
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Deney: buzun erimesi",
-      "steps": [
-        "**Düzenek:** Özdeş iki ısıtıcı ve kap; birinde 100 g, ötekinde 200 g kırılmış buz. Termometre, kronometre.",
-        "**Değişkenler:** Bağımsız: buzun kütlesi. Bağımlı: erime süresi. Sabit: ısıtıcı, ilk sıcaklık, kap.",
-        "**Ölçüm:** Karıştırarak her 30 saniyede sıcaklığı okuyun; buz eridikten sonra 2 dakika daha sürdürün.",
-        "**Grafik:** Sıcaklığı zamana göre çizin. Özdeş ısıtıcıda süre, verilen ısıyla orantılıdır.",
-        "**Beklenen sonuç:** Erime boyunca sıcaklık 0 °C'de sabit kalır; 200 g buzun erimesi yaklaşık 2 kat sürer.",
-        "**Genişletme:** Aynı kütlede başka bir saf katı kullanılırsa erime sıcaklığı ve süresi değişir."
-      ]
-    },
-    {
-      "type": "animation",
-      "title": "Buzdan buhara: sıcaklık–verilen ısı",
-      "scene": "phaseCurve",
-      "beats": [
-        {
-          "phase": "setup",
-          "caption": "100 g buz −20 °C'de. Isıtıcı sabit güçte; ısı verildikçe grafik çizilecek."
-        },
-        {
-          "phase": "ice",
-          "caption": "Buz ısınır: sıcaklık −20 °C'den 0 °C'ye çıkar. Bu bölüm kısa."
-        },
-        {
-          "phase": "melt",
-          "caption": "Erime: sıcaklık 0 °C'de sabit, verilen ısı sürüyor. Kapta katı + sıvı var."
-        },
-        {
-          "phase": "water",
-          "caption": "Su ısınır: sıcaklık 0 °C'den 100 °C'ye çıkar."
-        },
-        {
-          "phase": "boil",
-          "caption": "Kaynama: sıcaklık 100 °C'de sabit, verilen ısı sürüyor. Bu bölüm en uzun."
-        },
-        {
-          "phase": "steam",
-          "caption": "Buhar ısınır: 100 °C'den 120 °C'ye. Yatay bölümler hâl değişimidir."
-        }
+        "Buharlaşma her sıcaklıkta, yalnızca yüzeyde olur.",
+        "Kaynama belirli bir sıcaklıkta, sıvının her yerinde olur."
       ],
-      "start": {}
+      "webScene": {
+        "scene": "evapBoil",
+        "beats": [
+          {
+            "phase": "buhar",
+            "caption": "Buharlaşma her sıcaklıkta, yalnızca yüzeyde olur."
+          },
+          {
+            "phase": "kayna",
+            "caption": "Kaynama belirli bir sıcaklıkta, sıvının her yerinde olur."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Buharlaşma neden serinletir?",
+      "steps": [
+        "Buharlaşan ter deriden ısı alır.",
+        "Sıcaklık, yüzey, rüzgâr ve kuru hava buharlaşmayı hızlandırır."
+      ],
+      "webScene": {
+        "scene": "evapCooling",
+        "beats": [
+          {
+            "phase": "ter",
+            "caption": "Buharlaşan ter deriden ısı alır."
+          },
+          {
+            "phase": "hiz",
+            "caption": "Sıcaklık, yüzey, rüzgâr ve kuru hava buharlaşmayı hızlandırır."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Erirken sıcaklık neden sabit?",
+      "steps": [
+        "Buz ısınırken tanecikleri daha hızlı titreşir.",
+        "Erirken alınan ısı bağları koparır; sıcaklık değişmez."
+      ],
+      "webScene": {
+        "scene": "meltPlateau",
+        "beats": [
+          {
+            "phase": "isin",
+            "caption": "Buz ısınırken tanecikleri daha hızlı titreşir."
+          },
+          {
+            "phase": "eri",
+            "caption": "Erirken alınan ısı bağları koparır; sıcaklık değişmez."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Buzdan buhara",
+      "steps": [
+        "100 g buz −20 °C'den 0 °C'ye ısınır.",
+        "Erime boyunca sıcaklık 0 °C'de kalır.",
+        "Su 0 °C'den 100 °C'ye ısınır.",
+        "Kaynama boyunca sıcaklık 100 °C'de kalır.",
+        "Bütün su buharlaşınca buhar ısınır."
+      ],
+      "webScene": {
+        "scene": "heatingCurve",
+        "beats": [
+          {
+            "phase": "buz",
+            "caption": "100 g buz −20 °C'den 0 °C'ye ısınır."
+          },
+          {
+            "phase": "eri",
+            "caption": "Erime boyunca sıcaklık 0 °C'de kalır."
+          },
+          {
+            "phase": "su",
+            "caption": "Su 0 °C'den 100 °C'ye ısınır."
+          },
+          {
+            "phase": "kayna",
+            "caption": "Kaynama boyunca sıcaklık 100 °C'de kalır."
+          },
+          {
+            "phase": "buhar",
+            "caption": "Bütün su buharlaşınca buhar ısınır."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "formula",
@@ -138,13 +199,31 @@
         "*L*: erime ya da buharlaşma ısısı (cal/g)",
         "*L* maddenin cinsine bağlıdır; ısıtıcıya ve süreye bağlı değildir.",
         "Erime ısısı donma ısısına, buharlaşma ısısı yoğuşma ısısına eşittir.",
-        "Hâl değişimi sırasında sıcaklık değişmez; bu bağıntıda Δ*T* yoktur."
+        "Hâl değişimi sırasında sıcaklık değişmez; bu bağıntıda Δ*T* yoktur.",
+        "1 cal = 4,2 J"
       ]
     },
     {
-      "type": "simulation",
-      "title": "Simülasyon: hâl değişimi ve verilen ısı",
-      "simulation": "phaseChange"
+      "type": "steps",
+      "title": "Kütle ve erime ısısı",
+      "steps": [
+        "Kütle 2 katına çıkınca erime süresi 2 katına çıkar.",
+        "Isı kütleye bölününce erime ısısı bulunur: 80 cal/g."
+      ],
+      "webScene": {
+        "scene": "meltMass",
+        "beats": [
+          {
+            "phase": "kutle",
+            "caption": "Kütle 2 katına çıkınca erime süresi 2 katına çıkar."
+          },
+          {
+            "phase": "hesap",
+            "caption": "Isı kütleye bölününce erime ısısı bulunur: 80 cal/g."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
@@ -155,7 +234,8 @@
         "**Kurşun:** Erime 327 °C, 5,5 cal/g.",
         "**Alüminyum:** Erime 660 °C, 95 cal/g.",
         "**Demir:** Erime 1538 °C, 59 cal/g.",
-        "**Okuma:** Erime ısısı büyük maddenin her gramını eritmek için daha çok ısı gerekir."
+        "**Okuma:** Erime ısısı büyük maddenin her gramını eritmek için daha çok ısı gerekir.",
+        "**Not:** 1 cal = 4,2 J"
       ]
     },
     {
@@ -169,68 +249,86 @@
       ]
     },
     {
-      "type": "animation",
-      "title": "Basınç ve saflığın etkisi",
-      "scene": "boilingConditions",
-      "beats": [
-        {
-          "phase": "altitude",
-          "caption": "Yüksekte hava basıncı azalır: dağdaki su 70 °C'de, deniz seviyesindeki 100 °C'de kaynar."
-        },
-        {
-          "phase": "pressure",
-          "caption": "Kapağı kapalı düdüklüde basınç yükselir (ibre yükselir); su yaklaşık 120 °C'de kaynar."
-        },
-        {
-          "phase": "salt",
-          "caption": "İki kap 0 °C'ye soğutulur: saf su donar, tuzlu su hâlâ sıvıdır; 0 °C'nin altında donar."
-        },
-        {
-          "phase": "purity",
-          "caption": "Saf maddede kaynarken sıcaklık sabit. Karışımda sabit kalmaz, yavaşça yükselir."
-        }
+      "type": "steps",
+      "title": "Dağda ve düdüklüde kaynama",
+      "steps": [
+        "Dış basınç azaldıkça suyun kaynama sıcaklığı düşer.",
+        "Düdüklü tencerede basınç artar, su daha yüksek sıcaklıkta kaynar."
       ],
-      "start": {}
+      "webScene": {
+        "scene": "boilingAltitude",
+        "beats": [
+          {
+            "phase": "dag",
+            "caption": "Dış basınç azaldıkça suyun kaynama sıcaklığı düşer."
+          },
+          {
+            "phase": "duduklu",
+            "caption": "Düdüklü tencerede basınç artar, su daha yüksek sıcaklıkta kaynar."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
-      "title": "Örnek: grafikten erime ısısı",
-      "lead": "Buzdan buhara grafiğinde 100 g buz, 1 kcal ile 9 kcal arasında 0 °C'de kalıyor (değerler grafiğin notunda). Buzun erime ısısı kaç cal/g'dır?",
+      "title": "Tuzlu su ne zaman donar?",
       "steps": [
-        "Sıcaklığın sabit kaldığı ilk bölüm erimedir.",
-        "Erime için alınan ısı: *Q* = 9 kcal − 1 kcal = 8 kcal = 8000 cal",
-        "*L* = *Q* / *m* = 8000 cal / 100 g = 80 cal/g",
-        "Kaynama bölümü için de aynı yol: 54 000 cal / 100 g = 540 cal/g"
-      ]
+        "Tuzlu su 0 °C'nin altında donar.",
+        "Tuz, yoldaki buzu eritir."
+      ],
+      "webScene": {
+        "scene": "saltIce",
+        "beats": [
+          {
+            "phase": "kap",
+            "caption": "Tuzlu su 0 °C'nin altında donar."
+          },
+          {
+            "phase": "yol",
+            "caption": "Tuz, yoldaki buzu eritir."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
-      "title": "Örnek: buz kalıbı",
-      "lead": "Buz kalıbındaki 0 °C'deki 250 g su donarak 0 °C'deki buza dönüşüyor. Su ne kadar ısı verir? (Erime ısısı 80 cal/g)",
+      "title": "Su donunca genleşir",
       "steps": [
-        "Donma ısısı erime ısısına eşittir: *L* = 80 cal/g",
-        "*Q* = *m*·*L* = 250 g · 80 cal/g = 20 000 cal",
-        "*Q* = 20 kcal; buzdolabı bu ısıyı sudan alıp mutfağa verir.",
-        "Sıcaklık değişmedi ama suyun iç enerjisi 20 kcal azaldı."
-      ]
-    },
-    {
-      "type": "title",
-      "title": "Küresel ısınma afişi",
-      "subtitle": "Zenginleştirme etkinlikleri",
-      "enrichment": true
+        "Donan su genleşir; dolu şişe çatlar.",
+        "4 °C'deki su en yoğundur, dibe iner; göl üstten donar."
+      ],
+      "webScene": {
+        "scene": "waterAnomaly",
+        "beats": [
+          {
+            "phase": "sise",
+            "caption": "Donan su genleşir; dolu şişe çatlar."
+          },
+          {
+            "phase": "gol",
+            "caption": "4 °C'deki su en yoğundur, dibe iner; göl üstten donar."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
     },
     {
       "type": "steps",
-      "title": "Etkinlik: küresel ısınma afişi",
-      "enrichment": true,
+      "title": "Oyun: hâl değiştir",
+      "lead": "Hangi adımda ne kadar ısı gerekir?",
       "steps": [
-        "**Konu:** Küresel ısınmanın nedenleri ve sürecin nasıl ilerlediği.",
-        "**Kavramlar:** Isı, sıcaklık, hâl değişimi ve ışımayla ısı aktarımı (sera etkisi) afişte doğru kullanılsın.",
-        "**İçerik:** Buzulların erimesi, deniz seviyesi, canlılara etkiler ve bireysel çözüm önerileri.",
-        "**Kaynak:** Bilgileri güvenilir kaynaklardan alın; kaynakları afişin altına yazın.",
-        "**Sunum:** Afişleri sınıfta sergileyin; birbirinizin afişindeki kavram kullanımını değerlendirin."
-      ]
+        "**Hangi hâl değişimi?** Olayın adını seçin.",
+        "**Buzu erit:** gereken ısıyı bulun.",
+        "**Grafiği oku:** erime ısısını bulun.",
+        "**Buzdan ılık suya:** üç adımı toplayın."
+      ],
+      "webSim": {
+        "simulation": "phaseHeatGame",
+        "start": {}
+      }
     },
     {
       "type": "summary",

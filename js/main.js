@@ -181,7 +181,7 @@ const rozet = (s) => [
   gerekirse(s.enrichment, `<span class="etiket">${simge("sparkles")}<span>Zenginleştirme</span></span>`),
 ].join("");
 
-const SONRA_BANKA = ["g9-akiskanlar-", "g9-kuvvet-ve-hareket-", "g9-fizik-bilimi-", "g10-dalgalar-", "g10-kuvvet-ve-hareket-", "g10-enerji-", "g10-elektrik-", "g11-kuvvet-ve-hareket-", "g11-elektrik-", "g11-optik-"];
+const SONRA_BANKA = ["g9-enerji-", "g9-akiskanlar-", "g9-kuvvet-ve-hareket-", "g9-fizik-bilimi-", "g10-dalgalar-", "g10-kuvvet-ve-hareket-", "g10-enerji-", "g10-elektrik-", "g11-kuvvet-ve-hareket-", "g11-elektrik-", "g11-optik-"];
 async function konuSayfasi(konuId, indeks) {
   const [k, konum] = await Promise.all([konu(konuId), konuKonumu(konuId)]);
   const sinif = konum?.sinif;

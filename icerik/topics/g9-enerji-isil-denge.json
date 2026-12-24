@@ -11,17 +11,6 @@
     },
     {
       "type": "steps",
-      "title": "Derse bir bardak sıcak suyla başlayalım",
-      "lead": "Öğretmen bir bardak sıcak suyun sıcaklığını bir öğrenciye ölçtürür ve tahtaya yazar.",
-      "steps": [
-        "Tahmin edin: Ders sonunda suyun sıcaklığı kaç °C olur?",
-        "Sıcak suyu çabuk soğutmak için neler yapılabilir? Düşünün, eşinizle konuşun, sınıfla paylaşın.",
-        "Ders sonunda su yeniden ölçülür ve sınıfın sıcaklığıyla karşılaştırılır.",
-        "Gözlem: Su sınıfın sıcaklığına yaklaşır. Buharlaşma yüzünden biraz altında ölçülebilir; nedenini tartışın."
-      ]
-    },
-    {
-      "type": "steps",
       "title": "Hatırlayalım: ısı, öz ısı ve ısı sığası",
       "recallFrom": [
         "g9-enerji-ic-enerji-isi-ve-sicaklik",
@@ -46,28 +35,31 @@
       ]
     },
     {
-      "type": "animation",
-      "title": "Önce ve sonra",
-      "scene": "thermalBeforeAfter",
-      "beats": [
-        {
-          "phase": "setup",
-          "caption": "K ile L aynı maddeden; L'nin ısı sığası 2 katı. K 80 °C, L 20 °C; kutu yalıtılmış, ısı kaybı yok."
-        },
-        {
-          "phase": "contact",
-          "caption": "Bloklar temas edince ısı K'den L'ye akar: sıcaklıklar yaklaşır, ısı oku inceler (×120 hızlı)."
-        },
-        {
-          "phase": "equal",
-          "caption": "Sıcaklıklar eşitlendi: 40 °C. Net ısı akışı durdu; denge L'nin ilk sıcaklığına daha yakın."
-        },
-        {
-          "phase": "compare",
-          "caption": "K 40 °C soğudu, L 20 °C ısındı; verilen = alınan. Isı sığası küçük olanın sıcaklığı daha çok değişir."
-        }
+      "type": "steps",
+      "title": "Temas eden iki blok",
+      "steps": [
+        "Isı, sıcak K'den soğuk L'ye geçer.",
+        "Sıcaklıklar 40 °C'de eşitlenir: ısıl denge.",
+        "Isı sığası küçük olanın sıcaklığı daha çok değişir."
       ],
-      "start": {}
+      "webScene": {
+        "scene": "touchBlocks",
+        "beats": [
+          {
+            "phase": "temas",
+            "caption": "Isı, sıcak K'den soğuk L'ye geçer."
+          },
+          {
+            "phase": "grafik",
+            "caption": "Sıcaklıklar 40 °C'de eşitlenir: ısıl denge."
+          },
+          {
+            "phase": "neden",
+            "caption": "Isı sığası küçük olanın sıcaklığı daha çok değişir."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
@@ -81,32 +73,93 @@
     },
     {
       "type": "steps",
-      "title": "Deney: sıcak ve soğuk suyu karıştıralım",
+      "title": "Sıcak ve soğuk suyu karıştır",
       "steps": [
-        "**Düzenek:** Köpük bardak (yalıtılmış kap), terazi, termometre, sıcak ve soğuk su, sıvı yağ.",
-        "**Bağımsız değişken:** Her denemede yalnızca birini değiştirin: önce kütleleri, sonra maddenin cinsini.",
-        "**Bağımlı ve sabit:** Bağımlı: denge sıcaklığı. Sabit: kap ve o denemede değiştirilmeyen değişkenler.",
-        "**Yöntem:** Kütleleri ve ilk sıcaklıkları ölçün; karıştırın, termometre değişmeyi bırakınca okuyun. Tabloya yazın.",
-        "**Sıvı yağlı deneme:** Su ile yağ karışmaz, yağ üstte kalır. Sürekli karıştırın; termometreyi iki katmanın sınırında tutun.",
-        "**Beklenen sonuç:** Denge sıcaklığı, ısı sığası büyük olanın ilk sıcaklığına daha yakındır."
+        "Kütleler eşitse denge tam ortadadır.",
+        "Sıcak su çoksa denge sıcağa yaklaşır.",
+        "Soğuk su çoksa denge soğuğa yaklaşır.",
+        "Yağın öz ısısı küçüktür; denge suya yaklaşır."
+      ],
+      "webScene": {
+        "scene": "mixWater",
+        "beats": [
+          {
+            "phase": "esit",
+            "caption": "Kütleler eşitse denge tam ortadadır."
+          },
+          {
+            "phase": "sicak",
+            "caption": "Sıcak su çoksa denge sıcağa yaklaşır."
+          },
+          {
+            "phase": "soguk",
+            "caption": "Soğuk su çoksa denge soğuğa yaklaşır."
+          },
+          {
+            "phase": "yag",
+            "caption": "Yağın öz ısısı küçüktür; denge suya yaklaşır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "formula",
+      "title": "Isıl dengenin matematiksel modeli",
+      "formula": "*Q*_{alınan} = *Q*_{verilen}",
+      "notes": [
+        "*Q*_{alınan}: soğuk maddenin aldığı ısı (cal)",
+        "*Q*_{verilen}: sıcak maddenin verdiği ısı (cal)",
+        "*m*₁·*c*₁·(*T*₁ − *T*) = *m*₂·*c*₂·(*T* − *T*₂)",
+        "*T*: denge sıcaklığı; *T*₁ sıcak, *T*₂ soğuk maddenin ilk sıcaklığı",
+        "Bağıntı, kap yalıtılmışsa, kabın aldığı ısı önemsenmiyorsa ve hâl değişimi yoksa geçerlidir.",
+        "1 cal = 4,2 J"
       ]
     },
     {
       "type": "steps",
-      "title": "Ölçüm tablosu",
-      "lead": "Örnek veri (gerçek ölçüm değildir). Sıcak sıvılar 70 °C, soğuk sıvılar 10 °C; kap yalıtılmış. Sıvı yağın öz ısısı suyunkinin yarısı.",
+      "title": "Denge bir tahterevalli gibi",
       "steps": [
-        "100 g sıcak su + 100 g soğuk su → 40 °C",
-        "200 g sıcak su + 100 g soğuk su → 50 °C",
-        "100 g sıcak su + 200 g soğuk su → 30 °C",
-        "100 g sıcak su + 100 g soğuk sıvı yağ → 50 °C",
-        "Yorum: Denge sıcaklığı, ısı sığası büyük olanın ilk sıcaklığına yakındır."
-      ]
+        "Kütleler eşitse destek tam ortada durur.",
+        "Kütle 2 kat olunca destek ona yaklaşır."
+      ],
+      "webScene": {
+        "scene": "balancePoint",
+        "beats": [
+          {
+            "phase": "esit",
+            "caption": "Kütleler eşitse destek tam ortada durur."
+          },
+          {
+            "phase": "agir",
+            "caption": "Kütle 2 kat olunca destek ona yaklaşır."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
     },
     {
-      "type": "simulation",
-      "title": "Simülasyon: sıcak ve soğuk suyu karıştıralım",
-      "simulation": "thermalEquilibrium"
+      "type": "steps",
+      "title": "Metal hangisi?",
+      "steps": [
+        "Sıcak metal soğuk suya atılır, denge beklenir.",
+        "Verilen ve alınan ısı eşitlenir, öz ısı bulunur."
+      ],
+      "webScene": {
+        "scene": "unknownMetal",
+        "beats": [
+          {
+            "phase": "at",
+            "caption": "Sıcak metal soğuk suya atılır, denge beklenir."
+          },
+          {
+            "phase": "hesap",
+            "caption": "Verilen ve alınan ısı eşitlenir, öz ısı bulunur."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
@@ -121,86 +174,64 @@
       ]
     },
     {
-      "type": "animation",
-      "title": "Buz bitmeden denge 0 °C'de",
-      "scene": "iceWater",
-      "beats": [
-        {
-          "phase": "setup",
-          "caption": "25 °C su; üstte 0 °C'de bol buz. Buz atılırsa ne olur?"
-        },
-        {
-          "phase": "drop",
-          "caption": "Buz suya atıldı: ısı sıcak sudan soğuk buza akar."
-        },
-        {
-          "phase": "cool",
-          "caption": "Su soğur; buz erirken ısı alır, 0 °C'de kalır (×120 hızlı)."
-        },
-        {
-          "phase": "equal",
-          "caption": "10. dk: buz bitmedi, buz + su 0 °C'de dengede."
-        },
-        {
-          "phase": "fewIce",
-          "caption": "Aynı su, bu kez az buz: üç küçük kalıp atılır."
-        },
-        {
-          "phase": "fewIceGraph",
-          "caption": "Buz biter, karışım ısınır: denge 0 °C'nin üstünde (7,5 °C)."
-        }
+      "type": "steps",
+      "title": "Suya buz atınca",
+      "steps": [
+        "Buz bitmezse denge 0 °C'dedir.",
+        "Buz biterse denge 0 °C'nin üstündedir."
       ],
-      "start": {}
-    },
-    {
-      "type": "simulation",
-      "title": "Simülasyon: su ve buz karışımı",
-      "simulation": "iceWaterMix"
-    },
-    {
-      "type": "formula",
-      "title": "Isıl dengenin matematiksel modeli",
-      "formula": "*Q*_{alınan} = *Q*_{verilen}",
-      "notes": [
-        "*Q*_{alınan}: soğuk maddenin aldığı ısı (cal)",
-        "*Q*_{verilen}: sıcak maddenin verdiği ısı (cal)",
-        "*m*₁·*c*₁·(*T*₁ − *T*) = *m*₂·*c*₂·(*T* − *T*₂)",
-        "*T*: denge sıcaklığı; *T*₁ sıcak, *T*₂ soğuk maddenin ilk sıcaklığı",
-        "Bağıntı, kap yalıtılmışsa, kabın aldığı ısı önemsenmiyorsa ve hâl değişimi yoksa geçerlidir."
-      ]
+      "webScene": {
+        "scene": "iceInWater",
+        "beats": [
+          {
+            "phase": "cok",
+            "caption": "Buz bitmezse denge 0 °C'dedir."
+          },
+          {
+            "phase": "az",
+            "caption": "Buz biterse denge 0 °C'nin üstündedir."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
-      "title": "Örnek: küvette ılık su",
-      "lead": "Küvette 50 °C'deki 30 kg sıcak su var. Suyun 36 °C olması için 15 °C'deki soğuk sudan kaç kg eklenmelidir? (Isı kaybı yok)",
+      "title": "Buzlu suyun hesabı",
       "steps": [
-        "Sıcak su ısı verir: *Q*_{verilen} = 30 kg · *c* · (50 °C − 36 °C)",
-        "Soğuk su ısı alır: *Q*_{alınan} = *m* · *c* · (36 °C − 15 °C)",
-        "Eşitle, *c* sadeleşir: 30 · 14 = *m* · 21 → 420 = 21·*m*",
-        "*m* = 20 kg"
-      ]
+        "Önce suyun verebileceği ısı buzu eritmeye yeter mi, bakılır.",
+        "Kalan ısı bütün suyu 7,5 °C'ye çıkarır."
+      ],
+      "webScene": {
+        "scene": "iceMath",
+        "beats": [
+          {
+            "phase": "erit",
+            "caption": "Önce suyun verebileceği ısı buzu eritmeye yeter mi, bakılır."
+          },
+          {
+            "phase": "kalan",
+            "caption": "Kalan ısı bütün suyu 7,5 °C'ye çıkarır."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
     },
     {
       "type": "steps",
-      "title": "Örnek: hangi metal?",
-      "lead": "100 °C'deki 200 g metal blok, yalıtılmış kaptaki 20 °C'deki 300 g suya atılıyor; denge 30 °C'de kuruluyor. Metalin öz ısısı nedir? (Suyun öz ısısı 1 cal/(g·°C))",
+      "title": "Oyun: dengeyi bul",
+      "lead": "Verilen ısı alınan ısıya eşittir.",
       "steps": [
-        "Suyun aldığı ısı: 300 g · 1 cal/(g·°C) · 10 °C = 3000 cal",
-        "Metalin verdiği ısı da 3000 cal; sıcaklık değişimi 100 °C − 30 °C = 70 °C",
-        "*c* = 3000 cal / (200 g · 70 °C) ≈ 0,21 cal/(g·°C)",
-        "Öz ısı tablosuna göre bu metal büyük olasılıkla alüminyumdur."
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Takım çalışması: kısa rapor",
-      "steps": [
-        "**Konu:** Isı, sıcaklık, hâl değişimi ve ısıl denge konularındaki gözlem ve çıkarımlarınız.",
-        "**Veri:** Deney tablonuz ve sıcaklık–zaman grafiğiniz.",
-        "**Çıkarım:** Denge sıcaklığı neye bağlı? Hangi değişkenler etkili oldu?",
-        "**Hata kaynakları:** Kabın aldığı ısı, ortama ısı kaybı, okuma hataları.",
-        "**Paylaşım:** Raporu grupça hazırlayın, iş bölümünü yazın, sınıfla paylaşın."
-      ]
+        "**Dengede ne olur?** Doğru yanıtı seçin.",
+        "**Karıştır:** denge sıcaklığını bulun.",
+        "**Banyo suyu:** eklenecek soğuk suyu bulun.",
+        "**Buzla soğut** (ek bilgi): gereken buzu bulun."
+      ],
+      "webSim": {
+        "simulation": "balanceTempGame",
+        "start": {}
+      }
     },
     {
       "type": "summary",

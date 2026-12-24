@@ -376,19 +376,19 @@
       "alt": "kavramlar",
       "ad": "İç enerji, sıcaklık ve ısı kavramları",
       "ilkSlayt": 0,
-      "sonSlayt": 5
+      "sonSlayt": 6
     },
     {
       "alt": "isi-yonu",
       "ad": "Isının yönü ve iç enerji değişimi",
-      "ilkSlayt": 6,
+      "ilkSlayt": 7,
       "sonSlayt": 10
     },
     {
       "alt": "uygulamalar",
       "ad": "Örnekler ve günlük yaşam",
       "ilkSlayt": 11,
-      "sonSlayt": 15
+      "sonSlayt": 13
     }
   ],
   "g9-enerji-isi-oz-isi-isi-sigasi": [
@@ -396,19 +396,19 @@
       "alt": "termometre",
       "ad": "Sıcaklık ölçekleri ve termometre",
       "ilkSlayt": 0,
-      "sonSlayt": 5
+      "sonSlayt": 6
     },
     {
       "alt": "oz-isi-sigasi",
       "ad": "Öz ısı ve ısı sığası",
-      "ilkSlayt": 6,
+      "ilkSlayt": 7,
       "sonSlayt": 13
     },
     {
       "alt": "hesap-uygulama",
       "ad": "Isı hesapları ve uygulamalar",
       "ilkSlayt": 14,
-      "sonSlayt": 20
+      "sonSlayt": 17
     }
   ],
   "g9-enerji-hal-degisimi": [
@@ -416,19 +416,19 @@
       "alt": "hal-degisimleri",
       "ad": "Hâller ve hâl değişimleri",
       "ilkSlayt": 0,
-      "sonSlayt": 8
+      "sonSlayt": 7
     },
     {
       "alt": "grafik-ve-isi",
       "ad": "Sıcaklık–ısı grafiği ve hâl değişimi ısısı",
-      "ilkSlayt": 9,
-      "sonSlayt": 12
+      "ilkSlayt": 8,
+      "sonSlayt": 11
     },
     {
       "alt": "etkenler-ornekler",
       "ad": "Basınç, saflık ve örnekler",
-      "ilkSlayt": 13,
-      "sonSlayt": 19
+      "ilkSlayt": 12,
+      "sonSlayt": 17
     }
   ],
   "g9-enerji-isil-denge": [
@@ -436,19 +436,19 @@
       "alt": "kavram",
       "ad": "Isıl denge kavramı",
       "ilkSlayt": 0,
-      "sonSlayt": 5
+      "sonSlayt": 4
     },
     {
       "alt": "karisim",
       "ad": "Sıcak ve soğuk su karışımı",
-      "ilkSlayt": 6,
+      "ilkSlayt": 5,
       "sonSlayt": 8
     },
     {
       "alt": "hal-degisimli-denge",
       "ad": "Hâl değişimli denge ve model",
       "ilkSlayt": 9,
-      "sonSlayt": 16
+      "sonSlayt": 13
     }
   ],
   "g9-enerji-isi-aktarim-yollari": [
@@ -456,19 +456,19 @@
       "alt": "yollar",
       "ad": "Isı aktarım yolları ve sınıflama",
       "ilkSlayt": 0,
-      "sonSlayt": 8
+      "sonSlayt": 7
     },
     {
       "alt": "isima-sera",
       "ad": "Işıma, deneyler ve sera etkisi",
-      "ilkSlayt": 9,
-      "sonSlayt": 14
+      "ilkSlayt": 8,
+      "sonSlayt": 11
     },
     {
       "alt": "uygulamalar",
       "ad": "Güneş enerjili uygulamalar",
-      "ilkSlayt": 15,
-      "sonSlayt": 22
+      "ilkSlayt": 12,
+      "sonSlayt": 17
     }
   ],
   "g9-enerji-isi-iletim-hizi": [
@@ -476,19 +476,19 @@
       "alt": "iletim-hizi",
       "ad": "Isı iletim hızı",
       "ilkSlayt": 0,
-      "sonSlayt": 6
+      "sonSlayt": 5
     },
     {
       "alt": "etmenler",
       "ad": "İletim hızını etkileyen etmenler",
-      "ilkSlayt": 7,
-      "sonSlayt": 11
+      "ilkSlayt": 6,
+      "sonSlayt": 10
     },
     {
       "alt": "yalitim",
       "ad": "Yalıtım ve uygulamalar",
-      "ilkSlayt": 12,
-      "sonSlayt": 22
+      "ilkSlayt": 11,
+      "sonSlayt": 19
     }
   ],
   "g10-kuvvet-ve-hareket-sabit-hizli-hareket": [

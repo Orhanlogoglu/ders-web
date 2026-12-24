@@ -11,18 +11,6 @@
     },
     {
       "type": "steps",
-      "title": "Tartışalım: elimize ne geçer?",
-      "lead": "Önce tahminlerinizi yazın; dersin sonunda yeniden bakacağız.",
-      "steps": [
-        "Sıcak çay bardağını tutunca elimiz ısınır. Çaydan elimize ne geçer?",
-        "Termometre neyi ölçer: ısıyı mı, sıcaklığı mı?",
-        "Bir küvet ılık suyun mu, bir fincan kaynar suyun mu enerjisi daha çok?",
-        "Buz eriyip su olurken ısı alır. Sıcaklığı neden değişmez?",
-        "Bu derste üç kavramı birbirinden ayıracağız: iç enerji, ısı ve sıcaklık."
-      ]
-    },
-    {
-      "type": "steps",
       "title": "Madde taneciklerden oluşur",
       "steps": [
         "**Tanecik:** Maddeyi oluşturan atom ya da moleküller. Gözle görülemeyecek kadar küçüktür.",
@@ -30,6 +18,28 @@
         "**Kinetik enerji:** Taneciklerin hareketinden gelen enerji. Hızlı tanecik daha çok kinetik enerjiye sahiptir.",
         "**Potansiyel enerji:** Tanecikler arasındaki çekim kuvvetlerinden gelen enerji. Hâl değişince değişir."
       ]
+    },
+    {
+      "type": "steps",
+      "title": "Boya hangi suda hızlı yayılır?",
+      "steps": [
+        "Boya sıcak suda çok daha çabuk yayılır.",
+        "Sıcak suyun tanecikleri ortalamada daha hızlıdır."
+      ],
+      "webScene": {
+        "scene": "dyeSpread",
+        "beats": [
+          {
+            "phase": "damla",
+            "caption": "Boya sıcak suda çok daha çabuk yayılır."
+          },
+          {
+            "phase": "neden",
+            "caption": "Sıcak suyun tanecikleri ortalamada daha hızlıdır."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
@@ -42,59 +52,112 @@
       ]
     },
     {
-      "type": "animation",
-      "title": "Sıcaklık mı, iç enerji mi?",
-      "scene": "particleModel",
-      "beats": [
-        {
-          "phase": "setup",
-          "caption": "Çay 80 °C, küvetteki su 40 °C. Tanecikler hiç durmaz."
-        },
-        {
-          "phase": "speed",
-          "caption": "Çayın tanecikleri daha hızlı: sıcaklık, ortalama hızın göstergesi."
-        },
-        {
-          "phase": "count",
-          "caption": "Küvette çok daha fazla tanecik var: toplam enerji, yani iç enerji büyük."
-        },
-        {
-          "phase": "half",
-          "caption": "Yarısı ayrılınca sıcaklık aynı kalır; iç enerji yarıya iner."
-        },
-        {
-          "phase": "cool",
-          "caption": "Çay soğurken tanecikleri yavaşlar, iç enerjisi azalır."
-        }
+      "type": "steps",
+      "title": "Çay mı, küvet mi?",
+      "steps": [
+        "Çayın tanecikleri daha hızlı: sıcaklığı büyük.",
+        "Küvette tanecik çok daha fazla: iç enerjisi büyük.",
+        "Suyun yarısı ayrılınca sıcaklık aynı kalır, iç enerji yarıya iner."
       ],
-      "start": {}
+      "webScene": {
+        "scene": "teaVsBath",
+        "beats": [
+          {
+            "phase": "hiz",
+            "caption": "Çayın tanecikleri daha hızlı: sıcaklığı büyük."
+          },
+          {
+            "phase": "say",
+            "caption": "Küvette tanecik çok daha fazla: iç enerjisi büyük."
+          },
+          {
+            "phase": "yari",
+            "caption": "Suyun yarısı ayrılınca sıcaklık aynı kalır, iç enerji yarıya iner."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
       "title": "İç enerji neye bağlı?",
       "steps": [
-        "**Madde miktarı:** Aynı sıcaklıkta 2 kat kütlede 2 kat tanecik, 2 kat iç enerji vardır.",
-        "**Sıcaklık:** Aynı maddenin sıcaklığı artınca tanecikler hızlanır, iç enerji artar.",
-        "**Hâl:** 0 °C'deki su, aynı kütledeki 0 °C'deki buzdan daha çok iç enerjiye sahiptir.",
-        "**Maddenin cinsi:** Tanecik yapısı farklı maddelerde, aynı sıcaklıkta da iç enerji farklıdır."
-      ]
-    },
-    {
-      "type": "imageText",
-      "title": "Sınıflama tablosu: üç kavramı ayıralım",
-      "image": "g9-enerji-kavram-tablosu.png",
-      "body": ""
+        "Madde miktarı artınca iç enerji artar.",
+        "Sıcaklık artınca iç enerji artar.",
+        "0 °C'deki suyun iç enerjisi, aynı kütledeki 0 °C'deki buzdan büyüktür.",
+        "Maddenin cinsi de iç enerjiyi etkiler."
+      ],
+      "webScene": {
+        "scene": "innerFactors",
+        "beats": [
+          {
+            "phase": "kutle",
+            "caption": "Madde miktarı artınca iç enerji artar."
+          },
+          {
+            "phase": "sicaklik",
+            "caption": "Sıcaklık artınca iç enerji artar."
+          },
+          {
+            "phase": "hal",
+            "caption": "0 °C'deki suyun iç enerjisi, aynı kütledeki 0 °C'deki buzdan büyüktür."
+          },
+          {
+            "phase": "cins",
+            "caption": "Maddenin cinsi de iç enerjiyi etkiler."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
-      "title": "Isının yönü",
+      "title": "Üç kavramı ayıralım",
       "steps": [
-        "**Sıcaktan soğuğa:** Isı kendiliğinden yüksek sıcaklıktaki maddeden düşük sıcaklıktakine akar.",
-        "**Isı veren:** İç enerjisi azalır; çoğu zaman sıcaklığı düşer.",
-        "**Isı alan:** İç enerjisi artar; sıcaklığı yükselir ya da hâli değişir.",
-        "**“Soğuk” aktarılmaz:** Buzlu içecek elimizi soğutur, çünkü elimizden içeceğe ısı geçer.",
-        "**Sıcaklıklar eşitse:** Net ısı akışı olmaz (Isıl Denge konusu)."
-      ]
+        "Sıcaklık bir göstergedir, termometreyle ölçülür.",
+        "İç enerji maddede bulunur.",
+        "Isı, aktarılırken enerjiye verilen addır."
+      ],
+      "webScene": {
+        "scene": "threeWords",
+        "beats": [
+          {
+            "phase": "sicaklik",
+            "caption": "Sıcaklık bir göstergedir, termometreyle ölçülür."
+          },
+          {
+            "phase": "icenerji",
+            "caption": "İç enerji maddede bulunur."
+          },
+          {
+            "phase": "isi",
+            "caption": "Isı, aktarılırken enerjiye verilen addır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Isı hangi yöne geçer?",
+      "steps": [
+        "Isı kendiliğinden sıcaktan soğuğa geçer.",
+        "Buzlu bardakta da ısı, sıcak elden soğuk içeceğe geçer."
+      ],
+      "webScene": {
+        "scene": "heatDirection",
+        "beats": [
+          {
+            "phase": "sicak",
+            "caption": "Isı kendiliğinden sıcaktan soğuğa geçer."
+          },
+          {
+            "phase": "soguk",
+            "caption": "Buzlu bardakta da ısı, sıcak elden soğuk içeceğe geçer."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "formula",
@@ -105,82 +168,95 @@
         "*Q*_{alınan}: maddenin aldığı ısı (cal)",
         "*Q*_{verilen}: maddenin verdiği ısı (cal)",
         "Bağıntı, madde yalnızca ısı alıp verdiğinde geçerlidir.",
-        "Δ*E* artıysa iç enerji artar: madde ısınır ya da hâl değiştirir; eksiyse azalır."
+        "Δ*E* artıysa iç enerji artar: madde ısınır ya da hâl değiştirir; eksiyse azalır.",
+        "1 cal = 4,2 J"
       ]
     },
     {
-      "type": "animation",
+      "type": "steps",
       "title": "Çorba soğuyor, süt ılınıyor",
-      "scene": "coolingRoom",
-      "beats": [
-        {
-          "phase": "setup",
-          "caption": "Oda 24 °C. Çorba 90 °C, buzdolabından yeni çıkan süt 4 °C; her kapta bir termometre var."
-        },
-        {
-          "phase": "heat",
-          "caption": "Isı sıcaktan soğuğa akar: çorba ısı verir (iç enerjisi azalır), süt ısı alır (iç enerjisi artar)."
-        },
-        {
-          "phase": "flow",
-          "caption": "Zaman hızlandırıldı (×360). Çorbanın tanecikleri yavaşlar, sütünkiler hızlanır; oklar küçülür."
-        },
-        {
-          "phase": "settle",
-          "caption": "İkisi de oda sıcaklığına yaklaşır. Sıcaklıklar eşitlenince net ısı akışı olmaz (ısıl denge)."
-        }
+      "steps": [
+        "Çorba ısı verir, süt ısı alır.",
+        "İkisi de oda sıcaklığına yaklaşır; fark azaldıkça değişim yavaşlar."
       ],
-      "start": {}
+      "webScene": {
+        "scene": "soupMilk",
+        "beats": [
+          {
+            "phase": "akis",
+            "caption": "Çorba ısı verir, süt ısı alır."
+          },
+          {
+            "phase": "grafik",
+            "caption": "İkisi de oda sıcaklığına yaklaşır; fark azaldıkça değişim yavaşlar."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
-      "title": "Deney: boya hangi suda hızlı yayılır?",
+      "title": "Üç olay, bir kural",
       "steps": [
-        "**Düzenek:** İki özdeş bardak; birinde soğuk, ötekinde sıcak su. İkisine aynı anda birer damla gıda boyası damlatılır.",
-        "**Değişkenler:** Bağımsız: suyun sıcaklığı. Bağımlı: boyanın yayılma hızı. Sabit: su ve boya miktarı.",
-        "**Tahmin:** Boya hangi bardakta daha çabuk yayılır? Neden?",
-        "**Beklenen sonuç:** Sıcak suda boya daha çabuk yayılır; sıcak suyun tanecikleri ortalamada daha hızlıdır.",
-        "**Genelleme:** Sıcaklık arttıkça taneciklerin ortalama kinetik enerjisi artar."
-      ]
+        "Süt 8 kcal alıp 2 kcal verirse iç enerjisi 6 kcal artar.",
+        "Eriyen buzun iç enerjisi artar, sıcaklığı değişmez.",
+        "Isı veren çayın iç enerjisi ve sıcaklığı azalır."
+      ],
+      "webScene": {
+        "scene": "energyBudget",
+        "beats": [
+          {
+            "phase": "sut",
+            "caption": "Süt 8 kcal alıp 2 kcal verirse iç enerjisi 6 kcal artar."
+          },
+          {
+            "phase": "buz",
+            "caption": "Eriyen buzun iç enerjisi artar, sıcaklığı değişmez."
+          },
+          {
+            "phase": "cay",
+            "caption": "Isı veren çayın iç enerjisi ve sıcaklığı azalır."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
-      "title": "Örnek: ocaktaki süt",
-      "lead": "Zehra ocakta bir tencere sütü ısıtıyor. Süt ocaktan 8 kcal ısı alıyor; bu sırada yüzeyinden havaya 2 kcal ısı veriyor. Sütün iç enerjisi nasıl değişir?",
+      "title": "Isı almadan ısınmak",
       "steps": [
-        "Süt hem ısı alıyor hem ısı veriyor; ikisini birlikte düşünürüz.",
-        "Δ*E* = *Q*_{alınan} − *Q*_{verilen} = 8 kcal − 2 kcal",
-        "Δ*E* = 6 kcal; değişim artı: sütün iç enerjisi artar.",
-        "Sütün sıcaklığı yükselir: tanecikleri ortalamada hızlanır."
-      ]
+        "Sürtünmede yapılan iş iç enerjiyi artırır.",
+        "Hızla sıkıştırılan hava ısınır."
+      ],
+      "webScene": {
+        "scene": "rubHands",
+        "beats": [
+          {
+            "phase": "surt",
+            "caption": "Sürtünmede yapılan iş iç enerjiyi artırır."
+          },
+          {
+            "phase": "pompa",
+            "caption": "Hızla sıkıştırılan hava ısınır."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
     },
     {
       "type": "steps",
-      "title": "Örnek: üç gözlem, bir genelleme",
-      "lead": "(1) Ocaktaki su ısı alıyor, sıcaklığı artıyor. (2) Bardaktaki buz ısı alıyor, eriyor; sıcaklığı 0 °C'de kalıyor. (3) Masadaki çay ısı veriyor, soğuyor. Hangi genellemeye ulaşırız?",
+      "title": "Oyun: enerji hesabı",
+      "lead": "Alınan ve verilen ısıyı izle.",
       "steps": [
-        "1. gözlem: ısı alındı → iç enerji arttı, sıcaklık arttı.",
-        "2. gözlem: ısı alındı → iç enerji arttı, sıcaklık değişmedi; hâl değişti.",
-        "3. gözlem: ısı verildi → iç enerji azaldı, sıcaklık düştü.",
-        "Genelleme: Isı alan maddenin iç enerjisi artar, veren maddeninki azalır; sıcaklık her zaman değişmeyebilir."
-      ]
-    },
-    {
-      "type": "title",
-      "title": "Haberlerde ısı ve sıcaklık",
-      "subtitle": "Zenginleştirme etkinlikleri",
-      "enrichment": true
-    },
-    {
-      "type": "steps",
-      "title": "Araştırma: haberlerde ısı ve sıcaklık",
-      "enrichment": true,
-      "steps": [
-        "**Görev:** Ulusal yayın yapan üç farklı haber kaynağından ısı ve sıcaklık sözcüklerinin geçtiği cümleleri toplayın.",
-        "**İnceleme:** Sözcük bilimsel olarak doğru mu? “Isılar mevsim normallerinin üzerinde” gibi cümleleri işaretleyin.",
-        "**Düzeltme:** Yanlış cümleleri doğru kavramla yeniden yazın: “Sıcaklıklar mevsim normallerinin üzerinde.”",
-        "**Rapor:** Kaynakları, cümleleri, doğru ve yanlış kullanım sayılarını ve düzeltmeleri kısa bir raporda toplayın."
-      ]
+        "**Artar mı, azalır mı?** Doğru yanıtı seçin.",
+        "**Değişimi bul:** iç enerjinin yeni düzeyini gösterin.",
+        "**Ocağı ayarla:** gereken ısıyı verin."
+      ],
+      "webSim": {
+        "simulation": "innerEnergyGame",
+        "start": {}
+      }
     },
     {
       "type": "summary",
@@ -191,7 +267,8 @@
         "Isı, sıcaklık farkı nedeniyle aktarılan enerjidir (cal); madde ısı içermez.",
         "Isı sıcaktan soğuğa akar; “soğuk” diye aktarılan bir şey yoktur.",
         "Isı alan maddenin iç enerjisi artar: sıcaklığı yükselir ya da hâli değişir.",
-        "Δ*E* = *Q*_{alınan} − *Q*_{verilen}"
+        "Δ*E* = *Q*_{alınan} − *Q*_{verilen}",
+        "1 cal = 4,2 J"
       ]
     }
   ],
