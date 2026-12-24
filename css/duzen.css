@@ -8,11 +8,24 @@
 .dengeli.deney-modu > :is(.duzen-sol, .sim-okumalar) { display: none; }
 @media (min-width: 900px) {
   .sim.dengeli { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); row-gap: var(--s); }
-  /* Geniş ama kısa ekranda çizim yüksekliğe göre küçülür; altındaki değerler kesilmez. */
-  .dengeli .sim-sahne { width: calc(100% - 2px); max-width: calc((100dvh - 430px) * 640 / 420); margin-inline: auto; }
+  /* Ekranın tamamı kullanılır (2026-12-24, iPad Safari): çerçeve genişler, çizim başlık ile alttaki değerler arasındaki yüksekliğin izin verdiği en büyük boyda. */
+  .sunum.genis-duzen { max-width: min(100%, 178dvh); }
+  .genis-duzen .sahne .slayt { max-width: none; padding: var(--s) 0; }
+  .genis-duzen .yatay .gorsel-kap img { align-self: center; }
+  .genis-duzen .grafik > svg { max-height: calc(100dvh - 430 * var(--u0)); }
+  .genis-duzen .slayt :not(.yatay) > .gorsel-kap img { max-height: calc(100dvh - 380 * var(--u0)); width: auto; margin-inline: auto; }
+  .slayt:has(> .dengeli, > .sim-kap > .dengeli) { gap: var(--s); }
+  .slayt > .sim-kap:has(> .dengeli), .slayt > .dengeli, .sim-kap > .dengeli:not(.deney-modu) { flex: 1 0 auto; }
+  .sim.dengeli:not(.deney-modu) { grid-template-rows: minmax(0, 1fr) auto; align-items: stretch; }
+  .dengeli > .duzen-sol { display: flex; flex-direction: column; min-height: 240px; }
+  .duzen-sol > :is(.sim-sahne, .anim-sahne) { flex: 1; min-height: 0; container-type: size; }
+  .duzen-sol .sim-tuval { width: min(100cqw, 100cqh * 640 / 420); margin-inline: auto; }
+  .duzen-sol .anim-tuval { width: min(100cqw, 100cqh * 585 / 395); margin-inline: auto; }
   .anim.dengeli { align-items: stretch; }
   .anim.dengeli .anim-adimlar { margin: 0; }
 }
+/* Geniş ve basık ekranda çizimi yükseklik sınırlar; kalan genişlik sağdaki metne verilir. */
+@media (min-width: 900px) and (min-aspect-ratio: 8/5) { :is(.sim, .anim).dengeli { grid-template-columns: minmax(0, 1.36fr) minmax(0, 1fr); } }
 /* İki sütunlu maddelerde tek kalan son madde ortalanır. */
 @media (min-width: 900px) { .adimlar.iki.ortali > :last-child:nth-child(odd) { grid-column: 1 / -1; justify-self: center; width: calc((100% - var(--s)) / 2); } }
 /* Üst çubukta "Zenginleştirme" / "Ek bilgi" etiketi varken düğmeler sığsın. */

@@ -113,7 +113,6 @@
     {
       "type": "steps",
       "title": "Bakır kablo ile fiber kablo",
-      "lead": "İkisi de veri taşır, ama farklı yollarla.",
       "steps": [
         "**Taşıyıcı:** Bakırda elektrik sinyali, fiberde ışık atımları ilerler.",
         "**Kapasite:** Fiber aynı anda çok daha fazla veri taşıyabilir.",

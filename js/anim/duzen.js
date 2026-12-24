@@ -4,6 +4,7 @@
 const UNITELER = ["g11-kuvvet-ve-hareket-", "g11-elektrik-", "g11-optik-"];
 export function dengeliDuzen(kok, konuId) {
   if (!kok || !UNITELER.some((u) => konuId?.startsWith(u))) return;
+  kok.closest(".sunum")?.classList.add("genis-duzen");
   kok.querySelector(".adimlar.iki")?.classList.add("ortali");
   for (const [kapSinifi, sahneSinifi, altlar] of [[".sim", ".sim-sahne", [".sim-zaman"]], [".anim", ".anim-sahne", [".anim-denetim"]]]) {
     const kap = kok.querySelector(kapSinifi), sahne = kap?.querySelector(sahneSinifi);

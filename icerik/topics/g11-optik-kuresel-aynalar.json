@@ -213,7 +213,6 @@
     {
       "type": "steps",
       "title": "Çukur ve tümsek aynayı karşılaştıralım",
-      "lead": "Aynı yasa, farklı görüntüler.",
       "steps": [
         "**Benzer:** İkisinde de yansıma yasası her noktada geçerlidir; özel ışınlar aynı mantıkla çizilir.",
         "**Odak:** Çukur aynada gerçektir; tümsek aynada sanaldır (ışınların uzantıları toplanır).",

@@ -12,7 +12,6 @@
     {
       "type": "steps",
       "title": "Prizma nedir?",
-      "lead": "Işığın yolunu değiştiren saydam cisim.",
       "steps": [
         "**Şekil:** Kesiti üçgen olan saydam cisim; ışığın girip çıktığı iki yüzey arasındaki açı tepe açısıdır.",
         "**Tepe açısı:** Eşkenar prizmada 60°; ikizkenar dik prizmada 90° ve iki tane 45°'lik açı vardır.",
