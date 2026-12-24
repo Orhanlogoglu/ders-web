@@ -13,7 +13,7 @@
       "type": "imageText",
       "title": "Eğri yansıtıcı yüzeyler",
       "image": "g11-optik-canak-anten.jpg",
-      "body": "Çanak anten, araba farının yansıtıcısı, makyaj aynası, kör virajdaki trafik aynası ve ısıtıcının parlak yüzeyi eğri yansıtıcılardır. Hangisi ışığı ya da sinyali bir noktada toplar, hangisi geniş bir alanı gösterir?\n\nMakyaj aynası ve trafik aynası küreseldir. Çanak anten ve far yansıtıcısı tam küresel değil, paraboliktir; çanak anten ışık yerine radyo dalgalarını toplar.\n\nIsıtıcının yansıtıcısı gibi bazı yüzeyler silindiriktir: küresel ayna paralel ışığı yaklaşık bir noktada, silindirik ayna bir çizgi üzerinde toplar. Benzerlik ve farkları not edin."
+      "body": "Makyaj aynası ve kör virajdaki trafik aynası küresel aynalardır: biri yakındaki cismi büyütür, öteki geniş bir alanı gösterir.\n\nÇanak anten ve far yansıtıcısı tam küresel değil, paraboliktir; çanak anten ışık yerine radyo dalgalarını toplar."
     },
     {
       "type": "steps",
@@ -29,22 +29,41 @@
       ]
     },
     {
-      "type": "imageText",
-      "title": "Çukur ve tümsek ayna",
-      "image": "g11-optik-kuresel-ayna-kavramlar.png",
-      "body": ""
-    },
-    {
       "type": "steps",
-      "title": "Küresel aynanın elemanları",
+      "title": "Küresel aynalar ve elemanları",
       "steps": [
-        "**Çukur ayna:** Kürenin iç yüzeyi yansıtıcıdır.",
-        "**Tümsek ayna:** Kürenin dış yüzeyi yansıtıcıdır.",
-        "**Merkez (M):** Aynanın parçası olduğu kürenin merkezi.",
-        "**Tepe noktası (T):** Aynanın ortasındaki nokta.",
-        "**Asal eksen:** M ve T'den geçen doğru.",
-        "**Odak noktası (F):** Asal eksene paralel ışınların ya da uzantılarının toplandığı nokta."
-      ]
+        "Küresel ayna bir kürenin parçasıdır. **M**, kürenin merkezidir.",
+        "**T** tepe noktası, **F** odak noktasıdır. M ve T'den geçen doğru **asal eksendir**. Odak uzaklığı *f*, yarıçapın yarısıdır.",
+        "Aynanın her noktasında normal, o noktayı M'ye bağlayan doğrudur; yansıma yasası orada da geçerlidir.",
+        "**Çukur ayna:** iç yüzeyi yansıtır; eksene paralel ışınları F'de toplar.",
+        "**Tümsek ayna:** dış yüzeyi yansıtır; paralel ışınları dağıtır, uzantıları aynanın arkasındaki F'de toplanır."
+      ],
+      "webScene": {
+        "scene": "sphericalMirrorBasics",
+        "beats": [
+          {
+            "phase": "kure",
+            "caption": "Küresel ayna bir kürenin parçasıdır. **M**, kürenin merkezidir."
+          },
+          {
+            "phase": "eleman",
+            "caption": "**T** tepe noktası, **F** odak noktasıdır. M ve T'den geçen doğru **asal eksendir**. Odak uzaklığı *f*, yarıçapın yarısıdır."
+          },
+          {
+            "phase": "yasa",
+            "caption": "Aynanın her noktasında normal, o noktayı M'ye bağlayan doğrudur; yansıma yasası orada da geçerlidir."
+          },
+          {
+            "phase": "cukur",
+            "caption": "**Çukur ayna:** iç yüzeyi yansıtır; eksene paralel ışınları F'de toplar."
+          },
+          {
+            "phase": "tumsek",
+            "caption": "**Tümsek ayna:** dış yüzeyi yansıtır; paralel ışınları dağıtır, uzantıları aynanın arkasındaki F'de toplanır."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "formula",
@@ -58,91 +77,110 @@
       ]
     },
     {
-      "type": "imageText",
-      "title": "Çukur aynada özel ışınlar",
-      "image": "g11-optik-cukur-ozel-isinlar.png",
-      "body": ""
-    },
-    {
-      "type": "imageText",
-      "title": "Tümsek aynada özel ışınlar",
-      "image": "g11-optik-tumsek-ozel-isinlar.png",
-      "body": ""
-    },
-    {
       "type": "steps",
-      "title": "Deney: çukur aynada görüntü nerede oluşur?",
-      "lead": "Gruplar görevleri adil paylaşarak deneyi kendileri tasarlar; örnek bir düzenek:",
+      "title": "Çukur aynada özel ışınlar",
       "steps": [
-        "**Düzenek:** Optik ray üzerinde mum (ya da ışıklı ok), çukur ayna ve küçük beyaz perde.",
-        "**Odak bulma:** Uzaktaki pencerenin net görüntüsü perdeye düşürülür; ayna–perde arası yaklaşık *f*'dir.",
-        "**Değişkenler:** Bağımsız: cismin aynaya uzaklığı. Bağımlı: görüntünün yeri, boyu, düz ya da ters oluşu.",
-        "**Ölçüm:** Her konumda perde, görüntü netleşene kadar kaydırılır; uzaklıklar ve boylar tabloya yazılır.",
-        "**Beklenen sonuç:** F'nin dışında gerçek, ters görüntü perdeye düşer; F ile T arasında perdede görüntü yok.",
-        "**Güvenlik:** Mumu sabitleyin; aynayla güneş ışığını bir noktaya toplamayın."
-      ]
-    },
-    {
-      "type": "graph",
-      "title": "Görüntü uzaklığı–cisim uzaklığı",
-      "graph": {
-        "kind": "line",
-        "xLabel": "Cisim uzaklığı (cm)",
-        "yLabel": "Görüntü uzaklığı (cm)",
-        "series": [
+        "Eksene paralel gelen ışın yansıyınca F'den geçer.",
+        "F'den geçerek gelen ışın eksene paralel yansır.",
+        "M'den geçen ışın aynaya dik gelir; kendi üstüne geri döner.",
+        "T'ye gelen ışın, asal eksenle eşit açı yaparak yansır."
+      ],
+      "webScene": {
+        "scene": "concaveRays",
+        "beats": [
           {
-            "name": "*f* = 10 cm",
-            "points": [
-              [
-                12,
-                60
-              ],
-              [
-                15,
-                30
-              ],
-              [
-                20,
-                20
-              ],
-              [
-                30,
-                15
-              ],
-              [
-                40,
-                13.33
-              ],
-              [
-                60,
-                12
-              ]
-            ]
+            "phase": "paralel",
+            "caption": "Eksene paralel gelen ışın yansıyınca F'den geçer."
+          },
+          {
+            "phase": "odak",
+            "caption": "F'den geçerek gelen ışın eksene paralel yansır."
+          },
+          {
+            "phase": "merkez",
+            "caption": "M'den geçen ışın aynaya dik gelir; kendi üstüne geri döner."
+          },
+          {
+            "phase": "tepe",
+            "caption": "T'ye gelen ışın, asal eksenle eşit açı yaparak yansır."
           }
         ],
-        "shadeArea": false,
-        "note": "Örnek veri (gerçek ölçüm değildir). Cisim 20 cm'de (M'de) iken iki uzaklık eşittir. Cisim F'ye yaklaştıkça görüntü hızla uzaklaşır; cisim uzaklaştıkça görüntü F'ye yaklaşır.",
-        "xStep": 10,
-        "yStep": 10
+        "start": {}
       }
     },
     {
       "type": "steps",
-      "title": "Cismin yerine göre görüntü (çukur ayna)",
+      "title": "Tümsek aynada özel ışınlar",
       "steps": [
-        "M'nin dışında: görüntü F ile M arasında; gerçek, ters, küçük",
-        "M'de: görüntü M'de; gerçek, ters, cisimle aynı boyda",
-        "F ile M arasında: görüntü M'nin dışında; gerçek, ters, büyük",
-        "F'de: yansıyan ışınlar paralel gider; görüntü oluşmaz",
-        "F ile T arasında: görüntü aynanın arkasında; sanal, düz, büyük",
-        "Tümsek aynada her konumda: görüntü aynanın arkasında F ile T arasında; sanal, düz, küçük"
-      ]
+        "Eksene paralel gelen ışın, uzantısı F'den geçecek biçimde yansır.",
+        "F'ye doğru gelen ışın eksene paralel yansır.",
+        "M'ye doğru gelen ışın kendi üstüne geri döner.",
+        "T'ye gelen ışın, asal eksenle eşit açı yaparak yansır."
+      ],
+      "webScene": {
+        "scene": "convexRays",
+        "beats": [
+          {
+            "phase": "paralel",
+            "caption": "Eksene paralel gelen ışın, uzantısı F'den geçecek biçimde yansır."
+          },
+          {
+            "phase": "odak",
+            "caption": "F'ye doğru gelen ışın eksene paralel yansır."
+          },
+          {
+            "phase": "merkez",
+            "caption": "M'ye doğru gelen ışın kendi üstüne geri döner."
+          },
+          {
+            "phase": "tepe",
+            "caption": "T'ye gelen ışın, asal eksenle eşit açı yaparak yansır."
+          }
+        ],
+        "start": {}
+      }
     },
     {
-      "type": "imageText",
-      "title": "Görüntüyü çizerek bulalım",
-      "image": "g11-optik-cukur-ayna-goruntu.png",
-      "body": ""
+      "type": "steps",
+      "title": "Cismin yerine göre görüntü",
+      "steps": [
+        "Cisim M'nin dışında: görüntü F ile M arasında; gerçek, ters, küçük.",
+        "Cisim M'de: görüntü de M'de; gerçek, ters, cisimle aynı boyda.",
+        "Cisim F ile M arasında: görüntü M'nin dışında; gerçek, ters, büyük.",
+        "Cisim F'de: yansıyan ışınlar paraleldir; görüntü oluşmaz.",
+        "Cisim F ile T arasında: görüntü aynanın arkasında; sanal, düz, büyük. Makyaj aynası böyle kullanılır.",
+        "Tümsek aynada görüntü her zaman sanal, düz ve küçüktür."
+      ],
+      "webScene": {
+        "scene": "mirrorImages",
+        "beats": [
+          {
+            "phase": "uzak",
+            "caption": "Cisim M'nin dışında: görüntü F ile M arasında; gerçek, ters, küçük."
+          },
+          {
+            "phase": "merkezde",
+            "caption": "Cisim M'de: görüntü de M'de; gerçek, ters, cisimle aynı boyda."
+          },
+          {
+            "phase": "arada",
+            "caption": "Cisim F ile M arasında: görüntü M'nin dışında; gerçek, ters, büyük."
+          },
+          {
+            "phase": "odakta",
+            "caption": "Cisim F'de: yansıyan ışınlar paraleldir; görüntü oluşmaz."
+          },
+          {
+            "phase": "yakin",
+            "caption": "Cisim F ile T arasında: görüntü aynanın arkasında; sanal, düz, büyük. Makyaj aynası böyle kullanılır."
+          },
+          {
+            "phase": "tumsek",
+            "caption": "Tümsek aynada görüntü her zaman sanal, düz ve küçüktür."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "formula",
@@ -158,31 +196,24 @@
     },
     {
       "type": "steps",
-      "title": "Örnek: çukur aynada mum",
-      "lead": "Odak uzaklığı 15 cm olan çukur aynanın 20 cm önüne 3 cm boyunda bir mum konuyor. Görüntü nerede oluşur, boyu kaç cm'dir?",
+      "title": "Oyun: küresel aynayla görüntü",
+      "lead": "Önce hesaplayın, sonra deneyin.",
       "steps": [
-        "1/*d*ᵢ = 1/*f* − 1/*d*ₒ = 1/15 − 1/20 = 4/60 − 3/60 = 1/60",
-        "*d*ᵢ = 60 cm: görüntü aynanın önünde, gerçek; perdeye düşer.",
-        "*h*ᵢ = *h*ₒ · *d*ᵢ / *d*ₒ = 3 cm · 60 / 20 = 9 cm",
-        "Mum F ile M arasında (15 cm < 20 cm < 30 cm): görüntü ters ve büyük; tabloyla uyumlu."
-      ]
+        "**Güneş ocağı:** kabı odağa yerleştirin.",
+        "**Perde:** net görüntünün oluştuğu yeri bulun.",
+        "**Büyütme:** ters görüntünün boyunu ayarlayın.",
+        "**Makyaj aynası:** düz ve büyük görüntü elde edin.",
+        "**Güvenlik aynası:** tümsek aynada küçük görüntü."
+      ],
+      "webSim": {
+        "simulation": "sphericalMirrorGame",
+        "start": {}
+      }
     },
     {
       "type": "steps",
-      "title": "Örnek: tümsek güvenlik aynası",
-      "lead": "Odak uzaklığının büyüklüğü 30 cm olan küçük bir tümsek aynanın 60 cm önünde oyuncak bir araba var. Görüntü nerede oluşur, boyu arabanın boyunun kaçta kaçıdır?",
-      "steps": [
-        "Tümsek aynada *f* eksi alınır: *f* = −30 cm",
-        "1/*d*ᵢ = 1/*f* − 1/*d*ₒ = −1/30 − 1/60 = −3/60 = −1/20",
-        "*d*ᵢ = −20 cm: görüntü aynanın 20 cm arkasında, sanal.",
-        "Büyütme: 20 / 60 = 1/3; görüntü düz ve cismin üçte biri boyunda.",
-        "Küçük ama düz görüntü, tümsek aynanın geniş bir alanı göstermesini sağlar."
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Çukur ve tümsek ayna: benzer ve farklı yönler",
-      "lead": "Sınıflandırma tablosu hazırlayın.",
+      "title": "Çukur ve tümsek aynayı karşılaştıralım",
+      "lead": "Aynı yasa, farklı görüntüler.",
       "steps": [
         "**Benzer:** İkisinde de yansıma yasası her noktada geçerlidir; özel ışınlar aynı mantıkla çizilir.",
         "**Odak:** Çukur aynada gerçektir; tümsek aynada sanaldır (ışınların uzantıları toplanır).",

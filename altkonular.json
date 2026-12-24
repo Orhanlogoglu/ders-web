@@ -1120,19 +1120,19 @@
       "alt": "kavramlar-ve-ozel-isinlar",
       "ad": "Küresel ayna kavramları ve özel ışınlar",
       "ilkSlayt": 0,
-      "sonSlayt": 7
+      "sonSlayt": 6
     },
     {
       "alt": "goruntu-olusumu",
-      "ad": "Görüntü oluşumu ve çizim",
-      "ilkSlayt": 8,
-      "sonSlayt": 12
+      "ad": "Görüntü oluşumu ve ayna denklemi",
+      "ilkSlayt": 7,
+      "sonSlayt": 8
     },
     {
       "alt": "ozet-ve-yazili",
-      "ad": "Ayna denklemi örnekleri, özet ve yazılı sorular",
-      "ilkSlayt": 13,
-      "sonSlayt": 16
+      "ad": "Oyun, karşılaştırma ve özet",
+      "ilkSlayt": 9,
+      "sonSlayt": 11
     }
   ],
   "g11-optik-kirilma": [
@@ -1220,19 +1220,19 @@
       "alt": "mercek-turleri-ve-isinlar",
       "ad": "Mercek türleri ve özel ışınlar",
       "ilkSlayt": 0,
-      "sonSlayt": 6
+      "sonSlayt": 5
     },
     {
       "alt": "goruntu-olusumu",
-      "ad": "Görüntü oluşumu ve mercek denklemi",
-      "ilkSlayt": 7,
-      "sonSlayt": 12
+      "ad": "Görüntü oluşumu, mercek denklemi ve oyun",
+      "ilkSlayt": 6,
+      "sonSlayt": 8
     },
     {
       "alt": "ozet-ve-yazili",
-      "ad": "Örnekler, ayna-mercek sistemleri, özet ve yazılı sorular",
-      "ilkSlayt": 13,
-      "sonSlayt": 19
+      "ad": "Karşılaştırma, teleskop ve özet",
+      "ilkSlayt": 9,
+      "sonSlayt": 12
     }
   ],
   "g12-cembersel-hareket-duzgun-cembersel-hareket": [
