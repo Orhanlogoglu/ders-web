@@ -1,6 +1,6 @@
 // "Topu hedefe ulaştır" oyunu (11. sınıf, İki Boyutta Sabit İvmeli Hareket; web'e özel, 2026-12-23).
 // Hız okunun ucu sürüklenir, önce hesap yapılır, sonra GÖNDER'e basılır; iz kalır, hedef kaçarsa sapma söylenir. Teknik çizim stili.
-import { TC, tebesirCiz, zemin, kalem, ok, top, etiket, yaz, saydam, alfaRenk, olc, sinirla, akici } from "../anim/teknikCizim.js";
+import { TC, tebesirCiz, zemin, kalem, ok, top, etiket, yaz, ustYaz, saydam, alfaRenk, olc, sinirla, akici } from "../anim/teknikCizim.js";
 
 export const G = 10, NS = "\u202f";
 const HAZIR = { 0: [0, 1], 30: [0.5, Math.sqrt(3) / 2], 37: [0.6, 0.8], 45: [Math.SQRT1_2, Math.SQRT1_2], 53: [0.8, 0.6], 60: [Math.sqrt(3) / 2, 0.5], 90: [1, 0] };
@@ -193,7 +193,7 @@ export function ciz(ctx, w, h, durum) {
   }
   // Üst satır: yıldızlar ve düğme
   for (let i = 0; i < 3; i++) yildiz(ctx, 32 + i * 32, 33, 13, i < y.yildiz);
-  if (y.bitti) yaz(ctx, "Hedefe ulaştı!", 130, 33, { ag: 700, boyut: 24, renk: TC.konum });
+  if (y.bitti) ustYaz(ctx, "Hedefe ulaştı!", 130, 33, { ag: 700, boyut: 24, renk: TC.konum });
   const metin = y.bitti ? (durum.deger.bolum === 4 ? "YENİ" : "SONRAKİ") : "GÖNDER";
   saydam(ctx, y.atis ? 0.4 : 1, () => {
     ctx.beginPath(); ctx.roundRect(DUGME.x, DUGME.y, DUGME.w, DUGME.h, 8); ctx.fillStyle = y.bitti ? TC.konum : TC.ivme; ctx.fill();

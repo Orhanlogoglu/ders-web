@@ -3,7 +3,7 @@
 // bölüm = { ad, sayilar: [s…], gorev, ipucu(s), cozum(s), ilk(s), surukle(y,px,py) → tahmin, sure(y) → oynatma süresi (sn), iyi(y), fark(y), basari,
 //           sahne(ctx, w, y, u, o), okuma(y, bitti), dugme, kart: [x, y, w] }   u: geçen oynatma süresi; o: {hazir, ucus, bitti, iyi, az, nefes}
 // serbest = { ad, ayarlar, sahne(ctx, w, deger, saniye, az), okuma(deger) } (isteğe bağlı son bölüm)
-import { TC, tebesirCiz, zemin, yaz, alfaRenk, sinirla, akici } from "../anim/teknikCizim.js";
+import { TC, tebesirCiz, zemin, yaz, ustYaz, alfaRenk, sinirla, akici } from "../anim/teknikCizim.js";
 import { oyunKur, dene, yildizlar, oyunKartlari, dugme, icinde } from "./oyunOrtak.js";
 
 export const NS = "\u202f";
@@ -63,7 +63,7 @@ export function oyunYap({ ad, bolumler, formuller, serbest }) {
       const son = b.sahne(ctx, w, y, u, { hazir, ucus: y.asama === "ucus", bitti, iyi, az, nefes: az || !hazir ? 0 : 1.5 * Math.sin(simdi / 350) });
       if (iyi && !az && son) { const q0 = (simdi - y.vardi) / 900; if (q0 < 1) for (const k of [0, 0.25, 0.5]) { const q = sinirla(q0 * 1.5 - k); if (q > 0 && q < 1) { ctx.beginPath(); ctx.arc(son[0], son[1], 60 * q, 0, 7); tebesirCiz(ctx, alfaRenk(TC.konum, 1 - q), 3); } } }
       yildizlar(ctx, y.oyun, 32, 33, 13);
-      if (bitti) yaz(ctx, iyi ? b.basari : b.fark(y), 130, 33, { ag: 700, boyut: 24, renk: iyi ? TC.konum : TC.ivme });
+      if (bitti) ustYaz(ctx, iyi ? b.basari : b.fark(y), 130, 33, { ag: 700, boyut: 24, renk: iyi ? TC.konum : TC.ivme });
       dugme(ctx, DUGME, !bitti ? b.dugme : !y.oyun.bitti ? "TEKRAR" : y.bolum < SON ? "SONRAKİ" : "YENİ", { dolu: true, renk: y.oyun.bitti ? TC.konum : TC.ivme, soluk: y.asama === "ucus" });
       if (hazir) oyunKartlari(ctx, y.oyun, { ipucu: b.ipucu(y.s) }, durum, ...(b.kart ?? [296, 66, 330]));
       if (y.mesaj) yaz(ctx, y.mesaj, w / 2, 400, { ag: 700, renk: y.renk, capa: "center" });

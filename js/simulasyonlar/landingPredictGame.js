@@ -1,7 +1,7 @@
 // "Nereye düşecek?" oyunu (11. sınıf, İki Boyutta Sabit İvmeli Hareket; web'e özel, 2026-12-23).
 // targetShotGame'in tersi: atış bellidir; öğrenci hesaplayıp sepeti düşme noktasına (iki topta halkayı buluşma noktasına) sürükler.
 // Tutmazsa yol ve doğru nokta görünür, sonraki deneme yeni sayılarla kurulur. Teknik çizim stili.
-import { TC, tebesirCiz, zemin, kalem, ok, top, etiket, yaz, saydam, alfaRenk, sinirla, akici } from "../anim/teknikCizim.js";
+import { TC, tebesirCiz, zemin, kalem, ok, top, etiket, yaz, ustYaz, saydam, alfaRenk, sinirla, akici } from "../anim/teknikCizim.js";
 import { G, NS, sc, konum, ucus, ex, ey, taraliBlok } from "./targetShotGame.js";
 import { oyunKur, dene, yildizlar, oyunKartlari } from "./oyunOrtak.js";
 
@@ -164,8 +164,8 @@ export function ciz(ctx, w, h, durum) {
   if (iyi && !az) { const u = (simdi - y.varis) / 900; if (u < 1) for (const k of [0, 0.25, 0.5]) { const q = sinirla(u * 1.5 - k); if (q > 0 && q < 1) { ctx.beginPath(); ctx.arc(ex(y.son.x), ey(y.son.y), 70 * q, 0, 7); tebesirCiz(ctx, alfaRenk(TC.konum, 1 - q), 3); } } }
   // Üst satır
   yildizlar(ctx, y.oyun, 32, 33, 13);
-  if (ucuyor) yaz(ctx, `*t* = ${nb(t, "s", 1)}`, 130, 33, { ag: 700, renk: TC.cizgi });
-  if (bitti) yaz(ctx, iyi ? "Doğru hesap!" : s.d ? "Başka yerde buluştular" : `${nb(Math.abs(y.son.x - tx), "m")} ${y.son.x > tx ? "ileriye" : "geriye"} düştü`, 130, 33, { ag: 700, boyut: 24, renk: iyi ? TC.konum : TC.ivme });
+  if (ucuyor) ustYaz(ctx, `*t* = ${nb(t, "s", 1)}`, 130, 33, { ag: 700, renk: TC.cizgi });
+  if (bitti) ustYaz(ctx, iyi ? "Doğru hesap!" : s.d ? "Başka yerde buluştular" : `${nb(Math.abs(y.son.x - tx), "m")} ${y.son.x > tx ? "ileriye" : "geriye"} düştü`, 130, 33, { ag: 700, boyut: 24, renk: iyi ? TC.konum : TC.ivme });
   saydam(ctx, ucuyor ? 0.4 : 1, () => {
     ctx.beginPath(); ctx.roundRect(DUGME.x, DUGME.y, DUGME.w, DUGME.h, 8); ctx.fillStyle = y.oyun.bitti ? TC.konum : TC.ivme; ctx.fill();
     yaz(ctx, !bitti ? "GÖNDER" : !y.oyun.bitti ? "TEKRAR" : y.bolum < 5 ? "SONRAKİ" : "YENİ", DUGME.x + DUGME.w / 2, DUGME.y + DUGME.h / 2 + 1, { ag: 700, renk: TC.alt, capa: "center" });

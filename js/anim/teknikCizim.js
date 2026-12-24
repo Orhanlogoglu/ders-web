@@ -54,6 +54,9 @@ const titre = (x, y) => 0.38 * Math.sin(x * 0.21 + y * 0.13) + 0.24 * Math.sin(x
 /** Tebeşir yazısı (_dusme.js `yaz` ile aynı seçenekler). */
 export const yaz = (ctx, metin, x, y, sec = {}) => duzYaz(ctx, metin, x, y, { ...sec, renk: tebesir(ctx, sec.renk ?? TC.cizgi, "yazi") });
 
+/** Oyunun üst satırdaki sonuç yazısı. Tam ekran oyunda oraya bölüm şeridi geldiği için yazı sağ kenarda gösterilir (duzen.js okur). */
+export const ustYaz = (ctx, metin, x, y, sec = {}) => { if (ctx.canvas?.dataset?.zeminsiz) ctx.canvas.ustYazi = { metin, renk: sec.renk ?? TC.cizgi }; else yaz(ctx, metin, x, y, sec); };
+
 /** Hızlanıp yavaşlayan yumuşak geçiş (beşinci derece; uçlarda hız ve ivme sıfır). */
 export const akici = (t) => { t = sinirla(t); return t * t * t * (t * (6 * t - 15) + 10); };
 /** a–b aralığının akıcı ilerlemesi. */
@@ -68,6 +71,7 @@ export function saydam(ctx, a, cizici) {
 /** Mavi zemin, ince/kalın ızgara, çift çerçeve. acilis: 0…1, ızgara soldan sağa çizilir. */
 let hazirZemin = null; // açılış bitince zemin her karede yeniden çizilmez
 export function zemin(ctx, w, h, acilis = 1, hucre = 13) {
+  if (ctx.canvas?.dataset?.zeminsiz) return; // tam ekran oyun: zemin arkadaki panelde (duzen.js)
   if (acilis < 1) return zeminCiz(ctx, w, h, acilis, hucre);
   const ad = `${w}x${h}/${hucre}`;
   if (hazirZemin?.ad !== ad) {
@@ -76,7 +80,7 @@ export function zemin(ctx, w, h, acilis = 1, hucre = 13) {
   }
   ctx.drawImage(hazirZemin.c, 0, 0, w, h);
 }
-function zeminCiz(ctx, w, h, acilis, hucre) {
+export function zeminCiz(ctx, w, h, acilis, hucre) {
   const g = ctx.createLinearGradient(0, 0, w * 0.4, h);
   g.addColorStop(0, TC.ust); g.addColorStop(1, TC.alt);
   ctx.save();

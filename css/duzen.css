@@ -35,3 +35,41 @@
   .sunum-ek:has(.etiket) :is(.kapsul, .etiket) { padding-inline: 11px; }
   .sunum-ek:has(.etiket) .etiket svg { display: none; }
 }
+/* Oyun sayfası: mavi zemin tam ekran; başlık, bölümler, ipucu, değerler ve gezinme çizimin içinde, sağ kenarda tebeşir renginde. */
+.oyun-tam .sim.dengeli { position: relative; isolation: isolate; padding: 6px; border-radius: 12px; }
+.oyun-tam .oyun-zemin { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; border-radius: 12px; }
+.oyun-tam .sim-tuval { background: none; border: 0; box-shadow: none; }
+.oyun-tam .sim-yan { --yazi: #eef4ff; --yazi2: #c9dbf5; --yuzey: transparent; --kenar: rgba(238, 244, 255, .5); --vurgu: #ffd966; --vurgu-ustu: #12305c; color: var(--yazi); display: flex; flex-direction: column; gap: 9px; min-height: 0; padding: 10px; }
+.oyun-tam .sim-yan > * { margin: 0; }
+.oyun-tam .slayt-baslik-metin { color: var(--yazi); font-size: max(18px, calc(24 * var(--u))); line-height: 1.2; }
+.oyun-tam .ek-bilgi-notu { color: var(--yazi2); }
+.oyun-tam .sim-formuller { display: grid; gap: 2px; }
+.oyun-tam .sim-formul { padding: 0; margin: 0; line-height: 1.3; background: none; color: #ffd966; }
+.oyun-tam .sim-denetimler { display: grid; gap: 6px; }
+.oyun-tam .denetim { margin: 0; }
+.oyun-tam .sim-denetimler [data-id="bolum"] { display: none; }
+.oyun-tam .sim-sahne { position: relative; }
+.oyun-serit { position: absolute; z-index: 2; display: flex; align-items: center; gap: 8px; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x proximity; scrollbar-width: none; -webkit-mask-image: linear-gradient(90deg, transparent, #000 14px, #000 calc(100% - 14px), transparent); mask-image: linear-gradient(90deg, transparent, #000 14px, #000 calc(100% - 14px), transparent); padding: 0 14px; box-sizing: border-box; }
+.oyun-serit::-webkit-scrollbar { display: none; }
+.oyun-serit button { flex: none; scroll-snap-align: center; font: inherit; font-size: clamp(13px, 1.45vw, 18px); font-weight: 600; min-height: min(40px, 100%); padding: 0 15px; border-radius: 99px; border: 1.5px solid rgba(238, 244, 255, .55); background: #12407c; color: #eef4ff; cursor: pointer; }
+.oyun-serit button.secili { background: #ffd966; color: #12305c; border-color: transparent; }
+.oyun-sonuc { font-weight: 700; font-size: max(17px, calc(23 * var(--u))); line-height: 1.25; }
+.oyun-sonuc:empty { display: none; }
+.oyun-tam .denetim button { color: var(--yazi); background: none; border: var(--cizgi) solid var(--kenar); }
+.oyun-tam .denetim .secim button.secili { color: var(--vurgu-ustu); background: var(--vurgu); }
+.oyun-tam .sim-okumalar { gap: 0 20px; }
+.oyun-tam .slayt-baslik::after, .oyun-tam .slayt-baslik-metin::after { background: #ffd966; }
+.oyun-tam .denetim .secim button { padding: 5px 11px; }
+.oyun-tam .sim-okumalar div { padding: 3px 0; border: 0; border-bottom: 1px dashed var(--kenar); border-radius: 0; background: none; }
+@media (min-width: 900px) and (orientation: landscape) {
+  .sunum.oyun-tam { --yan: clamp(204px, 17.5vw, 310px); position: relative; max-width: none; gap: 6px; padding: 6px max(12px, env(safe-area-inset-right)) 8px max(12px, env(safe-area-inset-left)); }
+  .oyun-tam .sahne .slayt { padding: 0; }
+  .oyun-tam .sim.dengeli:not(.deney-modu) { grid-template-columns: minmax(0, 1fr) var(--yan); grid-template-rows: minmax(0, 1fr); column-gap: 4px; }
+  .oyun-tam .sim-yan { padding-bottom: calc(var(--gezinme) + 14px); }
+  .oyun-tam .sim-okumalar { grid-template-columns: minmax(0, 1fr); }
+  .oyun-tam .sunum-alt { position: absolute; right: 28px; bottom: 20px; width: calc(var(--yan) - 20px); gap: 8px; }
+  .oyun-tam .sunum-alt .ilerleme { color: #eef4ff; } .oyun-tam .sunum-alt .sayac { color: inherit; font-size: 15px; white-space: nowrap; }
+  .oyun-tam .ilerleme > :not(.sayac) { display: none; }
+  .oyun-tam .sunum-alt .ok-dugme { background: none; color: #eef4ff; border: 2px solid rgba(238, 244, 255, .6); }
+  .oyun-tam .sunum-alt .ok-dugme.birincil { background: #ffd966; color: #12305c; border-color: transparent; }
+}

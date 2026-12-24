@@ -2,7 +2,7 @@
 // yüksekliği (1) ya da ilk hızı (2) hesaplayıp sürükler. Bölüm 3–5 "sepete düşür": sepetli araba sabit hızla balkonun altına gelir.
 // Öğrenci düşme süresini hesaplar ve bayrağı sürükler: araba bayrağa gelince top bırakılır (ya da atılır). Tutmazsa yeni sayılar gelir.
 // "Serbest" bölümü eski freeFall simülasyonunun ayarlarını taşır: yükseklik, ilk hız, kütle, gök cismi; hız–zaman grafiği eş zamanlı.
-import { TC, tebesirCiz, tebesir, zemin, kalem, ok, top, etiket, yaz, saydam, alfaRenk, sinirla, akici, olcuDusey } from "../anim/teknikCizim.js";
+import { TC, tebesirCiz, tebesir, zemin, kalem, ok, top, etiket, yaz, ustYaz, saydam, alfaRenk, sinirla, akici, olcuDusey } from "../anim/teknikCizim.js";
 import { taraliBlok } from "./targetShotGame.js";
 import { oyunKur, dene, yildizlar, oyunKartlari, dugme, icinde } from "./oyunOrtak.js";
 
@@ -157,7 +157,7 @@ function sureCiz(ctx, w, durum, y, simdi, az) {
   yaz(ctx, `istenen ${nb(y.hedef, "s")}`, cx, cy + R + 26, { ag: 700, renk: TC.konum, capa: "center" });
   if (y.s.c) etiket(ctx, `${CISIM[y.s.c].ad}: *g* = ${nb(y.s.g, "m/s²")}`, cx, 88, TC.ivme);
   yildizlar(ctx, y.oyun, 32, 33, 13);
-  if (bitti) yaz(ctx, iyi ? "Tam zamanında!" : `${nb(Math.abs(T - y.hedef), "s")} ${T > y.hedef ? "geç" : "erken"} vardı`, 130, 33, { ag: 700, boyut: 24, renk: iyi ? TC.konum : TC.ivme });
+  if (bitti) ustYaz(ctx, iyi ? "Tam zamanında!" : `${nb(Math.abs(T - y.hedef), "s")} ${T > y.hedef ? "geç" : "erken"} vardı`, 130, 33, { ag: 700, boyut: 24, renk: iyi ? TC.konum : TC.ivme });
   dugme(ctx, DUGME, !bitti ? "BIRAK" : !y.oyun.bitti ? "TEKRAR" : "SONRAKİ", { dolu: true, renk: y.oyun.bitti ? TC.konum : TC.ivme, soluk: y.asama === "ucus" });
   if (hazir) oyunKartlari(ctx, y.oyun, { ipucu: y.tur.ipucu(y.s) }, durum, 286, 66, 340);
 }
@@ -190,8 +190,8 @@ function oyunCiz(ctx, w, durum, y, simdi, az) {
   if (iyi && !az) { const u = (simdi - y.vardi) / 900; if (u < 1) for (const k of [0, 0.25, 0.5]) { const q = sinirla(u * 1.5 - k); if (q > 0 && q < 1) { ctx.beginPath(); ctx.arc(XB, Y0 - 10, 60 * q, 0, 7); tebesirCiz(ctx, alfaRenk(TC.konum, 1 - q), 3); } } }
   // Üst satır
   yildizlar(ctx, y.oyun, 32, 33, 13);
-  if (y.asama === "ucus") yaz(ctx, t < tv ? "Araba geliyor" : `*t* = ${nb(dusen, "s", 1)}`, 130, 33, { ag: 700, renk: TC.cizgi });
-  if (bitti) yaz(ctx, iyi ? "Tam sepete!" : `Araba ${nb(Math.abs(y.bayrak - uzaklik(s)), "m")} ${y.bayrak > uzaklik(s) ? "geride" : "ileride"} kaldı`, 130, 33, { ag: 700, boyut: 24, renk: iyi ? TC.konum : TC.ivme });
+  if (y.asama === "ucus") ustYaz(ctx, t < tv ? "Araba geliyor" : `*t* = ${nb(dusen, "s", 1)}`, 130, 33, { ag: 700, renk: TC.cizgi });
+  if (bitti) ustYaz(ctx, iyi ? "Tam sepete!" : `Araba ${nb(Math.abs(y.bayrak - uzaklik(s)), "m")} ${y.bayrak > uzaklik(s) ? "geride" : "ileride"} kaldı`, 130, 33, { ag: 700, boyut: 24, renk: iyi ? TC.konum : TC.ivme });
   dugme(ctx, DUGME, hazir || y.asama === "ucus" ? "BAŞLAT" : !y.oyun.bitti ? "TEKRAR" : y.bolum < SON ? "SONRAKİ" : "YENİ", { dolu: true, renk: y.oyun.bitti ? TC.konum : TC.ivme, soluk: y.asama === "ucus" });
   if (hazir) oyunKartlari(ctx, y.oyun, { ipucu: y.tur.ipucu(s) }, durum, 24, s.c ? 98 : 66, 330);
 }
@@ -209,8 +209,7 @@ function serbestCiz(ctx, w, durum, y, simdi) {
   olcuDusey(ctx, 118, by + 17, Y0, TC.konum); etiket(ctx, nb(s.h, "m"), 118, (by + Y0) / 2 + 12, TC.konum);
   topCiz(ctx, s, t, X, k, taban, y.asama === "ucus", yuvarlakUst(T / 12, [0.25, 0.5, 1, 2, 5]));
   yaz(ctx, `*m* = ${nb(s.m, "kg", 1)}`, 24, 33, { ag: 700, renk: TC.cizgi });
-  yaz(ctx, `*g* = ${nb(s.g, "m/s²")}`, 160, 33, { ag: 700, renk: TC.ivme });
-  if (y.asama !== "hazir") yaz(ctx, `*t* = ${nb(t, "s", 2)}`, 330, 33, { ag: 700, renk: TC.cizgi });
+  ustYaz(ctx, `*g* = ${nb(s.g, "m/s²")}${y.asama === "hazir" ? "" : `,  *t* = ${nb(t, "s", 2)}`}`, 160, 33, { ag: 700, renk: TC.ivme });
   // Hız–zaman grafiği (yukarı +, ayarla aynı yön)
   const gx = 345, gs = 600, gu = 96, ga = Y0 - 6, tm = yuvarlakUst(T, [1, 2, 4, 5, 8, 10, 20, 30]), vm = yuvarlakUst(Math.max(hiz(s, T), Math.abs(s.v0)), [10, 20, 30, 40, 50]), ust = s.v0 < 0 ? yuvarlakUst(-s.v0, [10, 20, 30, 40, 50]) : 0;
   const px = (a) => gx + (gs - gx) * a / tm, py = (v) => gu + (ga - gu) * (ust - v) / (ust + vm);
