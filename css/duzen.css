@@ -65,7 +65,6 @@
 .oyun-kart.iyi { border-color: #ffe27a; }
 .oyun-kart strong { display: block; font-size: 24px; line-height: 1.25; color: #ffb067; } .oyun-kart.iyi strong { color: #ffe27a; }
 .oyun-kart p { margin: 8px 0 14px; font-size: 19px; line-height: 1.35; }
-.oyun-kart-yildiz { font-size: 30px; line-height: 1; letter-spacing: 4px; color: #ffe27a; margin-bottom: 6px; } .oyun-kart-yildiz i { opacity: .25; font-style: normal; }
 .oyun-kart-dugmeler { display: flex; justify-content: center; gap: 12px; }
 .oyun-kart button { font: inherit; font-size: 18px; font-weight: 700; min-height: 46px; padding: 0 20px; border-radius: 99px; border: 1.5px solid rgba(238, 244, 255, .55); background: none; color: #eef4ff; cursor: pointer; }
 .oyun-kart button.ana { background: #ffb067; color: #12305c; border-color: transparent; } .oyun-kart.iyi button.ana { background: #ffd966; }
@@ -84,7 +83,8 @@
   .oyun-tam .sim.dengeli:not(.deney-modu) { grid-template-columns: minmax(0, 1fr) var(--yan); grid-template-rows: minmax(0, 1fr); column-gap: 4px; }
   .oyun-tam .sim-yan { padding-bottom: calc(var(--gezinme) + 14px); }
   .oyun-tam .sim-okumalar { grid-template-columns: minmax(0, 1fr); }
-  .oyun-tam .sunum-alt { position: absolute; right: 28px; bottom: 20px; width: calc(var(--yan) - 20px); gap: 8px; }
+  .oyun-tam .sunum-alt { position: absolute; left: 24px; right: 28px; bottom: 16px; gap: 12px; pointer-events: none; }
+  .oyun-tam .sunum-alt > button { pointer-events: auto; } .oyun-tam .sunum-alt .ilerleme { flex: none; margin-left: auto; }
   .oyun-tam .sunum-alt .ilerleme { color: #eef4ff; } .oyun-tam .sunum-alt .sayac { color: inherit; font-size: 15px; white-space: nowrap; }
   .oyun-tam .ilerleme > :not(.sayac) { display: none; }
   .oyun-tam .sunum-alt .ok-dugme { background: none; color: #eef4ff; border: 2px solid rgba(238, 244, 255, .6); }

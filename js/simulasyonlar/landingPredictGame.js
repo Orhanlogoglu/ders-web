@@ -1,9 +1,9 @@
 // "Nereye düşecek?" oyunu (11. sınıf, İki Boyutta Sabit İvmeli Hareket; web'e özel, 2026-12-23).
 // targetShotGame'in tersi: atış bellidir; öğrenci hesaplayıp sepeti düşme noktasına (iki topta halkayı buluşma noktasına) sürükler.
 // Tutmazsa yol ve doğru nokta görünür, sonraki deneme yeni sayılarla kurulur. Teknik çizim stili.
-import { TC, tebesirCiz, zemin, kalem, ok, top, etiket, yaz, ustYaz, saydam, alfaRenk, sinirla, akici, ipucuYeri } from "../anim/teknikCizim.js";
+import { TC, tebesirCiz, zemin, kalem, ok, top, etiket, yaz, ustYaz, gorevYaz, saydam, alfaRenk, sinirla, akici, ipucuYeri } from "../anim/teknikCizim.js";
 import { G, NS, sc, konum, ucus, ex, ey, taraliBlok } from "./targetShotGame.js";
-import { oyunKur, dene, yildizlar, oyunKartlari } from "./oyunOrtak.js";
+import { oyunKur, dene, oyunKartlari } from "./oyunOrtak.js";
 
 const say = (v, b = 2) => String(+v.toFixed(b) || 0).replace(".", ",").replace("-", "−");
 const nb = (v, birim, b = 2) => say(v, b) + NS + birim;
@@ -62,7 +62,7 @@ export const formuller = ["*x* = *v*ₓ·*t*", "*y* = *h* + *v*ᵧ·*t* − ½·
 export const aciklama = (d) => `Top nereye düşecek oyunu, ${BOLUMLER[d.bolum]?.ad ?? ""} bölümü: sepeti ya da halkayı sürükleyin, sonra Gönder düğmesine basın.`;
 
 // ---------- Durum ----------
-const Y0 = ey(0), VPX = 5.2, DUGME = { x: 510, y: 14, w: 116, h: 42 };
+const Y0 = ey(0), VPX = 5.2, DUGME = { x: 510, y: 6, w: 116, h: 38 };
 function kur(y) {
   const r = y.bolum === 5 ? rastgele() : { i: y.bolum, s: BOLUMLER[y.bolum].sayilar[y.sira % BOLUMLER[y.bolum].sayilar.length] };
   Object.assign(y, { tur: BOLUMLER[r.i], s: r.s, son: bitis(r.s), tahmin: r.s.d ? { x: r.s.d / 2, y: 17 } : { x: r.s.duvar ? 3 : 6, y: 0 }, atis: null, asama: "hazir", mesaj: BOLUMLER[r.i].gorev, renk: TC.cizgi });
@@ -154,7 +154,7 @@ export function ciz(ctx, w, h, durum) {
       const v = iki ? s.v2 : s.v, yon = iki ? -1 : 1, ux = X + yon * v * cc * VPX, uy = Y - v * ss * VPX;
       ok(ctx, X, Y, ux, uy, TC.hiz, 4);
       if (s.aci) { kalem(ctx, [[X, Y], [X + 62, Y]], alfaRenk(TC.cizgi, 0.6), 1.3, { kesik: [6, 5] }); ctx.beginPath(); ctx.arc(X, Y, 32, -s.aci * Math.PI / 180, 0); tebesirCiz(ctx, TC.cizgi, 1.5); }
-      etiket(ctx, s.aci ? `${nb(v, "m/s")}, ${s.aci}°` : nb(v, "m/s"), s.d ? X + yon * 8 : ux + 14, s.d ? Y + 25 : uy - (s.aci ? 4 : 0), TC.hiz, iki ? "trailing" : "leading");
+      etiket(ctx, s.aci ? `${nb(v, "m/s")}, ${s.aci}°` : nb(v, "m/s"), s.d ? X + yon * 8 : ux + 14, s.d ? Y + 25 : Math.max(uy - (s.aci ? 4 : 0), 64), TC.hiz, iki ? "trailing" : "leading");
     } else if (ucuyor) {
       const vx = iki ? -s.v2 : s.v * cc * (s.duvar && konum(s.v, s.aci, s.h, t).x > s.duvar ? -1 : 1);
       ok(ctx, X, Y, X + vx * 3, Y, TC.hiz, 2.4); ok(ctx, X, Y, X, Y - ((iki ? 0 : s.v * ss) - G * t) * 3, TC.hiz, 2.4);
@@ -163,13 +163,12 @@ export function ciz(ctx, w, h, durum) {
   }
   if (iyi && !az) { const u = (simdi - y.varis) / 900; if (u < 1) for (const k of [0, 0.25, 0.5]) { const q = sinirla(u * 1.5 - k); if (q > 0 && q < 1) { ctx.beginPath(); ctx.arc(ex(y.son.x), ey(y.son.y), 70 * q, 0, 7); tebesirCiz(ctx, alfaRenk(TC.konum, 1 - q), 3); } } }
   // Üst satır
-  yildizlar(ctx, y.oyun, 32, 33, 13);
   if (ucuyor) ustYaz(ctx, `*t* = ${nb(t, "s", 1)}`, 130, 33, { ag: 700, renk: TC.cizgi });
-  if (bitti) ustYaz(ctx, iyi ? "Doğru hesap!" : s.d ? "Başka yerde buluştular" : `${nb(Math.abs(y.son.x - tx), "m")} ${y.son.x > tx ? "ileriye" : "geriye"} düştü`, 130, 33, { ag: 700, boyut: 24, renk: iyi ? TC.konum : TC.ivme, kart: { iyi, cozum: y.mesaj, yildiz: y.oyun.yildiz, dugme: !iyi ? "Tekrar dene" : y.bolum < 5 ? "Devam et" : "Yeni sayılar", bas: () => bas(durum, y) } });
+  if (bitti) ustYaz(ctx, iyi ? "Doğru hesap!" : s.d ? "Başka yerde buluştular" : `${nb(Math.abs(y.son.x - tx), "m")} ${y.son.x > tx ? "ileriye" : "geriye"} düştü`, 130, 33, { ag: 700, boyut: 24, renk: iyi ? TC.konum : TC.ivme, kart: { iyi, cozum: y.mesaj, dugme: !iyi ? "Tekrar dene" : y.bolum < 5 ? "Devam et" : "Yeni sayılar", bas: () => bas(durum, y) } });
   saydam(ctx, ucuyor ? 0.4 : 1, () => {
     ctx.beginPath(); ctx.roundRect(DUGME.x, DUGME.y, DUGME.w, DUGME.h, 8); ctx.fillStyle = y.oyun.bitti ? TC.konum : TC.ivme; ctx.fill();
     yaz(ctx, !bitti ? "GÖNDER" : !y.oyun.bitti ? "TEKRAR" : y.bolum < 5 ? "SONRAKİ" : "YENİ", DUGME.x + DUGME.w / 2, DUGME.y + DUGME.h / 2 + 1, { ag: 700, renk: TC.alt, capa: "center" });
   });
   if (y.asama === "hazir") oyunKartlari(ctx, y.oyun, { ipucu: y.tur.ipucu(s) }, durum, s.d ? 150 : 296, s.d ? 190 : 66, 330);
-  if (y.mesaj && !ctx.canvas?.dataset?.kartAcik) yaz(ctx, y.mesaj, w / 2, 395, { ag: 700, renk: y.renk, capa: "center" });
+  if (y.mesaj && !ctx.canvas?.dataset?.kartAcik) gorevYaz(ctx, y.mesaj, w, y.renk);
 }

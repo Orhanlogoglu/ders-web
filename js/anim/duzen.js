@@ -28,11 +28,11 @@ export function dengeliDuzen(kok, konuId) {
         arka.width = w * k; arka.height = h * k; const x = arka.getContext("2d"); x.scale(k, k); zeminCiz(x, w, h, 1, 18);
         yerlestir();
       }).observe(kap);
-      // Bölümler yıldızların yanında kaydırılan şeritte. Asıl düğmeler simulasyon.js'te kalır (gizli); şerit onlara basar.
+      // Bölümler çizimin sol üstünde kaydırılan şeritte. Asıl düğmeler simulasyon.js'te kalır (gizli); şerit onlara basar.
       const tuval = kap.querySelector(".sim-tuval"), serit = document.createElement("div"), sonuc = document.createElement("div");
       serit.className = "oyun-serit"; serit.setAttribute("role", "group"); serit.setAttribute("aria-label", "Bölümler"); sahne.append(serit);
       sonuc.className = "oyun-sonuc"; sonuc.setAttribute("role", "status"); baslik.after(sonuc);
-      function yerlestir() { const g = tuval.offsetWidth; Object.assign(serit.style, { left: `${tuval.offsetLeft + g * 0.165}px`, top: `${tuval.offsetTop + g * 0.018}px`, width: `${g * 0.62}px`, height: `${g * 0.074}px` }); }
+      function yerlestir() { const g = tuval.offsetWidth; Object.assign(serit.style, { left: `${tuval.offsetLeft + g * 0.012}px`, top: `${tuval.offsetTop + g * 0.006}px`, width: `${g * 0.776}px`, height: `${g * 0.066}px` }); }
       serit.addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) asil()[+b.dataset.i]?.click(); });
       const asil = () => kap.querySelectorAll('.sim-denetimler [data-id="bolum"] button');
       // Sonuç kartı: deneme bitince çizimin üstünde açılır; "Çizime bak" ile kapanır, çizimdeki düğme yine çalışır.
@@ -45,7 +45,7 @@ export function dengeliDuzen(kok, konuId) {
         veri = v; if (!sonuclu) sonuclu = performance.now();
         if (kapali || !kart.hidden || performance.now() - sonuclu < 800) return;
         kart.classList.toggle("iyi", v.iyi);
-        kart.innerHTML = `${v.yildiz ? `<div class="oyun-kart-yildiz" aria-label="${v.yildiz} yıldız">${"★".repeat(v.yildiz)}<i>${"★".repeat(3 - v.yildiz)}</i></div>` : ""}<strong>${satirIci(v.baslik)}</strong><p>${satirIci(v.cozum ?? "")}</p><div class="oyun-kart-dugmeler"><button type="button" data-is="kapat">Çizime bak</button><button type="button" class="ana" data-is="bas">${v.dugme}</button></div>`;
+        kart.innerHTML = `<strong>${satirIci(v.baslik)}</strong><p>${satirIci(v.cozum ?? "")}</p><div class="oyun-kart-dugmeler"><button type="button" data-is="kapat">Çizime bak</button><button type="button" class="ana" data-is="bas">${v.dugme}</button></div>`;
         kart.hidden = false; kart.querySelector(".ana").focus({ preventScroll: true });
       };
       // Kısa yardım: her bölümün başında tutamağın yanında 5 saniye "Burayı sürükle"; çizime dokununca hemen kapanır.

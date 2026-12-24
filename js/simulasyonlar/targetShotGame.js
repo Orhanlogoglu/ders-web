@@ -1,6 +1,6 @@
 // "Topu hedefe ulaştır" oyunu (11. sınıf, İki Boyutta Sabit İvmeli Hareket; web'e özel, 2026-12-23).
 // Hız okunun ucu sürüklenir, önce hesap yapılır, sonra GÖNDER'e basılır; iz kalır, hedef kaçarsa sapma söylenir. Teknik çizim stili.
-import { TC, tebesirCiz, zemin, kalem, ok, top, etiket, yaz, ustYaz, saydam, alfaRenk, olc, sinirla, akici, ipucuYeri } from "../anim/teknikCizim.js";
+import { TC, tebesirCiz, zemin, kalem, ok, top, etiket, yaz, ustYaz, gorevYaz, saydam, alfaRenk, olc, sinirla, akici, ipucuYeri } from "../anim/teknikCizim.js";
 
 export const G = 10, NS = "\u202f";
 const HAZIR = { 0: [0, 1], 30: [0.5, Math.sqrt(3) / 2], 37: [0.6, 0.8], 45: [Math.SQRT1_2, Math.SQRT1_2], 53: [0.8, 0.6], 60: [Math.sqrt(3) / 2, 0.5], 90: [1, 0] };
@@ -66,13 +66,13 @@ export const aciklama = (d) => `Topu hedefe ulaştır oyunu, ${BOLUMLER[d.bolum]
 const V_MIN = 3, V_MAX = 25, X0 = 58, Y0 = 342, PX = 13.2, VPX = 5.2;
 export const ex = (x) => X0 + PX * x, ey = (y) => Y0 - PX * y;
 const sonraki = (durum) => { if (durum.deger.bolum === 4) durum.ata("yeni", (durum.deger.yeni ?? 0) + 1); else if (durum.deger.bolum < 4) durum.ata("bolum", durum.deger.bolum + 1); };
-const DUGME = { x: 520, y: 14, w: 106, h: 42 };
+const DUGME = { x: 510, y: 6, w: 116, h: 38 };
 
 function hazirla(durum) {
   const y = durum.yerel, d = durum.deger, anahtar = `${d.bolum}/${d.yeni ?? 0}`;
   if (y.anahtar === anahtar) return y;
   const b = BOLUMLER[d.bolum].rastgele ? rastgeleBolum() : BOLUMLER[d.bolum];
-  Object.assign(y, { anahtar, b, v: b.v, aci: b.aci, izler: [], atis: null, sayi: 0, yildiz: 0, bulunan: [], ipucuBas: d.ipucu ?? 0, mesaj: b.gorev, renk: TC.cizgi, bitti: false, dogdu: performance.now() });
+  Object.assign(y, { anahtar, b, v: b.v, aci: b.aci, izler: [], atis: null, sayi: 0, bulunan: [], ipucuBas: d.ipucu ?? 0, mesaj: b.gorev, renk: TC.cizgi, bitti: false, dogdu: performance.now() });
   return y;
 }
 const gecen = (y) => (performance.now() - y.atis.t0) / 1000;
@@ -91,7 +91,7 @@ function bitir(durum, y) {
     y.ulasti = performance.now(); y.varis = { x: s.x, y: s.y };
     if (b.ikili && !y.bulunan.some((a) => (a < 45) === (aci < 45))) y.bulunan.push(aci);
     if (b.ikili && y.bulunan.length < 2) { y.mesaj = `Ulaştı, ${aci}°! Aynı hedefe bir de başka açıyla ulaş.`; y.renk = TC.konum; }
-    else { const fazla = y.sayi - (b.ikili ? 2 : 1); y.yildiz = fazla <= 0 ? 3 : fazla <= 2 ? 2 : 1; y.bitti = true; y.mesaj = b.cozum; y.renk = TC.konum; }
+    else { y.bitti = true; y.mesaj = b.cozum; y.renk = TC.konum; }
   } else {
     y.renk = TC.ivme;
     const fark = s.x - b.hedef.x;
@@ -126,12 +126,6 @@ export function okumalar(d, t, durum) {
 }
 
 // ---------- Çizim ----------
-function yildiz(ctx, x, y, r, dolu) {
-  ctx.beginPath();
-  for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, q = i % 2 ? r * 0.45 : r; ctx.lineTo(x + q * Math.cos(a), y + q * Math.sin(a)); }
-  ctx.closePath(); if (dolu) { ctx.fillStyle = TC.konum; ctx.fill(); }
-  ctx.lineJoin = "round"; tebesirCiz(ctx, dolu ? TC.konum : TC.soluk, 1.5);
-}
 function yolCiz(ctx, b, v, aci, t1, renk, kal, kesik) {
   const nk = []; for (let i = 0; i <= 60; i++) { const p = konum(v, aci, b.h, t1 * i / 60); nk.push([ex(p.x), ey(p.y)]); }
   kalem(ctx, nk, renk, kal, { kesik });
@@ -175,7 +169,7 @@ export function ciz(ctx, w, h, durum) {
     }
     ok(ctx, ox, oy, ux, uy, TC.hiz, 4);
     if (!y.bitti) { ipucuYeri(ctx, ux, uy); ctx.beginPath(); ctx.arc(ux, uy, 12 + (y.tutuyor ? 3 : nefes), 0, 7); ctx.fillStyle = alfaRenk(TC.hiz, 0.22); ctx.fill(); tebesirCiz(ctx, TC.hiz, 1.6); }
-    etiket(ctx, b.kilit === "aci" ? nb(y.v, "m/s") : `${nb(y.v, "m/s")}, ${say(y.aci, 0)}°`, ux + 20, uy - 16, TC.hiz, "leading");
+    etiket(ctx, b.kilit === "aci" ? nb(y.v, "m/s") : `${nb(y.v, "m/s")}, ${say(y.aci, 0)}°`, ux + 20, Math.max(uy - 16, 62), TC.hiz, "leading");
     top(ctx, ox, oy, 8.5, 1);
   } else {
     const t = Math.min(at, y.atis.s.t), p = konum(y.atis.v, y.atis.aci, b.h, t), [ss, cc] = sc(y.atis.aci), X = ex(p.x), Y = ey(p.y);
@@ -192,14 +186,13 @@ export function ciz(ctx, w, h, durum) {
     ctx.fillStyle = alfaRenk(TC.kart, 0.93); ctx.fillRect(x, ky, gen, satir * 27 + 12); ctx.beginPath(); ctx.rect(x, ky, gen, satir * 27 + 12); tebesirCiz(ctx, alfaRenk(TC.konum, 0.7), 1.3);
     for (let i = 0; i < satir; i++) yaz(ctx, b.ipucu[i], x + 12, ky + 20 + i * 27, { ag: 600, renk: i ? TC.cizgi : TC.konum });
   }
-  // Üst satır: yıldızlar ve düğme
-  for (let i = 0; i < 3; i++) yildiz(ctx, 32 + i * 32, 33, 13, i < y.yildiz);
-  if (y.bitti) ustYaz(ctx, "Hedefe ulaştı!", 130, 33, { ag: 700, boyut: 24, renk: TC.konum, kart: { iyi: true, cozum: y.mesaj, yildiz: y.yildiz, dugme: durum.deger.bolum < 4 ? "Devam et" : "Yeni hedef", bas: () => sonraki(durum) } });
-  else if (ctx.canvas?.dataset?.zeminsiz && y.sayi && !y.atis && y.mesaj) ustYaz(ctx, y.renk === TC.konum ? "Güzel, bir açı daha!" : "Bu kez olmadı", 130, 33, { kart: { iyi: y.renk === TC.konum, cozum: y.mesaj, yildiz: 0, dugme: "Tekrar dene", bas: () => { y.mesaj = ""; } } });
+  // Üst satır: düğme
+  if (y.bitti) ustYaz(ctx, "Hedefe ulaştı!", 130, 33, { ag: 700, boyut: 24, renk: TC.konum, kart: { iyi: true, cozum: y.mesaj, dugme: durum.deger.bolum < 4 ? "Devam et" : "Yeni hedef", bas: () => sonraki(durum) } });
+  else if (ctx.canvas?.dataset?.zeminsiz && y.sayi && !y.atis && y.mesaj) ustYaz(ctx, y.renk === TC.konum ? "Güzel, bir açı daha!" : "Bu kez olmadı", 130, 33, { kart: { iyi: y.renk === TC.konum, cozum: y.mesaj, dugme: "Tekrar dene", bas: () => { y.mesaj = ""; } } });
   const metin = y.bitti ? (durum.deger.bolum === 4 ? "YENİ" : "SONRAKİ") : "GÖNDER";
   saydam(ctx, y.atis ? 0.4 : 1, () => {
     ctx.beginPath(); ctx.roundRect(DUGME.x, DUGME.y, DUGME.w, DUGME.h, 8); ctx.fillStyle = y.bitti ? TC.konum : TC.ivme; ctx.fill();
     yaz(ctx, metin, DUGME.x + DUGME.w / 2, DUGME.y + DUGME.h / 2 + 1, { ag: 700, renk: TC.alt, capa: "center" });
   });
-  if (y.mesaj && !ctx.canvas?.dataset?.kartAcik) yaz(ctx, y.mesaj, w / 2, 395, { ag: 700, renk: y.renk, capa: "center" });
+  if (y.mesaj && !ctx.canvas?.dataset?.kartAcik) gorevYaz(ctx, y.mesaj, w, y.renk);
 }

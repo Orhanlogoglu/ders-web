@@ -1,38 +1,26 @@
-// Simülasyon oyunlarının ortak parçaları (görev, deneme sayısı, yıldız, adım adım ipucu, kısa çözüm; teknik çizim stili).
+// Simülasyon oyunlarının ortak parçaları (görev, deneme sayısı, adım adım ipucu, kısa çözüm; teknik çizim stili).
 // targetShotGame'deki oyun akışının sonraki konularda da kullanılacak hâli. Fizik içermez.
 //
 // Kullanım:
 //   bölüm = { ad, gorev, ipucu: [..], cozum }
 //   const o = oyunKur(y, anahtar, durum)      // anahtar (bölüm) değişince sıfırlanır; o.yeni === true ise düzeneği kur
 //   dene(o, basarili, mesaj)                  // bir deneme bitti
-//   ciz: yildizlar(ctx, o); oyunKartlari(ctx, o, bolum, durum, x, y, w)
-import { TC, alfaRenk, yaz, olc, tebesir, tebesirCiz } from "../anim/teknikCizim.js";
+//   ciz: oyunKartlari(ctx, o, bolum, durum, x, y, w)
+import { TC, alfaRenk, yaz, olc, tebesirCiz } from "../anim/teknikCizim.js";
 
 export { dugme, icinde } from "../anim/teknikCizim.js";
-
-export const yildizSayisi = (deneme) => (deneme <= 1 ? 3 : deneme <= 3 ? 2 : 1);
 
 /** Oyun durumunu `y.oyun` içinde tutar; `anahtar` değişince yeniden başlar. */
 export function oyunKur(y, anahtar, durum) {
   if (y.oyun?.anahtar === anahtar) { y.oyun.yeni = false; return y.oyun; }
-  y.oyun = { anahtar, yeni: true, deneme: 0, yildiz: 0, bitti: false, mesaj: "", ipucuBas: durum.deger.ipucu ?? 0 };
+  y.oyun = { anahtar, yeni: true, deneme: 0, bitti: false, mesaj: "", ipucuBas: durum.deger.ipucu ?? 0 };
   return y.oyun;
 }
 
 export function dene(o, basarili, mesaj = "") {
   if (o.bitti) return;
   o.deneme++; o.mesaj = mesaj;
-  if (basarili) { o.bitti = true; o.yildiz = yildizSayisi(o.deneme); }
-}
-
-export function yildizlar(ctx, o, x = 26, y = 26, r = 11) {
-  for (let k = 0; k < 3; k++) {
-    ctx.beginPath();
-    for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, q = i % 2 ? r * 0.45 : r; ctx.lineTo(x + k * r * 2.4 + q * Math.cos(a), y + q * Math.sin(a)); }
-    ctx.closePath();
-    if (k < o.yildiz) { ctx.fillStyle = tebesir(ctx, TC.konum, "yazi"); ctx.fill(); }
-    ctx.lineJoin = "round"; tebesirCiz(ctx, k < o.yildiz ? TC.konum : TC.soluk, 1.5);
-  }
+  if (basarili) o.bitti = true;
 }
 
 /** Metni en çok `gen` genişliğinde satırlara böler (yazı 20 px kalır). */

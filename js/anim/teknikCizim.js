@@ -55,8 +55,11 @@ const titre = (x, y) => 0.38 * Math.sin(x * 0.21 + y * 0.13) + 0.24 * Math.sin(x
 export const yaz = (ctx, metin, x, y, sec = {}) => duzYaz(ctx, metin, x, y, { ...sec, renk: tebesir(ctx, sec.renk ?? TC.cizgi, "yazi") });
 
 /** Oyunun üst satırdaki sonuç yazısı. Tam ekran oyunda oraya bölüm şeridi geldiği için yazı sağ kenarda gösterilir (duzen.js okur). */
-/** sec.kart = { iyi, cozum, yildiz, dugme, bas }: tam ekranda yazı yerine sonuç kartı açılır (bas: karttaki düğmenin işi). */
+/** sec.kart = { iyi, cozum, dugme, bas }: tam ekranda yazı yerine sonuç kartı açılır (bas: karttaki düğmenin işi). */
 export const ustYaz = (ctx, metin, x, y, sec = {}) => { if (ctx.canvas?.dataset?.zeminsiz && sec.kart) ctx.canvas.sonucKarti = { baslik: metin, ...sec.kart }; else if (ctx.canvas?.dataset?.zeminsiz) ctx.canvas.ustYazi = { metin, renk: sec.renk ?? TC.cizgi }; else yaz(ctx, metin, x, y, sec); };
+
+/** Oyunun alt satırdaki görev yazısı. Tam ekranda sol alttaki geri okunun sağında kalır, sığmazsa küçülür. */
+export function gorevYaz(ctx, metin, w, renk) { const tam = !!ctx.canvas?.dataset?.zeminsiz, sol = tam ? 62 : 10, gen = w - 8 - sol; yaz(ctx, metin, tam ? sol + gen / 2 : w / 2, 400, { ag: 700, renk, capa: "center", boyut: 20 * Math.min(1, gen / olc(ctx, metin, 700)) }); }
 
 /** Tam ekran oyunda kısa "Burayı sürükle" balonunun göstereceği yer (duzen.js okur; bir karede ilk çağrı geçerli). */
 export function ipucuYeri(ctx, x, y, metin = "Burayı sürükle") { const c = ctx.canvas; if (!c?.dataset?.zeminsiz || c.ipucuYeri) return; const m = ctx.getTransform(); c.ipucuYeri = { x: (m.a * x + m.c * y + m.e) / c.width, y: (m.b * x + m.d * y + m.f) / c.height, metin }; }

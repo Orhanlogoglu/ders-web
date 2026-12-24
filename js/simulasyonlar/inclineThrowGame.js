@@ -8,7 +8,7 @@ export function yatay(v, a) { const [s, c] = SC[a], t = 2 * v * s / (c * G); ret
 export function dik(v, a) { const [s, c] = SC[a], t = 2 * v / (G * c); return { t, L: G * s * t * t / 2, yer: (z) => [v * s * z, -v * c * z + G * z * z / 2] }; }
 const P = (x, y) => [O[0] + x * M, O[1] + y * M], uzerinde = (L, a) => P(L * SC[a][1], L * SC[a][0]);
 const yol = (k, t) => Array.from({ length: 49 }, (_, i) => P(...k.yer(t * i / 48)));
-function duzlem(ctx, a) { const ZY = 372, L = (ZY - O[1]) / M / SC[a][0], [x] = uzerinde(L, a); kalem(ctx, [[O[0], ZY], O, [x, ZY]], TC.cizgi, 2.6); yerCizgisi(ctx, 14, 626, ZY); ctx.beginPath(); const r = Math.atan2(SC[a][0], SC[a][1]); ctx.arc(x, ZY, 46, Math.PI, Math.PI + r); tebesirCiz(ctx, TC.cizgi, 1.6); etiket(ctx, `${a}°`, x - 70, ZY - 18, TC.cizgi); }
+function duzlem(ctx, a) { const ZY = 366, L = (ZY - O[1]) / M / SC[a][0], [x] = uzerinde(L, a); kalem(ctx, [[O[0], ZY], O, [x, ZY]], TC.cizgi, 2.6); yerCizgisi(ctx, 14, 626, ZY); ctx.beginPath(); const r = Math.atan2(SC[a][0], SC[a][1]); ctx.arc(x, ZY, 46, Math.PI, Math.PI + r); tebesirCiz(ctx, TC.cizgi, 1.6); etiket(ctx, `${a}°`, x - 70, ZY - 18, TC.cizgi); }
 function sepet(ctx, L, a, renk) { const [x, y] = uzerinde(L, a); ctx.save(); ctx.translate(x, y); ctx.rotate(Math.atan2(SC[a][0], SC[a][1])); kalem(ctx, [[-19, -20], [-13, -1], [13, -1], [19, -20]], renk, 3); ctx.beginPath(); ctx.ellipse(0, -20, 19, 5, 0, 0, 7); tebesirCiz(ctx, renk, 2); ctx.restore(); return [x, y]; }
 const boyunca = (px, py, a) => ((px - O[0]) * SC[a][1] + (py - O[1]) * SC[a][0]) / M;
 const ortak = (f, yon) => ({
@@ -30,7 +30,7 @@ export const { ayarlar, formuller, aciklama, isaretci, okumalar, ciz } = oyunYap
       ipucu: (s) => { const k = yatay(s.v, s.a); return [`*y* = ${say(k.L)}·${say(SC[s.a][0])} = ${nb(k.L * SC[s.a][0], "m")}`, `*y* = 5·*t*²  →  *t* = ${nb(k.t, "s")}`, `*x* = ${say(k.L)}·${say(SC[s.a][1])} = ${nb(s.v * k.t, "m")}`]; }, cozum: (s) => { const k = yatay(s.v, s.a); return `*t* = ${nb(k.t, "s")},  *v*₀ = ${say(s.v * k.t)} / ${say(k.t)} = ${nb(s.v, "m/s")}`; },
       ilk: () => 5, surukle: (y, px) => adimla((px - O[0]) / 11, 0.5, 1, 15), sure: (y) => yatay(y.q, y.s.a).t * 1.6, iyi: (y) => Math.abs(y.q - y.s.v) < 0.3, fark: (y) => (y.q > y.s.v ? "Sepeti aştı" : "Sepete yetişmedi"),
       sahne(ctx, w, y, u, o) {
-        const s = y.s, H = yatay(s.v, s.a), k = yatay(y.q, s.a), cok = Math.min(k.t, Math.sqrt((372 - 9 - O[1]) / M / 5)), t = Math.min(u / 1.6, cok), [bx, by] = P(...k.yer(t)); duzlem(ctx, s.a); const [x, Y] = sepet(ctx, H.L, s.a, TC.konum); etiket(ctx, nb(H.L, "m"), x - 34, Y + 26, TC.konum);
+        const s = y.s, H = yatay(s.v, s.a), k = yatay(y.q, s.a), cok = Math.min(k.t, Math.sqrt((366 - 9 - O[1]) / M / 5)), t = Math.min(u / 1.6, cok), [bx, by] = P(...k.yer(t)); duzlem(ctx, s.a); const [x, Y] = sepet(ctx, H.L, s.a, TC.konum); etiket(ctx, nb(H.L, "m"), x - 34, Y + 26, TC.konum);
         if (o.hazir) { const ux = O[0] + y.q * 11; ok(ctx, ...O, ux, O[1], TC.hiz, 4); tutamak(ctx, ux, O[1], o.nefes, TC.hiz); etiket(ctx, nb(y.q, "m/s"), ux, O[1] - 30, TC.hiz); } else yorunge(ctx, yol(k, cok), yol(k, t), TC.cizgi); top(ctx, bx, by, 9); return [bx, by];
       },
       okuma: (y, b) => [{ ad: "Sepetin yeri", deger: say(yatay(y.s.v, y.s.a).L), birim: "m" }, { ad: "Seçilen hız", deger: say(y.q), birim: "m/s" }, { ad: "Gereken hız", deger: b ? say(y.s.v) : "?", birim: "m/s" }] },

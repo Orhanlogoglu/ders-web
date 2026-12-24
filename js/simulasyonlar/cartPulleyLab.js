@@ -2,7 +2,7 @@
 // Diskler ve bloklar sürüklenip arabaya / kancaya konur; önce tahmin, sonra BIRAK. Teknik çizim stili.
 import { TC, zemin, kalem, ok, etiket, yaz, saydam, alfaRenk, sinirla, akici, taraliBlok, kutu, dugme, icinde, tebesir, tebesirCiz } from "../anim/teknikCizim.js";
 import { sayiTR } from "../anim/cizim.js";
-import { oyunKur, dene, yildizlar, oyunKartlari } from "./oyunOrtak.js";
+import { oyunKur, dene, oyunKartlari } from "./oyunOrtak.js";
 
 // ---------- Fizik (çizimden bağımsız) ----------
 export const G = 10, YOL = 0.6, ARABA = 400, BLOK = 500; // g
@@ -240,7 +240,6 @@ export function ciz(ctx, w, h, durum) {
   const bolum = durum.deger.bolum ?? 0, b = BOLUMLER[bolum], o = y.oyun;
   let metin, renk = TC.cizgi, dugmeAdi = y.durumu === "bitti" ? "BAŞA AL" : "BIRAK";
   if (b) {
-    yildizlar(ctx, o);
     metin = o.bitti ? "Hedefe ulaştın!" : y.durumu === "bitti" ? o.mesaj : `Görev ${b.ad}: ${b.gorev}`;
     renk = o.bitti ? TC.konum : y.durumu === "bitti" ? TC.ivme : TC.cizgi;
     if (o.bitti) dugmeAdi = bolum < SERBEST - 1 ? "SONRAKİ" : "SERBEST";

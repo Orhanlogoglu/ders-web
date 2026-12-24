@@ -3,7 +3,7 @@
 // Kutular yukarı/aşağı sürüklenir (kütle), kuvvet okunun ucu ve eğik düzlemin alt ucu sürüklenir. Teknik çizim stili.
 import { TC, zemin, kalem, ok, etiket, yaz, alfaRenk, sinirla, akici, taraliBlok, kutu, dugme, icinde, tebesirCiz } from "../anim/teknikCizim.js";
 import { sayiTR } from "../anim/cizim.js";
-import { oyunKur, dene, yildizlar, oyunKartlari } from "./oyunOrtak.js";
+import { oyunKur, dene, oyunKartlari } from "./oyunOrtak.js";
 
 // ---------- Fizik (çizimden bağımsız) ----------
 export const G = 10, YOL = { a: 1, b: 0.6, c: 0.6, d: 0.7 }; // m
@@ -300,9 +300,8 @@ export function ciz(ctx, w, h, durum) {
   const b = gorevi(durum.deger), o = y.oyun;
   let dugmeAdi = y.durumu === "bitti" ? "BAŞA AL" : "BIRAK";
   if (b) {
-    yildizlar(ctx, o);
     const metin = o.bitti ? "Hedefe ulaştın!" : y.durumu === "bitti" ? o.mesaj : b.gorev;
-    yaz(ctx, metin, 108, 26, { ag: 700, renk: o.bitti ? TC.konum : y.durumu === "bitti" ? TC.ivme : TC.cizgi });
+    yaz(ctx, metin, 16, 26, { ag: 700, renk: o.bitti ? TC.konum : y.durumu === "bitti" ? TC.ivme : TC.cizgi });
     if (o.bitti) dugmeAdi = bolumNo(durum.deger) < gorevler(durum.deger).length - 1 ? "SONRAKİ" : "SERBEST";
     yaz(ctx, `Görev ${bolumNo(durum.deger) + 1}${y.k ? `,  *k* = ${sayiTR(y.k, 2)}` : ""}`, 16, 390, { ag: 700, renk: TC.soluk });
     oyunKartlari(ctx, o, b, durum, 14, 316, 494, y.durumu === "kosuyor" || !!y.tut);
