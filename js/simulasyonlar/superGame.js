@@ -1,0 +1,23 @@
+// "Sıfır direnç" oyunu, Süper iletkenler (12. sınıf Madde ve Doğası, Maarif; web'e özel, 2026-12-25).
+import { TC, kalem, ok, etiket, disk, alfaRenk, olcuYatay, olcuDusey } from "../anim/teknikCizim.js";
+import { oyunYap, say, nb, adimla, tutamak } from "./oyunCati.js";
+import { g, kaydir } from "./_devreOyun.js";
+import { secBolum } from "./_secimOyun.js";
+import { kutucuk, dolu } from "../sahneler/_enerjiMavi.js";
+import { YESIL, daire, PI2 } from "../sahneler/_gok.js";
+import { KIR, TUR, SAR, YES, MAV, MRR, GOKK, kirp, yayC, aralikDalga, ikiKaynak, serit, cift } from "../sahneler/_isikDalga.js";
+const KW = (s) => (s.I * s.I * s.R) / 1000;
+export const { ayarlar, formuller, aciklama, isaretci, okumalar, ciz } = oyunYap({
+  ad: "Sıfır direnç", formuller: ["*T*(K) = *t*(°C) + 273", "*P* = *I*²·*R*"],
+  bolumler: [
+    secBolum({ ad: "Hangisi?", L: ["sıfır olur", "2 katına çıkar", "değişmez", "azalır ama bitmez"], gorev: "Doğru yanıtı seç.", basari: "Doğru!", yanlis: "Kritik sıcaklığı düşün", sayilar: [{ r: "pusula", m: "Kritik sıcaklığın altında süper iletkenin direnci", d: 0, n: "Isı kaybı olmaz" }, { r: "termometre", m: "Soğutulan bakır telin direnci", d: 3, n: "Bakır süper iletken olmaz" }, { r: "pusula", m: "Süper iletkenin içindeki manyetik alan", d: 0, n: "Meissner olayı: alan dışlanır" }, { r: "mr", m: "Güçlü manyetik alan için süper iletken bobin kullanan cihaz", L: ["ultrason", "MR", "röntgen", "radar"], d: 1, n: "Bobin sıvı helyumla soğutulur" }, { r: "pusula", m: "Kritik sıcaklığın üstüne ısınınca havadaki mıknatıs", L: ["yükselir", "döner", "iner", "uçar"], d: 2, n: "İtme ortadan kalkar" }] }),
+    { ad: "Soğut", sayilar: [{ T: 93 }, { T: 39 }, { T: 110 }, { T: 133 }, { T: 73 }], gorev: (s) => `Maddenin kritik sıcaklığı ${nb(s.T, "K")}. Termometreyi bu sıcaklığa getir.`, dugme: "SOĞUT", basari: "Mıknatıs havalandı!", kart: [392, 56, 236], ipucu: (s) => ["*t* = *T* − 273", `*t* = ${s.T} − 273`], cozum: (s) => `*t* = ${s.T} − 273 = −${273 - s.T} °C`,
+      ilk: (s) => (s.T > 90 ? -240 : -150), surukle: (y, px) => adimla(-273 + (px - 60) / 3, 1, -273, -113), sure: () => 1.8, iyi: (y) => y.q === y.s.T - 273, fark: (y) => (y.q > y.s.T - 273 ? "Henüz süper iletken değil" : "Gereğinden fazla soğuttun"),
+      sahne(ctx, w, y, u, o) { const s = y.s, z = g(u, o, 1.8), S = y.q <= s.T - 273, H = S ? 50 * z : 0; kutucuk(ctx, 130, 262, 200, 32, S && z > 0.3 ? TC.hiz : TUR, 0.45, 3); etiket(ctx, "seramik disk", 230, 278, TC.cizgi); const m = 246 - H; kutucuk(ctx, 192, m - 14, 38, 28, TC.kuvvet, 0.6, 2.6); kutucuk(ctx, 230, m - 14, 38, 28, MAV, 0.6, 2.6); etiket(ctx, "N", 211, m, TC.cizgi); etiket(ctx, "S", 249, m, TC.cizgi); if (H > 12) ok(ctx, 230, m - 18, 230, m - 50, YESIL, 4); if (z > 0) for (let i = 0; i < 6; i++) disk(ctx, 136 + 38 * i, 256 - 30 * ((z * 3 + i * 0.3) % 1), 6, alfaRenk(TC.cizgi, 0.4)); kaydir(ctx, 346, o, 60 + 3 * (y.q + 273), 480, `*t* = −${-y.q} °C`, TC.hiz); return [60 + 3 * (y.q + 273), 346]; },
+      okuma: (y, b) => [{ ad: "Kritik sıcaklık", deger: `${y.s.T}`, birim: "K" }, { ad: "Senin sıcaklığın", deger: b ? `${y.q + 273}` : "?", birim: "K" }] },
+    { ad: "Kaybı bul", sayilar: [{ I: 200, R: 0.5 }, { I: 100, R: 0.5 }, { I: 300, R: 0.1 }, { I: 100, R: 1 }, { I: 400, R: 0.1 }], gorev: (s) => `Bakır kablo: ${nb(s.I, "A")}, ${nb(s.R, "Ω")}. Süper iletken kaç kW kazandırır?`, dugme: "DEĞİŞTİR", basari: "Kaybın tümü önlendi!", kart: [392, 56, 236], ipucu: (s) => ["Süper iletkende kayıp sıfırdır", `*P* = ${s.I}² · ${say(s.R)}`], cozum: (s) => `*P* = *I*²·*R* = ${say(KW(s) * 1000)} W = ${nb(KW(s), "kW")}`,
+      ilk: (s) => (KW(s) > 12 ? 4 : 20), surukle: (y, px) => adimla(0 + (px - 60) / 20, 1, 0, 24), sure: () => 1.8, iyi: (y) => Math.abs(y.q - KW(y.s)) < 0.1, fark: (y) => (y.q < KW(y.s) ? "Kayıp bundan büyük" : "Kayıp bundan küçük"),
+      sahne(ctx, w, y, u, o) { const s = y.s, z = g(u, o, 1.8); etiket(ctx, "bakır kablo", 60, 130, TUR, "leading"); kutucuk(ctx, 60, 146, 300, 24, TUR, 0.4, 2.8); for (let i = 0; i < 7; i++) kalem(ctx, [[80 + 42 * i, 178], [86 + 42 * i, 186], [80 + 42 * i, 194]], TC.kuvvet, 3); etiket(ctx, "süper iletken kablo", 60, 224, TC.hiz, "leading"); kutucuk(ctx, 60, 240, 300, 24, TC.hiz, 0.4, 2.8); if (z > 0) for (let i = 0; i < 8; i++) disk(ctx, 66 + ((z * 260 + 37 * i) % 288), 252, 5, TC.konum); kaydir(ctx, 344, o, 60 + 20 * (y.q - 0), 480, `*P* = ${nb(y.q, "kW")}`, TC.kuvvet); return [60 + 20 * (y.q - 0), 344]; },
+      okuma: (y, b) => [{ ad: "Bakırdaki kayıp", deger: b ? say(KW(y.s)) : "?", birim: "kW" }, { ad: "Süper iletkende", deger: "0", birim: "kW" }] },
+  ],
+});

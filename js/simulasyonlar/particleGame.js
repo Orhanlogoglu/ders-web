@@ -1,0 +1,23 @@
+// "Parçacık ustası" oyunu, Büyük patlama ve standart model (12. sınıf Madde ve Doğası, Maarif; web'e özel, 2026-12-25).
+import { TC, kalem, ok, etiket, disk, alfaRenk, olcuYatay, olcuDusey } from "../anim/teknikCizim.js";
+import { oyunYap, say, nb, adimla, tutamak } from "./oyunCati.js";
+import { g, kaydir } from "./_devreOyun.js";
+import { secBolum } from "./_secimOyun.js";
+import { kutucuk, dolu } from "../sahneler/_enerjiMavi.js";
+import { YESIL, daire, PI2 } from "../sahneler/_gok.js";
+import { KIR, TUR, SAR, YES, MAV, MRR, GOKK, kirp, yayC, aralikDalga, ikiKaynak, serit, cift } from "../sahneler/_isikDalga.js";
+const YK = (n) => n - 1, YAZ = (q) => (q > 0 ? `+${q}*e*` : q < 0 ? `−${-q}*e*` : "0").replace("1*e*", "*e*");
+export const { ayarlar, formuller, aciklama, isaretci, okumalar, ciz } = oyunYap({
+  ad: "Parçacık ustası", formuller: ["u: +2/3 *e*, d: −1/3 *e*", "*v* = 70 · *d*"],
+  bolumler: [
+    secBolum({ ad: "Hangisi?", L: ["gluon", "foton", "W ve Z", "Higgs"], gorev: "Doğru parçacığı seç.", basari: "Doğru!", yanlis: "Taşıyıcıyı düşün", sayilar: [{ r: "cekirdek", m: "Kuarkları bir arada tutan", d: 0, n: "Güçlü nükleer kuvvet" }, { r: "atom", m: "Elektronu çekirdeğe bağlayan kuvveti taşıyan", d: 1, n: "Elektromanyetik kuvvet" }, { r: "cekirdek", m: "Beta bozunmasında görev alan", d: 2, n: "Zayıf nükleer kuvvet" }, { r: "carpisma", m: "2012 yılında CERN laboratuvarında gözlenen", d: 3, n: "Kütle kazandıran alanın parçacığı" }, { r: "atom", m: "Elektronun karşıt parçacığı", L: ["proton", "nötrino", "pozitron", "müon"], d: 2, n: "Kütlesi aynı, yükü artı" }] }),
+    { ad: "Kuarkları birleştir", sayilar: [{ q: 1, a: "Proton" }, { q: 0, a: "Nötron" }, { q: 2, a: "Delta" }, { q: -1, a: "Omega benzeri parçacık" }], gorev: (s) => (s.q === 1 ? "Üç kuarktan proton yap. Kaçı u (yukarı) kuark olmalı?" : s.q === 0 ? "Üç kuarktan nötron yap. Kaçı u (yukarı) kuark olmalı?" : `u ve d kuarklarından yükü ${YAZ(s.q)} olan parçacık yap. Kaç u kuark?`), dugme: "BİRLEŞTİR", basari: "Yük tam tuttu!", kart: [392, 56, 236], ipucu: () => ["Üç kuarkın yükünü topla", "u: +2/3, d: −1/3"], cozum: (s) => `${s.q + 1} u ve ${2 - s.q} d: toplam yük ${YAZ(s.q)}`,
+      ilk: (s) => (s.q > 0 ? 0 : 3), surukle: (y, px) => adimla(0 + (px - 60) / 150, 1, 0, 3), sure: () => 1.8, iyi: (y) => YK(y.q) === y.s.q, fark: (y) => (YK(y.q) < y.s.q ? "Toplam yük küçük kaldı" : "Toplam yük fazla"),
+      sahne(ctx, w, y, u, o) { const z = g(u, o, 1.8), R = 100 - 52 * z; daire(ctx, 230, 196, 92, o.bitti ? (o.iyi ? YESIL : TC.kuvvet) : alfaRenk(TC.cizgi, 0.5), 3); for (let i = 0; i < 3; i++) { const a = -Math.PI / 2 + (PI2 * i) / 3 + z * 2, U = i < y.q; disk(ctx, 230 + R * Math.cos(a), 196 + R * 0.8 * Math.sin(a), 25, U ? TUR : MAV); etiket(ctx, U ? "u" : "d", 230 + R * Math.cos(a), 196 + R * 0.8 * Math.sin(a), TC.cizgi); } kaydir(ctx, 344, o, 60 + 150 * (y.q - 0), 450, `${y.q} u, ${3 - y.q} d`, TUR); return [60 + 150 * (y.q - 0), 344]; },
+      okuma: (y, b) => [{ ad: "Toplam yük", deger: b ? YAZ(YK(y.q)) : "?", birim: "" }, { ad: "İstenen yük", deger: YAZ(y.s.q), birim: "" }] },
+    { ad: "Gökadayı bul", sayilar: [{ v: 700 }, { v: 1400 }, { v: 2100 }, { v: 2800 }, { v: 1050 }], gorev: (s) => `Gökada ${nb(s.v, "km/s")} ile uzaklaşıyor. Uzaklığı kaç Mpc?`, dugme: "BAK", basari: "Gökadayı buldun!", kart: [392, 56, 236], ipucu: (s) => ["*v* = 70 · *d*", `*d* = ${say(s.v)} / 70`], cozum: (s) => `*d* = ${say(s.v)} / 70 = ${s.v / 70} Mpc`,
+      ilk: (s) => (s.v > 1800 ? 8 : 42), surukle: (y, px) => adimla(0 + (px - 60) / 10, 1, 0, 48), sure: () => 1.8, iyi: (y) => y.q === y.s.v / 70, fark: (y) => (y.q < y.s.v / 70 ? "Gökada daha uzakta" : "Gökada daha yakında"),
+      sahne(ctx, w, y, u, o) { const s = y.s, z = g(u, o, 1.8), X = (d) => 70 + 9.6 * d; for (let i = 0; i < 30; i++) disk(ctx, 40 + ((i * i * 37 + 11 * i) % 520), 160 + ((i * i * 53 + 7 * i) % 130), 1.4 + (i % 2), alfaRenk(TC.cizgi, 0.6)); disk(ctx, 60, 230, 12, MAV); etiket(ctx, "biz", 60, 256, MAV); kalem(ctx, [[70, 230], [70 + (X(y.q) - 70) * (z || 0.001), 230]], TC.konum, 3, { kesik: [8, 7] }); daire(ctx, X(y.q), 230, 26, o.bitti ? (o.iyi ? YESIL : TC.kuvvet) : TC.konum, 3); if (o.bitti) { const x = X(s.v / 70); kalem(ctx, Array.from({ length: 40 }, (_, i) => { const a = i * 0.3, r = 2 + i * 0.4; return [x + r * Math.cos(a), 230 + r * 0.6 * Math.sin(a)]; }), MRR, 3); } kaydir(ctx, 344, o, 60 + 10 * (y.q - 0), 480, `*d* = ${y.q} Mpc`, TC.konum); return [60 + 10 * (y.q - 0), 344]; },
+      okuma: (y, b) => [{ ad: "Gökadanın hızı", deger: say(y.s.v), birim: "km/s" }, { ad: "Seçtiğin uzaklıkta hız", deger: b ? say(70 * y.q) : "?", birim: "km/s" }] },
+  ],
+});

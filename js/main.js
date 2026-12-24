@@ -184,7 +184,7 @@ const rozet = (s) => [
   gerekirse(s.enrichment, `<span class="etiket">${simge("sparkles")}<span>Zenginleştirme</span></span>`),
 ].join("");
 
-const SONRA_BANKA = ["g12-kuvvet-ve-hareket-", "g12-enerji-", "g12-dalgalar-", "g12-dalga-mekanigi-", "g12-modern-fizigin-goruntuleme-", "g12-cembersel-hareket-", "g9-enerji-", "g9-akiskanlar-", "g9-kuvvet-ve-hareket-", "g9-fizik-bilimi-", "g10-dalgalar-", "g10-kuvvet-ve-hareket-", "g10-enerji-", "g10-elektrik-", "g11-kuvvet-ve-hareket-", "g11-elektrik-", "g11-optik-"];
+const SONRA_BANKA = ["g12-kuvvet-ve-hareket-", "g12-enerji-", "g12-dalgalar-", "g12-dalga-mekanigi-", "g12-modern-fizigin-goruntuleme-", "g12-modern-fizigin-yari-iletken-", "g12-modern-fizigin-super-iletkenler", "g12-modern-fizik-kuantum-", "g12-modern-fizik-fotoelektrik-", "g12-atom-fizigine-giris-", "g12-cembersel-hareket-", "g9-enerji-", "g9-akiskanlar-", "g9-kuvvet-ve-hareket-", "g9-fizik-bilimi-", "g10-dalgalar-", "g10-kuvvet-ve-hareket-", "g10-enerji-", "g10-elektrik-", "g11-kuvvet-ve-hareket-", "g11-elektrik-", "g11-optik-"];
 async function konuSayfasi(konuId, indeks) {
   const [k, konum] = await Promise.all([konu(konuId), konuKonumu(konuId)]);
   const sinif = konum?.sinif;

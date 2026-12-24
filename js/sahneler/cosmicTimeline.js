@@ -1,0 +1,23 @@
+// `cosmicTimeline` (12. sınıf Madde ve Doğası, Maarif: maddenin oluşumu; web'e özel, 2026-12-25).
+import { TC, saydam, evre, kalem, ok, disk, sinirla, alfaRenk, olcuYatay, olcuDusey } from "../anim/teknikCizim.js";
+import { arka, yazi } from "./_manyetikKuvvet.js";
+import { kutucuk, dolu, insan } from "./_enerjiMavi.js";
+import { grafik, ond, bayrak, kosucu, araba } from "./_yol.js";
+import { m, satir, toprak } from "./_guvenlik.js";
+import { PI2, YER, GUNES, YESIL, MOR, elips, daire, kure, teker, kivrik, gunes } from "./_gok.js";
+import { KIR, TUR, SAR, YES, MAV, MRR, GOKK, kirp, yayC } from "./_isikDalga.js";
+import { yigin } from "./_enerjiMavi.js";
+const sin = (ctx, x0, x1, y, A, lam, faz, renk, kal = 2.6, y1 = y) => { if (Math.hypot(x1 - x0, y1 - y) > 3) { const L = Math.hypot(x1 - x0, y1 - y), n = [-(y1 - y) / L, (x1 - x0) / L]; kalem(ctx, Array.from({ length: 81 }, (_, i) => { const s = (L * i) / 80, q = -A * Math.sin(PI2 * (s / lam - faz)); return [x0 + ((x1 - x0) * i) / 80 + n[0] * q, y + ((y1 - y) * i) / 80 + n[1] * q]; }), renk, kal); } };
+const kutuY = (ctx, x, y, en, boy, renk, ad, bo = 16) => { kutucuk(ctx, x, y, en, boy, renk, 0.25, 2.6); if (ad) yazi(ctx, ad, x + en / 2, y + boy / 2, { hiza: "center", boyut: bo, ag: 700 }); };
+const top = (ctx, x, y, r, renk, ad, bo = 16) => { disk(ctx, x, y, r, renk); if (ad) yazi(ctx, ad, x, y + 1, { hiza: "center", boyut: bo, ag: 700, renk: "#0B2347" }); };
+const ampulC = (ctx, x, y, a) => { if (a > 0.02) { ctx.beginPath(); ctx.arc(x, y, 34, 0, 7); ctx.fillStyle = alfaRenk(GUNES, 0.35 * a); ctx.fill(); } daire(ctx, x, y, 18, a > 0.3 ? GUNES : TC.soluk, 3); kalem(ctx, [[x - 6, y + 8], [x - 4, y - 6], [x + 4, y - 6], [x + 6, y + 8]], a > 0.3 ? GUNES : TC.soluk, 2.2); };
+export const fazlar = [{ name: "kuark", duration: 6 }, { name: "cekirdek", duration: 7 }, { name: "atom", duration: 7 }, { name: "yildiz", duration: 6 }];
+const SURE = Object.fromEntries(fazlar.map((x) => [x.name, x.duration]));
+export function ciz(ctx, w, h, kare, b, ortam) {
+  const f = kare.faz, p = kare.oynayanIlerleme, t = p * SURE[f], e = (x, y) => evre(p, x, y); arka(ctx, w, h, kare, ortam);
+const sn = p * SURE[f]; 
+  const K = ["kuark", "cekirdek", "atom", "yildiz"].indexOf(f); [["ilk an", 46], ["3 dakika", 136], ["380 000 yıl", 232], ["yüz milyonlarca yıl", 0]].slice(0, 3).forEach(([a, x], i) => {}); kalem(ctx, [[30, 316], [330, 316]], TC.cizgi, 3); [40, 130, 220, 310].forEach((x, i) => disk(ctx, x, 316, i === K ? 11 : 5, i === K ? TC.konum : TC.soluk)); m(ctx, 1, ["ilk mikrosaniyeler", "ilk dakikalar", "380 000 yıl", "yüz milyonlarca yıl"][K], [40, 130, 220, 310][K], 342, TC.konum, K === 0 ? "left" : K === 3 ? "right" : "center", 16);
+  const T = (i, v) => { const a = i * 2.4 + sn * v, r = 26 + ((i * 37) % 78); return [180 + r * 1.5 * Math.cos(a), 186 + r * Math.sin(a * 1.1)]; };
+  if (K === 0) for (let i = 0; i < 18; i++) disk(ctx, ...T(i, 1.6), 6, [TC.kuvvet, MAV, YES][i % 3]); else if (K === 1) { for (let i = 0; i < 6; i++) { const [x, y] = T(i * 3, 0.5); disk(ctx, x - 6, y, 9, TC.kuvvet); if (i % 2) { disk(ctx, x + 6, y, 9, TC.soluk); disk(ctx, x, y - 9, 9, TC.kuvvet); disk(ctx, x, y + 9, 9, TC.soluk); } } for (let i = 0; i < 9; i++) disk(ctx, ...T(i * 2 + 1, 1.4), 4, TC.konum); } else if (K === 2) { for (let i = 0; i < 5; i++) { const x = 60 + 62 * i, y = 130 + 100 * (i % 2), a = sn * 2 + i; disk(ctx, x, y, 8, TC.kuvvet); daire(ctx, x, y, 25, TC.soluk, 1.8); disk(ctx, x + 25 * Math.cos(a), y + 25 * Math.sin(a), 4.5, TC.konum); } sin(ctx, 20, 20 + 320 * Math.min(1, p * 1.5), 184, 6, 24, sn, SAR, 2.6); } else { for (let i = 0; i < 26; i++) disk(ctx, 30 + ((i * i * 37 + 11 * i) % 300), 90 + ((i * i * 53 + 7 * i) % 190), 1.8 + (i % 3), [GUNES, TC.cizgi, MAV][i % 3]); for (let k = 0; k < 2; k++) kalem(ctx, Array.from({ length: 40 }, (_, i) => { const a = i * 0.16 + k * Math.PI + sn * 0.3, r = 8 + i * 2; return [180 + r * 1.3 * Math.cos(a), 186 + r * 0.7 * Math.sin(a)]; }), MOR, 4); disk(ctx, 180, 186, 11, GUNES); }
+  satir(ctx, e, { kuark: [["Çok sıcak evren:", TC.kuvvet, 0], ["kuarklar ve elektronlar", 0, 0], ["serbestçe dolaşır.", 0, 0]], cekirdek: [["Soğuyunca kuarklar", 0, 0], ["proton ve nötron", TC.kuvvet, 0], ["olur.", TC.kuvvet, 0], ["Hafif çekirdekler", YESIL, 2.5], ["(helyum) oluşur.", YESIL, 2.5]], atom: [["Elektronlar çekirdeğe", TC.konum, 0], ["bağlanır: ilk atomlar.", TC.konum, 0], ["Işık artık serbestçe", SAR, 2.5], ["yayılır: kozmik arka", SAR, 2.5], ["plan ışıması.", SAR, 2.5]], yildiz: [["Kütle çekimi gazı", MOR, 0], ["toplar: yıldızlar ve", MOR, 0], ["gökadalar oluşur.", MOR, 0], ["Ağır elementler", YESIL, 2.5], ["yıldızlarda üretilir.", YESIL, 2.5]] }[f], 356, 110);
+}

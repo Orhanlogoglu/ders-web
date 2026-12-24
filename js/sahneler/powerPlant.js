@@ -1,0 +1,21 @@
+// `powerPlant` (12. sınıf Madde ve Doğası, Maarif: nükleer santral; web'e özel, 2026-12-25).
+import { TC, saydam, evre, kalem, ok, disk, sinirla, alfaRenk, olcuYatay, olcuDusey } from "../anim/teknikCizim.js";
+import { arka, yazi } from "./_manyetikKuvvet.js";
+import { kutucuk, dolu, insan } from "./_enerjiMavi.js";
+import { grafik, ond, bayrak, kosucu, araba } from "./_yol.js";
+import { m, satir, toprak } from "./_guvenlik.js";
+import { PI2, YER, GUNES, YESIL, MOR, elips, daire, kure, teker, kivrik, gunes } from "./_gok.js";
+import { KIR, TUR, SAR, YES, MAV, MRR, GOKK, kirp, yayC } from "./_isikDalga.js";
+import { yigin } from "./_enerjiMavi.js";
+const sin = (ctx, x0, x1, y, A, lam, faz, renk, kal = 2.6, y1 = y) => { if (Math.hypot(x1 - x0, y1 - y) > 3) { const L = Math.hypot(x1 - x0, y1 - y), n = [-(y1 - y) / L, (x1 - x0) / L]; kalem(ctx, Array.from({ length: 81 }, (_, i) => { const s = (L * i) / 80, q = -A * Math.sin(PI2 * (s / lam - faz)); return [x0 + ((x1 - x0) * i) / 80 + n[0] * q, y + ((y1 - y) * i) / 80 + n[1] * q]; }), renk, kal); } };
+const kutuY = (ctx, x, y, en, boy, renk, ad, bo = 16) => { kutucuk(ctx, x, y, en, boy, renk, 0.25, 2.6); if (ad) yazi(ctx, ad, x + en / 2, y + boy / 2, { hiza: "center", boyut: bo, ag: 700 }); };
+const top = (ctx, x, y, r, renk, ad, bo = 16) => { disk(ctx, x, y, r, renk); if (ad) yazi(ctx, ad, x, y + 1, { hiza: "center", boyut: bo, ag: 700, renk: "#0B2347" }); };
+const ampulC = (ctx, x, y, a) => { if (a > 0.02) { ctx.beginPath(); ctx.arc(x, y, 34, 0, 7); ctx.fillStyle = alfaRenk(GUNES, 0.35 * a); ctx.fill(); } daire(ctx, x, y, 18, a > 0.3 ? GUNES : TC.soluk, 3); kalem(ctx, [[x - 6, y + 8], [x - 4, y - 6], [x + 4, y - 6], [x + 6, y + 8]], a > 0.3 ? GUNES : TC.soluk, 2.2); };
+export const fazlar = [{ name: "isi", duration: 6 }, { name: "turbin", duration: 7 }, { name: "sogut", duration: 6 }];
+const SURE = Object.fromEntries(fazlar.map((x) => [x.name, x.duration]));
+export function ciz(ctx, w, h, kare, b, ortam) {
+  const f = kare.faz, p = kare.oynayanIlerleme, t = p * SURE[f], e = (x, y) => evre(p, x, y); arka(ctx, w, h, kare, ortam);
+const sn = p * SURE[f]; 
+  const K = ["isi", "turbin", "sogut"].indexOf(f), a = (i) => (K === i ? 1 : 0.35); saydam(ctx, a(0), () => { kutucuk(ctx, 20, 130, 80, 150, TC.kuvvet, 0.15, 3.4); for (let i = 0; i < 3; i++) { kutucuk(ctx, 34 + 20 * i, 190, 10, 70, TUR, 0.7, 2); kutucuk(ctx, 44 + 20 * i, 140 + 6 * Math.sin(sn), 6, 76, MAV, 0.7, 1.6); } yazi(ctx, "reaktör", 60, 300, { hiza: "center", boyut: 16, ag: 700, renk: TC.kuvvet }); }); kalem(ctx, [[100, 150], [170, 150]], TC.kuvvet, 4); for (let i = 0; i < 4; i++) disk(ctx, 100 + ((sn * 40 + 18 * i) % 70), 150, 5, TC.cizgi); m(ctx, 1, "buhar", 135, 128, TC.cizgi, "center", 15); saydam(ctx, a(1), () => { daire(ctx, 200, 160, 30, YES, 3.4); for (let i = 0; i < 6; i++) { const u = (PI2 * i) / 6 + sn * 4; kalem(ctx, [[200, 160], [200 + 28 * Math.cos(u), 160 + 28 * Math.sin(u)]], YES, 4); } yazi(ctx, "türbin", 200, 108, { hiza: "center", boyut: 16, ag: 700, renk: YES }); kalem(ctx, [[230, 160], [262, 160]], TC.cizgi, 5); kutucuk(ctx, 262, 136, 66, 48, TC.konum, 0.35, 3); yazi(ctx, "jeneratör", 295, 206, { hiza: "center", boyut: 16, ag: 700, renk: TC.konum }); kalem(ctx, [[306, 134], [300, 118], [312, 112], [304, 94]], GUNES, 3); }); saydam(ctx, a(2), () => { kutucuk(ctx, 160, 230, 80, 50, MAV, 0.3, 3); for (let i = 0; i < 4; i++) kalem(ctx, [[166, 240 + 10 * i], [234, 240 + 10 * i]], TC.hiz, 2); yazi(ctx, "soğutma", 200, 300, { hiza: "center", boyut: 16, ag: 700, renk: MAV }); }); kalem(ctx, [[200, 190], [200, 230]], TC.cizgi, 4); kalem(ctx, [[160, 262], [100, 262]], TC.hiz, 4); for (let i = 0; i < 3; i++) disk(ctx, 160 - ((sn * 30 + 20 * i) % 60), 262, 5, TC.hiz);
+  satir(ctx, e, { isi: [["Fisyon ısı üretir.", TC.kuvvet, 0], ["Isı suyu buharlaştırır.", 0, 1], ["Denetim çubukları", MAV, 3], ["tepkimeyi ayarlar.", MAV, 3]], turbin: [["Buhar türbini döndürür.", YES, 0], ["Türbin, jeneratörü", TC.konum, 1.5], ["çevirir.", TC.konum, 1.5], ["Elektrik böyle üretilir.", GUNES, 3.5]], sogut: [["Buhar soğutulup yine", MAV, 0], ["suya çevrilir.", MAV, 0], ["Santraller bu yüzden", 0, 2.5], ["deniz ya da göl", 0, 2.5], ["kıyısına kurulur.", 0, 2.5]] }[f], 352, 116);
+}

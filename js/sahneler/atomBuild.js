@@ -1,0 +1,23 @@
+// `atomBuild` (12. sınıf Madde ve Doğası, Maarif: kuarktan atoma; web'e özel, 2026-12-25).
+import { TC, saydam, evre, kalem, ok, disk, sinirla, alfaRenk, olcuYatay, olcuDusey } from "../anim/teknikCizim.js";
+import { arka, yazi } from "./_manyetikKuvvet.js";
+import { kutucuk, dolu, insan } from "./_enerjiMavi.js";
+import { grafik, ond, bayrak, kosucu, araba } from "./_yol.js";
+import { m, satir, toprak } from "./_guvenlik.js";
+import { PI2, YER, GUNES, YESIL, MOR, elips, daire, kure, teker, kivrik, gunes } from "./_gok.js";
+import { KIR, TUR, SAR, YES, MAV, MRR, GOKK, kirp, yayC } from "./_isikDalga.js";
+import { yigin } from "./_enerjiMavi.js";
+const sin = (ctx, x0, x1, y, A, lam, faz, renk, kal = 2.6, y1 = y) => { if (Math.hypot(x1 - x0, y1 - y) > 3) { const L = Math.hypot(x1 - x0, y1 - y), n = [-(y1 - y) / L, (x1 - x0) / L]; kalem(ctx, Array.from({ length: 81 }, (_, i) => { const s = (L * i) / 80, q = -A * Math.sin(PI2 * (s / lam - faz)); return [x0 + ((x1 - x0) * i) / 80 + n[0] * q, y + ((y1 - y) * i) / 80 + n[1] * q]; }), renk, kal); } };
+const kutuY = (ctx, x, y, en, boy, renk, ad, bo = 16) => { kutucuk(ctx, x, y, en, boy, renk, 0.25, 2.6); if (ad) yazi(ctx, ad, x + en / 2, y + boy / 2, { hiza: "center", boyut: bo, ag: 700 }); };
+const top = (ctx, x, y, r, renk, ad, bo = 16) => { disk(ctx, x, y, r, renk); if (ad) yazi(ctx, ad, x, y + 1, { hiza: "center", boyut: bo, ag: 700, renk: "#0B2347" }); };
+const ampulC = (ctx, x, y, a) => { if (a > 0.02) { ctx.beginPath(); ctx.arc(x, y, 34, 0, 7); ctx.fillStyle = alfaRenk(GUNES, 0.35 * a); ctx.fill(); } daire(ctx, x, y, 18, a > 0.3 ? GUNES : TC.soluk, 3); kalem(ctx, [[x - 6, y + 8], [x - 4, y - 6], [x + 4, y - 6], [x + 6, y + 8]], a > 0.3 ? GUNES : TC.soluk, 2.2); };
+export const fazlar = [{ name: "kuark", duration: 6 }, { name: "nukleon", duration: 6 }, { name: "cekirdek", duration: 7 }, { name: "atom", duration: 7 }];
+const SURE = Object.fromEntries(fazlar.map((x) => [x.name, x.duration]));
+export function ciz(ctx, w, h, kare, b, ortam) {
+  const f = kare.faz, p = kare.oynayanIlerleme, t = p * SURE[f], e = (x, y) => evre(p, x, y); arka(ctx, w, h, kare, ortam);
+const sn = p * SURE[f]; 
+  const K = ["kuark", "nukleon", "cekirdek", "atom"].indexOf(f); if (K === 0) { top(ctx, 110, 190, 32, TUR, "u", 24); top(ctx, 250, 190, 32, MAV, "d", 24); m(ctx, 1, "yukarı kuark", 110, 250, TUR, "center", 16); m(ctx, 1, "aşağı kuark", 250, 250, MAV, "center", 16); m(ctx, 1, "+2/3 *e*", 110, 276, TC.cizgi, "center", 16); m(ctx, 1, "−1/3 *e*", 250, 276, TC.cizgi, "center", 16); }
+  else if (K === 1) [["proton", ["u", "u", "d"], TC.kuvvet, 100], ["nötron", ["u", "d", "d"], TC.soluk, 256]].forEach(([a, L, c, x]) => { ctx.beginPath(); ctx.arc(x, 190, 62, 0, 7); ctx.fillStyle = alfaRenk(c, 0.2); ctx.fill(); daire(ctx, x, 190, 62, c, 3); L.forEach((s, i) => { const q = -Math.PI / 2 + (PI2 * i) / 3 + 0.12 * Math.sin(sn * 3 + i), z = 31 + 50 * (1 - e(0, 0.3)); top(ctx, x + z * Math.cos(q), 190 + z * Math.sin(q), 18, s === "u" ? TUR : MAV, s, 17); }); m(ctx, 1, a, x, 276, c, "center", 17); });
+  else { const z = K === 2 ? e(0.05, 0.4) : 1, s = K === 2 ? 1 : 0.42; [[-20, -20, 1], [20, -20, 0], [-20, 20, 0], [20, 20, 1]].forEach(([x, y, q]) => top(ctx, 180 + x * s * (1 + 3 * (1 - z)), 194 + y * s * (1 + 3 * (1 - z)), 25 * s, q ? TC.kuvvet : TC.soluk, K === 2 ? (q ? "p" : "n") : null, 18)); if (K === 2) { daire(ctx, 180, 194, 66 + 3 * Math.sin(sn * 4), alfaRenk(YES, z), 3); m(ctx, z, "helyum çekirdeği", 180, 290, YES, "center", 16); } else { for (let i = 0; i < 160; i++) { const a = i * 2.39996, r = 30 + 78 * Math.pow(((Math.sin(i * 12.9898) * 43758.5453) % 1 + 1) % 1, 0.8); ctx.beginPath(); ctx.arc(180 + r * Math.cos(a), 194 + r * Math.sin(a), 2.2, 0, 7); ctx.fillStyle = alfaRenk(TC.konum, 0.6 - r / 260); ctx.fill(); } for (const k of [0, Math.PI]) top(ctx, 180 + 84 * Math.cos(sn * 1.7 + k), 194 + 84 * Math.sin(sn * 1.7 + k), 10, TC.konum, "−", 15); m(ctx, 1, "helyum atomu", 180, 330, TC.konum, "center", 16); } }
+  satir(ctx, e, { kuark: [["1. Kuarklar", TUR, 0], ["Maddenin temel", 0, 1], ["parçacıklarıdır.", 0, 1], ["Elektron da temel", TC.konum, 2.8], ["parçacıktır.", TC.konum, 2.8]], nukleon: [["2. Nükleonlar", TC.kuvvet, 0], ["Üç kuark birleşir:", 0, 1], ["proton ya da nötron.", 0, 1], ["Tutan: gluonlar", YES, 2.8]], cekirdek: [["3. Çekirdek", YES, 0], ["Protonlar birbirini iter,", TC.kuvvet, 1], ["güçlü kuvvet hepsini", YES, 2.5], ["bir arada tutar.", YES, 2.5]], atom: [["4. Atom", TC.konum, 0], ["Elektronlar çekirdeğe", 0, 1], ["elektromanyetik", 0, 1], ["kuvvetle bağlanır.", 0, 1], ["Taşıyıcısı: foton", SAR, 3]] }[f], 352, 112);
+}

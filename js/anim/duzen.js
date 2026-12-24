@@ -3,7 +3,7 @@
 // 2026-12-23: 11. sınıf Kuvvet ve Hareket ile Elektrik ve Manyetizma; 2026-12-24: Optik üniteleri.
 import { satirIci } from "../richtext.js";
 import { zeminCiz } from "./teknikCizim.js";
-const UNITELER = ["g12-kuvvet-ve-hareket-", "g12-enerji-", "g12-dalgalar-", "g12-dalga-mekanigi-", "g12-modern-fizigin-goruntuleme-", "g12-cembersel-hareket-", "g9-enerji-", "g9-akiskanlar-", "g9-kuvvet-ve-hareket-", "g9-fizik-bilimi-", "g10-dalgalar-", "g10-kuvvet-ve-hareket-", "g10-enerji-", "g10-elektrik-", "g11-kuvvet-ve-hareket-", "g11-elektrik-", "g11-optik-"];
+const UNITELER = ["g12-kuvvet-ve-hareket-", "g12-enerji-", "g12-dalgalar-", "g12-dalga-mekanigi-", "g12-modern-fizigin-goruntuleme-", "g12-modern-fizigin-yari-iletken-", "g12-modern-fizigin-super-iletkenler", "g12-modern-fizik-kuantum-", "g12-modern-fizik-fotoelektrik-", "g12-atom-fizigine-giris-", "g12-cembersel-hareket-", "g9-enerji-", "g9-akiskanlar-", "g9-kuvvet-ve-hareket-", "g9-fizik-bilimi-", "g10-dalgalar-", "g10-kuvvet-ve-hareket-", "g10-enerji-", "g10-elektrik-", "g11-kuvvet-ve-hareket-", "g11-elektrik-", "g11-optik-"];
 export function dengeliDuzen(kok, konuId) {
   if (!kok || !UNITELER.some((u) => konuId?.startsWith(u))) return;
   kok.closest(".sunum")?.classList.add("genis-duzen");
