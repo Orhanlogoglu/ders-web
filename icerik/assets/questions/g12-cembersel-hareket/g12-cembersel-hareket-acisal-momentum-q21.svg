@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 420" width="400" height="420" font-family="Noto Sans, DejaVu Sans, sans-serif">
-<rect x="0" y="0" width="400" height="420" fill="#FFFFFF"/>
-<circle cx="200" cy="190" r="150" fill="#E8E3D6" stroke="#151B26" stroke-width="5"/><circle cx="200" cy="190" r="7" fill="#151B26"/><path d="M 110.7 157.5 A 95 95 0 1 1 258.8 269.7" fill="none" stroke="#151B26" stroke-width="7" stroke-linecap="round"/><polygon points="232.5,279.3 253.5,255.2 264.1,284.2" fill="#151B26"/><text x="200" y="395" font-size="36" text-anchor="middle" fill="#151B26">Yukarıdan görünüş</text>
-</svg>

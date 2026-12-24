@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" font-family="Noto Sans, DejaVu Sans, sans-serif">
-<rect x="0" y="0" width="900" height="500" fill="#FFFFFF"/>
-<rect x="253" y="220" width="394" height="247" rx="0" fill="#D3E6F7" stroke="none" stroke-width="0"/>
-<rect x="390" y="150" width="120" height="120" rx="0" fill="#E3C9A0" stroke="#151B26" stroke-width="3"/>
-<line x1="253" y1="220" x2="388" y2="220" stroke="#4F7FAF" stroke-width="3" stroke-linecap="round"/>
-<line x1="512" y1="220" x2="647" y2="220" stroke="#4F7FAF" stroke-width="3" stroke-linecap="round"/>
-<path d="M 250 60 L 250 470 L 650 470 L 650 60" fill="none" stroke="#151B26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
-<text x="450" y="222" font-size="40" text-anchor="middle" fill="#151B26"><tspan font-style="italic">G</tspan></text>
-</svg>

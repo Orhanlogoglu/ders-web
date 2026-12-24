@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 430" width="600" height="430" font-family="Noto Sans, DejaVu Sans, sans-serif">
-<rect x="0" y="0" width="600" height="430" fill="#FFFFFF"/>
-<circle cx="190" cy="205" r="115" fill="#E8E3D6" stroke="#151B26" stroke-width="5"/><text x="190" y="203" font-size="36" text-anchor="middle" fill="#151B26"><tspan font-style="italic">I</tspan> = 2</text><text x="190" y="245" font-size="36" text-anchor="middle" fill="#151B26">kg·m²</text><path d="M 49.0 153.7 A 150 150 0 1 1 291.0 319.9" fill="none" stroke="#CC1F3A" stroke-width="8" stroke-linecap="round"/><polygon points="265.0,334.9 282.7,305.6 299.2,334.2" fill="#CC1F3A"/><text x="375" y="217" font-size="36" text-anchor="start" fill="#CC1F3A"><tspan font-style="italic">τ</tspan> = 6 N·m</text><text x="190" y="405" font-size="36" text-anchor="middle" fill="#151B26">Δ<tspan font-style="italic">t</tspan> = 4 s</text>
-</svg>
