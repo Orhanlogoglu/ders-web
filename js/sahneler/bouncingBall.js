@@ -1,0 +1,12 @@
+// `bouncingBall` (10. sınıf Enerji Biçimleri, ek bilgi; web'e özel, 2026-12-24): 1 kg top, 100 cm; her çarpmada enerjinin %20'si ısı ve sese dönüşür.
+import { TC, evre, saydam, kalem, disk, sinirla } from "../anim/teknikCizim.js";
+import { arka, yazi } from "./_manyetikKuvvet.js";
+import { kutucuk, EN } from "./_enerjiMavi.js";
+import { ond } from "./_yol.js";
+export const fazlar = [{ name: "zipla", duration: 9 }, { name: "enerji", duration: 7 }];
+const H = [100, 80, 64, 51.2], S = [1, ...H.slice(1).map((v) => 2 * Math.sqrt(v / 100))], T = [1, ...S.slice(1)];
+export function ciz(ctx, w, h, kare, b, ortam) {
+  const f = kare.faz, p = kare.oynayanIlerleme, e = (x, y) => evre(p, x, y), Y = 320, K = 2.3; arka(ctx, w, h, kare, ortam);
+  if (f === "zipla") { const top = T.reduce((a, c) => a + c, 0), t = top * sinirla(p / 0.85), X = (z) => 80 + 460 * z / top, y = (z) => { let q = z; for (let i = 0; i < 4; i++) { if (q <= T[i] + 1e-9) return i ? H[i] * (1 - (2 * q / T[i] - 1) ** 2) : H[0] * (1 - q * q); q -= T[i]; } return 0; }; kalem(ctx, [[24, Y], [565, Y]], TC.cizgi, 2.6); if (t > 0) kalem(ctx, Array.from({ length: 121 }, (_, i) => [X(t * i / 120), Y - 9 - K * y(t * i / 120)]), TC.soluk, 1.8, { kesik: [5, 5] }); let q = 0; T.forEach((d, i) => { const m = q + (i ? d / 2 : 0); q += d; if (t >= m) yazi(ctx, `${ond(H[i])} cm`, X(m) + (i ? 0 : 6), Y - 9 - K * H[i] - 20, { hiza: "center", renk: EN.potansiyel, ag: 700 }); }); disk(ctx, X(t), Y - 9 - K * y(t), 9, TC.konum); yazi(ctx, "Her çarpmada enerjinin %20'si ısı ve sese dönüşür.", 292, 366, { hiza: "center", ag: 700, renk: EN.isi }); return; }
+  kalem(ctx, [[40, Y], [545, Y]], TC.cizgi, 2.4); H.slice(0, 4).forEach((v, i) => { const g = e(0.05 + 0.18 * i, 0.2 + 0.18 * i), x = 70 + 122 * i; saydam(ctx, g, () => { kutucuk(ctx, x, Y - K * v, 66, K * v, EN.potansiyel, 0.4); if (i) kutucuk(ctx, x, Y - 230, 66, 230 - K * v, EN.isi, 0.4); yazi(ctx, `${ond(v / 10, i > 1 ? 1 : 0)} J`, x + 33, Y - K * v / 2, { hiza: "center", ag: 700 }); if (i) yazi(ctx, `${ond(10 - v / 10, i > 1 ? 1 : 0)} J`, x + 33, Y - 230 + (230 - K * v) / 2, { hiza: "center", ag: 700, boyut: i === 1 ? 17 : 19 }); yazi(ctx, i ? `${i}. sıçrama` : "başta", x + 33, Y + 20, { hiza: "center" }); }); }); yazi(ctx, "sarı: mekanik enerji", 60, 40, { renk: EN.potansiyel, ag: 700 }); yazi(ctx, "turuncu: ısı ve ses", 330, 40, { renk: EN.isi, ag: 700 }); saydam(ctx, e(0.82, 0.95), () => yazi(ctx, "Toplam her zaman 10 J", 292, 372, { hiza: "center", ag: 700 }));
+}

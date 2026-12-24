@@ -11,18 +11,6 @@
     },
     {
       "type": "steps",
-      "title": "Tartışalım: bugün hangi enerjileri kullandınız?",
-      "lead": "Sabahtan bu yana karşılaştığınız enerji biçimlerini bir liste hâlinde yazın.",
-      "steps": [
-        "Kahvaltıda yediğiniz ekmekteki enerji nereye gitti?",
-        "Okula gelirken binilen otobüs hangi enerjiyle hareket etti?",
-        "Okul zili çaldığında hangi enerji biçimleri ortaya çıktı?",
-        "Telefonun şarjı gün boyu azalırken içindeki enerji nereye gitmiş olur?"
-      ],
-      "leadKind": "prompt"
-    },
-    {
-      "type": "steps",
       "title": "Hatırlayalım: enerji, iş ve ısı",
       "recallFrom": [
         "g10-enerji-is-enerji-ve-guc",
@@ -71,19 +59,6 @@
       "style": "spotlight"
     },
     {
-      "type": "imageText",
-      "title": "Havai fişek",
-      "image": "g10-enerji-havai-fisek.jpg",
-      "body": "Barutta depolanmış kimyasal enerji yanma sırasında açığa çıkar.\n\nBu enerji parçaların kinetik enerjisine, ışık, ses ve ısı enerjisine dönüşür.",
-      "style": "spotlight"
-    },
-    {
-      "type": "imageText",
-      "title": "Sırıkla atlama",
-      "image": "g10-enerji-sirikla-atlama.png",
-      "body": "Koşan sporcunun kinetik enerjisinin bir kısmı bükülen sırıkta esneklik potansiyel enerjisi olarak depolanır.\n\nSırık düzelirken bu enerji sporcuyu yukarı taşır ve çekim potansiyel enerjisine dönüşür."
-    },
-    {
       "type": "comparison",
       "title": "Enerji biçimlerini karşılaştıralım",
       "subtitle": "Hepsinin birimi joule (J); peki nasıl depolanır ya da taşınırlar?",
@@ -122,30 +97,6 @@
       "note": "Bütün biçimler birbirine dönüşebilir; gerçek dönüşümlerin çoğunda bir kısmı ısıya dönüşür."
     },
     {
-      "type": "quickCheck",
-      "title": "Düşündüren soru: sürtünmeli yokuşta sabit hız",
-      "question": "Sürtünmeli bir kayak pistinden sabit hızla aşağı kayan sporcunun enerjileri için hangisi doğrudur?",
-      "options": [
-        "Kinetik enerjisi artar, potansiyel enerjisi değişmez.",
-        "Mekanik enerjisi korunur, ısı oluşmaz.",
-        "Hem mekanik enerjisi hem toplam enerjisi azalır.",
-        "Kinetik enerjisi sabit kalır, azalan potansiyel enerji ısıya dönüşür."
-      ],
-      "answerIndex": 3,
-      "explanation": "Hız sabit olduğundan *E*ₖ değişmez; yükseklik azaldıkça *E*ₚ düşer ve bu enerji sürtünmeyle ısıya dönüşür. Toplam enerji yine korunur."
-    },
-    {
-      "type": "steps",
-      "title": "Etkinlik: uzman grupları",
-      "steps": [
-        "**Asıl gruplar:** Her öğrenci bir enerji biçimi seçer: mekanik, kimyasal, nükleer, ısı, ışık, ses, elektrik.",
-        "**Uzman grupları:** Aynı biçimi seçenler buluşur; kaynağını, depolanmasını, taşınmasını ve örneklerini araştırır.",
-        "**Liste:** Uzman grubu, kendi biçiminin öbür biçimlerle benzerlik ve farklılıklarını listeler.",
-        "**Paylaşım:** Herkes asıl grubuna dönüp uzmanlığını anlatır; grup ortak tabloyu tamamlar.",
-        "**Beklenen sonuç:** Hepsinin birimi joule'dür ve birbirine dönüşür; depolanma ve taşınma biçimleri farklıdır."
-      ]
-    },
-    {
       "type": "formula",
       "title": "Enerjinin korunumu",
       "formula": "Toplam enerji = sabit",
@@ -157,89 +108,146 @@
       ]
     },
     {
-      "type": "simulation",
-      "title": "Enerji dönüşümü: çanak pistte kızak",
-      "simulation": "energyConservation"
+      "type": "steps",
+      "title": "Kurmalı araba: enerji zinciri",
+      "steps": [
+        "Kaslardaki kimyasal enerji, kurulan yayda esneklik potansiyel enerjisi olur.",
+        "Yay açılırken bu enerji arabanın kinetik enerjisine dönüşür.",
+        "Araba dururken kinetik enerji ısıya dönüşür; toplam çubuk hiç kısalmaz."
+      ],
+      "webScene": {
+        "scene": "windUpChain",
+        "beats": [
+          {
+            "phase": "kur",
+            "caption": "Kaslardaki kimyasal enerji, kurulan yayda esneklik potansiyel enerjisi olur."
+          },
+          {
+            "phase": "git",
+            "caption": "Yay açılırken bu enerji arabanın kinetik enerjisine dönüşür."
+          },
+          {
+            "phase": "dur",
+            "caption": "Araba dururken kinetik enerji ısıya dönüşür; toplam çubuk hiç kısalmaz."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
-      "title": "Simülasyonda gözlem: sürtünme açık ve kapalı",
+      "title": "Sırıkla atlama",
       "steps": [
-        "**Tahmin:** Sürtünme açıkken kızak pistin öbür kenarında aynı yüksekliğe çıkar mı?",
-        "**Sürtünmesiz:** Kızak her seferinde aynı yüksekliğe çıkar; *E*ₚ + *E*ₖ değişmez.",
-        "**Sürtünmeli:** Kızak her gidişte daha az yükselir, sonunda durur; “Isı” çubuğu büyür.",
-        "**Açıklama:** Mekanik enerjinin bir kısmı ısıya dönüşür; üç çubuğun toplamı değişmez."
-      ]
-    },
-    {
-      "type": "animation",
-      "title": "Enerji zinciri: kurmalı oyuncak araba",
-      "scene": "windUpCarEnergy",
-      "beats": [
-        {
-          "phase": "setup",
-          "caption": "Kurmalı araba masada duruyor; bakalım enerji hangi biçimlerden geçecek."
-        },
-        {
-          "phase": "wind",
-          "caption": "Anahtar çevrilir: kaslardaki kimyasal enerji yayda esneklik potansiyeline dönüşür."
-        },
-        {
-          "phase": "launch",
-          "caption": "Yay açılırken esneklik enerjisi arabanın kinetik enerjisine ve sese dönüşür."
-        },
-        {
-          "phase": "stop",
-          "caption": "Araba sürtünmeyle durur: kinetik enerji ısıya geçer ama toplam çubuk sabit kalır."
-        }
+        "Sporcu koşarken kimyasal enerji kinetik enerjiye dönüşür.",
+        "Bükülen sırıkta esneklik potansiyel enerjisi depolanır.",
+        "Sırık açılır, sporcu yükselir: çekim potansiyel enerjisi artar.",
+        "Düşerken yeniden kinetik enerji olur; minderde ısıya dönüşür."
       ],
-      "start": {}
+      "webScene": {
+        "scene": "poleVaultChain",
+        "beats": [
+          {
+            "phase": "kos",
+            "caption": "Sporcu koşarken kimyasal enerji kinetik enerjiye dönüşür."
+          },
+          {
+            "phase": "buk",
+            "caption": "Bükülen sırıkta esneklik potansiyel enerjisi depolanır."
+          },
+          {
+            "phase": "yuksel",
+            "caption": "Sırık açılır, sporcu yükselir: çekim potansiyel enerjisi artar."
+          },
+          {
+            "phase": "in",
+            "caption": "Düşerken yeniden kinetik enerji olur; minderde ısıya dönüşür."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
-      "title": "Örnek: kurmalı oyuncak araba",
-      "lead": "Kenan kurmalı oyuncak arabasının anahtarını çevirip arabayı yere bırakıyor. Araba bir süre gidip duruyor. Enerji hangi biçimlerden geçti?",
+      "title": "Sürtünme varsa enerji yok mu olur?",
       "steps": [
-        "Kenan'ın kaslarındaki kimyasal enerji, anahtarı çevirirken yapılan işle yaya aktarılır.",
-        "Kurulan yayda esneklik potansiyel enerjisi depolanır.",
-        "Yay açılırken bu enerji arabanın kinetik enerjisine dönüşür; tekerlekler dönerken ses de çıkar.",
-        "Araba dururken kinetik enerjisi ısıya dönüşür. Toplam enerji her adımda aynıdır."
-      ]
-    },
-    {
-      "type": "quickCheck",
-      "title": "Düşündüren soru: sırıkla atlamada enerji sırası",
-      "question": "Koşarak gelen bir sırıkla atlama sporcusu sırığı büküp çıtanın üzerinden geçiyor. Sporcunun koşu enerjisi çıta tepesine ulaşana dek hangi sırayla dönüşür?",
-      "options": [
-        "Kinetik → esneklik potansiyel → çekim potansiyel",
-        "Çekim potansiyel → kinetik → esneklik potansiyel",
-        "Esneklik potansiyel → kimyasal → çekim potansiyel",
-        "Kinetik → ısı → esneklik potansiyel"
+        "Sürtünme yokken kızak hep aynı yüksekliğe çıkar.",
+        "Sürtünme varken kızak gittikçe alçalır ama ısı aynı miktarda artar."
       ],
-      "answerIndex": 0,
-      "explanation": "Koşudaki kinetik enerji bükülen sırıkta esneklik potansiyel enerjisi olarak depolanır; sırık doğrulurken sporcuyu yükseltip çekim potansiyel enerjisine dönüşür."
+      "webScene": {
+        "scene": "bowlEnergy",
+        "beats": [
+          {
+            "phase": "surtunmesiz",
+            "caption": "Sürtünme yokken kızak hep aynı yüksekliğe çıkar."
+          },
+          {
+            "phase": "surtunmeli",
+            "caption": "Sürtünme varken kızak gittikçe alçalır ama ısı aynı miktarda artar."
+          }
+        ],
+        "start": {}
+      }
     },
     {
-      "type": "claimCheck",
-      "title": "Enerji yok olur mu?",
-      "prompt": "Günlük dilde sık kullanılan şu ifadeleri enerji korunumuyla sınayalım.",
-      "items": [
-        {
-          "statement": "Sürtünmeli pistte kızak durduğunda enerjisi tamamen yok olmuştur.",
-          "verdict": "false",
-          "explanation": "Enerji yok olmaz; kızağın mekanik enerjisi sürtünme yoluyla ısıya dönüşmüştür."
-        },
-        {
-          "statement": "Bükülmüş sırıkta biriken enerji esneklik potansiyel enerjisidir.",
-          "verdict": "true",
-          "explanation": "Şekli değişen esnek cisimlerde enerji esneklik potansiyel enerjisi olarak depolanır."
-        },
-        {
-          "statement": "Fren yapan otomobilde kinetik enerjinin tamamı elektrik enerjisine dönüşür.",
-          "verdict": "false",
-          "explanation": "Sıradan frenlerde kinetik enerji balata ve disklerde ısıya dönüşür."
-        }
-      ]
+      "type": "steps",
+      "title": "Zıplayan topun enerjisi",
+      "steps": [
+        "Top her çarpmada biraz daha alçağa sıçrar: 100, 80, 64, 51 cm.",
+        "Azalan mekanik enerji ısı ve sese dönüşür; toplam 10 J kalır."
+      ],
+      "webScene": {
+        "scene": "bouncingBall",
+        "beats": [
+          {
+            "phase": "zipla",
+            "caption": "Top her çarpmada biraz daha alçağa sıçrar: 100, 80, 64, 51 cm."
+          },
+          {
+            "phase": "enerji",
+            "caption": "Azalan mekanik enerji ısı ve sese dönüşür; toplam 10 J kalır."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Verim: enerjinin ne kadarı işe yarıyor?",
+      "steps": [
+        "150 kJ'ün 120 kJ'ü yararlı işe, 30 kJ'ü ısıya gider: verim %80.",
+        "Art arda gelen dönüşümlerde verimler çarpılır."
+      ],
+      "webScene": {
+        "scene": "efficiencyFlow",
+        "beats": [
+          {
+            "phase": "motor",
+            "caption": "150 kJ'ün 120 kJ'ü yararlı işe, 30 kJ'ü ısıya gider: verim %80."
+          },
+          {
+            "phase": "zincir",
+            "caption": "Art arda gelen dönüşümlerde verimler çarpılır."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: enerjinin izini sür",
+      "lead": "Hesapla, ayarla, başlat.",
+      "steps": [
+        "**Eksik çubuk:** toplamı tutturan potansiyel enerjiyi bulun.",
+        "**Çanak pist:** kızak öbür kenarda kaç metreye çıkar?",
+        "**Zıplayan top** (ek bilgi): 2. sıçramayı işaretleyin.",
+        "**Verim** (ek bilgi): gereken enerjiyi seçin."
+      ],
+      "webSim": {
+        "simulation": "energyChainGame",
+        "start": {}
+      }
     },
     {
       "type": "summary",
@@ -252,172 +260,6 @@
         "Enerji yoktan var olmaz, yok olmaz; yalnızca biçim değiştirir.",
         "Gerçek dönüşümlerin çoğunda enerjinin bir kısmı ısıya dönüşür; toplam enerji yine değişmez."
       ]
-    },
-    {
-      "type": "title",
-      "title": "Yazılı Soruları",
-      "subtitle": "Açık uçlu pekiştirme ve değerlendirme soruları"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 1",
-      "difficulty": "standard",
-      "question": "Sırıkla yüksek atlama yapan bir sporcu sırasıyla hızlanarak koşuyor, sırığı büküyor, çıtanın en üst noktasından geçiyor ve yumuşak mindere düşerek duruyor.\na) Bu dört aşamada gerçekleşen ana enerji dönüşüm zincirini sırasıyla yazın.\nb) Sporcu çıtanın tam üstünde neredeyse durma noktasına geldiğinde başlangıçtaki koşu enerjisi nereye gitmiştir?",
-      "image": "g10-enerji-sirikla-atlama.png",
-      "solution": [
-        "a) Koşu: kaslardaki kimyasal enerji → kinetik enerji.",
-        "Sırığın bükülmesi: kinetik enerji → sırıkta esneklik potansiyel enerjisi.",
-        "Yükselme: esneklik potansiyel enerjisi → yerçekimi potansiyel enerjisi.",
-        "Mindere iniş: yerçekimi potansiyel → kinetik → minderde esneklik + ısı ve ses. b) Çıtada hız düşse de enerji yok olmaz; yerçekimi potansiyel enerjisinde depolanmıştır."
-      ],
-      "answer": "a) Kimyasal → kinetik → esneklik potansiyel → yerçekimi potansiyel → ısı/ses  ·  b) Yerçekimi potansiyel enerjisine dönüşmüştür"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 2",
-      "difficulty": "standard",
-      "question": "Aşağıdaki dört günlük sistemin her biri için (i) giriş enerjisini, (ii) amaçlanan yararlı çıkış enerjisini ve (iii) istenmeyen atık enerji biçimini yazın:\na) Elektrikli ütü ve akıllı telefon hoparlörü.\nb) Benzinli otomobil motoru ve hidroelektrik santral türbini.",
-      "solution": [
-        "a) Elektrikli ütü: Elektrik → ısı (yararlı); çevreye kaçan fazla ısı ve gösterge ışığı (atık).",
-        "Hoparlör: Elektrik → ses (yararlı); bobinde oluşan ısı (atık).",
-        "b) Benzinli motor: Kimyasal enerji → hareket/kinetik (yararlı); egzoz ve motor bloğunda yoğun ısı ve ses (atık).",
-        "Hidroelektrik türbini: Suyun yerçekimi potansiyel/kinetik enerjisi → elektrik (yararlı); yatak sürtünmesiyle ısı ve ses (atık)."
-      ],
-      "answer": "Her cihazda toplam giriş enerjisi = yararlı çıkış + atık (çoğunlukla ısı ve ses)"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 3",
-      "difficulty": "medium",
-      "question": "Aynı ışık şiddetini (800 lm) veren akkor (60 W), floresan (15 W) ve LED (10 W) lambaların çalışma süresine göre tükettikleri elektrik enerjisi grafiği verilmiştir.\na) 10 saatlik çalışmada LED lambanın enerjisinin %80'i, akkor lambanın ise yalnızca %10'u ışığa dönüşüyorsa iki lambanın çevreye yaydığı ısı enerjileri kaçar Wh olur?\nb) Akkor lambadaki %90'lık ısı çıkışı enerjinin korunumu yasasına aykırı mıdır? Açıklayın.",
-      "graph": {
-        "kind": "line",
-        "xLabel": "Çalışma süresi (h)",
-        "yLabel": "Tüketilen enerji (Wh)",
-        "xStep": 2,
-        "yStep": 100,
-        "series": [
-          {
-            "name": "Akkor (60 W)",
-            "points": [
-              [
-                0,
-                0
-              ],
-              [
-                10,
-                600
-              ]
-            ]
-          },
-          {
-            "name": "Floresan (15 W)",
-            "points": [
-              [
-                0,
-                0
-              ],
-              [
-                10,
-                150
-              ]
-            ]
-          },
-          {
-            "name": "LED (10 W)",
-            "points": [
-              [
-                0,
-                0
-              ],
-              [
-                10,
-                100
-              ]
-            ]
-          }
-        ]
-      },
-      "solution": [
-        "a) Grafikten 10 h sonunda LED 100 Wh, akkor lamba 600 Wh elektrik enerjisi tüketir.",
-        "LED lambanın ısıya giden payı (%20): 100 · 0,20 = 20 Wh.",
-        "Akkor lambanın ısıya giden payı (%90): 600 · 0,90 = 540 Wh (LED'in 27 katı ısı!).",
-        "b) Enerjinin korunumuna aykırı değildir; elektrik enerjisi yok olmaz, yalnızca aydınlatma yerine odanın iç enerjisine (ısıya) dönüşür."
-      ],
-      "answer": "a) LED 20 Wh ısı, akkor 540 Wh ısı  ·  b) Aykırı değildir; enerji ısıya dönüşür, verim düşer"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 4",
-      "difficulty": "medium",
-      "question": "Kütlesi 1 kg olan bir top 100 cm (1 m) yükseklikten serbest bırakılıyor. Topun her sıçrayışta ulaştığı en büyük yükseklik grafikte verilmiştir (*g* = 10 m/s²).\na) Topun başlangıç enerjisi ile 1. ve 2. sıçrayış sonundaki yerçekimi potansiyel enerjilerini hesaplayın.\nb) İlk iki sıçrayışta ısı ve sese dönüşen toplam enerji kaç J'dür? Top sonunda durduğunda ilk 10 J enerji nereye gitmiştir?",
-      "graph": {
-        "kind": "line",
-        "xLabel": "Sıçrama sayısı",
-        "yLabel": "En büyük yükseklik (cm)",
-        "xStep": 1,
-        "yStep": 20,
-        "series": [
-          {
-            "name": "Zıplayan top",
-            "points": [
-              [
-                0,
-                100
-              ],
-              [
-                1,
-                80
-              ],
-              [
-                2,
-                64
-              ],
-              [
-                3,
-                51.2
-              ],
-              [
-                4,
-                41
-              ]
-            ]
-          }
-        ]
-      },
-      "solution": [
-        "a) Başlangıç (*h*₀ = 1,0 m): *E*₀ = 1 · 10 · 1,0 = 10 J.",
-        "1. sıçrayış (*h*₁ = 0,80 m): *E*₁ = 8 J;  2. sıçrayış (*h*₂ = 0,64 m): *E*₂ = 6,4 J (her çarpışmada %20 kayıp).",
-        "b) İlk iki çarpışmada ısı ve sese dönüşen toplam enerji = 10 − 6,4 = 3,6 J.",
-        "Top tamamen durduğunda başlangıçtaki 10 J mekanik enerjinin tamamı top, zemin ve havanın iç enerjisine (ısıya) ve sese dönüşmüştür."
-      ],
-      "answer": "a) 10 J, 8 J, 6,4 J  ·  b) 3,6 J; sonunda 10 J'ün tamamı ısı ve sese dönüşür"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 5",
-      "difficulty": "medium",
-      "question": "Bir benzinli otomobilin deposundan çekilen her 1000 kJ kimyasal enerjinin 250 kJ'ü tekerleklere hareket enerjisi olarak aktarılıyor. Elektrikli bir otomobil ise bataryadan çektiği 1000 kJ enerjinin 850 kJ'ünü harekete çeviriyor.\na) İki aracın enerji dönüşüm verimlerini yüzde (%) olarak hesaplayın.\nb) Aynı 3400 kJ'lük hareket enerjisini üretmek için elektrikli aracın bataryasından ve benzinli aracın deposundan kaçar kJ enerji çekilmesi gerekir?",
-      "solution": [
-        "a) Benzinli araç verimi = (250 / 1000) · 100 = %25; elektrikli araç verimi = (850 / 1000) · 100 = %85.",
-        "b) Elektrikli araç: *E*(batarya) = 3400 / 0,85 = 4000 kJ.",
-        "Benzinli araç: *E*(depo) = 3400 / 0,25 = 13 600 kJ.",
-        "Aynı sürüş işi için benzinli araç elektrikli aracın 3,4 katı birincil enerji harcar; aradaki fark motor ısısı olarak atmosfere verilir."
-      ],
-      "answer": "a) %25 ve %85  ·  b) Elektrikli 4000 kJ, benzinli 13 600 kJ"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 6",
-      "difficulty": "hard",
-      "question": "Bir hidroelektrik santralde baraj suyunun potansiyel enerjisinin %80'i türbinin mekanik enerjisine, türbin enerjisinin %90'ı jeneratörde elektrik enerjisine dönüşüyor; iletim hatlarında ise bu elektriğin %95'i eve ulaşıyor.\na) Barajdaki 10 000 kJ potansiyel enerjinin kaç kJ'ü eve elektrik enerjisi olarak ulaşır? Sistemin toplam verimi yüzde kaçtır?\nb) Aradaki kayıp enerji hangi biçimlere dönüşmüştür ve iletim hatlarında enerji kaybını azaltmak için ne yapılır?",
-      "solution": [
-        "a) Türbine aktarılan: 10 000 · 0,80 = 8000 kJ; jeneratörden çıkan elektrik: 8000 · 0,90 = 7200 kJ.",
-        "Eve ulaşan elektrik enerjisi: 7200 · 0,95 = 6840 kJ.",
-        "Toplam verim = 0,80 · 0,90 · 0,95 = 0,684, yani %68,4.",
-        "b) Kaybolan 3160 kJ enerji sürtünme ve kablo direnci nedeniyle ısı ve sese dönüşür; hat kaybını azaltmak için elektrik yüksek gerilimle (küçük akımla) taşınır."
-      ],
-      "answer": "a) 6840 kJ, toplam verim %68,4  ·  b) Isı ve sese dönüşür; yüksek gerilimle taşınır"
     }
   ],
   "questions": [

@@ -260,6 +260,320 @@
       "check": {
         "method": "reasoning"
       }
+    },
+    {
+      "id": "g10-enerji-enerji-bicimleri-au5",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:donusum-ve-korunum"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.2.3"
+      ],
+      "verified": true,
+      "stem": "Sırıkla yüksek atlama yapan bir sporcu sırasıyla hızlanarak koşuyor, sırığı büküyor, çıtanın en üst noktasından geçiyor ve yumuşak mindere düşerek duruyor. (a) Bu dört aşamada gerçekleşen ana enerji dönüşüm zincirini sırasıyla yazın. (b) Sporcu çıtanın tam üstünde neredeyse durma noktasına geldiğinde başlangıçtaki koşu enerjisi nereye gitmiştir?",
+      "figure": {
+        "file": "g10-enerji-sirikla-atlama.png",
+        "alt": "Sırıkla atlayan sporcunun koşma, sırığı bükme ve çıtayı geçme aşamaları."
+      },
+      "ornekYanit": "(a) Koşu: kaslardaki kimyasal enerji → kinetik enerji. Sırığın bükülmesi: kinetik enerji → sırıkta esneklik potansiyel enerjisi. Yükselme: esneklik potansiyel enerjisi → yerçekimi potansiyel enerjisi. Mindere iniş: yerçekimi potansiyel → kinetik → minderde esneklik + ısı ve ses. (b) Çıtada hız düşse de enerji yok olmaz; yerçekimi potansiyel enerjisinde depolanmıştır.",
+      "puanlama": [
+        {
+          "olcut": "Koşuda kimyasal → kinetik dönüşümünü yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Sırıkta esneklik potansiyel enerjisini belirtiyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Yükselmede çekim potansiyel enerjisini belirtiyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "İnişte ısı ve sesi belirtiyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Çıtada enerjinin potansiyel olarak depolandığını açıklıyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g10-enerji-enerji-bicimleri-au6",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:donusum-ve-korunum"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.2.3"
+      ],
+      "verified": true,
+      "stem": "Aşağıdaki dört günlük sistemin her biri için (i) giriş enerjisini, (ii) amaçlanan yararlı çıkış enerjisini ve (iii) istenmeyen atık enerji biçimini yazın: (a) Elektrikli ütü ve akıllı telefon hoparlörü. (b) Benzinli otomobil motoru ve hidroelektrik santral türbini.",
+      "ornekYanit": "(a) Elektrikli ütü: Elektrik → ısı (yararlı); çevreye kaçan fazla ısı ve gösterge ışığı (atık). Hoparlör: Elektrik → ses (yararlı); bobinde oluşan ısı (atık). (b) Benzinli motor: Kimyasal enerji → hareket/kinetik (yararlı); egzoz ve motor bloğunda yoğun ısı ve ses (atık). Hidroelektrik türbini: Suyun yerçekimi potansiyel/kinetik enerjisi → elektrik (yararlı); yatak sürtünmesiyle ısı ve ses (atık).",
+      "puanlama": [
+        {
+          "olcut": "Ütü için giriş, yararlı ve atık enerjiyi yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Hoparlör için giriş, yararlı ve atık enerjiyi yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Benzinli motor için giriş, yararlı ve atık enerjiyi yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Hidroelektrik türbini için giriş, yararlı ve atık enerjiyi yazıyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g10-enerji-enerji-bicimleri-au7",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:donusum-ve-korunum"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.2.3"
+      ],
+      "verified": true,
+      "stem": "Aynı ışık şiddetini (800 lm) veren akkor (60 W), floresan (15 W) ve LED (10 W) lambaların çalışma süresine göre tükettikleri elektrik enerjisi grafiği verilmiştir. (a) 10 saatlik çalışmada LED lambanın enerjisinin %40'ı, akkor lambanın ise yalnızca %10'u ışığa dönüşüyorsa iki lambanın çevreye yaydığı ısı enerjileri kaçar Wh olur? (b) Akkor lambadaki %90'lık ısı çıkışı enerjinin korunumu yasasına aykırı mıdır? Açıklayın.",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Çalışma süresi (h)",
+        "yLabel": "Tüketilen enerji (Wh)",
+        "xStep": 2,
+        "yStep": 100,
+        "series": [
+          {
+            "name": "Akkor (60 W)",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                10,
+                600
+              ]
+            ]
+          },
+          {
+            "name": "Floresan (15 W)",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                10,
+                150
+              ]
+            ]
+          },
+          {
+            "name": "LED (10 W)",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                10,
+                100
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false
+      },
+      "ornekYanit": "(a) Grafikten 10 h sonunda LED 100 Wh, akkor lamba 600 Wh elektrik enerjisi tüketir. LED lambanın ısıya giden payı (%60): 100 · 0,60 = 60 Wh. Akkor lambanın ısıya giden payı (%90): 600 · 0,90 = 540 Wh (LED'in 9 katı). (b) Enerjinin korunumuna aykırı değildir; elektrik enerjisi yok olmaz, yalnızca aydınlatma yerine odanın iç enerjisine (ısıya) dönüşür.",
+      "puanlama": [
+        {
+          "olcut": "Grafikten 100 Wh ve 600 Wh okuyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "LED lambanın ısısını 60 Wh buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Akkor lambanın ısısını 540 Wh buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Enerjinin yok olmadığını, ısıya dönüştüğünü açıklıyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "600*0.9-100*0.6",
+        "expected": 480
+      }
+    },
+    {
+      "id": "g10-enerji-enerji-bicimleri-au8",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:donusum-ve-korunum"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.2.3"
+      ],
+      "verified": true,
+      "stem": "Kütlesi 1 kg olan bir top 100 cm (1 m) yükseklikten serbest bırakılıyor. Topun her sıçrayışta ulaştığı en büyük yükseklik grafikte verilmiştir (*g* = 10 m/s²). (a) Topun başlangıç enerjisi ile 1. ve 2. sıçrayış sonundaki yerçekimi potansiyel enerjilerini hesaplayın. (b) İlk iki sıçrayışta ısı ve sese dönüşen toplam enerji kaç J'dür? Top sonunda durduğunda ilk 10 J enerji nereye gitmiştir?",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Sıçrama sayısı",
+        "yLabel": "En büyük yükseklik (cm)",
+        "xStep": 1,
+        "yStep": 20,
+        "series": [
+          {
+            "name": "Zıplayan top",
+            "points": [
+              [
+                0,
+                100
+              ],
+              [
+                1,
+                80
+              ],
+              [
+                2,
+                64
+              ],
+              [
+                3,
+                51.2
+              ],
+              [
+                4,
+                41
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false
+      },
+      "ornekYanit": "(a) Başlangıç (*h*₀ = 1,0 m): *E*₀ = 1 · 10 · 1,0 = 10 J. 1. sıçrayış (*h*₁ = 0,80 m): *E*₁ = 8 J;  2. sıçrayış (*h*₂ = 0,64 m): *E*₂ = 6,4 J (her çarpışmada %20 kayıp). (b) İlk iki çarpışmada ısı ve sese dönüşen toplam enerji = 10 − 6,4 = 3,6 J. Top tamamen durduğunda başlangıçtaki 10 J mekanik enerjinin tamamı top, zemin ve havanın iç enerjisine (ısıya) ve sese dönüşmüştür.",
+      "puanlama": [
+        {
+          "olcut": "Başlangıç enerjisini 10 J buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Sıçrama enerjilerini 8 J ve 6,4 J buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Isı ve sese dönüşen enerjiyi 3,6 J buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Enerjinin iç enerjiye ve sese dönüştüğünü açıklıyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "10-1*10*0.64",
+        "expected": 3.6
+      }
+    },
+    {
+      "id": "g10-enerji-enerji-bicimleri-au9",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.2.3"
+      ],
+      "verified": true,
+      "stem": "Bir benzinli otomobilin deposundan çekilen her 1000 kJ kimyasal enerjinin 250 kJ'ü tekerleklere hareket enerjisi olarak aktarılıyor. Elektrikli bir otomobil ise bataryadan çektiği 1000 kJ enerjinin 850 kJ'ünü harekete çeviriyor. (a) İki aracın enerji dönüşüm verimlerini yüzde (%) olarak hesaplayın. (b) Aynı 3400 kJ'lük hareket enerjisini üretmek için elektrikli aracın bataryasından ve benzinli aracın deposundan kaçar kJ enerji çekilmesi gerekir?",
+      "ornekYanit": "(a) Benzinli araç verimi = (250 / 1000) · 100 = %25; elektrikli araç verimi = (850 / 1000) · 100 = %85. (b) Elektrikli araç: *E*(batarya) = 3400 / 0,85 = 4000 kJ. Benzinli araç: *E*(depo) = 3400 / 0,25 = 13 600 kJ. Aynı sürüş işi için benzinli araç elektrikli aracın 3,4 katı birincil enerji harcar; aradaki fark motor ısısı olarak atmosfere verilir.",
+      "puanlama": [
+        {
+          "olcut": "Benzinli aracın verimini %25 buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Elektrikli aracın verimini %85 buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Elektrikli araç için 4000 kJ buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Benzinli araç için 13 600 kJ buluyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "3400/0.25",
+        "expected": 13600
+      }
+    },
+    {
+      "id": "g10-enerji-enerji-bicimleri-au10",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.10.2.3"
+      ],
+      "verified": true,
+      "stem": "Bir hidroelektrik santralde baraj suyunun potansiyel enerjisinin %80'i türbinin mekanik enerjisine, türbin enerjisinin %90'ı jeneratörde elektrik enerjisine dönüşüyor; iletim hatlarında ise bu elektriğin %95'i eve ulaşıyor. (a) Barajdaki 10 000 kJ potansiyel enerjinin kaç kJ'ü eve elektrik enerjisi olarak ulaşır? Sistemin toplam verimi yüzde kaçtır? (b) Aradaki kayıp enerji hangi biçimlere dönüşmüştür ve iletim hatlarında enerji kaybını azaltmak için ne yapılır?",
+      "ornekYanit": "(a) Türbine aktarılan: 10 000 · 0,80 = 8000 kJ; jeneratörden çıkan elektrik: 8000 · 0,90 = 7200 kJ. Eve ulaşan elektrik enerjisi: 7200 · 0,95 = 6840 kJ. Toplam verim = 0,80 · 0,90 · 0,95 = 0,684, yani %68,4. (b) Kaybolan 3160 kJ enerji sürtünme ve kablo direnci nedeniyle ısı ve sese dönüşür; hat kaybını azaltmak için elektrik yüksek gerilimle (küçük akımla) taşınır.",
+      "puanlama": [
+        {
+          "olcut": "Türbine aktarılan enerjiyi 8000 kJ buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Jeneratörden çıkan enerjiyi 7200 kJ buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Eve ulaşan enerjiyi 6840 kJ, toplam verimi %68,4 buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Kaybın ısı ve sese dönüştüğünü yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Yüksek gerilimle iletimi belirtiyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "10000*0.8*0.9*0.95",
+        "expected": 6840
+      }
     }
   ]
 }
