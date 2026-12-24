@@ -69,6 +69,7 @@
 .oyun-tam .denetim button { color: var(--yazi); background: none; border: var(--cizgi) solid var(--kenar); }
 .oyun-tam .denetim .secim button.secili { color: var(--vurgu-ustu); background: var(--vurgu); }
 .oyun-tam .sim-okumalar { gap: 0 20px; }
+.oyun-tam .sim-okumalar span { overflow-wrap: normal; word-break: normal; hyphens: none; }
 .oyun-tam .slayt-baslik::after, .oyun-tam .slayt-baslik-metin::after { background: #ffd966; }
 .oyun-tam .denetim .secim button { padding: 5px 11px; }
 .oyun-tam .sim-okumalar div { padding: 3px 0; border: 0; border-bottom: 1px dashed var(--kenar); border-radius: 0; background: none; }

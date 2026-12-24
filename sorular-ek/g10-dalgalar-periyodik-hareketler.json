@@ -278,6 +278,315 @@
         "expression": "0.5*8",
         "expected": 4
       }
+    },
+    {
+      "id": "g10-dalgalar-periyodik-hareketler-au5",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:zaman-ve-salinim"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.4.1"
+      ],
+      "verified": true,
+      "stem": "Bir basit sarkaç 20 s içinde tam 8 salınım yapmaktadır. (a) Sarkacın periyodunu (*T*) ve frekansını (*f*) hesaplayın. (b) Aynı sarkaç 1 dakika (60 s) içinde kaç tam salınım yapar?",
+      "ornekYanit": "(a) Periyot bir tam salınım için geçen süredir: *T* = 20 s / 8 = 2,5 s. Frekans saniyedeki salınım sayısıdır: *f* = 8 / 20 s = 0,4 Hz (veya *f* = 1 / *T* = 1 / 2,5 = 0,4 Hz). (b) 60 s içinde salınım sayısı: *N* = *f* · *t* = 0,4 · 60 = 24 salınım (veya 60 / 2,5 = 24).",
+      "puanlama": [
+        {
+          "olcut": "Periyodu 2,5 s buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Frekansı 0,4 Hz buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "60 s'deki salınım sayısını hesaplıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "24 salınım buluyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "60/(20/8)",
+        "expected": 24
+      }
+    },
+    {
+      "id": "g10-dalgalar-periyodik-hareketler-au6",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:periyot-deneyleri-ve-model"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.4.1"
+      ],
+      "verified": true,
+      "stem": "Bir yayın ucuna bağlı kütlenin denge konumundan uzaklığının (uzanım) zamana bağlı grafiği verilmiştir. (a) Hareketin genliğini, periyodunu ve frekansını grafikten belirleyin. (b) Kütle 0–4 s aralığında kaç tam salınım yapmıştır ve bu sürede toplam kaç santimetre yol almıştır?",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Zaman (s)",
+        "yLabel": "Uzanım (cm)",
+        "xStep": 0.5,
+        "yStep": 3,
+        "series": [
+          {
+            "name": "Yaylı kütle",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                0.5,
+                6
+              ],
+              [
+                1.0,
+                0
+              ],
+              [
+                1.5,
+                -6
+              ],
+              [
+                2.0,
+                0
+              ],
+              [
+                2.5,
+                6
+              ],
+              [
+                3.0,
+                0
+              ],
+              [
+                3.5,
+                -6
+              ],
+              [
+                4.0,
+                0
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false
+      },
+      "ornekYanit": "(a) En büyük uzanım genliktir: *A* = 6 cm. Bir tam salınım 0'dan 2,0 s'ye kadar sürer: *T* = 2 s → *f* = 1 / 2 = 0,5 Hz. (b) 0–4 s aralığında 4 / 2 = 2 tam salınım yapılmıştır. Her tam salınımda kütle 4 · *A* = 4 · 6 = 24 cm yol alır; 2 tam salınımda toplam yol = 2 · 24 = 48 cm.",
+      "puanlama": [
+        {
+          "olcut": "Genliği 6 cm okuyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Periyodu 2 s, frekansı 0,5 Hz buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "2 tam salınım olduğunu yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Toplam yolu 48 cm buluyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "4/2*4*6",
+        "expected": 48
+      }
+    },
+    {
+      "id": "g10-dalgalar-periyodik-hareketler-au7",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:zaman-ve-salinim"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.4.1"
+      ],
+      "verified": true,
+      "stem": "Bir çamaşır makinesinin kazanı sıkma aşamasında dakikada 1200 devir yapmaktadır. (a) Kazanın dönme frekansını hertz (Hz) ve periyodunu saniye (s) cinsinden hesaplayın. (b) Kazanın kenarındaki bir nokta 5 s boyunca kaç tam tur döner?",
+      "ornekYanit": "(a) 1 dakika = 60 s olduğuna göre saniyedeki devir sayısı (frekans): *f* = 1200 / 60 = 20 Hz. Bir tam turun süresi (periyot): *T* = 1 / *f* = 1 / 20 = 0,05 s. (b) 5 s içindeki tam tur sayısı: *N* = *f* · *t* = 20 · 5 = 100 tur.",
+      "puanlama": [
+        {
+          "olcut": "Dakikayı saniyeye çeviriyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Frekansı 20 Hz buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Periyodu 0,05 s buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "100 tur buluyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "1200/60*5",
+        "expected": 100
+      }
+    },
+    {
+      "id": "g10-dalgalar-periyodik-hareketler-au8",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:periyot-deneyleri-ve-model"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.4.1"
+      ],
+      "verified": true,
+      "stem": "K ve L sarkaçlarının yaptığı salınım sayısının zamana bağlı grafiği verilmiştir. (a) K ve L sarkaçlarının frekanslarını ve periyotlarını grafikten hesaplayın. (b) İki sarkaç aynı anda en sağ uçtan bırakıldığında *t* = 4 s anında ikisi birlikte tekrar aynı uç noktada buluşur mu? Hesaplayarak gösterin.",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Zaman (s)",
+        "yLabel": "Salınım sayısı",
+        "xStep": 2,
+        "yStep": 5,
+        "series": [
+          {
+            "name": "K sarkacı",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                10,
+                25
+              ]
+            ]
+          },
+          {
+            "name": "L sarkacı",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                10,
+                5
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false
+      },
+      "ornekYanit": "(a) 10 s'de K 25 salınım, L 5 salınım yapıyor: *f*(K) = 25 / 10 = 2,5 Hz → *T*(K) = 1 / 2,5 = 0,4 s. *f*(L) = 5 / 10 = 0,5 Hz → *T*(L) = 1 / 0,5 = 2,0 s. (b) *t* = 4 s anında K'nin salınım sayısı = 4 / 0,4 = 10 (tam sayı), L'nin salınım sayısı = 4 / 2,0 = 2 (tam sayı). Her ikisi de tam sayıda salınım tamamladığı için *t* = 4 s anında yine en sağ uçta aynı anda buluşurlar.",
+      "puanlama": [
+        {
+          "olcut": "K'nin frekansını ve periyodunu buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "L'nin frekansını ve periyodunu buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "4 s'deki salınım sayılarını hesaplıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "İkisi de tam sayı olduğundan buluştuklarını yazıyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "4*25/10",
+        "expected": 10
+      }
+    },
+    {
+      "id": "g10-dalgalar-periyodik-hareketler-au9",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:zaman-ve-salinim"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.4.1"
+      ],
+      "verified": true,
+      "stem": "Günlük hayattaki şu beş hareketi inceleyin: (1) Rüzgârda düzensiz dalgalanan bayrak, (2) Tınlayan gitar teli, (3) Salıncakta sallanan çocuk, (4) Dünya'nın kendi ekseninde dönmesi, (5) Dalından kopup düşen elma. (a) Hangileri periyodik harekettir? Periyodik olanları dönme, salınım ve titreşim olarak sınıflandırın. (b) Dinlenme hâlinde dakikada 75 kez atan bir kalbin atış frekansı ve periyodu kaç olur?",
+      "ornekYanit": "(a) Periyodik olanlar (2), (3) ve (4)'tür; (1) düzensizdir, (5) tek yönlü düşmedir (periyodik değildir). Sınıflandırma: gitar teli → titreşim (yüksek frekans, küçük genlik); salıncak → salınım; Dünya → dönme. (b) Kalp atışı frekansı: *f* = 75 / 60 s = 1,25 Hz. Kalp atışı periyodu: *T* = 60 / 75 = 0,8 s.",
+      "puanlama": [
+        {
+          "olcut": "Periyodik hareketleri seçiyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Titreşim, salınım ve dönmeyi eşleştiriyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Frekansı 1,25 Hz buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Periyodu 0,8 s buluyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "75/60",
+        "expected": 1.25
+      }
+    },
+    {
+      "id": "g10-dalgalar-periyodik-hareketler-au10",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:periyot-deneyleri-ve-model"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.10.4.1"
+      ],
+      "verified": true,
+      "stem": "Bir basit sarkaç K–O–L noktaları arasında salınmaktadır (O denge konumu, K ve L uç noktalar). Sarkaç K noktasından serbest bırakıldığında L noktasına ilk kez 1,5 s'de ulaşıyor. (a) Sarkacın periyodu 1,5 s midir, yoksa 3,0 s midir? Gerekçesiyle açıklayın. (b) Sarkaç K'den bırakıldıktan 7,5 s sonra hangi noktada bulunur?",
+      "ornekYanit": "(a) K noktasından L noktasına gidiş yalnızca yarım salınımdır (*T*/2 = 1,5 s). Bir tam salınım için sarkacın L'den tekrar K'ye dönmesi gerekir (K → O → L → O → K): *T* = 2 · 1,5 = 3,0 s. (b) 7,5 s süresini periyoda bölelim: 7,5 / 3,0 = 2,5 periyot. 2 tam salınım sonunda sarkaç tekrar K'dedir; kalan 0,5 periyotta (1,5 s) karşı uç olan L noktasına ulaşır.",
+      "puanlama": [
+        {
+          "olcut": "K–L arasının yarım salınım olduğunu yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Periyodu 3,0 s buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "7,5 s'yi 2,5 periyot buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "L noktasında olduğunu yazıyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "7.5/3",
+        "expected": 2.5
+      }
     }
   ]
 }

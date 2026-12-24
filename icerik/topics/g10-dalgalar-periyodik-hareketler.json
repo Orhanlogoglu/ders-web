@@ -57,44 +57,31 @@
       ]
     },
     {
-      "type": "imageText",
-      "title": "Metronom: ayarlanabilir salınım",
-      "image": "g10-dalgalar-metronom.jpg",
-      "body": "Metronom, müzisyene tempoyu tıklamalarla verir. Sarkacın üstündeki ağırlık yukarı kaydırılınca salınım yavaşlar: periyot büyür, bir dakikadaki tıklama sayısı azalır.",
-      "style": "spotlight"
-    },
-    {
       "type": "steps",
-      "title": "Basit sarkaç ve yay sarkacı",
+      "title": "Bir tam salınım, periyot ve frekans",
       "steps": [
-        "**Basit sarkaç:** İpe asılı küçük bir cisim. Yana çekilip bırakılınca denge konumu çevresinde salınır.",
-        "**Yay sarkacı:** Yaya asılı bir cisim. Aşağı çekilip bırakılınca aşağı yukarı salınır.",
-        "**Genlik:** Cismin denge konumundan en çok uzaklaştığı mesafe; basit sarkaçta ipin açısıyla da verilir.",
-        "**Tam salınım:** Bir uçtan bırakılan cismin öbür uca gidip yeniden aynı uca dönmesi."
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Günlük hayatta yaylar",
-      "steps": [
-        "**Süspansiyon:** Araba, motosiklet ve bisiklette yaylar yoldaki sarsıntıyı yumuşatır.",
-        "**Amortisör:** Tümsekten sonra gövde yaylar üstünde kendi periyoduyla salınır; amortisör bunu söndürür.",
-        "**Tükenmez kalem, zımba, kapı kolu:** Sıkışan yay açılarak parçayı yerine geri getirir.",
-        "**Zemberek:** Kurulunca enerji depolayan yassı, sarmal yay; mekanik saatleri ve oyuncakları çalıştırır."
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Tahmin edelim: periyot neye bağlı?",
-      "lead": "Grubunuzla tartışın, tahminlerinizi yazın; sonra deneyle sınayın.",
-      "steps": [
-        "Basit sarkaçta ip uzarsa periyot ne olur?",
-        "Sarkacın kütlesi artarsa periyot ne olur?",
-        "Sarkaç daha çok yana çekilirse (genlik artarsa) ne olur?",
-        "Yay sarkacında daha sert bir yay kullanılırsa ne olur?",
-        "Yaya daha ağır bir cisim asılırsa ne olur?"
+        "Cisim bırakıldığı uca geri dönünce bir tam salınım biter; süresi periyottur.",
+        "Çok salınım sayıp süreyi bölmek ölçüm hatasını küçültür.",
+        "Frekans saniyedeki salınım sayısıdır, periyodun tersidir."
       ],
-      "leadKind": "prompt"
+      "webScene": {
+        "scene": "pendulumSwing",
+        "beats": [
+          {
+            "phase": "tam",
+            "caption": "Cisim bırakıldığı uca geri dönünce bir tam salınım biter; süresi periyottur."
+          },
+          {
+            "phase": "say",
+            "caption": "Çok salınım sayıp süreyi bölmek ölçüm hatasını küçültür."
+          },
+          {
+            "phase": "frekans",
+            "caption": "Frekans saniyedeki salınım sayısıdır, periyodun tersidir."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "formula",
@@ -109,207 +96,38 @@
       ]
     },
     {
-      "type": "animation",
-      "title": "Bir tam salınım ve ip boyu etkisi",
-      "scene": "pendulumPeriodDemo",
-      "beats": [
-        {
-          "phase": "setup",
-          "caption": "Sarkaç A ucundan bırakılacak; A → O → B → O → A bir tam salınımdır."
-        },
-        {
-          "phase": "onePeriod",
-          "caption": "Bir tam salınım 1,0 s sürdü: periyot *T* = 1,0 s, frekans *f* = 1,0 Hz."
-        },
-        {
-          "phase": "compareLength",
-          "caption": "İp boyu uzadıkça periyot büyür: uzun sarkaç 1 salınım yaparken kısa 2 yapar."
-        }
-      ],
-      "start": {}
-    },
-    {
-      "type": "quickCheck",
-      "title": "Düşündüren soru: sarkacın kütlesi iki katına çıkarsa",
-      "question": "Basit bir sarkacın ip boyu değiştirilmeden ucundaki topun kütlesi 2 katına çıkarılıyor. Küçük açılı salınımlarda sarkacın periyodu nasıl değişir?",
-      "options": [
-        "Değişmez",
-        "Yarıya iner",
-        "2 katına çıkar",
-        "4 katına çıkar"
-      ],
-      "answerIndex": 0,
-      "explanation": "Basit sarkacın periyodu kütleye bağlı değildir; yalnızca ip boyuna ve yer çekimi ivmesine bağlıdır."
-    },
-    {
-      "type": "simulation",
-      "title": "Deney: basit sarkacın periyodu",
-      "simulation": "simplePendulum",
-      "start": {
-        "length": 1,
-        "mass": 0.5,
-        "amplitude": 8
-      }
-    },
-    {
-      "type": "comparison",
-      "title": "Ölçümler: basit sarkaç",
-      "subtitle": "10 salınımın süresi ölçüldü; her satırda yalnızca tek bir değişken değiştirildi (*g* = 10 m/s²).",
-      "columns": [
-        "İp uzunluğu (*L*)",
-        "Kütle (*m*)",
-        "Genlik",
-        "10 salınım süresi"
-      ],
-      "rows": [
-        [
-          "0,25 m",
-          "0,5 kg",
-          "8°",
-          "9,9 s"
-        ],
-        [
-          "1 m",
-          "0,5 kg",
-          "8°",
-          "19,9 s"
-        ],
-        [
-          "1 m",
-          "1 kg",
-          "8°",
-          "19,9 s"
-        ],
-        [
-          "1 m",
-          "0,5 kg",
-          "4°",
-          "19,9 s"
-        ],
-        [
-          "2,25 m",
-          "0,5 kg",
-          "8°",
-          "29,8 s"
-        ]
-      ],
-      "note": "Simülasyon verileri: kütle ve küçük genlik değişince süre değişmedi; yalnızca ip uzunluğu değiştirdi."
-    },
-    {
-      "type": "simulation",
-      "title": "Deney: yay sarkacının periyodu",
-      "simulation": "springPendulum",
-      "start": {
-        "stiffness": 40,
-        "mass": 0.4,
-        "amplitude": 0.06
-      }
-    },
-    {
-      "type": "comparison",
-      "title": "Ölçümler: yay sarkacı",
-      "subtitle": "10 salınımın süresi ölçüldü; yay sertliği *k* ile gösterildi (*g* = 10 m/s²).",
-      "columns": [
-        "Yay sertliği (*k*)",
-        "Kütle (*m*)",
-        "Genlik",
-        "10 salınım süresi"
-      ],
-      "rows": [
-        [
-          "40 N/m",
-          "0,4 kg",
-          "3 cm",
-          "6,3 s"
-        ],
-        [
-          "40 N/m",
-          "0,4 kg",
-          "6 cm",
-          "6,3 s"
-        ],
-        [
-          "40 N/m",
-          "1 kg",
-          "6 cm",
-          "9,9 s"
-        ],
-        [
-          "80 N/m",
-          "0,4 kg",
-          "6 cm",
-          "4,4 s"
-        ]
-      ],
-      "note": "Simülasyon verileri: genlik süreyi değiştirmedi; kütle artınca periyot büyüdü, yay sertleşince küçüldü."
-    },
-    {
-      "type": "quickCheck",
-      "title": "Düşündüren soru: basit sarkaç mı, yay sarkacı mı?",
-      "question": "Özdeş kütlelerle kurulu bir basit sarkaç ve bir yay sarkacında kütleler 2 katına çıkarılıyor. Hangilerinin periyodu büyür?",
-      "options": [
-        "Yalnız basit sarkacın",
-        "İkisinin de değişmez",
-        "İkisinin de",
-        "Yalnız yay sarkacının"
-      ],
-      "answerIndex": 3,
-      "explanation": "Yay sarkacında kütle büyüdükçe salınım ağırlaşır ve periyot büyür; basit sarkaçta ise kütle periyodu değiştirmez."
-    },
-    {
-      "type": "claimCheck",
-      "title": "Başta ne demiştik: periyot neye bağlı?",
-      "prompt": "Deney sonuçlarımızla başta yaptığımız tahminleri karşılaştıralım.",
-      "items": [
-        {
-          "statement": "Basit sarkaca daha ağır bir kütle asarsak periyodu büyür.",
-          "verdict": "false",
-          "explanation": "Kütle basit sarkacın periyodunu değiştirmez; 0,5 kg ve 1 kg aynı sürede salındı."
-        },
-        {
-          "statement": "Basit sarkacın ipi uzadıkça salınım yavaşlar ve periyot büyür.",
-          "verdict": "true",
-          "explanation": "İp 0,25 m'den 1 m'ye çıkınca 10 salınım süresi 9,9 s'den 19,9 s'ye çıktı."
-        },
-        {
-          "statement": "Yay sarkacına daha ağır bir kütle asarsak periyot büyür.",
-          "verdict": "true",
-          "explanation": "Basit sarkacın tersine yay sarkacında kütle artınca periyot büyür, yay sertleşince küçülür."
-        },
-        {
-          "statement": "Küçük açılarda sarkacı biraz daha fazla yana çekmek periyodu büyütür.",
-          "verdict": "false",
-          "explanation": "Küçük genliklerde (4° ve 8°) periyot değişmez; yay sarkacında da genlik periyodu etkilemez."
-        }
-      ]
+      "type": "imageText",
+      "title": "Metronom: ayarlanabilir salınım",
+      "image": "g10-dalgalar-metronom.jpg",
+      "body": "Metronom, müzisyene tempoyu tıklamalarla verir. Sarkacın üstündeki ağırlık yukarı kaydırılınca salınım yavaşlar: periyot büyür, bir dakikadaki tıklama sayısı azalır.",
+      "style": "spotlight"
     },
     {
       "type": "steps",
-      "title": "Örnek: ölçümden periyot ve frekans",
-      "lead": "Tablodaki 1 m'lik sarkaç 10 salınımı 19,9 s'de, 0,25 m'lik sarkaç 9,9 s'de yaptı. Periyotlar ve frekanslar yaklaşık kaçtır? Hangisi daha sık salınır?",
+      "title": "Basit sarkacın periyodu neye bağlı?",
       "steps": [
-        "1 m'lik sarkaç: *T* = *t* / *n* = 19,9 s / 10 ≈ 2 s",
-        "Frekansı: *f* = 1 / *T* = 1 / 2 s = 0,5 Hz",
-        "0,25 m'lik sarkaç: *T* = 9,9 s / 10 ≈ 1 s; *f* = 1 / 1 s = 1 Hz",
-        "Kısa ipli sarkacın periyodu küçük, frekansı büyük: saniyede daha çok salınır."
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Doğal titreşim frekansı",
-      "steps": [
-        "**Tanım:** Dürtülüp kendi hâline bırakılan bir cisim kendine özgü bir frekansla titreşir: doğal titreşim frekansı.",
-        "**Sarkaç ve yay:** İp uzunluğu, kütle ve yay sertliği belli olan her sarkacın bir doğal frekansı vardır.",
-        "**Salıncak:** Salıncak kendi doğal frekansıyla gidip gelir; doğru anlarda itilirse giderek yükselir.",
-        "**Gitar teli:** Gerilmiş tel kendi doğal frekanslarıyla titreşir; çıkan sesin inceliği buna bağlıdır.",
-        "**Bina ve köprü:** Binaların ve köprülerin de doğal frekansları vardır (Rezonans ve Deprem konusu)."
-      ]
-    },
-    {
-      "type": "title",
-      "title": "Periyodun matematiksel modeli",
-      "subtitle": "Zenginleştirme etkinlikleri",
-      "enrichment": true
+        "İp boyu 4 katına çıkınca periyot 2 katına çıkar.",
+        "Cismin kütlesi periyodu değiştirmez.",
+        "Küçük açılarda genlik de periyodu değiştirmez."
+      ],
+      "webScene": {
+        "scene": "pendulumFactors",
+        "beats": [
+          {
+            "phase": "boy",
+            "caption": "İp boyu 4 katına çıkınca periyot 2 katına çıkar."
+          },
+          {
+            "phase": "kutle",
+            "caption": "Cismin kütlesi periyodu değiştirmez."
+          },
+          {
+            "phase": "genlik",
+            "caption": "Küçük açılarda genlik de periyodu değiştirmez."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "formula",
@@ -322,6 +140,33 @@
         "*g*: yer çekimi ivmesi (m/s²)",
         "Kütle ve küçük genlik bağıntıda yok."
       ]
+    },
+    {
+      "type": "steps",
+      "title": "Yay sarkacının periyodu neye bağlı?",
+      "steps": [
+        "Kütle 4 katına çıkınca periyot 2 katına çıkar.",
+        "Yay sertleştikçe periyot küçülür.",
+        "Genlik periyodu değiştirmez."
+      ],
+      "webScene": {
+        "scene": "springFactors",
+        "beats": [
+          {
+            "phase": "kutle",
+            "caption": "Kütle 4 katına çıkınca periyot 2 katına çıkar."
+          },
+          {
+            "phase": "sertlik",
+            "caption": "Yay sertleştikçe periyot küçülür."
+          },
+          {
+            "phase": "genlik",
+            "caption": "Genlik periyodu değiştirmez."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "formula",
@@ -337,14 +182,45 @@
     },
     {
       "type": "steps",
-      "title": "Örnek: saniye sarkacı",
-      "enrichment": true,
-      "lead": "Periyodu 2 s olan sarkacın ip uzunluğu kaç metredir? (*g* = 10 m/s², π² ≈ 10)",
+      "title": "Günlük hayatta yaylar",
       "steps": [
-        "*T* = 2π·√(*L* / *g*) → 2 = 2π·√(*L* / 10)",
-        "√(*L* / 10) = 1 / π → *L* / 10 = 1 / π²",
-        "*L* = 10 / π² ≈ 10 / 10 = 1 m",
-        "Bu sarkacın her yarım salınımı 1 s sürer; eski saatlerde kullanıldı."
+        "**Süspansiyon:** Araba, motosiklet ve bisiklette yaylar yoldaki sarsıntıyı yumuşatır.",
+        "**Amortisör:** Tümsekten sonra gövde yaylar üstünde kendi periyoduyla salınır; amortisör bunu söndürür.",
+        "**Tükenmez kalem, zımba, kapı kolu:** Sıkışan yay açılarak parçayı yerine geri getirir.",
+        "**Zemberek:** Kurulunca enerji depolayan yassı, sarmal yay; mekanik saatleri ve oyuncakları çalıştırır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Salınımın grafiği",
+      "steps": [
+        "Yaydaki cisim salınırken uzanımı zamana göre çizilir.",
+        "İki tepe arası periyodu, tepenin yüksekliği genliği verir."
+      ],
+      "webScene": {
+        "scene": "oscillationGraph",
+        "beats": [
+          {
+            "phase": "ciz",
+            "caption": "Yaydaki cisim salınırken uzanımı zamana göre çizilir."
+          },
+          {
+            "phase": "oku",
+            "caption": "İki tepe arası periyodu, tepenin yüksekliği genliği verir."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Doğal titreşim frekansı",
+      "steps": [
+        "**Tanım:** Dürtülüp kendi hâline bırakılan bir cisim kendine özgü bir frekansla titreşir: doğal titreşim frekansı.",
+        "**Sarkaç ve yay:** İp uzunluğu, kütle ve yay sertliği belli olan her sarkacın bir doğal frekansı vardır.",
+        "**Salıncak:** Salıncak kendi doğal frekansıyla gidip gelir; doğru anlarda itilirse giderek yükselir.",
+        "**Gitar teli:** Gerilmiş tel kendi doğal frekanslarıyla titreşir; çıkan sesin inceliği buna bağlıdır.",
+        "**Bina ve köprü:** Binaların ve köprülerin de doğal frekansları vardır (Rezonans ve Deprem konusu)."
       ]
     },
     {
@@ -361,6 +237,21 @@
       ]
     },
     {
+      "type": "steps",
+      "title": "Oyun: tam ritminde",
+      "lead": "Hesapla, ayarla, salındır.",
+      "steps": [
+        "**Periyodu ölç:** salınım sayısı ve süreden periyodu bulun.",
+        "**İp boyu** (ek bilgi): istenen periyoda uyan ipi seçin.",
+        "**Yay ve kütle** (ek bilgi): kütleyi ayarlayın.",
+        "**Grafikten oku:** kaç salınım olduğunu bulun."
+      ],
+      "webSim": {
+        "simulation": "pendulumGame",
+        "start": {}
+      }
+    },
+    {
       "type": "summary",
       "title": "Özet",
       "bullets": [
@@ -370,172 +261,6 @@
         "Yay sarkacının periyodu kütleye ve yayın sertliğine bağlıdır; genliğe bağlı değildir.",
         "Her cisim kendine özgü bir doğal titreşim frekansıyla titreşir."
       ]
-    },
-    {
-      "type": "title",
-      "title": "Yazılı Soruları",
-      "subtitle": "Açık uçlu pekiştirme ve değerlendirme soruları"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 1",
-      "difficulty": "standard",
-      "question": "Bir basit sarkaç 20 s içinde tam 8 salınım yapmaktadır.\na) Sarkacın periyodunu (*T*) ve frekansını (*f*) hesaplayın.\nb) Aynı sarkaç 1 dakika (60 s) içinde kaç tam salınım yapar?",
-      "solution": [
-        "a) Periyot bir tam salınım için geçen süredir: *T* = 20 s / 8 = 2,5 s.",
-        "Frekans saniyedeki salınım sayısıdır: *f* = 8 / 20 s = 0,4 Hz (veya *f* = 1 / *T* = 1 / 2,5 = 0,4 Hz).",
-        "b) 60 s içinde salınım sayısı: *N* = *f* · *t* = 0,4 · 60 = 24 salınım (veya 60 / 2,5 = 24)."
-      ],
-      "answer": "a) *T* = 2,5 s, *f* = 0,4 Hz  ·  b) 24 salınım"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 2",
-      "difficulty": "standard",
-      "question": "Bir yayın ucuna bağlı kütlenin denge konumundan uzaklığının (uzanım) zamana bağlı grafiği verilmiştir.\na) Hareketin genliğini, periyodunu ve frekansını grafikten belirleyin.\nb) Kütle 0–4 s aralığında kaç tam salınım yapmıştır ve bu sürede toplam kaç santimetre yol almıştır?",
-      "graph": {
-        "kind": "line",
-        "xLabel": "Zaman (s)",
-        "yLabel": "Uzanım (cm)",
-        "xStep": 0.5,
-        "yStep": 3,
-        "series": [
-          {
-            "name": "Yaylı kütle",
-            "points": [
-              [
-                0,
-                0
-              ],
-              [
-                0.5,
-                6
-              ],
-              [
-                1.0,
-                0
-              ],
-              [
-                1.5,
-                -6
-              ],
-              [
-                2.0,
-                0
-              ],
-              [
-                2.5,
-                6
-              ],
-              [
-                3.0,
-                0
-              ],
-              [
-                3.5,
-                -6
-              ],
-              [
-                4.0,
-                0
-              ]
-            ]
-          }
-        ]
-      },
-      "solution": [
-        "a) En büyük uzanım genliktir: *A* = 6 cm.",
-        "Bir tam salınım 0'dan 2,0 s'ye kadar sürer: *T* = 2 s → *f* = 1 / 2 = 0,5 Hz.",
-        "b) 0–4 s aralığında 4 / 2 = 2 tam salınım yapılmıştır.",
-        "Her tam salınımda kütle 4 · *A* = 4 · 6 = 24 cm yol alır; 2 tam salınımda toplam yol = 2 · 24 = 48 cm."
-      ],
-      "answer": "a) Genlik 6 cm, *T* = 2 s, *f* = 0,5 Hz  ·  b) 2 salınım, 48 cm yol"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 3",
-      "difficulty": "medium",
-      "question": "Bir çamaşır makinesinin kazanı sıkma aşamasında dakikada 1200 devir yapmaktadır.\na) Kazanın dönme frekansını hertz (Hz) ve periyodunu saniye (s) cinsinden hesaplayın.\nb) Kazanın kenarındaki bir nokta 5 s boyunca kaç tam tur döner?",
-      "solution": [
-        "a) 1 dakika = 60 s olduğuna göre saniyedeki devir sayısı (frekans): *f* = 1200 / 60 = 20 Hz.",
-        "Bir tam turun süresi (periyot): *T* = 1 / *f* = 1 / 20 = 0,05 s.",
-        "b) 5 s içindeki tam tur sayısı: *N* = *f* · *t* = 20 · 5 = 100 tur."
-      ],
-      "answer": "a) *f* = 20 Hz, *T* = 0,05 s  ·  b) 100 tur"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 4",
-      "difficulty": "medium",
-      "question": "K ve L sarkaçlarının yaptığı salınım sayısının zamana bağlı grafiği verilmiştir.\na) K ve L sarkaçlarının frekanslarını ve periyotlarını grafikten hesaplayın.\nb) İki sarkaç aynı anda en sağ uçtan bırakıldığında *t* = 4 s anında ikisi birlikte tekrar aynı uç noktada buluşur mu? Hesaplayarak gösterin.",
-      "graph": {
-        "kind": "line",
-        "xLabel": "Zaman (s)",
-        "yLabel": "Salınım sayısı",
-        "xStep": 2,
-        "yStep": 5,
-        "series": [
-          {
-            "name": "K sarkacı",
-            "points": [
-              [
-                0,
-                0
-              ],
-              [
-                10,
-                25
-              ]
-            ]
-          },
-          {
-            "name": "L sarkacı",
-            "points": [
-              [
-                0,
-                0
-              ],
-              [
-                10,
-                5
-              ]
-            ]
-          }
-        ]
-      },
-      "solution": [
-        "a) 10 s'de K 25 salınım, L 5 salınım yapıyor: *f*(K) = 25 / 10 = 2,5 Hz → *T*(K) = 1 / 2,5 = 0,4 s.",
-        "*f*(L) = 5 / 10 = 0,5 Hz → *T*(L) = 1 / 0,5 = 2,0 s.",
-        "b) *t* = 4 s anında K'nin salınım sayısı = 4 / 0,4 = 10 (tam sayı), L'nin salınım sayısı = 4 / 2,0 = 2 (tam sayı).",
-        "Her ikisi de tam sayıda salınım tamamladığı için *t* = 4 s anında yine en sağ uçta aynı anda buluşurlar."
-      ],
-      "answer": "a) K: 2,5 Hz (0,4 s); L: 0,5 Hz (2 s)  ·  b) Evet (10 ve 2 tam salınım)"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 5",
-      "difficulty": "medium",
-      "question": "Günlük hayattaki şu beş hareketi inceleyin: (1) Rüzgârda düzensiz dalgalanan bayrak, (2) Tınlayan gitar teli, (3) Salıncakta sallanan çocuk, (4) Dünya'nın kendi ekseninde dönmesi, (5) Dalından kopup düşen elma.\na) Hangileri periyodik harekettir? Periyodik olanları dönme, salınım ve titreşim olarak sınıflandırın.\nb) Dinlenme hâlinde dakikada 75 kez atan bir kalbin atış frekansı ve periyodu kaç olur?",
-      "solution": [
-        "a) Periyodik olanlar (2), (3) ve (4)'tür; (1) düzensizdir, (5) tek yönlü düşmedir (periyodik değildir).",
-        "Sınıflandırma: gitar teli → titreşim (yüksek frekans, küçük genlik); salıncak → salınım; Dünya → dönme.",
-        "b) Kalp atışı frekansı: *f* = 75 / 60 s = 1,25 Hz.",
-        "Kalp atışı periyodu: *T* = 60 / 75 = 0,8 s."
-      ],
-      "answer": "a) (2) titreşim, (3) salınım, (4) dönme  ·  b) *f* = 1,25 Hz, *T* = 0,8 s"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 6",
-      "difficulty": "hard",
-      "question": "Bir basit sarkaç K–O–L noktaları arasında salınmaktadır (O denge konumu, K ve L uç noktalar). Sarkaç K noktasından serbest bırakıldığında L noktasına ilk kez 1,5 s'de ulaşıyor.\na) Sarkacın periyodu 1,5 s midir, yoksa 3,0 s midir? Gerekçesiyle açıklayın.\nb) Sarkaç K'den bırakıldıktan 7,5 s sonra hangi noktada bulunur?",
-      "solution": [
-        "a) K noktasından L noktasına gidiş yalnızca yarım salınımdır (*T*/2 = 1,5 s).",
-        "Bir tam salınım için sarkacın L'den tekrar K'ye dönmesi gerekir (K → O → L → O → K): *T* = 2 · 1,5 = 3,0 s.",
-        "b) 7,5 s süresini periyoda bölelim: 7,5 / 3,0 = 2,5 periyot.",
-        "2 tam salınım sonunda sarkaç tekrar K'dedir; kalan 0,5 periyotta (1,5 s) karşı uç olan L noktasına ulaşır."
-      ],
-      "answer": "a) 3,0 s (K → L yarım salınımdır)  ·  b) L noktasında"
     }
   ],
   "questions": [

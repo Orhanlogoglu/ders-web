@@ -33,21 +33,38 @@
       ]
     },
     {
-      "type": "steps",
-      "title": "Öteleme, dönme, titreşim",
-      "steps": [
-        "**Öteleme:** Cismin bütün noktaları aynı anda aynı yer değiştirmeyi yapar. Örnek: rafta itilen kutu.",
-        "**Dönme:** Cisim bir eksen çevresinde döner. Örnek: bisiklet tekerleği, vantilatörün pervanesi.",
-        "**Titreşim:** Cisim bir denge konumu çevresinde gidip gelir. Örnek: gitar teli, salıncak.",
-        "**Dalgada:** Ortamın her parçası yerinde titreşir; titreşim parçadan parçaya geçerek ilerler."
-      ]
-    },
-    {
       "type": "imageText",
       "title": "Yağmur damlaları ve su halkaları",
       "image": "g10-dalgalar-yagmur.jpg",
       "body": "Her damla suyu aşağı iter; su yüzeyi titreşir ve bu titreşim halkalar hâlinde dışa yayılır.\n\nSu dışa doğru akmaz: yüzeydeki bir yaprak yerinde küçük daireler çizerek sallanır, dalgayla kıyıya gitmez.",
       "style": "spotlight"
+    },
+    {
+      "type": "steps",
+      "title": "Dalga enerjiyi taşır, maddeyi taşımaz",
+      "steps": [
+        "El bir kez kalkıp inince ipte tek bir atma ilerler.",
+        "El sürekli titreşirse dalga dizisi oluşur.",
+        "İpteki bant yerinde titreşir; ilerleyen, enerjidir."
+      ],
+      "webScene": {
+        "scene": "waveTravels",
+        "beats": [
+          {
+            "phase": "atma",
+            "caption": "El bir kez kalkıp inince ipte tek bir atma ilerler."
+          },
+          {
+            "phase": "dizi",
+            "caption": "El sürekli titreşirse dalga dizisi oluşur."
+          },
+          {
+            "phase": "enerji",
+            "caption": "İpteki bant yerinde titreşir; ilerleyen, enerjidir."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
@@ -61,56 +78,30 @@
     },
     {
       "type": "steps",
-      "title": "Sınıfta bir dalga yapalım",
-      "lead": "Yan yana bir sıra olun. Herkes yalnızca yanındaki arkadaşı hareket edince hareket etsin.",
-      "steps": [
-        "Sıranın başındaki öğrenci ayağa kalkıp otursun; ötekiler sırayla aynısını yapsın (aşağı-yukarı).",
-        "Şimdi herkes sırayla sağa bir adım atıp geri dönsün; hareket yine sıra boyunca ilerlesin (sağa-sola).",
-        "Gözlem: Kimse sıradaki yerini bırakmadı; sıra boyunca ilerleyen, hareketin kendisiydi.",
-        "Tartışın: İki durumda sizin hareketinizin yönü ile dalganın ilerleme yönü nasıldı?"
-      ],
-      "leadKind": "activity"
-    },
-    {
-      "type": "steps",
-      "title": "Sınıfta deneyelim: ip ve yay",
-      "lead": "Grubunuzla bir çalışma planlayın.",
-      "steps": [
-        "**Malzeme:** Uzun bir ip, sarmal yay, renkli bant, metre, kronometre.",
-        "**Dalga oluşturma:** Bir ucu sabit ipi elinizle düzenli olarak aşağı yukarı sallayın.",
-        "**Gözlem:** İpin ortasına bağladığınız renkli bant nasıl hareket ediyor? Dalga nasıl ilerliyor?",
-        "**Ölçüm:** Elinizin 10 titreşiminin süresini ve ardışık iki tepe arasını ölçün.",
-        "**Yay:** Aynı çalışmayı yere yatırdığınız sarmal yayın ucunu sallayarak tekrarlayın."
-      ],
-      "leadKind": "activity"
-    },
-    {
-      "type": "simulation",
-      "title": "İpte dalga oluşturalım",
-      "simulation": "travelingWave",
-      "start": {
-        "kind": 0,
-        "frequency": 1,
-        "speed": 1,
-        "amplitude": 0.2
-      }
-    },
-    {
-      "type": "steps",
       "title": "Dalganın kısımları",
       "steps": [
-        "**Denge konumu:** Ortamın dalga yokken durduğu düz çizgi.",
-        "**Tepe:** Denge konumunun üstündeki en yüksek nokta.",
-        "**Çukur:** Denge konumunun altındaki en alçak nokta.",
-        "**Genlik (*A*):** Tepenin (ya da çukurun) denge konumuna uzaklığı.",
-        "**Dalga boyu (*λ*):** Ardışık iki tepe (ya da iki çukur) arasındaki uzaklık. Birimi metre."
-      ]
-    },
-    {
-      "type": "imageText",
-      "title": "Dalga boyu ve genlik",
-      "image": "g10-dalgalar-dalga-kavramlari.png",
-      "body": ""
+        "Tepe, çukur ve denge konumu.",
+        "Dalga boyu (*λ*): ardışık iki tepe ya da iki çukur arası.",
+        "Genlik (*A*): tepenin ya da çukurun dengeye uzaklığı."
+      ],
+      "webScene": {
+        "scene": "waveParts",
+        "beats": [
+          {
+            "phase": "kisim",
+            "caption": "Tepe, çukur ve denge konumu."
+          },
+          {
+            "phase": "boy",
+            "caption": "Dalga boyu (*λ*): ardışık iki tepe ya da iki çukur arası."
+          },
+          {
+            "phase": "genlik",
+            "caption": "Genlik (*A*): tepenin ya da çukurun dengeye uzaklığı."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
@@ -123,26 +114,26 @@
       ]
     },
     {
-      "type": "formula",
-      "title": "Periyot ve frekans",
-      "formula": "*f* = 1 / *T*",
-      "notes": [
-        "*f*: frekans (Hz)",
-        "*T*: periyot (s)",
-        "Örnek: *T* = 0,5 s ise *f* = 2 Hz."
-      ]
-    },
-    {
       "type": "steps",
       "title": "Bir periyotta dalga ne kadar ilerler?",
-      "lead": "Kaynak bir tam titreşim yaptığında dalga bir dalga boyu ilerler.",
       "steps": [
-        "Bir periyotta (*T*) alınan yol: bir dalga boyu (*λ*)",
-        "Sürat = alınan yol / geçen süre",
-        "*v* = *λ* / *T*",
-        "*f* = 1 / *T* olduğundan *v* = *λ*·*f*"
+        "Kaynak bir tam titreşim yaparken dalga bir dalga boyu ilerler.",
+        "Sürat = *λ* / *T* = *λ*·*f*."
       ],
-      "leadKind": "note"
+      "webScene": {
+        "scene": "waveSpeed",
+        "beats": [
+          {
+            "phase": "periyot",
+            "caption": "Kaynak bir tam titreşim yaparken dalga bir dalga boyu ilerler."
+          },
+          {
+            "phase": "hesap",
+            "caption": "Sürat = *λ* / *T* = *λ*·*f*."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "formula",
@@ -156,72 +147,53 @@
       ]
     },
     {
-      "type": "quickCheck",
-      "title": "Düşündüren soru: 5 tepe arasındaki uzaklık",
-      "question": "Gergin bir ipte oluşturulan periyodik dalgada art arda gelen 5 tepe arasındaki uzaklık 12 m'dir. Kaynağın frekansı 2 Hz olduğuna göre dalganın sürati kaç m/s'dir?",
-      "options": [
-        "4,8 m/s",
-        "6 m/s",
-        "8 m/s",
-        "24 m/s"
+      "type": "steps",
+      "title": "Frekans değişirse, ortam değişirse",
+      "steps": [
+        "Kaynak saniyede 2 kez titreşiyor.",
+        "Aynı ipte frekans 2 katına çıkarsa dalga boyu yarıya iner, sürat değişmez.",
+        "Dalga başka ipe geçerse frekans aynı kalır; sürat ve dalga boyu değişir."
       ],
-      "answerIndex": 1,
-      "explanation": "5 ardışık tepe arasında 5 değil 4 dalga boyu vardır! 4·*λ* = 12 m → *λ* = 3 m. Yayılma sürati *v* = *λ*·*f* = 3 m · 2 Hz = 6 m/s."
-    },
-    {
-      "type": "simulation",
-      "title": "Frekansı değiştirin, dalga boyunu gözleyin",
-      "simulation": "travelingWave",
-      "start": {
-        "kind": 0,
-        "frequency": 2,
-        "speed": 1,
-        "amplitude": 0.15
+      "webScene": {
+        "scene": "freqWavelength",
+        "beats": [
+          {
+            "phase": "once",
+            "caption": "Kaynak saniyede 2 kez titreşiyor."
+          },
+          {
+            "phase": "hizli",
+            "caption": "Aynı ipte frekans 2 katına çıkarsa dalga boyu yarıya iner, sürat değişmez."
+          },
+          {
+            "phase": "ortam",
+            "caption": "Dalga başka ipe geçerse frekans aynı kalır; sürat ve dalga boyu değişir."
+          }
+        ],
+        "start": {}
       }
     },
     {
-      "type": "animation",
-      "title": "İpteki dalga: dalga boyu, genlik ve sürat",
-      "scene": "ropeWaveAnatomy",
-      "beats": [
-        {
-          "phase": "setup",
-          "caption": "Gergin ipte oluşan periyodik dalganın bir anlık görünümünü inceleyelim."
-        },
-        {
-          "phase": "measure",
-          "caption": "Ardışık iki tepe arası *λ* = 2 m; denge konumundan tepeye genlik *A* = 10 cm."
-        },
-        {
-          "phase": "advanceOnePeriod",
-          "caption": "1 periyotta (*T* = 1 s) tepe tam 1 *λ* = 2 m ilerler: *v* = *λ* / *T* = 2 m/s."
-        }
-      ],
-      "start": {}
-    },
-    {
       "type": "steps",
-      "title": "Örnek: ipteki dalga",
-      "lead": "Bir ipte saniyede 4 tam dalga üretiliyor; ardışık iki tepe arası 0,5 m. Dalganın sürati ve periyodu nedir?",
+      "title": "Dalganın iki grafiği",
       "steps": [
-        "*f* = 4 Hz, *λ* = 0,5 m",
-        "*v* = *λ*·*f* = 0,5 m · 4 Hz",
-        "*v* = 2 m/s",
-        "*T* = 1 / *f* = 1 / 4 Hz = 0,25 s"
-      ]
-    },
-    {
-      "type": "quickCheck",
-      "title": "Düşündüren soru: frekans iki katına çıkarsa",
-      "question": "Gerginliği ve türü değişmeyen bir ipte kaynağın titreşim frekansı 2 katına çıkarılıyor. Dalganın sürati ve dalga boyu nasıl değişir?",
-      "options": [
-        "Sürat 2 katına çıkar, dalga boyu değişmez.",
-        "İkisi de 2 katına çıkar.",
-        "Sürat yarıya iner, dalga boyu 2 katına çıkar.",
-        "Sürat değişmez, dalga boyu yarıya iner."
+        "Uzanım–konum grafiğinden dalga boyu okunur.",
+        "Uzanım–zaman grafiğinden periyot okunur."
       ],
-      "answerIndex": 3,
-      "explanation": "Dalga sürati yalnızca ortama bağlıdır (değişmez). *v* = *λ*·*f* sabit kaldığından *f* 2 katına çıkınca *λ* yarıya iner."
+      "webScene": {
+        "scene": "waveGraphs",
+        "beats": [
+          {
+            "phase": "konum",
+            "caption": "Uzanım–konum grafiğinden dalga boyu okunur."
+          },
+          {
+            "phase": "zaman",
+            "caption": "Uzanım–zaman grafiğinden periyot okunur."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "comparison",
@@ -261,31 +233,26 @@
       "note": "Aynı ortamda frekans değişince sürat değişmez; dalga boyu ters orantılı değişir."
     },
     {
-      "type": "claimCheck",
-      "title": "Dalga ve tanecikler: doğru mu, yanlış mı?",
-      "prompt": "Dalga hareketiyle ilgili en sık karıştırılan üç noktayı kontrol edelim.",
-      "items": [
-        {
-          "statement": "Su dalgası ilerlerken yüzeydeki yaprak da dalgayla birlikte kıyıya taşınır.",
-          "verdict": "false",
-          "explanation": "Dalga enerjiyi taşır; ortamın tanecikleri ve yüzeydeki yaprak yerinde salınır."
-        },
-        {
-          "statement": "Aynı ipte elinizi iki kat hızlı sallarsanız dalga boyu yarıya iner.",
-          "verdict": "true",
-          "explanation": "Ortam aynı olduğu için sürat sabit kalır; *v* = *λ*·*f* olduğundan frekans 2 katına çıkınca *λ* yarıya iner."
-        },
-        {
-          "statement": "Frekans birimi hertz (Hz), bir tam titreşimin süresini gösterir.",
-          "verdict": "false",
-          "explanation": "Bir tam titreşimin süresi periyottur (s); frekans (Hz) bir saniyedeki titreşim sayısıdır."
-        }
-      ]
-    },
-    {
-      "type": "title",
-      "title": "Tel dalgaları ve girişim",
-      "subtitle": "Zenginleştirme etkinlikleri",
+      "type": "steps",
+      "title": "Dalganın ipteki sürati neye bağlı?",
+      "steps": [
+        "İp daha çok gerilirse dalga hızlanır.",
+        "1 m'si daha ağır ipte dalga yavaşlar."
+      ],
+      "webScene": {
+        "scene": "stringTension",
+        "beats": [
+          {
+            "phase": "gergin",
+            "caption": "İp daha çok gerilirse dalga hızlanır."
+          },
+          {
+            "phase": "kalin",
+            "caption": "1 m'si daha ağır ipte dalga yavaşlar."
+          }
+        ],
+        "start": {}
+      },
       "enrichment": true
     },
     {
@@ -301,18 +268,6 @@
       ]
     },
     {
-      "type": "steps",
-      "title": "Örnek: gerilen ip",
-      "enrichment": true,
-      "lead": "Bir metresinin kütlesi 0,01 kg olan ip 100 N'lık kuvvetle geriliyor. Dalga sürati nedir? Kuvvet 4 katına çıkarılırsa ne olur?",
-      "steps": [
-        "*v* = √(*F* / *μ*) = √(100 N / 0,01 kg/m)",
-        "*v* = √10 000 = 100 m/s",
-        "Kuvvet 400 N olursa *v* = √40 000 = 200 m/s",
-        "Kuvvet 4 katına çıkınca sürat 2 katına çıkar."
-      ]
-    },
-    {
       "type": "imageText",
       "title": "Telli çalgılar",
       "enrichment": true,
@@ -320,21 +275,65 @@
       "body": "Soldan sağa cura, çöğür, bağlama ve divan sazı. Uzun tel daha pes, kısa tel daha tiz ses verir.\n\nBurgu çevrilip tel daha çok gerilince ses tizleşir. Kalın tel, ince telden daha pes ses verir."
     },
     {
-      "type": "imageText",
+      "type": "steps",
       "title": "Yapıcı ve yıkıcı girişim",
-      "enrichment": true,
-      "image": "g10-dalgalar-girisim.png",
-      "body": ""
+      "steps": [
+        "İki tepe üst üste gelince yükseklikler toplanır.",
+        "Eşit bir tepe ile çukur o an birbirini yok eder."
+      ],
+      "webScene": {
+        "scene": "pulseSuperposition",
+        "beats": [
+          {
+            "phase": "yapici",
+            "caption": "İki tepe üst üste gelince yükseklikler toplanır."
+          },
+          {
+            "phase": "yikici",
+            "caption": "Eşit bir tepe ile çukur o an birbirini yok eder."
+          }
+        ],
+        "start": {}
+      },
+      "enrichment": true
     },
     {
       "type": "steps",
-      "title": "Girişim",
-      "enrichment": true,
+      "title": "Atma ipin ucundan nasıl döner?",
       "steps": [
-        "**Karşılaşma:** Bir yayın iki ucundan gönderilen atmalar ortada üst üste biner, sonra bozulmadan yollarına devam eder.",
-        "**Yapıcı girişim:** İki tepe karşılaşırsa genlikler toplanır; daha yüksek bir tepe oluşur.",
-        "**Yıkıcı girişim:** Bir tepe ile eşit bir çukur karşılaşırsa genlikler birbirini yok eder; yay o an düz görünür."
-      ]
+        "Sabit uçtan ters dönerek yansır.",
+        "Serbest uçtan ters dönmeden yansır."
+      ],
+      "webScene": {
+        "scene": "pulseReflection",
+        "beats": [
+          {
+            "phase": "sabit",
+            "caption": "Sabit uçtan ters dönerek yansır."
+          },
+          {
+            "phase": "serbest",
+            "caption": "Serbest uçtan ters dönmeden yansır."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: dalga ustası",
+      "lead": "Hesapla, ayarla, dalgayı gönder.",
+      "steps": [
+        "**Dalga boyu:** tepeleri değil, aralıkları sayın.",
+        "**Sürat:** dalganın 1 s'de varacağı yeri bulun.",
+        "**Kaynağı ayarla:** istenen dalga boyu için frekansı seçin.",
+        "**Girişim:** iki atmanın toplamını ayarlayın."
+      ],
+      "webSim": {
+        "simulation": "waveGame",
+        "start": {}
+      }
     },
     {
       "type": "summary",
@@ -346,191 +345,6 @@
         "Periyot bir titreşimin süresi, frekans bir saniyedeki titreşim sayısıdır: *f* = 1 / *T*.",
         "Yayılma sürati *v* = *λ* / *T* = *λ*·*f*; sürat ortama, frekans kaynağa bağlıdır."
       ]
-    },
-    {
-      "type": "title",
-      "title": "Yazılı Soruları",
-      "subtitle": "Açık uçlu pekiştirme ve değerlendirme soruları"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 1",
-      "difficulty": "standard",
-      "question": "Gergin bir ipte oluşturulan periyodik dalgada art arda gelen 5 dalga tepesi arasındaki uzaklık 48 cm olarak ölçülüyor; kaynak saniyede 3 tam dalga üretiyor.\na) Dalganın dalga boyunu (*λ*) bulun.\nb) Dalganın yayılma süratini (*v*) hesaplayın.",
-      "image": "g10-dalgalar-dalga-kavramlari.png",
-      "solution": [
-        "a) Art arda gelen 5 dalga tepesi arasında 5 − 1 = 4 adet dalga boyu aralığı vardır.",
-        "4 · *λ* = 48 cm → *λ* = 12 cm.",
-        "b) Kaynak saniyede 3 dalga ürettiğinden *f* = 3 Hz.",
-        "Dalga sürati: *v* = *λ* · *f* = 12 · 3 = 36 cm/s."
-      ],
-      "answer": "a) *λ* = 12 cm  ·  b) *v* = 36 cm/s"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 2",
-      "difficulty": "standard",
-      "question": "Esnek bir yayda ilerleyen periyodik dalganın belirli bir andaki konum–uzanım grafiği verilmiştir.\na) Dalganın genliğini ve dalga boyunu grafikten belirleyin.\nb) Dalganın yayılma sürati 40 cm/s ise kaynağın frekansı ve periyodu kaç olur?",
-      "graph": {
-        "kind": "line",
-        "xLabel": "Konum (cm)",
-        "yLabel": "Uzanım (cm)",
-        "xStep": 2,
-        "yStep": 2,
-        "series": [
-          {
-            "name": "Yay dalgası",
-            "points": [
-              [
-                0,
-                0
-              ],
-              [
-                2,
-                4
-              ],
-              [
-                4,
-                0
-              ],
-              [
-                6,
-                -4
-              ],
-              [
-                8,
-                0
-              ],
-              [
-                10,
-                4
-              ],
-              [
-                12,
-                0
-              ],
-              [
-                14,
-                -4
-              ],
-              [
-                16,
-                0
-              ]
-            ]
-          }
-        ]
-      },
-      "solution": [
-        "a) Denge ekseninden en büyük uzaklık genliktir: *A* = 4 cm.",
-        "Bir tam dalga 0 cm ile 8 cm arasında tamamlanır (iki ardışık tepe arası 10 − 2 = 8 cm): *λ* = 8 cm.",
-        "b) *v* = *λ* · *f* → 40 = 8 · *f* → *f* = 5 Hz.",
-        "Periyot: *T* = 1 / *f* = 1 / 5 = 0,2 s."
-      ],
-      "answer": "a) Genlik 4 cm, *λ* = 8 cm  ·  b) *f* = 5 Hz, *T* = 0,2 s"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 3",
-      "difficulty": "medium",
-      "question": "Bir su dalgası geçerken su yüzeyinde yüzen bir mantar tıpanın düşey konumunun zamana bağlı grafiği verilmiştir.\na) Dalganın periyodunu, frekansını ve genliğini grafikten okuyun.\nb) Dalganın yayılma sürati 25 cm/s ise dalga boyu kaç cm'dir? Dalga ilerlerken mantar tıpa dalgayla birlikte kıyıya taşınır mı?",
-      "graph": {
-        "kind": "line",
-        "xLabel": "Zaman (s)",
-        "yLabel": "Yükseklik (cm)",
-        "xStep": 0.25,
-        "yStep": 1.5,
-        "series": [
-          {
-            "name": "Mantar tıpa",
-            "points": [
-              [
-                0,
-                0
-              ],
-              [
-                0.25,
-                3
-              ],
-              [
-                0.5,
-                0
-              ],
-              [
-                0.75,
-                -3
-              ],
-              [
-                1.0,
-                0
-              ],
-              [
-                1.25,
-                3
-              ],
-              [
-                1.5,
-                0
-              ]
-            ]
-          }
-        ]
-      },
-      "solution": [
-        "a) Grafik zaman ekseninde çizildiği için bir tam salınımın süresi periyodu verir: *T* = 1,0 s → *f* = 1 Hz.",
-        "En büyük yükseklik (genlik) = 3 cm.",
-        "b) Dalga boyu: *λ* = *v* / *f* = 25 / 1 = 25 cm.",
-        "Mantar tıpa dalgayla birlikte ileri taşınmaz; olduğu yerde yukarı–aşağı salınır çünkü dalgalar madde değil enerji taşır."
-      ],
-      "answer": "a) *T* = 1 s, *f* = 1 Hz, genlik 3 cm  ·  b) *λ* = 25 cm; tıpa taşınmaz"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 4",
-      "difficulty": "medium",
-      "question": "Bir dalga leğeninde ardışık bir dalga tepesi ile hemen yanındaki dalga çukuru arasındaki yatay uzaklık 6 cm ölçülüyor. Kaynağın periyodu 0,4 s'dir.\na) Dalganın dalga boyunu ve frekansını hesaplayın.\nb) Dalganın yayılma sürati kaç cm/s'dir?",
-      "solution": [
-        "a) Ardışık bir tepe ile bir çukur arası yarım dalga boyuna eşittir: *λ* / 2 = 6 cm → *λ* = 12 cm.",
-        "Frekans: *f* = 1 / *T* = 1 / 0,4 = 2,5 Hz.",
-        "b) Yayılma sürati: *v* = *λ* · *f* = 12 · 2,5 = 30 cm/s (veya *v* = *λ* / *T* = 12 / 0,4 = 30 cm/s)."
-      ],
-      "answer": "a) *λ* = 12 cm, *f* = 2,5 Hz  ·  b) 30 cm/s"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 5",
-      "difficulty": "medium",
-      "question": "Bir FM radyo istasyonu 100 MHz (100 · 10⁶ Hz) frekansında yayın yapmaktadır. Radyo dalgaları havada 3 · 10⁸ m/s süratle yayılır.\na) Bu istasyonun yaydığı radyo dalgalarının dalga boyu kaç metredir?\nb) Başka bir istasyon 50 MHz frekansında yayın yapsaydı dalga boyu kaç metre olurdu?",
-      "solution": [
-        "a) *v* = *λ* · *f* bağıntısından *λ* = *v* / *f* = (3 · 10⁸) / (100 · 10⁶) = (3 · 10⁸) / 10⁸ = 3 m.",
-        "b) Radyo dalgalarının yayılma sürati aynı ortamda değişmez (3 · 10⁸ m/s).",
-        "Frekans yarıya indiğinden (100 MHz → 50 MHz) dalga boyu 2 katına çıkar: *λ*₂ = 6 m."
-      ],
-      "answer": "a) 3 m  ·  b) 6 m"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 6",
-      "difficulty": "hard",
-      "question": "Sabit gerginlikteki bir ipin ucunu tutan öğrenci önce yavaş ve küçük genlikle, ardından aynı gerginlikte frekansı 2 katına, genliği de 2 katına çıkararak ipi sallıyor.\na) İpteki dalganın yayılma sürati (*v*) ve dalga boyu (*λ*) nasıl değişir? Gerekçesiyle açıklayın.\nb) Genliğin 2 katına çıkması dalganın hangi fiziksel özelliğini değiştirir?",
-      "solution": [
-        "a) Dalganın yayılma sürati yalnızca ortama (ipin cinsine, kalınlığına ve gerginliğine) bağlıdır; bunlar değişmediği için sürat (*v*) DEĞİŞMEZ.",
-        "*v* = *λ* · *f* bağıntısında *v* sabit iken *f* 2 katına çıktığı için dalga boyu (*λ*) yarıya iner.",
-        "b) Genlik dalganın taşıdığı enerjinin ölçüsüdür; genliğin 2 katına çıkması dalganın taşıdığı enerjiyi artırır, yayılma süratini etkilemez."
-      ],
-      "answer": "a) Sürat değişmez, dalga boyu yarıya iner  ·  b) Dalganın taşıdığı enerji artar"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 7",
-      "difficulty": "hard",
-      "question": "Bir ses dalgası havada 340 m/s süratle yayılırken dalga boyu 0,5 m olarak ölçülüyor. Aynı ses dalgası suya geçtiğinde yayılma sürati 1530 m/s oluyor.\na) Ses kaynağının frekansı kaç hertz'dir? Ses suya geçtiğinde frekansı değişir mi?\nb) Ses dalgasının sudaki dalga boyu kaç metre olur?",
-      "solution": [
-        "a) Havadaki veriden frekans: *f* = *v*(hava) / *λ*(hava) = 340 / 0,5 = 680 Hz.",
-        "Frekans yalnızca dalgayı üreten kaynağa bağlı olduğundan ses suya geçtiğinde frekansı değişmez (680 Hz kalır).",
-        "b) Sudaki dalga boyu: *λ*(su) = *v*(su) / *f* = 1530 / 680 = 2,25 m."
-      ],
-      "answer": "a) 680 Hz (suya geçince değişmez)  ·  b) 2,25 m"
     }
   ],
   "questions": [

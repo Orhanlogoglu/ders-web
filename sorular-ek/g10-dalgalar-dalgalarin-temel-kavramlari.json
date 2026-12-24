@@ -293,6 +293,361 @@
       "check": {
         "method": "reasoning"
       }
+    },
+    {
+      "id": "g10-dalgalar-dalgalarin-temel-kavramlari-au5",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:dalga-nedir"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.4.2"
+      ],
+      "verified": true,
+      "stem": "Gergin bir ipte oluşturulan periyodik dalgada art arda gelen 5 dalga tepesi arasındaki uzaklık 48 cm olarak ölçülüyor; kaynak saniyede 3 tam dalga üretiyor. (a) Dalganın dalga boyunu (*λ*) bulun. (b) Dalganın yayılma süratini (*v*) hesaplayın.",
+      "figure": {
+        "file": "g10-dalgalar-dalga-kavramlari.png",
+        "alt": "Bir dalganın tepe, çukur, dalga boyu ve genliğini gösteren şema."
+      },
+      "ornekYanit": "(a) Art arda gelen 5 dalga tepesi arasında 5 − 1 = 4 adet dalga boyu aralığı vardır. 4 · *λ* = 48 cm → *λ* = 12 cm. (b) Kaynak saniyede 3 dalga ürettiğinden *f* = 3 Hz. Dalga sürati: *v* = *λ* · *f* = 12 · 3 = 36 cm/s.",
+      "puanlama": [
+        {
+          "olcut": "5 tepe arasında 4 aralık olduğunu yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Dalga boyunu 12 cm buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Frekansın 3 Hz olduğunu yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Sürati 36 cm/s buluyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "48/4*3",
+        "expected": 36
+      }
+    },
+    {
+      "id": "g10-dalgalar-dalgalarin-temel-kavramlari-au6",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:nicelikler-ve-tel-dalgalari"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.4.2"
+      ],
+      "verified": true,
+      "stem": "Esnek bir yayda ilerleyen periyodik dalganın belirli bir andaki konum–uzanım grafiği verilmiştir. (a) Dalganın genliğini ve dalga boyunu grafikten belirleyin. (b) Dalganın yayılma sürati 40 cm/s ise kaynağın frekansı ve periyodu kaç olur?",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Konum (cm)",
+        "yLabel": "Uzanım (cm)",
+        "xStep": 2,
+        "yStep": 2,
+        "series": [
+          {
+            "name": "Yay dalgası",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                4,
+                0
+              ],
+              [
+                6,
+                -4
+              ],
+              [
+                8,
+                0
+              ],
+              [
+                10,
+                4
+              ],
+              [
+                12,
+                0
+              ],
+              [
+                14,
+                -4
+              ],
+              [
+                16,
+                0
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false
+      },
+      "ornekYanit": "(a) Denge ekseninden en büyük uzaklık genliktir: *A* = 4 cm. Bir tam dalga 0 cm ile 8 cm arasında tamamlanır (iki ardışık tepe arası 10 − 2 = 8 cm): *λ* = 8 cm. (b) *v* = *λ* · *f* → 40 = 8 · *f* → *f* = 5 Hz. Periyot: *T* = 1 / *f* = 1 / 5 = 0,2 s.",
+      "puanlama": [
+        {
+          "olcut": "Genliği 4 cm okuyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Dalga boyunu 8 cm okuyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Frekansı 5 Hz buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Periyodu 0,2 s buluyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "40/8",
+        "expected": 5
+      }
+    },
+    {
+      "id": "g10-dalgalar-dalgalarin-temel-kavramlari-au7",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:nicelikler-ve-tel-dalgalari"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.4.2"
+      ],
+      "verified": true,
+      "stem": "Bir su dalgası geçerken su yüzeyinde yüzen bir mantar tıpanın düşey konumunun zamana bağlı grafiği verilmiştir. (a) Dalganın periyodunu, frekansını ve genliğini grafikten okuyun. (b) Dalganın yayılma sürati 25 cm/s ise dalga boyu kaç cm'dir? Dalga ilerlerken mantar tıpa dalgayla birlikte kıyıya taşınır mı?",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Zaman (s)",
+        "yLabel": "Yükseklik (cm)",
+        "xStep": 0.25,
+        "yStep": 1.5,
+        "series": [
+          {
+            "name": "Mantar tıpa",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                0.25,
+                3
+              ],
+              [
+                0.5,
+                0
+              ],
+              [
+                0.75,
+                -3
+              ],
+              [
+                1.0,
+                0
+              ],
+              [
+                1.25,
+                3
+              ],
+              [
+                1.5,
+                0
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false
+      },
+      "ornekYanit": "(a) Grafik zaman ekseninde çizildiği için bir tam salınımın süresi periyodu verir: *T* = 1,0 s → *f* = 1 Hz. En büyük yükseklik (genlik) = 3 cm. (b) Dalga boyu: *λ* = *v* / *f* = 25 / 1 = 25 cm. Mantar tıpa dalgayla birlikte ileri taşınmaz; olduğu yerde yukarı–aşağı salınır çünkü dalgalar madde değil enerji taşır.",
+      "puanlama": [
+        {
+          "olcut": "Periyodu 1 s, frekansı 1 Hz okuyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Genliği 3 cm okuyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Dalga boyunu 25 cm buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Tıpanın taşınmadığını gerekçesiyle yazıyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "25/1",
+        "expected": 25
+      }
+    },
+    {
+      "id": "g10-dalgalar-dalgalarin-temel-kavramlari-au8",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:nicelikler-ve-tel-dalgalari"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.4.2"
+      ],
+      "verified": true,
+      "stem": "Bir dalga leğeninde ardışık bir dalga tepesi ile hemen yanındaki dalga çukuru arasındaki yatay uzaklık 6 cm ölçülüyor. Kaynağın periyodu 0,4 s'dir. (a) Dalganın dalga boyunu ve frekansını hesaplayın. (b) Dalganın yayılma sürati kaç cm/s'dir?",
+      "ornekYanit": "(a) Ardışık bir tepe ile bir çukur arası yarım dalga boyuna eşittir: *λ* / 2 = 6 cm → *λ* = 12 cm. Frekans: *f* = 1 / *T* = 1 / 0,4 = 2,5 Hz. (b) Yayılma sürati: *v* = *λ* · *f* = 12 · 2,5 = 30 cm/s (veya *v* = *λ* / *T* = 12 / 0,4 = 30 cm/s).",
+      "puanlama": [
+        {
+          "olcut": "Tepe–çukur arasının *λ*/2 olduğunu yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Dalga boyunu 12 cm buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Frekansı 2,5 Hz buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Sürati 30 cm/s buluyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "12/0.4",
+        "expected": 30
+      }
+    },
+    {
+      "id": "g10-dalgalar-dalgalarin-temel-kavramlari-au9",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:nicelikler-ve-tel-dalgalari"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.4.2"
+      ],
+      "verified": true,
+      "stem": "Bir FM radyo istasyonu 100 MHz (100 · 10⁶ Hz) frekansında yayın yapmaktadır. Radyo dalgaları havada 3 · 10⁸ m/s süratle yayılır. (a) Bu istasyonun yaydığı radyo dalgalarının dalga boyu kaç metredir? (b) Başka bir istasyon 50 MHz frekansında yayın yapsaydı dalga boyu kaç metre olurdu?",
+      "ornekYanit": "(a) *v* = *λ* · *f* bağıntısından *λ* = *v* / *f* = (3 · 10⁸) / (100 · 10⁶) = (3 · 10⁸) / 10⁸ = 3 m. (b) Radyo dalgalarının yayılma sürati aynı ortamda değişmez (3 · 10⁸ m/s). Frekans yarıya indiğinden (100 MHz → 50 MHz) dalga boyu 2 katına çıkar: *λ*₂ = 6 m.",
+      "puanlama": [
+        {
+          "olcut": "*λ* = *v* / *f* bağıntısını yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "İlk dalga boyunu 3 m buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Süratin değişmediğini yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "İkinci dalga boyunu 6 m buluyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "3e8/50e6",
+        "expected": 6
+      }
+    },
+    {
+      "id": "g10-dalgalar-dalgalarin-temel-kavramlari-au10",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:nicelikler-ve-tel-dalgalari"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.10.4.2"
+      ],
+      "verified": true,
+      "stem": "Sabit gerginlikteki bir ipin ucunu tutan öğrenci önce yavaş ve küçük genlikle, ardından aynı gerginlikte frekansı 2 katına, genliği de 2 katına çıkararak ipi sallıyor. (a) İpteki dalganın yayılma sürati (*v*) ve dalga boyu (*λ*) nasıl değişir? Gerekçesiyle açıklayın. (b) Genliğin 2 katına çıkması dalganın hangi fiziksel özelliğini değiştirir?",
+      "ornekYanit": "(a) Dalganın yayılma sürati yalnızca ortama (ipin cinsine, kalınlığına ve gerginliğine) bağlıdır; bunlar değişmediği için sürat (*v*) DEĞİŞMEZ. *v* = *λ* · *f* bağıntısında *v* sabit iken *f* 2 katına çıktığı için dalga boyu (*λ*) yarıya iner. (b) Genlik dalganın taşıdığı enerjinin ölçüsüdür; genliğin 2 katına çıkması dalganın taşıdığı enerjiyi artırır, yayılma süratini etkilemez.",
+      "puanlama": [
+        {
+          "olcut": "Süratin ortama bağlı olduğunu yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Süratin değişmediğini yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Dalga boyunun yarıya indiğini yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Genliğin enerjiyle ilgili olduğunu yazıyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g10-dalgalar-dalgalarin-temel-kavramlari-au11",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:nicelikler-ve-tel-dalgalari"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.10.4.2"
+      ],
+      "verified": true,
+      "stem": "Bir ses dalgası havada 340 m/s süratle yayılırken dalga boyu 0,5 m olarak ölçülüyor. Aynı ses dalgası suya geçtiğinde yayılma sürati 1530 m/s oluyor. (a) Ses kaynağının frekansı kaç hertz'dir? Ses suya geçtiğinde frekansı değişir mi? (b) Ses dalgasının sudaki dalga boyu kaç metre olur?",
+      "ornekYanit": "(a) Havadaki veriden frekans: *f* = *v*(hava) / *λ*(hava) = 340 / 0,5 = 680 Hz. Frekans yalnızca dalgayı üreten kaynağa bağlı olduğundan ses suya geçtiğinde frekansı değişmez (680 Hz kalır). (b) Sudaki dalga boyu: *λ*(su) = *v*(su) / *f* = 1530 / 680 = 2,25 m.",
+      "puanlama": [
+        {
+          "olcut": "Frekansı 680 Hz buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Frekansın değişmediğini yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Sudaki sürati kullanıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Sudaki dalga boyunu 2,25 m buluyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "1530/(340/0.5)",
+        "expected": 2.25
+      }
     }
   ]
 }
