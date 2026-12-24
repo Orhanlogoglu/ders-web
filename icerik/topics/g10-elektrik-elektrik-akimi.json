@@ -11,18 +11,6 @@
     },
     {
       "type": "steps",
-      "title": "Şarj aletinde “2 A” ne demek?",
-      "lead": "Telefon şarj aletlerinin üzerinde çıkış değerleri yazar; örneğin “5 V, 2 A”.",
-      "steps": [
-        "Şarj aleti prize, kablo telefona takılınca kablodaki yükler hareket eder: bu harekete elektrik akımı denir.",
-        "“2 A”, kablonun bir kesitinden her saniye ne kadar yük geçtiğini anlatır.",
-        "Daha büyük akım, aynı sürede kesitten daha çok yük geçmesi demektir.",
-        "Akımı hangi yükler taşır, akım nasıl hesaplanır? Önce su akışına bakalım."
-      ],
-      "leadKind": "note"
-    },
-    {
-      "type": "steps",
       "title": "Hatırlayalım: yük ve potansiyel fark",
       "recallFrom": [
         "g10-elektrik-basit-elektrik-devreleri",
@@ -36,21 +24,25 @@
     },
     {
       "type": "steps",
-      "title": "Önce su: debi",
-      "lead": "Bir musluktan 10 s'de 20 L su akıyor.",
+      "title": "Önce su, sonra yük",
       "steps": [
-        "Debi: bir kesitten birim zamanda geçen su miktarı.",
-        "Debi = 20 L / 10 s = 2 L/s",
-        "Aynı sürede daha çok su geçerse debi büyür.",
-        "Elektrik akımı da aynı fikirle tanımlanır: suyun yerine elektrik yükü."
+        "Musluktan 10 s'de 20 L su akıyor: debi 2 L/s.",
+        "Telin kesitinden 10 s'de 20 C yük geçiyor: akım 2 A."
       ],
-      "leadKind": "data"
-    },
-    {
-      "type": "imageText",
-      "title": "Debi ve akım: kesitten geçen miktar",
-      "image": "g10-elektrik-kesitten-gecen-yuk.png",
-      "body": ""
+      "webScene": {
+        "scene": "flowAndCharge",
+        "beats": [
+          {
+            "phase": "su",
+            "caption": "Musluktan 10 s'de 20 L su akıyor: debi 2 L/s."
+          },
+          {
+            "phase": "yuk",
+            "caption": "Telin kesitinden 10 s'de 20 C yük geçiyor: akım 2 A."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "formula",
@@ -67,20 +59,36 @@
       "type": "steps",
       "title": "Akımın yönü",
       "steps": [
-        "**Elektronların hareketi:** Metal tellerde yükü elektronlar taşır; dış devrede − uçtan + uca giderler.",
-        "**Akımın yönü:** Geleneksel olarak + yüklerin hareket yönü alınır: dış devrede + uçtan − uca.",
-        "**Sonuç:** Akımın yönü, elektronların hareket yönüne zıttır."
-      ]
+        "Elektronlar dış devrede − uçtan + uca sürüklenir.",
+        "Akımın yönü ise + uçtan − uca alınır: elektronlara zıt."
+      ],
+      "webScene": {
+        "scene": "currentDirection",
+        "beats": [
+          {
+            "phase": "elektron",
+            "caption": "Elektronlar dış devrede − uçtan + uca sürüklenir."
+          },
+          {
+            "phase": "akim",
+            "caption": "Akımın yönü ise + uçtan − uca alınır: elektronlara zıt."
+          }
+        ],
+        "start": {}
+      }
     },
     {
-      "type": "steps",
-      "title": "Örnek: telden geçen yük",
-      "lead": "Bir telin kesitinden 2 dakikada 240 C yük geçiyor. Akım kaç amperdir?",
-      "steps": [
-        "Δ*t* = 2 dk = 120 s",
-        "*I* = *q* / Δ*t* = 240 C / 120 s",
-        "*I* = 2 A"
-      ]
+      "type": "formula",
+      "title": "1 coulomb kaç elektron?",
+      "formula": "*q* = *n*·*e*",
+      "notes": [
+        "*q*: yük miktarı (C)",
+        "*n*: elektron sayısı",
+        "*e*: bir elektronun yükünün büyüklüğü (1,6·10⁻¹⁹ C)",
+        "1 C için *n* = 1 / (1,6·10⁻¹⁹) = 6,25·10¹⁸ elektron gerekir.",
+        "1 A akımda telin kesitinden her saniye bu kadar elektron geçer."
+      ],
+      "beyondProgram": true
     },
     {
       "type": "steps",
@@ -96,90 +104,108 @@
       ]
     },
     {
-      "type": "animation",
-      "title": "Yük–zaman ve akım–zaman grafikleri",
-      "scene": "chargeCurrentGraphs",
-      "beats": [
-        {
-          "phase": "setup",
-          "caption": "İletken telde elektronlar sola sürüklenir; akım (+ → −) sağa gösterilir."
-        },
-        {
-          "phase": "qtFlow",
-          "caption": "10 s boyunca kesitten düzgün 30 C yük geçer: *q*–*t* doğrusu yükselir."
-        },
-        {
-          "phase": "qtSlope",
-          "caption": "*q*–*t* grafiğinin eğimi akımdır: 30 C / 10 s = 3 A."
-        },
-        {
-          "phase": "itArea",
-          "caption": "*I*–*t* grafiğinin altındaki alan yüktür: 2 A · 6 s = 12 C."
-        }
+      "type": "steps",
+      "title": "Yük ve akım grafikleri",
+      "steps": [
+        "Yük–zaman grafiğinin eğimi akımı verir: 3 A.",
+        "Akım–zaman grafiğinin altındaki alan geçen yükü verir: 12 C."
       ],
-      "start": {}
-    },
-    {
-      "type": "quickCheck",
-      "title": "Düşündüren soru: çözeltide zıt yönlü iyonlar",
-      "question": "Bir tuzlu su çözeltisinin kesitinden 4 s'de sağa 12 C pozitif iyon, aynı sürede sola 8 C negatif iyon geçiyor. Oluşan elektrik akımı kaç A'dir?",
-      "options": [
-        "1 A",
-        "2 A",
-        "3 A",
-        "5 A"
-      ],
-      "answerIndex": 3,
-      "explanation": "Zıt işaretli yüklerin zıt yönde hareketi akımı birbirine ekler: toplam net yük geçişi 12 C + 8 C = 20 C → *I* = 20 C / 4 s = 5 A."
-    },
-    {
-      "type": "animation",
-      "title": "Akım değişirse: grafik altındaki alan yüktür",
-      "scene": "varyingCurrentCharge",
-      "beats": [
-        {
-          "phase": "setup",
-          "caption": "Oyuncak motor çalışmaya başlıyor; akım önce artacak, sonra sabitlenecek."
-        },
-        {
-          "phase": "rampUp",
-          "caption": "0–4 s: akım 0'dan 4 A'e çıkar; üçgen alan 4 A · 4 s / 2 = 8 C."
-        },
-        {
-          "phase": "steady",
-          "caption": "4–8 s: akım 4 A sabit; dikdörtgen alan 4 A · 4 s = 16 C."
-        },
-        {
-          "phase": "total",
-          "caption": "Kesitten geçen toplam yük alanların toplamıdır: 8 + 16 = 24 C."
-        }
-      ],
-      "start": {}
+      "webScene": {
+        "scene": "chargeSlopes",
+        "beats": [
+          {
+            "phase": "egim",
+            "caption": "Yük–zaman grafiğinin eğimi akımı verir: 3 A."
+          },
+          {
+            "phase": "alan",
+            "caption": "Akım–zaman grafiğinin altındaki alan geçen yükü verir: 12 C."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
-      "title": "Örnek: grafikten yük",
-      "lead": "Motorun akımı 0–4 s'de 0'dan 4 A'e düzgün artıyor, 4–8 s'de 4 A'de kalıyor. 8 s'de kesitten kaç coulomb yük geçer?",
+      "title": "Akım değişirse: oyuncak motor",
       "steps": [
-        "Akım–zaman grafiğinin altındaki alan yükü verir; alanı iki parçaya ayıralım.",
-        "0–4 s (üçgen): *q*₁ = 4 s · 4 A / 2 = 8 C",
-        "4–8 s (dikdörtgen): *q*₂ = 4 A · 4 s = 16 C",
-        "*q* = 8 C + 16 C = 24 C",
-        "Ortalama akım: 24 C / 8 s = 3 A"
-      ]
+        "0–4 s: akım 0'dan 4 A'e çıkar; üçgenin alanı 8 C.",
+        "4–8 s: akım 4 A; dikdörtgenin alanı 16 C.",
+        "Toplam 24 C yük 8 s içinde geçti: ortalama akım 3 A."
+      ],
+      "webScene": {
+        "scene": "motorCharge",
+        "beats": [
+          {
+            "phase": "artar",
+            "caption": "0–4 s: akım 0'dan 4 A'e çıkar; üçgenin alanı 8 C."
+          },
+          {
+            "phase": "sabit",
+            "caption": "4–8 s: akım 4 A; dikdörtgenin alanı 16 C."
+          },
+          {
+            "phase": "ort",
+            "caption": "Toplam 24 C yük 8 s içinde geçti: ortalama akım 3 A."
+          }
+        ],
+        "start": {}
+      }
     },
     {
-      "type": "quickCheck",
-      "title": "Düşündüren soru: değişen akımın eşdeğeri",
-      "question": "Önceki örnekte motordan 8 s boyunca toplam 24 C yük geçti. Aynı 24 C yükü 8 s'de sabit bir akımla geçirmek için akım kaç A olmalıydı?",
-      "options": [
-        "2 A",
-        "3 A",
-        "4 A",
-        "6 A"
+      "type": "steps",
+      "title": "Telefonun pili kaç saat dayanır?",
+      "steps": [
+        "4000 mAh kapasiteli pil 400 mA akımla 10 sa dayanır.",
+        "Akım 1000 mA olunca aynı pil 4 sa dayanır; grafiklerin alanı eşittir.",
+        "mAh bir yük birimidir: 4000 mAh = 14 400 C."
       ],
-      "answerIndex": 1,
-      "explanation": "Sabit akımda *I* = *q* / Δ*t* = 24 C / 8 s = 3 A gerekir (0–4 s artan ve 4–8 s sabit 4 A'lik akımın ortalama değeridir)."
+      "webScene": {
+        "scene": "phoneBattery",
+        "beats": [
+          {
+            "phase": "az",
+            "caption": "4000 mAh kapasiteli pil 400 mA akımla 10 sa dayanır."
+          },
+          {
+            "phase": "cok",
+            "caption": "Akım 1000 mA olunca aynı pil 4 sa dayanır; grafiklerin alanı eşittir."
+          },
+          {
+            "phase": "yuk",
+            "caption": "mAh bir yük birimidir: 4000 mAh = 14 400 C."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Katı, sıvı ve gazda akımı kim taşır?",
+      "steps": [
+        "Metallerde yalnızca serbest elektronlar sürüklenir.",
+        "Çözeltilerde + ve − iyonlar zıt yönlere gider; oluşturdukları akımlar toplanır.",
+        "Gazlar çok büyük potansiyel farkta iyonlaşınca iletir: şimşek ve yıldırım."
+      ],
+      "webScene": {
+        "scene": "ionConduction",
+        "beats": [
+          {
+            "phase": "kati",
+            "caption": "Metallerde yalnızca serbest elektronlar sürüklenir."
+          },
+          {
+            "phase": "sivi",
+            "caption": "Çözeltilerde + ve − iyonlar zıt yönlere gider; oluşturdukları akımlar toplanır."
+          },
+          {
+            "phase": "gaz",
+            "caption": "Gazlar çok büyük potansiyel farkta iyonlaşınca iletir: şimşek ve yıldırım."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "comparison",
@@ -210,37 +236,18 @@
     },
     {
       "type": "steps",
-      "title": "Deney: tuzlu su akım iletir mi?",
+      "title": "Oyun: yükleri say",
+      "lead": "Hesapla, ayarla, başlat.",
       "steps": [
-        "**Düzenek:** 9 V'luk pil, seri bağlı direnci olan bir LED ve bardağa birbirine değmeden daldırılan iki metal uç.",
-        "**Değişken:** Bardaktaki sıvı: saf su, şekerli su, tuzlu su.",
-        "**Gözle:** LED yanıyor mu, ne kadar parlak? İsterseniz devreye seri bir ampermetre bağlayın.",
-        "**Beklenen:** Tuzlu suda LED yanar; saf ve şekerli suda neredeyse yanmaz: akımı iyonlar taşır.",
-        "**Güvenlik:** Yalnızca pil kullanın; deneyi kısa tutup ortamı havalandırın. Prize bağlı cihazla su deneyi yapılmaz."
-      ]
-    },
-    {
-      "type": "steps",
-      "title": "Kavram haritası için ipuçları",
-      "steps": [
-        "**Yük miktarı:** Aynı sürede geçen yük artarsa akım artar.",
-        "**Zaman:** Aynı yük daha uzun sürede geçerse akım azalır.",
-        "**Yük taşıyıcılar:** Elektronlar (katı), iyonlar (sıvı), elektron ve iyonlar (gaz).",
-        "**Akımın sebebi:** Üretecin sağladığı potansiyel fark."
-      ]
-    },
-    {
-      "type": "quickCheck",
-      "title": "Hızlı yoklama: elektronlar ve akımın yönü",
-      "question": "Bir metal telin kesitinden serbest elektronlar sola doğru sürükleniyor. Geleneksel elektrik akımının yönü nasıldır?",
-      "options": [
-        "Sola doğrudur (elektronlarla aynı yön).",
-        "Sağa doğrudur (elektronlara zıt yön).",
-        "Telde akım yönü yoktur.",
-        "Yukarı doğrudur."
+        "**Akım:** istenen yükü geçirecek akımı bulun.",
+        "**Grafik:** ikinci bölümün akımıyla toplam yükü tutturun.",
+        "**Telefon** (ek bilgi): pil kaç saat yeter?",
+        "**İyonlar:** zıt yönlü iki yük akışının toplam akımını bulun."
       ],
-      "answerIndex": 1,
-      "explanation": "Geleneksel akım yönü + yüklerin hareket yönü (+ uçtan − uca) alınır; metal telde elektronların hareket yönüne zıttır."
+      "webSim": {
+        "simulation": "currentGame",
+        "start": {}
+      }
     },
     {
       "type": "summary",
@@ -251,154 +258,6 @@
         "Akımın yönü elektronların hareketine zıttır.",
         "Katılarda elektronlar, sıvılarda iyonlar, gazlarda (şimşek, yıldırım) elektron ve iyonlar akım taşır."
       ]
-    },
-    {
-      "type": "title",
-      "title": "Yazılı Soruları",
-      "subtitle": "Açık uçlu pekiştirme ve değerlendirme soruları"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 1",
-      "difficulty": "standard",
-      "question": "Bir bakır iletkenin kesitinden 12 s içinde toplam 36 C elektrik yükü geçmektedir.\na) İletkendeki elektrik akımının şiddetini hesaplayın.\nb) Metal bir telde kabul edilen elektrik akımı yönü ile serbest elektronların sürüklenme yönü arasındaki ilişkiyi açıklayın.",
-      "image": "g10-elektrik-kesitten-gecen-yuk.png",
-      "solution": [
-        "a) Elektrik akımı birim zamanda kesitten geçen yük miktarıdır: *I* = *q* / Δ*t*.",
-        "*I* = 36 C / 12 s = 3 A.",
-        "b) Metal iletkenlerde hareket eden yük taşıyıcıları negatif yüklü serbest elektronlardır; elektronlar üretecin (−) kutbundan (+) kutbuna doğru sürüklenir.",
-        "Kabul edilen elektrik akımı yönü ise (+) kutuptan (−) kutba, yani elektronların hareketine zıt yöndedir."
-      ],
-      "answer": "a) 3 A  ·  b) Akım yönü (+) → (−), elektronların hareket yönü (−) → (+)"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 2",
-      "difficulty": "standard",
-      "question": "K ve L iletken tellerinin kesitlerinden geçen toplam yük miktarının zamana bağlı grafiği verilmiştir.\na) K ve L tellerindeki akım şiddetlerini grafiğin eğiminden bulun.\nb) L telinden 2 dakika boyunca aynı sabit akım geçerse kesitten toplam kaç coulomb yük geçer?",
-      "graph": {
-        "kind": "line",
-        "xLabel": "Zaman (s)",
-        "yLabel": "Yük (C)",
-        "xStep": 1,
-        "yStep": 5,
-        "series": [
-          {
-            "name": "K teli",
-            "points": [
-              [
-                0,
-                0
-              ],
-              [
-                5,
-                25
-              ]
-            ]
-          },
-          {
-            "name": "L teli",
-            "points": [
-              [
-                0,
-                0
-              ],
-              [
-                5,
-                10
-              ]
-            ]
-          }
-        ]
-      },
-      "solution": [
-        "a) Yük–zaman (*q*–*t*) grafiğinin eğimi akım şiddetini verir: *I* = Δ*q* / Δ*t*.",
-        "*I*(K) = 25 / 5 = 5 A;  *I*(L) = 10 / 5 = 2 A.",
-        "b) Süreyi saniyeye çevirelim: 2 dakika = 120 s.",
-        "Geçen toplam yük: *q* = *I*(L) · Δ*t* = 2 · 120 = 240 C."
-      ],
-      "answer": "a) *I*(K) = 5 A, *I*(L) = 2 A  ·  b) 240 C"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 3",
-      "difficulty": "medium",
-      "question": "Bir devredeki iletkenden geçen akım şiddetinin zamana bağlı grafiği verilmiştir.\na) 0–10 s aralığında iletkenin kesitinden geçen toplam elektrik yükünü grafiğin altındaki alandan hesaplayın.\nb) Aynı toplam yükü 10 s boyunca sabit bir akımla taşımak için akım şiddeti kaç amper olmalıydı?",
-      "graph": {
-        "kind": "line",
-        "xLabel": "Zaman (s)",
-        "yLabel": "Akım (A)",
-        "xStep": 2,
-        "yStep": 2,
-        "series": [
-          {
-            "name": "İletken",
-            "points": [
-              [
-                0,
-                0
-              ],
-              [
-                4,
-                6
-              ],
-              [
-                8,
-                6
-              ],
-              [
-                10,
-                0
-              ]
-            ]
-          }
-        ]
-      },
-      "solution": [
-        "a) Akım–zaman grafiğinin altındaki alan geçen toplam yükü (*q*) verir.",
-        "0–4 s üçgeni: (4 · 6) / 2 = 12 C;  4–8 s dikdörtgeni: 4 · 6 = 24 C;  8–10 s üçgeni: (2 · 6) / 2 = 6 C.",
-        "Toplam yük: *q* = 12 + 24 + 6 = 42 C.",
-        "b) Ortalama/sabit akım: *I*(ort) = 42 / 10 = 4,2 A."
-      ],
-      "answer": "a) 42 C  ·  b) 4,2 A"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 4",
-      "difficulty": "medium",
-      "question": "Bir gaz deşarj tüpünün kesitinden 4 s içinde sağa doğru +12 C pozitif iyon, aynı sürede sola doğru −8 C negatif elektron geçmektedir.\na) Tüpte oluşan elektrik akımının yönü hangi tarafadır? Neden?\nb) Tüpten geçen toplam elektrik akımının şiddeti kaç amperdir?",
-      "solution": [
-        "a) Pozitif iyonların sağa hareketi sağa doğru akım oluşturur.",
-        "Negatif elektronların sola hareketi de (akım yönü elektron hareketine zıt olduğundan) yine sağa doğru akım oluşturur.",
-        "b) İki yük akışı aynı yönde akım ürettiği için büyüklükleri toplanır: *q*(toplam) = |+12| + |−8| = 20 C.",
-        "Akım şiddeti: *I* = 20 / 4 = 5 A."
-      ],
-      "answer": "a) Sağa doğrudur (iki yük türü aynı yönde akım üretir)  ·  b) 5 A"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 5",
-      "difficulty": "medium",
-      "question": "Bir akıllı telefon bataryasının kapasitesi 4000 mAh'tir. Telefon aktif kullanım sırasında ortalama 400 mA akım çekmektedir.\na) Tam dolu batarya bu kullanımda kesintisiz kaç saat dayanır?\nb) Bataryanın toplam yük kapasitesi kaç coulomb'dur?",
-      "solution": [
-        "a) Çalışma süresi = Kapasite / Akım = 4000 mAh / 400 mA = 10 h.",
-        "b) Önce mA birimini ampere, saati saniyeye çevirelim: 4000 mA = 4 A ve 1 h = 3600 s.",
-        "Toplam yük: *q* = *I* · Δ*t* = 4 A · 3600 s = 14 400 C."
-      ],
-      "answer": "a) 10 h  ·  b) 14 400 C"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 6",
-      "difficulty": "hard",
-      "question": "Bir öğrenci \"Odanın elektrik anahtarına bastığımda tavan lambası anında yanıyor; demek ki serbest elektronlar bakır kablo içinde ışık hızına yakın bir süratle koşuyor\" diyor.\na) Bu yargı neden yanlıştır? Elektronların sürüklenme hızı ile elektrik alanının yayılma hızını karşılaştırın.\nb) Elektrik akımının bir yönü belirtildiği hâlde fizikte neden vektörel değil de skaler büyüklük kabul edildiğini açıklayın.",
-      "solution": [
-        "a) Teldeki serbest elektronların sürüklenme hızı saniyede yalnızca birkaç onda bir milimetre düzeyindedir (çok yavaştır).",
-        "Lambanın anında yanmasının nedeni, anahtar kapatıldığında elektrik alanının tel boyunca ışık hızına yakın süratle kurulup telin her yerindeki elektronları eşzamanlı harekete geçirmesidir.",
-        "b) Akımlar bir düğüm noktasında açılardan bağımsız biçimde cebirsel olarak toplanır (örneğin 3 A ile 2 A birleşince telin açısı ne olursa olsun 5 A eder).",
-        "Vektörel toplama kurallarına uymadığı için elektrik akımı skaler bir temel büyüklüktür."
-      ],
-      "answer": "a) Elektronlar çok yavaş sürüklenir; hızla yayılan elektrik alanıdır  ·  b) Düğümlerde skaler toplanır"
     }
   ],
   "questions": [

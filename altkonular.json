@@ -638,21 +638,21 @@
   "g10-elektrik-basit-elektrik-devreleri": [
     {
       "alt": "devre-ve-semboller",
-      "ad": "Devre elemanları ve semboller",
+      "ad": "Devre elemanları ve ölçü aletleri",
       "ilkSlayt": 0,
-      "sonSlayt": 8
+      "sonSlayt": 7
     },
     {
       "alt": "surukleme-hizi",
       "ad": "Elektronların sürüklenme hızı",
-      "ilkSlayt": 9,
-      "sonSlayt": 17
+      "ilkSlayt": 8,
+      "sonSlayt": 10
     },
     {
       "alt": "ozet-ve-yazili",
-      "ad": "Özet ve yazılı sorular",
-      "ilkSlayt": 18,
-      "sonSlayt": 25
+      "ad": "Oyun ve özet",
+      "ilkSlayt": 11,
+      "sonSlayt": 12
     }
   ],
   "g10-elektrik-elektrik-akimi": [
@@ -660,39 +660,39 @@
       "alt": "akim-kavrami",
       "ad": "Elektrik akımı ve yönü",
       "ilkSlayt": 0,
-      "sonSlayt": 7
+      "sonSlayt": 5
     },
     {
       "alt": "grafik-ve-iletim",
       "ad": "Akım grafikleri ve iletim ortamları",
-      "ilkSlayt": 8,
-      "sonSlayt": 17
+      "ilkSlayt": 6,
+      "sonSlayt": 11
     },
     {
       "alt": "ozet-ve-yazili",
-      "ad": "Özet ve yazılı sorular",
-      "ilkSlayt": 18,
-      "sonSlayt": 25
+      "ad": "Oyun ve özet",
+      "ilkSlayt": 12,
+      "sonSlayt": 13
     }
   ],
   "g10-elektrik-ohm-yasasi": [
     {
       "alt": "deney-ve-grafik",
-      "ad": "Deney ve potansiyel fark–akım grafiği",
+      "ad": "Ohm Yasası ve potansiyel fark–akım grafiği",
       "ilkSlayt": 0,
-      "sonSlayt": 10
+      "sonSlayt": 4
     },
     {
       "alt": "direnc-ve-reosta",
       "ad": "Direncin bağlı olduğu nicelikler ve reosta",
-      "ilkSlayt": 11,
-      "sonSlayt": 21
+      "ilkSlayt": 5,
+      "sonSlayt": 8
     },
     {
       "alt": "ozet-ve-yazili",
-      "ad": "Özet ve yazılı sorular",
-      "ilkSlayt": 22,
-      "sonSlayt": 30
+      "ad": "Oyun ve özet",
+      "ilkSlayt": 9,
+      "sonSlayt": 10
     }
   ],
   "g10-elektrik-direnclerin-baglanmasi": [
@@ -746,13 +746,13 @@
       "alt": "kablo-ve-sigorta",
       "ad": "Kablo ısınması, sigorta ve röle",
       "ilkSlayt": 9,
-      "sonSlayt": 17
+      "sonSlayt": 16
     },
     {
       "alt": "ozet-ve-yazili",
       "ad": "Özet ve yazılı sorular",
-      "ilkSlayt": 18,
-      "sonSlayt": 24
+      "ilkSlayt": 17,
+      "sonSlayt": 17
     }
   ],
   "g10-elektrik-topraklamanin-onemi": [

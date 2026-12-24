@@ -1,0 +1,14 @@
+// `flowAndCharge` (10. sınıf Elektrik Akımı; web'e özel, 2026-12-24): debi 20 L / 10 s = 2 L/s; akım 20 C / 10 s = 2 A.
+import { TC, saydam, evre, kalem, ok, disk, sinirla, olcuYatay, yukIsareti, alfaRenk } from "../anim/teknikCizim.js";
+import { arka, yazi } from "./_manyetikKuvvet.js";
+import { cubuklar, kutucuk, dolu, cember } from "./_enerjiMavi.js";
+import { grafik, ond } from "./_yol.js";
+import { DR, hat, pil, pilBoy, lamba, direnc, anahtar, olcer, yukler, yerde, cevre, akimOku } from "./_devre.js";
+const m = (ctx, g, t, x, y, renk = TC.cizgi, hiza = "left") => saydam(ctx, g, () => yazi(ctx, t, x, y, { renk, hiza, ag: 700 }));
+export const fazlar = [{ name: "su", duration: 7 }, { name: "yuk", duration: 8 }];
+export function ciz(ctx, w, h, kare, b, ortam) {
+  const f = kare.faz, p = kare.oynayanIlerleme, e = (x, y) => evre(p, x, y), t = 10 * sinirla(p / 0.75); arka(ctx, w, h, kare, ortam);
+  if (f === "su") { kalem(ctx, [[60, 80], [190, 80], [190, 104]], TC.cizgi, 3); kalem(ctx, [[60, 112], [158, 112], [158, 122]], TC.cizgi, 3); kalem(ctx, [[158, 122], [190, 122], [190, 104]], TC.cizgi, 3); kalem(ctx, [[126, 80], [126, 60]], TC.cizgi, 3); kalem(ctx, [[106, 60], [146, 60]], TC.cizgi, 5); const s = 140 * t / 10; if (t < 10) { dolu(ctx, [[164, 122], [184, 122], [184, 320 - s], [164, 320 - s]], TC.hiz, 0.5); for (let k = 0; k < 5; k++) { const q = ((p * 9 + k / 5) % 1); disk(ctx, 174, 126 + q * (190 - s), 3, TC.hiz); } } if (s > 1) dolu(ctx, [[102, 320], [248, 320], [248, 320 - s], [102, 320 - s]], TC.hiz, 0.45); kalem(ctx, [[100, 160], [100, 322], [250, 322], [250, 160]], TC.cizgi, 3); for (const L of [10, 20]) { kalem(ctx, [[250, 320 - 7 * L], [262, 320 - 7 * L]], TC.cizgi, 1.8); yazi(ctx, `${L} L`, 268, 320 - 7 * L, { renk: TC.soluk, ag: 700 }); } }
+  else { kutucuk(ctx, 40, 130, 280, 70, TC.cizgi, 0.1); for (let i = 0; i < 24; i++) { const x = 46 + (((i * 0.041 + ((i * 7) % 5) * 0.2) - (t < 10 ? p : 0.75) * 1.1 + 10) % 1) * 268; yukIsareti(ctx, x, 142 + (i % 4) * 15, -1, 6); } kalem(ctx, [[180, 116], [180, 214]], TC.ivme, 3, { kesik: [7, 5] }); yazi(ctx, "kesit", 180, 100, { hiza: "center", renk: TC.ivme, ag: 700 }); ok(ctx, 230, 232, 130, 232, DR.elektron, 3); yazi(ctx, "elektronlar", 180, 254, { hiza: "center", renk: DR.elektron, ag: 700 }); kutucuk(ctx, 100, 290, 160, 50, DR.volt, 0.15); yazi(ctx, `geçen: ${ond(2 * t)} C`, 180, 315, { hiza: "center", renk: DR.volt, ag: 700 }); }
+  const su = f === "su", r = su ? TC.hiz : DR.akim; m(ctx, 1, `*t* = ${ond(t)} s`, 366, 90); m(ctx, 1, su ? `akan su: ${ond(2 * t)} L` : `*q* = ${ond(2 * t)} C`, 366, 122, su ? TC.hiz : DR.volt); m(ctx, e(0.76, 0.86), su ? "Debi = 20 L / 10 s" : "*I* = 20 C / 10 s", 366, 186, r); m(ctx, e(0.76, 0.86), su ? "= 2 L/s" : "= 2 C/s = 2 A", 366, 216, r); m(ctx, e(0.86, 0.96), su ? "Birim zamanda" : "Birim zamanda", 366, 270); m(ctx, e(0.86, 0.96), su ? "geçen su miktarı" : "geçen yük miktarı", 366, 298);
+}

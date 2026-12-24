@@ -336,6 +336,389 @@
       "check": {
         "method": "reasoning"
       }
+    },
+    {
+      "id": "g10-elektrik-ohm-yasasi-au5",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:deney-ve-grafik"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.3.3"
+      ],
+      "verified": true,
+      "stem": "K ve L iletken tellerinin uçlarına uygulanan gerilimin akım şiddetine bağlı grafiği verilmiştir. (a) K ve L tellerinin elektrik dirençlerini grafiğin eğiminden hesaplayın. (b) İki tel ayrı ayrı 12 V'luk ideal bir üretece bağlanırsa hangisinden kaç amper daha fazla akım geçer?",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Akım (A)",
+        "yLabel": "Gerilim (V)",
+        "xStep": 1,
+        "yStep": 6,
+        "series": [
+          {
+            "name": "K teli",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                4,
+                24
+              ]
+            ]
+          },
+          {
+            "name": "L teli",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                4,
+                8
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false
+      },
+      "ornekYanit": "(a) *V*–*I* grafiğinin eğimi direnci verir: *R* = *V* / *I*. *R*(K) = 24 / 4 = 6 Ω;  *R*(L) = 8 / 4 = 2 Ω. (b) 12 V altında akımlar: *I*(K) = 12 / 6 = 2 A ve *I*(L) = 12 / 2 = 6 A. L telinden K teline göre 6 − 2 = 4 A daha fazla akım geçer.",
+      "puanlama": [
+        {
+          "olcut": "K telinin direncini 6 Ω buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "L telinin direncini 2 Ω buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Akımları 2 A ve 6 A buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Farkı 4 A buluyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "12/(8/4)-12/(24/4)",
+        "expected": 4
+      }
+    },
+    {
+      "id": "g10-elektrik-ohm-yasasi-au6",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:deney-ve-grafik"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.3.3"
+      ],
+      "verified": true,
+      "stem": "X ve Y iletkenlerinin akım–gerilim (*I*–*V*) grafiği verilmiştir. (a) Eksenlere dikkat ederek X ve Y iletkenlerinin dirençlerini hesaplayın. (b) Bir öğrenci \"X doğrusu daha dik olduğu için direnci Y'den büyüktür\" diyor. Bu öğrencinin hatasını açıklayın.",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Gerilim (V)",
+        "yLabel": "Akım (A)",
+        "xStep": 3,
+        "yStep": 1,
+        "series": [
+          {
+            "name": "X iletkeni",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                12,
+                3
+              ]
+            ]
+          },
+          {
+            "name": "Y iletkeni",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                12,
+                1
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false
+      },
+      "ornekYanit": "(a) Grafik *I*–*V* grafiğidir; her noktadan *R* = *V* / *I* oranını okuruz. *V* = 12 V iken *I*(X) = 3 A → *R*(X) = 12 / 3 = 4 Ω;  *I*(Y) = 1 A → *R*(Y) = 12 / 1 = 12 Ω. (b) *V*–*I* grafiğinde eğim *R* iken, eksenleri yer değiştirmiş *I*–*V* grafiğinde eğim 1 / *R* değerini verir. Bu yüzden *I*–*V* grafiğinde daha dik olan X iletkeninin direnci daha küçük, yatık olan Y'nin direnci daha büyüktür.",
+      "puanlama": [
+        {
+          "olcut": "X iletkeninin direncini 4 Ω buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Y iletkeninin direncini 12 Ω buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "*I*–*V* grafiğinde eğimin 1/*R* olduğunu yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Dik doğrunun küçük direnç olduğunu açıklıyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "12/3+12/1",
+        "expected": 16
+      }
+    },
+    {
+      "id": "g10-elektrik-ohm-yasasi-au7",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:direnc-ve-reosta"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.3"
+      ],
+      "verified": true,
+      "stem": "Aynı metalden yapılmış silindirik X ve Y tellerinden X'in uzunluğu *L*, kesit alanı *A* ve direnci 8 Ω'dur. Y telinin uzunluğu 3*L*, kesit alanı 2*A*'dır. (a) Y telinin direncini hesaplayın. (b) X teli hacmi sabit kalacak şekilde çekilip boyu 2*L* yapılırsa (kesit alanı *A*/2'ye inerse) yeni direnci kaç ohm olur?",
+      "ornekYanit": "(a) İletkenin direnci *R* = *ρ* · *L* / *A* bağıntısıyla bulunur. *R*(Y) = *ρ* · (3*L*) / (2*A*) = (3 / 2) · (*ρ* · *L* / *A*) = 1,5 · 8 = 12 Ω. (b) Tel uzatıldığında hem boyu 2 katına çıkar hem kesit alanı yarıya iner: *R*(yeni) = *ρ* · (2*L*) / (*A*/2) = 4 · *R*(X). *R*(yeni) = 4 · 8 = 32 Ω (2 kat değil 4 kat artar).",
+      "puanlama": [
+        {
+          "olcut": "Direncin boy ve kesite bağlılığını yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Y telinin direncini 12 Ω buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Kesitin yarıya indiğini kullanıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Yeni direnci 32 Ω buluyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "8*2/(1/2)",
+        "expected": 32
+      }
+    },
+    {
+      "id": "g10-elektrik-ohm-yasasi-au8",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:direnc-ve-reosta"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.3"
+      ],
+      "verified": true,
+      "stem": "Sabit sıcaklıktaki bir omik direnç ile akkor flamanlı bir ampulün gerilim–akım (*V*–*I*) grafiği birlikte verilmiştir. (a) Akkor ampulün 1 A, 2 A ve 3 A akımlarındaki direnç değerlerini hesaplayın. (b) Akkor ampulün grafiği neden doğru çizgi değildir? Fiziksel nedenini açıklayın.",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Akım (A)",
+        "yLabel": "Gerilim (V)",
+        "xStep": 1,
+        "yStep": 6,
+        "series": [
+          {
+            "name": "Omik direnç",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                10
+              ],
+              [
+                2,
+                20
+              ],
+              [
+                3,
+                30
+              ]
+            ]
+          },
+          {
+            "name": "Akkor ampul",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                2,
+                12
+              ],
+              [
+                3,
+                30
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false
+      },
+      "ornekYanit": "(a) Her akım değerinde *R* = *V* / *I* hesaplanır: 1 A'de 4 / 1 = 4 Ω. 2 A'de 12 / 2 = 6 Ω;  3 A'de 30 / 3 = 10 Ω. (b) Akım arttıkça ampulün ince tungsten filamanı binlerce derece ısınır. Metaller ısındıkça atomların ısıl titreşimi artar, elektronların geçişi zorlaşır ve direnç büyür; bu yüzden akkor ampul omik değildir.",
+      "puanlama": [
+        {
+          "olcut": "1 A'de 4 Ω buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "2 A'de 6 Ω buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "3 A'de 10 Ω buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Direncin ısındıkça arttığını açıklıyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "4/1+12/2+30/3",
+        "expected": 20
+      }
+    },
+    {
+      "id": "g10-elektrik-ohm-yasasi-au9",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:direnc-ve-reosta"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.3"
+      ],
+      "verified": true,
+      "stem": "12 V'luk ideal üretece direnci 4 Ω olan bir lamba ve sürgülü bir reosta seri bağlanmıştır. Başlangıçta reostanın devreye giren bölümünün direnci 2 Ω'dur. (a) Başlangıçta devreden geçen akım kaç amperdir? (b) Reosta sürgüsü kaydırılarak devreye giren direnç teli uzunluğu 4 katına çıkarılırsa devrenin yeni akımı ve lambanın parlaklığı nasıl değişir?",
+      "ornekYanit": "(a) Başlangıç toplam direnci: *R*₁ = 4 + 2 = 6 Ω → akım *I*₁ = 12 / 6 = 2 A. (b) Tel uzunluğu 4 katına çıkınca reosta direnci de 4 katına çıkar: 4 · 2 = 8 Ω. Yeni toplam direnç: *R*₂ = 4 + 8 = 12 Ω → yeni akım *I*₂ = 12 / 12 = 1 A. Akım 2 A'den 1 A'e düştüğü için lamba belirgin biçimde sönükleşir.",
+      "puanlama": [
+        {
+          "olcut": "Toplam direnci 6 Ω buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "İlk akımı 2 A buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Reostanın yeni direncini 8 Ω buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Akımın 1 A olduğunu ve lambanın sönükleştiğini yazıyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "12/(4+4*2)",
+        "expected": 1
+      }
+    },
+    {
+      "id": "g10-elektrik-ohm-yasasi-au10",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.10.3.3"
+      ],
+      "verified": true,
+      "stem": "Sıcaklığı sabit tutulan 20 Ω'luk metal bir dirence 10 V gerilim uygulandığında 0,5 A akım geçiyor. (a) Uygulanan gerilim 30 V'a çıkarılırsa direncin yeni değeri ve devreden geçen akım ne olur? (b) \"*R* = *V* / *I* formülüne göre gerilim 3 katına çıkarsa direnç de 3 katına çıkar\" diyen bir öğrencinin kavram yanılgısını açıklayarak düzeltin.",
+      "ornekYanit": "(a) Direncin değeri değişmez, yine 20 Ω kalır. Yeni akım: *I* = *V* / *R* = 30 / 20 = 1,5 A. (b) Direnç, iletkenin cinsine, boyuna, kesit alanına ve sıcaklığına bağlı fiziksel bir özelliktir; uygulanan gerilimle değişmez. Gerilim 3 katına çıkınca akım da 3 katına (0,5 A → 1,5 A) çıkar ve *V* / *I* oranı sabit (20 Ω) kalır.",
+      "puanlama": [
+        {
+          "olcut": "Direncin 20 Ω kaldığını yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Akımı 1,5 A buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Direncin gerilime bağlı olmadığını açıklıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "*V* / *I* oranının sabit kaldığını yazıyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "30/20",
+        "expected": 1.5
+      }
+    },
+    {
+      "id": "g10-elektrik-ohm-yasasi-au11",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.10.3.3"
+      ],
+      "verified": true,
+      "stem": "220 V şebeke gerilimiyle çalışan bir elektrikli ısıtıcıdan 5,5 A akım geçmesi planlanmaktadır. Kullanılacak krom–nikel direnç telinin her 1 m'sinin direnci 5 Ω'dur. (a) Isıtıcının toplam direnci kaç ohm olmalı ve bu direnç için kaç metre tel kullanılmalıdır? (b) Bu ısıtıcı 2 dakika çalıştırıldığında telin kesitinden toplam kaç coulomb yük geçer?",
+      "ornekYanit": "(a) Ohm yasasından gereken toplam direnç: *R* = *V* / *I* = 220 / 5,5 = 40 Ω. Her 1 m tel 5 Ω direnç verdiğine göre gereken tel uzunluğu: *L* = 40 / 5 = 8 m. (b) Süre 2 dakika = 120 s. Geçen toplam yük: *q* = *I* · Δ*t* = 5,5 · 120 = 660 C.",
+      "puanlama": [
+        {
+          "olcut": "Direnci 40 Ω buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Tel boyunu 8 m buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Süreyi saniyeye çeviriyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Yükü 660 C buluyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "5.5*120",
+        "expected": 660
+      }
     }
   ]
 }

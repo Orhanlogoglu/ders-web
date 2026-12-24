@@ -11,21 +11,57 @@
     },
     {
       "type": "steps",
-      "title": "İki devreyi gözlemleyelim",
-      "lead": "Bir su tesisatı ile bir el feneri devresini düşünün.",
+      "title": "Devre elemanları ve sembolleri",
       "steps": [
-        "Su neden borularda dolaşır? Pompa durunca ne olur?",
-        "Lamba neden yanar? Pil çıkarılınca ne olur?",
-        "Boru daralınca su akışına ne olur?",
-        "Vana kapanınca ya da anahtar açılınca ne olur?"
+        "Her devre elemanının bir sembolü vardır.",
+        "Ölçü aletleri halka içinde harfle gösterilir.",
+        "Semboller tellerle birleşince devre şeması olur; anahtar kapanınca akım dolaşır."
       ],
-      "leadKind": "prompt"
+      "webScene": {
+        "scene": "circuitSymbols",
+        "beats": [
+          {
+            "phase": "eleman",
+            "caption": "Her devre elemanının bir sembolü vardır."
+          },
+          {
+            "phase": "olcu",
+            "caption": "Ölçü aletleri halka içinde harfle gösterilir."
+          },
+          {
+            "phase": "devre",
+            "caption": "Semboller tellerle birleşince devre şeması olur; anahtar kapanınca akım dolaşır."
+          }
+        ],
+        "start": {}
+      }
     },
     {
-      "type": "imageText",
-      "title": "Su devresi ve elektrik devresi",
-      "image": "g10-elektrik-su-benzetmesi.png",
-      "body": ""
+      "type": "steps",
+      "title": "Su akışı ve elektrik akımı",
+      "steps": [
+        "Pompa suyu, pil elektronları kapalı yolda dolaştırır.",
+        "Boru daralınca su akışı, direnç artınca akım azalır.",
+        "Vana kapanınca su durur; anahtar açılınca akım durur."
+      ],
+      "webScene": {
+        "scene": "waterCircuit",
+        "beats": [
+          {
+            "phase": "akis",
+            "caption": "Pompa suyu, pil elektronları kapalı yolda dolaştırır."
+          },
+          {
+            "phase": "dar",
+            "caption": "Boru daralınca su akışı, direnç artınca akım azalır."
+          },
+          {
+            "phase": "kes",
+            "caption": "Vana kapanınca su durur; anahtar açılınca akım durur."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "comparison",
@@ -67,21 +103,7 @@
           "Elektrik akımı (*I*)",
           "Birim zamanda geçen miktar"
         ]
-      ],
-      "note": "Önemli fark: vana açıkken su akar; elektrik devresinde ise anahtar kapalıyken akım geçer."
-    },
-    {
-      "type": "quickCheck",
-      "title": "Düşündüren soru: pil devrede ne yapar?",
-      "question": "Kapalı bir elektrik devresinde üretecin (pilin) temel görevi hangisidir?",
-      "options": [
-        "Sıfırdan yeni elektron üretip tellere göndermek",
-        "Lambadan geçen elektronları tüketmek",
-        "Devredeki direnci sıfıra indirmek",
-        "Telde zaten bulunan serbest elektronlara enerji sağlayıp düzenli akış oluşturmak"
-      ],
-      "answerIndex": 3,
-      "explanation": "Pil elektron üretmez ya da tüketmez; su pompasının suyu itmesi gibi potansiyel fark oluşturarak teldeki mevcut elektronları hareket ettirir."
+      ]
     },
     {
       "type": "steps",
@@ -105,21 +127,54 @@
       ]
     },
     {
-      "type": "imageText",
-      "title": "Devre sembolleri",
-      "image": "g10-elektrik-semboller.png",
-      "body": ""
+      "type": "steps",
+      "title": "Ölçü aletleri nasıl bağlanır?",
+      "steps": [
+        "Ampermetre seri bağlanır: ölçülecek akım içinden geçer.",
+        "Voltmetre paralel bağlanır: elemanın iki ucu arasındaki farkı ölçer.",
+        "Yerleri karışırsa lamba yanmaz; paralel ampermetre kısa devre yapar."
+      ],
+      "webScene": {
+        "scene": "measureCircuit",
+        "beats": [
+          {
+            "phase": "amper",
+            "caption": "Ampermetre seri bağlanır: ölçülecek akım içinden geçer."
+          },
+          {
+            "phase": "volt",
+            "caption": "Voltmetre paralel bağlanır: elemanın iki ucu arasındaki farkı ölçer."
+          },
+          {
+            "phase": "yanlis",
+            "caption": "Yerleri karışırsa lamba yanmaz; paralel ampermetre kısa devre yapar."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "steps",
-      "title": "Etkinlik: devreyi kuralım",
+      "title": "Pilin 1,5 voltu ne demek?",
       "steps": [
-        "**Düzenek:** Pil, anahtar, lamba ve bağlantı telleri; su devresinde pompa, vana, dar boru ve boru.",
-        "**Değiştir:** Anahtarı açıp kapatın; ikinci bir pil ekleyin; devreye uzun, ince bir tel ekleyin.",
-        "**Gözle:** Lamba yanıyor mu, ne kadar parlak? Her gözlemin su devresindeki karşılığını yazın.",
-        "**Beklenen:** İki pille lamba daha parlak yanar (pompa güçlenince akış artar gibi).",
-        "**Beklenen:** Uzun, ince tel lambanın parlaklığını azaltır (dar boru akışı azaltır gibi)."
-      ]
+        "Lambaya giren ve çıkan akım aynıdır: akım harcanmaz.",
+        "Harcanan enerjidir: 1,5 V'luk pil her 1 C yüke 1,5 J verir, yük bunu lambada bırakır."
+      ],
+      "webScene": {
+        "scene": "chargeEnergy",
+        "beats": [
+          {
+            "phase": "akim",
+            "caption": "Lambaya giren ve çıkan akım aynıdır: akım harcanmaz."
+          },
+          {
+            "phase": "enerji",
+            "caption": "Harcanan enerjidir: 1,5 V'luk pil her 1 C yüke 1,5 J verir, yük bunu lambada bırakır."
+          }
+        ],
+        "start": {}
+      },
+      "beyondProgram": true
     },
     {
       "type": "steps",
@@ -134,47 +189,30 @@
     },
     {
       "type": "steps",
-      "title": "Elektronlar ne kadar hızlı?",
+      "title": "Lamba hemen yanar, elektronlar yavaş sürüklenir",
       "steps": [
-        "Telde serbest elektronlar zaten vardır; üreteç bağlanınca hepsi sürüklenmeye başlar.",
-        "Sürüklenme hızı çok küçüktür: 1 mm² kesitli bakır telden 1 A geçerken yaklaşık 0,07 mm/s.",
-        "Lamba yine de anahtar kapanır kapanmaz yanar: etki tel boyunca çok hızlı yayılır.",
-        "Teldeki bütün elektronlar, lambanın içindekiler de, neredeyse aynı anda harekete geçer.",
-        "Su dolu bir hortum düşünün: musluk açılınca uçtan hemen su çıkar; musluktaki su oraya çok sonra varır."
-      ]
-    },
-    {
-      "type": "animation",
-      "title": "Lamba anında yanar, elektronlar yavaş sürüklenir",
-      "scene": "electronDriftCircuit",
-      "beats": [
-        {
-          "phase": "setup",
-          "caption": "Anahtar açıkken pil ve lamba arasındaki tel serbest elektronlarla doludur."
-        },
-        {
-          "phase": "closeSwitch",
-          "caption": "Anahtar kapanır: elektrik alanı tel boyunca anında yayılır ve lamba hemen yanar."
-        },
-        {
-          "phase": "drift",
-          "caption": "Oysa tek bir elektron ~0,1 mm/s ile 1 dk'da yalnızca 6 mm ilerler."
-        }
+        "Tel, pil bağlanmadan önce de serbest elektronlarla doludur.",
+        "Anahtar kapanınca teldeki bütün elektronlar neredeyse aynı anda sürüklenmeye başlar.",
+        "Tek bir elektron ise bir dakikada yalnızca 4 mm kadar ilerler."
       ],
-      "start": {}
-    },
-    {
-      "type": "quickCheck",
-      "title": "Düşündüren soru: lamba neden anında yanar?",
-      "question": "Bakır telde elektronların sürüklenme hızı yalnızca ~0,1 mm/s olduğu hâlde odadaki anahtara basınca tavan lambası neden anında yanar?",
-      "options": [
-        "Elektrik alanı tel boyunca ışık hızına yakın yayılır ve lambadaki elektronları da anında harekete geçirir.",
-        "Anahtar kapanınca ilk elektronlar ışık hızıyla lambaya koşar.",
-        "Lamba içindeki telde elektron sürüklenme hızı çok daha yüksektir.",
-        "Pil enerjiyi kablosuz olarak lambaya iletir."
-      ],
-      "answerIndex": 0,
-      "explanation": "Tel zaten suyla dolu bir hortum gibidir: musluk açılınca suyun tümü aynı anda hareket eder. Elektrik alanı anında yayıldığı için lamba hemen yanar."
+      "webScene": {
+        "scene": "driftLamp",
+        "beats": [
+          {
+            "phase": "acik",
+            "caption": "Tel, pil bağlanmadan önce de serbest elektronlarla doludur."
+          },
+          {
+            "phase": "kapat",
+            "caption": "Anahtar kapanınca teldeki bütün elektronlar neredeyse aynı anda sürüklenmeye başlar."
+          },
+          {
+            "phase": "surukle",
+            "caption": "Tek bir elektron ise bir dakikada yalnızca 4 mm kadar ilerler."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "formula",
@@ -189,64 +227,18 @@
       ]
     },
     {
-      "type": "simulation",
-      "title": "Devreyi çalıştırın: üreteç, tel ve direnç",
-      "simulation": "ohmsLaw",
-      "start": {
-        "voltage": 3,
-        "resistance": 6
-      }
-    },
-    {
       "type": "steps",
-      "title": "Örnek: bir elektron bir saatte ne kadar ilerler?",
-      "lead": "Anahtar ile lamba arası 2 m tel; elektronlar yaklaşık 0,07 mm/s hızla sürükleniyor. Bir elektron 1 saatte ne kadar ilerler?",
+      "title": "Oyun: devre ustası",
+      "lead": "Yerini bul, sürükle, dene.",
       "steps": [
-        "Δ*t* = 1 sa = 3600 s",
-        "Δ*x* = *v*·Δ*t* = 0,07 mm/s · 3600 s ≈ 250 mm = 25 cm",
-        "Elektron bir saatte telin ancak 25 cm'sini geçer; 2 m'lik teli yaklaşık 8 saatte geçer.",
-        "Lamba ise hemen yanar: lambanın telindeki elektronlar da anahtar kapanınca sürüklenmeye başlar."
-      ]
-    },
-    {
-      "type": "claimCheck",
-      "title": "Doğru mu, yanlış mı?",
-      "prompt": "Basit devrelerle ilgili en sık karıştırılan dört ifadeyi sınayalım.",
-      "items": [
-        {
-          "statement": "Pil, devredeki elektronları sıfırdan üretip tellere gönderir.",
-          "verdict": "false",
-          "explanation": "Telde serbest elektronlar zaten vardır; pil yalnızca var olan elektronları dolaştırır."
-        },
-        {
-          "statement": "Anahtar kapanınca lamba hemen yanar çünkü elektronlar ışık hızıyla lambaya ulaşır.",
-          "verdict": "false",
-          "explanation": "Elektronlar saniyede yaklaşık 0,07 mm sürüklenir; ama teldeki bütün elektronlar aynı anda harekete geçer."
-        },
-        {
-          "statement": "Su devresindeki dar boru, elektrik devresinde dirence karşılık gelir.",
-          "verdict": "true",
-          "explanation": "İkisi de akışa karşı koyarak geçen miktarı azaltır."
-        },
-        {
-          "statement": "Anahtar açıkken elektrik devresinden akım geçer.",
-          "verdict": "false",
-          "explanation": "Açık anahtar yolu keser; akım yalnızca kapalı devrede geçer."
-        }
-      ]
-    },
-    {
-      "type": "quickCheck",
-      "title": "Hızlı yoklama: ölçü aleti ve birim",
-      "question": "Bir devrede iletkenden geçen elektrik akımını hangi alet ölçer ve birimi nedir?",
-      "options": [
-        "Voltmetre, volt (V)",
-        "Ampermetre, amper (A)",
-        "Ohmmetre, ohm (Ω)",
-        "Dinamometre, newton (N)"
+        "**Arıza:** voltmetrelere bakıp kopuk yeri bulun.",
+        "**Ölçü aleti:** ampermetreyi ya da voltmetreyi doğru yere bağlayın.",
+        "**Elektron:** verilen sürede elektron nereye varır?"
       ],
-      "answerIndex": 1,
-      "explanation": "Elektrik akımı ampermetreyle ölçülür ve birimi amperdir (A)."
+      "webSim": {
+        "simulation": "circuitGame",
+        "start": {}
+      }
     },
     {
       "type": "summary",
@@ -254,128 +246,10 @@
       "bullets": [
         "Üreteç ↔ pompa, tel ↔ boru, direnç ↔ dar boru, anahtar ↔ vana.",
         "Potansiyel fark (V) akışın sebebi, akım (A) birim zamanda geçen yük, direnç (Ω) akıma karşı koyma.",
+        "Ampermetre devreye seri, voltmetre elemana paralel bağlanır.",
         "Üreteç yük üretmez; teldeki elektronları dolaştırır.",
         "Elektronlar çok yavaş sürüklenir ama hepsi neredeyse aynı anda harekete geçer; lamba hemen yanar."
       ]
-    },
-    {
-      "type": "title",
-      "title": "Yazılı Soruları",
-      "subtitle": "Açık uçlu pekiştirme ve değerlendirme soruları"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 1",
-      "difficulty": "standard",
-      "question": "Şekildeki ölçüm düzeneklerini inceleyerek soruları yanıtlayın.\na) Ampermetre ve voltmetre devreye nasıl bağlanır? İdeal iç dirençlerinin nasıl olması gerekir ve neden?\nb) Bir öğrenci yanlışlıkla voltmetreyi lambaya seri, ampermetreyi ise lambaya paralel bağlarsa devrede ne gözlenir?",
-      "image": "g10-elektrik-olcum.png",
-      "solution": [
-        "a) Ampermetre devreye seri bağlanır ve akımı değiştirmemek için iç direnci çok küçük (idealde sıfır) olmalıdır.",
-        "Voltmetre ölçülecek elemana paralel bağlanır ve üzerinden akım çekmemek için iç direnci çok büyük (idealde sonsuz) olmalıdır.",
-        "b) Voltmetre seri bağlanırsa çok yüksek direnci nedeniyle devreden geçen akım sıfıra iner ve lamba yanmaz.",
-        "Ampermetre lambaya paralel bağlanırsa dirençsiz bir kısa devre yolu oluşturur; lamba söner, yüksek akım ampermetreye veya pile zarar verebilir."
-      ],
-      "answer": "a) Ampermetre seri (küçük direnç), voltmetre paralel (büyük direnç)  ·  b) Seri voltmetre akımı keser, paralel ampermetre kısa devre yapar"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 2",
-      "difficulty": "standard",
-      "question": "Özdeş K, L, M lambaları ve sabit gerilimli ideal bir üreteçle kurulan şekildeki devrede başlangıçta S anahtarı açıktır.\na) S anahtarı açıkken K, L ve M lambalarının parlaklıklarını büyükten küçüğe sıralayın.\nb) S anahtarı kapatıldığında K, L ve M lambalarının parlaklıkları ayrı ayrı nasıl değişir? Gerekçesiyle açıklayın.",
-      "image": "g10-elektrik-yazili-kisa-devre-anahtar.png",
-      "solution": [
-        "a) S açıkken M tek başına üretece paralel olduğu için *V* gerilimi alır; üst koldaki K ve L seri olduğundan gerilimi paylaşır (*V*/2 ve *V*/2). Dolayısıyla M > K = L.",
-        "b) S anahtarı kapatıldığında L lambasının iki ucu dirençsiz telle birleşir; akım L'den değil S üzerinden geçer ve L kısa devre olup söner.",
-        "Üst kolda artık yalnızca K kaldığından K'nin uçlarındaki gerilim *V*/2'den *V*'ye çıkar → K'nin parlaklığı artar.",
-        "M lambası kendi paralel kolunda sabit *V* gerilimi altında kaldığından parlaklığı değişmez."
-      ],
-      "answer": "a) M > K = L  ·  b) L söner, K artar, M değişmez"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 3",
-      "difficulty": "medium",
-      "question": "Su devresi benzetmesini kullanarak basit elektrik devresini yorumlayın.\na) Su pompası, su debisi, dar vana ve basınç farkı kavramlarını elektrik devresindeki karşılıklarıyla eşleştirin.\nb) \"Akım lambadan geçerken harcanır, bu yüzden lambadan çıkan akım giren akımdan küçüktür\" yanılgısını bu benzetmeyle çürütün.",
-      "image": "g10-elektrik-su-benzetmesi.png",
-      "solution": [
-        "a) Su pompası → üreteç (pil), su debisi → elektrik akımı, dar vana → direnç, basınç farkı → potansiyel farkı (gerilim).",
-        "b) Kapalı bir su borusunda vanadan saniyede kaç litre su giriyorsa aynı miktarda su çıkar; su yok olmaz.",
-        "Benzer şekilde elektrik devresinde yük korunur: lambanın giriş ve çıkışındaki ampermetreler daima aynı akımı gösterir.",
-        "Lambada harcanan şey yük ya da akım değil, yüklerin taşıdığı elektrik enerjisidir (ışık ve ısıya dönüşür)."
-      ],
-      "answer": "a) Pompa=pil, debi=akım, vana=direnç, basınç farkı=gerilim  ·  b) Akım/yük korunur, enerji harcanır"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 4",
-      "difficulty": "medium",
-      "question": "İki pil, bir anahtar ve bir el feneri ampulünden oluşan basit devre kurulmuş ancak anahtar kapatıldığında ampul yanmamaktadır.\na) Ampulün yanmamasının 3 farklı olası fiziksel nedenini yazın.\nb) Elinizde yalnızca bir voltmetre varken ampulün iki ucuna dokundurduğunuzda 3 V okuyorsanız arıza pillerde mi, yoksa ampulde midir? Neden?",
-      "solution": [
-        "a) Olası nedenler: (1) Piller boşalmış veya biri ters bağlanmış olabilir; (2) Ampulün filamanı kopmuş ya da duy gevşek kalmış (açık devre) olabilir; (3) Ampul uçlarında kısa devre olabilir.",
-        "b) Ampulün iki ucunda 3 V okunması, pillerin sağlam olduğunu ve bu gerilimin kablolar ile anahtar üzerinden ampule kadar ulaştığını gösterir.",
-        "Gerilim ampul uçlarında bulunduğu hâlde ışık çıkmıyorsa sorun ampulün içindeki telin kopuk olmasıdır (ampul bozuktur)."
-      ],
-      "answer": "a) Boş/ters pil, kopuk filaman/bağlantı veya kısa devre  ·  b) Piller sağlam, arıza ampuldedir"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 5",
-      "difficulty": "medium",
-      "question": "Basit bir elektrik devresinde üreteç gerilimi değiştirilerek lambadan geçen akım ölçülmüş ve grafik elde edilmiştir.\na) Gerilim 9 V iken lambadan geçen akımı grafikten okuyun ve 1 dakika boyunca lambadan geçen toplam yükü hesaplayın.\nb) Aynı devreye bu lambadan bir tane daha seri eklenirse 12 V gerilimde akım 2,0 A'den büyük mü, küçük mü olur? Neden?",
-      "graph": {
-        "kind": "line",
-        "xLabel": "Gerilim (V)",
-        "yLabel": "Akım (A)",
-        "xStep": 3,
-        "yStep": 0.5,
-        "series": [
-          {
-            "name": "Lamba",
-            "points": [
-              [
-                0,
-                0
-              ],
-              [
-                3,
-                0.5
-              ],
-              [
-                6,
-                1.0
-              ],
-              [
-                9,
-                1.5
-              ],
-              [
-                12,
-                2.0
-              ]
-            ]
-          }
-        ]
-      },
-      "solution": [
-        "a) Grafikten 9 V değerine karşılık gelen akım *I* = 1,5 A'dir.",
-        "1 dakika = 60 s olduğuna göre geçen toplam yük: *q* = *I* · Δ*t* = 1,5 · 60 = 90 C.",
-        "b) İkinci özdeş lamba seri eklendiğinde devrenin toplam direnci 2 katına çıkar.",
-        "Aynı 12 V gerilimde direnç 2 katına çıktığı için akım yarıya düşerek 1,0 A olur (2,0 A'den küçük)."
-      ],
-      "answer": "a) 1,5 A; 90 C  ·  b) Küçük olur (yaklaşık 1,0 A)"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 6",
-      "difficulty": "hard",
-      "question": "Ev içi elektrik tesisatlarının tasarım ilkelerini basit devre bilgileriyle açıklayın.\na) Evdeki lambalar ve prizler neden birbirine seri değil de paralel bağlanır? İki fiziksel gerekçe yazın.\nb) Bir prizde ya da kabloda kısa devre oluştuğunda neden hızla yangın çıkma tehlikesi doğar?",
-      "solution": [
-        "a) (1) Paralel bağlantıda her cihaz aynı 220 V şebeke gerilimini alır ve tam performansla çalışır.",
-        "(2) Bir lamba bozulduğunda veya bir cihaz kapatıldığında diğer kollar etkilenmez; her cihaz bağımsız anahtarlanabilir.",
-        "b) Kısa devrede yük direnci devre dışı kalır ve akım yalnızca bakır telin çok küçük direnciyle karşılaşır.",
-        "Direnç sıfıra yakınlaştığında akım çok büyük değerlere fırlar; kablolarda hızla biriken ısı yalıtkanı eriterek yangına yol açabilir."
-      ],
-      "answer": "a) Sabit 220 V gerilim ve bağımsız çalışma  ·  b) Direnç çok düşüp akım aşırı yükseldiği için teller ısınır"
     }
   ],
   "questions": [

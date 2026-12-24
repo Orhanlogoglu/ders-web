@@ -272,6 +272,303 @@
       "check": {
         "method": "reasoning"
       }
+    },
+    {
+      "id": "g10-elektrik-elektrik-akiminin-au5",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:vucut-ve-akim"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.3.6"
+      ],
+      "verified": true,
+      "stem": "Kuru deri (10 000 Ω) ve ıslak deri (1000 Ω) durumlarında uygulanan gerilime göre insan vücudundan geçen akım (mA) grafiği verilmiştir. (a) 50 V gerilime temas eden bir kişinin vücudundan kuru ve ıslak deride kaçar mA akım geçer? (b) Banyoda ıslak elle elektrikli alete dokunmanın kuru ortama göre neden çok daha ölümcül olduğunu grafik ve Ohm yasasıyla açıklayın.",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Gerilim (V)",
+        "yLabel": "Vücut akımı (mA)",
+        "xStep": 20,
+        "yStep": 20,
+        "series": [
+          {
+            "name": "Islak deri (1000 Ω)",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                20,
+                20
+              ],
+              [
+                50,
+                50
+              ],
+              [
+                100,
+                100
+              ]
+            ]
+          },
+          {
+            "name": "Kuru deri (10 000 Ω)",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                20,
+                2
+              ],
+              [
+                50,
+                5
+              ],
+              [
+                100,
+                10
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false
+      },
+      "ornekYanit": "(a) Grafikten 50 V gerilimde kuru deride 5 mA, ıslak deride 50 mA akım geçer. (b) Su ve içindeki çözünmüş tuzlar derinin elektriksel direncini yaklaşık 10 kat düşürür (10 000 Ω → 1000 Ω). Ohm yasasına göre (*I* = *V* / *R*) aynı gerilimde direnç 10 kat küçüldüğünde akım 10 kat büyür. Kuru deride yalnızca hafif sarsıntı yaratan 5 mA, ıslak deride kalp ritmini bozabilen ölümcül 50 mA düzeyine çıkar.",
+      "puanlama": [
+        {
+          "olcut": "Kuru deride 5 mA okuyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Islak deride 50 mA okuyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Islak derinin direncinin küçüldüğünü yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Akımın 10 kat büyüdüğünü Ohm Yasası ile açıklıyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "50/1000*1000",
+        "expected": 50
+      }
+    },
+    {
+      "id": "g10-elektrik-elektrik-akiminin-au6",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:vucut-ve-akim"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.3.6"
+      ],
+      "verified": true,
+      "stem": "Bir kişi \"Yün kazağımı çıkarırken yaklaşık 10 000 V'luk statik kıvılcım çıktı ama bana hiçbir şey olmadı; demek ki yüksek gerilim zararsızdır\" diyor. (a) Elektrik çarpmasının biyolojik zararını belirleyen temel fiziksel büyüklükler nelerdir? (b) 10 000 V'luk statik kıvılcım öldürmezken 220 V'luk ev prizi neden ölümcüldür?",
+      "ornekYanit": "(a) Zararı belirleyen üç temel etken vardır: vücuttan geçen akım şiddeti, akımın temas süresi ve akımın vücutta izlediği yol (kalp üzerinden geçip geçmemesi). (b) Statik kıvılcımda gerilim çok yüksek olsa da depolanan yük miktarı çok küçüktür ve boşalma mikrosaniyeler içinde biter. 220 V ev prizi ise sürekli enerji sağlayan bir şebekeye bağlıdır; temas sürdükçe vücuttan kesintisiz biçimde ölümcül akım (50–200 mA) geçirebilir.",
+      "puanlama": [
+        {
+          "olcut": "Akım şiddetini yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Temas süresini ve akımın yolunu yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Statik kıvılcımın çok kısa sürdüğünü yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Prizin sürekli akım sağladığını yazıyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g10-elektrik-elektrik-akiminin-au7",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:kablo-ve-sigorta"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.6"
+      ],
+      "verified": true,
+      "stem": "220 V şebekede en fazla 16 A taşıyabilen bir çoklu uzatma kablosuna sırasıyla cihazlar takıldıkça kablodan geçen toplam akımın grafiği verilmiştir. (a) 3. cihaz (su ısıtıcısı) takıldığında toplam akım kaç amper olur ve uzatma kablosunda hangi tehlike doğar? (b) Ütü, fırın ve elektrikli ısıtıcı gibi yüksek akım çeken cihazlar neden çoklu uzatma kablosu yerine doğrudan duvar prizine takılmalıdır?",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Takılan cihaz sayısı",
+        "yLabel": "Toplam akım (A)",
+        "xStep": 1,
+        "yStep": 4,
+        "series": [
+          {
+            "name": "Uzatma kablosu",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                1,
+                4
+              ],
+              [
+                2,
+                10
+              ],
+              [
+                3,
+                18
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false
+      },
+      "ornekYanit": "(a) Grafikten 3. cihaz takıldığında toplam akım 18 A'e yükselir ve kablonun 16 A sınırını aşar. Aşırı akım nedeniyle uzatma kablosunun telleri hızla ısınır, plastik yalıtkan eriyerek kısa devre ve elektrik yangını çıkarabilir. (b) Duvar prizleri daha kalın kesitli ana tesisat kablolarına ve doğrudan sigortaya bağlıdır. Uzatma kablolarının kesiti ve priz temas noktaları yüksek akımı uzun süre güvenli taşımaya uygun değildir.",
+      "puanlama": [
+        {
+          "olcut": "Toplam akımı 18 A okuyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "16 A sınırının aşıldığını yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Isınma ve yangın tehlikesini açıklıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Duvar prizinin daha kalın kabloya bağlı olduğunu yazıyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g10-elektrik-elektrik-akiminin-au8",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:kablo-ve-sigorta"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.6"
+      ],
+      "verified": true,
+      "stem": "220 V şebekeyle çalışan bir mutfak hattında 2200 W gücünde bir fırın ile 1100 W gücünde bir su ısıtıcısı aynı anda çalıştırılacaktır (*P* = *V* · *I*). (a) İki cihaz birlikte çalışırken hattan çekilen toplam akım kaç amper olur? (b) Bu hat için 10 A, 16 A ve 40 A sigortalardan hangisi seçilmelidir? 40 A sigorta takmak neden tehlikelidir?",
+      "ornekYanit": "(a) Fırın akımı: *I*₁ = 2200 / 220 = 10 A; su ısıtıcısı akımı: *I*₂ = 1100 / 220 = 5 A. Cihazlar paralel bağlı olduğundan toplam akım: *I* = 10 + 5 = 15 A. (b) 16 A sigorta seçilmelidir (10 A normal kullanımda hemen atar). 40 A sigorta takılırsa kablo 20–30 A akımda aşırı ısınıp alev alsa bile sigorta devreyi kesmez ve yangın çıkar.",
+      "puanlama": [
+        {
+          "olcut": "Fırının akımını 10 A buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Su ısıtıcısının akımını 5 A buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "16 A sigortayı seçiyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "40 A sigortanın kabloyu korumadığını açıklıyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "2200/220+1100/220",
+        "expected": 15
+      }
+    },
+    {
+      "id": "g10-elektrik-elektrik-akiminin-au9",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.6"
+      ],
+      "verified": true,
+      "stem": "Bir atölyede elektrik kablosuna temas eden bir kişinin kas kasılması nedeniyle kabloyu bırakamadığı görülüyor. (a) Yardıma koşan kişinin yaralıya çıplak elle dokunması neden kesinlikle yasaktır? (b) Bu durumda uygulanması gereken 3 güvenli müdahale adımını sırasıyla yazın.",
+      "ornekYanit": "(a) Elektrik akımı yaralının vücudundan dokunan kişinin vücuduna da geçer; böylece kurtarıcı da elektrik çarpmasına uğrar. (b) 1. Önce ana şalteri veya sigortayı kapatarak elektrik akımını kaynağından kesin. 2. Şaltere anında ulaşılamıyorsa kuru tahta, kuru plastik ya da lastik gibi yalıtkan bir cisimle yaralının kabloyla temasını ayırın. 3. Güvenli alana alındıktan sonra 112 acil yardımı arayın ve yaralının bilinç ile solunumunu kontrol edin.",
+      "puanlama": [
+        {
+          "olcut": "Kurtarıcının da çarpılacağını yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Önce akımın kesilmesi gerektiğini yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Yalıtkan bir cisimle ayırmayı yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "112 aranmasını ve solunum kontrolünü yazıyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "g10-elektrik-elektrik-akiminin-au10",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.10.3.6"
+      ],
+      "verified": true,
+      "stem": "Şiddetli bir fırtına sırasında açık arazide bulunuyorsunuz ya da yere koparak düşmüş canlı bir elektrik kablosuyla karşılaşıyorsunuz. (a) Fırtınada tek başına duran yüksek bir ağacın altına sığınmak neden tehlikelidir? En güvenli sığınaklar nerelerdir? (b) Yere düşmüş canlı bir yüksek gerilim telinin yanından uzaklaşırken neden büyük adımlar atmak yerine ayaklar bitişik biçimde uzaklaşmak önerilir?",
+      "ornekYanit": "(a) Tek ve yüksek ağaçlar yıldırımı üzerine çeker; gövdeden toprağa inen yüksek akım yan sıçrama veya zemin akımıyla altındaki kişiyi çarpabilir. En güvenli yer kapalı ve paratonerli bir bina içi ya da camları kapalı metal gövdeli bir otomobildir (Faraday kafesi etkisi). (b) Canlı telin yere değdiği noktadan uzaklaştıkça toprağın elektrik potansiyeli hızla düşer. Büyük adım atıldığında iki ayak farklı potansiyeldeki noktalara basar (adım gerilimi) ve bacaklar arasından tehlikeli akım geçer; ayaklar bitişik tutulduğunda potansiyel farkı sıfıra yakın kalır.",
+      "puanlama": [
+        {
+          "olcut": "Yüksek ağacın yıldırımı çektiğini yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Güvenli sığınakları yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Toprağın potansiyelinin uzaklıkla değiştiğini yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Adım gerilimini açıklıyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
     }
   ]
 }

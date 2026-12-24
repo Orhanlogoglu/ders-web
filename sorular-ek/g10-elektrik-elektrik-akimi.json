@@ -312,6 +312,297 @@
         "expression": "(20+10)/5",
         "expected": 6
       }
+    },
+    {
+      "id": "g10-elektrik-elektrik-akimi-au5",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:akim-kavrami"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.3.2"
+      ],
+      "verified": true,
+      "stem": "Bir bakır iletkenin kesitinden 12 s içinde toplam 36 C elektrik yükü geçmektedir. (a) İletkendeki elektrik akımının şiddetini hesaplayın. (b) Metal bir telde kabul edilen elektrik akımı yönü ile serbest elektronların sürüklenme yönü arasındaki ilişkiyi açıklayın.",
+      "figure": {
+        "file": "g10-elektrik-kesitten-gecen-yuk.png",
+        "alt": "Bir telin kesitinden geçen elektrik yükleri."
+      },
+      "ornekYanit": "(a) Elektrik akımı birim zamanda kesitten geçen yük miktarıdır: *I* = *q* / Δ*t*. *I* = 36 C / 12 s = 3 A. (b) Metal iletkenlerde hareket eden yük taşıyıcıları negatif yüklü serbest elektronlardır; elektronlar üretecin (−) kutbundan (+) kutbuna doğru sürüklenir. Kabul edilen elektrik akımı yönü ise (+) kutuptan (−) kutba, yani elektronların hareketine zıt yöndedir.",
+      "puanlama": [
+        {
+          "olcut": "Akım bağıntısını yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Akımı 3 A buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Elektronların − uçtan + uca gittiğini yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Akımın yönünün buna zıt olduğunu yazıyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "36/12",
+        "expected": 3
+      }
+    },
+    {
+      "id": "g10-elektrik-elektrik-akimi-au6",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:grafik-ve-iletim"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "FİZ.10.3.2"
+      ],
+      "verified": true,
+      "stem": "K ve L iletken tellerinin kesitlerinden geçen toplam yük miktarının zamana bağlı grafiği verilmiştir. (a) K ve L tellerindeki akım şiddetlerini grafiğin eğiminden bulun. (b) L telinden 2 dakika boyunca aynı sabit akım geçerse kesitten toplam kaç coulomb yük geçer?",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Zaman (s)",
+        "yLabel": "Yük (C)",
+        "xStep": 1,
+        "yStep": 5,
+        "series": [
+          {
+            "name": "K teli",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                5,
+                25
+              ]
+            ]
+          },
+          {
+            "name": "L teli",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                5,
+                10
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false
+      },
+      "ornekYanit": "(a) Yük–zaman (*q*–*t*) grafiğinin eğimi akım şiddetini verir: *I* = Δ*q* / Δ*t*. *I*(K) = 25 / 5 = 5 A;  *I*(L) = 10 / 5 = 2 A. (b) Süreyi saniyeye çevirelim: 2 dakika = 120 s. Geçen toplam yük: *q* = *I*(L) · Δ*t* = 2 · 120 = 240 C.",
+      "puanlama": [
+        {
+          "olcut": "Eğimin akım olduğunu belirtiyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "K telinin akımını 5 A buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "L telinin akımını 2 A buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Yükü 240 C buluyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "10/5*120",
+        "expected": 240
+      }
+    },
+    {
+      "id": "g10-elektrik-elektrik-akimi-au7",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:grafik-ve-iletim"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.2"
+      ],
+      "verified": true,
+      "stem": "Bir devredeki iletkenden geçen akım şiddetinin zamana bağlı grafiği verilmiştir. (a) 0–10 s aralığında iletkenin kesitinden geçen toplam elektrik yükünü grafiğin altındaki alandan hesaplayın. (b) Aynı toplam yükü 10 s boyunca sabit bir akımla taşımak için akım şiddeti kaç amper olmalıydı?",
+      "graph": {
+        "kind": "line",
+        "xLabel": "Zaman (s)",
+        "yLabel": "Akım (A)",
+        "xStep": 2,
+        "yStep": 2,
+        "series": [
+          {
+            "name": "İletken",
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                4,
+                6
+              ],
+              [
+                8,
+                6
+              ],
+              [
+                10,
+                0
+              ]
+            ]
+          }
+        ],
+        "shadeArea": false
+      },
+      "ornekYanit": "(a) Akım–zaman grafiğinin altındaki alan geçen toplam yükü (*q*) verir. 0–4 s üçgeni: (4 · 6) / 2 = 12 C;  4–8 s dikdörtgeni: 4 · 6 = 24 C;  8–10 s üçgeni: (2 · 6) / 2 = 6 C. Toplam yük: *q* = 12 + 24 + 6 = 42 C. (b) Ortalama/sabit akım: *I*(ort) = 42 / 10 = 4,2 A.",
+      "puanlama": [
+        {
+          "olcut": "Alanın yükü verdiğini belirtiyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Üç bölümün alanını doğru buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Toplam yükü 42 C buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Eşdeğer sabit akımı 4,2 A buluyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "(4*6/2+4*6+2*6/2)/10",
+        "expected": 4.2
+      }
+    },
+    {
+      "id": "g10-elektrik-elektrik-akimi-au8",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:grafik-ve-iletim"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.2"
+      ],
+      "verified": true,
+      "stem": "Bir gaz deşarj tüpünün kesitinden 4 s içinde sağa doğru +12 C pozitif iyon, aynı sürede sola doğru −8 C negatif elektron geçmektedir. (a) Tüpte oluşan elektrik akımının yönü hangi tarafadır? Neden? (b) Tüpten geçen toplam elektrik akımının şiddeti kaç amperdir?",
+      "ornekYanit": "(a) Pozitif iyonların sağa hareketi sağa doğru akım oluşturur. Negatif elektronların sola hareketi de (akım yönü elektron hareketine zıt olduğundan) yine sağa doğru akım oluşturur. (b) İki yük akışı aynı yönde akım ürettiği için büyüklükleri toplanır: *q*(toplam) = |+12| + |−8| = 20 C. Akım şiddeti: *I* = 20 / 4 = 5 A.",
+      "puanlama": [
+        {
+          "olcut": "İyonların sağa doğru akım oluşturduğunu yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Elektronların da sağa doğru akım oluşturduğunu yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Toplam yükü 20 C buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Akımı 5 A buluyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "(12+8)/4",
+        "expected": 5
+      }
+    },
+    {
+      "id": "g10-elektrik-elektrik-akimi-au9",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "FİZ.10.3.2"
+      ],
+      "verified": true,
+      "stem": "Bir akıllı telefon bataryasının kapasitesi 4000 mAh'tir. Telefon aktif kullanım sırasında ortalama 400 mA akım çekmektedir. (a) Tam dolu batarya bu kullanımda kesintisiz kaç saat dayanır? (b) Bataryanın toplam yük kapasitesi kaç coulomb'dur?",
+      "ornekYanit": "(a) Çalışma süresi = Kapasite / Akım = 4000 mAh / 400 mA = 10 h. (b) Önce mA birimini ampere, saati saniyeye çevirelim: 4000 mA = 4 A ve 1 h = 3600 s. Toplam yük: *q* = *I* · Δ*t* = 4 A · 3600 s = 14 400 C.",
+      "puanlama": [
+        {
+          "olcut": "Süre bağıntısını kuruyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Süreyi 10 h buluyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Birimleri çeviriyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Yükü 14 400 C buluyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "script",
+        "expression": "4*3600",
+        "expected": 14400
+      }
+    },
+    {
+      "id": "g10-elektrik-elektrik-akimi-au10",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozet-ve-yazili"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "FİZ.10.3.2"
+      ],
+      "verified": true,
+      "stem": "Bir öğrenci \"Odanın elektrik anahtarına bastığımda tavan lambası anında yanıyor; demek ki serbest elektronlar bakır kablo içinde ışık hızına yakın bir süratle koşuyor\" diyor. (a) Bu yargı neden yanlıştır? Elektronların sürüklenme hızı ile elektrik alanının yayılma hızını karşılaştırın. (b) Elektrik akımının bir yönü belirtildiği hâlde fizikte neden vektörel değil de skaler büyüklük kabul edildiğini açıklayın.",
+      "ornekYanit": "(a) Teldeki serbest elektronların sürüklenme hızı saniyede yalnızca birkaç onda bir milimetre düzeyindedir (çok yavaştır). Lambanın anında yanmasının nedeni, anahtar kapatıldığında elektrik alanının tel boyunca ışık hızına yakın süratle kurulup telin her yerindeki elektronları eşzamanlı harekete geçirmesidir. (b) Akımlar bir düğüm noktasında açılardan bağımsız biçimde cebirsel olarak toplanır (örneğin 3 A ile 2 A birleşince telin açısı ne olursa olsun 5 A eder). Vektörel toplama kurallarına uymadığı için elektrik akımı skaler bir temel büyüklüktür.",
+      "puanlama": [
+        {
+          "olcut": "Sürüklenme hızının çok küçük olduğunu yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Etkinin tel boyunca çok hızlı yayıldığını yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Bütün elektronların birlikte harekete geçtiğini yazıyor.",
+          "puan": 1
+        },
+        {
+          "olcut": "Akımların cebirsel toplandığını açıklıyor.",
+          "puan": 1
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
     }
   ]
 }

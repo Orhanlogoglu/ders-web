@@ -1,7 +1,7 @@
 // Dengeli düzen: çizimin altı da kullanılır. Simülasyonda oynatma, animasyonda adım düğmeleri çizimin altına,
 // ölçülen değerler iki sütunun altında tam genişlikte bir şeride taşınır; sağda formüller ve ayarlar (ya da adım metinleri) kalır. Stil: css/duzen.css.
 // 2026-12-23: 11. sınıf Kuvvet ve Hareket ile Elektrik ve Manyetizma; 2026-12-24: Optik üniteleri.
-const UNITELER = ["g10-kuvvet-ve-hareket-", "g10-enerji-", "g11-kuvvet-ve-hareket-", "g11-elektrik-", "g11-optik-"];
+const UNITELER = ["g10-kuvvet-ve-hareket-", "g10-enerji-", "g10-elektrik-", "g11-kuvvet-ve-hareket-", "g11-elektrik-", "g11-optik-"];
 export function dengeliDuzen(kok, konuId) {
   if (!kok || !UNITELER.some((u) => konuId?.startsWith(u))) return;
   kok.closest(".sunum")?.classList.add("genis-duzen");
