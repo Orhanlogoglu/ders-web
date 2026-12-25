@@ -124,3 +124,5 @@
 .soru-gorseller.sagda .grafik > svg { max-height: calc(250 * var(--u)); }
 .secenekler.kisa { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 @media (min-width: 760px) { .soru-ikili:has(.soru-gorseller.sagda) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+/* Sınıf ekranında yüzen "Geri bildirim" düğmesi konu ve soru bankası satırlarının üstüne binmesin: sağ üste alınır. */
+body:has(.sinif-ekrani) .geribildirim-yuzer { bottom: auto; top: var(--m, 20px); }

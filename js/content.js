@@ -32,13 +32,26 @@ export const dersOfSinif = (sinifId) => DERSLER.find((d) => d.onek === sinifId[0
 
 // 12. sınıf: önce Maarif üniteleri (g12-maarif), altında 2018 üniteleri (`eski`). İki programda da olan konu (sharedTopicId)
 // yeniden yazılmaz; 2018 konusunun dosyası, ilerlemesi ve soruları kullanılır.
+const BIRLESIK = { "g12-dalga-mekanigi-dalgalarda-kirinim-girisim": "Su Dalgalarında ve Işıkta Kırınım, Girişim" };
 let _mufredat = null;
 export const mufredat = () => (_mufredat ??= getir("curriculum.json").then((m) => {
   const yeni = m.grades.find((g) => g.id === "g12-maarif"), eski = m.grades.find((g) => g.id === "g12");
   if (!yeni || !eski) return m;
+  // Aynı ders listede bir kez görünür (kullanıcı, 2026-12-25): aynı dosyayı açan Maarif konuları tek satır olur,
+  // 2018 ünitelerinde yalnızca Maarif'te karşılığı olmayan konular kalır; konusu kalmayan ünite gösterilmez.
+  const ortak = new Set(yeni.units.flatMap((u) => u.topics.map((t) => t.sharedTopicId).filter(Boolean)));
+  const birlestir = (konular) => {
+    const g = new Map();
+    for (const t of konular) {
+      const id = t.sharedTopicId ?? t.id, var_ = g.get(id);
+      if (var_) { var_.title = BIRLESIK[id] ?? var_.title; delete var_.sharedSlide; var_.outcomeIds = [...new Set([...(var_.outcomeIds ?? []), ...(t.outcomeIds ?? [])])]; }
+      else g.set(id, { ...t, id });
+    }
+    return [...g.values()];
+  };
   const units = [
-    ...yeni.units.map((u) => ({ ...u, topics: u.topics.map((t) => (t.sharedTopicId ? { ...t, id: t.sharedTopicId } : t)) })),
-    ...eski.units.map((u) => ({ ...u, eski: true })),
+    ...yeni.units.map((u) => ({ ...u, topics: birlestir(u.topics) })),
+    ...eski.units.map((u) => ({ ...u, eski: true, topics: u.topics.filter((t) => !ortak.has(t.id)) })).filter((u) => u.topics.length),
   ];
   return { ...m, grades: m.grades.filter((g) => g !== yeni).map((g) => (g === eski ? { ...eski, program: "maarif", units } : g)) };
 }));
@@ -63,6 +76,7 @@ export const dizin = async () => {
     if (!klasor) continue;
     ORTAK_KLASOR.set(`${u.id}/${t.id}`, klasor);
     (d.banka[u.id] ??= {})[t.id] = d.banka[klasor][t.id];
+    delete d.banka[klasor][t.id]; // 2018 ünitesinin bankasında yalnız kendi konuları kalır
   }
   return d;
 };

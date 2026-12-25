@@ -112,9 +112,9 @@ function sinifSayfasi(d, sinif, uniteId) {
   sonUniteYaz(secili.id);
   const programlar = { onceki: `Önceki Ortaöğretim ${d.ad} Dersi Öğretim Programı`, maarif: "Türkiye Yüzyılı Maarif Modeli" };
   const ana = anaUniteler(sinif).length;
-  const eskiBaslik = `<p class="program" style="margin:calc(10 * var(--u)) 0 0;padding:calc(10 * var(--u)) calc(8 * var(--u)) 0;border-top:1px solid rgba(127,127,127,.35);font-weight:700">2018 programı</p>`;
+  const eskiBaslik = `<p class="program" style="margin:calc(10 * var(--u)) 0 0;padding:calc(10 * var(--u)) calc(8 * var(--u)) 0;border-top:1px solid rgba(127,127,127,.35);font-weight:700">Yalnızca 2018 programında</p>`;
   const satirlar = sinif.units.map((u, i) => `${u.eski && i === ana ? eskiBaslik : ""}<a class="unite-satiri ${u.id === secili.id ? "secili" : ""}" href="#/ders/${d.id}/${sinif.id}/${u.id}" style="--alan:${alanRengi(u.field)}" ${u.id === secili.id ? 'aria-current="true"' : ""}>
-      <i class="serit"></i><span class="unite-ic"><span class="unite-no">${simge(uniteSimgesi(u))}<span>${u.eski ? i + 1 - ana : i + 1}. Ünite</span></span>
+      <i class="serit"></i><span class="unite-ic"><span class="unite-no">${simge(uniteSimgesi(u))}<span>${u.eski ? "Ek ünite" : `${i + 1}. Ünite`}</span></span>
       <b class="unite-ad">${satirIci(u.title)}</b><span class="sayi">${u.topics.length} konu</span></span></a>`).join("");
   const konular = secili.topics.map((t, i) => {
     const varlik = var_[t.id];
@@ -154,6 +154,9 @@ async function dersSayfasi(dersId, sinifId, uniteId) {
   const sinif = liste.find((g) => g.id === sinifId);
   if (!sinif) return ciz(sinifKartlari(d, liste), d.renk, "acik-zemin");
   ciz(sinifSayfasi(d, sinif, uniteId), d.renk, "acik-zemin");
+  const unl = uygulama.querySelector(".unite-listesi"), sec = unl?.querySelector(".secili"); // seçili ünite listede görünsün
+  if (unl && getComputedStyle(unl).flexDirection === "column") unl.style.maxHeight = `${innerHeight - unl.getBoundingClientRect().top - 16}px`;
+  if (sec) { const L = unl.getBoundingClientRect(), r = sec.getBoundingClientRect(); if (r.bottom > L.bottom || r.top < L.top) unl.scrollTop += r.top - L.top - (L.height - r.height) / 2; if (r.right > L.right || r.left < L.left) unl.scrollLeft += r.left - L.left - (L.width - r.width) / 2; }
 }
 
 // ── Konu sunumu ─────────────────────────────────────────────────
