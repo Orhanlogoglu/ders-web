@@ -104,7 +104,7 @@ export function listeHtml({ altlar = [], unite, konular, secim, sorular, etkinli
 /** Basılı soru bankası gibi sayfa görünümü: sayfada birkaç soru, iki sütun, yakınlaştırma. */
 const kitapSoru = (s, no, bankaUnitesi, cevaplar, secilen, hikayeGoster = true) => {
   const q = s.q;
-  const oncul = q.statements?.length ? `<ul class="onculler">${q.statements.map((t, i) => `<li><b>${ROMEN[i] ?? i + 1}.</b><span>${satirIci(t)}</span></li>`).join("")}</ul>` : "";
+  const oncul = q.statements?.length ? `<ul class="onculler">${q.statements.map((t, i) => `<li><b>${ROMEN[i] ?? i + 1}.</b><span>${satirIci(t.replace(/^(I{1,3}|IV|V)\.\s+/, ""))}</span></li>`).join("")}</ul>` : "";
   const sekil = q.figure ? `<figure class="soru-sekil"><img src="${gorsel(`questions/${q.klasor ?? bankaUnitesi}/${q.figure.file}`)}" alt="${kac(q.figure.alt ?? "")}" loading="lazy"></figure>` : "";
   let grafik = ""; if (q.graph) { try { grafik = `<div class="sk grafik-kart">${grafikHtml(q.graph)}</div>`; } catch { grafik = ""; } }
   const sec = secilen[q.id];
@@ -181,7 +181,7 @@ export function soruHtml(q, bankaUnitesi) {
       <div class="soru-sag kitap-metin">${ekKontrolHtml(q, _ekDurum, false)}</div></div>`;
   }
   const oncul = q.statements?.length
-    ? `<ul class="onculler">${q.statements.map((t, i) => `<li><b>${ROMEN[i] ?? i + 1}.</b><span>${satirIci(t)}</span></li>`).join("")}</ul>` : "";
+    ? `<ul class="onculler">${q.statements.map((t, i) => `<li><b>${ROMEN[i] ?? i + 1}.</b><span>${satirIci(t.replace(/^(I{1,3}|IV|V)\.\s+/, ""))}</span></li>`).join("")}</ul>` : "";
   // Şekil solda (soruyla birlikte), grafik sağda (seçeneklerin üstünde); ikisi de varsa ikisi de gösterilir.
   let gorsel_ = "", grafik_ = "";
   if (q.figure) gorsel_ = `<figure class="soru-sekil"><img src="${gorsel(`questions/${q.klasor ?? bankaUnitesi}/${q.figure.file}`)}" alt="${kac(q.figure.alt ?? "")}" loading="lazy"></figure>`;
@@ -189,12 +189,20 @@ export function soruHtml(q, bankaUnitesi) {
   // İki sütun: solda büyük soru kartı (öykü, öncüller, kök, şekil ve grafik), sağda seçenekler, geri bildirim ve çözüm;
   // dar ekranda alt alta. Bütün görseller soru kartında: seçenekler sağda tam yükseklikte kullanılır.
   const gorseller = gorsel_ || grafik_ ? `<div class="soru-gorseller ${gorsel_ && grafik_ ? "cift" : ""}">${gorsel_}${grafik_}</div>` : "";
+  // Uzun soruda görsel sağ sütuna, seçeneklerin üstüne geçer (tek ekrana sığsın); kısa seçenekler yan yana dizilir.
+  // Görsel, satır sayısı az olan sütuna konur.
+  const satir = (t, en) => Math.ceil((t ?? "").replace(/[*_^{}]/g, "").length / en);
+  const solYuk = satir(q.story, 50) + satir(q.stem, 48) + (q.statements ?? []).reduce((a, t) => a + satir(t, 44), 0) + 1;
+  const kisaMi = q.options.every((o) => o.replace(/[*_^{}]/g, "").length <= 14);
+  const sagYuk = kisaMi ? 5 : q.options.reduce((a, o) => a + 0.8 + satir(o, 46), 0) + 1.5;
+  const sagda = gorseller && solYuk > sagYuk;
+  const kisa = sagda && kisaMi;
   return `<div class="soru-ikili"><section class="soru-kart-buyuk"><div class="soru-ust">${rozet(q)}${TUR[q.questionType] ? `<span class="soru-tur">${TUR[q.questionType]}</span>` : ""}</div>
     ${q.story ? `<div class="soru-hikaye">${paragraflar(q.story)}</div>` : ""}
     ${oncul}
     <p class="soru-kok">${satirIci(q.stem)}</p>
-    ${gorseller}</section>
-    <div class="soru-sag"><div class="secenekler">${q.options.map((o, i) => `<button class="secenek sk" data-i="${i}"><b>${"ABCDE"[i]}</b><span>${satirIci(o)}</span></button>`).join("")}</div>
+    ${sagda ? "" : gorseller}</section>
+    <div class="soru-sag">${sagda ? gorseller.replace('class="soru-gorseller', 'class="soru-gorseller sagda') : ""}<div class="secenekler ${kisa ? "kisa" : ""}">${q.options.map((o, i) => `<button class="secenek sk" data-i="${i}"><b>${"ABCDE"[i]}</b><span>${satirIci(o)}</span></button>`).join("")}</div>
     <p class="soru-geri gizli" role="status"></p>
     <div class="adim-denetim"><button class="dugme" data-islem="cozum">Çözümü göster</button></div>
     <ol class="cozum">${(q.solutionSteps ?? []).map((a, i) => `<li class="adim sk gizli" data-no="${i + 1}"><span class="adim-metin">${satirIci(a)}</span></li>`).join("")}</ol>

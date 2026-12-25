@@ -28,12 +28,35 @@
 @media (min-width: 900px) and (min-aspect-ratio: 8/5) { :is(.sim, .anim).dengeli { grid-template-columns: minmax(0, 1.36fr) minmax(0, 1fr); } }
 /* İki sütunlu maddelerde tek kalan son madde ortalanır. */
 @media (min-width: 900px) { .adimlar.iki.ortali > :last-child:nth-child(odd) { grid-column: 1 / -1; justify-self: center; width: calc((100% - var(--s)) / 2); } }
-/* Üst çubukta "Zenginleştirme" / "Ek bilgi" etiketi varken düğmeler sığsın. */
-@media (min-width: 900px) and (max-width: 1500px) {
-  .sunum-ek:has(.etiket) { gap: 8px; }
-  .sunum-ust:has(.etiket) .sunum-baslik { visibility: hidden; }
-  .sunum-ek:has(.etiket) :is(.kapsul, .etiket) { padding-inline: 11px; }
-  .sunum-ek:has(.etiket) .etiket svg { display: none; }
+/* Üst çubuk: düğmeler küçük, konu adı tek satırda ve okunur (2026-12-25). */
+@media (min-width: 700px) {
+  .sunum-ek { gap: 8px; }
+  .sunum-ek :is(.kapsul, .etiket) { font-size: clamp(15px, 1.45vw, 21px); padding-inline: clamp(10px, 1.1vw, 18px); gap: 6px; white-space: nowrap; }
+  .sunum-ek .kapsul svg { width: 1.1em; height: 1.1em; }
+  .sunum-ek .etiket { font-size: clamp(13px, 1.25vw, 18px); }
+  .sunum-ek .etiket svg { display: none; }
+  .sunum-baslik { font-size: clamp(16px, 1.75vw, 26px); line-height: 1.12; }
+}
+/* Sözcük ortadan bölünmez; dar sütun en uzun sözcüğe göre genişler. */
+.slayt { overflow-wrap: break-word; }
+.adimlar.terimler > .adim { min-width: 0; }
+@media (min-width: 700px) { .anim-adimlar { font-size: max(15px, var(--f-ikincil)); } }
+/* Dik tablette büyük fotoğraf yazıya yer bırakır. */
+@media (min-width: 700px) and (orientation: portrait) {
+  .adimlar.terimler > .adim { flex-basis: calc((100% - var(--s)) / 2); }
+  .gorsel-metin .gorsel-kap img { max-height: 46dvh; width: auto; max-width: 100%; margin-inline: auto; }
+}
+/* 3B fotoğraf modelleri ekran yüksekliğine göre küçülür; yanındaki yazı küçülmez. */
+.foto-model { width: min(100%, calc((100dvh - 365 * var(--u0)) * 1.11)); margin-inline: auto; }
+.foto-model.termal { width: min(100%, calc((100dvh - 425 * var(--u0)) * 1.11)); }
+.oyun-tam .sim-okumalar div { flex-wrap: wrap; }
+@media (min-width: 700px) {
+  .adimlar-duzeni.yan { grid-template-columns: minmax(0, 1fr); gap: var(--m); }
+  .degisken:only-child { flex-direction: row; flex-wrap: wrap; align-items: baseline; gap: var(--s); }
+  .formul-duzeni:has(> .soz ~ .soz ~ .soz) { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .formul-duzeni:has(> .soz ~ .soz ~ .soz) > :not(.soz) { grid-column: 1 / -1; }
+  .degiskenler:has(> :nth-child(5)) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .degiskenler:has(> :nth-child(7)) { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 /* Oyun sayfası: mavi zemin tam ekran; başlık, bölümler, ipucu, değerler ve gezinme çizimin içinde, sağ kenarda tebeşir renginde. */
 .oyun-tam .sim.dengeli { position: relative; isolation: isolate; padding: 6px; border-radius: 12px; }
@@ -94,3 +117,10 @@
 .unite-listesi > * { flex-shrink: 0; }
 /* İ, Ö, Ü noktaları kırpılmasın (başlık iki satıra kırpılan bir kutu) */
 .sunum-baslik { padding-top: 0.18em; }
+
+/* Soru ekranı: uzun sorunun görseli sağda, seçeneklerin üstünde (sorular.js). */
+.soru-gorseller.sagda { flex: none; background: var(--yuzey); border-radius: var(--kart-kose); padding: var(--s); }
+.soru-gorseller.sagda .soru-sekil img { max-height: calc(235 * var(--u)); }
+.soru-gorseller.sagda .grafik > svg { max-height: calc(250 * var(--u)); }
+.secenekler.kisa { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (min-width: 760px) { .soru-ikili:has(.soru-gorseller.sagda) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }

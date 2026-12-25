@@ -36,6 +36,7 @@ export function grafikHtml(g) {
   if (x1 === x0) x1 = x0 + 1;
   if (y1 === y0) y1 = y0 + 1;
   const xd = eksenDegerleri(x0, x1, g.xStep, W >= 700 ? 10 : 6), yd = eksenDegerleri(y0, y1, g.yStep, W >= 700 ? 7 : 6);
+  G.sol = Math.max(G.sol, Math.max(...yd.map((v) => sayi(v).length)) * yazi * 0.62 + 14 * o); // uzun sayılar kesilmesin
   x1 = Math.max(x1, xd.at(-1)); y1 = Math.max(y1, yd.at(-1));
   const gx = (v) => G.sol + ((v - x0) / (x1 - x0)) * (G.w - G.sol - G.sag);
   const gy = (v) => G.h - G.alt - ((v - y0) / (y1 - y0)) * (G.h - G.alt - G.ust);
@@ -66,7 +67,7 @@ export function grafikHtml(g) {
   return `<figure class="grafik">
     <svg viewBox="0 0 ${G.w} ${G.h}" style="font-size:${f(yazi)}px" role="img" aria-label="${kac(g.yLabel)} – ${kac(g.xLabel)} grafiği">
       ${dikey}${yatay}${eksenler}${xEt}${yEt}${seriler}
-      <text class="baslik" x="${f(G.sol - 46 * o)}" y="${f(yazi * 1.05)}" text-anchor="start">${kac(g.yLabel)}</text>
+      <text class="baslik" x="${f(16 * o)}" y="${f(yazi * 1.05)}" text-anchor="start">${kac(g.yLabel)}</text>
       <text class="baslik" x="${f(G.w - G.sag)}" y="${f(G.h - 8 * o)}" text-anchor="end">${kac(g.xLabel)}</text>
     </svg>${lejant}
     ${g.note ? `<figcaption>${simge("info.circle")}<span>${satirIci(g.note)}</span></figcaption>` : ""}

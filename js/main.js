@@ -448,6 +448,7 @@ async function soruSayfasi(uniteId, indeks) {
   kanca?.temizle?.();
   kanca = soruBaglan(uygulama.querySelector(".slayt"), q);
   kalemKur(uygulama.querySelector(".sunum"));
+  uygulama.querySelector(".sunum").classList.add("genis-duzen");
   sigdir(uygulama.querySelector(".sahne"));
   uygulama.querySelector('[data-islem="geri-bildirim"]').addEventListener("click", () => geriBildirimAc({
     ders: d.ad, sinif: k.konum.sinif.title, konu: `Soru bankası: ${konuAdi}`, slayt: i + 1, toplam: n,
