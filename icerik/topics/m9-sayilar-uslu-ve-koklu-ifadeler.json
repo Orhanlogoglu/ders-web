@@ -5,168 +5,263 @@
     {
       "type": "title",
       "title": "Üslü ve Köklü İfadeler",
-      "subtitle": "Üs kuralları, rasyonel üsler ve köklü ifadelerde sadeleştirme"
-    },
-    {
-      "type": "formula",
-      "title": "Temel üslü ifade kuralları",
-      "formula": "*a*ᵐ · *a*ⁿ = *a*ᵐ⁺ⁿ   |   (*a*ᵐ)ⁿ = *a*ᵐ·ⁿ   |   *a*⁻ⁿ = 1 / *a*ⁿ",
-      "notes": [
-        "Tabanlar eşitse çarpımda üsler toplanır, bölümde çıkarılır (*a* ≠ 0).",
-        "Negatif üs sayının işaretini değiştirmez; çarpma işlemine göre tersini alır.",
-        "*a* ≠ 0 olmak üzere *a*⁰ = 1'dir."
-      ]
-    },
-    {
-      "type": "formula",
-      "title": "Köklü ifade = rasyonel üs",
-      "formula": "ⁿ√(*a*ᵐ) = *a*ᵐ/ⁿ",
-      "notes": [
-        "Karekök 1/2 üssüne, küpkök 1/3 üssüne karşılık gelir.",
-        "Çift dereceli kökün içi gerçek sayılarda negatif olamaz.",
-        "√(*a*²) = |*a*| (mutlak değer unutulmamalıdır!)."
-      ]
-    },
-    {
-      "type": "quickCheck",
-      "title": "Hızlı yoklama: negatif üs tuzağı",
-      "question": "2⁻³ + 4⁻¹ işleminin sonucu kaçtır?",
-      "options": [
-        "−12",
-        "3/8",
-        "1/12",
-        "−3/8"
-      ],
-      "answerIndex": 1,
-      "explanation": "2⁻³ = 1/8 ve 4⁻¹ = 1/4 = 2/8. Toplamları 3/8'dir."
+      "subtitle": "Çok büyük, çok küçük ve tam yazılamayan sayılar"
     },
     {
       "type": "steps",
-      "title": "Örnek: köklü ifadelerde toplama ve payda rasyonelleştirme",
-      "lead": "√50 − √18 + 6/√2 işleminin sonucunu bulunuz.",
-      "leadKind": "question",
+      "title": "Hatırlayalım: üs ve kök",
       "steps": [
-        "Kök içlerini en sade hâle getirelim: √50 = 5√2 ve √18 = 3√2.",
-        "6/√2 kesrinin pay ve paydasını √2 ile çarpalım: (6√2)/2 = 3√2.",
-        "Şimdi benzer terimleri toplayalım: 5√2 − 3√2 + 3√2 = 5√2."
+        "2⁵, 2'nin beş kez kendisiyle çarpımıdır: 2⁵ = 32. Burada 2 **taban**, 5 **üs**tür.",
+        "5² = 25 olduğundan √25 = 5'tir.",
+        "1, 4, 9, 16, 25, 36, 49, 64, 81, 100 birer tam karedir."
       ]
     },
     {
-      "type": "quickCheck",
-      "title": "Düşündüren soru: √(*x*²) nedir?",
-      "question": "*x* = −5 için √(*x*²) + ³√(−8) işleminin sonucu kaçtır?",
-      "options": [
-        "−7",
-        "3",
-        "−3",
-        "7"
+      "type": "steps",
+      "title": "Üsler neden toplanır, çıkarılır, çarpılır?",
+      "steps": [
+        "Çarpmada çarpanlar yan yana gelir: üsler toplanır.",
+        "Bölmede ortak çarpanlar sadeleşir: üsler çıkarılır.",
+        "Kuvvetin kuvvetinde aynı sıra tekrarlanır: üsler çarpılır."
       ],
-      "answerIndex": 1,
-      "explanation": "√((−5)²) = |−5| = 5 ve ³√(−8) = −2. Toplam: 5 + (−2) = 3."
-    },
-    {
-      "type": "graph",
-      "title": "Grafik: üstel büyüme (*y* = 2ˣ)",
-      "graph": {
-        "kind": "line",
-        "xLabel": "Bölünme sayısı (n)",
-        "yLabel": "Bakteri katsayısı (2ⁿ)",
-        "series": [
+      "webScene": {
+        "scene": "expBlocks",
+        "beats": [
           {
-            "name": "2ⁿ",
-            "points": [
-              [
-                0,
-                1
-              ],
-              [
-                1,
-                2
-              ],
-              [
-                2,
-                4
-              ],
-              [
-                3,
-                8
-              ],
-              [
-                4,
-                16
-              ],
-              [
-                5,
-                32
-              ]
-            ]
+            "phase": "carp",
+            "caption": "Çarpmada çarpanlar yan yana gelir: üsler toplanır."
+          },
+          {
+            "phase": "bol",
+            "caption": "Bölmede ortak çarpanlar sadeleşir: üsler çıkarılır."
+          },
+          {
+            "phase": "kuvvet",
+            "caption": "Kuvvetin kuvvetinde aynı sıra tekrarlanır: üsler çarpılır."
           }
         ],
-        "note": "Her adımda iki katına çıkan üstel artış hızla büyür."
+        "start": {}
+      }
+    },
+    {
+      "type": "formula",
+      "title": "Üs kuralları",
+      "formula": "*a*ᵐ · *a*ⁿ = *a*ᵐ⁺ⁿ",
+      "notes": [
+        "*a*ᵐ / *a*ⁿ = *a*ᵐ⁻ⁿ  (*a* ≠ 0)",
+        "(*a*ᵐ)ⁿ = *a*ᵐ·ⁿ",
+        "(*a* · *b*)ⁿ = *a*ⁿ · *b*ⁿ",
+        "(*a* / *b*)ⁿ = *a*ⁿ / *b*ⁿ  (*b* ≠ 0)"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Sıfırıncı ve negatif kuvvet",
+      "steps": [
+        "Üs bir azaldıkça sayı yarıya iner.",
+        "Sıra bozulmasın diye 2⁰ = 1 olur.",
+        "Yarılamaya devam edince negatif üsler gelir: 2⁻³ = 1/8."
+      ],
+      "webScene": {
+        "scene": "negPower",
+        "beats": [
+          {
+            "phase": "art",
+            "caption": "Üs bir azaldıkça sayı yarıya iner."
+          },
+          {
+            "phase": "sifir",
+            "caption": "Sıra bozulmasın diye 2⁰ = 1 olur."
+          },
+          {
+            "phase": "eksi",
+            "caption": "Yarılamaya devam edince negatif üsler gelir: 2⁻³ = 1/8."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Bilimsel gösterim",
+      "steps": [
+        "Büyük sayıda virgül sola kayar, üs pozitif olur.",
+        "Küçük sayıda virgül sağa kayar, üs negatif olur."
+      ],
+      "webScene": {
+        "scene": "sciNotation",
+        "beats": [
+          {
+            "phase": "buyuk",
+            "caption": "Büyük sayıda virgül sola kayar, üs pozitif olur."
+          },
+          {
+            "phase": "kucuk",
+            "caption": "Küçük sayıda virgül sağa kayar, üs negatif olur."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Evrenden atoma",
+      "steps": [
+        "**Avogadro sayısı:** 6,02 · 10²³ (1 mol maddedeki tanecik sayısı)",
+        "**Dünya – Güneş:** yaklaşık 1,5 · 10¹¹ m",
+        "**Dünya – Ay:** yaklaşık 3,84 · 10⁸ m",
+        "**Alyuvarın çapı:** yaklaşık 7 · 10⁻⁶ m",
+        "**Atomun çapı:** yaklaşık 10⁻¹⁰ m"
+      ],
+      "lead": "Bilimsel gösterim, çok farklı büyüklükleri aynı biçimde yazmayı sağlar.",
+      "enrichment": true
+    },
+    {
+      "type": "steps",
+      "title": "Karekök: karenin kenarı",
+      "steps": [
+        "Alanı 9 olan karenin kenarı √9 = 3'tür.",
+        "Alanı 2 olan karenin kenarı √2'dir.",
+        "√2'yi iki yandan sıkıştırarak istediğimiz kadar yaklaşırız."
+      ],
+      "webScene": {
+        "scene": "rootSquare",
+        "beats": [
+          {
+            "phase": "dokuz",
+            "caption": "Alanı 9 olan karenin kenarı √9 = 3'tür."
+          },
+          {
+            "phase": "iki",
+            "caption": "Alanı 2 olan karenin kenarı √2'dir."
+          },
+          {
+            "phase": "yakin",
+            "caption": "√2'yi iki yandan sıkıştırarak istediğimiz kadar yaklaşırız."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "formula",
+      "title": "Kök aslında bir üstür",
+      "formula": "ⁿ√*a* = *a*¹ᐟⁿ",
+      "notes": [
+        "√*a* = *a*¹ᐟ², ∛*a* = *a*¹ᐟ³  (*a* ≥ 0)",
+        "Çünkü (*a*¹ᐟ²)² = *a*¹ = *a*",
+        "27²ᐟ³ = (∛27)² = 3² = 9",
+        "Bu yüzden üs kuralları kökler için de geçerlidir."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Kökün dışına çıkarma ve toplama",
+      "steps": [
+        "50'nin içinde tam kare bir çarpan vardır: 25.",
+        "Kenarda 5 tane √2 olduğundan √50 = 5√2'dir.",
+        "Kök içleri aynıysa katsayılar toplanır ya da çıkarılır."
+      ],
+      "webScene": {
+        "scene": "rootSimplify",
+        "beats": [
+          {
+            "phase": "kare",
+            "caption": "50'nin içinde tam kare bir çarpan vardır: 25."
+          },
+          {
+            "phase": "bol",
+            "caption": "Kenarda 5 tane √2 olduğundan √50 = 5√2'dir."
+          },
+          {
+            "phase": "topla",
+            "caption": "Kök içleri aynıysa katsayılar toplanır ya da çıkarılır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Paydadaki kökü yok etme",
+      "steps": [
+        "Tek kök varsa pay ve payda aynı kökle çarpılır.",
+        "Kökün yanında ikinci terim varsa eşlenikle çarpılır."
+      ],
+      "webScene": {
+        "scene": "conjugate",
+        "beats": [
+          {
+            "phase": "tek",
+            "caption": "Tek kök varsa pay ve payda aynı kökle çarpılır."
+          },
+          {
+            "phase": "eslenik",
+            "caption": "Kökün yanında ikinci terim varsa eşlenikle çarpılır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Dikkat edilecek yerler",
+      "steps": [
+        "**√*x*² = |*x*|:** √((−5)²) = 5'tir, −5 değildir.",
+        "**√*a* + √*b* ≠ √(*a* + *b*):** √9 + √16 = 7, ama √25 = 5.",
+        "**−2⁴ ≠ (−2)⁴:** ilki −16, ikincisi 16'dır.",
+        "**Çift dereceli kök:** √−4 gerçek sayı değildir; ∛−8 = −2'dir.",
+        "**0⁰** tanımsızdır."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Tarlaya kaç metre tel gerekir?",
+      "steps": [
+        "Kenar √1000 m: 31 ile 32 arasında, yaklaşık 31,62 m.",
+        "Tel alırken yukarı yuvarlamak gerekir; aşağı yuvarlarsak yetmez."
+      ],
+      "webScene": {
+        "scene": "approxFence",
+        "beats": [
+          {
+            "phase": "kenar",
+            "caption": "Kenar √1000 m: 31 ile 32 arasında, yaklaşık 31,62 m."
+          },
+          {
+            "phase": "tel",
+            "caption": "Tel alırken yukarı yuvarlamak gerekir; aşağı yuvarlarsak yetmez."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: kuvvet ustası",
+      "lead": "Hesapla, sürükle, dene.",
+      "steps": [
+        "**Kuralı seç:** üs ve kök kurallarını uygulayın.",
+        "**Virgülü kaydır:** sayıyı bilimsel gösterimle yazın.",
+        "**Kökü yerleştir:** kökün sayı doğrusundaki yerini bulun.",
+        "**Kökten çıkar:** ifadeyi en sade biçime getirin."
+      ],
+      "webSim": {
+        "simulation": "powersGame",
+        "start": {}
       }
     },
     {
       "type": "summary",
       "title": "Özet",
       "bullets": [
-        "Üslü ifadelerde taban veya üs eşitlenerek işlem yapılır.",
-        "Köklü ifadeler rasyonel üs olarak yazılabilir: ⁿ√(*a*ᵐ) = *a*ᵐ/ⁿ.",
-        "Çift dereceli kökten dışarı çıkan ifade mutlak değerle çıkar: √(*a*²) = |*a*|."
+        "Aynı tabanda çarpmada üsler toplanır, bölmede çıkarılır.",
+        "*a* ≠ 0 için *a*⁰ = 1 ve *a*⁻ⁿ = 1/*a*ⁿ'dir.",
+        "Bilimsel gösterim: *a* · 10ⁿ, 1 ≤ *a* < 10.",
+        "√(*a* · *b*) = √*a* · √*b*  (*a*, *b* ≥ 0); toplamada böyle bir kural yoktur.",
+        "√*x*² = |*x*|",
+        "Paydadaki kök, eşlenikle çarpılarak yok edilir."
       ]
-    },
-    {
-      "type": "title",
-      "title": "Yazılı Soruları",
-      "subtitle": "Açık uçlu pekiştirme ve değerlendirme soruları"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 1",
-      "difficulty": "standard",
-      "question": "(8⁴ · 16⁻²) / 4³ işleminin sonucunu 2 tabanında ve tam sayı olarak bulunuz.",
-      "solution": [
-        "Tüm sayıları 2 tabanında yazalım: 8⁴ = (2³)⁴ = 2¹², 16⁻² = (2⁴)⁻² = 2⁻⁸, 4³ = (2²)³ = 2⁶.",
-        "Pay: 2¹² · 2⁻⁸ = 2⁴.",
-        "Bölüm: 2⁴ / 2⁶ = 2⁻² = 1/4."
-      ],
-      "answer": "2⁻² = 1/4"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 2",
-      "difficulty": "medium",
-      "question": "√75 + √27 − 12/√3 işleminin sonucunu en sade biçimde bulunuz.",
-      "solution": [
-        "√75 = 5√3 ve √27 = 3√3.",
-        "12/√3 = (12√3)/3 = 4√3.",
-        "5√3 + 3√3 − 4√3 = 4√3."
-      ],
-      "answer": "4√3"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 3",
-      "difficulty": "medium",
-      "question": "Bir bakteri kültürü her 20 dakikada bir iki katına çıkmaktadır. Başlangıçta 2⁵ bakteri bulunduğuna göre 2 saat sonunda ortamda kaç bakteri olur?",
-      "solution": [
-        "2 saat = 120 dakika → 120 / 20 = 6 bölünme gerçekleşir.",
-        "Her bölünmede sayı 2 katına çıktığı için toplam çarpan 2⁶ olur.",
-        "Son bakteri sayısı: 2⁵ · 2⁶ = 2¹¹ = 2048."
-      ],
-      "answer": "2¹¹ = 2048 bakteri"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 4",
-      "difficulty": "hard",
-      "question": "*x* < 0 < *y* olmak üzere √(*x*²) + √((*x* − *y*)²) − √(*y*²) ifadesini en sade biçimde yazınız.",
-      "solution": [
-        "Her terimi mutlak değerle çıkaralım: |*x*| + |*x* − *y*| − |*y*|.",
-        "*x* < 0 olduğundan |*x*| = −*x*; *y* > 0 olduğundan |*y*| = *y*.",
-        "*x* < *y* olduğundan *x* − *y* < 0, yani |*x* − *y*| = −(*x* − *y*) = *y* − *x*.",
-        "Toplam: (−*x*) + (*y* − *x*) − *y* = −2*x*."
-      ],
-      "answer": "−2*x*"
     }
   ],
   "questions": [

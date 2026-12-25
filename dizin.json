@@ -761,15 +761,19 @@
 "soru": 4
 },
 "m9-sayilar-gercek-sayilar-ve-araliklar": {
-"slayt": 16,
+"slayt": 10,
 "soru": 4
 },
 "m9-sayilar-ozdeslikler": {
-"slayt": 13,
+"slayt": 14,
 "soru": 4
 },
-"m9-sayilar-uslu-ve-koklu-ifadeler": {
+"m9-sayilar-sayi-kumeleri": {
 "slayt": 13,
+"soru": 0
+},
+"m9-sayilar-uslu-ve-koklu-ifadeler": {
+"slayt": 15,
 "soru": 4
 }
 },
@@ -1048,8 +1052,9 @@
 "m9-sayilar": {
 "karma": 10,
 "m9-sayilar-gercek-sayilar-ve-araliklar": 20,
-"m9-sayilar-ozdeslikler": 20,
-"m9-sayilar-uslu-ve-koklu-ifadeler": 20
+"m9-sayilar-ozdeslikler": 28,
+"m9-sayilar-sayi-kumeleri": 20,
+"m9-sayilar-uslu-ve-koklu-ifadeler": 25
 },
 "m9-veriden-olasiliga": {
 "karma": 10,

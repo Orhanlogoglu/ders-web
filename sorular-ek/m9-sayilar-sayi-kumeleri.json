@@ -1,0 +1,99 @@
+{
+  "konu": "m9-sayilar-sayi-kumeleri",
+  "sorular": [
+    {
+      "id": "m9-sayilar-sayi-kumeleri-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ispat"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "MAT.9.1.3"
+      ],
+      "verified": true,
+      "stem": "İki çift sayının toplamının her zaman çift olduğunu ispatlayınız.",
+      "ornekYanit": "Çift sayılar 2*m* ve 2*n* (*m*, *n* tam sayı) olsun. 2*m* + 2*n* = 2(*m* + *n*). *m* + *n* tam sayı olduğundan toplam 2'nin katıdır, yani çifttir.",
+      "puanlama": [
+        {
+          "olcut": "Çift sayıları 2*m* ve 2*n* biçiminde yazar.",
+          "puan": 4
+        },
+        {
+          "olcut": "Toplamı 2(*m* + *n*) biçimine getirir.",
+          "puan": 4
+        },
+        {
+          "olcut": "Sonucu gerekçesiyle yazar.",
+          "puan": 2
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "m9-sayilar-sayi-kumeleri-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ispat"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "MAT.9.1.3"
+      ],
+      "verified": true,
+      "stem": "“Bir sayının karesi her zaman kendisinden büyüktür.” iddiasını bir karşıt örnekle çürütünüz.",
+      "ornekYanit": "*x* = 1/2 için *x*² = 1/4 < 1/2. (*x* = 0 ya da *x* = 1 de olur; kare sayıya eşit çıkar.) İddia yanlıştır.",
+      "puanlama": [
+        {
+          "olcut": "Uygun bir sayı seçer.",
+          "puan": 5
+        },
+        {
+          "olcut": "Karesini hesaplayıp iddianın bozulduğunu gösterir.",
+          "puan": 5
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "m9-sayilar-sayi-kumeleri-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:m9-sayilar-sayi-kumeleri-dy1",
+        "alt:sayi-kumeleri"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "MAT.9.1.3"
+      ],
+      "verified": true,
+      "story": "Sayı kümeleriyle ilgili aşağıdaki ifadeleri değerlendiriniz.",
+      "ifadeler": [
+        {
+          "ifade": "Her tam sayı rasyoneldir.",
+          "dogru": true,
+          "gerekce": "*a* = *a*/1 yazılabilir."
+        },
+        {
+          "ifade": "0,333… irrasyoneldir.",
+          "dogru": false,
+          "gerekce": "1/3'e eşittir, rasyoneldir."
+        },
+        {
+          "ifade": "√25 irrasyoneldir.",
+          "dogru": false,
+          "gerekce": "√25 = 5'tir."
+        },
+        {
+          "ifade": "2 ile 3 arasında sonsuz rasyonel sayı vardır.",
+          "dogru": true,
+          "gerekce": "İki rasyonel sayının ortası da rasyoneldir; bu işlem sonsuza kadar sürer."
+        }
+      ]
+    }
+  ]
+}

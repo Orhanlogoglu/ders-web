@@ -1,0 +1,99 @@
+{
+  "konu": "m9-sayilar-uslu-ve-koklu-ifadeler",
+  "sorular": [
+    {
+      "id": "m9-sayilar-uslu-ve-koklu-ifadeler-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:koklu-ifadeler"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "MAT.9.1.1"
+      ],
+      "verified": true,
+      "stem": "√75 − √27 + √12 işlemini yapınız.",
+      "ornekYanit": "√75 = 5√3, √27 = 3√3, √12 = 2√3. Sonuç: 5√3 − 3√3 + 2√3 = 4√3.",
+      "puanlama": [
+        {
+          "olcut": "Kökleri *a*√3 biçimine getirir.",
+          "puan": 6
+        },
+        {
+          "olcut": "Katsayıları toplayıp 4√3 bulur.",
+          "puan": 4
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "m9-sayilar-uslu-ve-koklu-ifadeler-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:yaklasik-deger"
+      ],
+      "difficulty": 3,
+      "outcomeIds": [
+        "MAT.9.1.1"
+      ],
+      "verified": true,
+      "stem": "Kare biçimindeki bir masanın alanı 1,3 m²'dir. Kenarının hangi iki ardışık santimetre arasında olduğunu hesap makinesi kullanmadan gösteriniz.",
+      "ornekYanit": "1,3 m² = 13 000 cm². 114² = 12 996 ve 115² = 13 225 olduğundan kenar 114 cm ile 115 cm arasındadır.",
+      "puanlama": [
+        {
+          "olcut": "Alanı santimetrekareye çevirir.",
+          "puan": 3
+        },
+        {
+          "olcut": "114² ve 115² değerlerini hesaplar.",
+          "puan": 4
+        },
+        {
+          "olcut": "Aralığı doğru yazar.",
+          "puan": 3
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "m9-sayilar-uslu-ve-koklu-ifadeler-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:m9-sayilar-uslu-ve-koklu-ifadeler-dy1",
+        "alt:us-kurallari"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "MAT.9.1.1"
+      ],
+      "verified": true,
+      "story": "Üslü ve köklü ifadelerle ilgili aşağıdaki ifadeleri değerlendiriniz.",
+      "ifadeler": [
+        {
+          "ifade": "2³ · 2⁴ = 2¹²",
+          "dogru": false,
+          "gerekce": "Aynı tabanda çarpmada üsler toplanır: 2⁷."
+        },
+        {
+          "ifade": "5⁻² pozitif bir sayıdır.",
+          "dogru": true,
+          "gerekce": "5⁻² = 1/25'tir."
+        },
+        {
+          "ifade": "√16 + √9 = √25",
+          "dogru": false,
+          "gerekce": "Sol taraf 7, sağ taraf 5'tir."
+        },
+        {
+          "ifade": "√(4 · 9) = √4 · √9",
+          "dogru": true,
+          "gerekce": "İki taraf da 6'dır."
+        }
+      ]
+    }
+  ]
+}

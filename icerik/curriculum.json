@@ -3759,11 +3759,12 @@
           "title": "Sayılar",
           "field": "sayilar",
           "keyConcepts": [
-            "gerçek sayılar",
-            "sayı doğrusu ve aralık",
-            "üslü ifade",
-            "köklü ifade",
-            "cebirsel özdeşlik"
+            "üslü ve köklü ifade",
+            "bilimsel gösterim",
+            "küme ve aralık",
+            "sayı kümeleri",
+            "önerme ve ispat",
+            "özdeşlik"
           ],
           "outcomes": [
             {
@@ -3790,16 +3791,6 @@
           "enrichments": [],
           "topics": [
             {
-              "id": "m9-sayilar-gercek-sayilar-ve-araliklar",
-              "title": "Gerçek Sayılar ve Aralıklar",
-              "status": "ready",
-              "outcomeIds": [
-                "MAT.9.1.2",
-                "MAT.9.1.3"
-              ],
-              "outcomeMappingConfirmed": false
-            },
-            {
               "id": "m9-sayilar-uslu-ve-koklu-ifadeler",
               "title": "Üslü ve Köklü İfadeler",
               "status": "ready",
@@ -3809,8 +3800,26 @@
               "outcomeMappingConfirmed": false
             },
             {
+              "id": "m9-sayilar-gercek-sayilar-ve-araliklar",
+              "title": "Kümeler ve Gerçek Sayı Aralıkları",
+              "status": "ready",
+              "outcomeIds": [
+                "MAT.9.1.2"
+              ],
+              "outcomeMappingConfirmed": false
+            },
+            {
+              "id": "m9-sayilar-sayi-kumeleri",
+              "title": "Sayı Kümelerinin Özellikleri",
+              "status": "ready",
+              "outcomeIds": [
+                "MAT.9.1.3"
+              ],
+              "outcomeMappingConfirmed": false
+            },
+            {
               "id": "m9-sayilar-ozdeslikler",
-              "title": "Cebirsel Özdeşlikler",
+              "title": "İşlem Özellikleri ve Özdeşlikler",
               "status": "ready",
               "outcomeIds": [
                 "MAT.9.1.4"

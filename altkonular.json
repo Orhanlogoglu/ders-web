@@ -1798,5 +1798,97 @@
       "ilkSlayt": 8,
       "sonSlayt": 13
     }
+  ],
+  "m9-sayilar-uslu-ve-koklu-ifadeler": [
+    {
+      "alt": "us-kurallari",
+      "ad": "Üslü ifadeler",
+      "ilkSlayt": 0,
+      "sonSlayt": 4
+    },
+    {
+      "alt": "bilimsel-gosterim",
+      "ad": "Bilimsel gösterim",
+      "ilkSlayt": 5,
+      "sonSlayt": 6
+    },
+    {
+      "alt": "koklu-ifadeler",
+      "ad": "Köklü ifadeler",
+      "ilkSlayt": 7,
+      "sonSlayt": 11
+    },
+    {
+      "alt": "yaklasik-deger",
+      "ad": "Yaklaşık değer, oyun ve özet",
+      "ilkSlayt": 12,
+      "sonSlayt": 14
+    }
+  ],
+  "m9-sayilar-gercek-sayilar-ve-araliklar": [
+    {
+      "alt": "kumeler",
+      "ad": "Kümeler ve küme işlemleri",
+      "ilkSlayt": 0,
+      "sonSlayt": 2
+    },
+    {
+      "alt": "araliklar",
+      "ad": "Aralıklar ve aralıklarla işlemler",
+      "ilkSlayt": 3,
+      "sonSlayt": 4
+    },
+    {
+      "alt": "mutlak-deger-ve-aralik",
+      "ad": "Mutlak değer, günlük hayat, oyun ve özet",
+      "ilkSlayt": 5,
+      "sonSlayt": 9
+    }
+  ],
+  "m9-sayilar-sayi-kumeleri": [
+    {
+      "alt": "sayi-kumeleri",
+      "ad": "Sayı kümeleri ve sıralama",
+      "ilkSlayt": 0,
+      "sonSlayt": 4
+    },
+    {
+      "alt": "arada-olma-ve-kapalilik",
+      "ad": "Arada olma ve kapalılık",
+      "ilkSlayt": 5,
+      "sonSlayt": 7
+    },
+    {
+      "alt": "ispat",
+      "ad": "İspat, karşıt örnek, oyun ve özet",
+      "ilkSlayt": 8,
+      "sonSlayt": 12
+    }
+  ],
+  "m9-sayilar-ozdeslikler": [
+    {
+      "alt": "onermeler",
+      "ad": "Önermeler",
+      "ilkSlayt": 0,
+      "sonSlayt": 2
+    },
+    {
+      "alt": "islem-ozellikleri",
+      "ad": "İşlem özellikleri",
+      "ilkSlayt": 3,
+      "sonSlayt": 4
+    },
+    {
+      "alt": "ozdeslikler",
+      "ad": "Özdeşlikler",
+      "ilkSlayt": 5,
+      "sonSlayt": 8
+    },
+    {
+      "alt": "carpanlara-ayirma",
+      "ad": "Çarpanlara ayırma, oyun ve özet",
+      "ilkSlayt": 9,
+      "sonSlayt": 13
+    }
   ]
 }

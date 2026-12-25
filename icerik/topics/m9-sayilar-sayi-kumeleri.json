@@ -1,0 +1,231 @@
+{
+  "id": "m9-sayilar-sayi-kumeleri",
+  "title": "Sayı Kümelerinin Özellikleri",
+  "reviewed": false,
+  "slides": [
+    {
+      "type": "title",
+      "title": "Sayı Kümelerinin Özellikleri",
+      "subtitle": "ℕ, ℤ, ℚ ve ℝ neden ayrı ayrı var?"
+    },
+    {
+      "type": "steps",
+      "title": "Yeni sayılara neden ihtiyaç duyduk?",
+      "steps": [
+        "Saymak için doğal sayılar yetti.",
+        "Sıfırın altı ve borç için negatif sayılar gerekti.",
+        "Paylaşmak ve ölçmek için kesirler gerekti.",
+        "Karenin köşegeni kesirle yazılamadı: irrasyonel sayılar."
+      ],
+      "webScene": {
+        "scene": "numberHistory",
+        "beats": [
+          {
+            "phase": "say",
+            "caption": "Saymak için doğal sayılar yetti."
+          },
+          {
+            "phase": "borc",
+            "caption": "Sıfırın altı ve borç için negatif sayılar gerekti."
+          },
+          {
+            "phase": "payla",
+            "caption": "Paylaşmak ve ölçmek için kesirler gerekti."
+          },
+          {
+            "phase": "kosegen",
+            "caption": "Karenin köşegeni kesirle yazılamadı: irrasyonel sayılar."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "İç içe sayı kümeleri",
+      "steps": [
+        "En içte doğal sayılar var.",
+        "Negatifler eklenince tam sayılar oluşur.",
+        "Kesirler eklenince rasyonel sayılar oluşur.",
+        "Rasyonel ve irrasyonel sayılar birlikte gerçek sayıları oluşturur."
+      ],
+      "webScene": {
+        "scene": "numberNest",
+        "beats": [
+          {
+            "phase": "dogal",
+            "caption": "En içte doğal sayılar var."
+          },
+          {
+            "phase": "tam",
+            "caption": "Negatifler eklenince tam sayılar oluşur."
+          },
+          {
+            "phase": "rasyonel",
+            "caption": "Kesirler eklenince rasyonel sayılar oluşur."
+          },
+          {
+            "phase": "gercek",
+            "caption": "Rasyonel ve irrasyonel sayılar birlikte gerçek sayıları oluşturur."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Rasyonel mi, irrasyonel mi?",
+      "steps": [
+        "**Sonlu ondalık rasyoneldir:** 0,36 = 36/100.",
+        "**Devirli ondalık rasyoneldir:** 0,333… = 1/3.",
+        "**Tam kare olmayanın karekökü irrasyoneldir:** √7.",
+        "**√16 rasyoneldir:** çünkü 4'e eşittir.",
+        "**π irrasyoneldir:** 3,14 ve 22/7 yalnızca yaklaşık değeridir."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Sıralama",
+      "steps": [
+        "Gerçek sayılar sıralıdır: farklı iki sayıdan sağdaki daha büyüktür.",
+        "Pozitif köklü sayılar karelerine bakılarak karşılaştırılır.",
+        "3√2 ile 2√5: kareleri 18 ve 20, öyleyse 3√2 < 2√5."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "Araya her zaman sayı girer mi?",
+      "steps": [
+        "Ardışık iki tam sayı arasında tam sayı yoktur.",
+        "İki rasyonel sayının ortası da rasyoneldir ve aralarındadır.",
+        "Ne kadar yaklaşırsak yaklaşalım araya yeni bir sayı girer."
+      ],
+      "webScene": {
+        "scene": "density",
+        "beats": [
+          {
+            "phase": "tam",
+            "caption": "Ardışık iki tam sayı arasında tam sayı yoktur."
+          },
+          {
+            "phase": "orta",
+            "caption": "İki rasyonel sayının ortası da rasyoneldir ve aralarındadır."
+          },
+          {
+            "phase": "yakin",
+            "caption": "Ne kadar yaklaşırsak yaklaşalım araya yeni bir sayı girer."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Kapalılık: sonuç kümede kalır mı?",
+      "steps": [
+        "Doğal sayılarda çıkarma küme dışına çıkarabilir.",
+        "Tam sayılarda bölme küme dışına çıkarabilir.",
+        "Rasyonel sayılarda dört işlem de küme içinde kalır; 0'a bölme hariç."
+      ],
+      "webScene": {
+        "scene": "closure",
+        "beats": [
+          {
+            "phase": "dogal",
+            "caption": "Doğal sayılarda çıkarma küme dışına çıkarabilir."
+          },
+          {
+            "phase": "tam",
+            "caption": "Tam sayılarda bölme küme dışına çıkarabilir."
+          },
+          {
+            "phase": "rasyonel",
+            "caption": "Rasyonel sayılarda dört işlem de küme içinde kalır; 0'a bölme hariç."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Hangi küme hangi işleme göre kapalı?",
+      "steps": [
+        "**ℕ:** toplama ve çarpma",
+        "**ℤ:** toplama, çıkarma ve çarpma",
+        "**ℚ ve ℝ:** toplama, çıkarma, çarpma; 0 dışındaki sayılara bölme",
+        "**ℚ′:** hiçbiri. (√2 − √2 = 0, √2 · √2 = 2)"
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "İspat: iki tek sayının toplamı çifttir",
+      "steps": [
+        "Her tek sayı, *k* bir tam sayı olmak üzere 2*k* + 1 biçimindedir.",
+        "İki tek sayı alalım: 2*m* + 1 ve 2*n* + 1.",
+        "Toplayalım: 2*m* + 1 + 2*n* + 1 = 2*m* + 2*n* + 2.",
+        "Ortak çarpana alalım: 2 · (*m* + *n* + 1).",
+        "2'nin katı olduğundan toplam her zaman çifttir. ∎"
+      ],
+      "lead": "Örnek denemek yetmez; bütün tek sayılar için birden göstermeliyiz."
+    },
+    {
+      "type": "steps",
+      "title": "Tek örnekle çürütme",
+      "steps": [
+        "İddiaya uyan örnekler onu kanıtlamaz.",
+        "Uymayan tek bir örnek iddiayı çürütür."
+      ],
+      "webScene": {
+        "scene": "counterExample",
+        "beats": [
+          {
+            "phase": "iddia",
+            "caption": "İddiaya uyan örnekler onu kanıtlamaz."
+          },
+          {
+            "phase": "ornek",
+            "caption": "Uymayan tek bir örnek iddiayı çürütür."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "√2 neden kesirle yazılamaz?",
+      "steps": [
+        "Yazılabildiğini varsayalım: √2 = *a*/*b*, kesir en sade hâlinde olsun.",
+        "Karesini alalım: *a*² = 2*b*². Öyleyse *a*² çift, *a* da çifttir.",
+        "*a* = 2*c* yazalım: 4*c*² = 2*b*², yani *b*² = 2*c*². Demek ki *b* de çifttir.",
+        "İkisi de çiftse kesir sadeleşir. Bu, en sade olmasıyla çelişir.",
+        "Varsayım yanlıştır: √2 irrasyoneldir. ∎"
+      ],
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: sayı avcısı",
+      "lead": "Seç, yerleştir, çürüt.",
+      "steps": [
+        "**Yuvası neresi?** Sayının bulunduğu en dar kümeyi seçin.",
+        "**Araya gir:** iki kesrin tam ortasını bulun.",
+        "**Çürüt!** Yanlış iddiaya karşıt örnek bulun."
+      ],
+      "webSim": {
+        "simulation": "numberSetGame",
+        "start": {}
+      }
+    },
+    {
+      "type": "summary",
+      "title": "Özet",
+      "bullets": [
+        "ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ; ℚ ile ℚ′ ortak eleman içermez.",
+        "İki rasyonel sayının arasında sonsuz rasyonel sayı vardır.",
+        "Kapalılık: işlemin sonucu yine aynı kümededir.",
+        "Bir “her” iddiası ispatla kanıtlanır, tek karşıt örnekle çürütülür."
+      ]
+    }
+  ],
+  "questions": []
+}

@@ -1,167 +1,237 @@
 {
   "id": "m9-sayilar-ozdeslikler",
-  "title": "Cebirsel Özdeşlikler",
+  "title": "İşlem Özellikleri ve Özdeşlikler",
   "slides": [
     {
       "type": "title",
-      "title": "Cebirsel Özdeşlikler",
-      "subtitle": "Tam kare ve iki kare farkı özdeşliklerinin geometrik anlamı"
+      "title": "İşlem Özellikleri ve Özdeşlikler",
+      "subtitle": "Her sayı için doğru olan eşitlikler"
     },
     {
-      "type": "imageText",
+      "type": "steps",
+      "title": "Önerme ve değili",
+      "steps": [
+        "Önerme, doğru ya da yanlış olduğu kesin olan cümledir.",
+        "Önermenin değili, doğruluk değerini tersine çevirir."
+      ],
+      "webScene": {
+        "scene": "propositions",
+        "beats": [
+          {
+            "phase": "onerme",
+            "caption": "Önerme, doğru ya da yanlış olduğu kesin olan cümledir."
+          },
+          {
+            "phase": "degil",
+            "caption": "Önermenin değili, doğruluk değerini tersine çevirir."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Önermeleri bağlayan semboller",
+      "steps": [
+        "***p* ∧ *q*** “ve”: yalnızca ikisi de doğruyken doğrudur.",
+        "***p* ∨ *q*** “veya”: en az biri doğruysa doğrudur.",
+        "***p* ⊻ *q*** “ya da”: yalnızca biri doğruysa doğrudur.",
+        "***p* ⇒ *q*** “ise”: yalnızca *p* doğru, *q* yanlışken yanlıştır.",
+        "***p* ⇔ *q*** “ancak ve ancak”: ikisinin doğruluk değeri aynıysa doğrudur.",
+        "**∀** “her”, **∃** “en az bir” diye okunur."
+      ]
+    },
+    {
+      "type": "steps",
+      "title": "İşlem özelliklerini görelim",
+      "steps": [
+        "Çarpanların yeri değişse de çarpım değişmez.",
+        "Bütünün alanı parçaların alanları toplamına eşittir."
+      ],
+      "webScene": {
+        "scene": "opProps",
+        "beats": [
+          {
+            "phase": "degisme",
+            "caption": "Çarpanların yeri değişse de çarpım değişmez."
+          },
+          {
+            "phase": "dagilma",
+            "caption": "Bütünün alanı parçaların alanları toplamına eşittir."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Gerçek sayılarda işlem özellikleri",
+      "steps": [
+        "**Değişme:** *a* + *b* = *b* + *a*,  *a* · *b* = *b* · *a*",
+        "**Birleşme:** (*a* + *b*) + *c* = *a* + (*b* + *c*); çarpmada da öyle",
+        "**Etkisiz eleman:** toplamada 0, çarpmada 1",
+        "**Ters eleman:** *a* + (−*a*) = 0;  *a* ≠ 0 için *a* · 1/*a* = 1",
+        "**Dağılma:** *a* · (*b* + *c*) = *a* · *b* + *a* · *c*"
+      ],
+      "lead": "Çıkarma ve bölmede değişme yoktur: 5 − 3 ≠ 3 − 5."
+    },
+    {
+      "type": "steps",
       "title": "(*a* + *b*)² neden *a*² + *b*² değildir?",
-      "image": "m9-sayilar-ozdeslik-alan-modeli.png",
-      "body": "Kenarı *a* + *b* olan bir karenin alanı 4 parçaya bölünür: bir *a*² karesi, bir *b*² karesi ve iki adet *a*·*b* dikdörtgeni. Bu yüzden (*a* + *b*)² = *a*² + 2*ab* + *b*² özdeşliği her gerçek sayı için geçerlidir."
+      "steps": [
+        "Kenarı *a* + *b* olan bir kare çizelim.",
+        "Kare dört parçaya ayrılır; iki *a* · *b* dikdörtgeni de vardır."
+      ],
+      "webScene": {
+        "scene": "squareSum",
+        "beats": [
+          {
+            "phase": "kare",
+            "caption": "Kenarı *a* + *b* olan bir kare çizelim."
+          },
+          {
+            "phase": "parca",
+            "caption": "Kare dört parçaya ayrılır; iki *a* · *b* dikdörtgeni de vardır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Farkın karesi",
+      "steps": [
+        "Kenarı *a* olan karenin içinde kenarı *a* − *b* olan kare var.",
+        "İki şeridi çıkarınca *b*² iki kez çıkar; birini geri ekleriz."
+      ],
+      "webScene": {
+        "scene": "squareDiffArea",
+        "beats": [
+          {
+            "phase": "kare",
+            "caption": "Kenarı *a* olan karenin içinde kenarı *a* − *b* olan kare var."
+          },
+          {
+            "phase": "cikar",
+            "caption": "İki şeridi çıkarınca *b*² iki kez çıkar; birini geri ekleriz."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "İki kare farkı",
+      "steps": [
+        "Büyük kareden küçük kare kesilir.",
+        "Kalan parça bir dikdörtgene dönüşür."
+      ],
+      "webScene": {
+        "scene": "diffSquares",
+        "beats": [
+          {
+            "phase": "kes",
+            "caption": "Büyük kareden küçük kare kesilir."
+          },
+          {
+            "phase": "kaydir",
+            "caption": "Kalan parça bir dikdörtgene dönüşür."
+          }
+        ],
+        "start": {}
+      }
     },
     {
       "type": "formula",
       "title": "Üç temel özdeşlik",
-      "formula": "(*a* + *b*)² = *a*² + 2*ab* + *b*²   |   (*a* − *b*)² = *a*² − 2*ab* + *b*²   |   *a*² − *b*² = (*a* − *b*)(*a* + *b*)",
+      "formula": "(*a* ± *b*)² = *a*² ± 2*ab* + *b*²",
       "notes": [
-        "Özdeşlik, değişkenin aldığı tüm gerçek sayı değerleri için doğru olan eşitliktir.",
-        "İki kare farkı büyük sayıların çarpımını zihinden kolayca hesaplamayı sağlar."
+        "*a*² − *b*² = (*a* − *b*) · (*a* + *b*)",
+        "Özdeşlik her gerçek sayı için doğrudur; denklem yalnızca bazı sayılar için.",
+        "52² = (50 + 2)² = 2500 + 200 + 4 = 2704",
+        "*a*² + *b*² = (*a* + *b*)² − 2*ab*"
       ]
-    },
-    {
-      "type": "quickCheck",
-      "title": "Hızlı yoklama: zihinden iki kare farkı",
-      "question": "103² − 97² işleminin sonucu kaçtır?",
-      "options": [
-        "600",
-        "1200",
-        "36",
-        "2000"
-      ],
-      "answerIndex": 1,
-      "explanation": "(103 − 97)(103 + 97) = 6 · 200 = 1200."
     },
     {
       "type": "steps",
-      "title": "Örnek: toplam ve çarpımdan kareler toplamına",
-      "lead": "*x* + *y* = 7 ve *x*·*y* = 10 ise *x*² + *y*² kaçtır?",
-      "leadKind": "question",
+      "title": "Çarpanlara ayırma: alanı kenarlara çevir",
       "steps": [
-        "(*x* + *y*)² = *x*² + 2*xy* + *y*² özdeşliğini yazalım.",
-        "Bilinenleri yerine koyalım: 7² = *x*² + *y*² + 2 · 10.",
-        "49 = *x*² + *y*² + 20 → *x*² + *y*² = 29."
+        "Ortak kenar parantezin dışına alınır.",
+        "*x*² + 5*x* + 6 ifadesinin parçaları.",
+        "Şeritler 3 ve 2 diye bölününce dikdörtgen tamamlanır."
+      ],
+      "webScene": {
+        "scene": "factorTiles",
+        "beats": [
+          {
+            "phase": "ortak",
+            "caption": "Ortak kenar parantezin dışına alınır."
+          },
+          {
+            "phase": "parca",
+            "caption": "*x*² + 5*x* + 6 ifadesinin parçaları."
+          },
+          {
+            "phase": "diz",
+            "caption": "Şeritler 3 ve 2 diye bölününce dikdörtgen tamamlanır."
+          }
+        ],
+        "start": {}
+      }
+    },
+    {
+      "type": "steps",
+      "title": "Çarpım sıfırsa",
+      "steps": [
+        "*a* · *b* = 0 ise *a* = 0 veya *b* = 0'dır.",
+        "*x*² + 5*x* + 6 = 0 → (*x* + 3)(*x* + 2) = 0",
+        "*x* + 3 = 0 ise *x* = −3; *x* + 2 = 0 ise *x* = −2.",
+        "Çarpım 0'dan farklıysa böyle bir sonuç çıkmaz: *a* · *b* = 6 ise çarpanlardan biri 6 olmak zorunda değildir."
       ]
     },
     {
-      "type": "quickCheck",
-      "title": "Düşündüren soru: ortak çarpan + iki kare farkı",
-      "question": "3*x*² − 27 ifadesinin çarpanlarına ayrılmış hâli hangisidir?",
-      "options": [
-        "3(*x* − 3)²",
-        "3(*x* − 3)(*x* + 3)",
-        "(3*x* − 9)(*x* + 3)",
-        "3(*x* − 9)(*x* + 9)"
+      "type": "steps",
+      "title": "Üçüncü boyut: (*a* + *b*)³",
+      "steps": [
+        "Kenarı *a* + *b* olan küp sekiz parçaya ayrılır."
       ],
-      "answerIndex": 1,
-      "explanation": "Önce 3 ortak parantezine alınır: 3(*x*² − 9) = 3(*x* − 3)(*x* + 3)."
-    },
-    {
-      "type": "graph",
-      "title": "Grafik: kare alanı *A* = *x*²",
-      "graph": {
-        "kind": "line",
-        "xLabel": "Kenar uzunluğu (cm)",
-        "yLabel": "Alan (cm²)",
-        "series": [
+      "webScene": {
+        "scene": "cubeSum",
+        "beats": [
           {
-            "name": "x²",
-            "points": [
-              [
-                0,
-                0
-              ],
-              [
-                1,
-                1
-              ],
-              [
-                2,
-                4
-              ],
-              [
-                3,
-                9
-              ],
-              [
-                4,
-                16
-              ],
-              [
-                5,
-                25
-              ]
-            ]
+            "phase": "kup",
+            "caption": "Kenarı *a* + *b* olan küp sekiz parçaya ayrılır."
           }
         ],
-        "note": "Kenar uzunluğu arttıkça alan doğrusal değil karesel artar."
+        "start": {}
+      },
+      "beyondProgram": true
+    },
+    {
+      "type": "steps",
+      "title": "Oyun: kareler ustası",
+      "lead": "Tamamla, hesapla, diz.",
+      "steps": [
+        "**Eşini bul:** her zaman eşit olan ifadeyi seçin.",
+        "**Kareyi tamamla:** köşedeki boşluğu doldurun.",
+        "**Zihinden çarp:** iki kare farkını kullanın.",
+        "**Çarpanlara ayır:** parçalardan dikdörtgen kurun."
+      ],
+      "webSim": {
+        "simulation": "identityGame",
+        "start": {}
       }
     },
     {
       "type": "summary",
       "title": "Özet",
       "bullets": [
-        "(*a* ± *b*)² = *a*² ± 2*ab* + *b*².",
-        "*a*² − *b*² = (*a* − *b*)(*a* + *b*).",
-        "Çarpanlara ayırmada ilk adım her zaman ortak çarpan parantezidir."
+        "Önerme ya doğrudur ya yanlıştır; “her”in değili “bazı”dır.",
+        "Değişme ve birleşme toplama ve çarpmada vardır; dağılma ikisini bağlar.",
+        "(*a* ± *b*)² = *a*² ± 2*ab* + *b*²",
+        "*a*² − *b*² = (*a* − *b*)(*a* + *b*)",
+        "Çarpım 0 ise çarpanlardan en az biri 0'dır."
       ]
-    },
-    {
-      "type": "title",
-      "title": "Yazılı Soruları",
-      "subtitle": "Açık uçlu pekiştirme ve değerlendirme soruları"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 1",
-      "difficulty": "standard",
-      "question": "Alan modeli kullanarak (2*x* + 3)² ifadesini açınız ve *x* = 5 için değerini hesaplayınız.",
-      "image": "m9-sayilar-ozdeslik-alan-modeli.png",
-      "solution": [
-        "(2*x* + 3)² = (2*x*)² + 2·(2*x*)·3 + 3² = 4*x*² + 12*x* + 9.",
-        "*x* = 5 için: 4·25 + 12·5 + 9 = 100 + 60 + 9 = 169.",
-        "Kontrol: (2·5 + 3)² = 13² = 169."
-      ],
-      "answer": "4*x*² + 12*x* + 9; *x* = 5 için 169"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 2",
-      "difficulty": "medium",
-      "question": "*a* − *b* = 6 ve *a*·*b* = 8 olduğuna göre *a*² + *b*² toplamını bulunuz.",
-      "solution": [
-        "(*a* − *b*)² = *a*² − 2*ab* + *b*² özdeşliğini kullanalım.",
-        "6² = *a*² + *b*² − 2·8 → 36 = *a*² + *b*² − 16.",
-        "*a*² + *b*² = 36 + 16 = 52."
-      ],
-      "answer": "52"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 3",
-      "difficulty": "medium",
-      "question": "Kenar uzunluğu 45 cm olan kare şeklindeki bir kartonun köşesinden kenarı 15 cm olan kare kesilip atılıyor. Kalan bölgenin alanını iki kare farkı özdeşliğiyle hesaplayınız.",
-      "solution": [
-        "Kalan alan = 45² − 15².",
-        "İki kare farkı: (45 − 15)(45 + 15) = 30 · 60.",
-        "Sonuç: 1800 cm²."
-      ],
-      "answer": "1800 cm²"
-    },
-    {
-      "type": "writtenQuestion",
-      "title": "Yazılı Soru 4",
-      "difficulty": "hard",
-      "question": "*x* + 1/*x* = 5 olduğuna göre *x*² + 1/*x*² değerini bulunuz.",
-      "solution": [
-        "Eşitliğin her iki yanının karesini alalım: (*x* + 1/*x*)² = 5².",
-        "Açılım: *x*² + 2·*x*·(1/*x*) + 1/*x*² = 25.",
-        "*x*·(1/*x*) = 1 olduğundan *x*² + 2 + 1/*x*² = 25 → *x*² + 1/*x*² = 23."
-      ],
-      "answer": "23"
     }
   ],
   "questions": [

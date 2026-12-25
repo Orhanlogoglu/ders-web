@@ -1,0 +1,103 @@
+{
+  "konu": "m9-sayilar-ozdeslikler",
+  "sorular": [
+    {
+      "id": "m9-sayilar-ozdeslikler-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:ozdeslikler"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "MAT.9.1.4"
+      ],
+      "verified": true,
+      "stem": "(*a* + *b*)² = *a*² + 2*ab* + *b*² özdeşliğini kare çizerek açıklayınız.",
+      "ornekYanit": "Kenarı *a* + *b* olan kare; alanı *a*² olan bir kare, alanı *a*·*b* olan iki dikdörtgen ve alanı *b*² olan bir kareye ayrılır. Parçaların toplamı *a*² + 2*ab* + *b*²'dir.",
+      "puanlama": [
+        {
+          "olcut": "Kareyi doğru dört parçaya ayırır.",
+          "puan": 5
+        },
+        {
+          "olcut": "Parçaların alanlarını yazar.",
+          "puan": 3
+        },
+        {
+          "olcut": "Toplamı bütünün alanına eşitler.",
+          "puan": 2
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "m9-sayilar-ozdeslikler-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:carpanlara-ayirma"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "MAT.9.1.4"
+      ],
+      "verified": true,
+      "stem": "*x*² + 9*x* + 20 ifadesini çarpanlarına ayırınız ve ifadeyi 0 yapan *x* değerlerini bulunuz.",
+      "ornekYanit": "Toplamı 9, çarpımı 20 olan sayılar 4 ve 5'tir: (*x* + 4)(*x* + 5). Çarpım 0 ise *x* = −4 veya *x* = −5.",
+      "puanlama": [
+        {
+          "olcut": "4 ve 5 sayılarını bulur.",
+          "puan": 4
+        },
+        {
+          "olcut": "Çarpanlara ayrılmış biçimi yazar.",
+          "puan": 3
+        },
+        {
+          "olcut": "*x* değerlerini bulur.",
+          "puan": 3
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "m9-sayilar-ozdeslikler-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:m9-sayilar-ozdeslikler-dy1",
+        "alt:ozdeslikler"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "MAT.9.1.4"
+      ],
+      "verified": true,
+      "story": "Aşağıdaki eşitliklerin her gerçek sayı için doğru olup olmadığını değerlendiriniz.",
+      "ifadeler": [
+        {
+          "ifade": "(*a* + *b*)² = *a*² + *b*²",
+          "dogru": false,
+          "gerekce": "2*ab* terimi eksiktir."
+        },
+        {
+          "ifade": "(*a* − *b*)² = (*b* − *a*)²",
+          "dogru": true,
+          "gerekce": "Zıt sayıların kareleri eşittir."
+        },
+        {
+          "ifade": "*x*² − 1 = (*x* − 1)(*x* + 1)",
+          "dogru": true,
+          "gerekce": "İki kare farkı özdeşliğidir."
+        },
+        {
+          "ifade": "*a* − *b* = *b* − *a*",
+          "dogru": false,
+          "gerekce": "Çıkarmada değişme özelliği yoktur."
+        }
+      ]
+    }
+  ]
+}

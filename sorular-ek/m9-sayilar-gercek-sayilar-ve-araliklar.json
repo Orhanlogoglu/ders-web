@@ -1,0 +1,103 @@
+{
+  "konu": "m9-sayilar-gercek-sayilar-ve-araliklar",
+  "sorular": [
+    {
+      "id": "m9-sayilar-gercek-sayilar-ve-araliklar-au1",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:araliklar"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "MAT.9.1.2"
+      ],
+      "verified": true,
+      "stem": "*A* = [−4, 3) ve *B* = (0, 5] aralıkları için *A* ∩ *B*, *A* ∪ *B* ve *A* \\ *B* kümelerini aralık biçiminde yazınız.",
+      "ornekYanit": "*A* ∩ *B* = (0, 3), *A* ∪ *B* = [−4, 5], *A* \\ *B* = [−4, 0].",
+      "puanlama": [
+        {
+          "olcut": "Kesişimi doğru yazar.",
+          "puan": 3
+        },
+        {
+          "olcut": "Birleşimi doğru yazar.",
+          "puan": 3
+        },
+        {
+          "olcut": "Farkta 0'ın dahil olduğunu görerek doğru yazar.",
+          "puan": 4
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "m9-sayilar-gercek-sayilar-ve-araliklar-au2",
+      "bicim": "acikUclu",
+      "tags": [
+        "alt:mutlak-deger-ve-aralik"
+      ],
+      "difficulty": 2,
+      "outcomeIds": [
+        "MAT.9.1.2"
+      ],
+      "verified": true,
+      "stem": "(−2, 8) aralığını |*x* − *a*| < *r* biçiminde yazınız.",
+      "ornekYanit": "Orta nokta (−2 + 8)/2 = 3, yarı genişlik (8 − (−2))/2 = 5. |*x* − 3| < 5.",
+      "puanlama": [
+        {
+          "olcut": "Orta noktayı bulur.",
+          "puan": 4
+        },
+        {
+          "olcut": "Yarı genişliği bulur.",
+          "puan": 4
+        },
+        {
+          "olcut": "İfadeyi doğru yazar.",
+          "puan": 2
+        }
+      ],
+      "check": {
+        "method": "reasoning"
+      }
+    },
+    {
+      "id": "m9-sayilar-gercek-sayilar-ve-araliklar-dy1",
+      "bicim": "dogruYanlis",
+      "tags": [
+        "grup:m9-sayilar-gercek-sayilar-ve-araliklar-dy1",
+        "alt:araliklar"
+      ],
+      "difficulty": 1,
+      "outcomeIds": [
+        "MAT.9.1.2"
+      ],
+      "verified": true,
+      "story": "*A* = [2, 5) aralığıyla ilgili aşağıdaki ifadeleri değerlendiriniz.",
+      "ifadeler": [
+        {
+          "ifade": "2 ∈ *A*",
+          "dogru": true,
+          "gerekce": "Köşeli ayraç ucun dahil olduğunu gösterir."
+        },
+        {
+          "ifade": "5 ∈ *A*",
+          "dogru": false,
+          "gerekce": "Yuvarlak ayraç ucun dahil olmadığını gösterir."
+        },
+        {
+          "ifade": "*A* aralığında yalnızca üç gerçek sayı vardır.",
+          "dogru": false,
+          "gerekce": "Üç tam sayı vardır; gerçek sayılar sonsuz tanedir."
+        },
+        {
+          "ifade": "4,99 ∈ *A*",
+          "dogru": true,
+          "gerekce": "2 ≤ 4,99 < 5 olduğundan dahildir."
+        }
+      ]
+    }
+  ]
+}

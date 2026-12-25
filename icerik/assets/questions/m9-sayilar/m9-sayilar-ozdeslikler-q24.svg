@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" width="760" height="360" font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="760" height="360" fill="#FFFFFF"/>
+<rect x="90" y="90" width="430" height="190" fill="#DCE8F7" stroke="#151B26" stroke-width="4"/>
+<rect x="520" y="90" width="150" height="190" fill="#FBE3D0" stroke="#151B26" stroke-width="4"/>
+<text x="305" y="65" font-size="42" text-anchor="middle" fill="#151B26" font-weight="600">20</text>
+<text x="595" y="65" font-size="42" text-anchor="middle" fill="#151B26" font-weight="600">3</text>
+<text x="55" y="200" font-size="42" text-anchor="middle" fill="#151B26" font-weight="600">8</text>
+</svg>
