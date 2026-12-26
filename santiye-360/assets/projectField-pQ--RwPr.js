@@ -1,0 +1,1 @@
+import{mt as e}from"./index-Dk0Ay8zu.js";var t=(t,n)=>n===`all`?[{name:`projectId`,label:`Proje`,type:`select`,options:e(t.projects.filter(e=>e.status===`aktif`),e=>e.name)}]:[];export{t};
